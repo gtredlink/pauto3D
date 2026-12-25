@@ -49,14 +49,44 @@ scene.add(key, key.target, rim, hemi);
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.ShadowMaterial({ opacity: 0.16 }));
 ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
 
-// Accueil : ombre de contact douce sous toute la voiture. La tôle translucide ne porte pas d'ombre ; sans elle la voiture flotterait.
+// Accueil : ombre de toute la scène sur le sol de l'atelier. La voiture est levée et sa tôle translucide : la carte d'ombres de three.js
+// n'en montrerait que des morceaux. On dessine donc la silhouette de chaque forme, projetée au sol selon la lumière, avec sa hauteur ;
+// le sol la floute d'autant plus que l'objet est haut : nette au pied du pont, douce sous la voiture. Une image par changement, pas par vue.
+const LUMIERE = new THREE.Vector3(0.5, 1.6, 0.7);          // direction de la lumière principale, commune aux deux sortes d'ombre
+const OMBRE_PX = 1024;
+const silhouette = new THREE.WebGLRenderTarget(OMBRE_PX, OMBRE_PX, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+const projection = { uSol: { value: 0 }, uCentre: { value: new THREE.Vector2() }, uDemi: { value: 1 }, uPente: { value: new THREE.Vector2(LUMIERE.x / LUMIERE.y, LUMIERE.z / LUMIERE.y) } };
+const projete = new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: projection,
+  vertexShader: `uniform float uSol, uDemi; uniform vec2 uCentre, uPente; varying float vH;
+    void main() { vec4 p = modelMatrix * vec4(position, 1.0); vH = max(p.y - uSol, 0.0); vec2 q = (p.xz - vH * uPente - uCentre) / uDemi; gl_Position = vec4(q.x, -q.y, vH * 0.2 - 0.99, 1.0); }`,
+  fragmentShader: `varying float vH; void main() { gl_FragColor = vec4(min(vH / 4.0, 1.0), 0.0, 0.0, 1.0); }` });
 const ombre = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.ShaderMaterial({
-  uniforms: { uForce: { value: 0.5 }, uTaille: { value: new THREE.Vector2(1, 1) } },
-  vertexShader: `varying vec2 vP; uniform vec2 uTaille; void main() { vP = position.xy * uTaille; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
-  fragmentShader: `varying vec2 vP; uniform vec2 uTaille; uniform float uForce;
-    void main() { float d = length(max(abs(vP) - uTaille * 0.5 + 0.75, 0.0)); gl_FragColor = vec4(0.0, 0.0, 0.0, uForce * pow(1.0 - smoothstep(0.0, 0.75, d), 1.6)); }`,
+  uniforms: { tSil: { value: silhouette.texture }, uForce: { value: 0.5 }, uDemi: projection.uDemi },
+  vertexShader: `varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: `varying vec2 vUv; uniform sampler2D tSil; uniform float uForce, uDemi;
+    vec4 nappe(float r) {                                   // moyenne sur un disque de rayon r (mètres)
+      float u = r / (2.0 * uDemi), lod = log2(max(u * ${OMBRE_PX}.0 * 0.4, 1.0)); vec4 s = vec4(0.0);
+      for (int i = 0; i < 24; i++) { float k = float(i) + 0.5, a = k * 2.39996; s += textureLod(tSil, vUv + u * sqrt(k / 24.0) * vec2(cos(a), sin(a)), lod); }
+      return s / 24.0; }
+    void main() {
+      vec4 large = nappe(0.45); if (large.a < 0.002) discard;
+      float h = 4.0 * large.r / large.a;
+      float douce = nappe(clamp(h * 0.3, 0.03, 0.42)).a;
+      vec4 pres = nappe(0.035); float pied = pres.a * (1.0 - smoothstep(0.05, 0.5, 4.0 * pres.r / max(pres.a, 0.001)));
+      vec2 b = abs(vUv - 0.5) * 2.0; float bord = 1.0 - smoothstep(0.8, 1.0, max(b.x, b.y));
+      gl_FragColor = vec4(0.0, 0.0, 0.0, uForce * bord * min(smoothstep(0.0, 1.0, douce) * 0.8 + pied * 0.45, 1.0)); }`,
   transparent: true, depthWrite: false }));
 ombre.rotation.x = -Math.PI / 2; ombre.visible = false; ombre.renderOrder = -1; scene.add(ombre);
+let ombreAFaire = false;
+function dessineOmbre() {
+  ombreAFaire = false;
+  const fond = scene.background, env = scene.environment, auto = renderer.shadowMap.autoUpdate, a = renderer.getClearAlpha();
+  scene.background = null; scene.environment = null; scene.overrideMaterial = projete; ombre.visible = false; renderer.shadowMap.autoUpdate = false;
+  renderer.setRenderTarget(silhouette); renderer.setClearAlpha(0); renderer.clear(); renderer.render(scene, camOmbre);
+  renderer.setRenderTarget(null); renderer.setClearAlpha(a);
+  scene.background = fond; scene.environment = env; scene.overrideMaterial = null; ombre.visible = true; renderer.shadowMap.autoUpdate = auto;
+}
+const camOmbre = new THREE.OrthographicCamera(-60, 60, 60, -60, 0.1, 200); camOmbre.position.set(0, 100, 0); camOmbre.lookAt(0, 0, 0);     // ne sert qu'à ne rien écarter
 
 // ambiance : l'éclairage suit le thème clair / sombre choisi pour tout le site (jamais imposé par la page)
 const isDark = () => document.body.classList.contains("dark");
@@ -68,7 +98,7 @@ function ambiance(home) {
   // clair : contre-jour bleuté plus présent et ombre portée plus douce mais lisible, pour un rendu « studio »
   key.intensity = dark ? 2.4 : 1.9; rim.intensity = dark ? 1.3 : 0.7; hemi.intensity = dark ? 0.15 : 0.3;
   const accueil = document.body.classList.contains("home");
-  ground.material.opacity = (dark ? 0.5 : 0.22) * (accueil ? 0.45 : 1); ombre.material.uniforms.uForce.value = dark ? 0.8 : 0.34;
+  ground.material.opacity = dark ? 0.5 : 0.22; ombre.material.uniforms.uForce.value = dark ? 0.85 : 0.36;
   if (accueil && dark) { scene.environmentIntensity = 1.0; hemi.intensity = 0.35; }        // l'intérieur se lit à travers la tôle
   renderer.toneMappingExposure = dark ? 1.05 : 1.15;
 }
@@ -291,7 +321,7 @@ function clearScene() {
 
 // ================================================================ éclaté et caméra
 function setExplode(t) {
-  explodeT = t; reveille();
+  explodeT = t; ombreAFaire = !!state?.home; reveille();
   const on = t > 0.5;
   const sl = $("#explode"); if (sl && document.activeElement !== sl) sl.value = t;
   $("#segEclate").setAttribute("aria-pressed", on); $("#segMonte").setAttribute("aria-pressed", !on);
@@ -366,12 +396,13 @@ function frame(reset, camDir, etats = etatsVus()) {
   setExplode(prev); root.updateMatrixWorld(true);
   const sphere = box.getBoundingSphere(new THREE.Sphere());
   ground.position.y = box.min.y - 0.002;
-  ombre.visible = state.home;
+  ombre.visible = state.home; ground.visible = !state.home;
   if (state.home) {
-    const t = box.getSize(new THREE.Vector3()); ombre.material.uniforms.uTaille.value.set(t.x + 0.5, t.z + 0.45); ombre.scale.set(t.x + 0.5, t.z + 0.45, 1);
-    ombre.position.set(sphere.center.x, box.min.y - 0.001, sphere.center.z);
+    const tout = new THREE.Box3().setFromObject(root), c = tout.getCenter(new THREE.Vector3()), t = tout.getSize(new THREE.Vector3()), demi = Math.max(t.x, t.z) / 2 + 1.2;
+    projection.uSol.value = box.min.y; projection.uCentre.value.set(c.x, c.z); projection.uDemi.value = demi;
+    ombre.scale.set(2 * demi, 2 * demi, 1); ombre.position.set(c.x, box.min.y - 0.001, c.z); ombreAFaire = true;
   }
-  key.position.copy(sphere.center).add(new THREE.Vector3(0.5, 1.6, 0.7).multiplyScalar(sphere.radius * 2));
+  key.position.copy(sphere.center).add(LUMIERE.clone().multiplyScalar(sphere.radius * 2));
   key.target.position.copy(sphere.center);
   rim.position.copy(sphere.center).add(new THREE.Vector3(-1.2, 0.8, -1).multiplyScalar(sphere.radius * 2));
   const sc = key.shadow.camera, r = sphere.radius * 1.3;
@@ -678,7 +709,7 @@ async function openRubrique(pid) {
   const dist = camera.position.distanceTo(controls.target) * 0.45;
   hover(pid);
   await flyTo(target, target.clone().addScaledVector(dir, dist), 750);
-  location.hash = `#/r/${p.rubrique}`;
+  location.hash = p.vue ? `#/t/${p.vue}` : `#/r/${p.rubrique}`;          // le pont mène droit à sa vue
 }
 
 const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
@@ -771,7 +802,7 @@ renderer.setAnimationLoop((now) => {
   if (!state || $("#view3d").hidden) return;
   const anime = tween || camTween;
   tween?.(now); camTween?.(now);
-  if (controls.update() || anime || now < actifJusqua) { renderer.render(scene, camera); updateHotspots(); }
+  if (controls.update() || anime || now < actifJusqua) { if (ombreAFaire && state.home) dessineOmbre(); renderer.render(scene, camera); updateHotspots(); }
 });
 document.addEventListener("visibilitychange", () => reveille());
 

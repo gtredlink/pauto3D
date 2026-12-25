@@ -11,7 +11,7 @@ for v in V:
         for i, g in enumerate(p["geo"]):
             if g["call"].startswith(tuple(sys.argv[1:])): cibles.setdefault(g["call"], []).append(f"{R}/web/models/{v}/{p['id']}__{i}.stl")
 def faire(c):
-    src = "vehicule_atelier" if c.startswith(("atelier_", "conso_")) else "vehicule_equipement"
+    src = "vehicule_atelier" if c.startswith(("atelier_", "conso_", "pont_")) else "vehicule_equipement"
     with tempfile.TemporaryDirectory() as t:
         open(f"{t}/p.scad", "w").write(f"include <{R}/scad/common.scad>\ninclude <{R}/scad/{src}.scad>\n{c}\n")
         r = subprocess.run(build.NICE + [build.OPENSCAD, "-o", f"{t}/a.stl", f"{t}/p.scad"], capture_output=True, text=True)

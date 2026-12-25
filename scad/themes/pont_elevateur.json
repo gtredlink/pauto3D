@@ -788,8 +788,8 @@
     "cellules"
    ],
    "explode": [
-    0,
-    0,
+    -250,
+    -900,
     0
    ],
    "geo": [
@@ -797,8 +797,8 @@
      "call": "pt_armoire();",
      "mat": "pe_armoire",
      "explode": [
-      0,
-      0,
+      -250,
+      -900,
       0
      ],
      "label": "Armoire"
@@ -807,8 +807,8 @@
      "call": "pt_socle();",
      "mat": "pe_noir",
      "explode": [
-      0,
-      0,
+      -250,
+      -900,
       0
      ],
      "label": "Armoire"
@@ -817,8 +817,8 @@
      "call": "pt_facade();",
      "mat": "pe_noir",
      "explode": [
-      -160,
-      0,
+      -410,
+      -900,
       60
      ],
      "label": "Façade"
@@ -827,8 +827,8 @@
      "call": "pt_boutons_noirs();",
      "mat": "pe_sombre",
      "explode": [
-      -240,
-      0,
+      -490,
+      -900,
       60
      ],
      "label": "Boutons"
@@ -837,8 +837,8 @@
      "call": "pt_bouton_jaune();",
      "mat": "pe_jaune",
      "explode": [
-      -240,
-      0,
+      -490,
+      -900,
       60
      ],
      "label": "Boutons"
@@ -847,8 +847,8 @@
      "call": "pt_bouton_vert();",
      "mat": "pe_vert",
      "explode": [
-      -240,
-      0,
+      -490,
+      -900,
       60
      ],
      "label": "Boutons"
@@ -857,8 +857,8 @@
      "call": "pt_bouton_rouge();",
      "mat": "pe_rouge",
      "explode": [
-      -240,
-      0,
+      -490,
+      -900,
       60
      ],
      "label": "Boutons"
@@ -867,8 +867,8 @@
      "call": "pt_afficheur();",
      "mat": "pe_ecran",
      "explode": [
-      -240,
-      0,
+      -490,
+      -900,
       60
      ],
      "label": "Boutons"
@@ -877,8 +877,8 @@
      "call": "pt_porte();",
      "mat": "pe_armoire",
      "explode": [
-      -820,
-      0,
+      -1070,
+      -900,
       0
      ],
      "label": "Porte"
@@ -906,8 +906,8 @@
     "flexibles"
    ],
    "explode": [
-    -420,
-    0,
+    -670,
+    -900,
     120
    ],
    "geo": [
@@ -915,8 +915,8 @@
      "call": "pt_moteur();",
      "mat": "pe_moteur",
      "explode": [
-      -420,
-      0,
+      -670,
+      -900,
       120
      ],
      "label": "Moteur"
@@ -925,8 +925,8 @@
      "call": "pt_pompe();",
      "mat": "pe_alu",
      "explode": [
-      -420,
-      0,
+      -670,
+      -900,
       0
      ],
      "label": "Pompe et bloc de valves"
@@ -935,8 +935,8 @@
      "call": "pt_manometre();",
      "mat": "pe_zinc",
      "explode": [
-      -520,
-      0,
+      -770,
+      -900,
       0
      ],
      "label": "Manomètre"
@@ -945,8 +945,8 @@
      "call": "pt_reservoir();",
      "mat": "pe_sombre",
      "explode": [
-      -420,
-      0,
+      -670,
+      -900,
       -60
      ],
      "label": "Réservoir"

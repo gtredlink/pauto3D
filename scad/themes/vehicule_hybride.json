@@ -557,6 +557,33 @@
    ],
    "metalness": 0.95,
    "roughness": 0.24
+  },
+  "vehicule_pont": {
+   "color": [
+    0.05,
+    0.2,
+    0.42
+   ],
+   "metalness": 0.15,
+   "roughness": 0.4
+  },
+  "vehicule_pont_bras": {
+   "color": [
+    0.52,
+    0.54,
+    0.57
+   ],
+   "metalness": 0.25,
+   "roughness": 0.42
+  },
+  "vehicule_pont_jaune": {
+   "color": [
+    0.85,
+    0.58,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.42
   }
  },
  "pieces": [
@@ -1542,9 +1569,9 @@
     }
    ],
    "ancre": [
-    -2500,
-    -1850,
-    1180
+    -2460,
+    -2850,
+    790
    ]
   },
   {
@@ -1650,9 +1677,9 @@
     }
    ],
    "ancre": [
-    -4450,
-    -1950,
-    1480
+    -4900,
+    -3170,
+    960
    ]
   },
   {
@@ -1769,6 +1796,70 @@
       ]
      ]
     }
+   ]
+  },
+  {
+   "id": "pont",
+   "num": 91,
+   "libelle": "Pont élévateur",
+   "vendable": true,
+   "rubrique": "outillage",
+   "vue": "pont_elevateur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pont_plateaux();",
+     "mat": "vehicule_pont"
+    },
+    {
+     "call": "pont_bras();",
+     "mat": "vehicule_pont_bras"
+    },
+    {
+     "call": "pont_hachures();",
+     "mat": "vehicule_pont_jaune"
+    },
+    {
+     "call": "pont_axes();",
+     "mat": "vehicule_outil"
+    },
+    {
+     "call": "pont_sombre();",
+     "mat": "vehicule_etabli"
+    },
+    {
+     "call": "pont_tampons();",
+     "mat": "conso_noir"
+    },
+    {
+     "call": "pont_pupitre();",
+     "mat": "vehicule_pont_bras"
+    },
+    {
+     "call": "pont_boutons_noirs();",
+     "mat": "conso_noir"
+    },
+    {
+     "call": "pont_boutons_jaunes();",
+     "mat": "vehicule_pont_jaune"
+    },
+    {
+     "call": "pont_bouton_rouge();",
+     "mat": "vehicule_rouge"
+    },
+    {
+     "call": "pont_afficheur();",
+     "mat": "vehicule_affichage_atelier"
+    }
+   ],
+   "ancre": [
+    -1386,
+    1010,
+    60
    ]
   }
  ]

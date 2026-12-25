@@ -1,11 +1,12 @@
 // Établi d'atelier derrière la voiture de l'accueil : zone cliquable de la rubrique « Outillage d'atelier ».
 // Même repère que vehicule.scad (X vers l'avant, Y vers la gauche, Z vers le haut, mm). Le poste regarde la voiture (+Y).
 // Profils dessinés à plat vus de face (x vers la droite de l'écran, y vers le haut), puis épaissis vers la voiture.
-AT_X = -4450;  AT_Y = -2350;          // milieu du poste ; plan du panneau mural
+include <pont.scad>                    // la berline est levée sur un pont à ciseaux : le sol de l'atelier est à z = -PONT_LEVE
+AT_X = -4410;  AT_Y = -3200;          // milieu du poste, centré derrière la voiture à l'écran ; plan du panneau mural
 AT_L = 2600;   AT_P = 640;  AT_H = 900;   // plateau : longueur, profondeur, hauteur de travail
 AT_ECRAN = 14;                        // inclinaison de la tablette : positif = vers le plafond, jamais vers le sol
 assert(AT_ECRAN >= 0);
-module at() translate([AT_X, AT_Y, 0]) children();
+module at() translate([AT_X, AT_Y, -PONT_LEVE]) children();
 module at_f(x, z, y, e) translate([-x, y, z]) rotate([90, 0, 180]) linear_extrude(e) children();       // profil de face, épaisseur e
 module at_b(x, y, z, l, p, h, r=8) translate([-x, y, z]) linear_extrude(h) offset(r, $fn=12) square([l - 2*r, p - 2*r], center=true);   // bloc aux angles arrondis, posé en z
 module at_carre(l, h, r) offset(r, $fn=12) square([l - 2*r, h - 2*r], center=true);
