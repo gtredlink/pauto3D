@@ -334,6 +334,7 @@ function setExplode(t) {
   $("#segEclate").setAttribute("aria-pressed", on); $("#segMonte").setAttribute("aria-pressed", !on);
   const btn = on ? $("#segEclate") : $("#segMonte"), th = $(".segmented .thumb");
   th.style.width = `${btn.offsetWidth}px`; th.style.transform = `translateX(${btn.offsetLeft - 3}px)`;
+  if (state?.sols) ground.position.y = state.sols[0] + (state.sols[1] - state.sols[0]) * t - 0.002;      // le sol reste juste sous les pièces, monté comme éclaté
   if (state) for (const m of state.meshes) {
     m.position.copy(m.userData.explode).multiplyScalar(t);
     if (m.userData.horsCadre) m.visible = t < 0.45;     // l'établi s'efface pendant l'éclaté : il se lirait à travers la carrosserie levée
@@ -401,11 +402,11 @@ function frame(reset, camDir, etats = etatsVus()) {
   const box = new THREE.Box3(), prev = explodeT;
   const vus = state.home ? state.meshes.filter((m) => !m.userData.horsCadre) : [root];      // l'établi est un décor : il ne recule pas la caméra
   let sol = 0;
-  for (const t of !state.hasExplode ? [0] : state.home ? etats : [0, 1]) { setExplode(t); root.updateMatrixWorld(true); vus.forEach((o) => box.expandByObject(o)); if (state.home && t === 0) sol = box.min.y; }
+  for (const t of !state.hasExplode ? [0] : state.home ? etats : [0, 1]) { setExplode(t); root.updateMatrixWorld(true); vus.forEach((o) => box.expandByObject(o)); if (t === 0) sol = state.home ? box.min.y : Math.min(...state.meshes.filter((m) => m.visible).map((m) => new THREE.Box3().setFromObject(m).min.y)); }
   if (state.home) box.min.y = sol;
+  state.sols = [sol, box.min.y];
   setExplode(prev); root.updateMatrixWorld(true);
   const sphere = box.getBoundingSphere(new THREE.Sphere());
-  ground.position.y = box.min.y - 0.002;
   ombre.visible = state.home; ground.visible = !state.home;
   if (state.home) {
     const tout = new THREE.Box3().setFromObject(root), c = tout.getCenter(new THREE.Vector3()), t = tout.getSize(new THREE.Vector3()), demi = Math.max(t.x, t.z) / 2 + 1.2;

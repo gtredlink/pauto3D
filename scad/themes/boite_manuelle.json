@@ -1,0 +1,1907 @@
+{
+ "id": "boite_manuelle",
+ "titre": "Boîte de vitesses manuelle",
+ "scad": "boite_manuelle.scad",
+ "camera": [
+  0.93,
+  -0.3,
+  0.27
+ ],
+ "materiaux": {
+  "boite_manuelle_primaire": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "boite_manuelle_secondaire": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "boite_manuelle_baladeur": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "boite_manuelle_fou": {
+   "color": [
+    0.66,
+    0.67,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_manuelle_moyeu": {
+   "color": [
+    0.45,
+    0.46,
+    0.49
+   ],
+   "metalness": 1,
+   "roughness": 0.4
+  },
+  "boite_manuelle_bague": {
+   "color": [
+    0.8,
+    0.56,
+    0.24
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_manuelle_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.17
+  },
+  "boite_manuelle_ctx": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.35
+  },
+  "boite_manuelle_fourchette": {
+   "color": [
+    0.62,
+    0.56,
+    0.47
+   ],
+   "metalness": 0.75,
+   "roughness": 0.45
+  },
+  "boite_manuelle_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "boite_manuelle_repos": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "boite_manuelle_inverseur": {
+   "color": [
+    0.62,
+    0.36,
+    0.62
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "boite_manuelle_levre": {
+   "color": [
+    0.35,
+    0.18,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "sources": [
+  {
+   "titre": "Notice de formation constructeur, boîte transversale 5/6 rapports à deux arbres : figures des pages 6-7 (coupe), 14 (trajet de la force) et 18 (commande) regardées",
+   "url": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_237_Manual_gearbox_02T.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier : usure des bagues de 1re et 2e, 1,2 à 1,8 mm à neuf, limite 0,5 mm",
+   "url": "https://workshop-manuals.com/audi/a3_mk2/power_transmission/5-speed_manual_gearbox_0af/gearboxmechanicsgearsshaftsinternal_operation/exploded_view_output_shaft/checking_1st_and_2nd_gear_synchro-ring_for_wear/"
+  },
+  {
+   "titre": "Manuel d'atelier : jeu bague / pignon 0,73 à 1,18 mm, limite 0,4 mm",
+   "url": "https://www.hondabook.ru/en/Civic/5/transmission/gearbox-s4c/blokiruyuschee-kolco-sinhronizatora-shesternya"
+  },
+  {
+   "titre": "Manuel d'atelier : jeu minimal de bague 0,6 à 0,8 mm ; capacités 2,6 et 4,2 L ; bouchons 49 Nm",
+   "url": "https://servicemanuals-backend.fly.storage.tigris.dev/manuals/Toyota/Camry/1999/MANUAL_TRANSAXLE.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier : GL-4 75W-80, 2,40 L, bouchons 39 à 59 Nm",
+   "url": "https://mazda3.neocities.org/esicont/srvc/html/id0515mb159700.html"
+  },
+  {
+   "titre": "Manuel d'atelier : GL-4 75W-80, 2,91 L, bouchon 39 à 59 Nm",
+   "url": "https://mazda3.neocities.org/esicont/srvc/html/id0515a1159700.html"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "reperes",
+   "num": 1,
+   "libelle": "Synchroniseur et trajet de la force (repère de lecture)",
+   "vendable": false,
+   "ancre": [
+    64,
+    -420,
+    15
+   ],
+   "precision": "À gauche, un synchroniseur coupé, en trois temps. NEUTRE : le pignon tourne librement sur l'arbre. SYNCHRONISATION : le baladeur pousse la bague sur le cône du pignon ; le frottement met les deux à la même vitesse, et les dents de la bague, décalées, arrêtent le baladeur tant que l'écart existe. ENGAGÉ : la bague se recentre, le baladeur passe et verrouille le pignon. À droite, boîte dépliée : le trajet de la force en 3e, puis en marche arrière. Orange = arbre primaire, violet = inverseur, bleu = baladeur, vert = vers les roues, gris = ne transmet rien",
+   "qte": "3 temps et 2 trajets",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Tous les pignons de marche avant restent en prise : on ne déplace que les baladeurs, un seul à la fois. Craquement à un seul rapport : bague ou crabots de ce rapport. Craquement à tous les rapports : contrôler d'abord l'embrayage, qui ne débraye pas complètement, et l'huile.",
+   "associees": [
+    "synchroniseurs",
+    "arbres",
+    "marche_arriere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_k_moyeu(0);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_clavettes(0);",
+     "mat": "acier_poli",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_baladeur(0);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_bague(0);",
+     "mat": "boite_manuelle_bague",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_fou(0);",
+     "mat": "boite_manuelle_fou",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_arbre(0);",
+     "mat": "boite_manuelle_primaire",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_moyeu(1);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_clavettes(1);",
+     "mat": "acier_poli",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_baladeur(1);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_bague(1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_fou(1);",
+     "mat": "boite_manuelle_fou",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_arbre(1);",
+     "mat": "boite_manuelle_primaire",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_moyeu(2);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_clavettes(2);",
+     "mat": "acier_poli",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_baladeur(2);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_bague(2);",
+     "mat": "boite_manuelle_bague",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_fou(2);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_k_arbre(2);",
+     "mat": "boite_manuelle_primaire",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_gris(3);",
+     "mat": "boite_manuelle_repos",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_orange(3);",
+     "mat": "boite_manuelle_primaire",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_bleu(3);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_vert(3);",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_fleches(3);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_gris(4);",
+     "mat": "boite_manuelle_repos",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_orange(4);",
+     "mat": "boite_manuelle_primaire",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_bleu(4);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_vert(4);",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_fleches(4);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_s_inverseur();",
+     "mat": "boite_manuelle_inverseur",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_plaque(0);",
+     "mat": "plastique_noir",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_texte(0);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Neutre : bague libre, le pignon tourne à vide sur l'arbre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_texte(1);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Synchronisation : la bague frotte sur le cône et arrête le baladeur tant que les vitesses diffèrent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_texte(2);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Engagé : le baladeur recouvre les crabots du pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_plaque(3);",
+     "mat": "plastique_noir",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_texte(3);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Trajet de la force en 3e : deux engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_plaque(4);",
+     "mat": "plastique_noir",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_texte(4);",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Trajet de la force en marche arrière : trois engrènements",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 2,
+   "libelle": "Boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Échange standard (boîte révisée contre l'ancienne) ; aussi neuve en réseau constructeur ou en réemploi contrôlé",
+   "sous_familles": [
+    "Boîte en échange standard",
+    "Boîte neuve",
+    "Boîte de réemploi contrôlée",
+    "Carter seul",
+    "Vis de carter"
+   ],
+   "precision": "Modèle représenté : boîte transversale à deux arbres pour traction, 5 rapports synchronisés et marche arrière. Rapports représentés : 3,29 – 1,91 – 1,32 – 0,95 – 0,76, marche arrière 2,93, pont 3,82. Existe aussi en 6 rapports et à trois arbres (deux arbres secondaires, plus courte). Carter en aluminium ou en magnésium, représenté translucide",
+   "qte": "1",
+   "position": "Au bout du moteur, côté gauche, en travers du véhicule",
+   "conseil": "Relever le code gravé ou étiqueté sur la boîte : le même modèle de voiture reçoit plusieurs démultiplications. Avant d'accuser la boîte : embrayage, câbles, niveau d'huile, supports. À l'échange : kit d'embrayage et butée contrôlés, joints de sortie neufs, huile neuve, douilles de centrage en place. Ne jamais laisser la boîte pendre sur l'arbre primaire. Plans de carter nettoyés sans rayer, pâte ou joint selon le constructeur. Échange standard : rendre l'ancienne boîte complète et vidangée.",
+   "associees": [
+    "huile",
+    "joints",
+    "commande",
+    "roulements"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_cloche();",
+     "mat": "boite_manuelle_carter",
+     "label": "Carter d'embrayage (cloche)",
+     "explode": [
+      0,
+      -560,
+      60
+     ]
+    },
+    {
+     "call": "bma_carter();",
+     "mat": "boite_manuelle_carter",
+     "label": "Carter de boîte",
+     "explode": [
+      0,
+      485,
+      70
+     ]
+    },
+    {
+     "call": "bma_vis_carter();",
+     "mat": "acier",
+     "label": "Vis de carter",
+     "explode": [
+      0,
+      396,
+      92
+     ]
+    },
+    {
+     "call": "bma_fond();",
+     "mat": "boite_manuelle_carter",
+     "label": "Couvercle de 5e",
+     "explode": [
+      0,
+      605,
+      70
+     ]
+    },
+    {
+     "call": "bma_vis_fond();",
+     "mat": "acier",
+     "label": "Vis de couvercle",
+     "explode": [
+      0,
+      668,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 3,
+   "libelle": "Huile de boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Rechange indépendante (bidons de 1 L à bec, bidons d'atelier), huile d'origine au réseau constructeur",
+   "ancre": [
+    62,
+    -285,
+    120
+   ],
+   "sous_familles": [
+    "API GL-4 (boîtes à synchroniseurs)",
+    "Grades SAE J306 : 75W, 75W-80, 75W-90",
+    "Huile spécifique constructeur",
+    "Bouchons",
+    "Rondelles de bouchons"
+   ],
+   "precision": "Elle graisse les dentures et les roulements par barbotage, et laisse frotter les bagues de synchroniseur : ni trop glissante, ni trop épaisse. Grade 75W-80 ou 75W-90 selon la boîte. Le pont baigne dans la même huile",
+   "qte": "Souvent 1,5 à 2,5 L, jusqu'à 3 L sur les boîtes plus grosses",
+   "position": "Carter de boîte ; vidange dessous, remplissage sur le côté",
+   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage de l'ordre de 20 à 60 Nm selon le filetage et le carter, à vérifier dans la documentation du constructeur. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
+   "associees": [
+    "boite",
+    "joints",
+    "synchroniseurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_bidon_corps();",
+     "mat": "huiles_fluides_graphite",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_couleur();",
+     "mat": "huiles_fluides_et_boite",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_texte();",
+     "mat": "huiles_fluides_encre",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_bague();",
+     "mat": "huiles_fluides_bague",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_bouchon();",
+     "mat": "huiles_fluides_noir",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_pointe();",
+     "mat": "huiles_fluides_et_boite",
+     "label": "Bidon de 1 L à bec verseur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bma_bouchons(0);",
+     "mat": "acier",
+     "label": "Bouchon de vidange",
+     "explode": [
+      60,
+      -300,
+      20
+     ]
+    },
+    {
+     "call": "bma_rondelles(0);",
+     "mat": "joint_metal",
+     "label": "Rondelles de bouchons (à remplacer)",
+     "explode": [
+      60,
+      -300,
+      38
+     ]
+    },
+    {
+     "call": "bma_bouchons(1);",
+     "mat": "acier",
+     "label": "Bouchon de remplissage et de niveau",
+     "explode": [
+      75,
+      -275,
+      -100
+     ]
+    },
+    {
+     "call": "bma_rondelles(1);",
+     "mat": "joint_metal",
+     "label": "Rondelles de bouchons (à remplacer)",
+     "explode": [
+      55,
+      -275,
+      -86
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contacteur_recul",
+   "num": 4,
+   "libelle": "Contacteur de feux de recul",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Vissé dans le carter de boîte manuelle",
+    "Joint ou rondelle de contacteur"
+   ],
+   "precision": "Interrupteur à bille ou à poussoir, actionné par la fourchette de marche arrière ; modèle représenté : contacteur vissé à six pans, prise à 2 broches",
+   "qte": "1",
+   "position": "Vissé dans le carter de boîte, face à la commande de marche arrière",
+   "conseil": "Feux de recul éteints, caméra ou radar qui ne s'active pas : contrôler le fusible et les lampes, puis la continuité du contacteur, marche arrière engagée. Suintement au filetage : joint ou rondelle neuve. Serrage au couple du constructeur, niveau d'huile à vérifier.",
+   "associees": [
+    "marche_arriere",
+    "commande",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_recul_corps();",
+     "mat": "acier",
+     "explode": [
+      30,
+      250,
+      190
+     ]
+    },
+    {
+     "call": "bma_recul_poussoir();",
+     "mat": "acier_poli",
+     "explode": [
+      30,
+      250,
+      190
+     ]
+    },
+    {
+     "call": "bma_recul_prise();",
+     "mat": "plastique_noir",
+     "explode": [
+      30,
+      250,
+      190
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commande",
+   "num": 5,
+   "libelle": "Commande de sélection et câbles, boîte manuelle",
+   "vendable": true,
+   "canal": "Rechange indépendante (câbles, rotules, kits de réparation) ou réseau constructeur (tour de commande)",
+   "sous_familles": [
+    "Jeu de câbles de commande",
+    "Embout ou rotule de câble",
+    "Tour de commande complète",
+    "Joint de tour",
+    "Levier et boîtier de commande dans l'habitacle",
+    "Commande à tringles (anciennes boîtes)"
+   ],
+   "precision": "Deux câbles viennent du levier de vitesses, coupés sur la vue. L'un fait monter ou descendre l'arbre de sélection : le doigt choisit la fourchette. L'autre le fait tourner : le doigt pousse la fourchette et engage le rapport. La masse d'équilibrage adoucit le passage",
+   "qte": "1 tour et 2 câbles",
+   "position": "Sur le dessus de la boîte ; câbles jusqu'au levier, sous la console",
+   "conseil": "Levier flou, dur, ou rapport introuvable : regarder d'abord les rotules et les embouts de câble, puis la gaine. Essai : câbles décrochés, la tour doit se manœuvrer à la main sans point dur ; sinon la panne est dans la boîte. Après remplacement : réglage au point mort avec les piges prévues, puis contrôle de tous les rapports et de la marche arrière. Ne pas plier la gaine.",
+   "associees": [
+    "fourchettes",
+    "boite",
+    "contacteur_recul"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_tour();",
+     "mat": "alu_fonderie",
+     "label": "Tour de commande et arrêt de câbles",
+     "explode": [
+      0,
+      95,
+      200
+     ]
+    },
+    {
+     "call": "bma_tour_vis();",
+     "mat": "acier",
+     "label": "Tour de commande et arrêt de câbles",
+     "explode": [
+      0,
+      95,
+      222
+     ]
+    },
+    {
+     "call": "bma_arbre_sel();",
+     "mat": "acier_poli",
+     "label": "Arbre de sélection et doigt",
+     "explode": [
+      0,
+      95,
+      170
+     ]
+    },
+    {
+     "call": "bma_levier();",
+     "mat": "acier_noir",
+     "label": "Levier de passage à masse d'équilibrage",
+     "explode": [
+      0,
+      95,
+      232
+     ]
+    },
+    {
+     "call": "bma_renvoi();",
+     "mat": "boite_manuelle_fourchette",
+     "label": "Renvoi de sélection",
+     "explode": [
+      0,
+      95,
+      200
+     ]
+    },
+    {
+     "call": "bma_embout(0);",
+     "mat": "plastique_noir",
+     "label": "Câble de passage (engagement du rapport)",
+     "explode": [
+      0,
+      165,
+      232
+     ]
+    },
+    {
+     "call": "bma_tige(0);",
+     "mat": "acier_poli",
+     "label": "Câble de passage (engagement du rapport)",
+     "explode": [
+      0,
+      165,
+      232
+     ]
+    },
+    {
+     "call": "bma_arret(0);",
+     "mat": "plastique_noir",
+     "label": "Câble de passage (engagement du rapport)",
+     "explode": [
+      0,
+      165,
+      232
+     ]
+    },
+    {
+     "call": "bma_gaine(0);",
+     "mat": "caoutchouc",
+     "label": "Câble de passage (engagement du rapport)",
+     "explode": [
+      0,
+      165,
+      232
+     ]
+    },
+    {
+     "call": "bma_embout(1);",
+     "mat": "plastique_noir",
+     "label": "Câble de sélection (choix de la grille)",
+     "explode": [
+      0,
+      165,
+      226
+     ]
+    },
+    {
+     "call": "bma_tige(1);",
+     "mat": "acier_poli",
+     "label": "Câble de sélection (choix de la grille)",
+     "explode": [
+      0,
+      165,
+      226
+     ]
+    },
+    {
+     "call": "bma_arret(1);",
+     "mat": "plastique_noir",
+     "label": "Câble de sélection (choix de la grille)",
+     "explode": [
+      0,
+      165,
+      226
+     ]
+    },
+    {
+     "call": "bma_gaine(1);",
+     "mat": "caoutchouc",
+     "label": "Câble de sélection (choix de la grille)",
+     "explode": [
+      0,
+      165,
+      226
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 6,
+   "libelle": "Joint spi de sortie de boîte",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Joint spi de sortie de boîte côté droit",
+    "Joint spi de sortie de boîte côté gauche",
+    "Joint spi d'arbre primaire",
+    "Jeu de joints de boîte"
+   ],
+   "precision": "Bague à lèvre de sortie de boîte / différentiel, avec lèvre anti-poussière. Les deux côtés ont souvent un diamètre différent. Un joint plus petit ferme l'arbre primaire, derrière la butée d'embrayage",
+   "qte": "2 en sortie, 1 sur l'arbre primaire",
+   "position": "Sorties du différentiel et passage de l'arbre primaire dans la cloche",
+   "conseil": "À remplacer à chaque dépose de transmission ; huiler la lèvre et compléter le niveau d'huile de boîte. Poser à l'outil, à la profondeur d'origine, sans marquer la portée. Huile de boîte dans la cloche ou embrayage qui patine et sent l'huile : joint d'arbre primaire, à faire avec l'embrayage. Reniflard bouché : la pression chasse l'huile par les joints neufs.",
+   "associees": [
+    "huile",
+    "differentiel",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_joint_s(0);",
+     "mat": "boite_manuelle_levre",
+     "label": "Sortie droite",
+     "explode": [
+      0,
+      -85,
+      0
+     ]
+    },
+    {
+     "call": "bma_joint_s(1);",
+     "mat": "boite_manuelle_levre",
+     "label": "Sortie gauche",
+     "explode": [
+      0,
+      185,
+      0
+     ]
+    },
+    {
+     "call": "bma_joint_p();",
+     "mat": "boite_manuelle_levre",
+     "label": "Joint d'arbre primaire",
+     "explode": [
+      0,
+      -449.0,
+      137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fourchettes",
+   "num": 7,
+   "libelle": "Fourchettes et axes de fourchettes, boîte manuelle",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les boîtes courantes",
+   "sous_familles": [
+    "Fourchette seule",
+    "Axe de fourchette",
+    "Patins de fourchette",
+    "Billes et ressorts de verrouillage",
+    "Jeu de fourchettes"
+   ],
+   "precision": "Chaque fourchette se loge dans la gorge d'un baladeur et le pousse de quelques millimètres. L'axe porte un crabot, où vient le doigt de sélection, et des crans qui tiennent le rapport. Un verrou interdit d'engager deux rapports à la fois (non représenté). Représentées : une fourchette par axe ; d'autres boîtes les montent sur des plaques ou des rails",
+   "qte": "4",
+   "position": "Le long des arbres, sous la tour de commande",
+   "conseil": "Rapport qui saute à la décélération : contrôler l'usure des patins, les crans, les ressorts et les crabots du pignon. Patin usé : remplacer aussi le baladeur si sa gorge est marquée. Repérer la place de chaque bille et de chaque ressort au démontage. La marche arrière est représentée avec un renvoi simplifié : sa course est plus longue que celle des autres.",
+   "associees": [
+    "synchroniseurs",
+    "commande",
+    "marche_arriere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_fourche(0);",
+     "mat": "boite_manuelle_fourchette",
+     "label": "Fourchette de 1re et 2e",
+     "explode": [
+      0,
+      -545,
+      300
+     ]
+    },
+    {
+     "call": "bma_axe(0);",
+     "mat": "acier_poli",
+     "label": "Fourchette de 1re et 2e",
+     "explode": [
+      0,
+      -545,
+      300
+     ]
+    },
+    {
+     "call": "bma_crabot(0);",
+     "mat": "acier_noir",
+     "label": "Fourchette de 1re et 2e",
+     "explode": [
+      0,
+      -545,
+      300
+     ]
+    },
+    {
+     "call": "bma_fourche(1);",
+     "mat": "boite_manuelle_fourchette",
+     "label": "Fourchette de 3e et 4e",
+     "explode": [
+      0,
+      -375,
+      240
+     ]
+    },
+    {
+     "call": "bma_axe(1);",
+     "mat": "acier_poli",
+     "label": "Fourchette de 3e et 4e",
+     "explode": [
+      0,
+      -375,
+      240
+     ]
+    },
+    {
+     "call": "bma_crabot(1);",
+     "mat": "acier_noir",
+     "label": "Fourchette de 3e et 4e",
+     "explode": [
+      0,
+      -375,
+      240
+     ]
+    },
+    {
+     "call": "bma_fourche(2);",
+     "mat": "boite_manuelle_fourchette",
+     "label": "Fourchette de 5e",
+     "explode": [
+      0,
+      -245,
+      232
+     ]
+    },
+    {
+     "call": "bma_axe(2);",
+     "mat": "acier_poli",
+     "label": "Fourchette de 5e",
+     "explode": [
+      0,
+      -245,
+      232
+     ]
+    },
+    {
+     "call": "bma_crabot(2);",
+     "mat": "acier_noir",
+     "label": "Fourchette de 5e",
+     "explode": [
+      0,
+      -245,
+      232
+     ]
+    },
+    {
+     "call": "bma_fourche(3);",
+     "mat": "boite_manuelle_fourchette",
+     "label": "Fourchette de marche arrière",
+     "explode": [
+      0,
+      -70,
+      212
+     ]
+    },
+    {
+     "call": "bma_axe(3);",
+     "mat": "acier_poli",
+     "label": "Fourchette de marche arrière",
+     "explode": [
+      0,
+      -70,
+      212
+     ]
+    },
+    {
+     "call": "bma_crabot(3);",
+     "mat": "acier_noir",
+     "label": "Fourchette de marche arrière",
+     "explode": [
+      0,
+      -70,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbres",
+   "num": 8,
+   "libelle": "Arbres et pignons de boîte manuelle",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante et réemploi pour les boîtes courantes",
+   "sous_familles": [
+    "Arbre primaire",
+    "Arbre secondaire",
+    "Pignon seul ou couple de pignons",
+    "Circlips et écrous d'arbre"
+   ],
+   "precision": "Le primaire reçoit la force de l'embrayage, le secondaire la donne au différentiel. Chaque rapport a un pignon solidaire de son arbre et un pignon fou, monté sur aiguilles, sur l'autre. Dents représentées, primaire / secondaire : 14/46, 22/42, 31/41, 37/35, 41/31 ; attaque 17/65. Dentures hélicoïdales, silencieuses, toujours en prise",
+   "qte": "1 primaire, 1 secondaire, 5 couples",
+   "position": "Dans le carter, l'un à côté de l'autre",
+   "conseil": "Bruit sur un seul rapport : denture ou aiguilles de ce rapport. Bruit sur tous les rapports : roulements. Chercher éclats, piqûres et crabots arrondis. Un pignon se remplace avec celui qui engrène avec lui. Circlips et écrou freiné neufs ; cale de jeu axial à choisir selon la mesure. Cannelures d'embrayage usées ou rouillées : elles collent le disque et font craquer les rapports.",
+   "associees": [
+    "synchroniseurs",
+    "roulements",
+    "differentiel"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_primaire();",
+     "mat": "boite_manuelle_primaire",
+     "label": "Arbre primaire, avec ses pignons de 1re, 2e et marche arrière",
+     "explode": [
+      0,
+      0,
+      137
+     ]
+    },
+    {
+     "call": "bma_fou_p(2);",
+     "mat": "boite_manuelle_fou",
+     "label": "Pignon fou de 3e",
+     "explode": [
+      0,
+      -334,
+      137
+     ]
+    },
+    {
+     "call": "bma_fou_p(3);",
+     "mat": "boite_manuelle_fou",
+     "label": "Pignon fou de 4e",
+     "explode": [
+      0,
+      -437.0,
+      137
+     ]
+    },
+    {
+     "call": "bma_fou_p(4);",
+     "mat": "boite_manuelle_fou",
+     "label": "Pignon fou de 5e",
+     "explode": [
+      0,
+      83,
+      137
+     ]
+    },
+    {
+     "call": "bma_secondaire();",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Arbre secondaire et pignon d'attaque",
+     "explode": [
+      0,
+      -447.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_fixe_s(3);",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Pignon solidaire de 4e",
+     "explode": [
+      0,
+      -233.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_fixe_s(2);",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Pignon solidaire de 3e",
+     "explode": [
+      0,
+      -269.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_fou_s(1);",
+     "mat": "boite_manuelle_fou",
+     "label": "Pignon fou de 2e",
+     "explode": [
+      0,
+      -235.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_fou_s(0);",
+     "mat": "boite_manuelle_fou",
+     "label": "Pignon fou de 1re",
+     "explode": [
+      0,
+      -132.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_fixe_s(4);",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Pignon solidaire de 5e",
+     "explode": [
+      0,
+      -96.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_ecrou();",
+     "mat": "acier",
+     "label": "Écrou d'arbre secondaire",
+     "explode": [
+      0,
+      -88.19999999999999,
+      73
+     ]
+    },
+    {
+     "call": "bma_circlip_5();",
+     "mat": "acier_noir",
+     "label": "Circlip d'arbre primaire",
+     "explode": [
+      0,
+      200.19999999999993,
+      137
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synchroniseurs",
+   "num": 9,
+   "libelle": "Synchroniseur, boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Rechange indépendante (bagues et kits pour les boîtes courantes) ou réseau constructeur",
+   "sous_familles": [
+    "Bague de synchroniseur (simple, double ou triple cône)",
+    "Moyeu et baladeur (appariés)",
+    "Clavettes et ressorts",
+    "Kit de synchroniseurs"
+   ],
+   "precision": "Moyeu cannelé sur l'arbre, baladeur qui coulisse dessus, trois clavettes à ressort et une bague en laiton, ou en acier garni, par pignon. Représenté à simple cône ; la 1re et la 2e ont souvent deux ou trois cônes, pour un levier plus doux",
+   "qte": "3 (1re/2e, 3e/4e, 5e)",
+   "position": "Entre les pignons fous de deux rapports voisins",
+   "conseil": "Contrôle d'usure : bague pressée à la main sur son cône, mesurer aux cales le jeu entre bague et crabots, en trois points. Ordre de grandeur : 0,7 à 1,8 mm à neuf, remplacement sous 0,4 à 0,8 mm selon la boîte ; valeur exacte à vérifier dans la documentation du constructeur. La bague doit accrocher sur le cône sans glisser. Repérer le sens et la position du baladeur sur son moyeu. Tremper les bagues neuves dans l'huile de boîte. Une huile inadaptée use ou glace les bagues.",
+   "associees": [
+    "arbres",
+    "fourchettes",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_sy_moyeu(1);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Synchroniseur de 3e et 4e",
+     "explode": [
+      0,
+      -357.5,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_clavettes(1);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 3e et 4e",
+     "explode": [
+      0,
+      -383.8,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_baladeur(1);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Synchroniseur de 3e et 4e",
+     "explode": [
+      0,
+      -411.8,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_bague(1,1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchroniseur de 3e et 4e",
+     "explode": [
+      0,
+      -347.6,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_bague(1,-1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchroniseur de 3e et 4e",
+     "explode": [
+      0,
+      -423.4,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_moyeu(2);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      136.5,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_clavettes(2);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      162.8,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_baladeur(2);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      190.79999999999995,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_bague(2,-1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      126.59999999999997,
+      137
+     ]
+    },
+    {
+     "call": "bma_sy_moyeu(0);",
+     "mat": "boite_manuelle_moyeu",
+     "label": "Synchroniseur de 1re et 2e, denture de marche arrière sur le baladeur",
+     "explode": [
+      0,
+      -211.5,
+      73
+     ]
+    },
+    {
+     "call": "bma_sy_clavettes(0);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 1re et 2e, denture de marche arrière sur le baladeur",
+     "explode": [
+      0,
+      -185.2,
+      73
+     ]
+    },
+    {
+     "call": "bma_sy_baladeur(0);",
+     "mat": "boite_manuelle_baladeur",
+     "label": "Synchroniseur de 1re et 2e, denture de marche arrière sur le baladeur",
+     "explode": [
+      0,
+      -157.2,
+      73
+     ]
+    },
+    {
+     "call": "bma_sy_bague(0,-1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchroniseur de 1re et 2e, denture de marche arrière sur le baladeur",
+     "explode": [
+      0,
+      -221.4,
+      73
+     ]
+    },
+    {
+     "call": "bma_sy_bague(0,1);",
+     "mat": "boite_manuelle_bague",
+     "label": "Synchroniseur de 1re et 2e, denture de marche arrière sur le baladeur",
+     "explode": [
+      0,
+      -145.6,
+      73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marche_arriere",
+   "num": 10,
+   "libelle": "Pignon de marche arrière et son axe",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante et réemploi pour les boîtes courantes",
+   "sous_familles": [
+    "Pignon inverseur",
+    "Axe de pignon inverseur",
+    "Fourchette ou levier de marche arrière"
+   ],
+   "precision": "Il coulisse et s'intercale entre l'arbre primaire et la denture du baladeur de 1re et 2e : un engrènement de plus, donc le sens s'inverse. Dents représentées : 14, 21 et 41, rapport 2,93. Denture droite, d'où le sifflement en reculant. Représenté au point mort, écarté des deux dentures. D'autres boîtes ont un pignon toujours en prise et un synchroniseur",
+   "qte": "1",
+   "position": "Sur un troisième axe, entre l'arbre primaire et l'arbre secondaire",
+   "conseil": "Craquement en passant la marche arrière : voiture arrêtée, débrayer, attendre deux à trois secondes ; sans synchroniseur, l'arbre doit s'arrêter. Craquement qui reste : l'embrayage ne débraye pas complètement. Au démontage : contrôler l'entrée des dents, souvent écaillée, sur les trois pignons.",
+   "associees": [
+    "arbres",
+    "fourchettes",
+    "contacteur_recul"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_inverseur();",
+     "mat": "boite_manuelle_inverseur",
+     "label": "Pignon inverseur",
+     "explode": [
+      0,
+      95,
+      20
+     ]
+    },
+    {
+     "call": "bma_inv_axe();",
+     "mat": "acier_poli",
+     "label": "Axe du pignon inverseur",
+     "explode": [
+      0,
+      165,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "differentiel",
+   "num": 11,
+   "libelle": "Différentiel, boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante et réemploi pour les boîtes courantes",
+   "sous_familles": [
+    "Différentiel complet",
+    "Kit satellites et planétaires",
+    "Couronne et pignon d'attaque (couple apparié)",
+    "Différentiel à glissement limité",
+    "Vis ou rivets de couronne"
+   ],
+   "precision": "La couronne reçoit la force du pignon d'attaque et divise encore la vitesse : 3,82 sur le modèle représenté, souvent 3,5 à 4,5. Les satellites laissent les deux roues tourner à des vitesses différentes en virage. Couronne vissée, ou rivetée d'origine",
+   "qte": "1",
+   "position": "En bas de la boîte, côté tablier ; il porte les deux arbres de roue",
+   "conseil": "Claquement en braquant : contrôler d'abord les joints homocinétiques. Claquement à la mise en charge : jeu des satellites et de leur axe. Ronflement qui suit la vitesse de la voiture, même au point mort : roulements de différentiel ou de roue. Après remplacement des roulements ou du boîtier : précharge à régler par cales. Rouler longtemps avec une roue qui patine use l'axe des satellites.",
+   "associees": [
+    "roulements",
+    "joints",
+    "arbres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_couronne();",
+     "mat": "boite_manuelle_secondaire",
+     "label": "Couronne de différentiel",
+     "explode": [
+      0,
+      120,
+      0
+     ]
+    },
+    {
+     "call": "bma_boitier();",
+     "mat": "fonte_usinee",
+     "label": "Boîtier de différentiel",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "bma_couronne_vis();",
+     "mat": "acier",
+     "label": "Vis de couronne",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "bma_satellites();",
+     "mat": "boite_manuelle_fou",
+     "label": "Satellites, planétaires et axe",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roulements",
+   "num": 12,
+   "libelle": "Roulement, boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Rechange indépendante (roulements seuls ou kit de réfection) ou réseau constructeur",
+   "sous_familles": [
+    "Kit de roulements et joints de boîte",
+    "Roulement d'arbre primaire",
+    "Roulement d'arbre secondaire",
+    "Roulement de différentiel",
+    "Cage à aiguilles de pignon",
+    "Cales de réglage"
+   ],
+   "precision": "À rouleaux côté embrayage, à billes côté 5e, où ils tiennent aussi l'arbre dans sa longueur ; rouleaux coniques sur le différentiel. D'autres boîtes ont des rouleaux coniques partout",
+   "qte": "6, plus 5 cages à aiguilles",
+   "position": "Aux deux bouts de chaque arbre, sous les pignons fous",
+   "conseil": "Ronflement au point mort, moteur tournant, qui cesse en débrayant : roulements d'arbre primaire. Bruit pédale enfoncée seulement : butée d'embrayage. Remplacer le jeu complet avec les joints, boîte ouverte. Poser à la presse, en appui sur la bague à emmancher. Rouleaux coniques : précharge réglée par cales, à la valeur du constructeur. Nettoyer le carter : les particules détruisent les roulements neufs.",
+   "associees": [
+    "arbres",
+    "differentiel",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_roul_p();",
+     "mat": "acier_poli",
+     "label": "Arbre primaire, côté embrayage (rouleaux)",
+     "explode": [
+      0,
+      -441.0,
+      137
+     ]
+    },
+    {
+     "call": "bma_roul_pb();",
+     "mat": "acier_poli",
+     "label": "Arbre primaire, côté 5e (billes)",
+     "explode": [
+      0,
+      79,
+      137
+     ]
+    },
+    {
+     "call": "bma_roul_s();",
+     "mat": "acier_poli",
+     "label": "Arbre secondaire, côté embrayage (rouleaux)",
+     "explode": [
+      0,
+      -477.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_roul_sb();",
+     "mat": "acier_poli",
+     "label": "Arbre secondaire, côté 5e (billes)",
+     "explode": [
+      0,
+      -100.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_roul_dd();",
+     "mat": "acier_poli",
+     "label": "Différentiel, côté droit (rouleaux coniques)",
+     "explode": [
+      0,
+      -62,
+      0
+     ]
+    },
+    {
+     "call": "bma_roul_dg();",
+     "mat": "acier_poli",
+     "label": "Différentiel, côté gauche (rouleaux coniques)",
+     "explode": [
+      0,
+      165,
+      0
+     ]
+    },
+    {
+     "call": "bma_aig_p(2);",
+     "mat": "acier_poli",
+     "label": "Cages à aiguilles des pignons fous",
+     "explode": [
+      0,
+      -301,
+      137
+     ]
+    },
+    {
+     "call": "bma_aig_p(3);",
+     "mat": "acier_poli",
+     "label": "Cages à aiguilles des pignons fous",
+     "explode": [
+      0,
+      -469.0,
+      137
+     ]
+    },
+    {
+     "call": "bma_aig_p(4);",
+     "mat": "acier_poli",
+     "label": "Cages à aiguilles des pignons fous",
+     "explode": [
+      0,
+      114.39999999999998,
+      137
+     ]
+    },
+    {
+     "call": "bma_aig_s(1);",
+     "mat": "acier_poli",
+     "label": "Cages à aiguilles des pignons fous",
+     "explode": [
+      0,
+      -267.0,
+      73
+     ]
+    },
+    {
+     "call": "bma_aig_s(0);",
+     "mat": "acier_poli",
+     "label": "Cages à aiguilles des pignons fous",
+     "explode": [
+      0,
+      -99.0,
+      73
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 13,
+   "libelle": "Butée d'embrayage et arbres de transmission (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Pièces détaillées dans les vues embrayage et transmission",
+   "position": "De part et d'autre de la boîte",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bma_embrayage();",
+     "mat": "boite_manuelle_ctx",
+     "label": "Butée d'embrayage hydraulique",
+     "explode": [
+      0,
+      -560,
+      60
+     ]
+    },
+    {
+     "call": "bma_cardans(0);",
+     "mat": "boite_manuelle_ctx",
+     "label": "Départ de l'arbre de transmission droit",
+     "explode": [
+      0,
+      -105,
+      0
+     ]
+    },
+    {
+     "call": "bma_cardans(1);",
+     "mat": "boite_manuelle_ctx",
+     "label": "Départ de l'arbre de transmission gauche",
+     "explode": [
+      0,
+      215,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
