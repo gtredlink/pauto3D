@@ -1501,7 +1501,7 @@
    "num": 11,
    "libelle": "Verre trempé et verre feuilleté, échantillons cassés",
    "vendable": false,
-   "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est 3 à 5 fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande 40 à 400 fragments dans un carré de 5 cm de côté (450 jusqu'à 3,5 mm d'épaisseur), aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
+   "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est 3 à 5 fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande au moins 40 fragments dans tout carré de 5 cm de côté, et aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
    "position": "Échantillons de 20 cm, agrandis",
    "associees": [
     "vitre_porte",

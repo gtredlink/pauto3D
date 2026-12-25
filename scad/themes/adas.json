@@ -195,7 +195,7 @@
    "precision": "Mesure la distance et la vitesse de ce qui précède : régulateur adaptatif, freinage d'urgence ; modèle représenté : radar central sur support, trois vis de réglage",
    "qte": "1",
    "position": "Derrière le pare-chocs ou la calandre, dans l'axe",
-   "conseil": "CALIBRAGE : obligatoire en règle générale après remplacement du radar ; souvent demandé aussi après sa dépose, celle du support, du pare-chocs ou de la calandre, et après un choc ou une réparation de structure. Méthode : réglage statique en atelier face à un réflecteur, suivi sur beaucoup de véhicules d'un roulage. Pare-chocs : pas plus de 150 µm de peinture devant un module radar, ni mastic, ni réparation plastique à moins de 25 cm, aucun autocollant métallique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : obligatoire en règle générale après remplacement du radar ; souvent demandé aussi après sa dépose, celle du support, du pare-chocs ou de la calandre, et après un choc ou une réparation de structure. Méthode : réglage statique en atelier face à un réflecteur, suivi sur beaucoup de véhicules d'un roulage. Pare-chocs : la limite dépend du constructeur. Chez les plus stricts, 150 µm de peinture au plus devant le radar, ni mastic ni réparation plastique à moins de 25 cm ; d'autres admettent jusqu'à 300 µm. Aucun autocollant métallique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
    "associees": [
     "radar_angle",
     "calculateur_adas",

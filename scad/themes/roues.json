@@ -664,7 +664,7 @@
    "precision": "Pour roue sans capteur de pression, trou de valve Ø 11,3 ou 15,7 mm selon la jante. Modèle représenté : valve caoutchouc à encliqueter, trou de 11,3 mm, sur jante tôle",
    "qte": "1 par roue",
    "position": "Trou de valve de la jante",
-   "conseil": "Valve caoutchouc neuve à chaque pneu neuf (le caoutchouc durcit et se fend) ; au-delà de 210 km/h, valve métallique obligatoire.",
+   "conseil": "Valve caoutchouc neuve à chaque pneu neuf (le caoutchouc durcit et se fend) ; au-delà de 210 km/h, monter une valve métallique : c'est la limite d'emploi que donnent les fabricants de valves caoutchouc.",
    "associees": [
     "jante",
     "kit_tpms"

@@ -319,7 +319,7 @@
    "num": 6,
    "libelle": "Cellules (non vendues seules)",
    "vendable": false,
-   "precision": "Cellules lithium-ion prismatiques de 3,6 à 3,7 V nominal, 12 en série par module ici",
+   "precision": "Cellules lithium-ion prismatiques de 3,6 à 3,7 V nominal, 12 par module ici, sans représenter le couplage réel",
    "qte": "12 par module",
    "position": "Dans chaque module",
    "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Ne se remplacent pas à l'unité en atelier ; une cellule défaillante entraîne le remplacement du module ou du pack.",

@@ -104,7 +104,7 @@
    "precision": "Filetage M14 × 1,25 le plus courant (aussi M12 × 1,25 et M10 × 1), siège plat à joint ou conique ; modèle représenté : M14 à joint plat",
    "qte": "4 (jeu)",
    "position": "Culasse, au fond des puits",
-   "conseil": "Remplacer le jeu complet, moteur froid ; visser à la main jusqu'au contact du joint, puis serrer de l'angle indiqué sur l'emballage (≈ 1/2 à 2/3 de tour pour une bougie neuve à joint plat) ou au couple constructeur (de l'ordre de 20 à 25 N·m en culasse alu) ; ne pas graisser le filetage, souffler le puits avant dépose.",
+   "conseil": "Remplacer le jeu complet, moteur froid ; visser à la main jusqu'au contact du joint, puis serrer de l'angle indiqué sur l'emballage (≈ 1/2 à 2/3 de tour pour une bougie neuve à joint plat) ou au couple constructeur (ordre de grandeur en culasse alu, bougie à joint plat : 25 à 30 N·m en M14, 15 à 20 N·m en M12) ; ne pas graisser le filetage, souffler le puits avant dépose.",
    "associees": [
     "bobines"
    ],

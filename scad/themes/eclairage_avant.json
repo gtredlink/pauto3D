@@ -343,7 +343,7 @@
    ],
    "precision": "Halogène ou LED. Modèle représenté : rond, Ø 90 mm, ampoule H11, fixation 3 points",
    "qte": "2",
-   "position": "Bouclier avant droit",
+   "position": "Bouclier avant, un de chaque côté (côté droit représenté)",
    "conseil": "Régler la hauteur par la vis de réglage après pose. Un antibrouillard embué ou à glace fêlée se remplace complet.",
    "associees": [
     "ampoule_h11"
@@ -420,7 +420,7 @@
    ],
    "precision": "Sur l'aile ou dans le rétroviseur selon le véhicule. Modèle représenté : glace orange, ampoule WY5W, clipsé dans l'aile",
    "qte": "2",
-   "position": "Aile avant droite",
+   "position": "Ailes avant, un de chaque côté (côté droit représenté)",
    "conseil": "Pousser vers l'avant pour déclipser, en protégeant la peinture avec du ruban. Souvent livré sans ampoule.",
    "associees": [],
    "explode": [
