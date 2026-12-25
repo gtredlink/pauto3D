@@ -1,0 +1,1746 @@
+{
+ "id": "toit_vitre",
+ "titre": "Toit vitré ouvrant et panoramique",
+ "scad": "toit_vitre.scad",
+ "camera": [
+  1,
+  0.75,
+  0.55
+ ],
+ "materiaux": {
+  "toit_vitre_verre": {
+   "color": [
+    0.16,
+    0.24,
+    0.27
+   ],
+   "metalness": 0.1,
+   "roughness": 0.05,
+   "opacity": 0.42,
+   "clearcoat": 1
+  },
+  "toit_vitre_chant": {
+   "color": [
+    0.12,
+    0.34,
+    0.3
+   ],
+   "metalness": 0.1,
+   "roughness": 0.15,
+   "opacity": 0.8
+  },
+  "toit_vitre_noir": {
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "toit_vitre_gomme": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "toit_vitre_colle": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_rail": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 1,
+   "roughness": 0.38
+  },
+  "toit_vitre_gouttiere": {
+   "color": [
+    0.3,
+    0.33,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "toit_vitre_traverse": {
+   "color": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55
+  },
+  "toit_vitre_collage": {
+   "color": [
+    0.5,
+    0.53,
+    0.57
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "toit_vitre_bloc": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_patte": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "toit_vitre_biellette": {
+   "color": [
+    0.78,
+    0.63,
+    0.32
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "toit_vitre_chariot": {
+   "color": [
+    0.88,
+    0.86,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_coulisseau": {
+   "color": [
+    0.4,
+    0.42,
+    0.46
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_cable": {
+   "color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "toit_vitre_guide": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_carter": {
+   "color": [
+    0.08,
+    0.08,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_moteur": {
+   "color": [
+    0.66,
+    0.67,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "toit_vitre_boitier": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_pignon": {
+   "color": [
+    0.8,
+    0.66,
+    0.4
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "toit_vitre_cuivre": {
+   "color": [
+    0.8,
+    0.62,
+    0.3
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "toit_vitre_tuyau": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "toit_vitre_clapet": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "toit_vitre_toile": {
+   "color": [
+    0.8,
+    0.76,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "toit_vitre_barre": {
+   "color": [
+    0.55,
+    0.53,
+    0.49
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "toit_vitre_alu": {
+   "color": [
+    0.75,
+    0.76,
+    0.78
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "toit_vitre_defl": {
+   "color": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_pavillon": {
+   "color": [
+    0.68,
+    0.72,
+    0.8
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.2
+  },
+  "toit_vitre_retour": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5,
+   "opacity": 0.5
+  },
+  "toit_vitre_eau": {
+   "color": [
+    0.08,
+    0.45,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "toit_vitre_vert": {
+   "color": [
+    0.1,
+    0.62,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_orange": {
+   "color": [
+    0.95,
+    0.45,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_violet": {
+   "color": [
+    0.48,
+    0.28,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "toit_vitre_jaune": {
+   "color": [
+    0.95,
+    0.78,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "toit_vitre_m_verre": {
+   "color": [
+    0.25,
+    0.6,
+    0.9
+   ],
+   "metalness": 0.1,
+   "roughness": 0.1,
+   "opacity": 0.6
+  },
+  "toit_vitre_m_patte": {
+   "color": [
+    0.55,
+    0.72,
+    0.88
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4,
+   "opacity": 0.35
+  },
+  "toit_vitre_m_fixe": {
+   "color": [
+    0.45,
+    0.52,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "toit_vitre_m_bloc": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "toit_vitre_m_rail": {
+   "color": [
+    0.35,
+    0.37,
+    0.4
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "toit_vitre_titre": {
+   "color": [
+    0.22,
+    0.47,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "panneau_mobile",
+   "num": 1,
+   "libelle": "Panneau vitré mobile de toit ouvrant",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur",
+   "sous_familles": [
+    "Toit ouvrant classique : le panneau rentre sous le pavillon",
+    "Toit panoramique : le panneau coulisse au-dessus du vitrage fixe",
+    "Toit à projection : le panneau s'entrebâille et recule à l'extérieur, sans vitrage fixe",
+    "Panneau en tôle, garni (véhicules anciens)"
+   ],
+   "precision": "Vitrage bombé, trempé ou feuilleté selon le véhicule, teinté, avec sérigraphie noire qui cache les rails. Deux pattes métalliques portent les doigts qui suivent les rampes. Modèle représenté : toit panoramique, panneau avant mobile.",
+   "qte": "1",
+   "position": "Partie avant du toit",
+   "conseil": "RÉGLAGE À FLEUR, toit fermé : bord avant de 0 à 1 mm sous le pavillon, bord arrière de 0 à 1 mm au-dessus (ordre de grandeur, à vérifier dans la documentation du constructeur). Un bord avant trop haut siffle, un bord trop bas retient l'eau. Vis de patte : les serrer au couple du constructeur, après contrôle des quatre angles ; remplacer les vis à frein-filet. SIGNES D'USURE : éclat au bord, encapsulage décollé, traces de frottement sur la sérigraphie, bruit de claquement sur mauvaise route (vis desserrées). Un vitrage trempé éclaté : aspirer les rails et les évacuations avant de remonter, un seul dé de verre bloque un chariot. Après la pose : réinitialiser le moteur.",
+   "associees": [
+    "joint_panneau",
+    "mecanisme",
+    "moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    480
+   ],
+   "geo": [
+    {
+     "call": "tv_mob();",
+     "mat": "toit_vitre_verre",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_mob_chant();",
+     "mat": "toit_vitre_chant",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_mob_noir();",
+     "mat": "toit_vitre_noir",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_patte();",
+     "mat": "toit_vitre_patte",
+     "label": "Pattes support et doigts de guidage",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_doigts();",
+     "mat": "acier_poli",
+     "label": "Pattes support et doigts de guidage",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de réglage de hauteur",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joint_panneau",
+   "num": 2,
+   "libelle": "Joint de panneau de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (verriers), parfois livré avec le vitrage",
+   "sous_familles": [
+    "Joint creux monté sur le bord du vitrage",
+    "Joint surmoulé avec le vitrage (non séparable)",
+    "Joint d'ouverture, emboîté sur le bord du pavillon"
+   ],
+   "precision": "Boudin creux sur tout le tour du panneau : il s'écrase contre le bord du pavillon et contre le vitrage fixe. Il freine l'eau et l'air, mais ne rend pas le toit étanche à lui seul : la gouttière recueille ce qui passe.",
+   "qte": "1",
+   "position": "Périphérie du panneau mobile",
+   "conseil": "SIGNES D'USURE : lèvre durcie ou aplatie, raccord ouvert, joint sorti de sa gorge, sifflement, bruit de ventouse à l'ouverture. Contrôler tout le tour : décollement ou déformation. Nettoyer avec un chiffon sec : l'alcool abîme le caoutchouc. Utiliser seulement un produit d'entretien admis pour les joints. Un joint neuf ne règle pas une entrée d'eau due à une évacuation bouchée : contrôler les tuyaux d'abord.",
+   "associees": [
+    "panneau_mobile",
+    "cadre_rails",
+    "evacuation"
+   ],
+   "explode": [
+    0,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "tv_joint();",
+     "mat": "toit_vitre_gomme"
+    }
+   ]
+  },
+  {
+   "id": "panneau_fixe",
+   "num": 3,
+   "libelle": "Panneau vitré fixe de toit panoramique",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Vitrage arrière d'un toit panoramique ouvrant",
+    "Toit vitré entièrement fixe, d'une ou deux pièces",
+    "Vitrage à teinte commandée (électrochrome ou à cristaux liquides)"
+   ],
+   "precision": "Collé comme un pare-brise sur le cadre ou sur la caisse, il participe à la rigidité du toit. La sérigraphie protège la colle des ultraviolets.",
+   "qte": "1",
+   "position": "Partie arrière du toit",
+   "conseil": "COLLAGE : un seul système nettoyant, primaire et colle, dans l'ordre du fabricant. Araser l'ancien cordon à environ 1 mm, déposer un cordon triangulaire continu, d'environ 8 mm de large et 13 mm de haut au moins (ordre de grandeur), plus gros sur certains grands vitrages, poser sans attendre et contrôler l'affleurement avec les panneaux voisins. IMMOBILISATION : le temps minimal avant de rouler est celui de la fiche de la colle ; ordre de grandeur, 30 minutes à 2 heures, plus long par temps froid ou sec. Garder les rubans de maintien le temps indiqué, et éviter pendant la prise la grande vitesse et les ralentisseurs. Pas de lavage à haute pression avant le délai du fabricant. SIGNES D'USURE : bulle ou décollement au bord, craquement en virage, trace d'eau sous la garniture.",
+   "associees": [
+    "cadre_rails",
+    "panneau_mobile"
+   ],
+   "explode": [
+    0,
+    0,
+    480
+   ],
+   "geo": [
+    {
+     "call": "tv_fix();",
+     "mat": "toit_vitre_verre",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_fix_chant();",
+     "mat": "toit_vitre_chant",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_fix_noir();",
+     "mat": "toit_vitre_noir",
+     "label": "Vitrage et sérigraphie",
+     "explode": [
+      0,
+      0,
+      480
+     ]
+    },
+    {
+     "call": "tv_colle();",
+     "mat": "toit_vitre_colle",
+     "label": "Cordon de colle polyuréthane",
+     "explode": [
+      0,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mecanisme",
+   "num": 4,
+   "libelle": "Mécanisme de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante en kit de réparation",
+   "sous_familles": [
+    "Ensemble rails et mécanisme complet",
+    "Chariot et biellette, côté gauche ou droit",
+    "Kit de patins et de guides",
+    "Coulisseau avant"
+   ],
+   "precision": "Un ensemble par côté, symétriques. ENTREBÂILLER : le câble pousse le chariot vers l'avant ; la biellette monte sur la rampe et lève l'arrière du panneau, le doigt avant sert de pivot. OUVRIR : le chariot accroche le coulisseau avant puis repart en arrière ; le doigt avant monte à son tour sur sa rampe et tout le panneau recule, porté par le dessus du bloc de guidage. Sur d'autres modèles, le chariot recule dès le départ.",
+   "qte": "2 (gauche et droit)",
+   "position": "Dans les rails, sous les bords du panneau mobile",
+   "conseil": "SIGNES D'USURE : panneau qui part de travers, un seul côté qui se lève, craquement en fin de course, patin fendu, doigt sorti de sa rampe. Ne pas forcer au moteur : on casse le second côté. GRAISSAGE : essuyer l'ancienne graisse et le sable dans toutes les gorges, puis déposer un film de la graisse prescrite ; une graisse quelconque peut abîmer les joints. Ne pas graisser le verre ni les joints. REMONTAGE : les deux chariots doivent se trouver exactement au même repère avant d'engager les câbles. Traiter les deux côtés ensemble, puis réinitialiser.",
+   "associees": [
+    "cadre_rails",
+    "cables",
+    "panneau_mobile",
+    "moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    -230
+   ],
+   "geo": [
+    {
+     "call": "tv_bloc();",
+     "mat": "toit_vitre_bloc",
+     "label": "Bloc de guidage (rampes)",
+     "explode": [
+      0,
+      0,
+      -230
+     ]
+    },
+    {
+     "call": "tv_coulisseau();",
+     "mat": "toit_vitre_coulisseau",
+     "label": "Coulisseau avant et tige d'accrochage",
+     "explode": [
+      0,
+      0,
+      -230
+     ]
+    },
+    {
+     "call": "tv_biellette();",
+     "mat": "toit_vitre_biellette",
+     "label": "Biellette de relevage",
+     "explode": [
+      0,
+      0,
+      -230
+     ]
+    },
+    {
+     "call": "tv_chariot();",
+     "mat": "toit_vitre_chariot",
+     "label": "Chariot d'entraînement",
+     "explode": [
+      0,
+      0,
+      -230
+     ]
+    },
+    {
+     "call": "tv_piece(0,108) tv_m0_patte();",
+     "mat": "toit_vitre_patte",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_piece(0,108) tv_m0_doigts();",
+     "mat": "toit_vitre_jaune",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_piece(0,38) tv_m0_bloc();",
+     "mat": "toit_vitre_m_bloc",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_piece(0,-8) tv_m0_coulisseau();",
+     "mat": "toit_vitre_violet",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_piece(20,-8) tv_m0_biellette();",
+     "mat": "toit_vitre_orange",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_piece(0,-46) tv_m0_chariot();",
+     "mat": "toit_vitre_vert",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_c_mecanisme();",
+     "mat": "toit_vitre_titre",
+     "label": "Pièces séparées, agrandies : patte, coulisseau, biellette, chariot, bloc",
+     "explode": [
+      -2674.0,
+      992.0,
+      860
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 5,
+   "libelle": "Câble d'entraînement de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante en kit de réparation",
+   "sous_familles": [
+    "Paire de câbles avec chariots",
+    "Câble seul, gauche ou droit",
+    "Tubes de guidage"
+   ],
+   "precision": "Câble d'acier entouré d'un fil en hélice, qui sert de crémaillère souple : il pousse aussi bien qu'il tire. Les deux câbles passent de part et d'autre du même pignon : ils avancent en sens contraire, et les deux chariots se déplacent ensemble. Le bout libre se range dans la traverse avant.",
+   "qte": "2 (gauche et droit)",
+   "position": "Du chariot à la traverse avant, dans les rails",
+   "conseil": "SIGNES D'USURE : claquement de dents au niveau du moteur, hélice écrasée ou étirée, panneau en biais. Remplacer par paire : un câble usé décale les deux côtés. Ne jamais plier un câble. Avant de poser le moteur, mettre les deux chariots au même repère, toit fermé, et vérifier que les deux câbles engrènent. Dans les tubes, seulement la graisse prescrite.",
+   "associees": [
+    "moteur",
+    "mecanisme"
+   ],
+   "explode": [
+    0,
+    0,
+    -370
+   ],
+   "geo": [
+    {
+     "call": "tv_cable_g();",
+     "mat": "toit_vitre_cable",
+     "label": "Câble gauche",
+     "explode": [
+      0,
+      0,
+      -370
+     ]
+    },
+    {
+     "call": "tv_cable_d();",
+     "mat": "toit_vitre_cable",
+     "label": "Câble droit",
+     "explode": [
+      0,
+      0,
+      -370
+     ]
+    },
+    {
+     "call": "tv_guide_g();",
+     "mat": "toit_vitre_guide",
+     "label": "Tube de guidage gauche",
+     "explode": [
+      0,
+      0,
+      -370
+     ]
+    },
+    {
+     "call": "tv_guide_d();",
+     "mat": "toit_vitre_guide",
+     "label": "Tube de guidage droit",
+     "explode": [
+      0,
+      0,
+      -370
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 6,
+   "libelle": "Moteur de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante ; réinitialisation obligatoire après la pose",
+   "sous_familles": [
+    "Moteur avec électronique intégrée",
+    "Moteur seul, commandé par un calculateur de toit",
+    "Moteur de store séparé"
+   ],
+   "precision": "Moteur à courant continu, réducteur à vis sans fin qui tient le panneau à l'arrêt. Des capteurs à effet Hall comptent les tours : le boîtier connaît la position et l'effort normal sur toute la course. ANTI-PINCEMENT : si l'effort monte anormalement à la fermeture, il arrête et inverse. La réglementation demande l'inversion avant 100 N, tant que l'ouverture restante est comprise entre 200 et 4 mm.",
+   "qte": "1 (2 avec un store électrique)",
+   "position": "Traverse avant, au-dessus du rétroviseur ; à l'arrière sur certains modèles",
+   "conseil": "RÉINITIALISATION après remplacement du moteur, des câbles, du mécanisme ou réglage du panneau, et si la commande automatique ne marche plus : véhicule alimenté, maintenir la commande prévue par le constructeur (15 à 30 secondes selon le modèle, ordre de grandeur) jusqu'au départ de l'apprentissage, puis pendant tout le cycle si la procédure le demande. Commande relâchée trop tôt : tout recommencer. L'ANTI-PINCEMENT PEUT ÊTRE INACTIF pendant cette opération : personne dans l'ouverture. Déposer et poser le moteur toit fermé. Contrôler ensuite l'inversion avec un objet souple, jamais avec la main. Le panneau se rouvre seul sans obstacle : chercher un rail sec, un joint gonflé ou un déflecteur tordu avant d'accuser le moteur.",
+   "associees": [
+    "cables",
+    "mecanisme",
+    "store"
+   ],
+   "explode": [
+    0,
+    0,
+    -710
+   ],
+   "geo": [
+    {
+     "call": "tv_mot_carter();",
+     "mat": "toit_vitre_carter",
+     "label": "Réducteur à vis sans fin",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    },
+    {
+     "call": "tv_mot_corps();",
+     "mat": "toit_vitre_moteur",
+     "label": "Moteur électrique",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    },
+    {
+     "call": "tv_mot_boitier();",
+     "mat": "toit_vitre_boitier",
+     "label": "Boîtier électronique : position et anti-pincement",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    },
+    {
+     "call": "tv_mot_broches();",
+     "mat": "toit_vitre_cuivre",
+     "label": "Boîtier électronique : position et anti-pincement",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    },
+    {
+     "call": "tv_mot_pignon();",
+     "mat": "toit_vitre_pignon",
+     "label": "Pignon d'entraînement des câbles",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    },
+    {
+     "call": "tv_mot_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      -710
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cadre_rails",
+   "num": 7,
+   "libelle": "Cadre et rails de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Cadre complet avec rails et mécanisme",
+    "Cadre nu",
+    "Jeu de rails",
+    "Cadre collé ou vissé sous le pavillon"
+   ],
+   "precision": "Deux rails en aluminium profilé guident les chariots, les câbles et le store. Une gouttière fait le tour de l'ouverture et mène l'eau vers quatre bouches, une par angle.",
+   "qte": "1",
+   "position": "Sous le pavillon, au-dessus de la garniture",
+   "conseil": "Le remplacement demande en général de déposer la garniture de pavillon, et souvent de neutraliser les airbags rideaux : suivre la procédure du constructeur. SIGNES D'USURE : rail marqué ou tordu, gouttière fendue, bouche cassée, cadre décollé, bruit de caisse. CONTRÔLES : nettoyer les rails et la gouttière avant de juger le mécanisme ; verser un peu d'eau dans la gouttière, elle doit partir par les bouches sans stagner. Vérifier le parallélisme des rails au remontage.",
+   "associees": [
+    "mecanisme",
+    "evacuation",
+    "panneau_fixe"
+   ],
+   "explode": [
+    0,
+    0,
+    -540
+   ],
+   "geo": [
+    {
+     "call": "tv_rails();",
+     "mat": "toit_vitre_rail",
+     "label": "Rails de guidage",
+     "explode": [
+      0,
+      0,
+      -540
+     ]
+    },
+    {
+     "call": "tv_gouttiere();",
+     "mat": "toit_vitre_gouttiere",
+     "label": "Gouttière périphérique et bouches",
+     "explode": [
+      0,
+      0,
+      -540
+     ]
+    },
+    {
+     "call": "tv_bouches();",
+     "mat": "toit_vitre_gouttiere",
+     "label": "Gouttière périphérique et bouches",
+     "explode": [
+      0,
+      0,
+      -540
+     ]
+    },
+    {
+     "call": "tv_traverse();",
+     "mat": "toit_vitre_traverse",
+     "label": "Traverse avant (moteur et câbles)",
+     "explode": [
+      0,
+      0,
+      -540
+     ]
+    },
+    {
+     "call": "tv_collage();",
+     "mat": "toit_vitre_collage",
+     "label": "Cadre de collage du vitrage fixe",
+     "explode": [
+      0,
+      0,
+      -540
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evacuation",
+   "num": 8,
+   "libelle": "Tuyau d'évacuation de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante",
+   "sous_familles": [
+    "Tuyau avant, par le montant de pare-brise",
+    "Tuyau arrière, par le montant arrière",
+    "Embout, passe-fil ou clapet antiretour",
+    "Raccord coudé"
+   ],
+   "precision": "Quatre tuyaux souples emmanchés sur les bouches de la gouttière descendent dans les montants et sortent sous la caisse ou dans un passage de roue. L'eau dans la gouttière est normale : c'est son évacuation qui garde l'habitacle sec. Tuyaux représentés raccourcis.",
+   "qte": "4",
+   "position": "Un par angle du cadre, dans les montants",
+   "conseil": "SIGNES : tapis ou garniture de pavillon mouillés, buée, odeur, panne électrique après la pluie ; goutte à goutte après un virage ou un freinage. CONTRÔLE : verser lentement la même quantité d'eau dans chaque angle et comparer les quatre débits ; l'eau doit sortir sous le véhicule. Débit faible : tuyau bouché, pincé par une garniture, plié, ou déboîté de son embout. DÉBOUCHAGE : tige souple de nettoyage, ou air comprimé à basse pression, en courtes impulsions ; une pression forte déboîte le tuyau dans le montant. Pas de fil de fer. Vérifier le passe-fil en bas et le clapet, souvent collé par la boue. Nettoyage préventif à chaque entretien si le véhicule dort sous des arbres.",
+   "associees": [
+    "cadre_rails",
+    "joint_panneau"
+   ],
+   "explode": [
+    0,
+    0,
+    -620
+   ],
+   "geo": [
+    {
+     "call": "tv_tuyaux();",
+     "mat": "toit_vitre_tuyau",
+     "label": "Tuyaux avant et arrière",
+     "explode": [
+      0,
+      0,
+      -620
+     ]
+    },
+    {
+     "call": "tv_clapets();",
+     "mat": "toit_vitre_clapet",
+     "label": "Passe-fils et clapets de sortie",
+     "explode": [
+      0,
+      0,
+      -620
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deflecteur",
+   "num": 9,
+   "libelle": "Déflecteur d'air de toit ouvrant",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante",
+   "sous_familles": [
+    "Barre rigide sur bras à ressorts",
+    "Filet tendu par une barre",
+    "Déflecteur extérieur fixe (accessoire)"
+   ],
+   "precision": "Des ressorts le lèvent dès que le panneau recule ; le panneau le rabat à la fermeture. Il dévie le courant d'air et réduit le battement sourd ressenti toit ouvert.",
+   "qte": "1",
+   "position": "Bord avant de l'ouverture, sous le panneau",
+   "conseil": "SIGNES D'USURE : barre qui reste couchée ou se lève d'un seul côté, ressort décroché, filet déchiré, choc du panneau à la fermeture. Un bras tordu gêne le panneau et peut déclencher l'anti-pincement. Nettoyer les axes et le logement : le sable s'y accumule et l'eau peut suivre les bras vers la garniture. Vérifier le relevage à la main avant de refermer.",
+   "associees": [
+    "panneau_mobile",
+    "cadre_rails"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "tv_defl();",
+     "mat": "toit_vitre_defl",
+     "label": "Barre et bras",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "tv_defl_bras();",
+     "mat": "toit_vitre_defl",
+     "label": "Barre et bras",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "tv_defl_ressorts();",
+     "mat": "acier",
+     "label": "Axes et ressorts de relevage",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "tv_defl_axes();",
+     "mat": "acier_noir",
+     "label": "Axes et ressorts de relevage",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    }
+   ]
+  },
+  {
+   "id": "store",
+   "num": 10,
+   "libelle": "Store pare-soleil de toit",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante en kit de réparation",
+   "sous_familles": [
+    "Toile sur enrouleur, manuelle",
+    "Toile sur enrouleur, électrique",
+    "Panneau rigide coulissant"
+   ],
+   "precision": "Il arrête le soleil et une partie de la chaleur. La toile glisse dans une gorge des rails, sous les vitrages, et s'enroule à l'arrière. Représenté à demi tiré.",
+   "qte": "1 (2 sur certains toits panoramiques)",
+   "position": "Sous les vitrages, au-dessus de la garniture",
+   "conseil": "SIGNES D'USURE : toile sortie de sa gorge, plis, bord effiloché, enroulement mou ou de travers, patin cassé. Une auréole sur la toile signale une entrée d'eau : contrôler les évacuations. Un store électrique a aussi son apprentissage de position et son anti-pincement ; sur certains modèles, initialiser le vitrage avant le store. Nettoyer à sec ou avec un produit pour textile, sans détremper.",
+   "associees": [
+    "cadre_rails",
+    "moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    -960
+   ],
+   "geo": [
+    {
+     "call": "tv_toile();",
+     "mat": "toit_vitre_toile",
+     "label": "Toile",
+     "explode": [
+      0,
+      0,
+      -960
+     ]
+    },
+    {
+     "call": "tv_barre();",
+     "mat": "toit_vitre_barre",
+     "label": "Barre de tirage et patins",
+     "explode": [
+      0,
+      0,
+      -960
+     ]
+    },
+    {
+     "call": "tv_patins();",
+     "mat": "toit_vitre_barre",
+     "label": "Barre de tirage et patins",
+     "explode": [
+      0,
+      0,
+      -960
+     ]
+    },
+    {
+     "call": "tv_rouleau();",
+     "mat": "toit_vitre_alu",
+     "label": "Rouleau à ressort et supports",
+     "explode": [
+      0,
+      0,
+      -960
+     ]
+    },
+    {
+     "call": "tv_rouleau_bouts();",
+     "mat": "plastique_noir",
+     "label": "Rouleau à ressort et supports",
+     "explode": [
+      0,
+      0,
+      -960
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reperes",
+   "num": 11,
+   "libelle": "Repères de lecture : trois positions et chemin de l'eau",
+   "vendable": false,
+   "precision": "Trois maquettes du mécanisme gauche, vues de l'intérieur, avant de la voiture à gauche ; agrandies, course raccourcie et angles exagérés. Vert : chariot tiré par le câble. Orange : biellette de relevage. Violet : coulisseau avant. Jaune : doigts du panneau. Gris clair : bloc de guidage avec ses deux rampes. En bleu, l'eau de pluie, sur le cadre et sur une coupe du bord agrandie 5 fois.",
+   "position": "Maquettes de démonstration",
+   "associees": [
+    "mecanisme",
+    "evacuation",
+    "joint_panneau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "tv_maq() tv_m0_verre();",
+     "mat": "toit_vitre_m_verre",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_patte();",
+     "mat": "toit_vitre_m_patte",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_doigts();",
+     "mat": "toit_vitre_jaune",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_biellette();",
+     "mat": "toit_vitre_orange",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_chariot();",
+     "mat": "toit_vitre_vert",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_coulisseau();",
+     "mat": "toit_vitre_violet",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_bloc();",
+     "mat": "toit_vitre_m_bloc",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_rail();",
+     "mat": "toit_vitre_m_rail",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m0_toit();",
+     "mat": "toit_vitre_m_fixe",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_titre(0);",
+     "mat": "toit_vitre_titre",
+     "label": "Position 1 : fermé, le panneau est à fleur",
+     "explode": [
+      -1108.0,
+      -1096.0,
+      1820
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_verre();",
+     "mat": "toit_vitre_m_verre",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_patte();",
+     "mat": "toit_vitre_m_patte",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_doigts();",
+     "mat": "toit_vitre_jaune",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_biellette();",
+     "mat": "toit_vitre_orange",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_chariot();",
+     "mat": "toit_vitre_vert",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_coulisseau();",
+     "mat": "toit_vitre_violet",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_bloc();",
+     "mat": "toit_vitre_m_bloc",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_rail();",
+     "mat": "toit_vitre_m_rail",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m1_toit();",
+     "mat": "toit_vitre_m_fixe",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_titre(1);",
+     "mat": "toit_vitre_titre",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_fl_chariot(1);",
+     "mat": "toit_vitre_vert",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_fl_panneau(1);",
+     "mat": "toit_vitre_eau",
+     "label": "Position 2 : entrebâillé, la biellette lève l'arrière",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      1385
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_verre();",
+     "mat": "toit_vitre_m_verre",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_patte();",
+     "mat": "toit_vitre_m_patte",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_doigts();",
+     "mat": "toit_vitre_jaune",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_biellette();",
+     "mat": "toit_vitre_orange",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_chariot();",
+     "mat": "toit_vitre_vert",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_coulisseau();",
+     "mat": "toit_vitre_violet",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_bloc();",
+     "mat": "toit_vitre_m_bloc",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_rail();",
+     "mat": "toit_vitre_m_rail",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_maq() tv_m2_toit();",
+     "mat": "toit_vitre_m_fixe",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_titre(2);",
+     "mat": "toit_vitre_titre",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_fl_chariot(2);",
+     "mat": "toit_vitre_vert",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_fl_panneau(2);",
+     "mat": "toit_vitre_eau",
+     "label": "Position 3 : ouvert, le panneau recule au-dessus du vitrage fixe",
+     "explode": [
+      -1102.0,
+      -1104.0,
+      950
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_rail();",
+     "mat": "toit_vitre_rail",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_goutt();",
+     "mat": "toit_vitre_gouttiere",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_verre();",
+     "mat": "toit_vitre_m_verre",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_joint();",
+     "mat": "toit_vitre_gomme",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_toit();",
+     "mat": "toit_vitre_m_fixe",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_bloc();",
+     "mat": "toit_vitre_m_bloc",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_tube();",
+     "mat": "toit_vitre_tuyau",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_coupe() tv_c_eau();",
+     "mat": "toit_vitre_eau",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_c_lettres();",
+     "mat": "toit_vitre_titre",
+     "label": "Chemin de l'eau : le joint freine, la gouttière recueille, le tuyau évacue",
+     "explode": [
+      -2674.0,
+      992.0,
+      1580
+     ],
+     "variante": true
+    },
+    {
+     "call": "tv_eau();",
+     "mat": "toit_vitre_eau",
+     "label": "Écoulement dans la gouttière vers les quatre angles",
+     "explode": [
+      0,
+      0,
+      -540
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Pavillon et montants (contexte)",
+   "vendable": false,
+   "precision": "Toit d'une berline à quatre portes, coupé dans les montants ; l'ouverture reçoit le cadre par-dessous",
+   "position": "Caisse",
+   "associees": [
+    "cadre_rails"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "tv_pavillon();",
+     "mat": "toit_vitre_pavillon",
+     "label": "Pavillon et montants",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "tv_retour();",
+     "mat": "toit_vitre_retour",
+     "label": "Bord tombé de l'ouverture",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Mécanisme de basculement puis de coulissement extérieur, brevet US 10,946,732 (figures 1 à 12)",
+   "url": "https://patents.google.com/patent/US10946732B2/en"
+  },
+  {
+   "titre": "Liaison verrouillable du chariot et du guide de levage, brevet US 10,974,580",
+   "url": "https://patents.google.com/patent/US10974580B2/en"
+  },
+  {
+   "titre": "Formation constructeur : moteur, capteurs à effet Hall, anti-pincement, initialisation",
+   "url": "https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST811%20F01%20Complete%20Vehicle/05.5_F01%2520Sliding%2520Tilting%2520Sunroof.pdf"
+  },
+  {
+   "titre": "Initialisation du moteur : anti-pincement inactif pendant l'opération",
+   "url": "https://www.fordbook.ru/en/focus/1/body/sunroof/initialization-of-motor-drive"
+  },
+  {
+   "titre": "Réglage à fleur : 0 à 1 mm",
+   "url": "https://www.fordbook.ru/en/focus/1/body/sunroof/aligning-provisions-sunroof"
+  },
+  {
+   "titre": "Réglage à fleur : 0 à 1 mm, guide technique",
+   "url": "https://automotivetechinfo.com/wp-content/uploads/2019/08/Volvo-Moonroof-Sunroof-Service-Diagnosis-and-Repair.pdf"
+  },
+  {
+   "titre": "Nettoyage et graissage des rails, débouchage des tuyaux à basse pression, manuel d'atelier",
+   "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-3E67DF5F-8430-4E9A-9475-D083BFA14148.html"
+  },
+  {
+   "titre": "Collage d'un toit vitré fixe : cordon, temps d'immobilisation, manuel d'atelier",
+   "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-83FDBC74-F4D8-4944-A4A7-B0CCF147DA4D.html"
+  },
+  {
+   "titre": "Collage d'un toit vitré fixe : gros cordon triangulaire",
+   "url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_3/HTML/en-us/GUID-62F3CA30-2EC3-4FF3-ABFB-28FF20DE483E.html"
+  },
+  {
+   "titre": "Bulletin technique : entrées d'eau, tuyaux, joint, réglage, bras du déflecteur",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10201544-0001.pdf"
+  },
+  {
+   "titre": "Bulletin technique : essai d'écoulement des tuyaux",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10206684-9999.pdf"
+  },
+  {
+   "titre": "Bulletin technique : tuyaux arrière pincés par la garniture",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10163537-0001.pdf"
+  },
+  {
+   "titre": "Bulletin technique : contrôle comparé du débit des quatre tuyaux",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176376-9999.pdf"
+  },
+  {
+   "titre": "Règlement ONU n° 21, paragraphe 5.8.3 : inversion avant 100 N, ouverture de 200 à 4 mm, panneaux de toit compris",
+   "url": "https://eur-lex.europa.eu/eli/reg/2008/21(2)/oj/eng"
+  },
+  {
+   "titre": "Norme américaine FMVSS 118, inversion automatique",
+   "url": "https://www.law.cornell.edu/cfr/text/49/571.118"
+  }
+ ]
+}
