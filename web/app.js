@@ -912,7 +912,7 @@ function pageRubrique(rid) {
   $("#viewRubrique").scrollTop = 0;
 }
 // vues séparées en deux : les anciens liens mènent à la première des deux
-const ANCIENNES = { carrosserie_ouvrants: "carrosserie_capot", eclairage: "eclairage_avant" };
+const ANCIENNES = { pont_elevateur: "pont_deux_colonnes", carrosserie_ouvrants: "carrosserie_capot", eclairage: "eclairage_avant" };
 function pageTheme(tid, pid) {
   if (ANCIENNES[tid]) return location.replace(`#/t/${ANCIENNES[tid]}`);
   const r = rubriqueOfTheme.get(tid);

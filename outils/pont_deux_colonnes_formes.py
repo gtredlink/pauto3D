@@ -92,7 +92,7 @@ piece("hydraulique", "Entraînement hydraulique (autre conception)", E + " ; poc
       "Descendre sur les cliquets avant de passer dessous et vérifier qu'ils sont enclenchés des deux côtés. Régler les câbles à tension égale, les graisser tous les deux mois environ, remplacer un câble dont un brin est cassé. Chaîne allongée ou piquée, vérin qui suinte : pont arrêté.",
       [g("pd_h_verin();", "pe_moteur", label="Vérin", variante=True), g("pd_h_tige();", "pe_chrome", label="Tige de vérin", variante=True), g("pd_h_roue();", "pe_alu", label="Roue de chaîne", variante=True), g("pd_h_chaine();", "pe_acier", label="Chaîne de levage", variante=True), g("pd_h_cables();", "pe_zinc", label="Câble de synchronisation", variante=True), g("pd_h_cremaillere();", "pe_gris", label="Crans de sécurité", variante=True), g("pd_h_cliquet();", "pe_rouge", label="Cliquet", variante=True), g("pd_h_aimant();", "pe_noir", label="Électroaimant", variante=True)],
       ["vis", "ecrous"])
-ref = json.load(open(f"{R}/scad/themes/pont_elevateur.json"))
+ref = json.load(open(f"{R}/scad/themes/pont_ciseaux.json"))
 mat = dict(ref["materiaux"]); mat["pe_chariot"] = {"color": [0.2, 0.25, 0.32], "metalness": 0.2, "roughness": 0.42}; mat["pe_cuivre"] = {"color": [0.72, 0.4, 0.18], "metalness": 0.8, "roughness": 0.35}
 used = {q["mat"] for p in P for q in p["geo"]}
 T = {"id": "pont_deux_colonnes", "titre": "Pont élévateur à deux colonnes", "scad": "pont_deux_colonnes.scad", "camera": [1, -0.7, 0.36], "materiaux": {k: v for k, v in mat.items() if k in used},
