@@ -1,0 +1,1160 @@
+{
+ "id": "pont_deux_colonnes",
+ "titre": "Pont élévateur à deux colonnes",
+ "scad": "pont_deux_colonnes.scad",
+ "camera": [
+  1,
+  -0.7,
+  0.36
+ ],
+ "materiaux": {
+  "pe_bleu": {
+   "color": [
+    0.03,
+    0.16,
+    0.36
+   ],
+   "metalness": 0.15,
+   "roughness": 0.38
+  },
+  "pe_gris": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.25,
+   "roughness": 0.42
+  },
+  "pe_sombre": {
+   "color": [
+    0.075,
+    0.08,
+    0.09
+   ],
+   "metalness": 0.2,
+   "roughness": 0.45
+  },
+  "pe_acier": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "pe_chrome": {
+   "color": [
+    0.86,
+    0.87,
+    0.89
+   ],
+   "metalness": 1,
+   "roughness": 0.12
+  },
+  "pe_jaune": {
+   "color": [
+    0.85,
+    0.58,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "pe_noir": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "pe_gomme": {
+   "color": [
+    0.035,
+    0.035,
+    0.037
+   ],
+   "metalness": 0,
+   "roughness": 0.82
+  },
+  "pe_rouge": {
+   "color": [
+    0.55,
+    0.02,
+    0.02
+   ],
+   "metalness": 0.05,
+   "roughness": 0.38
+  },
+  "pe_vert": {
+   "color": [
+    0.03,
+    0.4,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "pe_bronze": {
+   "color": [
+    0.72,
+    0.47,
+    0.2
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "pe_moteur": {
+   "color": [
+    0.16,
+    0.2,
+    0.25
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45
+  },
+  "pe_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "pe_zinc": {
+   "color": [
+    0.68,
+    0.68,
+    0.66
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "pe_ecran": {
+   "color": [
+    0.1,
+    0.35,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    0.1,
+    0.7,
+    0.3
+   ]
+  },
+  "pe_chariot": {
+   "color": [
+    0.2,
+    0.25,
+    0.32
+   ],
+   "metalness": 0.2,
+   "roughness": 0.42
+  },
+  "pe_cuivre": {
+   "color": [
+    0.72,
+    0.4,
+    0.18
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  }
+ },
+ "sources": [
+  "Cotes et puissance : brochure de ponts à deux colonnes 3,2 t, https://ravaglioli.com/wp-content/uploads/brb_media/00554382_2-post-lifts-kpn32-series-br-fr-2026-1.pdf",
+  "Écrous, courroie, synchronisation, chevilles, entretien : notice de ponts électromécaniques 3 à 4 t, https://www.autosfera.lt/images/Manuals/Slift/230-235-240-E3-manual-en.pdf",
+  "Usure de l'écrou, verrouillage des bras, lubrification : notice BA364501, pages 8, 28 et 31 à 34, https://www.maha.de/",
+  "Version hydraulique, câbles, sol : https://www.twinbusch.de/twimg/fr/content/downloads/handbuecher/pdf/2-saeulen/twinbusch_242-e_handbuch_fr.pdf et https://www.twinbusch.de/twimg/fr/content/downloads/handbuecher/pdf/2-saeulen/twinbusch_280_handbuch_fr.pdf",
+  "Limite d'usure de l'écrou : https://2mhp.fr/lentretien-du-materiel/",
+  "Vérification périodique de 12 mois : https://lorraine.msa.fr/lfp/documents/98910/101660182/Fiche+-+La+v%C3%A9rification+des+engins+et+accessoires+de+levage.pdf"
+ ],
+ "pieces": [
+  {
+   "id": "pont",
+   "num": 1,
+   "libelle": "Pont élévateur à deux colonnes",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage ; pose et mise en service par un installateur",
+   "sous_familles": [
+    "Électromécanique, vis et écrou, un moteur par colonne",
+    "Hydraulique, vérins et chaînes",
+    "À embase au sol",
+    "Sans embase, liaison par le haut",
+    "Bras symétriques ou asymétriques",
+    "Capacité renforcée pour utilitaire"
+   ],
+   "precision": "Le pont le plus courant en mécanique générale : il prend le véhicule par le bas de caisse, les roues pendent et tout le dessous reste libre. Ordre de grandeur en 3 à 3,5 t : levée de 1,9 à 2 m en 40 s environ, 2,4 à 2,5 m de passage entre colonnes. Norme de construction : EN 1493. Modèle représenté : 3,2 t, colonnes de 2 839 mm",
+   "qte": "1",
+   "position": "Travée d'atelier, bras rentrés pour laisser passer le véhicule",
+   "conseil": "Avant de lever : poids sous la capacité, répartition avant-arrière dans les limites du pont, portières fermées. Régler les quatre tampons sous les points de levage du constructeur, lever de quelques centimètres, secouer le véhicule, contrôler l'assise, puis monter. Personne dessous pendant le mouvement. Déposer un moteur ou un pont arrière déplace le centre de gravité : ajouter une chandelle haute. Vérification générale périodique tous les 12 mois (arrêté du 1er mars 2004), rapport conservé.",
+   "associees": [
+    "tampons",
+    "bras",
+    "ecrous",
+    "commande"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_m_colonne();",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "pd_m_carter();",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "pd_m_vis();",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "pd_m_bras();",
+     "mat": "pe_chariot",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "p2_liaison();",
+     "mat": "pe_sombre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "pd_m_noir();",
+     "mat": "pe_gomme",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    },
+    {
+     "call": "pd_m_secteurs();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Colonne maîtresse, assemblée"
+    }
+   ],
+   "ancre": [
+    0,
+    -1590,
+    1900
+   ]
+  },
+  {
+   "id": "colonne",
+   "num": 2,
+   "libelle": "Colonne",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Colonne maîtresse, avec la commande",
+    "Colonne opposée",
+    "Extension de hauteur"
+   ],
+   "precision": "Profil en C, ouvert vers le véhicule : le chariot coulisse à l'intérieur. Toute la charge, décalée vers le centre, tire sur le haut de la colonne et sur les chevilles. La platine du haut porte la vis et le moteur",
+   "qte": "2",
+   "position": "De part et d'autre du véhicule",
+   "conseil": "Chercher fissure aux soudures du pied, déformation des lèvres et trace d'usure à l'intérieur. Contrôler l'aplomb dans les deux sens. Graisser les pistes du chariot tous les six mois environ. Ne jamais percer ni souder une colonne.",
+   "associees": [
+    "embase",
+    "chariot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_colonne();",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carter",
+   "num": 3,
+   "libelle": "Carter de protection",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Carter de tête de colonne",
+    "Protection de vis ou de chaîne",
+    "Jeu de fixations"
+   ],
+   "precision": "Couvre le moteur, la courroie et les poulies. Sur la colonne, une bande souple ou une tôle protège la vis de la poussière",
+   "qte": "2",
+   "position": "En tête de colonne",
+   "conseil": "Le remonter avant toute remise sous tension : la courroie et les poulies happent les doigts. Le déposer pont en bas, interrupteur général coupé et cadenassé.",
+   "associees": [
+    "entrainement"
+   ],
+   "explode": [
+    0,
+    0,
+    540
+   ],
+   "geo": [
+    {
+     "call": "p2_capot();",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      540
+     ]
+    },
+    {
+     "call": "p2_bandeau();",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      170,
+      0
+     ],
+     "label": "Bandeau de colonne"
+    }
+   ]
+  },
+  {
+   "id": "entrainement",
+   "num": 4,
+   "libelle": "Moteur, courroie et poulies",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; courroie en fourniture industrielle",
+   "sous_familles": [
+    "Moteur triphasé avec protection thermique",
+    "Courroie à nervures ou courroie crantée",
+    "Poulie motrice",
+    "Poulie de vis"
+   ],
+   "precision": "Un moteur par colonne entraîne la vis par une courroie : petite poulie au moteur, grande poulie sur la vis, donc vitesse réduite et couple multiplié. Ordre de grandeur : 2,4 à 3 kW par colonne, 400 V triphasé",
+   "qte": "1 par colonne",
+   "position": "En tête de colonne, sous le carter",
+   "conseil": "Contrôler la courroie une fois par an : usure, propreté, tension. Courroie grasse, craquelée ou qui patine : la remplacer. Trop tendue, elle use le palier de la vis. Moteur chaud ou protection qui déclenche : chercher d'abord surcharge, vis sèche ou phase manquante.",
+   "associees": [
+    "vis",
+    "carter"
+   ],
+   "explode": [
+    0,
+    0,
+    240
+   ],
+   "geo": [
+    {
+     "call": "pd_moteur();",
+     "mat": "pe_moteur",
+     "explode": [
+      0,
+      0,
+      240
+     ],
+     "label": "Moteur"
+    },
+    {
+     "call": "pd_arbre();",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      0,
+      240
+     ],
+     "label": "Moteur"
+    },
+    {
+     "call": "pd_support();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      0,
+      190
+     ],
+     "label": "Support de moteur"
+    },
+    {
+     "call": "pd_poulie_moteur();",
+     "mat": "pe_alu",
+     "explode": [
+      0,
+      0,
+      140
+     ],
+     "label": "Poulie motrice"
+    },
+    {
+     "call": "pd_courroie();",
+     "mat": "pe_gomme",
+     "explode": [
+      0,
+      0,
+      90
+     ],
+     "label": "Courroie"
+    },
+    {
+     "call": "pd_poulie_vis();",
+     "mat": "pe_alu",
+     "explode": [
+      0,
+      0,
+      40
+     ],
+     "label": "Poulie de vis"
+    }
+   ]
+  },
+  {
+   "id": "vis",
+   "num": 5,
+   "libelle": "Vis de levage et paliers",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Vis à filet trapézoïdal",
+    "Butée ou roulement supérieur",
+    "Palier inférieur",
+    "Feutre et réserve de lubrifiant"
+   ],
+   "precision": "Elle tourne sans monter ni descendre : c'est l'écrou, donc le chariot, qui se déplace. Suspendue à sa butée haute, elle travaille en traction. Le pas est assez faible pour que la charge ne redescende pas seule, moteur arrêté",
+   "qte": "1 par colonne",
+   "position": "À l'intérieur de la colonne",
+   "conseil": "Lubrifiant selon la notice : huile ou graisse, jamais un mélange des deux. Une vis sèche use l'écrou en quelques mois. Limaille couleur bronze au pied de la colonne, bruit ou à-coups : arrêter le pont et contrôler l'écrou. Filet marqué : remplacer vis et écrous ensemble.",
+   "associees": [
+    "ecrous",
+    "entrainement"
+   ],
+   "explode": [
+    0,
+    -420,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_vis();",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      -420,
+      0
+     ],
+     "label": "Vis de levage"
+    },
+    {
+     "call": "pd_butee();",
+     "mat": "pe_chrome",
+     "explode": [
+      0,
+      -420,
+      110
+     ],
+     "label": "Butée supérieure"
+    },
+    {
+     "call": "pd_palier_bas();",
+     "mat": "pe_sombre",
+     "explode": [
+      0,
+      -420,
+      -20
+     ],
+     "label": "Palier inférieur"
+    }
+   ]
+  },
+  {
+   "id": "ecrous",
+   "num": 6,
+   "libelle": "Écrou porteur et écrou de sécurité",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Écrou porteur en bronze ou en polymère",
+    "Écrou de sécurité en acier",
+    "Jeu des deux écrous",
+    "Vis de contrôle d'usure"
+   ],
+   "precision": "L'écrou porteur supporte le chariot : plus tendre que la vis, il s'use à sa place. L'écrou de sécurité le suit sans charge, quelques millimètres plus bas. Si le filet du premier cède, le second retient la charge et permet seulement de descendre",
+   "qte": "1 jeu par colonne",
+   "position": "Sur la vis, sous la platine du chariot",
+   "conseil": "L'usure rapproche les deux écrous : c'est ce jeu que l'on mesure, tous les six à douze mois. Limite selon le pont, de 1 à 3 mm d'usure : prendre celle de la notice. Limite atteinte : pont arrêté, remplacement par jeu. Si l'écrou de sécurité a porté, ne plus relever. Régler le jeu d'origine au montage, sinon l'usure suivante est invisible.",
+   "associees": [
+    "vis",
+    "chariot"
+   ],
+   "explode": [
+    0,
+    -420,
+    900
+   ],
+   "geo": [
+    {
+     "call": "pd_ecrou_porteur();",
+     "mat": "pe_bronze",
+     "explode": [
+      0,
+      -420,
+      900
+     ],
+     "label": "Écrou porteur"
+    },
+    {
+     "call": "pd_ecrou_securite();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      -420,
+      700
+     ],
+     "label": "Écrou de sécurité"
+    },
+    {
+     "call": "pd_vis_controle();",
+     "mat": "pe_rouge",
+     "explode": [
+      90,
+      -420,
+      790
+     ],
+     "label": "Vis de contrôle d'usure"
+    }
+   ]
+  },
+  {
+   "id": "chariot",
+   "num": 7,
+   "libelle": "Chariot et patins de guidage",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Chariot nu",
+    "Jeu de patins en polymère",
+    "Galets de guidage"
+   ],
+   "precision": "Il monte dans la colonne et porte les deux bras. Le poids le fait basculer vers le véhicule : les patins du haut appuient d'un côté, ceux du bas de l'autre, et guident sans contact entre métaux",
+   "qte": "1 par colonne",
+   "position": "Dans la colonne",
+   "conseil": "Jeu excessif, bras qui pique du nez ou colonne marquée : remplacer les patins, par jeu complet. Ordre de grandeur sur une notice : 0,5 mm de jeu d'usure. Contrôler les soudures de la chape des bras.",
+   "associees": [
+    "bras",
+    "ecrous",
+    "colonne"
+   ],
+   "explode": [
+    0,
+    -930,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_chariot();",
+     "mat": "pe_chariot",
+     "explode": [
+      0,
+      -930,
+      0
+     ],
+     "label": "Chariot"
+    },
+    {
+     "call": "pd_patins();",
+     "mat": "pe_vert",
+     "explode": [
+      0,
+      -870,
+      860
+     ],
+     "label": "Patins de guidage"
+    }
+   ]
+  },
+  {
+   "id": "butoir",
+   "num": 8,
+   "libelle": "Protège-portière",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage",
+   "sous_familles": [
+    "Butoir en caoutchouc",
+    "Bande adhésive en mousse",
+    "Rouleau vertical"
+   ],
+   "precision": "Évite que la portière ouverte tape contre le chariot ou la colonne",
+   "qte": "2",
+   "position": "Sur la face du chariot, à hauteur de portière",
+   "conseil": "Le remplacer s'il est coupé ou décollé. Toujours refermer les portières avant de lever ou de descendre.",
+   "associees": [
+    "chariot"
+   ],
+   "explode": [
+    0,
+    -1350,
+    330
+   ],
+   "geo": [
+    {
+     "call": "pd_butoir();",
+     "mat": "pe_gomme",
+     "explode": [
+      0,
+      -1350,
+      330
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bras",
+   "num": 9,
+   "libelle": "Bras télescopique et axe",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Bras court, côté moteur",
+    "Bras long",
+    "Bras à double extension",
+    "Axe de pivot"
+   ],
+   "precision": "Il pivote sur le chariot et s'allonge pour atteindre le point de levage. Bras courts du côté du moteur, bras longs de l'autre, sur les ponts asymétriques. Ordre de grandeur : de 0,6 m rentré à 1,2 m sorti ; certains bras longs atteignent 1,5 m",
+   "qte": "4",
+   "position": "Deux par chariot",
+   "conseil": "Contrôler flexion, fissure, jeu à l'axe et butée de fin de course de l'extension : un bras sans butée se déboîte. Extensions légèrement huilées tous les six mois. Un bras plié se remplace, il ne se redresse pas.",
+   "associees": [
+    "verrouillage",
+    "tampons"
+   ],
+   "explode": [
+    420,
+    -1260,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_bras(0);",
+     "mat": "pe_jaune",
+     "explode": [
+      420,
+      -1260,
+      0
+     ],
+     "label": "Bras court"
+    },
+    {
+     "call": "pd_bras(1);",
+     "mat": "pe_jaune",
+     "explode": [
+      -520,
+      -1260,
+      0
+     ],
+     "label": "Bras long"
+    },
+    {
+     "call": "pd_axe(1);",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      -930,
+      330
+     ],
+     "label": "Axe de pivot"
+    },
+    {
+     "call": "pd_axe(-1);",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      -930,
+      330
+     ],
+     "label": "Axe de pivot"
+    }
+   ]
+  },
+  {
+   "id": "verrouillage",
+   "num": 10,
+   "libelle": "Verrouillage des bras",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Secteur denté du bras",
+    "Doigt à pignon",
+    "Ressort de rappel",
+    "Tirette"
+   ],
+   "precision": "Bras libres en position basse, bloqués dès que le chariot quitte le sol : le doigt descend sous l'effet de son ressort et ses dents prennent celles du bras. Sans lui, un bras peut pivoter et le véhicule tomber",
+   "qte": "4",
+   "position": "Au pivot de chaque bras",
+   "conseil": "À contrôler chaque jour : doigt libre, dents entièrement engagées. Dents à la brosse, une trace de graisse. Dent cassée ou doigt tordu : remplacer le secteur et le doigt ensemble. Pont levé, essayer de pousser chaque bras à la main avant de monter plus haut.",
+   "associees": [
+    "bras"
+   ],
+   "explode": [
+    0,
+    -930,
+    190
+   ],
+   "geo": [
+    {
+     "call": "pd_secteurs();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      -930,
+      190
+     ],
+     "label": "Secteur denté"
+    },
+    {
+     "call": "pd_doigts();",
+     "mat": "pe_rouge",
+     "explode": [
+      0,
+      -930,
+      270
+     ],
+     "label": "Doigt de verrouillage"
+    },
+    {
+     "call": "pd_ressorts();",
+     "mat": "pe_chrome",
+     "explode": [
+      0,
+      -930,
+      440
+     ],
+     "label": "Ressort de rappel"
+    }
+   ]
+  },
+  {
+   "id": "tampons",
+   "num": 11,
+   "libelle": "Tampon de levage et vis de réglage",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage",
+   "sous_familles": [
+    "Tampon rond en caoutchouc",
+    "Tampon à encoche pour bas de caisse à arête",
+    "Vis de réglage simple ou double",
+    "Rehausse pour utilitaire et 4×4"
+   ],
+   "precision": "Quatre points d'appui réglables en hauteur par une vis : le véhicule reste horizontal même si ses points de levage ne le sont pas. Ordre de grandeur : 85 à 160 mm du sol en position basse",
+   "qte": "4",
+   "position": "Au bout de chaque bras",
+   "conseil": "Contrôler le caoutchouc chaque semaine : coupé, gras ou durci, il se remplace. Vis propre, légèrement huilée, jamais dévissée au-delà de son repère. Rehausses prévues par le fabricant seulement. Véhicule électrique : appui sur les seuls points du constructeur, jamais sous la batterie.",
+   "associees": [
+    "bras",
+    "pont"
+   ],
+   "explode": [
+    420,
+    -1260,
+    260
+   ],
+   "geo": [
+    {
+     "call": "pd_tampon(0);",
+     "mat": "pe_gomme",
+     "explode": [
+      420,
+      -1260,
+      260
+     ],
+     "label": "Tampon"
+    },
+    {
+     "call": "pd_tampon(1);",
+     "mat": "pe_gomme",
+     "explode": [
+      -520,
+      -1260,
+      260
+     ],
+     "label": "Tampon"
+    },
+    {
+     "call": "pd_tampon_vis(0);",
+     "mat": "pe_acier",
+     "explode": [
+      420,
+      -1260,
+      130
+     ],
+     "label": "Vis de réglage"
+    },
+    {
+     "call": "pd_tampon_vis(1);",
+     "mat": "pe_acier",
+     "explode": [
+      -520,
+      -1260,
+      130
+     ],
+     "label": "Vis de réglage"
+    }
+   ]
+  },
+  {
+   "id": "synchronisation",
+   "num": 12,
+   "libelle": "Capteur de position et synchronisation",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Capteur de rotation de vis",
+    "Fin de course haut et bas",
+    "Câble de liaison",
+    "Caniveau de sol ou arche"
+   ],
+   "precision": "Rien de mécanique ne relie les deux vis, seulement un câble sous le caniveau de sol : un capteur compte les tours de chacune et la commande arrête un instant le moteur en avance pour garder les deux chariots au même niveau. D'autres ponts relient les colonnes par une chaîne, un arbre ou des câbles",
+   "qte": "1 capteur par colonne",
+   "position": "En tête de colonne ; liaison au sol ou par le haut",
+   "conseil": "Pont qui s'arrête ou monte par à-coups : contrôler distance et propreté du capteur, connecteur, câble écrasé sous le caniveau. Ne jamais ponter un capteur : un chariot plus haut que l'autre fait glisser le véhicule.",
+   "associees": [
+    "commande",
+    "entrainement"
+   ],
+   "explode": [
+    210,
+    0,
+    20
+   ],
+   "geo": [
+    {
+     "call": "pd_disque();",
+     "mat": "pe_zinc",
+     "explode": [
+      210,
+      0,
+      20
+     ],
+     "label": "Disque de comptage"
+    },
+    {
+     "call": "pd_capteur();",
+     "mat": "pe_cuivre",
+     "explode": [
+      330,
+      0,
+      20
+     ],
+     "label": "Capteur de rotation"
+    }
+   ]
+  },
+  {
+   "id": "commande",
+   "num": 13,
+   "libelle": "Coffret de commande",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Coffret complet",
+    "Boutons de montée et de descente",
+    "Arrêt d'urgence",
+    "Interrupteur général cadenassable",
+    "Carte de commande et contacteurs"
+   ],
+   "precision": "Commande à action maintenue : relâcher le bouton arrête le mouvement. Sur beaucoup de ponts, la descente s'arrête à une dizaine de centimètres du sol, puis reprend avec un signal sonore quand on appuie de nouveau, pour protéger les pieds",
+   "qte": "1",
+   "position": "Sur la colonne maîtresse",
+   "conseil": "Essayer l'arrêt d'urgence et le relâchement des boutons. Relever le code affiché avant de couper. Interrupteur général coupé et cadenassé avant d'ouvrir ; intervention réservée à un électricien habilité.",
+   "associees": [
+    "synchronisation"
+   ],
+   "explode": [
+    330,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_m() p2_boitier();",
+     "mat": "pe_noir",
+     "explode": [
+      330,
+      0,
+      0
+     ],
+     "label": "Coffret"
+    },
+    {
+     "call": "pd_m() p2_boutons_noirs();",
+     "mat": "pe_gris",
+     "explode": [
+      400,
+      0,
+      0
+     ],
+     "label": "Montée et descente"
+    },
+    {
+     "call": "pd_m() p2_bouton_jaune();",
+     "mat": "pe_jaune",
+     "explode": [
+      400,
+      0,
+      0
+     ],
+     "label": "Arrêt d'urgence"
+    },
+    {
+     "call": "pd_m() p2_bouton_rouge();",
+     "mat": "pe_rouge",
+     "explode": [
+      440,
+      0,
+      0
+     ],
+     "label": "Arrêt d'urgence"
+    },
+    {
+     "call": "pd_m() p2_afficheur();",
+     "mat": "pe_ecran",
+     "explode": [
+      400,
+      0,
+      0
+     ],
+     "label": "Afficheur"
+    }
+   ]
+  },
+  {
+   "id": "embase",
+   "num": 14,
+   "libelle": "Embase et chevilles d'ancrage",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; chevilles en fourniture professionnelle",
+   "sous_familles": [
+    "Embase au sol",
+    "Cheville mécanique à expansion",
+    "Tige et scellement chimique",
+    "Cales de mise à niveau"
+   ],
+   "precision": "Les chevilles empêchent la colonne de basculer vers le véhicule. Ordre de grandeur : 8 à 12 chevilles pour le pont, diamètre 12 à 20 mm, béton C20/25 au moins ; l'épaisseur de dalle demandée va jusqu'à 200 ou 300 mm selon le pont",
+   "qte": "1 par colonne",
+   "position": "Au pied des colonnes",
+   "conseil": "Suivre la notice du pont pour le béton, l'épaisseur et le couple (exemple : 100 à 120 Nm pour des chevilles M20). Resserrer à la clé dynamométrique tous les six mois. Béton neuf : attendre trois à quatre semaines. Cheville qui tourne ou béton fissuré : pont arrêté.",
+   "associees": [
+    "colonne"
+   ],
+   "explode": [
+    0,
+    0,
+    -260
+   ],
+   "geo": [
+    {
+     "call": "p2_embase();",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      -260
+     ],
+     "label": "Embase"
+    },
+    {
+     "call": "p2_chevilles();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      0,
+      -150
+     ],
+     "label": "Écrous de cheville"
+    },
+    {
+     "call": "pd_cheville();",
+     "mat": "pe_zinc",
+     "explode": [
+      230,
+      0,
+      -40
+     ],
+     "label": "Cheville mécanique entière",
+     "variante": true
+    },
+    {
+     "call": "pd_cheville_bague();",
+     "mat": "pe_acier",
+     "explode": [
+      230,
+      0,
+      -40
+     ],
+     "label": "Cheville mécanique entière",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "hydraulique",
+   "num": 15,
+   "libelle": "Entraînement hydraulique (autre conception)",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; pochette de joints chez les spécialistes de l'hydraulique",
+   "sous_familles": [
+    "Vérin de colonne",
+    "Chaîne de levage",
+    "Câble de synchronisation",
+    "Cliquet et électroaimant",
+    "Groupe hydraulique"
+   ],
+   "precision": "Sur l'autre grande famille de ponts, un vérin par colonne pousse une roue ; la chaîne qui passe dessus tire le chariot, deux fois plus vite que la tige. Deux câbles croisés gardent les chariots au même niveau. À l'arrêt, le chariot repose sur un cliquet, pas sur l'huile",
+   "qte": "1 ensemble par colonne",
+   "position": "À la place de la vis et de l'écrou",
+   "conseil": "Descendre sur les cliquets avant de passer dessous et vérifier qu'ils sont enclenchés des deux côtés. Régler les câbles à tension égale, les graisser tous les deux mois environ, remplacer un câble dont un brin est cassé. Chaîne allongée ou piquée, vérin qui suinte : pont arrêté.",
+   "associees": [
+    "vis",
+    "ecrous"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pd_h_verin();",
+     "mat": "pe_moteur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Vérin",
+     "variante": true
+    },
+    {
+     "call": "pd_h_tige();",
+     "mat": "pe_chrome",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Tige de vérin",
+     "variante": true
+    },
+    {
+     "call": "pd_h_roue();",
+     "mat": "pe_alu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Roue de chaîne",
+     "variante": true
+    },
+    {
+     "call": "pd_h_chaine();",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chaîne de levage",
+     "variante": true
+    },
+    {
+     "call": "pd_h_cables();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Câble de synchronisation",
+     "variante": true
+    },
+    {
+     "call": "pd_h_cremaillere();",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Crans de sécurité",
+     "variante": true
+    },
+    {
+     "call": "pd_h_cliquet();",
+     "mat": "pe_rouge",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Cliquet",
+     "variante": true
+    },
+    {
+     "call": "pd_h_aimant();",
+     "mat": "pe_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Électroaimant",
+     "variante": true
+    }
+   ]
+  }
+ ]
+}

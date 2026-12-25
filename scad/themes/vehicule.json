@@ -1689,7 +1689,7 @@
    "libelle": "Pont élévateur",
    "vendable": true,
    "rubrique": "outillage",
-   "vue": "pont_elevateur",
+   "vue": "pont_deux_colonnes",
    "explode": [
     0,
     0,
