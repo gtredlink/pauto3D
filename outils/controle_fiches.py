@@ -12,6 +12,10 @@ ko, lire = [], []
 for t in sorted(set(T) - declares - voitures): ko.append(f"{t} : vue fabriquée mais absente du site")
 for t in sorted(declares - set(T)): ko.append(f"{t} : déclarée dans le site, sans manifeste")
 rub = {r["id"] for r in site["rubriques"]}
+for r in site["rubriques"]:                       # une vue proposée dans une motorisation y montre au moins une pièce
+    for t in r["themes"]:
+        for m in (m["id"] for m in site["motorisations"]):
+            if t["id"] in T and all(m in x.get("motorisations", [m]) for x in (r, t)) and not any(m in p.get("motorisations", [m]) and any(m in g.get("motorisations", [m]) for g in p["geo"]) for p in T[t["id"]]["pieces"] if not p.get("contexte")): ko.append(f"{t['id']} : vue vide en {m}")
 canal = lambda c: re.sub(r"\([^)]*\)", "", c or "").split(";")[0].split(",")[0].strip().replace("  ", " ")
 L, mots = collections.defaultdict(dict), collections.defaultdict(set)
 for t, d in T.items():
@@ -27,7 +31,7 @@ for t, d in T.items():
         for k in ("canal", "sous_familles", "conseil", "position", "precision") + (() if t == "produits_atelier" else ("qte",)):
             if not p.get(k): ko.append(f"{t}/{p['id']} : champ vide « {k} »")
         for k in ("canal", "conseil", "position", "precision"):
-            if re.search(r"sources? lues?|notice lue|fiches? lues?|gamme lue|pages lues|documents lus|bulletin lu|SSP \d", p.get(k) or ""): ko.append(f"{t}/{p['id']} : note de travail visible du lecteur dans « {k} »")
+            if re.search(r"sources? lues?|sources? consultées?|notice lue|fiches? lues?|gamme lue|pages lues|documents lus|bulletin lu|SSP \d", p.get(k) or ""): ko.append(f"{t}/{p['id']} : note de travail visible du lecteur dans « {k} »")
         L[p["libelle"]][t] = p; mots[frozenset(w.rstrip("s") for w in re.findall(r"[a-zà-ÿ0-9]{3,}", p["libelle"].lower()) if w not in ("des", "les", "pour", "avec"))].add(p["libelle"])
 for v in mots.values():
     if len(v) > 1: ko.append("même pièce sous deux noms : " + " / ".join(sorted(v)))

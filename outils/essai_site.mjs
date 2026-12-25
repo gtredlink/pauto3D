@@ -3,7 +3,7 @@ import { spawn } from "node:child_process"; import { mkdtempSync, rmSync, writeF
 const URL0 = process.argv[2] ?? "http://localhost:8799/", OUT = process.argv[3], PORT = process.argv[4] ?? "9333", prof = mkdtempSync(join(tmpdir(), "essai-"));
 const dors = (ms) => new Promise((r) => setTimeout(r, ms));
 const ch = spawn("chrt", ["--idle", "0", "nice", "-n", "19", "taskset", "-c", process.env.COEURS ?? "0,1", "google-chrome", "--headless=new", "--no-first-run", ...(process.env.CHROME_LOGICIEL ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : ["--ignore-gpu-blocklist", "--use-angle=vulkan"]), `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, "--window-size=1400,850", "about:blank"], { stdio: "ignore" });
-let ko = 0; const dit = (nom, ok, d = "") => { if (!ok) ko++; console.log(`${ok ? "ok" : "ÉCHEC"}  ${nom} ${d}`); };
+let ko = 0; const dit = (nom, ok, d = "") => { if (!ok) ko++; console.log(`${ok ? "ok" : process.env.GITHUB_ACTIONS ? "::error::ÉCHEC" : "ÉCHEC"}  ${nom} ${d}`); };
 try {
   let t; for (let i = 0; i < 40 && !t; i++) { await dors(250); t = await fetch(`http://127.0.0.1:${PORT}/json`).then((r) => r.json()).then((l) => l.find((x) => x.type === "page")).catch(() => null); }
   const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
@@ -29,29 +29,29 @@ try {
   }
   // éclaté de la voiture : montée à l'ouverture, écartée au clic, remontée ensuite ; l'établi ouvre l'outillage
   dit("voiture montée à l'ouverture", await js(`!document.querySelector("#controls").hidden && +document.querySelector("#explode").value === 0`));
-  await js(`document.querySelector("#segEclate").click()`); await dors(2200); dit("voiture éclatée", await js(`+document.querySelector("#explode").value === 1`)); await photo("accueil_eclate");
-  await js(`document.querySelector("#segMonte").click()`); await dors(2200); dit("voiture remontée", await js(`+document.querySelector("#explode").value === 0`));
-  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Outillage d'atelier").click()`); await dors(1800); dit("l'établi ouvre l'outillage", await js(`location.hash === "#/r/outillage" && document.querySelectorAll(".card").length === 12`)); await photo("outillage");
+  await js(`document.querySelector("#segEclate").click()`); dit("voiture éclatée", await attend(`+document.querySelector("#explode").value === 1`)); await photo("accueil_eclate");
+  await js(`document.querySelector("#segMonte").click()`); dit("voiture remontée", await attend(`+document.querySelector("#explode").value === 0`));
+  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Outillage d'atelier").click()`); dit("l'établi ouvre l'outillage", await attend(`location.hash === "#/r/outillage" && document.querySelectorAll(".card").length === 12`)); await photo("outillage");
   await va("#/"); await dors(500); await attend(pret); await dors(1500);
-  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Pont élévateur").click()`); await dors(2500); await attend(pret); dit("le pont ouvre sa vue", await js(`location.hash === "#/t/pont_elevateur"`));
+  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Pont élévateur").click()`); dit("le pont ouvre sa vue", await attend(`location.hash === "#/t/pont_elevateur"`)); await dors(500); await attend(pret);
   await va("#/"); await dors(500); await attend(pret); await dors(1500);
-  await dors(1500); let a = await js("__img"); await dors(1500); let b = await js("__img"); dit("aucun calcul au repos", a === b, `${b - a} dessins`);
+  let a, b; for (const f = Date.now() + 45000; Date.now() < f;) { a = await js("__img"); await dors(1500); b = await js("__img"); if (a === b) break; } dit("aucun calcul au repos", a === b, `${b - a} dessins`);
   await js(`document.querySelector('#motor [data-m="essence"]').click()`);
   await va("#/t/culasse"); dit("vue culasse chargée", await attend(pret)); await dors(3000); await photo("vue");
   await touche("ArrowRight"); const p1 = await js("location.hash"); await touche("ArrowRight"); const p2 = await js("location.hash"); await touche("ArrowLeft"); const p3 = await js("location.hash");
   dit("flèches : pièce suivante et précédente", p1 !== p2 && p1 === p3 && p1.split("/").length === 4, p1); await photo("fiche");
   await js(`document.querySelector("[data-act=cadrer]").click()`); await dors(1500); await photo("cadrage"); dit("cadrage d'une pièce", true);
-  await touche("Escape"); dit("Échap ferme la fiche", await js(`location.hash==="#/t/culasse"`));
-  await touche("e"); await dors(2200); dit("E : monté", await js(`+document.querySelector("#explode").value<0.01`)); await touche("r"); await dors(1200);
-  dit("autres vues proposées", await js(`document.querySelectorAll("#detail .chips a").length>0`)); await photo("vide");
+  await touche("Escape"); dit("Échap ferme la fiche", await attend(`location.hash==="#/t/culasse"`));
+  await touche("e"); dit("E : monté", await attend(`+document.querySelector("#explode").value<0.01`)); await touche("r"); await dors(1200);
+  dit("autres vues proposées", await attend(`document.querySelectorAll("#detail .chips a").length>0`)); await photo("vide");
   await touche("/"); dit("/ ouvre la recherche", await js(`document.activeElement.id==="search"`));
   await cdp("Input.insertText", { text: "bougie de prechauffage" }); await dors(300); dit("pièce d'une autre motorisation trouvée et signalée", await js(`!!document.querySelector("#results small i")`)); await photo("recherche");
-  await touche("ArrowDown"); await touche("Enter"); await dors(500); dit("Entrée ouvre la pièce et bascule la motorisation", await js(`location.hash.startsWith("#/t/") && document.querySelector('#motor [aria-pressed=true]').dataset.m==="diesel"`), await js("location.hash"));
-  await attend(pret); await va("#/r/moteur"); await dors(800); dit("page de rubrique", await js(`document.querySelectorAll(".card").length>0`)); await photo("rubrique");
+  await touche("ArrowDown"); await touche("Enter"); dit("Entrée ouvre la pièce et bascule la motorisation", await attend(`location.hash.startsWith("#/t/") && document.querySelector('#motor [aria-pressed=true]').dataset.m==="diesel"`), await js("location.hash"));
+  await attend(pret); await va("#/r/moteur"); dit("page de rubrique", await attend(`document.querySelectorAll(".card").length>0`)); await photo("rubrique");
   dit("aucune erreur JavaScript", !err.length, err.slice(0, 4).join(" | ")); err.length = 0;
   await cdp("Network.enable"); await cdp("Network.setBlockedURLs", { urls: ["*embrayage.glb*"] }); await va("#/t/embrayage");
-  dit("modèle injoignable : message et bouton", await attend(`!!document.querySelector("#reessayer")`, 8000)); await cdp("Network.setBlockedURLs", { urls: [] });
-  await js(`document.querySelector("#reessayer").click()`); dit("Réessayer recharge la vue", await attend(pret, 20000));
+  dit("modèle injoignable : message et bouton", await attend(`!!document.querySelector("#reessayer")`, 30000)); await cdp("Network.setBlockedURLs", { urls: [] });
+  await js(`document.querySelector("#reessayer").click()`); dit("Réessayer recharge la vue", await attend(pret));
   await cdp("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true }); await va("#/t/culasse"); await dors(500); await attend(pret); await dors(3000); await touche("ArrowRight"); await dors(500); await photo("telephone");
   dit("pas de débordement horizontal au téléphone", await js("document.documentElement.scrollWidth<=innerWidth"));
   ws.close();

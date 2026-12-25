@@ -536,11 +536,6 @@
    "id": "interface_obd",
    "libelle": "Interface de diagnostic OBD",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Lecteur de codes autonome (fonctions OBD réglementaires)",
@@ -844,11 +839,6 @@
    "id": "tablette",
    "libelle": "Tablette de diagnostic multimarque",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Tablette avec interface sans fil séparée",
@@ -1052,11 +1042,6 @@
    "id": "multimetre",
    "libelle": "Multimètre numérique",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Multimètre automobile (régime, rapport cyclique, température)",
@@ -1299,11 +1284,6 @@
    "id": "cordons",
    "libelle": "Jeu de cordons et pointes de touche",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Pointes de touche à capuchon CAT III / CAT IV",
@@ -1396,11 +1376,6 @@
    "id": "pince_amperemetrique",
    "libelle": "Pince ampèremétrique",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Pince multimètre courant continu et alternatif (effet Hall)",
@@ -1624,11 +1599,6 @@
    "id": "oscilloscope",
    "libelle": "Oscilloscope automobile",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Tablette oscilloscope 2 ou 4 voies",
@@ -1891,11 +1861,6 @@
    "id": "testeur_batterie",
    "libelle": "Testeur de batterie",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Testeur par conductance (batteries plomb, EFB, AGM, gel)",
@@ -2159,11 +2124,6 @@
    "id": "lampe_temoin",
    "libelle": "Lampe témoin 12 V",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Lampe à ampoule (6 à 24 V)",
@@ -2285,11 +2245,6 @@
    "id": "endoscope",
    "libelle": "Endoscope d'inspection",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Appareil autonome à écran",
@@ -2620,11 +2575,6 @@
    "id": "mainteneur_tension",
    "libelle": "Chargeur-mainteneur de tension",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Alimentation stabilisée pour reprogrammation (de l'ordre de 50 à 120 A)",

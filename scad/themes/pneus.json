@@ -447,7 +447,7 @@
    "vendable": false,
    "precision": "205 = largeur de section (mm) ; 55 = hauteur du flanc en % de la largeur (environ 113 mm) ; R = structure radiale ; 16 = diamètre de jante (pouces) ; 91 = indice de charge (615 kg par pneu) ; H = indice de vitesse (210 km/h ; V = 240 km/h) ; XL = charge renforcée ; HL = charge haute (véhicules électriques lourds) ; DOT … 2526 = fabriqué la 25e semaine de 2026",
    "position": "Flancs du pneu",
-   "conseil": "Loi Montagne (France) : du 1er novembre au 31 mars, dans les communes fixées par arrêté préfectoral (34 départements), pneus hiver sur les 4 roues ou chaînes ou chaussettes à neige à bord pour 2 roues motrices. Depuis le 1er novembre 2024, seul le symbole 3PMSF (montagne à trois pics et flocon) vaut équipement hiver : M+S seul ne suffit plus ; amende prévue de 135 € et immobilisation possible. Âge du pneu : 4 derniers chiffres du code DOT (semaine puis année).",
+   "conseil": "Loi Montagne (France) : du 1er novembre au 31 mars, dans les communes fixées par arrêté préfectoral (34 départements), pneus hiver sur les 4 roues ou chaînes ou chaussettes à neige à bord pour 2 roues motrices. Depuis le 1er novembre 2024, seul le symbole 3PMSF (montagne à trois pics et flocon) vaut équipement hiver : M+S seul ne suffit plus ; l'obligation est en vigueur, mais aucune amende ne s'applique tant que le décret qui la fixe n'est pas paru. Âge du pneu : 4 derniers chiffres du code DOT (semaine puis année).",
    "associees": [
     "pneu"
    ],

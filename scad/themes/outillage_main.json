@@ -231,11 +231,6 @@
    "id": "servante",
    "libelle": "Servante d'atelier",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Servante de 5 à 8 tiroirs, vide",
@@ -700,11 +695,6 @@
    "id": "mousses",
    "libelle": "Modules de mousse à deux couleurs",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Module d'un tiers de tiroir",
@@ -877,11 +867,6 @@
    "id": "cles_mixtes",
    "libelle": "Clés mixtes",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Clé mixte à œil coudé de 15°",
@@ -977,11 +962,6 @@
    "id": "cliquet",
    "libelle": "Cliquets réversibles",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Cliquet 1/4 pouce",
@@ -1184,11 +1164,6 @@
    "id": "douilles",
    "libelle": "Douilles à main",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Douille 6 pans",
@@ -1254,11 +1229,6 @@
    "id": "rallonges",
    "libelle": "Rallonge et cardan",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Rallonge de 50 à 250 mm",
@@ -1323,11 +1293,6 @@
    "id": "tournevis",
    "libelle": "Tournevis",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Tournevis fente",
@@ -1543,11 +1508,6 @@
    "id": "embouts",
    "libelle": "Embouts et porte-embouts",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Embout PH, PZ ou fente",
@@ -1710,11 +1670,6 @@
    "id": "pinces",
    "libelle": "Pinces : universelle, coupante, multiprise",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Pince universelle",
@@ -1840,11 +1795,6 @@
    "id": "pince_circlips",
    "libelle": "Pince à circlips",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Pour circlips extérieurs (arbre), droite ou coudée",
@@ -1936,11 +1886,6 @@
    "id": "marteaux",
    "libelle": "Marteau rivoir et maillet",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Marteau rivoir (200 à 1 000 g)",
@@ -2035,11 +1980,6 @@
    "id": "chasse_goupilles",
    "libelle": "Chasse-goupilles, pointeau et burin",
    "vendable": true,
-   "motorisations": [
-    "essence",
-    "diesel",
-    "electrique"
-   ],
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Chasse-goupille cylindrique",

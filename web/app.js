@@ -460,7 +460,7 @@ function buildLegend() {
   }
   $("#panelEyebrow").textContent = "Nomenclature";
   const ip = interactiveParts();
-  $("#panelCount").textContent = `${ip.filter((p) => p.vendable).length} familles de pièces`;
+  $("#panelCount").textContent = ((n) => `${n} famille${n > 1 ? "s" : ""} de pièces`)(ip.filter((p) => p.vendable).length);
   for (const p of ip) {
     const li = document.createElement("li");
     li.innerHTML = `<span class="num ${p.vendable ? "" : "ctx"}">${esc(p.num)}</span><span class="lib">${esc(p.libelle)}</span>` +
@@ -907,7 +907,8 @@ const ANCIENNES = { carrosserie_ouvrants: "carrosserie_capot", eclairage: "eclai
 function pageTheme(tid, pid) {
   if (ANCIENNES[tid]) return location.replace(`#/t/${ANCIENNES[tid]}`);
   const r = rubriqueOfTheme.get(tid);
-  if (!themeById.has(tid) || !r) return (location.hash = "#/");
+  // vue annoncée mais pas encore faite : sa rubrique, où elle porte « Bientôt disponible » ; adresse inconnue : l'accueil
+  if (!themeById.has(tid) || !r) return location.replace(`#/${r && !themeById.has(tid) ? `r/${r.id}` : ""}`);
   alignMotor(r, r.themes.find((x) => x.id === tid), pieceDe(tid, pid));
   const th = pourMoteur(themeById.get(tid));
   show3d(true);
@@ -954,17 +955,23 @@ function buildIndex() {
   }
 }
 const results = $("#results");
+// mots courants de l'atelier, traduits vers les libellés du site
+const ATELIER = { fap: "filtre a particules", clim: "climatisation", valise: "diagnostic", adblue: "aus 32", cata: "catalyseur", spi: "joint spi", amorto: "amortisseur", alterno: "alternateur" };
 $("#search").addEventListener("input", (e) => {
-  const q = norm(e.target.value).trim();
+  const brut = norm(e.target.value).trim(), q = ATELIER[brut] ?? brut;
   if (q.length < 2) { results.hidden = true; return; }
   const words = q.split(/\s+/);
   // classement : libellé qui commence par la recherche, puis libellé qui contient tous les mots, puis le reste ; à égalité, la motorisation choisie d'abord
-  const rank = (x) => { const l = norm(x.p.libelle); return l.startsWith(q) ? 0 : words.every((w) => l.includes(w)) ? 1 : l.startsWith(words[0]) ? 2 : 3; };
+  const mot = (s, w) => new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(s);
+  const rank = (x) => { const l = norm(x.p.libelle), s = norm((x.p.sous_familles ?? []).join(" ")); return l.startsWith(q) ? 0 : words.every((w) => mot(l, w)) ? 1 : words.every((w) => l.includes(w)) ? 2 : words.every((w) => mot(norm(x.t.titre), w)) ? 3 : words.every((w) => mot(`${l} ${s}`, w)) ? 4 : 5; };
+  // les rubriques et les vues d'abord : « freinage » mène au freinage avant de mener à une plaquette
+  const lieux = [...rubriquesMotor().map((r) => ({ h: `#/r/${r.id}`, n: rTitre(r), d: "Rubrique" })), ...rubriquesMotor().flatMap((r) => themesMotor(r).filter((t) => themeById.has(t.id)).map((t) => ({ h: `#/t/${t.id}`, n: t.titre, d: `Vue éclatée · ${rTitre(r)}` })))]
+    .filter((x) => words.every((w) => mot(norm(x.n), w))).slice(0, 5);
   const hits = index.filter((x) => words.every((w) => x.hay.includes(w)))
                     .sort((a, b) => rank(a) - rank(b) || !!a.autre - !!b.autre || a.p.libelle.localeCompare(b.p.libelle, "fr")).slice(0, 30);
-  results.innerHTML = hits.length ? hits.map((x) =>
+  results.innerHTML = hits.length || lieux.length ? lieux.map((x) => `<li data-href="${esc(x.h)}"><b>${esc(x.n)}</b><small>${esc(x.d)}</small></li>`).join("") + hits.map((x) =>
     `<li data-href="#/t/${esc(x.t.id)}/${esc(x.p.id)}"><b>${esc(x.p.libelle)}</b><small>${x.autre ? `<i>${esc(x.autre)}</i> · ` : ""}${esc(x.r.titre)} › ${esc(x.t.titre)}${x.p.precision ? " · " + esc(x.p.precision) : ""}</small></li>`).join("")
-    : `<li><small>Aucune pièce trouvée.</small></li>`;
+    : `<li><small>Aucun résultat.</small></li>`;
   results.hidden = false;
   results.querySelectorAll("li[data-href]").forEach((li) => (li.onclick = () => { location.hash = li.dataset.href; results.hidden = true; e.target.value = ""; e.target.blur(); }));
 });

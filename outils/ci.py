@@ -45,7 +45,7 @@ def site(d):
         else: shutil.copy(f"{W}/thumbs/{i}.webp", f"{d}/thumbs/")
     shutil.copy(f"{W}/thumbs/.empreintes.json", f"{d}/thumbs/"); shutil.copy(f"{W}/site.json", d); shutil.copy(f"{R}/LICENSE", d)
     json.dump(m, open(f"{d}/themes.json", "w"), ensure_ascii=False, separators=(",", ":")); json.dump(g, open(f"{d}/empreintes.json", "w"), indent=0)
-    for f in ("matieres.js", "style.css", "theme-init.js"): shutil.copy(f"{W}/{f}", d)
+    for f in ("matieres.js", "style.css", "theme-init.js", "apercu.jpg"): shutil.copy(f"{W}/{f}", d)
     v = lambda f: sha(lire(f"{d}/{f}"))[:10]                                # une empreinte dans l'adresse : jamais un ancien script avec une page neuve
     open(f"{d}/app.js", "w").write(open(f"{W}/app.js").read().replace("./matieres.js", f"./matieres.js?v={v('matieres.js')}"))
     s = open(f"{W}/index.html").read()

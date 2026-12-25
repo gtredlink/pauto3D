@@ -285,7 +285,7 @@
     "Module neuf",
     "Module reconditionné (selon constructeur)"
    ],
-   "precision": "Module de cellules lithium-ion (prismatiques, poches ou cylindriques selon le pack) avec plaques d'extrémité et sangles ; 8 à 16 modules selon le pack. Modèle représenté : 12 modules de 12 cellules prismatiques",
+   "precision": "Module de cellules lithium-ion (prismatiques, poches ou cylindriques selon le pack) avec plaques d'extrémité et sangles ; 8 à 16 modules selon le pack. Une batterie dite 400 V compte 96 à 108 cellules en série. Modèle simplifié : 12 modules de 12 cellules prismatiques, sans représenter le couplage réel",
    "qte": "12",
    "position": "Sur la plaque de refroidissement, en deux rangées",
    "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
@@ -660,7 +660,12 @@
      "mat": "batterie_traction_bac",
      "label": "Bac inférieur (structure, non vendu seul)"
     }
-   ]
+   ],
+   "selon": {
+    "hybride": {
+     "precision": "Pack complet : 1 à 2 kWh pour un hybride non rechargeable, 13 à 21 kWh pour un rechargeable, sous 200 à 360 V ; vendu complet, neuf ou reconditionné. Représenté : un grand pack de voiture électrique, au même principe de montage"
+    }
+   }
   }
  ]
 }

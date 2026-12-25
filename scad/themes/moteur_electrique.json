@@ -216,7 +216,7 @@
    "precision": "Flasque aluminium : porte le roulement arrière, le résolveur et les deux embouts de liquide ; ses canaux alimentent la chemise du carter",
    "qte": "1",
    "position": "Extrémité droite du moteur",
-   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension. Au remontage : joints toriques des passages de liquide neufs.",
+   "conseil": "En général non vendu seul ; montré pour comprendre l'ensemble. Au remontage : joints toriques des passages de liquide neufs.",
    "associees": [
     "resolveur",
     "roulements"
@@ -267,7 +267,7 @@
    "precision": "Résolveur à réluctance variable : stator bobiné fixé au flasque, rotor festonné sur l'arbre (4 lobes pour 4 paires de pôles) ; donne la position exacte du rotor à l'onduleur",
    "qte": "1",
    "position": "Derrière le roulement arrière, sous le couvercle du flasque",
-   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension. Après toute dépose : apprentissage du décalage angulaire au diagnostic, sinon perte de couple et défaut moteur.",
+   "conseil": "En général non vendu seul ; montré pour comprendre l'ensemble. Après toute dépose : apprentissage du décalage angulaire au diagnostic, sinon perte de couple et défaut moteur.",
    "associees": [
     "flasque",
     "rotor"
@@ -405,7 +405,7 @@
    "precision": "Paquet de tôles en 4 tronçons décalés, 8 pôles à aimants permanents en V, arbre creux à cannelures intérieures côté réducteur. Variante B : cage en aluminium coulé, barres inclinées et anneaux de court-circuit, sans aimant",
    "qte": "1",
    "position": "Dans le stator",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Aimants puissants : outillage de dépose dédié, jamais à la main.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Aimants puissants : outillage de dépose dédié, jamais à la main.",
    "associees": [
     "stator",
     "roulements",
@@ -469,7 +469,7 @@
    "precision": "Paquet de tôles à 48 encoches, 4 conducteurs rectangulaires par encoche (96 épingles). Côté réducteur : têtes pliées ; côté flasque : extrémités vrillées puis soudées deux à deux, avec les départs de phase U, V, W",
    "qte": "1",
    "position": "Fretté dans la chemise du carter moteur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "moteur",
     "rotor"
@@ -794,7 +794,7 @@
    "precision": "Deux trains à denture hélicoïdale : 21/76 puis 22/57 dents, soit environ 9,4:1 (8 à 11:1 courant). L'arbre primaire, cannelé dans l'arbre du rotor, tourne dans ses propres roulements",
    "qte": "1 jeu",
    "position": "Dans le carter de réducteur",
-   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "conseil": "En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "reducteur",
     "differentiel"
@@ -835,7 +835,7 @@
    "precision": "Boîtier de différentiel à fenêtres, couronne de 57 dents vissée, deux satellites et deux planétaires, roulements",
    "qte": "1",
    "position": "Bas arrière du réducteur, sorties vers les transmissions",
-   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "conseil": "En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "reducteur",
     "joints"

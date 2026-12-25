@@ -108,7 +108,7 @@
    "precision": "Couvercle aluminium vissé sur joint, étiquette de danger haute tension",
    "qte": "1",
    "position": "Dessus de l'onduleur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "onduleur"
    ],
@@ -158,7 +158,7 @@
    "precision": "Calculateur de l'onduleur et pilotes de grille des modules de puissance, sur entretoises",
    "qte": "1",
    "position": "Sous le couvercle",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "onduleur",
     "modules"
@@ -194,7 +194,7 @@
    "precision": "Barre continue feuilletée (+ et −) du condensateur aux modules, 3 barres de phase vers les bornes du moteur, capteurs de courant sur les phases",
    "qte": "1 jeu",
    "position": "Dans l'onduleur ; les barres de phase traversent le fond vers la boîte à bornes du moteur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Couples de serrage des barres selon le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Couples de serrage des barres selon le constructeur.",
    "associees": [
     "onduleur",
     "modules",
@@ -241,7 +241,7 @@
    "precision": "Semi-conducteurs de puissance qui découpent le courant continu en triphasé : IGBT silicium (400 V) ou MOSFET carbure de silicium (surtout 800 V). Modèle représenté : 3 demi-ponts (un par phase) ; un module « six interrupteurs » unique sur d'autres onduleurs",
    "qte": "3 (ou 1)",
    "position": "Sur la plaque froide de l'onduleur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Pâte ou film thermique neuf si une réparation est prévue par le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Pâte ou film thermique neuf si une réparation est prévue par le constructeur.",
    "associees": [
     "onduleur",
     "barres"
@@ -266,7 +266,7 @@
    "precision": "Bloc de condensateurs à film qui lisse la tension continue ; il garde une charge dangereuse après la coupure",
    "qte": "1",
    "position": "Dans l'onduleur, côté entrée continue",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Respecter le délai de décharge du constructeur avant ouverture.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Respecter le délai de décharge du constructeur avant ouverture.",
    "associees": [
     "onduleur",
     "barres"
