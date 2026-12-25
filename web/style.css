@@ -322,3 +322,16 @@ html:has(body.dark) { color-scheme: dark; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
 
 @media (max-width: 640px) { #results { position: fixed; top: 58px; left: 8px; right: 8px; width: auto; } }      /* résultats sur toute la largeur du téléphone */
+
+#avis3d { display: none; position: absolute; left: 0; right: 0; top: 34%; margin: 0; padding: 0 24px; text-align: center; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+body.sans3d #avis3d { display: block; }
+body.sans3d #labels, body.sans3d #leaders, body.sans3d #controls, body.sans3d #stage canvas { visibility: hidden !important; }
+@media (min-width: 961px) { body.sans3d #avis3d { right: 370px; } }
+@media (max-width: 640px) {                                    /* fiche ouverte au téléphone : tout le volet pour elle, la pièce reste visible au-dessus */
+  body.fiche #panel { height: 62%; }
+  body.fiche #panel > :not(#detail) { display: none; }
+  body.fiche #detail { max-height: none; flex: 1; border-top: 0; }
+  body.fiche #detail .fiche-nav { position: sticky; top: -12px; z-index: 1; }
+  body.fiche #detail .fiche-nav button { background: color-mix(in srgb, var(--ink) 14%, var(--canvas)); }
+  body.fiche #controls { display: none; }
+}

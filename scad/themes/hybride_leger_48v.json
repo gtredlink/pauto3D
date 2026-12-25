@@ -1,0 +1,1437 @@
+{
+ "id": "hybride_leger_48v",
+ "titre": "Hybride léger 48 V : alterno-démarreur, batterie et convertisseur",
+ "scad": "hybride_leger_48v.scad",
+ "camera": [
+  -0.9,
+  -0.8,
+  0.62
+ ],
+ "materiaux": {
+  "hybride_leger_48v_violet": {
+   "color": [
+    0.4,
+    0.13,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_noir48": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_rouge": {
+   "color": [
+    0.62,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_cuivre": {
+   "color": [
+    0.8,
+    0.45,
+    0.24
+   ],
+   "metalness": 1,
+   "roughness": 0.32
+  },
+  "hybride_leger_48v_tole": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1,
+   "roughness": 0.38
+  },
+  "hybride_leger_48v_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "hybride_leger_48v_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "hybride_leger_48v_carte": {
+   "color": [
+    0.04,
+    0.3,
+    0.16
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_puce": {
+   "color": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "metalness": 0.1,
+   "roughness": 0.35
+  },
+  "hybride_leger_48v_condo": {
+   "color": [
+    0.12,
+    0.16,
+    0.24
+   ],
+   "metalness": 0.3,
+   "roughness": 0.35
+  },
+  "hybride_leger_48v_bac48": {
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_couvercle48": {
+   "color": [
+    0.6,
+    0.62,
+    0.65
+   ],
+   "metalness": 0.7,
+   "roughness": 0.42
+  },
+  "hybride_leger_48v_element": {
+   "color": [
+    0.23,
+    0.45,
+    0.66
+   ],
+   "metalness": 0.25,
+   "roughness": 0.38
+  },
+  "hybride_leger_48v_etiquette": {
+   "color": [
+    0.4,
+    0.13,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_marquage": {
+   "color": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_leger_48v_contacteur": {
+   "color": [
+    0.85,
+    0.83,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_fusible": {
+   "color": [
+    0.86,
+    0.62,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "hybride_leger_48v_ferrite": {
+   "color": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6
+  },
+  "hybride_leger_48v_carbone": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "hybride_leger_48v_bac12": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_bouchons12": {
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_plomb": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.8,
+   "roughness": 0.5
+  },
+  "hybride_leger_48v_etiquette12": {
+   "color": [
+    0.05,
+    0.22,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.22
+  },
+  "hybride_leger_48v_ctx_poulie": {
+   "color": [
+    0.36,
+    0.37,
+    0.39
+   ],
+   "metalness": 1,
+   "roughness": 0.42
+  },
+  "hybride_leger_48v_flux_vert": {
+   "color": [
+    0.1,
+    0.62,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_flux_orange": {
+   "color": [
+    0.95,
+    0.45,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_leger_48v_flux_bleu": {
+   "color": [
+    0.1,
+    0.42,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  }
+ },
+ "sources": [
+  {
+   "titre": "Fédération allemande de l'industrie électrique, guide des réseaux 48 V : plages de tension VDA 320, masses séparées, machines à courroie (p. 10, 11, 15 et 20, figures regardées)",
+   "url": "https://www.zvei.org/fileadmin/user_upload/Presse_und_Medien/Publikationen/2016/april/48-Volt_Electrical_Systems_-_A_Key_Technology_Paving_the_Road_to_Electric_Mobility/48-Volt-Electrical-Systems-Electric-Mobility-engl-2016.pdf"
+  },
+  {
+   "titre": "Équipementier, bulletin de montage d'un alterno-démarreur 48 V : ordre de dépose, bornes, courroie neuve (figures regardées)",
+   "url": "https://thegrouptrainingacademy.com/wp-content/uploads/sites/2/2024/10/TSB-VSA-VES-052021-01-48V-IBSG-Fitting-Instructions.pdf"
+  },
+  {
+   "titre": "Équipementier, fiche d'alterno-démarreur 48 V : puissances",
+   "url": "https://www.valeo.com/en/catalogue/pts/48v-belt-starter-generator-ibsg/"
+  },
+  {
+   "titre": "x-engineer : puissances de pointe et continues",
+   "url": "https://x-engineer.org/?p=2512"
+  },
+  {
+   "titre": "INRS, fiche ED 6423 : 60 V continu, 180 Ah, formation et habilitation",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6423.pdf"
+  },
+  {
+   "titre": "INRS, habilitation électrique : seuils généraux de 60 V continu et 180 Ah, NF C 18-550 pour les véhicules",
+   "url": "https://www.inrs.fr/risques/electriques/habilitation-electrique.html"
+  },
+  {
+   "titre": "I-CAR : câbles et étiquettes 48 V violets, premier constructeur",
+   "url": "https://rts.i-car.com/crn-1997.html"
+  },
+  {
+   "titre": "I-CAR : câbles 48 V violets, second constructeur ; ordre de coupure 48 V puis 12 V",
+   "url": "https://rts.i-car.com/crn-2034.html"
+  },
+  {
+   "titre": "Atelier spécialisé : capacité, tensions, convertisseur, adaptation après remplacement",
+   "url": "https://kfz-dietrich.com/blog/48-volt-bordnetz-mild-hybrid-werkstatt-diagnose/"
+  },
+  {
+   "titre": "Agence américaine de l'environnement, article SAE 2018-01-0433 : batterie 8 Ah, 0,4 kWh",
+   "url": "https://www.epa.gov/sites/production/files/2018-10/documents/sae-paper-2018-01-0433.pdf"
+  },
+  {
+   "titre": "Avnet : démarreur 12 V conservé pour le froid",
+   "url": "https://www.avnet.com/americas/resources/article/not-just-a-stopgap-how-48v-mild-hybrid-systems-boost-performance"
+  },
+  {
+   "titre": "Brevet : tendeur à deux bras pour alterno-démarreur",
+   "url": "https://patents.google.com/patent/US9625013"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "flux",
+   "num": 1,
+   "libelle": "Chemin de l'énergie (repère de lecture)",
+   "vendable": false,
+   "precision": "Vert : au lever de pied et au freinage, les roues entraînent le moteur, la courroie entraîne la machine, qui charge la batterie 48 V. Orange : la batterie 48 V alimente la machine, qui relance le moteur chaud ou l'aide à l'accélération. Bleu : le convertisseur abaisse le 48 V et remplace la charge de l'alternateur",
+   "conseil": "Lecture d'une panne : le voyant de batterie 12 V peut s'allumer alors que la batterie 12 V est bonne. Remonter le chemin bleu : batterie 48 V, convertisseur, câble de sortie, puis batterie 12 V. Plus d'arrêt et de relance automatiques ni d'assistance : remonter le chemin orange, courroie et tendeur compris.",
+   "associees": [
+    "alterno_demarreur",
+    "batterie_48v",
+    "dcdc",
+    "batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_flux_recup();",
+     "mat": "hybride_leger_48v_flux_vert",
+     "label": "Récupération : roues, courroie, alterno-démarreur, batterie 48 V",
+     "variante": true
+    },
+    {
+     "call": "hl_flux_relance();",
+     "mat": "hybride_leger_48v_flux_orange",
+     "label": "Relance et assistance : batterie 48 V, alterno-démarreur, courroie, vilebrequin",
+     "variante": true
+    },
+    {
+     "call": "hl_flux_12v();",
+     "mat": "hybride_leger_48v_flux_bleu",
+     "label": "Réseau 12 V : batterie 48 V, convertisseur, batterie 12 V, démarreur et équipements",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "courroie_poly_v",
+   "num": 2,
+   "libelle": "Courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante (courroie seule ou kit)",
+   "sous_familles": [
+    "Courroie renforcée pour alterno-démarreur",
+    "Kit courroie et galets",
+    "Kit courroie, tendeur double effet et galets"
+   ],
+   "precision": "Transmet le couple dans les deux sens : elle est tirée par le vilebrequin en charge, puis par la machine à la relance. Version renforcée, 6 à 8 nervures (profil PK) selon moteur ; pas de 3,56 mm. Modèle représenté : 6 nervures, environ 1 080 mm",
+   "qte": "1",
+   "position": "Façade accessoires, côté distribution",
+   "conseil": "Ne jamais monter une courroie d'accessoires ordinaire de même longueur : suivre la référence prévue pour l'alterno-démarreur. Courroie neuve conseillée à chaque dépose de la machine. La remplacer avec son tendeur si elle est craquelée, lustrée ou bruyante à la relance. Couper le contact et neutraliser le 48 V avant d'approcher les mains : le moteur peut se relancer seul.",
+   "associees": [
+    "galet_tendeur",
+    "alterno_demarreur"
+   ],
+   "explode": [
+    -95,
+    0,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "hl_courroie();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "galet_tendeur",
+   "num": 3,
+   "libelle": "Galet tendeur, courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Tendeur double effet à deux galets, porté par la machine",
+    "Tendeur double effet à deux bras, porté par le moteur",
+    "Tendeur hydraulique renforcé"
+   ],
+   "precision": "Tendeur à double effet : le brin mou change de côté quand la machine passe de la charge à la relance, un galet doit donc tendre chaque brin. Modèle représenté : deux bras coaxiaux à la machine, réunis par un ressort, galets Ø 60 mm",
+   "qte": "1 tendeur, 2 galets",
+   "position": "Autour de la poulie de l'alterno-démarreur, galets appuyés sur le dos de la courroie",
+   "conseil": "Bloquer les bras avec la pige ou l'outil prévu avant de déposer la courroie ; ne jamais les libérer courroie déposée. À remplacer avec la courroie si un galet grogne, si un bras bat ou a du jeu, si la courroie siffle à la relance. Un simple tendeur à un galet ne le remplace pas.",
+   "associees": [
+    "courroie_poly_v",
+    "alterno_demarreur"
+   ],
+   "explode": [
+    -255,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "hl_tendeur_caches();",
+     "mat": "hybride_leger_48v_plastique",
+     "label": "Caches et vis des galets",
+     "explode": [
+      -400,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_vis();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Caches et vis des galets",
+     "explode": [
+      -370,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_galets();",
+     "mat": "acier",
+     "label": "Galets et roulements",
+     "explode": [
+      -325,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_roulements();",
+     "mat": "acier_poli",
+     "label": "Galets et roulements",
+     "explode": [
+      -325,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_ressort();",
+     "mat": "acier_noir",
+     "label": "Ressort : tire les deux bras l'un vers l'autre",
+     "explode": [
+      -280,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_bras_a();",
+     "mat": "alu_fonderie",
+     "label": "Bras du galet côté vilebrequin",
+     "explode": [
+      -255,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_bras_b();",
+     "mat": "alu_fonderie",
+     "label": "Bras du galet côté compresseur",
+     "explode": [
+      -222,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_vis_socle();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Socle fixé sur l'alterno-démarreur",
+     "explode": [
+      -190,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tendeur_socle();",
+     "mat": "acier",
+     "label": "Socle fixé sur l'alterno-démarreur",
+     "explode": [
+      -190,
+      0,
+      230
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alterno_demarreur",
+   "num": 4,
+   "libelle": "Alterno-démarreur 48 V",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur, neuf ou en échange standard",
+   "sous_familles": [
+    "À rotor à griffes, refroidi par air",
+    "À rotor à griffes ou à aimants, refroidi par eau",
+    "À induction"
+   ],
+   "precision": "Remplace l'alternateur : génératrice en récupération, moteur à la relance et à l'assistance. Ordre de grandeur : 10 à 15 kW en pointe, 2 à 3,5 kW en continu. Onduleur intégré à l'arrière : il redresse le courant en charge et alimente le stator en moteur. Modèle représenté : rotor à griffes, refroidi par air",
+   "qte": "1",
+   "position": "Façade accessoires, à la place de l'alternateur",
+   "conseil": "Dépose : contact coupé, borne négative 12 V débranchée en premier, puis liaison 12 V du bloc 48 V, puis bornes 48 V, à isoler ; contrôler l'absence de tension sur la machine au multimètre. Poulie fixe : une poulie roue libre d'alternateur interdirait la relance. L'onduleur ne se vend pas seul en général. Avant de condamner la machine : courroie, tendeur, serrage des bornes, tension 48 V et lecture des défauts. Remplacement : apprentissage au diagnostic selon le constructeur.",
+   "associees": [
+    "courroie_poly_v",
+    "galet_tendeur",
+    "cables_48v",
+    "batterie_48v"
+   ],
+   "explode": [
+    0,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "hl_poulie_ecrou();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Poulie fixe et écrou",
+     "explode": [
+      -165,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_poulie();",
+     "mat": "acier",
+     "label": "Poulie fixe et écrou",
+     "explode": [
+      -165,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_palier_avant();",
+     "mat": "alu_fonderie",
+     "label": "Palier avant et pattes de fixation",
+     "explode": [
+      -125,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_tirants();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Palier avant et pattes de fixation",
+     "explode": [
+      -125,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_rotor_griffes();",
+     "mat": "hybride_leger_48v_tole",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_rotor_bobine();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_rotor_ventilateurs();",
+     "mat": "acier",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_arbre();",
+     "mat": "acier_poli",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_roulements();",
+     "mat": "acier_poli",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_bagues();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Rotor à griffes",
+     "explode": [
+      -25,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_stator_toles();",
+     "mat": "hybride_leger_48v_tole",
+     "label": "Stator bobiné",
+     "explode": [
+      160,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_stator_bobinage();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Stator bobiné",
+     "explode": [
+      160,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_palier_arriere();",
+     "mat": "alu_fonderie",
+     "label": "Palier arrière",
+     "explode": [
+      240,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_dissipateur();",
+     "mat": "alu_fonderie",
+     "label": "Onduleur : dissipateur et modules de puissance",
+     "explode": [
+      292,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_modules();",
+     "mat": "hybride_leger_48v_puce",
+     "label": "Onduleur : dissipateur et modules de puissance",
+     "explode": [
+      292,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_pattes();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Onduleur : dissipateur et modules de puissance",
+     "explode": [
+      292,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_carte();",
+     "mat": "hybride_leger_48v_carte",
+     "label": "Onduleur : carte de commande et condensateurs",
+     "explode": [
+      342,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_condensateurs();",
+     "mat": "hybride_leger_48v_condo",
+     "label": "Onduleur : carte de commande et condensateurs",
+     "explode": [
+      342,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_puces();",
+     "mat": "hybride_leger_48v_puce",
+     "label": "Onduleur : carte de commande et condensateurs",
+     "explode": [
+      342,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_balais_support();",
+     "mat": "hybride_leger_48v_plastique",
+     "label": "Porte-balais",
+     "explode": [
+      374,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_balais();",
+     "mat": "hybride_leger_48v_carbone",
+     "label": "Porte-balais",
+     "explode": [
+      374,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_capot();",
+     "mat": "hybride_leger_48v_plastique",
+     "label": "Capot arrière, bornes 48 V et connecteur",
+     "explode": [
+      425,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_isolant_plus();",
+     "mat": "hybride_leger_48v_rouge",
+     "label": "Capot arrière, bornes 48 V et connecteur",
+     "explode": [
+      425,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_isolant_moins();",
+     "mat": "hybride_leger_48v_noir48",
+     "label": "Capot arrière, bornes 48 V et connecteur",
+     "explode": [
+      425,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "hl_ond_goujons();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Capot arrière, bornes 48 V et connecteur",
+     "explode": [
+      425,
+      0,
+      230
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batterie_48v",
+   "num": 5,
+   "libelle": "Batterie 48 V lithium-ion",
+   "vendable": true,
+   "canal": "Réseau constructeur le plus souvent ; reprise et transport réglementés (lithium)",
+   "sous_familles": [
+    "Batterie 48 V seule",
+    "Bloc batterie 48 V et convertisseur réunis"
+   ],
+   "precision": "Petite réserve tampon : 8 à 12 Ah, soit environ 0,4 à 0,6 kWh ; 12 à 14 éléments en série selon la chimie. Tension de service : 36 à 52 V, 54 V au plus pendant une récupération. Elle contient sa carte de gestion, un contacteur, un fusible et un capteur de courant. Modèle représenté : 12 éléments, 8 Ah",
+   "qte": "1",
+   "position": "Sous un siège, dans le coffre ou sous le plancher ; rapprochée du moteur sur cette vue",
+   "conseil": "Ne jamais l'ouvrir, la court-circuiter ni la charger avec un chargeur 12 V. Habilitation : les seuils généraux de l'INRS sont 60 V continu et 180 Ah, et le 48 V reste au-dessous ; mais l'INRS la demande aussi à qui travaille sur l'équipement électrique d'un véhicule. L'employeur évalue le risque, forme et habilite selon l'opération et la NF C18-550. Arc et court-circuit restent dangereux : outils isolés, lunettes, bagues et montre retirées. Remplacement : référence d'origine et adaptation au diagnostic. Bac gonflé ou choqué : isoler dehors et suivre la procédure lithium.",
+   "associees": [
+    "cables_48v",
+    "dcdc",
+    "alterno_demarreur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_b48_couvercle();",
+     "mat": "hybride_leger_48v_couvercle48",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "hl_b48_couvercle_vis();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "hl_b48_barrettes();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Barrettes de liaison en série",
+     "explode": [
+      0,
+      0,
+      78
+     ]
+    },
+    {
+     "call": "hl_b48_elements();",
+     "mat": "hybride_leger_48v_element",
+     "label": "Éléments lithium-ion en série",
+     "explode": [
+      0,
+      0,
+      42
+     ]
+    },
+    {
+     "call": "hl_b48_bornes();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Éléments lithium-ion en série",
+     "explode": [
+      0,
+      0,
+      42
+     ]
+    },
+    {
+     "call": "hl_b48_carte();",
+     "mat": "hybride_leger_48v_carte",
+     "label": "Carte de gestion de la batterie",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_b48_carte_puces();",
+     "mat": "hybride_leger_48v_puce",
+     "label": "Carte de gestion de la batterie",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_b48_contacteur();",
+     "mat": "hybride_leger_48v_contacteur",
+     "label": "Contacteur et fusible 48 V",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_fusible();",
+     "mat": "hybride_leger_48v_fusible",
+     "label": "Contacteur et fusible 48 V",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_shunt();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Capteur de courant (shunt)",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_bac();",
+     "mat": "hybride_leger_48v_bac48",
+     "label": "Bac et bornes",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_goujons();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Bac et bornes",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_etiquette();",
+     "mat": "hybride_leger_48v_etiquette",
+     "label": "Bac et bornes",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_b48_marquage();",
+     "mat": "hybride_leger_48v_marquage",
+     "label": "Bac et bornes",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables_48v",
+   "num": 6,
+   "libelle": "Câble 48 V",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Câble alterno-démarreur",
+    "Câble convertisseur",
+    "Câble de masse 48 V"
+   ],
+   "precision": "La couleur n'est pas universelle : violet chez plusieurs constructeurs, noir à repères rouge (+) et bleu (−) chez d'autres. L'orange reste réservé à la haute tension. Courant de pointe : 200 à 300 A pour 10 à 15 kW",
+   "qte": "1 jeu",
+   "position": "Entre alterno-démarreur, batterie 48 V, convertisseur et caisse",
+   "conseil": "Identifier un câble par son trajet et la documentation, jamais par sa seule couleur. Ne pas débrancher sous charge : contact coupé, attendre la mise en veille, contrôler au multimètre. Le 48 V et le 12 V partagent la caisse comme masse, sur deux vis distinctes : les nettoyer et les resserrer au couple du constructeur. Gaine blessée ou cosse noircie : remplacer le câble, sans épissure.",
+   "associees": [
+    "alterno_demarreur",
+    "batterie_48v",
+    "dcdc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_c48_plus();",
+     "mat": "hybride_leger_48v_violet",
+     "label": "Câbles 48 V, positif"
+    },
+    {
+     "call": "hl_c48_moins();",
+     "mat": "hybride_leger_48v_noir48",
+     "label": "Câbles 48 V, négatif"
+    },
+    {
+     "call": "hl_c48_cosses();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Cosses à œillet 48 V"
+    },
+    {
+     "call": "hl_c48_masse();",
+     "mat": "hybride_leger_48v_noir48",
+     "label": "Masse du 48 V, vis séparée de la masse 12 V"
+    },
+    {
+     "call": "hl_c48_masse_cosses();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Masse du 48 V, vis séparée de la masse 12 V"
+    }
+   ]
+  },
+  {
+   "id": "dcdc",
+   "num": 7,
+   "libelle": "Convertisseur continu-continu (DC/DC)",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
+   "sous_familles": [
+    "Convertisseur 48/12 V séparé",
+    "Convertisseur intégré au bloc batterie 48 V"
+   ],
+   "precision": "Abaisse le 48 V pour alimenter le réseau de bord et charger la batterie 12 V : 1 à 3 kW, jusqu'à 250 A environ ; tension de charge 12 V de l'ordre de 13,5 à 14,5 V. Souvent réversible : il peut recharger le 48 V depuis le 12 V. Modèle représenté : boîtier séparé, refroidi par air",
+   "qte": "1",
+   "position": "Près de la batterie 48 V ou dans le même boîtier",
+   "conseil": "Batterie 12 V souvent à plat : mesurer d'abord la tension 12 V moteur tournant, puis le serrage de la sortie, avant de remplacer la batterie. Ailettes dégagées, aucun objet posé dessus. Il y a deux sources à couper : le 12 V reste alimenté tant que le 48 V est actif.",
+   "associees": [
+    "batterie_48v",
+    "batterie",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_dc_couvercle();",
+     "mat": "alu_fonderie",
+     "label": "Couvercle à ailettes",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hl_dc_couvercle_vis();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Couvercle à ailettes",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hl_dc_carte();",
+     "mat": "hybride_leger_48v_carte",
+     "label": "Carte de puissance : bobines, transistors, condensateurs",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_dc_bobines();",
+     "mat": "hybride_leger_48v_ferrite",
+     "label": "Carte de puissance : bobines, transistors, condensateurs",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_dc_cuivre();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Carte de puissance : bobines, transistors, condensateurs",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_dc_puces();",
+     "mat": "hybride_leger_48v_puce",
+     "label": "Carte de puissance : bobines, transistors, condensateurs",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "hl_dc_carter();",
+     "mat": "alu_fonderie",
+     "label": "Carter, entrée 48 V et sortie 12 V",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_dc_prises();",
+     "mat": "hybride_leger_48v_plastique",
+     "label": "Carter, entrée 48 V et sortie 12 V",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hl_dc_goujon();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Carter, entrée 48 V et sortie 12 V",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batterie",
+   "num": 8,
+   "libelle": "Batterie de démarrage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers et distributeurs) ; reprise de l'ancienne batterie au recyclage ; déclaration au diagnostic selon le véhicule",
+   "sous_familles": [
+    "Batterie EFB (Start & Stop)",
+    "Batterie AGM (Start & Stop, freinage récupératif)"
+   ],
+   "precision": "12 V : alimente le réseau de bord, réveille les calculateurs et lance le démarreur à froid. Typiquement 40 à 95 Ah et 360 à 850 A (EN) en voiture particulière. Modèle représenté : AGM format L2 (242 × 175 × 190 mm)",
+   "qte": "1",
+   "position": "Compartiment moteur ou coffre",
+   "conseil": "Garder technologie, capacité, format et polarité d'origine, puis la déclarer au diagnostic si le véhicule le demande. Débrancher le − en premier, le rebrancher en dernier. La débrancher ne coupe pas le 48 V. Démarrage de secours : seulement sur les points 12 V prévus, jamais sur le 48 V.",
+   "associees": [
+    "capteur_batterie",
+    "cables_batterie",
+    "dcdc",
+    "demarreur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_12() dc_batterie_bac();",
+     "mat": "hybride_leger_48v_bac12"
+    },
+    {
+     "call": "hl_12() dc_batterie_couvercle();",
+     "mat": "hybride_leger_48v_bac12"
+    },
+    {
+     "call": "hl_12() dc_batterie_bouchons();",
+     "mat": "hybride_leger_48v_bouchons12"
+    },
+    {
+     "call": "hl_12() dc_batterie_poignee();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "hl_12() dc_batterie_bornes();",
+     "mat": "hybride_leger_48v_plomb"
+    },
+    {
+     "call": "hl_12() dc_batterie_etiquette();",
+     "mat": "hybride_leger_48v_etiquette12"
+    },
+    {
+     "call": "hl_12() dc_batterie_marquage();",
+     "mat": "hybride_leger_48v_marquage"
+    },
+    {
+     "call": "hl_12() dc_support_batterie();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Support (contexte)",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_batterie",
+   "num": 9,
+   "libelle": "Capteur de batterie (IBS)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Capteur de batterie sur borne négative",
+    "Borne négative avec shunt intégré"
+   ],
+   "precision": "Mesure tension, courant et température de la batterie 12 V sur sa borne négative ; liaison LIN. Le convertisseur règle la charge 12 V d'après cette mesure. Le courant du 48 V est mesuré à part, dans la batterie 48 V",
+   "qte": "1",
+   "position": "Borne négative de la batterie 12 V",
+   "conseil": "Référence propre au véhicule ; débrancher en premier la borne négative. Brancher toute masse d'accessoire ou de chargeur sur la caisse, pas sur la borne, sinon le courant n'est pas compté.",
+   "associees": [
+    "batterie",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    95
+   ],
+   "geo": [
+    {
+     "call": "hl_12() dc_ibs_collier();",
+     "mat": "hybride_leger_48v_plomb"
+    },
+    {
+     "call": "hl_12() dc_ibs_boitier();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "cables_batterie",
+   "num": 10,
+   "libelle": "Câble de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Câble de batterie +",
+    "Câble ou tresse de masse",
+    "Câble de charge convertisseur"
+   ],
+   "precision": "Sections courantes 16 à 50 mm² selon cylindrée, cosses à œillet M6 à M10. Le câble de charge part du convertisseur, et non plus d'un alternateur",
+   "qte": "3 (1 de chaque)",
+   "position": "Batterie 12 V, convertisseur, démarreur, caisse",
+   "conseil": "Contrôler la chute de tension au démarrage (< 0,5 V par câble) ; remplacer tout câble oxydé ou à gaine fendue. Ne jamais relier une masse 12 V et une masse 48 V sur la même vis.",
+   "associees": [
+    "batterie",
+    "dcdc",
+    "demarreur",
+    "capteur_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_c12_dcdc();",
+     "mat": "hybride_leger_48v_rouge",
+     "label": "Câble de charge : convertisseur → batterie 12 V"
+    },
+    {
+     "call": "hl_c12_demarreur();",
+     "mat": "hybride_leger_48v_rouge",
+     "label": "Câble + : batterie 12 V → démarreur",
+     "explode": [
+      -70,
+      -35,
+      45
+     ]
+    },
+    {
+     "call": "hl_c12_dem_cosses();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Câble + : batterie 12 V → démarreur",
+     "explode": [
+      -70,
+      -35,
+      45
+     ]
+    },
+    {
+     "call": "hl_c12_cosses();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Câble de charge : convertisseur → batterie 12 V"
+    },
+    {
+     "call": "hl_12() dc_cosse_positive();",
+     "mat": "hybride_leger_48v_plomb",
+     "label": "Cosse de borne + (collier, boulon, goujon)"
+    },
+    {
+     "call": "hl_c12_masse();",
+     "mat": "plastique_noir",
+     "label": "Câble de masse : capteur de batterie → caisse"
+    },
+    {
+     "call": "hl_c12_masse_cosses();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Câble de masse : capteur de batterie → caisse"
+    }
+   ]
+  },
+  {
+   "id": "demarreur",
+   "num": 11,
+   "libelle": "Démarreur",
+   "vendable": true,
+   "canal": "Échange standard (reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Démarreur à prise directe",
+    "Démarreur à réducteur",
+    "Démarreur renforcé Start & Stop"
+   ],
+   "precision": "12 V ; typiquement 0,8 à 2,2 kW en voiture particulière. Souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur. Certains modèles n'en ont pas",
+   "qte": "1, selon modèle",
+   "position": "Carter d'embrayage, arrière moteur",
+   "selon": {
+    "hybride": {
+     "precision": "Propre à l'hybride léger 48 V : les hybrides à train épicycloïdal n'ont pas de démarreur. 12 V, typiquement 0,8 à 2,2 kW, souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur"
+    }
+   },
+   "conseil": "Si le moteur démarre à froid mais ne se relance pas à chaud, chercher côté 48 V, courroie et tendeur. S'il ne démarre qu'à chaud, contrôler la batterie 12 V, ses câbles et le démarreur. Contrôler la couronne de volant.",
+   "associees": [
+    "batterie",
+    "cables_batterie",
+    "alterno_demarreur"
+   ],
+   "explode": [
+    -70,
+    -35,
+    45
+   ],
+   "geo": [
+    {
+     "call": "hl_st() dc_demarreur();",
+     "mat": "acier_noir",
+     "label": "Démarreur"
+    },
+    {
+     "call": "hl_st() dc_demarreur_nez();",
+     "mat": "alu_fonderie",
+     "label": "Démarreur"
+    },
+    {
+     "call": "hl_st() dc_lanceur();",
+     "mat": "acier",
+     "label": "Lanceur"
+    },
+    {
+     "call": "hl_st() dc_contacteur();",
+     "mat": "acier",
+     "label": "Contacteur"
+    },
+    {
+     "call": "hl_st() dc_contacteur_couvercle();",
+     "mat": "plastique_noir",
+     "label": "Contacteur"
+    },
+    {
+     "call": "hl_st() dc_contacteur_tresse();",
+     "mat": "hybride_leger_48v_cuivre",
+     "label": "Contacteur"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Façade moteur et plancher (contexte)",
+   "vendable": false,
+   "precision": "Moteur, compresseur et plancher simplifiés. La poulie de vilebrequin et le compresseur sont détaillés dans les vues « Courroie d'accessoires » et « Circuit de climatisation »",
+   "conseil": "Contrôler l'alignement des poulies après toute dépose de la machine ou de son support.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hl_ctx_poulie();",
+     "mat": "hybride_leger_48v_ctx_poulie",
+     "label": "Poulie de vilebrequin"
+    },
+    {
+     "call": "ca_damper_caoutchouc();",
+     "mat": "caoutchouc",
+     "label": "Poulie de vilebrequin"
+    },
+    {
+     "call": "ca_boulon_poulie();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Poulie de vilebrequin"
+    },
+    {
+     "call": "ca_nez_vilebrequin();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Moteur et volant"
+    },
+    {
+     "call": "ca_ctx_carter();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Moteur et volant"
+    },
+    {
+     "call": "hl_ctx_bloc();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Moteur et volant"
+    },
+    {
+     "call": "hl_ctx_cloche();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Moteur et volant"
+    },
+    {
+     "call": "hl_ctx_volant();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Moteur et volant"
+    },
+    {
+     "call": "hl_ctx_compresseur();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Compresseur de climatisation"
+    },
+    {
+     "call": "hl_ctx_console();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Support de l'alterno-démarreur"
+    },
+    {
+     "call": "hl_ctx_console_semelle();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Support de l'alterno-démarreur"
+    },
+    {
+     "call": "hl_ctx_console_vis();",
+     "mat": "hybride_leger_48v_zingue",
+     "label": "Support de l'alterno-démarreur"
+    },
+    {
+     "call": "hl_ctx_plancher();",
+     "mat": "hybride_leger_48v_contexte",
+     "label": "Plancher"
+    }
+   ]
+  }
+ ]
+}

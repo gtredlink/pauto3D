@@ -688,7 +688,11 @@
         },
         {
           "id": "vitres_laterales",
-          "titre": "Vitres latérales, lunette arrière et toit vitré",
+          "titre": "Vitres latérales et lunette arrière"
+        },
+        {
+          "id": "toit_vitre",
+          "titre": "Toit vitré",
           "a_venir": true
         }
       ]
@@ -714,8 +718,7 @@
             "hybride",
             "essence",
             "diesel"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "hybride_epicycloidal",

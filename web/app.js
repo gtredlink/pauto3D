@@ -28,7 +28,14 @@ const ACCENT = new THREE.Color(0x2448c8), ACCENT_SEL = new THREE.Color(0xd22630)
 const CREASE = THREE.MathUtils.degToRad(32);
 
 // ================================================================ scène three.js
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+// sans carte graphique utilisable (poste bridé, bureau à distance) : un rendu muet garde rubriques, recherche, nomenclature et fiches
+function renduMuet() {
+  document.body.classList.add("sans3d");
+  const base = { domElement: document.createElement("canvas"), shadowMap: {}, setAnimationLoop: (f) => { const b = (t) => { f(t); requestAnimationFrame(b); }; requestAnimationFrame(b); } };
+  return new Proxy(base, { get: (t, k) => (k in t ? t[k] : () => 0) });
+}
+const renderer = (() => { try { return new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch { return renduMuet(); } })();
+const SANS3D = document.body.classList.contains("sans3d");
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.toneMapping = THREE.AgXToneMapping;
 renderer.toneMappingExposure = 1.15;
@@ -37,7 +44,7 @@ renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 stage.prepend(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.environment = new THREE.PMREMGenerator(renderer).fromScene(studio(), 0.02).texture;
+if (!SANS3D) scene.environment = new THREE.PMREMGenerator(renderer).fromScene(studio(), 0.02).texture;
 const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 50);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true; controls.dampingFactor = 0.07; controls.maxPolarAngle = Math.PI * 0.49;
@@ -656,6 +663,7 @@ function select(id, sub = null) {
   if (pendingSelect) { clearTimeout(pendingSelect); pendingSelect = null; }
   selected = id && state.parts.has(id) ? id : null;
   selectedSub = selected ? sub : null;
+  document.body.classList.toggle("fiche", !!selected);           // au téléphone, la fiche prend la place de la nomenclature
   paint();
   const det = $("#detail");
   if (!selected) {

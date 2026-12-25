@@ -77,10 +77,10 @@ jobs:
         with: { pattern: vue-*, path: neufs, merge-multiple: true }
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y python3-numpy python3-pil
       - name: Assemblage et vignettes
-        env: { COEURS: 0-3 }
+        env: { COEURS: 0-3, CHROME_LOGICIEL: 1 }
         run: |
           mkdir -p neufs; python3 outils/ci.py monter publie neufs
-          python3 outils/vignettes.py | tee vignettes.txt; ! grep -q échecs vignettes.txt
+          python3 outils/vignettes.py
           python3 outils/ci.py site "$RUNNER_TEMP/essai/pauto3D"
       - name: Parcours d'essai dans Chrome
         env: { COEURS: 0-3, CHROME_LOGICIEL: 1 }

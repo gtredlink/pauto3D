@@ -29,12 +29,14 @@ faire = args or (ids if "--tout" in sys.argv else [i for i in ids if vieux(i)])
 
 def photo(i):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
-        for gpu in (["--ignore-gpu-blocklist", "--use-angle=vulkan"], ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]):
+        carte, logiciel = ["--ignore-gpu-blocklist", "--use-angle=vulkan"], ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+        essais = [(logiciel, 9000), (logiciel, 40000), (logiciel, 120000)] if os.environ.get("CHROME_LOGICIEL") else [(carte, 9000), (carte, 40000), (logiciel, 40000)]
+        for gpu, budget in essais:                              # une vue lourde demande plus de temps avant d'apparaître
             p = f"{d}/v.png"
             try:
                 subprocess.run(DOUX + ["google-chrome", "--headless=new", "--no-first-run", *gpu, f"--user-data-dir={d}/c", "--window-size=1200,900",
-                                "--default-background-color=00000000", "--virtual-time-budget=9000", f"--screenshot={p}",
-                                f"http://localhost:{PORT}/?vignette#/t/{i}"], capture_output=True, timeout=150)
+                                "--default-background-color=00000000", f"--virtual-time-budget={budget}", f"--screenshot={p}",
+                                f"http://localhost:{PORT}/?vignette#/t/{i}"], capture_output=True, timeout=240)
             except subprocess.TimeoutExpired: continue
             if not os.path.exists(p): continue
             im = Image.open(p).convert("RGBA"); box = im.getchannel("A").point(lambda a: 255 if a > 8 else 0).getbbox()
@@ -50,3 +52,4 @@ if faire:
     finally: srv.terminate()
     ko = [i for i, n in res if not n]; noter([i for i, n in res if n])
     print(f"vignettes : {len(res) - len(ko)} faites, {sum(n for _, n in res) // 1024} Ko" + (f" ; échecs : {', '.join(ko)}" if ko else ""))
+    sys.exit(bool(ko))

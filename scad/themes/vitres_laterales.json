@@ -1,0 +1,1723 @@
+{
+ "id": "vitres_laterales",
+ "titre": "Vitres latérales et lunette arrière",
+ "scad": "vitres_laterales.scad",
+ "camera": [
+  -1,
+  1,
+  0.6
+ ],
+ "materiaux": {
+  "vitres_laterales_noir": {
+   "color": [
+    0.012,
+    0.012,
+    0.014
+   ],
+   "metalness": 0.36,
+   "roughness": 0.85
+  },
+  "vitres_laterales_coupe_verre": {
+   "color": [
+    0.3,
+    0.66,
+    0.56
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "clearcoat": 1,
+   "opacity": 0.62
+  },
+  "vitres_laterales_coupe_pvb": {
+   "color": [
+    0.96,
+    0.86,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.45,
+   "opacity": 0.95
+  },
+  "vitres_laterales_colle": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "vitres_laterales_primaire": {
+   "color": [
+    0.34,
+    0.2,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vitres_laterales_gomme": {
+   "color": [
+    0.1,
+    0.1,
+    0.108
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "vitres_laterales_film": {
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.5
+  },
+  "vitres_laterales_cartouche": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.7,
+   "roughness": 0.35
+  },
+  "vitres_laterales_canule": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "vitres_laterales_flacon": {
+   "color": [
+    0.88,
+    0.89,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "vitres_laterales_flacon_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "vitres_laterales_et_colle": {
+   "color": [
+    0.8,
+    0.16,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vitres_laterales_et_net": {
+   "color": [
+    0.1,
+    0.4,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vitres_laterales_et_prim": {
+   "color": [
+    0.34,
+    0.2,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vitres_laterales_blanc": {
+   "color": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vitres_laterales_laine": {
+   "color": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "vitres_laterales_verre": {
+   "color": [
+    0.16,
+    0.36,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.26
+  },
+  "vitres_laterales_verre_lun": {
+   "color": [
+    0.06,
+    0.2,
+    0.17
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 0.4,
+   "opacity": 0.1
+  },
+  "vitres_laterales_chant": {
+   "color": [
+    0.1,
+    0.55,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "clearcoat": 1,
+   "opacity": 0.9
+  },
+  "vitres_laterales_fragment": {
+   "color": [
+    0.42,
+    0.76,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1,
+   "opacity": 0.8
+  },
+  "vitres_laterales_filament": {
+   "color": [
+    0.85,
+    0.4,
+    0.12
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "vitres_laterales_bus": {
+   "color": [
+    0.7,
+    0.42,
+    0.2
+   ],
+   "metalness": 0.45,
+   "roughness": 0.4
+  },
+  "vitres_laterales_antenne": {
+   "color": [
+    0.15,
+    0.62,
+    1
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4
+  },
+  "vitres_laterales_argent": {
+   "color": [
+    0.9,
+    0.91,
+    0.93
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "vitres_laterales_cache": {
+   "color": [
+    0.93,
+    0.78,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vitres_laterales_plastique": {
+   "color": [
+    0.16,
+    0.165,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.55,
+   "matiere": "plastique"
+  },
+  "vitres_laterales_patin": {
+   "color": [
+    0.3,
+    0.3,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "vitres_laterales_repere": {
+   "color": [
+    0.9,
+    0.42,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vitres_laterales_peau": {
+   "color": [
+    0.16,
+    0.42,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "clearcoat": 0.5
+  },
+  "vitres_laterales_coeur": {
+   "color": [
+    0.92,
+    0.5,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "vitres_laterales_film_casse": {
+   "color": [
+    0.97,
+    0.95,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vitres_laterales_cable": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vitres_laterales_cable_ant": {
+   "color": [
+    0.12,
+    0.36,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vitres_laterales_caisse": {
+   "color": [
+    0.68,
+    0.72,
+    0.8
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.2
+  },
+  "vitres_laterales_feuillure": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "opacity": 0.6
+  },
+  "vitres_laterales_tole": {
+   "color": [
+    0.6,
+    0.66,
+    0.76
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "vitres_laterales_et_arg": {
+   "color": [
+    0.25,
+    0.3,
+    0.38
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  }
+ },
+ "pieces": [
+  {
+   "id": "vitre_porte",
+   "num": 1,
+   "libelle": "Vitre de porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur",
+   "sous_familles": [
+    "Trempée, teintée dans la masse",
+    "Feuilletée acoustique (portes avant surtout)",
+    "Surteintée (portes arrière)",
+    "Percée, ou avec support collé",
+    "Vitre de porte avant ou arrière, droite ou gauche"
+   ],
+   "precision": "Une seule épaisseur de verre trempé dans la plupart des cas : 3 à 5 mm en ordre de grandeur. Le feuilleté latéral (deux verres et un film) fait environ 4 à 5 mm. Modèle représenté : trempée, 4 mm, tenue par deux pinces.",
+   "qte": "1 par porte",
+   "position": "Porte arrière gauche représentée",
+   "conseil": "Un verre trempé ne se répare pas et ne se recoupe pas : le moindre éclat profond impose le remplacement. BRIS DE GLACE : aspirer tous les fragments au fond de la porte, dans la coulisse, les lécheurs et les pinces, et dégager les trous d'évacuation d'eau ; un éclat oublié raye ou casse la vitre neuve. POSE : serrer les fixations à la main, monter la vitre, régler sa hauteur et son inclinaison dans la coulisse, puis serrer au couple. Réinitialiser l'anti-pincement. COMMANDE : relever teinte, épaisseur, perçages ou support collé, feuilleté ou non. MARQUAGE : E et le numéro du pays, 43R ; pas de chiffre romain I ou II, réservé aux pare-brise ; V signale une transmission de lumière inférieure à 70 %, XI un feuilleté. VITRES AVANT : au moins 70 % de transmission depuis 2017 en France, film compris ; sinon 135 € et 3 points.",
+   "associees": [
+    "fixation_vitre",
+    "etancheite_vitre",
+    "comparaison"
+   ],
+   "explode": [
+    0.0,
+    640.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "vl_vitre();",
+     "mat": "vitres_laterales_verre",
+     "label": "Vitre de porte arrière gauche",
+     "explode": [
+      0.0,
+      640.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_vitre_chant();",
+     "mat": "vitres_laterales_chant",
+     "label": "Vitre de porte arrière gauche",
+     "explode": [
+      0.0,
+      640.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_m_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Marquage d'homologation, agrandi (numéro fictif)",
+     "explode": [
+      -1507.4,
+      1351.8,
+      1379.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_m_texte();",
+     "mat": "vitres_laterales_noir",
+     "label": "Marquage d'homologation, agrandi (numéro fictif)",
+     "explode": [
+      -1507.4,
+      1351.8,
+      1379.3
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "fixation_vitre",
+   "num": 2,
+   "libelle": "Fixation de vitre au lève-vitre",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante en kit de réparation de lève-vitre",
+   "sous_familles": [
+    "Pince à serrage avec patins",
+    "Douille et vis pour vitre percée",
+    "Support collé en usine",
+    "Agrafe plastique du chariot"
+   ],
+   "precision": "Relie le bord bas de la vitre au chariot du lève-vitre. Un patin souple sépare toujours le verre de la pièce dure. Trois principes : pince, verre percé, support collé.",
+   "qte": "1 ou 2 par vitre",
+   "position": "Bord bas de la vitre, dans la porte",
+   "conseil": "Signes d'usure : vitre qui descend de travers, claque ou tombe dans la porte, alors que le moteur tourne. Contrôler patins et mors ; les remplacer s'ils sont écrasés, fendus ou pleins d'éclats de verre. Serrage : ordre de grandeur 8 à 12 Nm ; prendre la valeur du constructeur, car trop serrer casse le verre au point de pince. Support décollé : la plupart des vitres sont livrées avec le support neuf ; recoller seulement avec le produit prévu par le constructeur. Caler ou scotcher la vitre avant de desserrer.",
+   "associees": [
+    "vitre_porte"
+   ],
+   "explode": [
+    0.0,
+    640.0,
+    -250.0
+   ],
+   "geo": [
+    {
+     "call": "vl_pinces_mors();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Pinces montées",
+     "explode": [
+      0.0,
+      640.0,
+      -250.0
+     ]
+    },
+    {
+     "call": "vl_pinces_patins();",
+     "mat": "vitres_laterales_patin",
+     "label": "Pinces montées",
+     "explode": [
+      0.0,
+      640.0,
+      -250.0
+     ]
+    },
+    {
+     "call": "vl_pinces_vis();",
+     "mat": "acier",
+     "label": "Pinces montées",
+     "explode": [
+      0.0,
+      640.0,
+      -250.0
+     ]
+    },
+    {
+     "call": "vl_ga_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Pince à serrage, agrandie 4 fois, dans l'ordre de montage",
+     "explode": [
+      -2146.0,
+      1354.0,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_ga_patin();",
+     "mat": "vitres_laterales_patin",
+     "label": "Pince à serrage, agrandie 4 fois, dans l'ordre de montage",
+     "explode": [
+      -2146.0,
+      1354.0,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_ga_mors();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Pince à serrage, agrandie 4 fois, dans l'ordre de montage",
+     "explode": [
+      -2146.0,
+      1354.0,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_ga_tole();",
+     "mat": "vitres_laterales_tole",
+     "label": "Pince à serrage, agrandie 4 fois, dans l'ordre de montage",
+     "explode": [
+      -2146.0,
+      1354.0,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_ga_vis();",
+     "mat": "acier",
+     "label": "Pince à serrage, agrandie 4 fois, dans l'ordre de montage",
+     "explode": [
+      -2146.0,
+      1354.0,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_gb_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Verre percé : douille, vis et écrou",
+     "explode": [
+      -2469.7,
+      1041.3,
+      293.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_gb_douille();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Verre percé : douille, vis et écrou",
+     "explode": [
+      -2469.7,
+      1041.3,
+      293.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_gb_vis();",
+     "mat": "acier",
+     "label": "Verre percé : douille, vis et écrou",
+     "explode": [
+      -2469.7,
+      1041.3,
+      293.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_gc_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Support collé au verre en usine",
+     "explode": [
+      -2692.0,
+      796.9,
+      329.8
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_gc_support();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Support collé au verre en usine",
+     "explode": [
+      -2692.0,
+      796.9,
+      329.8
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "etancheite_vitre",
+   "num": 3,
+   "libelle": "Lécheur et coulisse de vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Lécheur extérieur (avec ou sans enjoliveur chromé)",
+    "Lécheur intérieur",
+    "Coulisse de vitre (joint de cadre)"
+   ],
+   "precision": "Caoutchouc à lèvres floquées ; coulisse d'une seule pièce dans le cadre et les guides, lécheurs agrafés au bord de la porte. La coupe montre la vitre entre ses deux lécheurs : dehors à gauche, habitacle à droite.",
+   "qte": "1 coulisse et 2 lécheurs par porte",
+   "position": "Cadre de vitre et ligne de ceinture",
+   "conseil": "Vitre lente ou qui grince : contrôler la coulisse avant de condamner le moteur. Vitre rayée en bandes verticales : lécheur usé ou chargé de sable. Lubrifiant sec au silicone, jamais de graisse. Un peu d'eau passe toujours le lécheur extérieur : elle ressort par les trous du bas de porte, à garder ouverts. Après un bris de glace, passer un chiffon humide dans les lèvres pour en sortir les éclats.",
+   "associees": [
+    "vitre_porte",
+    "fixation_vitre"
+   ],
+   "explode": [
+    0.0,
+    400.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "vl_coulisse();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Coulisse de vitre",
+     "explode": [
+      0.0,
+      400.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_lecheur_ext();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Lécheur extérieur",
+     "explode": [
+      0.0,
+      800.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_lecheur_int();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Lécheur intérieur",
+     "explode": [
+      0.0,
+      230.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_s_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Coupe à la ceinture, agrandie 6,5 fois",
+     "explode": [
+      -1837.9,
+      1639.9,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_s_ext();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Coupe à la ceinture, agrandie 6,5 fois",
+     "explode": [
+      -1837.9,
+      1639.9,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_s_int();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Coupe à la ceinture, agrandie 6,5 fois",
+     "explode": [
+      -1837.9,
+      1639.9,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_s_toles();",
+     "mat": "vitres_laterales_tole",
+     "label": "Coupe à la ceinture, agrandie 6,5 fois",
+     "explode": [
+      -1837.9,
+      1639.9,
+      348.3
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "custode",
+   "num": 4,
+   "libelle": "Vitre de custode",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (verriers)",
+   "sous_familles": [
+    "Encapsulée (joint surmoulé) et collée",
+    "Collée, à bord nu",
+    "Montée dans un joint en caoutchouc (véhicules anciens)",
+    "Fixe de porte arrière, derrière un montant"
+   ],
+   "precision": "Petite vitre fixe, le plus souvent en verre trempé. « Encapsulée » : un cadre souple en polyuréthane ou en PVC est moulé autour du verre et porte les broches de centrage. C'est la colle qui la tient, pas le cadre.",
+   "qte": "1 par côté",
+   "position": "Entre la porte arrière et la lunette",
+   "conseil": "DÉPOSE : couper les broches côté habitacle, puis le cordon au fil ou à la lame ; protéger la peinture au ruban. Une custode encapsulée est le plus souvent abîmée par la dépose : prévoir la pièce neuve. POSE : même préparation que pour un pare-brise (cordon arasé, nettoyant, primaire), cordon continu, vitre plaquée et tenue au ruban pendant la prise. Cadre et verre se vendent ensemble. Signes de défaut : trace d'eau dans le coffre ou sur la garniture, sifflement, cadre rétracté ou blanchi.",
+   "associees": [
+    "colle",
+    "primaire"
+   ],
+   "explode": [
+    -150.0,
+    520.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "vl_custode();",
+     "mat": "vitres_laterales_verre_lun",
+     "label": "Custode encapsulée",
+     "explode": [
+      -150.0,
+      520.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_custode_noir();",
+     "mat": "vitres_laterales_noir",
+     "label": "Custode encapsulée",
+     "explode": [
+      -150.0,
+      520.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_custode_cadre();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Custode encapsulée",
+     "explode": [
+      -150.0,
+      520.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_custode_broches();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Custode encapsulée",
+     "explode": [
+      -150.0,
+      520.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_e_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_e_noir();",
+     "mat": "vitres_laterales_noir",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_e_cadre();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_e_colle();",
+     "mat": "vitres_laterales_colle",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_e_primaire();",
+     "mat": "vitres_laterales_primaire",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_e_baie();",
+     "mat": "vitres_laterales_tole",
+     "label": "Coupe du bord collé, agrandie 9 fois",
+     "explode": [
+      -2994.5,
+      505.5,
+      311.4
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "lunette",
+   "num": 5,
+   "libelle": "Lunette arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Chauffante",
+    "Chauffante avec antenne imprimée",
+    "Surteintée",
+    "De hayon, avec trou d'essuie-glace",
+    "Ouvrante",
+    "Avec ou sans troisième feu stop"
+   ],
+   "precision": "Verre trempé, 3 à 5 mm en ordre de grandeur, collé à la caisse. Les filaments sont une pâte d'argent cuite sur la face intérieure, branchés entre deux barres collectrices. Modèle représenté : 14 filaments et une antenne à deux brins (couleurs choisies pour les distinguer).",
+   "qte": "1",
+   "position": "Arrière de l'habitacle, collée sur la baie",
+   "conseil": "CONTRÔLE DU CHAUFFAGE, moteur tournant et commande allumée : tension de batterie entre les deux barres collectrices, puis environ 6 V au milieu de chaque filament. Plus de 6 V : coupure côté masse ; moins de 6 V : coupure côté alimentation. Déplacer la pointe jusqu'au saut de tension pour trouver la coupure, sans rayer le filament. Aucune tension : fusible, relais, cosses, masse. Le courant est fort, 10 à 20 A en ordre de grandeur. ENTRETIEN : essuyer dans le sens des filaments, avec un chiffon doux ; jamais de lame ni d'éponge abrasive, attention aux bagages. Mauvaise réception radio : contrôler la prise et l'amplificateur d'antenne. Lunette éclatée : elle se remplace toujours. COMMANDE : relever antenne, nombre de cosses, teinte, feu stop, trou d'essuie-glace.",
+   "associees": [
+    "connexion_lunette",
+    "kit_filament",
+    "joint_lunette",
+    "colle"
+   ],
+   "explode": [
+    -256.0,
+    0.0,
+    582.4
+   ],
+   "geo": [
+    {
+     "call": "vl_lunette();",
+     "mat": "vitres_laterales_verre_lun",
+     "label": "Verre et sérigraphie",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_lunette_chant();",
+     "mat": "vitres_laterales_chant",
+     "label": "Verre et sérigraphie",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_lunette_noir();",
+     "mat": "vitres_laterales_noir",
+     "label": "Verre et sérigraphie",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_lunette_points();",
+     "mat": "vitres_laterales_noir",
+     "label": "Verre et sérigraphie",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_filaments();",
+     "mat": "vitres_laterales_filament",
+     "label": "Réseau chauffant : filaments et barres collectrices",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_bus();",
+     "mat": "vitres_laterales_bus",
+     "label": "Réseau chauffant : filaments et barres collectrices",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    },
+    {
+     "call": "vl_antenne();",
+     "mat": "vitres_laterales_antenne",
+     "label": "Antenne imprimée, au-dessus du réseau",
+     "explode": [
+      -256.0,
+      0.0,
+      582.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joint_lunette",
+   "num": 6,
+   "libelle": "Joint ou enjoliveur de lunette arrière",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (verriers), souvent livré avec le vitrage",
+   "sous_familles": [
+    "Profilé enfilé sur le bord du verre",
+    "Joint surmoulé avec le vitrage",
+    "Joint porteur en caoutchouc (véhicules anciens, vitrage non collé)"
+   ],
+   "precision": "Ferme l'espace entre verre et carrosserie. Il ne tient pas la lunette : c'est la colle qui le fait.",
+   "qte": "1",
+   "position": "Bord de la lunette arrière",
+   "conseil": "Souvent abîmé à la dépose : prévoir un neuf avec le vitrage. De l'eau dans le coffre vient rarement du joint seul : contrôler aussi le cordon de colle, les joints de feux, le joint de coffre et l'antenne de toit.",
+   "associees": [
+    "lunette",
+    "colle"
+   ],
+   "explode": [
+    -332.0,
+    0.0,
+    755.3
+   ],
+   "geo": [
+    {
+     "call": "vl_lunette_joint();",
+     "mat": "vitres_laterales_gomme",
+     "label": "Profilé du tour de lunette",
+     "explode": [
+      -332.0,
+      0.0,
+      755.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connexion_lunette",
+   "num": 7,
+   "libelle": "Cosse de lunette chauffante et amplificateur d'antenne",
+   "vendable": true,
+   "canal": "Réseau constructeur ; cosses et kits de recollage en rechange indépendante",
+   "sous_familles": [
+    "Cosse plate à braser ou à coller",
+    "Fiche et faisceau de lunette",
+    "Amplificateur d'antenne",
+    "Filtre d'alimentation du réseau chauffant"
+   ],
+   "precision": "Une cosse par barre collectrice : alimentation d'un côté, masse de l'autre. Une troisième relie l'antenne imprimée à son amplificateur, logé sous la garniture du montant arrière. Modèle représenté : alimentation passant par le boîtier d'amplificateur, qui la filtre.",
+   "qte": "2 cosses de chauffage, 1 ou plusieurs d'antenne",
+   "position": "Bords de la lunette, sous les garnitures",
+   "conseil": "Toute la lunette froide : contrôler d'abord les cosses, oxydées ou décollées. Tirer sur la fiche dans l'axe en retenant la cosse, jamais sur le fil. Cosse décollée : rebraser ou coller avec un produit conducteur prévu pour cet usage ; chauffer peu et peu de temps, un verre trempé peut éclater. Certaines fiches ne servent qu'une fois : à vérifier dans la documentation du constructeur. Ne jamais alimenter un filament directement avec un fil volant.",
+   "associees": [
+    "lunette",
+    "kit_filament"
+   ],
+   "explode": [
+    -28.0,
+    0.0,
+    63.7
+   ],
+   "geo": [
+    {
+     "call": "vl_cosses();",
+     "mat": "vitres_laterales_argent",
+     "label": "Cosses brasées sur le verre",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_fiches();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Fiches et câbles",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_fils();",
+     "mat": "vitres_laterales_cable",
+     "label": "Fiches et câbles",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_fil_antenne();",
+     "mat": "vitres_laterales_cable_ant",
+     "label": "Fiches et câbles",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_masse();",
+     "mat": "acier",
+     "label": "Masse de caisse",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_ampli();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Amplificateur d'antenne",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    },
+    {
+     "call": "vl_ampli_prises();",
+     "mat": "vitres_laterales_noir",
+     "label": "Amplificateur d'antenne",
+     "explode": [
+      -28.0,
+      0.0,
+      63.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kit_filament",
+   "num": 8,
+   "libelle": "Kit de réparation de lunette chauffante",
+   "vendable": true,
+   "canal": "Rechange indépendante, outillage et consommables d'atelier",
+   "sous_familles": [
+    "Vernis à l'argent et pochoir",
+    "Stylo conducteur",
+    "Colle conductrice pour cosse"
+   ],
+   "precision": "Un vernis chargé d'argent rétablit le courant sur une petite coupure : 25 mm au plus en ordre de grandeur. Modèle représenté : flacon, pinceau et pochoir adhésif. Sur la loupe, un filament est coupé, le suivant est réparé entre deux bandes de ruban.",
+   "qte": "1 flacon pour plusieurs filaments",
+   "position": "Face intérieure de la lunette",
+   "conseil": "Chauffage et contact coupés. Nettoyer à l'alcool, poser un ruban au-dessus et au-dessous du filament, bien agiter le vernis, puis le déposer en débordant de 3 à 6 mm de chaque côté de la coupure. Passer deux ou trois couches, selon la notice. Retirer le ruban et attendre avant de remettre le chauffage : de 3 à 24 heures selon le produit. Au-delà de quelques filaments coupés (un constructeur fixe la limite à 4), remplacer la lunette. Ne sert à rien si la panne vient du fusible, du relais ou d'une cosse.",
+   "associees": [
+    "lunette",
+    "connexion_lunette"
+   ],
+   "explode": [
+    -3696.7,
+    -263.0,
+    421.9
+   ],
+   "geo": [
+    {
+     "call": "vl_k_flacon();",
+     "mat": "vitres_laterales_flacon",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3696.7,
+      -263.0,
+      421.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_bouchon();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3696.7,
+      -263.0,
+      421.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_etiquette(0);",
+     "mat": "vitres_laterales_et_arg",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3696.7,
+      -263.0,
+      421.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_etiquette(1);",
+     "mat": "vitres_laterales_blanc",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3696.7,
+      -263.0,
+      421.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_pinceau();",
+     "mat": "vitres_laterales_repere",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3792.6,
+      -336.9,
+      385.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_poils();",
+     "mat": "vitres_laterales_laine",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3792.6,
+      -336.9,
+      385.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_k_pochoir();",
+     "mat": "vitres_laterales_cache",
+     "label": "Vernis conducteur, pinceau et pochoir",
+     "explode": [
+      -3752.0,
+      -207.8,
+      237.8
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_verre();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_noir();",
+     "mat": "vitres_laterales_noir",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_bus();",
+     "mat": "vitres_laterales_bus",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_filaments();",
+     "mat": "vitres_laterales_filament",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_argent();",
+     "mat": "vitres_laterales_argent",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_cache();",
+     "mat": "vitres_laterales_cache",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_cosse();",
+     "mat": "vitres_laterales_argent",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_f_fiche();",
+     "mat": "vitres_laterales_plastique",
+     "label": "Filaments vus de l'habitacle, agrandis 5 fois : coupé, puis réparé",
+     "explode": [
+      -3414.8,
+      63.1,
+      348.3
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "colle",
+   "num": 9,
+   "libelle": "Colle à pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante, en cartouche, en poche ou en kit de collage",
+   "sous_familles": [
+    "Polyuréthane monocomposant, à froid",
+    "Polyuréthane préchauffé (à chaud)",
+    "À prise rapide (deux composants ou accélérateur)",
+    "Non conductrice et haut module (antennes, caisses en aluminium)",
+    "Kit de collage complet"
+   ],
+   "precision": "La même colle que pour le pare-brise sert à la lunette et à la custode. Cordon continu de section triangulaire, environ 8 mm de large et 13 mm de haut, déposé avec une canule entaillée en V ; le verre l'écrase à peu près de moitié.",
+   "qte": "1 cartouche de 300 ml pour une custode, 1 à 2 pour une lunette (à vérifier selon le périmètre)",
+   "position": "Entre la sérigraphie du verre et la feuillure",
+   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Ordre de grandeur : 30 minutes à 2 heures pour les colles d'atelier usuelles ; lire la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter. Lunette avec antenne : employer une colle non conductrice si le constructeur le demande.",
+   "associees": [
+    "primaire",
+    "lunette",
+    "custode"
+   ],
+   "explode": [
+    -100.0,
+    0.0,
+    227.5
+   ],
+   "geo": [
+    {
+     "call": "vl_lunette_colle();",
+     "mat": "vitres_laterales_colle",
+     "label": "Cordon de la lunette, écrasé",
+     "explode": [
+      -100.0,
+      0.0,
+      227.5
+     ]
+    },
+    {
+     "call": "vl_custode_colle();",
+     "mat": "vitres_laterales_colle",
+     "label": "Cordon de la custode, écrasé",
+     "explode": [
+      -75.0,
+      260.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_c_colle();",
+     "mat": "vitres_laterales_cartouche",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      -3543.0,
+      -501.6,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_canule();",
+     "mat": "vitres_laterales_canule",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      -3543.0,
+      -501.6,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(0);",
+     "mat": "vitres_laterales_et_colle",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      -3543.0,
+      -501.6,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(1);",
+     "mat": "vitres_laterales_blanc",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      -3543.0,
+      -501.6,
+      1075.5
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "primaire",
+   "num": 10,
+   "libelle": "Primaire et nettoyant pour collage de vitrage",
+   "vendable": true,
+   "canal": "Rechange indépendante, du même fabricant que la colle",
+   "sous_familles": [
+    "Nettoyant ou activateur pour verre",
+    "Primaire noir pour verre et peinture",
+    "Primaire anticorrosion pour rayures de feuillure",
+    "Tampons applicateurs à usage unique"
+   ],
+   "precision": "Le nettoyant dégraisse et active la sérigraphie ; le primaire noir fait adhérer la colle, protège des ultraviolets et couvre les rayures de la feuillure. Certaines colles se passent de primaire noir.",
+   "qte": "1 flacon de chaque, plus les tampons",
+   "position": "Sérigraphie du verre et feuillure de la baie",
+   "conseil": "Suivre un seul système, de la même marque et dans l'ordre indiqué : mélanger les produits fait perdre l'adhérence garantie. Une seule passe, dans un seul sens, tampon neuf. Respecter le temps de séchage, souvent 2 à 10 minutes, et le délai maximal avant collage. Métal à nu : traiter la corrosion avant de coller, sinon la rouille passe sous le cordon. Ne pas toucher la zone préparée avec les doigts.",
+   "associees": [
+    "colle",
+    "lunette",
+    "custode"
+   ],
+   "explode": [
+    -3620.8,
+    -579.4,
+    1075.5
+   ],
+   "geo": [
+    {
+     "call": "vl_c_nettoyant();",
+     "mat": "vitres_laterales_flacon",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      -3620.8,
+      -579.4,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_nettoyant_b();",
+     "mat": "vitres_laterales_et_net",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      -3620.8,
+      -579.4,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(2);",
+     "mat": "vitres_laterales_et_net",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      -3620.8,
+      -579.4,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(3);",
+     "mat": "vitres_laterales_blanc",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      -3620.8,
+      -579.4,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_primaire();",
+     "mat": "vitres_laterales_flacon_alu",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_primaire_b();",
+     "mat": "plastique_noir",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(4);",
+     "mat": "vitres_laterales_et_prim",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_etiquette(5);",
+     "mat": "vitres_laterales_blanc",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_tampon();",
+     "mat": "vitres_laterales_canule",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_c_laine();",
+     "mat": "vitres_laterales_laine",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      -3691.5,
+      -650.1,
+      1075.5
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "comparaison",
+   "num": 11,
+   "libelle": "Verre trempé et verre feuilleté, échantillons cassés",
+   "vendable": false,
+   "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est 3 à 5 fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande 40 à 400 fragments dans un carré de 5 cm de côté (450 jusqu'à 3,5 mm d'épaisseur), aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
+   "position": "Échantillons de 20 cm, agrandis",
+   "associees": [
+    "vitre_porte",
+    "lunette"
+   ],
+   "explode": [
+    -1364.4,
+    1152.3,
+    1950.1
+   ],
+   "geo": [
+    {
+     "call": "vl_b_trempe();",
+     "mat": "vitres_laterales_fragment",
+     "label": "Trempé : se brise en petits dés peu coupants",
+     "explode": [
+      -1364.4,
+      1152.3,
+      1950.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_carre();",
+     "mat": "vitres_laterales_repere",
+     "label": "Trempé : se brise en petits dés peu coupants",
+     "explode": [
+      -1364.4,
+      1152.3,
+      1950.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_verres();",
+     "mat": "vitres_laterales_fragment",
+     "label": "Feuilleté : se fend, le film retient les morceaux",
+     "explode": [
+      -1675.5,
+      841.2,
+      1950.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_film();",
+     "mat": "vitres_laterales_film_casse",
+     "label": "Feuilleté : se fend, le film retient les morceaux",
+     "explode": [
+      -1675.5,
+      841.2,
+      1950.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_peaux();",
+     "mat": "vitres_laterales_peau",
+     "label": "Épaisseur du trempé : peaux comprimées (bleu), cœur tendu (orange)",
+     "explode": [
+      -1474.9,
+      1262.8,
+      1581.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_coeur();",
+     "mat": "vitres_laterales_coeur",
+     "label": "Épaisseur du trempé : peaux comprimées (bleu), cœur tendu (orange)",
+     "explode": [
+      -1474.9,
+      1262.8,
+      1581.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_epais();",
+     "mat": "vitres_laterales_coupe_verre",
+     "label": "Épaisseur du feuilleté : verre, film, verre",
+     "explode": [
+      -1786.0,
+      951.6,
+      1581.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "vl_b_epais_film();",
+     "mat": "vitres_laterales_coupe_pvb",
+     "label": "Épaisseur du feuilleté : verre, film, verre",
+     "explode": [
+      -1786.0,
+      951.6,
+      1581.9
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Caisse, encadrement et chariot de lève-vitre (contexte)",
+   "vendable": false,
+   "precision": "Arrière d'une berline à quatre portes, coupé sous la ceinture ; la feuillure reçoit le cordon de colle",
+   "position": "Caisse",
+   "associees": [
+    "vitre_porte",
+    "custode",
+    "lunette"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "vl_caisse();",
+     "mat": "vitres_laterales_caisse",
+     "label": "Caisse arrière",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_custode_feuillure();",
+     "mat": "vitres_laterales_feuillure",
+     "label": "Feuillures de collage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_lunette_feuillure();",
+     "mat": "vitres_laterales_feuillure",
+     "label": "Feuillures de collage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_cadre();",
+     "mat": "vitres_laterales_tole",
+     "label": "Encadrement de porte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "vl_chariot();",
+     "mat": "vitres_laterales_tole",
+     "label": "Chariot et haut du rail de lève-vitre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Règlement ONU n° 43 : fragmentation du verre trempé (annexe 5), catégories d'épaisseur",
+   "url": "https://digitallibrary.un.org/record/515562/files/E_ECE_324_Rev.1_Add.42_Rev.2_E_ECE_TRANS_505_Rev.1_Add.42_Rev.2-EN.pdf"
+  },
+  {
+   "titre": "Règlement ONU n° 43 : marquage des vitrages",
+   "url": "https://www.mlit.go.jp/jidosha/un/UN_R043.pdf"
+  },
+  {
+   "titre": "Fiche technique d'un verrier : trempe vers 650 °C, réseaux imprimés à l'argent",
+   "url": "https://my.pilkington.com/-/media/pilkington/site-content/global-website/about/education/datasheet6shapingandstrengthening.pdf"
+  },
+  {
+   "titre": "Vitres latérales feuilletées : épaisseurs, ultraviolets",
+   "url": "https://www.pilkington.com/en/global/knowledge-base/glass-technology/glass-in-vehicles/laminated-sidelights"
+  },
+  {
+   "titre": "Verre trempé : épaisseurs de 2,85 et 3,15 mm",
+   "url": "https://www.agc-automotive.com/en/products-and-solutions/lightweight-glazing"
+  },
+  {
+   "titre": "Lunette chauffante, manuel d'atelier : contrôle à 6 V, réparation d'un filament",
+   "url": "https://www.manualslib.com/manual/968794/Acura-2002-Rsx.html?page=1270"
+  },
+  {
+   "titre": "Lunette chauffante, note technique : vernis conducteur, 4 filaments au plus, attente de 24 heures",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10122956-9999.pdf"
+  },
+  {
+   "titre": "Cosse de lunette détachée, note technique : fiche à usage unique",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11014266-0001.pdf"
+  },
+  {
+   "titre": "Custode collée, manuel de réparation : dépose et pose",
+   "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/fr-ca/GUID-DA3186AC-495F-4827-8DCC-604214DF960A.html"
+  },
+  {
+   "titre": "Antenne imprimée au-dessus du réseau chauffant, brevet",
+   "url": "https://patents.google.com/patent/US6239758B1/en"
+  },
+  {
+   "titre": "Vitres avant : 70 % de transmission, sanctions",
+   "url": "https://www.largus.fr/actualite-automobile/vitres-teintees-le-surteintage-des-vitres-avant-interdit-des-2017-7854388.html"
+  }
+ ]
+}
