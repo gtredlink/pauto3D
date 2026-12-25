@@ -2,7 +2,7 @@
 // Même repère que vehicule.scad (X vers l'avant, Y vers la gauche, Z vers le haut, mm). Le poste regarde la voiture (+Y).
 // Profils dessinés à plat vus de face (x vers la droite de l'écran, y vers le haut), puis épaissis vers la voiture.
 include <pont2c.scad>                  // la berline est levée sur un pont à deux colonnes : le sol de l'atelier est à z = -PONT_LEVE
-AT_X = -4860;  AT_Y = -3200;          // milieu du poste, centré derrière la voiture à l'écran ; plan du panneau mural
+AT_X = -4560;  AT_Y = -3200;          // milieu du poste, centré derrière la voiture à l'écran ; plan du panneau mural
 AT_L = 2600;   AT_P = 640;  AT_H = 900;   // plateau : longueur, profondeur, hauteur de travail
 AT_ECRAN = 14;                        // inclinaison de la tablette : positif = vers le plafond, jamais vers le sol
 assert(AT_ECRAN >= 0);
@@ -110,7 +110,7 @@ module atelier_servante_alu() at() translate([-1720, 330, 0]) {
 }
 
 // ================================================================ étagère des consommables, à gauche de l'établi (rubrique « Huiles, fluides et consommables »)
-ET_X = -1950;  ET_L = 1140;  ET_P = 440;  ET_N = [150, 640, 1090, 1500];                                         // milieu, largeur, profondeur, dessus des quatre niveaux
+ET_X = -3300;  ET_L = 1140;  ET_P = 440;  ET_N = [150, 640, 1090, 1500];                                         // milieu, largeur, profondeur, dessus des quatre niveaux
 module et(x=0, n=0, y=0) at() translate([-(ET_X + x), 40 + ET_P/2 + y, ET_N[n]]) children();                    // posé au niveau n, x vers la droite de l'écran
 module et_tour(p, n=24) rotate_extrude($fn=n) polygon(concat([[0, 0]], p, [[0, p[len(p)-1][1]]]));
 module et_f(z, y, e) translate([0, y, z]) rotate([90, 0, 180]) linear_extrude(e) children();
