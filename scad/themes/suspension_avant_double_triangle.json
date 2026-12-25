@@ -1,0 +1,1103 @@
+{
+ "id": "suspension_avant_double_triangle",
+ "titre": "Suspension avant à double triangle",
+ "scad": "suspension_avant_double_triangle.scad",
+ "camera": [
+  0.84,
+  0.5,
+  0.3
+ ],
+ "materiaux": {
+  "suspension_avant_double_triangle_alu": {
+   "color": [
+    0.66,
+    0.67,
+    0.68
+   ],
+   "metalness": 0.85,
+   "roughness": 0.45
+  },
+  "suspension_avant_double_triangle_contexte": {
+   "color": [
+    0.78,
+    0.8,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "suspension_avant_double_triangle_ardoise": {
+   "color": [
+    0.13,
+    0.15,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "suspension_avant_double_triangle_blanc": {
+   "color": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "suspension_avant_double_triangle_vert": {
+   "color": [
+    0.25,
+    0.8,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "suspension_avant_double_triangle_orange": {
+   "color": [
+    1.0,
+    0.58,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "bras_superieur",
+   "num": 1,
+   "libelle": "Bras de suspension, triangle supérieur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Triangle supérieur équipé (rotule et silentblocs)",
+    "Triangle supérieur sans rotule",
+    "Aluminium forgé, tôle emboutie ou acier",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Triangle supérieur, plus court que l'inférieur. Modèle représenté : aluminium forgé, coudé pour laisser passer le ressort, rotule intégrée, 2 silentblocs à axe horizontal",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant, au-dessus du pneu ou à hauteur de son sommet, entre la caisse et le haut du pivot",
+   "conseil": "Guide le haut du pivot ; c'est lui qui remplace la coupelle et la tige porteuse du MacPherson. Souvent livré complet, avec rotule et silentblocs. Signes d'usure : claquement, volant qui flotte, usure du pneu sur un bord. Serrer les vis d'articulation voiture à hauteur de roulage. Vis et écrous neufs si le constructeur le demande, puis contrôle de géométrie.",
+   "associees": [
+    "rotule",
+    "silent_blocs",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    230,
+    110
+   ],
+   "geo": [
+    {
+     "call": "dt_superieur();",
+     "mat": "suspension_avant_double_triangle_alu",
+     "explode": [
+      0,
+      230,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rotule",
+   "num": 2,
+   "libelle": "Rotule de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou avec le bras)",
+   "sous_familles": [
+    "Emmanchée dans le bras ou dans le pivot",
+    "Vissée ou boulonnée sur le bras",
+    "Intégrée au bras (non vendue seule)"
+   ],
+   "precision": "Fixation et cône propres au véhicule. Modèle représenté : rotule inférieure emmanchée dans le pivot, queue conique, écrou à créneaux et goupille ; rotule supérieure logée dans le triangle, écrou autofreiné",
+   "qte": "2 par côté (une en haut, une en bas)",
+   "position": "En haut et en bas du pivot : la droite qui les relie est l'axe de pivotement de la roue",
+   "conseil": "Ici la roue pivote sur deux rotules ; l'amortisseur ne tourne pas. Déposer avec un extracteur, sans abîmer le soufflet. Écrou autofreiné et goupille neufs ; ne jamais desserrer un écrou à créneaux pour aligner la goupille. Jeu au levier ou soufflet fendu : rotule à remplacer. Contrôle de géométrie après intervention.",
+   "associees": [
+    "bras_superieur",
+    "bras_inferieur",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    230,
+    170
+   ],
+   "geo": [
+    {
+     "call": "dt_rs_boitier();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      230,
+      170
+     ],
+     "label": "Rotule supérieure"
+    },
+    {
+     "call": "dt_rs_queue();",
+     "mat": "acier",
+     "explode": [
+      0,
+      230,
+      170
+     ],
+     "label": "Rotule supérieure"
+    },
+    {
+     "call": "dt_rs_soufflet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      230,
+      170
+     ],
+     "label": "Rotule supérieure"
+    },
+    {
+     "call": "dt_rs_ecrou();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      110,
+      -50
+     ],
+     "label": "Écrou de rotule supérieure"
+    },
+    {
+     "call": "dt_ri_boitier();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      110,
+      -90
+     ],
+     "label": "Rotule inférieure"
+    },
+    {
+     "call": "dt_ri_queue();",
+     "mat": "acier",
+     "explode": [
+      0,
+      110,
+      -90
+     ],
+     "label": "Rotule inférieure"
+    },
+    {
+     "call": "dt_ri_soufflet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      110,
+      -90
+     ],
+     "label": "Rotule inférieure"
+    },
+    {
+     "call": "dt_ri_ecrou();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      110,
+      -225
+     ],
+     "label": "Écrou à créneaux et goupille"
+    }
+   ]
+  },
+  {
+   "id": "silent_blocs",
+   "num": 3,
+   "libelle": "Silent-bloc de bras de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu) ; sinon bras complet",
+   "sous_familles": [
+    "Silent-bloc de triangle supérieur",
+    "Silent-bloc avant ou arrière de triangle inférieur",
+    "Silent-bloc de fourche d'amortisseur",
+    "Caoutchouc plein, à alvéoles ou hydraulique"
+   ],
+   "precision": "Non vendus seuls sur certains bras. Modèle représenté : 2 en haut, Ø 34 mm à axe horizontal ; 2 en bas, Ø 50 mm à axe horizontal et Ø 70 mm à axe vertical ; 1 à l'appui de la fourche",
+   "qte": "5 par côté sur le modèle représenté",
+   "position": "Articulations des deux triangles et appui bas de la fourche",
+   "conseil": "Se remplacent à la presse avec des bagues adaptées, de préférence des deux côtés ; orienter les alvéoles comme à l'origine. Bloquer les vis voiture à hauteur de roulage : serré roues pendantes, le caoutchouc reste vrillé et se déchire. Contrôle de géométrie ensuite.",
+   "associees": [
+    "bras_superieur",
+    "bras_inferieur",
+    "fourche"
+   ],
+   "explode": [
+    75,
+    230,
+    110
+   ],
+   "geo": [
+    {
+     "call": "dt_sb_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      75,
+      230,
+      110
+     ],
+     "label": "Triangle supérieur"
+    },
+    {
+     "call": "dt_sb_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      75,
+      230,
+      110
+     ],
+     "label": "Triangle supérieur"
+    },
+    {
+     "call": "ta_sb_av_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      90,
+      60,
+      -170
+     ],
+     "label": "Triangle inférieur, avant"
+    },
+    {
+     "call": "ta_sb_av_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      90,
+      60,
+      -170
+     ],
+     "label": "Triangle inférieur, avant"
+    },
+    {
+     "call": "ta_sb_ar_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      60,
+      -95
+     ],
+     "label": "Triangle inférieur, arrière"
+    },
+    {
+     "call": "ta_sb_ar_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      60,
+      -95
+     ],
+     "label": "Triangle inférieur, arrière"
+    },
+    {
+     "call": "dt_sb_fourche_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      90,
+      60,
+      -170
+     ],
+     "label": "Appui de la fourche"
+    },
+    {
+     "call": "dt_sb_fourche_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      90,
+      60,
+      -170
+     ],
+     "label": "Appui de la fourche"
+    }
+   ]
+  },
+  {
+   "id": "bras_inferieur",
+   "num": 4,
+   "libelle": "Bras de suspension, triangle inférieur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Triangle inférieur équipé",
+    "Triangle inférieur nu",
+    "Tôle emboutie, fonte ou aluminium",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Triangle inférieur, le plus long et le plus chargé. Modèle représenté : fonte nervurée, œil conique pour la rotule, palier de fourche, patte de biellette",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant, sous la transmission, entre le berceau et le bas du pivot",
+   "conseil": "Porte la voiture : la fourche de l'amortisseur appuie dessus. Contrôler déformation et fissures après un choc. Serrer les vis d'articulation voiture à hauteur de roulage, jamais roues pendantes. Vis et écrous neufs si le constructeur le demande, puis contrôle de géométrie.",
+   "associees": [
+    "rotule",
+    "silent_blocs",
+    "fourche",
+    "biellette"
+   ],
+   "explode": [
+    0,
+    60,
+    -170
+   ],
+   "geo": [
+    {
+     "call": "dt_inferieur();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      60,
+      -170
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pivot",
+   "num": 5,
+   "libelle": "Fusée d'essieu",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Pivot nu",
+    "Pivot équipé (moyeu et roulement)",
+    "Fonte ou aluminium"
+   ],
+   "precision": "Fonte ou aluminium. Modèle représenté : pivot haut en fonte, à col de cygne, logement de roulement Ø 84 mm, levier de direction arrière, pattes d'étrier",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant gauche, entre les deux rotules",
+   "conseil": "Le col de cygne longe le flanc du pneu et porte la rotule supérieure : rotules écartées, donc efforts plus faibles dans les bras. Se commande côté gauche ou droit. Contrôler le col après un choc de roue : un pivot tordu fausse le carrossage. Contrôler l'alésage de roulement et les cônes de rotule.",
+   "associees": [
+    "rotule",
+    "roulement",
+    "bras_superieur",
+    "bras_inferieur"
+   ],
+   "explode": [
+    0,
+    110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dt_pivot();",
+     "mat": "jambe_avant_fonte",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "dt_pivot_usine();",
+     "mat": "acier",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roulement",
+   "num": 6,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Roulement à emmancher, deux rangées de billes (1re génération)",
+    "Roulement à bride extérieure (2e génération)",
+    "Moyeu-roulement à deux brides (3e génération)",
+    "Avec ou sans codeur ABS magnétique"
+   ],
+   "precision": "À emmancher ou à visser selon la génération. Modèle représenté : à emmancher, 45 × 84 × 41 mm, retenu par un circlip, avec moyeu 5 trous",
+   "qte": "1 kit par côté",
+   "position": "Dans le pivot, autour du moyeu",
+   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. L'extraction du moyeu détruit le roulement. Circlip et écrou de transmission neufs. Bruit de roulement qui varie en virage : côté opposé au virage.",
+   "associees": [
+    "pivot",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    330,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_moyeu_corps();",
+     "mat": "train_avant_moyeu",
+     "explode": [
+      0,
+      330,
+      0
+     ],
+     "label": "Moyeu de roue"
+    },
+    {
+     "call": "ta_moyeu_goujons();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      330,
+      0
+     ],
+     "label": "Moyeu de roue"
+    },
+    {
+     "call": "ta_roulement_bagues();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      215,
+      0
+     ],
+     "label": "Roulement"
+    },
+    {
+     "call": "ta_roulement_joints();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      215,
+      0
+     ],
+     "label": "Roulement"
+    },
+    {
+     "call": "ta_circlip();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -10,
+      0
+     ],
+     "label": "Circlip"
+    }
+   ]
+  },
+  {
+   "id": "combine",
+   "num": 7,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Amortisseur seul",
+    "Ressort de suspension seul",
+    "Combiné complet prémonté (ressort et coupelle)",
+    "À gaz ou à huile",
+    "Piloté électroniquement"
+   ],
+   "precision": "Combiné ressort-amortisseur. Modèle représenté : tube Ø 45 mm pincé dans une fourche, tige Ø 14 mm, ressort en fil de 12 mm environ, coupelle à 3 goujons sans butée à billes",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Entre la caisse et la fourche, au travers du triangle supérieur",
+   "conseil": "Il amortit et porte le ressort, mais ne guide pas la roue : tige plus fine que sur un MacPherson, pas de roulement de coupelle, car il ne tourne pas au braquage. Danger : le ressort reste comprimé sur le combiné déposé. Compresseur adapté au ressort et en bon état avant de toucher à l'écrou de tige, jamais de clé à chocs dessus. Amortisseurs et ressorts par paire sur l'essieu, avec butées et soufflets ; écrou de tige neuf.",
+   "associees": [
+    "fourche",
+    "bras_superieur"
+   ],
+   "explode": [
+    0,
+    -20,
+    240
+   ],
+   "geo": [
+    {
+     "call": "dt_corps();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      -20,
+      240
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "dt_tige();",
+     "mat": "jambe_avant_chrome",
+     "explode": [
+      0,
+      -20,
+      240
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "dt_soufflet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      -150,
+      -20,
+      240
+     ],
+     "label": "Soufflet et butée"
+    },
+    {
+     "call": "dt_butee();",
+     "mat": "jambe_avant_pu",
+     "explode": [
+      -150,
+      -20,
+      65
+     ],
+     "label": "Soufflet et butée"
+    },
+    {
+     "call": "dt_coupelle_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -20,
+      310
+     ],
+     "label": "Coupelle d'amortisseur"
+    },
+    {
+     "call": "dt_coupelle_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      -20,
+      310
+     ],
+     "label": "Coupelle d'amortisseur"
+    },
+    {
+     "call": "dt_ecrous_coupelle();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -20,
+      350
+     ],
+     "label": "Écrous de tige et de coupelle"
+    },
+    {
+     "call": "dt_ressort();",
+     "mat": "jambe_avant_ressort",
+     "explode": [
+      190,
+      -20,
+      240
+     ],
+     "label": "Ressort"
+    },
+    {
+     "call": "dt_assises();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      190,
+      -20,
+      240
+     ],
+     "label": "Assises caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "fourche",
+   "num": 8,
+   "libelle": "Fourche d'amortisseur",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Fourche en fonte ou en acier",
+    "Fourche en aluminium",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Modèle représenté : fonte, collier fendu serré par une vis, deux branches prises sur un silentbloc du triangle inférieur",
+   "qte": "1 par côté",
+   "position": "Sous l'amortisseur, à cheval sur la transmission",
+   "conseil": "Ses deux branches passent devant et derrière l'arbre de transmission pour appuyer sur le triangle inférieur. À la repose, engager l'ergot de l'amortisseur dans la fente du collier. Vis et écrou bas neufs si le constructeur le demande ; serrage final voiture à hauteur de roulage. Un collier grippé s'ouvre au coin, sans chauffer l'amortisseur.",
+   "associees": [
+    "combine",
+    "bras_inferieur",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    -20,
+    110
+   ],
+   "geo": [
+    {
+     "call": "dt_fourche();",
+     "mat": "jambe_avant_fonte",
+     "explode": [
+      0,
+      -20,
+      110
+     ],
+     "label": "Fourche"
+    },
+    {
+     "call": "dt_fourche_vis();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      100,
+      -20,
+      110
+     ],
+     "label": "Vis de collier et vis basse"
+    }
+   ]
+  },
+  {
+   "id": "transmission",
+   "num": 9,
+   "libelle": "Arbre de transmission",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuf ou en échange standard selon la référence) ou réseau constructeur",
+   "sous_familles": [
+    "Arbre de transmission complet (neuf)",
+    "Arbre de transmission en échange standard",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Transmission complète avec ses deux joints et ses soufflets. Modèle représenté : côté gauche, arbre plein",
+   "qte": "1 par côté",
+   "position": "Entre la boîte et le moyeu, au travers de la fourche",
+   "conseil": "Pour la sortir, il faut en général déposer la fourche et écarter le pivot. Ne pas tirer sur l'arbre : le joint côté boîte peut se déboîter. Écrou de moyeu toujours neuf. Après repose, vérifier que rien ne touche les soufflets, roues braquées à fond des deux côtés.",
+   "associees": [
+    "fourche",
+    "roulement"
+   ],
+   "explode": [
+    200,
+    -60,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dt_trans_joints();",
+     "mat": "cardan_forge",
+     "explode": [
+      200,
+      -60,
+      0
+     ],
+     "label": "Transmission"
+    },
+    {
+     "call": "dt_trans_acier();",
+     "mat": "cardan_usine",
+     "explode": [
+      200,
+      -60,
+      0
+     ],
+     "label": "Transmission"
+    },
+    {
+     "call": "dt_trans_soufflets();",
+     "mat": "cardan_thermoplastique",
+     "explode": [
+      200,
+      -60,
+      0
+     ],
+     "label": "Transmission"
+    },
+    {
+     "call": "dt_trans_colliers();",
+     "mat": "cardan_usine",
+     "explode": [
+      200,
+      -60,
+      0
+     ],
+     "label": "Transmission"
+    },
+    {
+     "call": "ta_ecrou_trans();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      400,
+      0
+     ],
+     "label": "Écrou de transmission"
+    }
+   ]
+  },
+  {
+   "id": "biellette",
+   "num": 10,
+   "libelle": "Biellette de barre stabilisatrice",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par paire)",
+   "sous_familles": [
+    "Deux rotules",
+    "Rotule et silent-bloc",
+    "Métal ou plastique",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Longueur propre au véhicule. Modèle représenté : courte, entraxe d'environ 90 mm, deux rotules M12",
+   "qte": "2 par véhicule",
+   "position": "Entre le bout de la barre et le triangle inférieur",
+   "conseil": "Se remplace par paire. Serrer voiture à hauteur de roulage en tenant le goujon par son six pans creux. Écrous neufs si le constructeur le demande. Claquements sur route dégradée : biellette à contrôler en premier.",
+   "associees": [
+    "barre_stab",
+    "bras_inferieur"
+   ],
+   "explode": [
+    -250,
+    250,
+    -240
+   ],
+   "geo": [
+    {
+     "call": "dt_biellette_metal();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      -250,
+      250,
+      -240
+     ]
+    },
+    {
+     "call": "dt_biellette_goujons();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      -250,
+      250,
+      -240
+     ]
+    },
+    {
+     "call": "dt_biellette_soufflets();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      -250,
+      250,
+      -240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barre_stab",
+   "num": 11,
+   "libelle": "Barre stabilisatrice",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Barre seule",
+    "Barre avec paliers montés",
+    "Pleine ou creuse"
+   ],
+   "precision": "Appelée aussi barre antiroulis. Diamètre propre à la motorisation et à la suspension. Modèle représenté : pleine, Ø 22 mm, moitié gauche montrée",
+   "qte": "1 par véhicule",
+   "position": "Train avant, sur le berceau, en arrière de l'axe de roue",
+   "conseil": "Limite le roulis en liant les deux triangles inférieurs. Remplacer biellettes et silentblocs de barre à la même occasion ; serrer les brides voiture à hauteur de roulage.",
+   "associees": [
+    "biellette"
+   ],
+   "explode": [
+    -150,
+    -560,
+    130
+   ],
+   "geo": [
+    {
+     "call": "dt_barre();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      -150,
+      -560,
+      130
+     ],
+     "label": "Barre"
+    },
+    {
+     "call": "ta_coussinet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      -150,
+      -560,
+      200
+     ],
+     "label": "Palier : coussinet et bride"
+    },
+    {
+     "call": "ta_bride();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      -150,
+      -560,
+      245
+     ],
+     "label": "Palier : coussinet et bride"
+    },
+    {
+     "call": "ta_bride_vis();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      -150,
+      -560,
+      245
+     ],
+     "label": "Palier : coussinet et bride"
+    }
+   ]
+  },
+  {
+   "id": "rotule_direction",
+   "num": 12,
+   "libelle": "Rotule de direction",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou en kit)",
+   "sous_familles": [
+    "Rotule de direction gauche",
+    "Rotule de direction droite",
+    "Biellette complète (rotule axiale et rotule de direction)"
+   ],
+   "precision": "Embout taraudé typiquement M14 × 1,5, version gauche ou droite. Modèle représenté : queue conique vers le bas, avec sa barre de direction",
+   "qte": "2 (gauche + droite)",
+   "position": "Au bout de la barre de direction, dans l'œil du levier du pivot",
+   "conseil": "La barre de direction oriente le pivot autour de ses deux rotules. Livrée en général avec un écrou autofreiné neuf. Compter les tours en dévissant ; extracteur de rotule, jamais au marteau ; contrôle du parallélisme obligatoire.",
+   "associees": [
+    "pivot"
+   ],
+   "explode": [
+    -340,
+    190,
+    130
+   ],
+   "geo": [
+    {
+     "call": "dir_embout_corps_g();",
+     "mat": "direction_forge",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Rotule de direction"
+    },
+    {
+     "call": "dir_embout_queue_g();",
+     "mat": "acier",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Rotule de direction"
+    },
+    {
+     "call": "dir_embout_soufflet_g();",
+     "mat": "caoutchouc",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Rotule de direction"
+    },
+    {
+     "call": "dir_embout_jonc_g();",
+     "mat": "acier",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Rotule de direction"
+    },
+    {
+     "call": "dir_axiale_g();",
+     "mat": "direction_axiale",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Barre de direction"
+    },
+    {
+     "call": "dir_contre_ecrou_g();",
+     "mat": "direction_zingue",
+     "explode": [
+      -340,
+      190,
+      130
+     ],
+     "label": "Barre de direction"
+    },
+    {
+     "call": "dir_ecrou_rotule_g();",
+     "mat": "direction_zingue",
+     "explode": [
+      -340,
+      190,
+      85
+     ],
+     "label": "Écrou de rotule"
+    },
+    {
+     "call": "dir_ecrou_rotule_bague_g();",
+     "mat": "direction_nylon",
+     "explode": [
+      -340,
+      190,
+      85
+     ],
+     "label": "Écrou de rotule"
+    }
+   ]
+  },
+  {
+   "id": "berceau",
+   "num": 13,
+   "libelle": "Berceau de train avant",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Tôle emboutie soudée ; moitié gauche montrée",
+   "position": "Sous le groupe motopropulseur",
+   "conseil": "Pièce de contexte : porte le triangle inférieur et la barre stabilisatrice.",
+   "explode": [
+    0,
+    -190,
+    -290
+   ],
+   "geo": [
+    {
+     "call": "dt_berceau();",
+     "mat": "suspension_avant_double_triangle_contexte",
+     "explode": [
+      0,
+      -190,
+      -290
+     ]
+    },
+    {
+     "call": "ta_vis_av();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -190,
+      -290
+     ]
+    },
+    {
+     "call": "ta_vis_ar();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -190,
+      -290
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caisse",
+   "num": 14,
+   "libelle": "Caisse",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Chapes du triangle supérieur et appui du combiné",
+   "position": "Passage de roue",
+   "conseil": "Pièce de contexte.",
+   "explode": [
+    0,
+    -330,
+    190
+   ],
+   "geo": [
+    {
+     "call": "dt_caisse();",
+     "mat": "suspension_avant_double_triangle_contexte",
+     "explode": [
+      0,
+      -330,
+      190
+     ]
+    },
+    {
+     "call": "dt_vis_sup();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      -330,
+      190
+     ]
+    }
+   ]
+  },
+  {
+   "id": "repere_carrossage",
+   "num": 15,
+   "libelle": "Carrossage selon le débattement",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Calcul sur la géométrie représentée : ordre de grandeur",
+   "position": "À côté de l'éclaté",
+   "conseil": "Repère de lecture.",
+   "explode": [
+    20,
+    1420,
+    740
+   ],
+   "geo": [
+    {
+     "call": "dt_abaque_fond();",
+     "mat": "suspension_avant_double_triangle_ardoise",
+     "explode": [
+      20,
+      1420,
+      740
+     ],
+     "variante": true
+    },
+    {
+     "call": "dt_abaque_traits();",
+     "mat": "suspension_avant_double_triangle_blanc",
+     "explode": [
+      20,
+      1420,
+      740
+     ],
+     "variante": true
+    },
+    {
+     "call": "dt_abaque_double();",
+     "mat": "suspension_avant_double_triangle_vert",
+     "explode": [
+      20,
+      1420,
+      740
+     ],
+     "variante": true
+    },
+    {
+     "call": "dt_abaque_mac();",
+     "mat": "suspension_avant_double_triangle_orange",
+     "explode": [
+      20,
+      1420,
+      740
+     ],
+     "variante": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://static.nhtsa.gov/odi/tsbs/2012/SB-10043973-3922.pdf",
+  "https://static.nhtsa.gov/odi/rcl/2020/RCRIT-20V657-9098.pdf",
+  "https://en.wikipedia.org/wiki/Double_wishbone_suspension",
+  "http://www.volkspage.net/technik/ssp/ssp/SSP_321.pdf"
+ ]
+}
