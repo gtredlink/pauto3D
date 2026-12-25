@@ -1,0 +1,765 @@
+{
+ "id": "freinage_arriere",
+ "titre": "Freinage arrière à tambour",
+ "scad": "freinage_arriere.scad",
+ "camera": [
+  0.84,
+  0.54,
+  0.27
+ ],
+ "materiaux": {
+  "freinage_arriere_garniture": {
+   "color": [
+    0.23,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.05,
+   "roughness": 0.92
+  },
+  "freinage_arriere_ressort": {
+   "color": [
+    0.8,
+    0.7,
+    0.36
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "freinage_arriere_ressort_vert": {
+   "color": [
+    0.3,
+    0.42,
+    0.36
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "freinage_arriere_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.38
+  },
+  "freinage_arriere_tole": {
+   "color": [
+    0.15,
+    0.155,
+    0.165
+   ],
+   "metalness": 0.3,
+   "roughness": 0.46
+  },
+  "freinage_arriere_machoire": {
+   "color": [
+    0.265,
+    0.27,
+    0.28
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "freinage_arriere_fonte": {
+   "color": [
+    0.345,
+    0.34,
+    0.335
+   ],
+   "metalness": 0.34,
+   "roughness": 0.5
+  },
+  "freinage_arriere_alu": {
+   "color": [
+    0.76,
+    0.77,
+    0.78
+   ],
+   "metalness": 0.95,
+   "roughness": 0.44
+  },
+  "freinage_arriere_codeur": {
+   "color": [
+    0.24,
+    0.17,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "freinage_arriere_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.24
+  },
+  "freinage_arriere_marquage": {
+   "color": [
+    0.86,
+    0.86,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "capuchon",
+   "num": 1,
+   "libelle": "Capuchon de moyeu",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent dans le kit de roulement",
+   "sous_familles": [
+    "Capuchon simple",
+    "Capuchon avec cible ou passage de capteur ABS"
+   ],
+   "precision": "Acier embouti ou plastique, montage serré. Modèle représenté : Ø 48,6 mm, acier",
+   "qte": "1 par roue",
+   "position": "Centre du tambour",
+   "conseil": "Souvent déformé à la dépose : prévoir un neuf. Il protège le roulement de l'eau et de la poussière.",
+   "associees": [
+    "ecrou",
+    "roulement"
+   ],
+   "explode": [
+    0,
+    388,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_capuchon();",
+     "mat": "freinage_arriere_zingue"
+    }
+   ]
+  },
+  {
+   "id": "ecrou",
+   "num": 2,
+   "libelle": "Écrou de moyeu",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent dans le kit de roulement",
+   "sous_familles": [
+    "Écrou à collerette à sertir",
+    "Écrou autofreiné",
+    "Écrou crénelé avec goupille"
+   ],
+   "precision": "Usage unique. Modèle représenté : M20 × 1,5, à collerette à sertir, six-pans de 30 mm",
+   "qte": "1 par roue",
+   "position": "Bout de fusée",
+   "conseil": "Toujours neuf. Serrer au couple du constructeur, puis sertir la collerette dans la rainure de la fusée.",
+   "associees": [
+    "roulement",
+    "capuchon"
+   ],
+   "explode": [
+    0,
+    366,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_ecrou();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "tambour",
+   "num": 3,
+   "libelle": "Tambour de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Tambour nu",
+    "Tambour avec roulement et bague ABS",
+    "Tambour avec moyeu intégré",
+    "Kit tambours, mâchoires et accessoires"
+   ],
+   "precision": "Ø 180 à 230 mm courant, diamètre maximal gravé sur le tambour. Modèle représenté : Ø 203 × 38 mm, 4 trous",
+   "qte": "2 (par essieu)",
+   "position": "Essieu arrière",
+   "conseil": "Par paire, avec les mâchoires si le diamètre maxi gravé est atteint. Desserrer le frein à main et ramener le régleur pour le déposer.",
+   "associees": [
+    "machoires",
+    "roulement",
+    "ecrou"
+   ],
+   "explode": [
+    0,
+    338,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_tambour();",
+     "mat": "freinage_arriere_fonte"
+    },
+    {
+     "call": "fr_v() fr_tambour_piste();",
+     "mat": "fonte_usinee"
+    },
+    {
+     "call": "fr_v() fr_tambour_marquage();",
+     "mat": "freinage_arriere_marquage"
+    }
+   ]
+  },
+  {
+   "id": "roulement",
+   "num": 4,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Roulement à deux rangées à emmancher, avec codeur ABS",
+    "Deux roulements coniques (anciens essieux)",
+    "Moyeu-roulement complet",
+    "Tambour avec roulement monté"
+   ],
+   "precision": "Kit avec écrou, capuchon et circlip selon la référence. Modèle représenté : 25 × 52 × 37 mm, deux rangées de billes, codeur magnétique ABS",
+   "qte": "1 kit par roue",
+   "position": "Dans le moyeu du tambour",
+   "conseil": "Face du codeur magnétique côté intérieur du véhicule (côté capteur ABS). Emmancher à la presse en appui sur la bague extérieure uniquement ; écrou et capuchon neufs.",
+   "associees": [
+    "tambour",
+    "ecrou",
+    "capuchon"
+   ],
+   "explode": [
+    0,
+    202,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_roulement();",
+     "mat": "acier_poli",
+     "label": "Roulement avec codeur ABS (côté intérieur)"
+    },
+    {
+     "call": "fr_v() fr_roulement_joints();",
+     "mat": "caoutchouc",
+     "label": "Roulement avec codeur ABS (côté intérieur)"
+    },
+    {
+     "call": "fr_v() fr_roulement_codeur();",
+     "mat": "freinage_arriere_codeur",
+     "label": "Roulement avec codeur ABS (côté intérieur)"
+    },
+    {
+     "call": "fr_v() fr_roulement_circlip();",
+     "mat": "acier_noir",
+     "label": "Circlip d'arrêt (fourni)",
+     "explode": [
+      0,
+      182,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machoires",
+   "num": 5,
+   "libelle": "Jeu de mâchoires de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Jeu de mâchoires seul",
+    "Kit avec cylindres de roue et ressorts",
+    "Kit prémonté"
+   ],
+   "precision": "Largeur et diamètre propres au tambour ; levier de frein à main monté ou à récupérer. Modèle représenté : Ø 203 × 38 mm, garnitures collées",
+   "qte": "1 jeu (4 mâchoires) par essieu",
+   "position": "Essieu arrière",
+   "conseil": "Toujours par essieu, avec le kit d'accessoires. Deux systèmes de frein existent souvent pour un même véhicule : comparer largeur, levier et ancrage des ressorts avant commande. Dépoussiérer au nettoyant frein, jamais à la soufflette.",
+   "associees": [
+    "tambour",
+    "accessoires",
+    "cylindre",
+    "cable"
+   ],
+   "explode": [
+    0,
+    118,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_machoire_acier(0);",
+     "mat": "freinage_arriere_machoire",
+     "label": "Mâchoire comprimée (primaire), vers l'avant",
+     "explode": [
+      22,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_machoire_garniture(0);",
+     "mat": "freinage_arriere_garniture",
+     "label": "Mâchoire comprimée (primaire), vers l'avant",
+     "explode": [
+      22,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_machoire_acier(1);",
+     "mat": "freinage_arriere_machoire",
+     "label": "Mâchoire tendue (secondaire), avec levier de frein à main",
+     "explode": [
+      -22,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_machoire_garniture(1);",
+     "mat": "freinage_arriere_garniture",
+     "label": "Mâchoire tendue (secondaire), avec levier de frein à main",
+     "explode": [
+      -22,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_levier();",
+     "mat": "freinage_arriere_zingue",
+     "label": "Mâchoire tendue (secondaire), avec levier de frein à main",
+     "explode": [
+      -22,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_levier_axe();",
+     "mat": "acier",
+     "label": "Mâchoire tendue (secondaire), avec levier de frein à main",
+     "explode": [
+      -22,
+      118,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "accessoires",
+   "num": 6,
+   "libelle": "Kit d'accessoires, mâchoire de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Kit de ressorts et maintiens",
+    "Régleur automatique gauche / droit",
+    "Kit complet pour l'essieu"
+   ],
+   "precision": "Ressorts de rappel haut et bas, maintiens latéraux, biellette à molette et son levier. La biellette a un sens de filetage par côté du véhicule",
+   "qte": "1 kit par essieu",
+   "position": "Entre les mâchoires",
+   "conseil": "Les ressorts fatiguent à la chaleur : les changer avec les mâchoires. Graisser le filetage du régleur et le ramener au plus court avant de reposer le tambour.",
+   "associees": [
+    "machoires"
+   ],
+   "explode": [
+    0,
+    152,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_ressort_haut();",
+     "mat": "freinage_arriere_ressort",
+     "label": "Ressort de rappel supérieur",
+     "explode": [
+      0,
+      176,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_ressort_bas();",
+     "mat": "freinage_arriere_ressort_vert",
+     "label": "Ressort de rappel inférieur",
+     "explode": [
+      0,
+      156,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_biellette();",
+     "mat": "freinage_arriere_zingue",
+     "label": "Biellette de rattrapage automatique et molette",
+     "explode": [
+      0,
+      152,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_molette();",
+     "mat": "acier",
+     "label": "Biellette de rattrapage automatique et molette",
+     "explode": [
+      0,
+      152,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_cliquet();",
+     "mat": "acier",
+     "label": "Levier de rattrapage et son ressort",
+     "explode": [
+      -22,
+      152,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_ressort_cliquet();",
+     "mat": "freinage_arriere_ressort",
+     "label": "Levier de rattrapage et son ressort",
+     "explode": [
+      -22,
+      152,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_epingle(1);",
+     "mat": "acier",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      22,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_maintien_ressort(1);",
+     "mat": "freinage_arriere_ressort",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      22,
+      164,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_maintien_coupelle(1);",
+     "mat": "freinage_arriere_zingue",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      22,
+      171,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_epingle(-1);",
+     "mat": "acier",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      -22,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_maintien_ressort(-1);",
+     "mat": "freinage_arriere_ressort",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      -22,
+      164,
+      0
+     ]
+    },
+    {
+     "call": "fr_v() fr_maintien_coupelle(-1);",
+     "mat": "freinage_arriere_zingue",
+     "label": "Maintiens latéraux : épingle, ressort, coupelle (2)",
+     "explode": [
+      -22,
+      171,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cylindre",
+   "num": 7,
+   "libelle": "Cylindre de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), de préférence par paire",
+   "sous_familles": [
+    "Cylindre complet",
+    "Avec limiteur de pression intégré",
+    "Fonte ou aluminium",
+    "Kit de joints seul"
+   ],
+   "precision": "Ø 17 à 24 mm courant, propre au véhicule. Modèle représenté : Ø 20,6 mm, aluminium, deux pistons, purge M7, raccord M10 × 1",
+   "qte": "2 (par essieu)",
+   "position": "Haut du plateau de frein",
+   "conseil": "Remplacer dès qu'il suinte sous les capuchons, de préférence par paire. Purger le circuit après la pose.",
+   "associees": [
+    "machoires",
+    "plateau"
+   ],
+   "explode": [
+    0,
+    52,
+    52
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_cylindre_corps();",
+     "mat": "freinage_arriere_alu",
+     "label": "Corps avec vis de purge, capuchon de purge et vis de fixation",
+     "explode": [
+      0,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_purge();",
+     "mat": "acier",
+     "label": "Corps avec vis de purge, capuchon de purge et vis de fixation",
+     "explode": [
+      0,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_purge_cap();",
+     "mat": "caoutchouc",
+     "label": "Corps avec vis de purge, capuchon de purge et vis de fixation",
+     "explode": [
+      0,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_cylindre_vis();",
+     "mat": "acier",
+     "label": "Corps avec vis de purge, capuchon de purge et vis de fixation",
+     "explode": [
+      0,
+      38,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_ressort_wc();",
+     "mat": "acier",
+     "label": "Ressort interne",
+     "explode": [
+      38,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_coupelle(0);",
+     "mat": "caoutchouc",
+     "label": "Coupelles d'étanchéité (2)",
+     "explode": [
+      50,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_piston(0);",
+     "mat": "alu_piston",
+     "label": "Pistons (2)",
+     "explode": [
+      62,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_soufflet_wc(0);",
+     "mat": "caoutchouc",
+     "label": "Capuchons cache-poussière (2)",
+     "explode": [
+      82,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_coupelle(1);",
+     "mat": "caoutchouc",
+     "label": "Coupelles d'étanchéité (2)",
+     "explode": [
+      -24,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_piston(1);",
+     "mat": "alu_piston",
+     "label": "Pistons (2)",
+     "explode": [
+      -36,
+      52,
+      52
+     ]
+    },
+    {
+     "call": "fr_v() fr_soufflet_wc(1);",
+     "mat": "caoutchouc",
+     "label": "Capuchons cache-poussière (2)",
+     "explode": [
+      -56,
+      52,
+      52
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cable",
+   "num": 8,
+   "libelle": "Câble de frein à main",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Câble secondaire gauche / droit",
+    "Câble primaire (levier au palonnier)",
+    "Freins à tambour ou à disques"
+   ],
+   "precision": "Longueur et embouts propres au véhicule. Modèle représenté : 1 450 mm, gaine de 960 mm, embout à olive",
+   "qte": "2 (gauche et droite)",
+   "position": "Du palonnier au levier de mâchoire",
+   "conseil": "Par paire pour les câbles secondaires. Régler le frein à main après remplacement, course de levier selon le constructeur, et vérifier que les roues tournent librement frein desserré.",
+   "associees": [
+    "machoires"
+   ],
+   "explode": [
+    120,
+    -34,
+    -18
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_cable_gaine();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "fr_v() fr_cable_metal();",
+     "mat": "freinage_arriere_zingue"
+    },
+    {
+     "call": "fr_v() fr_cable_ame();",
+     "mat": "acier"
+    },
+    {
+     "call": "fr_v() fr_cable_ressort();",
+     "mat": "freinage_arriere_ressort"
+    }
+   ]
+  },
+  {
+   "id": "plateau",
+   "num": 9,
+   "libelle": "Plateau de frein",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Plateau gauche",
+    "Plateau droit",
+    "Obturateurs seuls"
+   ],
+   "precision": "Propre au diamètre du tambour et au système de frein. Modèle représenté : tôle emboutie, 4 trous, pour tambour de 203 mm",
+   "qte": "2 (gauche et droite)",
+   "position": "Fixé sur la fusée",
+   "conseil": "Contrôler les appuis des mâchoires (usure en creux) et les graisser légèrement à la graisse spéciale freins.",
+   "associees": [
+    "cylindre",
+    "machoires"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_plateau();",
+     "mat": "freinage_arriere_tole",
+     "label": "Plateau embouti avec point d'appui"
+    },
+    {
+     "call": "fr_v() fr_point_fixe();",
+     "mat": "freinage_arriere_zingue",
+     "label": "Plateau embouti avec point d'appui"
+    },
+    {
+     "call": "fr_v() fr_plateau_bouchon();",
+     "mat": "caoutchouc",
+     "label": "Obturateurs des regards",
+     "explode": [
+      0,
+      34,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fusee",
+   "num": 10,
+   "libelle": "Fusée et bras d'essieu arrière (contexte)",
+   "vendable": false,
+   "precision": "Fusée Ø 25 mm, filetage M20 × 1,5",
+   "qte": "Contexte",
+   "position": "Essieu arrière",
+   "conseil": "Les éléments de suspension arrière sont traités dans les vues Suspension arrière à traverse déformable et Suspension arrière multibras.",
+   "associees": [],
+   "explode": [
+    0,
+    -52,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fr_v() fr_fusee();",
+     "mat": "freinage_arriere_contexte",
+     "label": "Fusée et bras d'essieu"
+    },
+    {
+     "call": "fr_v() fr_fusee_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation du plateau",
+     "explode": [
+      0,
+      26,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,689 @@
+{
+ "id": "carrosserie_capot",
+ "titre": "Capot",
+ "scad": "carrosserie_ouvrants.scad",
+ "camera": [
+  1,
+  0.68,
+  0.3
+ ],
+ "materiaux": {
+  "carrosserie_ouvrants_peau": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.2,
+   "roughness": 0.3,
+   "opacity": 0.2
+  },
+  "carrosserie_ouvrants_doublure": {
+   "color": [
+    0.6,
+    0.64,
+    0.7
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.24
+  },
+  "carrosserie_ouvrants_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "carrosserie_ouvrants_noir": {
+   "color": [
+    0.2,
+    0.205,
+    0.225
+   ],
+   "metalness": 0.55,
+   "roughness": 0.4,
+   "clearcoat": 0.3
+  },
+  "carrosserie_ouvrants_joint": {
+   "color": [
+    0.12,
+    0.122,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "carrosserie_ouvrants_plastique": {
+   "color": [
+    0.1,
+    0.103,
+    0.115
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "carrosserie_ouvrants_feutre": {
+   "color": [
+    0.33,
+    0.335,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "carrosserie_ouvrants_jaune": {
+   "color": [
+    0.95,
+    0.62,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  }
+ },
+ "pieces": [
+  {
+   "id": "insonorisant_capot",
+   "num": 1,
+   "libelle": "Insonorisant de capot",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Mousse matelassée",
+    "Feutre avec film aluminisé",
+    "Agrafes de fixation"
+   ],
+   "precision": "Panneau de mousse ou de feutre de 10 à 25 mm, difficilement inflammable, tenu par 6 à 12 agrafes en plastique",
+   "qte": "1",
+   "position": "Sous le capot, au-dessus du moteur",
+   "conseil": "Prévoir des agrafes neuves : elles cassent souvent à la dépose. Remplacer un panneau imbibé d'huile ou de carburant (risque d'incendie) ou qui se délite vers la courroie.",
+   "associees": [
+    "charniere_capot"
+   ],
+   "explode": [
+    90,
+    0,
+    -107
+   ],
+   "geo": [
+    {
+     "call": "ouv_insonorisant();",
+     "mat": "carrosserie_ouvrants_feutre"
+    },
+    {
+     "call": "ouv_insonorisant_agrafes();",
+     "mat": "carrosserie_ouvrants_plastique"
+    }
+   ]
+  },
+  {
+   "id": "charniere_capot",
+   "num": 2,
+   "libelle": "Charnière de capot",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Charnière simple (gauche / droite)",
+    "Charnière à biellettes",
+    "Charnière de capot actif (protection des piétons)"
+   ],
+   "precision": "Modèle représenté : charnière simple gauche en tôle de 3,5 mm, axe riveté, trous oblongs de réglage, vis M8",
+   "qte": "2 (gauche et droite distinctes)",
+   "position": "À l'arrière du capot, sur le haut des doublures d'aile",
+   "conseil": "À deux personnes, capot soutenu. Tracer le contour des platines avant de dévisser, puis régler les jeux avec les ailes. Après un choc avant, contrôler l'axe : une charnière pliée empêche tout réglage. Capot actif : suivre la procédure du constructeur (élément pyrotechnique).",
+   "associees": [
+    "verin_capot",
+    "bequille_capot",
+    "insonorisant_capot"
+   ],
+   "explode": [
+    80,
+    120,
+    -30
+   ],
+   "geo": [
+    {
+     "call": "ouv_charn_c_platine();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Platine côté aile, axe riveté et vis"
+    },
+    {
+     "call": "ouv_charn_c_axe();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine côté aile, axe riveté et vis"
+    },
+    {
+     "call": "ouv_charn_c_bras();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Bras côté capot",
+     "explode": [
+      80,
+      120,
+      90
+     ]
+    },
+    {
+     "call": "ouv_charn_c_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Bras côté capot",
+     "explode": [
+      80,
+      120,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verin_capot",
+   "num": 3,
+   "libelle": "Vérin de capot",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Vérin de capot",
+    "Agrafe ou rotule de vérin",
+    "Vérin de capot actif"
+   ],
+   "precision": "Modèle représenté : corps Ø 18, tige Ø 8, rotules Ø 10 ; longueur déployée 400 à 700 mm, effort 150 à 450 N (ordres de grandeur)",
+   "qte": "1 à 2",
+   "position": "Entre le haut de la doublure d'aile et le capot ; remplace la béquille sur certains modèles",
+   "conseil": "Capot soutenu avant de dégager les agrafes de rotule. Remplacer si le capot redescend seul, surtout à froid. Tige vers le bas, capot fermé, pour garder le joint lubrifié. Ne jamais percer ni chauffer un vérin usagé.",
+   "associees": [
+    "charniere_capot",
+    "bequille_capot"
+   ],
+   "explode": [
+    60,
+    180,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "ouv_verin_c_corps();",
+     "mat": "carrosserie_ouvrants_noir"
+    },
+    {
+     "call": "ouv_verin_c_tige();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "ouv_verin_c_embouts();",
+     "mat": "carrosserie_ouvrants_plastique"
+    },
+    {
+     "call": "ouv_verin_c_agrafes();",
+     "mat": "carrosserie_ouvrants_zingue"
+    }
+   ]
+  },
+  {
+   "id": "bequille_capot",
+   "num": 4,
+   "libelle": "Béquille de capot",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Béquille (tige)",
+    "Bague de pivot",
+    "Agrafe de maintien"
+   ],
+   "precision": "Tige d'acier de 7 à 9 mm de diamètre, longueur 600 à 900 mm, pivotant dans une bague en plastique ; conception qui remplace les vérins",
+   "qte": "1",
+   "position": "Sur la traverse supérieure ou le long de l'aile, rangée dans son agrafe",
+   "conseil": "Vérifier la bague de pivot et l'agrafe : usées, la béquille vibre ou sort de son logement. Toujours engager le bout dans le trou prévu du capot.",
+   "associees": [
+    "verin_capot"
+   ],
+   "explode": [
+    130,
+    60,
+    -140
+   ],
+   "geo": [
+    {
+     "call": "ouv_bequille();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Variante B — béquille à la place des vérins",
+     "variante": true
+    },
+    {
+     "call": "ouv_bequille_bagues();",
+     "mat": "carrosserie_ouvrants_plastique",
+     "label": "Variante B — béquille à la place des vérins",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "serrure_capot",
+   "num": 5,
+   "libelle": "Serrure de capot",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Serrure à pêne fourche",
+    "Serrure à ressort et doigt de verrouillage",
+    "Avec ou sans contacteur d'alarme"
+   ],
+   "precision": "Modèle représenté : pêne fourche pivotant retenu par un cliquet que tire le câble, contacteur de capot ouvert, 2 vis M8 dans des trous de réglage",
+   "qte": "1 (2 sur certains modèles)",
+   "position": "Au milieu de la traverse supérieure de face avant",
+   "conseil": "Nettoyer et graisser avant de conclure à la panne : un pêne grippé laisse le capot sur le crochet de sécurité. Essayer la serrure avec un tournevis, capot OUVERT, puis tirer la manette. Régler la hauteur pour un capot affleurant.",
+   "associees": [
+    "gache_capot",
+    "cable_capot",
+    "butee_capot"
+   ],
+   "explode": [
+    110,
+    0,
+    -30
+   ],
+   "geo": [
+    {
+     "call": "ouv_serrure_c_platine();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine, vis et contacteur"
+    },
+    {
+     "call": "ouv_serrure_c_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine, vis et contacteur",
+     "explode": [
+      180,
+      0,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_c_contact();",
+     "mat": "carrosserie_ouvrants_plastique",
+     "label": "Platine, vis et contacteur"
+    },
+    {
+     "call": "ouv_serrure_c_pene();",
+     "mat": "acier",
+     "label": "Pêne fourche, cliquet et ressorts",
+     "explode": [
+      250,
+      0,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_c_cliquet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Pêne fourche, cliquet et ressorts",
+     "explode": [
+      250,
+      0,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_c_ressorts();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Pêne fourche, cliquet et ressorts",
+     "explode": [
+      250,
+      0,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_detail_c_pene();",
+     "mat": "acier",
+     "label": "Détail agrandi : serrure verrouillée",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_c_platine();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Détail agrandi : serrure verrouillée",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_c_cliquet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Détail agrandi : serrure verrouillée",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_c_contact();",
+     "mat": "carrosserie_ouvrants_plastique",
+     "label": "Détail agrandi : serrure verrouillée",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "gache_capot",
+   "num": 6,
+   "libelle": "Gâche et crochet de sécurité de capot",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Gâche de capot",
+    "Crochet de sécurité",
+    "Ensemble gâche et crochet"
+   ],
+   "precision": "Fil d'acier d'environ 9 mm soudé sur platine ; crochet à ressort de rappel, avec doigt de déverrouillage",
+   "qte": "1",
+   "position": "Sous le bord avant du capot, en face de la serrure",
+   "conseil": "Le crochet retient le capot si la serrure s'ouvre en roulant : il doit revenir seul et s'engager franchement. Remplacer s'il est tordu, ne pas le redresser. Contrôler l'alignement avec la serrure après tout réglage du capot.",
+   "associees": [
+    "serrure_capot"
+   ],
+   "explode": [
+    130,
+    0,
+    -170
+   ],
+   "geo": [
+    {
+     "call": "ouv_gache_c();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Gâche et platine"
+    },
+    {
+     "call": "ouv_gache_c_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Gâche et platine",
+     "explode": [
+      160,
+      0,
+      -210
+     ]
+    },
+    {
+     "call": "ouv_crochet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Crochet de sécurité",
+     "explode": [
+      230,
+      40,
+      -190
+     ]
+    },
+    {
+     "call": "ouv_crochet_doigt();",
+     "mat": "carrosserie_ouvrants_jaune",
+     "label": "Crochet de sécurité",
+     "explode": [
+      230,
+      40,
+      -190
+     ]
+    },
+    {
+     "call": "ouv_detail_c_gache();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Détail agrandi : gâche et crochet engagés",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_c_crochet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Détail agrandi : gâche et crochet engagés",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_c_doigt();",
+     "mat": "carrosserie_ouvrants_jaune",
+     "label": "Détail agrandi : gâche et crochet engagés",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cable_capot",
+   "num": 7,
+   "libelle": "Câble d'ouverture de capot",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Câble avec tirette",
+    "Câble seul",
+    "Câble en deux parties (avec raccord)"
+   ],
+   "precision": "Âme en acier sous gaine, arrêts de gaine sertis, passe-cloison au tablier ; longueur 1 500 à 2 200 mm (raccourci ici)",
+   "qte": "1",
+   "position": "De la manette, dans l'habitacle, à la serrure de capot, le long de l'aile",
+   "conseil": "Avant de déposer l'ancien, y attacher une ficelle pour tirer le neuf dans le même passage. Graisser la serrure de capot et régler la tension pour que le crochet revienne seul.",
+   "associees": [
+    "serrure_capot",
+    "manette_capot"
+   ],
+   "explode": [
+    90,
+    140,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "ouv_cable_gaine();",
+     "mat": "carrosserie_ouvrants_plastique"
+    },
+    {
+     "call": "ouv_cable_embouts();",
+     "mat": "carrosserie_ouvrants_zingue"
+    },
+    {
+     "call": "ouv_cable_passe();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ouv_cable_ame();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "manette_capot",
+   "num": 8,
+   "libelle": "Manette d'ouverture de capot",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Manette seule",
+    "Manette avec support",
+    "Ensemble manette et câble"
+   ],
+   "precision": "Levier en plastique sur support en tôle ; le câble s'accroche dans le levier et la gaine s'arrête sur le support",
+   "qte": "1",
+   "position": "Sous la planche de bord, côté conducteur le plus souvent",
+   "conseil": "Levier dur : chercher d'abord un câble grippé, sinon la manette neuve cassera aussi. Capot bloqué, câble rompu : la méthode d'ouverture de secours est dans la documentation du constructeur.",
+   "associees": [
+    "cable_capot"
+   ],
+   "explode": [
+    60,
+    230,
+    -90
+   ],
+   "geo": [
+    {
+     "call": "ouv_manette();",
+     "mat": "carrosserie_ouvrants_plastique",
+     "label": "Levier"
+    },
+    {
+     "call": "ouv_manette_support();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Support",
+     "explode": [
+      60,
+      150,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "butee_capot",
+   "num": 9,
+   "libelle": "Butée réglable de capot",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Butée vissée réglable",
+    "Butée emboîtée (tampon)"
+   ],
+   "precision": "Tampon en caoutchouc sur tige filetée M8 avec contre-écrou, Ø 20 à 30 mm, course de réglage de 10 à 20 mm",
+   "qte": "2 à 4",
+   "position": "Sur la traverse avant",
+   "conseil": "La butée règle l'affleurement et supprime les vibrations ; elle ne remplace pas le réglage de la serrure. Visser jusqu'au contact, capot ou coffre fermé, puis bloquer le contre-écrou.",
+   "associees": [
+    "serrure_capot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_butee_c();",
+     "mat": "caoutchouc",
+     "label": "Butée de capot",
+     "explode": [
+      40,
+      0,
+      70
+     ]
+    },
+    {
+     "call": "ouv_butee_c_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Butée de capot",
+     "explode": [
+      40,
+      0,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte_capot",
+   "num": 101,
+   "libelle": "Capot",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_capot_0();",
+     "mat": "carrosserie_ouvrants_peau"
+    },
+    {
+     "call": "ouv_capot_1();",
+     "mat": "carrosserie_ouvrants_peau"
+    },
+    {
+     "call": "ouv_capot_2();",
+     "mat": "carrosserie_ouvrants_peau"
+    },
+    {
+     "call": "ouv_capot_doublure_0();",
+     "mat": "carrosserie_ouvrants_doublure"
+    },
+    {
+     "call": "ouv_capot_doublure_1();",
+     "mat": "carrosserie_ouvrants_doublure"
+    },
+    {
+     "call": "ouv_capot_doublure_2();",
+     "mat": "carrosserie_ouvrants_doublure"
+    }
+   ]
+  },
+  {
+   "id": "contexte_avant",
+   "num": 102,
+   "libelle": "Caisse, partie avant",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_traverse();",
+     "mat": "carrosserie_ouvrants_doublure"
+    },
+    {
+     "call": "ouv_aile();",
+     "mat": "carrosserie_ouvrants_doublure"
+    },
+    {
+     "call": "ouv_tablier();",
+     "mat": "carrosserie_ouvrants_doublure"
+    }
+   ]
+  },
+  {
+   "id": "contexte_rotules",
+   "num": 105,
+   "libelle": "Supports de rotule",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_rotules_c();",
+     "mat": "carrosserie_ouvrants_zingue"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "id": "batterie_12v_ve",
+ "titre": "Batterie 12 V et convertisseur DC/DC",
+ "scad": "batterie_12v_ve.scad",
+ "camera": [
+  0.7,
+  0.75,
+  0.75
+ ],
+ "materiaux": {
+  "batterie_12v_ve_bac_batterie": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "batterie_12v_ve_etiquette": {
+   "color": [
+    0.85,
+    0.86,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "batterie_12v_ve_plomb": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "batterie_12v_ve_lithium": {
+   "color": [
+    0.2,
+    0.3,
+    0.42
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "batterie_12v_ve_rouge": {
+   "color": [
+    0.75,
+    0.06,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "batterie_12v_ve_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "batterie_12v_ve_tresse": {
+   "color": [
+    0.45,
+    0.45,
+    0.47
+   ],
+   "metalness": 0.8,
+   "roughness": 0.6
+  },
+  "batterie_12v_ve_contexte": {
+   "color": [
+    0.25,
+    0.26,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "fusibles",
+   "num": 1,
+   "libelle": "Fusible",
+   "vendable": true,
+   "sous_familles": [
+    "Fusible MEGA (à visser)",
+    "Fusible MIDI / ANL",
+    "Fusible enfichable (lame)"
+   ],
+   "precision": "Fusibles de puissance à visser (type MEGA ou MIDI), 40 à 300 A selon le circuit protégé",
+   "qte": "2 à 4",
+   "position": "Dans le boîtier de fusibles fixé sur la borne +",
+   "canal": "Rechange indépendante",
+   "conseil": "Remplacer par un fusible de même calibre ; un fusible de tête qui fond signale un court-circuit à rechercher avant de rebrancher.",
+   "associees": [
+    "porte_fusibles",
+    "cables"
+   ],
+   "explode": [
+    0,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "b12_fusibles();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "porte_fusibles",
+   "num": 2,
+   "libelle": "Boîte à fusibles, borne de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Boîtier de fusibles sur borne",
+    "Couvercle seul"
+   ],
+   "precision": "Boîtier de fusibles de puissance serré sur la borne positive, goujons de sortie M6 à M8, couvercle à clips",
+   "qte": "1",
+   "position": "Borne positive de la batterie 12 V",
+   "canal": "Réseau constructeur ; quelques références en rechange indépendante",
+   "conseil": "Débrancher la borne négative d'abord ; serrer le collier de borne au couple, un mauvais contact provoque des défauts électroniques en cascade.",
+   "associees": [
+    "fusibles",
+    "cables",
+    "batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "b12_porte_fusibles();",
+     "mat": "plastique_noir",
+     "label": "Boîtier"
+    },
+    {
+     "call": "b12_porte_fusibles_couvercle();",
+     "mat": "plastique_noir",
+     "label": "Couvercle",
+     "explode": [
+      0,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_batterie",
+   "num": 3,
+   "libelle": "Capteur de batterie (IBS)",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur de batterie sur borne négative",
+    "Borne négative avec shunt intégré"
+   ],
+   "precision": "Capteur intelligent sur la borne négative (shunt) : tension, courant, température, communication LIN avec le calculateur de gestion d'énergie",
+   "qte": "1",
+   "position": "Borne négative de la batterie 12 V",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Après remplacement de la batterie, déclarer la nouvelle batterie au diagnostic (type, capacité) pour que le capteur et le convertisseur adaptent la charge.",
+   "associees": [
+    "batterie",
+    "cables"
+   ],
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "b12_ibs();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 4,
+   "libelle": "Câble de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Câble de batterie +",
+    "Câble ou tresse de masse",
+    "Cache de borne"
+   ],
+   "precision": "Câbles positifs 16 à 35 mm² vers le convertisseur DC/DC et la boîte à fusibles avant, tresse de masse vers la caisse",
+   "qte": "2 câbles + 1 tresse",
+   "position": "Entre batterie, convertisseur DC/DC, boîte à fusibles et caisse",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Contrôler la chute de tension des câbles sous charge : une mauvaise masse ressemble à une batterie faible.",
+   "associees": [
+    "porte_fusibles",
+    "capteur_batterie"
+   ],
+   "explode": [
+    0,
+    45,
+    60
+   ],
+   "geo": [
+    {
+     "call": "b12_cable_pos();",
+     "mat": "batterie_12v_ve_rouge",
+     "label": "Câbles positifs (DC/DC, boîte à fusibles)"
+    },
+    {
+     "call": "b12_cosses();",
+     "mat": "batterie_12v_ve_cuivre",
+     "label": "Câbles positifs (DC/DC, boîte à fusibles)"
+    },
+    {
+     "call": "b12_cable_cache();",
+     "mat": "batterie_12v_ve_rouge",
+     "label": "Cache de borne positive",
+     "explode": [
+      0,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "b12_tresse();",
+     "mat": "batterie_12v_ve_tresse",
+     "label": "Tresse de masse",
+     "explode": [
+      -80,
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bride",
+   "num": 5,
+   "libelle": "Fixation de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Bride de pied (rebord du bac)",
+    "Barre supérieure à tiges filetées"
+   ],
+   "precision": "Bride de pied serrée sur le rebord du bac de la batterie, vis M8",
+   "qte": "1",
+   "position": "Pied de la batterie, côté gauche",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Batterie mal bridée : vibrations, bornes fissurées, déclenchement possible des capteurs de choc.",
+   "associees": [
+    "batterie",
+    "support"
+   ],
+   "explode": [
+    0,
+    120,
+    0
+   ],
+   "geo": [
+    {
+     "call": "b12_bride();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "batterie",
+   "num": 6,
+   "libelle": "Batterie 12 V (auxiliaire)",
+   "vendable": true,
+   "sous_familles": [
+    "AGM",
+    "EFB",
+    "Lithium 12 V"
+   ],
+   "precision": "Batterie de servitude rechargée par le convertisseur DC/DC : AGM le plus souvent, parfois lithium 12 V ; elle réveille le système haute tension. Modèle représenté : AGM",
+   "qte": "1",
+   "position": "Compartiment avant (gauche ici, droite chez d'autres constructeurs) ou coffre",
+   "canal": "Rechange indépendante",
+   "conseil": "Une 12 V faible empêche la mise sous tension du véhicule. Garder la même technologie que l'origine (AGM au lieu d'une batterie classique) ; ne passer au lithium que si le constructeur le prévoit. Alimenter le réseau de bord pendant l'échange si le constructeur l'exige. Borne négative débranchée en premier, rebranchée en dernier.",
+   "associees": [
+    "capteur_batterie",
+    "bride",
+    "support",
+    "porte_fusibles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "b12_agm();",
+     "mat": "batterie_12v_ve_bac_batterie",
+     "label": "Variante A — AGM"
+    },
+    {
+     "call": "b12_agm_bornes();",
+     "mat": "batterie_12v_ve_plomb",
+     "label": "Variante A — AGM"
+    },
+    {
+     "call": "b12_agm_etiquette();",
+     "mat": "batterie_12v_ve_etiquette",
+     "label": "Variante A — AGM"
+    },
+    {
+     "call": "b12_lithium();",
+     "mat": "batterie_12v_ve_lithium",
+     "label": "Variante B — lithium 12 V",
+     "explode": [
+      0,
+      -330,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "num": 7,
+   "libelle": "Support de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Bac / support plastique",
+    "Console métallique"
+   ],
+   "precision": "Bac plastique avec drainage et pattes de fixation",
+   "qte": "1",
+   "position": "Sous la batterie",
+   "canal": "Réseau constructeur",
+   "associees": [
+    "batterie",
+    "bride"
+   ],
+   "explode": [
+    240,
+    0,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "b12_bac();",
+     "mat": "plastique_noir"
+    }
+   ],
+   "conseil": "Nettoyer le bac et vérifier que l'évacuation d'eau est libre ; la batterie doit être bridée, sans jeu."
+  },
+  {
+   "id": "dcdc",
+   "num": 8,
+   "libelle": "Convertisseur DC/DC (contexte)",
+   "vendable": false,
+   "precision": "Recharge la batterie 12 V à partir de la haute tension (13,5 à 14,5 V) ; détaillé dans le thème « Onduleur et convertisseur DC/DC »",
+   "position": "Sous la batterie 12 V",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "b12_dcdc();",
+     "mat": "batterie_12v_ve_contexte"
+    }
+   ]
+  }
+ ]
+}

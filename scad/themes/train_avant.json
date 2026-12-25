@@ -1,0 +1,1193 @@
+{
+ "id": "train_avant",
+ "titre": "Train avant",
+ "scad": "train_avant.scad",
+ "materiaux": {
+  "train_avant_cataphorese": {
+   "color": [
+    0.115,
+    0.12,
+    0.13
+   ],
+   "metalness": 0.45,
+   "roughness": 0.42,
+   "clearcoat": 0.3
+  },
+  "train_avant_moyeu": {
+   "color": [
+    0.58,
+    0.58,
+    0.6
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  }
+ },
+ "pieces": [
+  {
+   "id": "ecrou_transmission",
+   "num": 1,
+   "libelle": "Écrou de fusée d'essieu",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent dans le kit de roulement ou de transmission",
+   "sous_familles": [
+    "Écrou à collerette à sertir",
+    "Écrou autofreiné",
+    "Vis de transmission (certains véhicules)"
+   ],
+   "precision": "Usage unique. Modèle représenté : M24 × 1,5 à embase, six-pans de 32",
+   "qte": "1 par côté (2 par véhicule)",
+   "position": "Avant gauche / avant droit, en bout de transmission, au centre du moyeu",
+   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (roue au sol ou outil de maintien) ; pas de serrage à la clé à chocs sur un roulement neuf.",
+   "associees": [
+    "moyeu",
+    "roulement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_ecrou_trans();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      435,
+      20
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_ecrou_trans(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    0,
+    756,
+    332
+   ]
+  },
+  {
+   "id": "moyeu",
+   "num": 2,
+   "libelle": "Moyeu de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec roulement)",
+   "sous_familles": [
+    "Moyeu nu",
+    "Kit moyeu et roulement",
+    "Moyeu-roulement à bride (remplacement d'un bloc)"
+   ],
+   "precision": "Nombre de trous, centrage et cannelures propres au véhicule. Modèle représenté : 5 × 108, centrage Ø 65 mm, 23 cannelures, goujons M12 × 1,5 emmanchés (d'autres moyeux sont taraudés pour des vis de roue)",
+   "qte": "1 par côté",
+   "position": "Avant gauche / avant droit",
+   "conseil": "L'extraction du moyeu détruit le roulement : remplacer le kit de roulement à chaque dépose. Contrôler le voile de la face d'appui du disque.",
+   "associees": [
+    "roulement",
+    "ecrou_transmission",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_moyeu_corps();",
+     "mat": "train_avant_moyeu",
+     "explode": [
+      0,
+      375,
+      20
+     ],
+     "label": "Moyeu à bride"
+    },
+    {
+     "call": "ta_d() { ta_moyeu_corps(); }",
+     "mat": "train_avant_moyeu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_moyeu_goujons();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      375,
+      20
+     ],
+     "label": "Moyeu à bride"
+    },
+    {
+     "call": "ta_d() { ta_moyeu_goujons(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    0,
+    750,
+    270
+   ]
+  },
+  {
+   "id": "roulement",
+   "num": 3,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Roulement à emmancher, deux rangées de billes (1re génération)",
+    "Roulement à bride extérieure (2e génération)",
+    "Moyeu-roulement à deux brides (3e génération)",
+    "Avec ou sans codeur ABS magnétique",
+    "Kit avec circlip et écrou"
+   ],
+   "precision": "À emmancher ou à visser selon la génération. Modèle représenté : à emmancher, 45 × 84 × 41 mm, joints des deux côtés dont un codeur ABS magnétique, retenu par un circlip",
+   "qte": "1 kit par côté",
+   "position": "Avant gauche / avant droit, emmanché dans le pivot",
+   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. Circlip et écrou neufs (fournis dans le kit). Bruit de roulement qui varie en virage : côté opposé au virage.",
+   "associees": [
+    "moyeu",
+    "ecrou_transmission",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_roulement_bagues();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      305,
+      20
+     ],
+     "label": "Roulement à deux rangées de billes"
+    },
+    {
+     "call": "ta_d() { ta_roulement_bagues(); }",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_roulement_joints();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      305,
+      20
+     ],
+     "label": "Roulement à deux rangées de billes"
+    },
+    {
+     "call": "ta_d() { ta_roulement_joints(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_circlip();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      252,
+      20
+     ],
+     "label": "Circlip"
+    },
+    {
+     "call": "ta_d() { ta_circlip(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    0,
+    700,
+    358
+   ]
+  },
+  {
+   "id": "biellette",
+   "num": 4,
+   "libelle": "Biellette de barre stabilisatrice",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par paire)",
+   "sous_familles": [
+    "Deux rotules",
+    "Rotule et silent-bloc",
+    "Métal ou plastique",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Longueur propre au véhicule. Modèle représenté : entraxe d'environ 315 mm, deux rotules M12 × 1,5",
+   "qte": "2 par véhicule",
+   "position": "Entre la patte de l'amortisseur et le bout de la barre stabilisatrice",
+   "conseil": "Se remplace par paire. Serrer roue au sol (suspension en charge) en tenant le goujon par son six pans creux. Claquements sur route dégradée : biellette en cause dans la plupart des cas.",
+   "associees": [
+    "barre_stab",
+    "jambe",
+    "paliers_barre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_biellette_metal();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      40,
+      -190,
+      40
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_biellette_metal(); }",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_biellette_goujons();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      40,
+      -190,
+      40
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_biellette_goujons(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_biellette_soufflets();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      40,
+      -190,
+      40
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_biellette_soufflets(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    -74,
+    550,
+    450
+   ]
+  },
+  {
+   "id": "rotule",
+   "num": 5,
+   "libelle": "Rotule de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou avec le bras)",
+   "sous_familles": [
+    "Vissée ou boulonnée sur le bras",
+    "Emmanchée dans le bras",
+    "Rivetée d'origine, remplacée par vis et écrous",
+    "Intégrée au bras (non vendue seule)"
+   ],
+   "precision": "Fixation et diamètre de goujon propres au véhicule. Modèle représenté : platine à 3 vis M10 posée sur le triangle, queue Ø 16 mm à gorge pincée dans le pivot par une vis",
+   "qte": "1 par côté",
+   "position": "Avant gauche / avant droit, entre triangle et pivot",
+   "conseil": "Vis, écrous et vis de collier neufs. Contrôler le jeu au levier roue décollée ; soufflet fendu = rotule à remplacer. Contrôle de géométrie après intervention.",
+   "associees": [
+    "triangle",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_rotule_boitier();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      90,
+      -70
+     ],
+     "label": "Rotule : boîtier et platine"
+    },
+    {
+     "call": "ta_d() { ta_rotule_boitier(); }",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_rotule_queue(); ta_rotule_joncs();",
+     "mat": "acier",
+     "explode": [
+      0,
+      90,
+      -70
+     ],
+     "label": "Rotule : boîtier et platine"
+    },
+    {
+     "call": "ta_d() { ta_rotule_queue(); ta_rotule_joncs(); }",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_rotule_soufflet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      90,
+      -70
+     ],
+     "label": "Rotule : boîtier et platine"
+    },
+    {
+     "call": "ta_d() { ta_rotule_soufflet(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_rotule_vis();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      90,
+      -70
+     ],
+     "label": "Rotule : boîtier et platine"
+    },
+    {
+     "call": "ta_d() { ta_rotule_vis(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_pince();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      -90,
+      170,
+      20
+     ],
+     "label": "Vis de pincement"
+    },
+    {
+     "call": "ta_d() { ta_pince(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    24,
+    686,
+    136
+   ]
+  },
+  {
+   "id": "pivot",
+   "num": 6,
+   "libelle": "Fusée d'essieu",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Pivot nu",
+    "Pivot équipé (moyeu et roulement)",
+    "Fonte ou aluminium"
+   ],
+   "precision": "Fonte ou aluminium. Modèle représenté : fonte, logement de roulement Ø 84 mm, bras de direction arrière, oreilles d'étrier",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant gauche / avant droit",
+   "conseil": "Se commande côté gauche ou droit. Récupérer capteur ABS et tôle pare-poussière ; contrôler l'alésage de roulement et la languette de bride d'amortisseur.",
+   "associees": [
+    "roulement",
+    "rotule",
+    "jambe",
+    "moyeu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_pivot();",
+     "mat": "jambe_avant_fonte",
+     "explode": [
+      0,
+      170,
+      20
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_pivot(); }",
+     "mat": "jambe_avant_fonte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_pivot_usine();",
+     "mat": "acier",
+     "explode": [
+      0,
+      170,
+      20
+     ],
+     "label": "Côté gauche (éclaté)"
+    }
+   ],
+   "ancre": [
+    -58,
+    672,
+    340
+   ]
+  },
+  {
+   "id": "jambe",
+   "num": 7,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Amortisseur seul",
+    "Jambe complète prémontée (ressort et coupelle)",
+    "À gaz ou à huile",
+    "Piloté électroniquement"
+   ],
+   "precision": "Jambe de force bitube à gaz montée avec ressort et coupelle (détail dans le thème « Jambe de force avant »)",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Avant gauche / avant droit",
+   "conseil": "Amortisseurs à remplacer par paire sur un même essieu, avec coupelles et kits de protection ; contrôler la géométrie après intervention.",
+   "associees": [
+    "biellette",
+    "pivot"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_corps();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_tige();",
+     "mat": "jambe_avant_chrome",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_ressort(40,10);",
+     "mat": "jambe_avant_ressort",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_coupelle_metal(56); ta_ecrou_tige();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_coupelle_caoutchouc(); ta_soufflet(17,40); ta_assise(false); ta_assise(true);",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_coupelle_haute();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_rlt();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      110
+     ],
+     "label": "Amortisseur, ressort et coupelle"
+    },
+    {
+     "call": "ta_vis_bride();",
+     "mat": "jambe_avant_came",
+     "explode": [
+      85,
+      0,
+      110
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "ta_ecrou_bride();",
+     "mat": "jambe_avant_came",
+     "explode": [
+      -70,
+      0,
+      110
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "ta_d() ta_corps();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() ta_tige();",
+     "mat": "jambe_avant_chrome",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() ta_ressort(26,8);",
+     "mat": "jambe_avant_ressort",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() { ta_coupelle_metal(60); ta_ecrou_tige(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() { ta_coupelle_caoutchouc(); ta_soufflet(13,40); ta_assise(false); ta_assise(true); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() ta_coupelle_haute(56);",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() ta_rlt();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_d() { ta_vis_bride(); ta_ecrou_bride(); }",
+     "mat": "jambe_avant_came",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    25,
+    556,
+    730
+   ]
+  },
+  {
+   "id": "triangle",
+   "num": 8,
+   "libelle": "Bras de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bras équipé (rotule et silent-blocs)",
+    "Bras nu",
+    "Tôle emboutie, fonte ou aluminium",
+    "Kit bras, biellettes et visserie"
+   ],
+   "precision": "Tôle, fonte ou aluminium, équipé ou nu. Modèle représenté : triangle en fonte nervurée, silent-bloc avant à axe horizontal, silent-bloc arrière à axe vertical, rotule vissée",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant, sous le pivot",
+   "conseil": "Souvent livré équipé de la rotule et des silent-blocs (vérifier la composition de la référence). Serrer les vis d'articulation roue au sol (assiette de référence), sinon les silent-blocs se déchirent. Géométrie après intervention.",
+   "associees": [
+    "rotule",
+    "silent_blocs",
+    "berceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_triangle();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      90,
+      -150
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_triangle(); }",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    14,
+    560,
+    176
+   ]
+  },
+  {
+   "id": "silent_blocs",
+   "num": 9,
+   "libelle": "Silent-bloc de bras de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu) ; sinon bras complet",
+   "sous_familles": [
+    "Silent-bloc avant",
+    "Silent-bloc arrière",
+    "Caoutchouc plein ou à alvéoles",
+    "Hydraulique",
+    "Livré dans son support"
+   ],
+   "precision": "Non vendus seuls sur certains bras. Modèle représenté : avant Ø 50 mm à axe horizontal ; arrière Ø 70 mm à axe vertical, évidé pour rester souple dans le sens transversal",
+   "qte": "2 par triangle (4 par véhicule)",
+   "position": "Articulations avant et arrière du triangle",
+   "conseil": "Se remplacent par paire sur l'essieu, à la presse avec bagues adaptées ; orienter les alvéoles comme à l'origine. Serrage final roue au sol.",
+   "associees": [
+    "triangle",
+    "berceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_sb_av_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      75,
+      90,
+      -150
+     ],
+     "label": "Silent-bloc avant (axe horizontal)"
+    },
+    {
+     "call": "ta_d() { ta_sb_av_metal(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_sb_av_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      75,
+      90,
+      -150
+     ],
+     "label": "Silent-bloc avant (axe horizontal)"
+    },
+    {
+     "call": "ta_d() { ta_sb_av_caoutchouc(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_sb_ar_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      90,
+      -85
+     ],
+     "label": "Silent-bloc arrière (axe vertical, évidé)"
+    },
+    {
+     "call": "ta_d() { ta_sb_ar_metal(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_sb_ar_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      90,
+      -85
+     ],
+     "label": "Silent-bloc arrière (axe vertical, évidé)"
+    },
+    {
+     "call": "ta_d() { ta_sb_ar_caoutchouc(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    60,
+    390,
+    215
+   ]
+  },
+  {
+   "id": "paliers_barre",
+   "num": 10,
+   "libelle": "Silent-bloc de barre stabilisatrice",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Palier fendu",
+    "Palier avec bride",
+    "Palier vulcanisé sur la barre (non vendu seul)"
+   ],
+   "precision": "Au diamètre de la barre. Modèle représenté : barre Ø 22 mm, palier fendu, bride à 2 vis",
+   "qte": "2 par véhicule",
+   "position": "Sur la traverse arrière du berceau",
+   "conseil": "Se remplacent par paire ; vérifier le diamètre de barre avant commande. Ne pas lubrifier avec un produit pétrolier ; serrer les brides roue au sol.",
+   "associees": [
+    "barre_stab",
+    "berceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "deux_cotes() ta_coussinet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      55
+     ],
+     "label": "Coussinets fendus"
+    },
+    {
+     "call": "deux_cotes() ta_bride();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      185
+     ],
+     "label": "Brides"
+    },
+    {
+     "call": "deux_cotes() ta_bride_vis();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      215
+     ],
+     "label": "Brides"
+    }
+   ],
+   "ancre": [
+    -304,
+    300,
+    304
+   ]
+  },
+  {
+   "id": "barre_stab",
+   "num": 11,
+   "libelle": "Barre stabilisatrice",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Barre seule",
+    "Barre avec paliers montés",
+    "Pleine ou creuse"
+   ],
+   "precision": "Diamètre propre à la motorisation et à la suspension. Modèle représenté : pleine, Ø 22 mm, extrémités aplaties",
+   "qte": "1 par véhicule",
+   "position": "Train avant, en arrière de l'axe de roue",
+   "conseil": "Diamètre selon motorisation et équipement. Remplacer biellettes et silent-blocs de barre à la même occasion.",
+   "associees": [
+    "paliers_barre",
+    "biellette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_barre();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      0,
+      115
+     ]
+    }
+   ],
+   "ancre": [
+    -311,
+    60,
+    290
+   ]
+  },
+  {
+   "id": "silent_blocs_berceau",
+   "num": 12,
+   "libelle": "Silent-bloc de berceau",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Silent-bloc avant",
+    "Silent-bloc arrière",
+    "Jeu complet",
+    "Berceau vissé rigide (sans silent-bloc)"
+   ],
+   "precision": "Présents sur certains berceaux seulement. Modèle représenté : bague Ø 60 mm emmanchée, collerette d'appui sous la caisse, vis M12",
+   "qte": "4 par véhicule",
+   "position": "Aux quatre tours de fixation du berceau",
+   "conseil": "Se remplacent par jeu ; repérer la position du berceau (piges) avant desserrage, vis de berceau neuves, serrage au couple constructeur.",
+   "associees": [
+    "berceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_sbb_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      85
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_sbb_metal(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    },
+    {
+     "call": "ta_sbb_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      85
+     ],
+     "label": "Côté gauche (éclaté)"
+    },
+    {
+     "call": "ta_d() { ta_sbb_caoutchouc(); }",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit (monté)"
+    }
+   ],
+   "ancre": [
+    175,
+    392,
+    290
+   ]
+  },
+  {
+   "id": "berceau",
+   "num": 13,
+   "libelle": "Berceau de train avant",
+   "vendable": false,
+   "precision": "Deux demi-coques en tôle emboutie de 2 à 3 mm soudées bord à bord, 4 fixations sur caisse, chapes de triangle, appuis de la barre et de la crémaillère",
+   "qte": "1 par véhicule",
+   "position": "Sous le groupe motopropulseur, entre les deux roues",
+   "conseil": "Pièce de contexte. Avant dépose, repérer sa position (piges de centrage) pour conserver la géométrie ; vis de berceau neuves.",
+   "associees": [
+    "triangle",
+    "silent_blocs",
+    "paliers_barre",
+    "silent_blocs_berceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ta_berceau();",
+     "mat": "train_avant_cataphorese",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Berceau"
+    },
+    {
+     "call": "ta_vis_caisse();",
+     "mat": "jambe_avant_came",
+     "explode": [
+      0,
+      0,
+      -95
+     ],
+     "label": "Vis de fixation à la caisse"
+    },
+    {
+     "call": "ta_d() { ta_vis_caisse(); }",
+     "mat": "jambe_avant_came",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Visserie du côté droit"
+    },
+    {
+     "call": "ta_vis_av();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      165,
+      90,
+      -150
+     ],
+     "label": "Vis d'articulation du triangle"
+    },
+    {
+     "call": "ta_d() { ta_vis_av(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Visserie du côté droit"
+    },
+    {
+     "call": "ta_vis_ar();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      90,
+      -215
+     ],
+     "label": "Vis d'articulation du triangle"
+    },
+    {
+     "call": "ta_d() { ta_vis_ar(); }",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Visserie du côté droit"
+    }
+   ],
+   "ancre": [
+    -200,
+    60,
+    240
+   ]
+  }
+ ],
+ "camera": [
+  0.84,
+  0.5,
+  0.36
+ ],
+ "sources": [
+  "http://www.volkspage.net/technik/ssp/ssp/SSP_321.pdf"
+ ]
+}

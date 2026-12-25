@@ -1,0 +1,1775 @@
+{
+ "id": "vehicule_hybride",
+ "titre": "Véhicule hybride rechargeable",
+ "scad": "vehicule_hybride.scad",
+ "camera": [
+  1,
+  1.25,
+  0.55
+ ],
+ "materiaux": {
+  "vehicule_xray": {
+   "color": [
+    0.5,
+    0.61,
+    0.96
+   ],
+   "xray": true,
+   "base": 0.045,
+   "rim": 0.72,
+   "power": 2.1,
+   "brillant": 0.75
+  },
+  "vehicule_vitre": {
+   "color": [
+    0.02,
+    0.03,
+    0.06
+   ],
+   "xray": "vitre",
+   "base": 0.2,
+   "rim": 0.42,
+   "power": 2.2,
+   "brillant": 1.0
+  },
+  "vehicule_trait": {
+   "color": [
+    0.7,
+    0.8,
+    1
+   ],
+   "xray": "trait",
+   "base": 0.62,
+   "rim": 0.1
+  },
+  "vehicule_chrome": {
+   "color": [
+    0.8,
+    0.82,
+    0.85
+   ],
+   "metalness": 1,
+   "roughness": 0.12
+  },
+  "vehicule_coque": {
+   "color": [
+    0.2,
+    0.27,
+    0.46
+   ],
+   "metalness": 0.45,
+   "roughness": 0.28,
+   "clearcoat": 1
+  },
+  "vehicule_noir": {
+   "color": [
+    0.03,
+    0.033,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.72
+  },
+  "vehicule_grille": {
+   "color": [
+    0.035,
+    0.04,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.6
+  },
+  "vehicule_optique": {
+   "color": [
+    0.8,
+    0.87,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "opacity": 0.22
+  },
+  "vehicule_feu": {
+   "color": [
+    0.62,
+    0.02,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "opacity": 0.62
+  },
+  "vehicule_fond_optique": {
+   "color": [
+    0.022,
+    0.024,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "vehicule_del": {
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    1.6,
+    1.75,
+    2.0
+   ]
+  },
+  "vehicule_del_rouge": {
+   "color": [
+    1,
+    0.12,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    1.5,
+    0.05,
+    0.03
+   ]
+  },
+  "vehicule_plaque": {
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "vehicule_pneu": {
+   "color": [
+    0.06,
+    0.062,
+    0.066
+   ],
+   "metalness": 0,
+   "roughness": 0.78,
+   "matiere": "pneu"
+  },
+  "vehicule_jante": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.26
+  },
+  "vehicule_fut": {
+   "color": [
+    0.2,
+    0.21,
+    0.225
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "vehicule_disque": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.95,
+   "roughness": 0.3
+  },
+  "vehicule_etrier": {
+   "color": [
+    0.66,
+    0.06,
+    0.06
+   ],
+   "metalness": 0.1,
+   "roughness": 0.35,
+   "clearcoat": 0.7
+  },
+  "vehicule_tissu": {
+   "color": [
+    0.52,
+    0.54,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.92,
+   "matiere": "tissu"
+  },
+  "vehicule_cuir": {
+   "color": [
+    0.15,
+    0.155,
+    0.185
+   ],
+   "metalness": 0,
+   "roughness": 0.52,
+   "matiere": "similicuir"
+  },
+  "vehicule_surpiqure": {
+   "color": [
+    0.8,
+    0.82,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "vehicule_tableau": {
+   "color": [
+    0.19,
+    0.2,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.68,
+   "matiere": "plastique"
+  },
+  "vehicule_garniture_porte": {
+   "color": [
+    0.33,
+    0.345,
+    0.39
+   ],
+   "metalness": 0,
+   "roughness": 0.7,
+   "matiere": "plastique"
+  },
+  "vehicule_moquette": {
+   "color": [
+    0.19,
+    0.2,
+    0.225
+   ],
+   "metalness": 0,
+   "roughness": 0.97,
+   "matiere": "moquette"
+  },
+  "vehicule_ecran": {
+   "color": [
+    0.01,
+    0.012,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1
+  },
+  "vehicule_affichage": {
+   "color": [
+    0.12,
+    0.3,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    0.07,
+    0.22,
+    0.55
+   ]
+  },
+  "vehicule_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.8,
+   "roughness": 0.52
+  },
+  "vehicule_fonte": {
+   "color": [
+    0.4,
+    0.385,
+    0.37
+   ],
+   "metalness": 0.75,
+   "roughness": 0.6
+  },
+  "vehicule_acier": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "vehicule_plastique": {
+   "color": [
+    0.115,
+    0.12,
+    0.135
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "matiere": "plastique"
+  },
+  "vehicule_durite": {
+   "color": [
+    0.085,
+    0.087,
+    0.095
+   ],
+   "metalness": 0,
+   "roughness": 0.72,
+   "matiere": "pneu"
+  },
+  "vehicule_ressort": {
+   "color": [
+    0.1,
+    0.22,
+    0.55
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "vehicule_vase": {
+   "color": [
+    0.8,
+    0.83,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "vehicule_module": {
+   "color": [
+    0.22,
+    0.3,
+    0.42
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "vehicule_rouge": {
+   "color": [
+    0.62,
+    0.06,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "vehicule_technique": {
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metalness": 0.35,
+   "roughness": 0.42
+  },
+  "vehicule_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vehicule_etabli": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0.35,
+   "roughness": 0.5
+  },
+  "vehicule_etabli_facade": {
+   "color": [
+    0.27,
+    0.29,
+    0.32
+   ],
+   "metalness": 0.35,
+   "roughness": 0.42
+  },
+  "vehicule_etabli_panneau": {
+   "color": [
+    0.3,
+    0.32,
+    0.35
+   ],
+   "metalness": 0.3,
+   "roughness": 0.55
+  },
+  "vehicule_bois": {
+   "color": [
+    0.5,
+    0.33,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vehicule_outil": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.9,
+   "roughness": 0.26
+  },
+  "vehicule_etau": {
+   "color": [
+    0.08,
+    0.2,
+    0.42
+   ],
+   "metalness": 0.2,
+   "roughness": 0.45
+  },
+  "vehicule_servante": {
+   "color": [
+    0.6,
+    0.05,
+    0.045
+   ],
+   "metalness": 0.1,
+   "roughness": 0.32,
+   "clearcoat": 0.6
+  },
+  "vehicule_affichage_atelier": {
+   "color": [
+    0.2,
+    0.9,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    0.1,
+    0.9,
+    0.5
+   ]
+  },
+  "conso_gris": {
+   "color": [
+    0.34,
+    0.37,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "conso_noir": {
+   "color": [
+    0.1,
+    0.105,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "conso_ambre": {
+   "color": [
+    0.85,
+    0.42,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "conso_bleu": {
+   "color": [
+    0.06,
+    0.2,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "conso_blanc": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "conso_gant": {
+   "color": [
+    0.2,
+    0.42,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "conso_marine": {
+   "color": [
+    0.07,
+    0.11,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.92,
+   "matiere": "tissu"
+  },
+  "vehicule_inox": {
+   "color": [
+    0.68,
+    0.66,
+    0.62
+   ],
+   "metalness": 0.92,
+   "roughness": 0.23
+  },
+  "vehicule_reservoir": {
+   "color": [
+    0.24,
+    0.25,
+    0.27
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6,
+   "matiere": "plastique"
+  },
+  "vehicule_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.16
+   ],
+   "metalness": 0.85,
+   "roughness": 0.34
+  },
+  "vehicule_engrenage": {
+   "color": [
+    0.68,
+    0.7,
+    0.74
+   ],
+   "metalness": 0.95,
+   "roughness": 0.24
+  }
+ },
+ "pieces": [
+  {
+   "id": "moteur",
+   "num": 1,
+   "libelle": "Moteur",
+   "vendable": true,
+   "rubrique": "moteur",
+   "explode": [
+    620,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "zone_moteur();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "zone_moteur_bas();",
+     "mat": "vehicule_fonte"
+    },
+    {
+     "call": "zone_moteur_cache();",
+     "mat": "vehicule_plastique"
+    }
+   ],
+   "ancre": [
+    250,
+    -240,
+    731
+   ]
+  },
+  {
+   "id": "distribution",
+   "num": 2,
+   "libelle": "Distribution par chaîne",
+   "vendable": true,
+   "rubrique": "distribution",
+   "explode": [
+    620,
+    -430,
+    330
+   ],
+   "ancre": [
+    250,
+    -340,
+    380
+   ],
+   "geo": [
+    {
+     "call": "hyb_distribution();",
+     "mat": "vehicule_acier"
+    },
+    {
+     "call": "hyb_distribution_guides();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "hyb_distribution_carter();",
+     "mat": "vehicule_alu"
+    }
+   ]
+  },
+  {
+   "id": "hybridation",
+   "num": 3,
+   "libelle": "Hybridation : deux machines et train épicycloïdal",
+   "vendable": true,
+   "rubrique": "hybridation",
+   "explode": [
+    620,
+    420,
+    330
+   ],
+   "ancre": [
+    250,
+    400,
+    395
+   ],
+   "geo": [
+    {
+     "call": "hyb_transaxe();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "hyb_machines();",
+     "mat": "vehicule_acier"
+    },
+    {
+     "call": "hyb_bobinages();",
+     "mat": "vehicule_cuivre"
+    },
+    {
+     "call": "hyb_train();",
+     "mat": "vehicule_engrenage"
+    }
+   ]
+  },
+  {
+   "id": "traction_electrique",
+   "num": 4,
+   "libelle": "Électronique de puissance",
+   "vendable": true,
+   "rubrique": "traction_electrique",
+   "explode": [
+    650,
+    0,
+    330
+   ],
+   "ancre": [
+    170,
+    320,
+    716
+   ],
+   "geo": [
+    {
+     "call": "hyb_onduleur();",
+     "mat": "vehicule_technique",
+     "explode": [
+      620,
+      420,
+      620
+     ]
+    },
+    {
+     "call": "hyb_onduleur_cables();",
+     "mat": "vehicule_ht_orange",
+     "explode": [
+      620,
+      420,
+      475
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batterie_ht",
+   "num": 5,
+   "libelle": "Batterie haute tension",
+   "vendable": true,
+   "rubrique": "batterie_ht",
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "ancre": [
+    -1370,
+    360,
+    250
+   ],
+   "geo": [
+    {
+     "call": "hyb_batterie_pack();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "hyb_batterie_modules();",
+     "mat": "vehicule_module"
+    },
+    {
+     "call": "hyb_batterie_boitier();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "hyb_cables_ht();",
+     "mat": "vehicule_ht_orange"
+    }
+   ]
+  },
+  {
+   "id": "recharge",
+   "num": 6,
+   "libelle": "Recharge",
+   "vendable": true,
+   "rubrique": "recharge",
+   "explode": [
+    950,
+    420,
+    560
+   ],
+   "ancre": [
+    -3033,
+    -860,
+    805
+   ],
+   "geo": [
+    {
+     "call": "hyb_recharge();",
+     "mat": "vehicule_technique",
+     "explode": [
+      0,
+      -620,
+      420
+     ]
+    },
+    {
+     "call": "hyb_recharge_cables();",
+     "mat": "vehicule_ht_orange",
+     "explode": [
+      0,
+      -620,
+      420
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freinage",
+   "num": 7,
+   "libelle": "Freinage",
+   "vendable": true,
+   "rubrique": "freinage",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "zone_freinage();",
+     "mat": "vehicule_disque",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       330,
+       0
+      ],
+      [
+       0,
+       -330,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "zone_freinage_etrier();",
+     "mat": "vehicule_etrier",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       330,
+       0
+      ],
+      [
+       0,
+       -330,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "zone_freinage_percage();",
+     "mat": "vehicule_fond_optique",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       330,
+       0
+      ],
+      [
+       0,
+       -330,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "zone_freinage_servo();",
+     "mat": "vehicule_plastique",
+     "explode": [
+      330,
+      0,
+      640
+     ]
+    }
+   ],
+   "ancre": [
+    -85,
+    790,
+    400
+   ]
+  },
+  {
+   "id": "filtration",
+   "num": 8,
+   "libelle": "Filtration",
+   "vendable": true,
+   "rubrique": "filtration",
+   "explode": [
+    850,
+    -560,
+    760
+   ],
+   "geo": [
+    {
+     "call": "zone_filtration();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "hyb_filtration_manchon();",
+     "mat": "vehicule_durite"
+    },
+    {
+     "call": "ev_filtre_habitacle();",
+     "mat": "vehicule_vase"
+    }
+   ],
+   "ancre": [
+    560,
+    -450,
+    760
+   ]
+  },
+  {
+   "id": "transmission",
+   "num": 9,
+   "libelle": "Transmission",
+   "vendable": true,
+   "rubrique": "transmission",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "ancre": [
+    40,
+    540,
+    322
+   ],
+   "geo": [
+    {
+     "call": "hyb_transmission();",
+     "mat": "vehicule_acier",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       170,
+       0
+      ],
+      [
+       0,
+       -170,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "hyb_transmission_soufflets();",
+     "mat": "vehicule_durite",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       170,
+       0
+      ],
+      [
+       0,
+       -170,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suspension",
+   "num": 10,
+   "libelle": "Suspension et train roulant",
+   "vendable": true,
+   "rubrique": "suspension",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "zone_suspension();",
+     "mat": "vehicule_acier",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       130,
+       0
+      ],
+      [
+       0,
+       -130,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "zone_suspension_traverse();",
+     "mat": "vehicule_fonte",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "zone_suspension_ressorts();",
+     "mat": "vehicule_ressort",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       130,
+       0
+      ],
+      [
+       0,
+       -130,
+       0
+      ]
+     ]
+    }
+   ],
+   "ancre": [
+    -30,
+    584,
+    870
+   ]
+  },
+  {
+   "id": "pneumatiques",
+   "libelle": "Pneumatiques et roues",
+   "vendable": true,
+   "contexte": false,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "roues_pneu();",
+     "mat": "vehicule_pneu",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       620,
+       0
+      ],
+      [
+       0,
+       -620,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "roues_jante();",
+     "mat": "vehicule_jante",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       620,
+       0
+      ],
+      [
+       0,
+       -620,
+       0
+      ]
+     ]
+    },
+    {
+     "call": "roues_fut();",
+     "mat": "vehicule_fut",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       620,
+       0
+      ],
+      [
+       0,
+       -620,
+       0
+      ]
+     ]
+    }
+   ],
+   "rubrique": "pneumatiques",
+   "ancre": [
+    -2600,
+    872,
+    316
+   ],
+   "num": 11
+  },
+  {
+   "id": "direction",
+   "num": 12,
+   "libelle": "Direction",
+   "vendable": true,
+   "rubrique": "direction",
+   "explode": [
+    60,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "zone_direction();",
+     "mat": "vehicule_acier"
+    },
+    {
+     "call": "volant_cuir();",
+     "mat": "vehicule_cuir"
+    },
+    {
+     "call": "volant_branches();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "zone_direction_soufflets();",
+     "mat": "vehicule_durite"
+    }
+   ],
+   "ancre": [
+    -1240,
+    366,
+    1105
+   ]
+  },
+  {
+   "id": "echappement",
+   "num": 13,
+   "libelle": "Échappement",
+   "vendable": true,
+   "rubrique": "echappement",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "ancre": [
+    -1480,
+    -475,
+    232
+   ],
+   "geo": [
+    {
+     "call": "hyb_echappement();",
+     "mat": "vehicule_inox"
+    },
+    {
+     "call": "hyb_ecran_thermique();",
+     "mat": "vehicule_alu"
+    }
+   ]
+  },
+  {
+   "id": "refroidissement",
+   "num": 14,
+   "libelle": "Refroidissement",
+   "vendable": true,
+   "rubrique": "refroidissement",
+   "explode": [
+    1500,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "zone_refroidissement();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "zone_refroidissement_plastique();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "hyb_refroidissement_circuits();",
+     "mat": "vehicule_technique"
+    }
+   ],
+   "ancre": [
+    705,
+    -50,
+    610
+   ]
+  },
+  {
+   "id": "climatisation",
+   "num": 15,
+   "libelle": "Climatisation",
+   "vendable": true,
+   "rubrique": "climatisation",
+   "explode": [
+    330,
+    0,
+    640
+   ],
+   "geo": [
+    {
+     "call": "hyb_climatisation();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "zone_climatisation_bloc();",
+     "mat": "vehicule_technique"
+    }
+   ],
+   "ancre": [
+    -760,
+    -40,
+    770
+   ]
+  },
+  {
+   "id": "allumage",
+   "num": 16,
+   "libelle": "Allumage",
+   "vendable": true,
+   "rubrique": "allumage",
+   "explode": [
+    620,
+    0,
+    820
+   ],
+   "geo": [
+    {
+     "call": "zone_allumage();",
+     "mat": "vehicule_plastique"
+    }
+   ],
+   "ancre": [
+    250,
+    75,
+    790
+   ]
+  },
+  {
+   "id": "alimentation",
+   "num": 17,
+   "libelle": "Alimentation et injection",
+   "vendable": true,
+   "rubrique": "alimentation",
+   "explode": [
+    -250,
+    0,
+    330
+   ],
+   "ancre": [
+    -2110,
+    20,
+    370
+   ],
+   "geo": [
+    {
+     "call": "hyb_alimentation();",
+     "mat": "vehicule_reservoir"
+    }
+   ]
+  },
+  {
+   "id": "demarrage_charge",
+   "num": 18,
+   "libelle": "Batterie 12 V",
+   "vendable": true,
+   "rubrique": "demarrage_charge",
+   "explode": [
+    1000,
+    620,
+    560
+   ],
+   "ancre": [
+    540,
+    455,
+    790
+   ],
+   "geo": [
+    {
+     "call": "ev_batterie_12v();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "ev_batterie_12v_cosses();",
+     "mat": "vehicule_rouge"
+    }
+   ]
+  },
+  {
+   "id": "eclairage",
+   "num": 19,
+   "libelle": "Éclairage et signalisation",
+   "vendable": true,
+   "rubrique": "eclairage",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "caisse_phares();",
+     "mat": "vehicule_optique",
+     "coupe": [
+      "x",
+      -1300,
+      [
+       760,
+       0,
+       420
+      ],
+      [
+       -620,
+       0,
+       420
+      ]
+     ]
+    },
+    {
+     "call": "caisse_feux();",
+     "mat": "vehicule_feu",
+     "coupe": [
+      "x",
+      -1300,
+      [
+       760,
+       0,
+       420
+      ],
+      [
+       -620,
+       0,
+       420
+      ]
+     ]
+    },
+    {
+     "call": "caisse_fond();",
+     "mat": "vehicule_fond_optique",
+     "coupe": [
+      "x",
+      -1300,
+      [
+       760,
+       0,
+       420
+      ],
+      [
+       -620,
+       0,
+       420
+      ]
+     ]
+    },
+    {
+     "call": "caisse_led();",
+     "mat": "vehicule_del",
+     "coupe": [
+      "x",
+      -1300,
+      [
+       760,
+       0,
+       420
+      ],
+      [
+       -620,
+       0,
+       420
+      ]
+     ]
+    },
+    {
+     "call": "caisse_feu_led();",
+     "mat": "vehicule_del_rouge",
+     "coupe": [
+      "x",
+      -1300,
+      [
+       760,
+       0,
+       420
+      ],
+      [
+       -620,
+       0,
+       420
+      ]
+     ]
+    }
+   ],
+   "ancre": [
+    640,
+    828,
+    712
+   ]
+  },
+  {
+   "id": "essuyage",
+   "num": 20,
+   "libelle": "Essuyage et visibilité",
+   "vendable": true,
+   "rubrique": "essuyage",
+   "explode": [
+    260,
+    0,
+    1050
+   ],
+   "geo": [
+    {
+     "call": "zone_essuyage();",
+     "mat": "vehicule_plastique"
+    }
+   ],
+   "ancre": [
+    -566,
+    100,
+    1000
+   ]
+  },
+  {
+   "id": "carrosserie",
+   "num": 21,
+   "libelle": "Carrosserie et habitacle",
+   "vendable": true,
+   "rubrique": "carrosserie",
+   "explode": [
+    0,
+    0,
+    1350
+   ],
+   "geo": [
+    {
+     "call": "caisse_retro();",
+     "mat": "vehicule_coque"
+    },
+    {
+     "call": "caisse_glace();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "caisse_barres();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "caisse_plaques();",
+     "mat": "vehicule_plaque"
+    }
+   ],
+   "ancre": [
+    -782,
+    985,
+    1090
+   ]
+  },
+  {
+   "id": "vitrage",
+   "num": 88,
+   "libelle": "Vitrage",
+   "vendable": true,
+   "rubrique": "vitrage",
+   "explode": [
+    0,
+    0,
+    1700
+   ],
+   "geo": [
+    {
+     "call": "conso_vitrage_boitier();",
+     "mat": "vehicule_plastique"
+    }
+   ],
+   "ancre": [
+    -960,
+    190,
+    1222
+   ]
+  },
+  {
+   "id": "consommables",
+   "num": 89,
+   "libelle": "Huiles, fluides et consommables",
+   "vendable": true,
+   "rubrique": "consommables",
+   "horsCadre": true,
+   "explode": [
+    -300,
+    -1500,
+    0
+   ],
+   "geo": [
+    {
+     "call": "conso_etagere();",
+     "mat": "vehicule_etabli"
+    },
+    {
+     "call": "conso_bidons();",
+     "mat": "conso_gris"
+    },
+    {
+     "call": "conso_bouchons();",
+     "mat": "conso_ambre"
+    },
+    {
+     "call": "conso_flacons();",
+     "mat": "conso_noir"
+    },
+    {
+     "call": "conso_flacons_bouchons();",
+     "mat": "vehicule_rouge"
+    },
+    {
+     "call": "conso_aerosols(0);",
+     "mat": "conso_bleu"
+    },
+    {
+     "call": "conso_aerosols(1);",
+     "mat": "vehicule_rouge"
+    },
+    {
+     "call": "conso_aerosols(2);",
+     "mat": "conso_ambre"
+    },
+    {
+     "call": "conso_etiquettes();",
+     "mat": "conso_blanc"
+    },
+    {
+     "call": "conso_gants_boites();",
+     "mat": "conso_bleu"
+    },
+    {
+     "call": "conso_gants();",
+     "mat": "conso_gant"
+    },
+    {
+     "call": "conso_papier();",
+     "mat": "conso_blanc"
+    },
+    {
+     "call": "conso_vetements();",
+     "mat": "conso_marine"
+    },
+    {
+     "call": "conso_vetements_bandes();",
+     "mat": "conso_blanc"
+    },
+    {
+     "call": "conso_chaussures();",
+     "mat": "conso_noir"
+    },
+    {
+     "call": "conso_semelles();",
+     "mat": "vehicule_pneu"
+    },
+    {
+     "call": "conso_bac();",
+     "mat": "conso_bleu"
+    },
+    {
+     "call": "conso_bac_contenu();",
+     "mat": "conso_ambre"
+    }
+   ],
+   "ancre": [
+    -2500,
+    -1850,
+    1180
+   ]
+  },
+  {
+   "id": "outillage",
+   "num": 90,
+   "libelle": "Outillage d'atelier",
+   "vendable": true,
+   "rubrique": "outillage",
+   "horsCadre": true,
+   "explode": [
+    -300,
+    -1500,
+    0
+   ],
+   "geo": [
+    {
+     "call": "atelier_tole();",
+     "mat": "vehicule_etabli"
+    },
+    {
+     "call": "atelier_socle();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_tiroirs();",
+     "mat": "vehicule_etabli_facade"
+    },
+    {
+     "call": "atelier_poignees();",
+     "mat": "vehicule_alu"
+    },
+    {
+     "call": "atelier_plateau();",
+     "mat": "vehicule_bois"
+    },
+    {
+     "call": "atelier_panneau();",
+     "mat": "vehicule_etabli_panneau"
+    },
+    {
+     "call": "atelier_acier();",
+     "mat": "vehicule_outil"
+    },
+    {
+     "call": "atelier_manches();",
+     "mat": "vehicule_rouge"
+    },
+    {
+     "call": "atelier_bois();",
+     "mat": "vehicule_bois"
+    },
+    {
+     "call": "atelier_rail();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_etau();",
+     "mat": "vehicule_etau"
+    },
+    {
+     "call": "atelier_etau_vis();",
+     "mat": "vehicule_outil"
+    },
+    {
+     "call": "atelier_diag();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_ecran();",
+     "mat": "vehicule_ecran"
+    },
+    {
+     "call": "atelier_trace();",
+     "mat": "vehicule_affichage_atelier"
+    },
+    {
+     "call": "atelier_cable();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_lampe();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_lumiere();",
+     "mat": "vehicule_del"
+    },
+    {
+     "call": "atelier_servante();",
+     "mat": "vehicule_servante"
+    },
+    {
+     "call": "atelier_servante_tiroirs();",
+     "mat": "vehicule_servante"
+    },
+    {
+     "call": "atelier_servante_noir();",
+     "mat": "vehicule_plastique"
+    },
+    {
+     "call": "atelier_servante_alu();",
+     "mat": "vehicule_alu"
+    }
+   ],
+   "ancre": [
+    -4450,
+    -1950,
+    1480
+   ]
+  },
+  {
+   "id": "contexte_caisse",
+   "num": 100,
+   "libelle": "Carrosserie",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    1350
+   ],
+   "geo": [
+    {
+     "call": "caisse_tole();",
+     "mat": "vehicule_xray"
+    },
+    {
+     "call": "caisse_joints();",
+     "mat": "vehicule_trait"
+    },
+    {
+     "call": "caisse_garniture();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "caisse_grille();",
+     "mat": "vehicule_grille"
+    }
+   ]
+  },
+  {
+   "id": "contexte_vitrage",
+   "num": 101,
+   "libelle": "Vitrage",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    1700
+   ],
+   "geo": [
+    {
+     "call": "caisse_vitres();",
+     "mat": "vehicule_vitre"
+    },
+    {
+     "call": "caisse_noir();",
+     "mat": "vehicule_noir"
+    }
+   ]
+  },
+  {
+   "id": "contexte_habitacle",
+   "num": 102,
+   "libelle": "Habitacle",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    560
+   ],
+   "geo": [
+    {
+     "call": "hab_tissu();",
+     "mat": "vehicule_tissu"
+    },
+    {
+     "call": "hab_cuir();",
+     "mat": "vehicule_cuir"
+    },
+    {
+     "call": "hab_metal();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "hab_fil();",
+     "mat": "vehicule_surpiqure"
+    },
+    {
+     "call": "hab_plastique();",
+     "mat": "vehicule_tableau"
+    },
+    {
+     "call": "hab_ecran();",
+     "mat": "vehicule_ecran"
+    },
+    {
+     "call": "hab_affichage();",
+     "mat": "vehicule_affichage"
+    },
+    {
+     "call": "hab_moquette();",
+     "mat": "vehicule_moquette"
+    },
+    {
+     "call": "hab_portes();",
+     "mat": "vehicule_garniture_porte",
+     "coupe": [
+      "y",
+      0,
+      [
+       0,
+       760,
+       560
+      ],
+      [
+       0,
+       -760,
+       560
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

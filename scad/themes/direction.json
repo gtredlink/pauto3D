@@ -1,0 +1,1496 @@
+{
+ "id": "direction",
+ "titre": "Direction",
+ "scad": "direction.scad",
+ "camera": [
+  -0.4,
+  0.9,
+  0.42
+ ],
+ "materiaux": {
+  "direction_alu": {
+   "color": [
+    0.72,
+    0.72,
+    0.71
+   ],
+   "metalness": 1.0,
+   "roughness": 0.49
+  },
+  "direction_plastique": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6,
+   "matiere": "plastique"
+  },
+  "direction_cuir": {
+   "color": [
+    0.05,
+    0.046,
+    0.044
+   ],
+   "metalness": 0.0,
+   "roughness": 0.62,
+   "matiere": "similicuir"
+  },
+  "direction_peinture": {
+   "color": [
+    0.085,
+    0.088,
+    0.095
+   ],
+   "metalness": 0.45,
+   "roughness": 0.42,
+   "clearcoat": 0.3
+  },
+  "direction_fil": {
+   "color": [
+    0.55,
+    0.55,
+    0.56
+   ],
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "direction_satin": {
+   "color": [
+    0.68,
+    0.69,
+    0.71
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "direction_touches": {
+   "color": [
+    0.03,
+    0.03,
+    0.034
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3
+  },
+  "direction_zingue": {
+   "color": [
+    0.74,
+    0.73,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "direction_forge": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0.8,
+   "roughness": 0.46
+  },
+  "direction_axiale": {
+   "color": [
+    0.46,
+    0.47,
+    0.49
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "direction_nylon": {
+   "color": [
+    0.83,
+    0.79,
+    0.68
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "direction_soufflet": {
+   "color": [
+    0.05,
+    0.05,
+    0.052
+   ],
+   "metalness": 0.0,
+   "roughness": 0.62
+  },
+  "direction_capteur": {
+   "color": [
+    0.13,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5,
+   "matiere": "plastique"
+  },
+  "direction_prise": {
+   "color": [
+    0.36,
+    0.37,
+    0.39
+   ],
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "direction_reservoir": {
+   "color": [
+    0.72,
+    0.71,
+    0.66
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  }
+ },
+ "sources": [
+  "http://www.volkspage.net/technik/ssp/ssp/SSP_317.pdf",
+  "http://www.volkspage.net/technik/ssp/ssp/SSP_225.pdf",
+  "https://vehicleservicepros.com/service-repair/article/53084009/the-rise-of-electric-power-steering",
+  "https://www.snapon.com/EN/UK/Diagnostics/News-Centre/Technical-Focus-Archive/Steering-Angle-Sensor-Reset",
+  "docs/motorisations.md §7, §10.1 ; docs/pieces_electrique_et_electronique.md (direction assistée électrique)",
+  "https://cecas.clemson.edu/cvel/auto/systems/ep_steering.html",
+  "https://koyo.jtekt.co.jp/en/products/field/automotive-aftermarket/steering/",
+  "https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/how-to-flush-and-bleed-power-steering-systems"
+ ],
+ "pieces": [
+  {
+   "id": "ecrous",
+   "num": 1,
+   "libelle": "Écrou / contre-écrou de rotule",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent fournis avec la rotule",
+   "precision": "Écrou autofreiné de rotule, typiquement M12 × 1,5 ; contre-écrou de biellette M14 à M16 × 1,5. Modèle représenté : M12 et M14",
+   "qte": "2 + 2",
+   "position": "Rotules de direction gauche et droite",
+   "conseil": "Écrou autofreiné à remplacer à chaque démontage ; serrer le contre-écrou après réglage du parallélisme.",
+   "associees": [
+    "rotule_direction",
+    "rotule_axiale"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_ecrou_rotule_g();",
+     "mat": "direction_zingue",
+     "explode": [
+      158.1,
+      151.6,
+      -98.8
+     ],
+     "label": "Écrou autofreiné, côté gauche"
+    },
+    {
+     "call": "dir_ecrou_rotule_bague_g();",
+     "mat": "direction_nylon",
+     "explode": [
+      158.1,
+      151.6,
+      -98.8
+     ],
+     "label": "Écrou autofreiné, côté gauche"
+    },
+    {
+     "call": "dir_ecrou_rotule_d();",
+     "mat": "direction_zingue",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou autofreiné, côté droit"
+    },
+    {
+     "call": "dir_ecrou_rotule_bague_d();",
+     "mat": "direction_nylon",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou autofreiné, côté droit"
+    },
+    {
+     "call": "dir_contre_ecrou_g();",
+     "mat": "direction_zingue",
+     "explode": [
+      155.4,
+      116.1,
+      -79.9
+     ],
+     "label": "Contre-écrou de biellette, côté gauche"
+    },
+    {
+     "call": "dir_contre_ecrou_d();",
+     "mat": "direction_zingue",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Contre-écrou de biellette, côté droit"
+    }
+   ],
+   "sous_familles": [
+    "Écrou autofreiné de rotule",
+    "Contre-écrou de biellette",
+    "Kit de fixation de rotule"
+   ],
+   "ancre": [
+    -140,
+    640,
+    328
+   ]
+  },
+  {
+   "id": "rotule_direction",
+   "num": 2,
+   "libelle": "Rotule de direction",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou en kit)",
+   "precision": "Embout taraudé typiquement M14 × 1,5, version gauche ou droite. Modèle représenté : queue conique vers le bas, engagée par le dessus dans l'œil du pivot",
+   "qte": "2 (gauche + droite)",
+   "position": "Extrémité de biellette, dans l'œil du levier de direction du pivot",
+   "conseil": "Livrée en général avec un écrou autofreiné neuf. Compter les tours en dévissant pour garder le parallélisme ; extracteur de rotule, jamais au marteau ; contrôle du parallélisme obligatoire.",
+   "associees": [
+    "ecrous",
+    "rotule_axiale"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_embout_corps_g();",
+     "mat": "direction_forge",
+     "explode": [
+      158.1,
+      151.6,
+      -74.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "dir_embout_queue_g();",
+     "mat": "acier",
+     "explode": [
+      158.1,
+      151.6,
+      -74.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "dir_embout_soufflet_g();",
+     "mat": "caoutchouc",
+     "explode": [
+      158.1,
+      151.6,
+      -74.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "dir_embout_jonc_g();",
+     "mat": "acier",
+     "explode": [
+      158.1,
+      151.6,
+      -74.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "dir_embout_corps_d();",
+     "mat": "direction_forge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "dir_embout_queue_d();",
+     "mat": "acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "dir_embout_soufflet_d();",
+     "mat": "caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "dir_embout_jonc_d();",
+     "mat": "acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "sous_familles": [
+    "Rotule de direction gauche",
+    "Rotule de direction droite",
+    "Biellette complète (rotule axiale et rotule de direction)"
+   ],
+   "ancre": [
+    -146,
+    610,
+    383
+   ]
+  },
+  {
+   "id": "soufflet",
+   "num": 3,
+   "libelle": "Kit soufflet de crémaillère",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit avec colliers, parfois avec graisse)",
+   "precision": "Caoutchouc ou thermoplastique, livré avec 2 colliers et graisse ; collets adaptés au carter et à la biellette",
+   "qte": "2 (un par côté)",
+   "position": "Entre le carter de crémaillère et la biellette, sur la rotule axiale",
+   "conseil": "Un soufflet fendu laisse entrer l'eau : remplacer sans attendre, et contrôler la rotule axiale ; colliers neufs.",
+   "associees": [
+    "rotule_axiale",
+    "cremaillere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_soufflet_g();",
+     "mat": "direction_soufflet",
+     "explode": [
+      -25.0,
+      75.0,
+      -165.0
+     ],
+     "label": "Côté gauche (soufflet et colliers)"
+    },
+    {
+     "call": "dir_colliers_g();",
+     "mat": "acier",
+     "explode": [
+      -25.0,
+      75.0,
+      -165.0
+     ],
+     "label": "Côté gauche (soufflet et colliers)"
+    },
+    {
+     "call": "dir_soufflet_d();",
+     "mat": "direction_soufflet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit (soufflet et colliers)"
+    },
+    {
+     "call": "dir_colliers_d();",
+     "mat": "acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit (soufflet et colliers)"
+    }
+   ],
+   "sous_familles": [
+    "Kit soufflet de crémaillère",
+    "Soufflet de crémaillère universel"
+   ],
+   "ancre": [
+    -140,
+    330,
+    350
+   ]
+  },
+  {
+   "id": "rotule_axiale",
+   "num": 4,
+   "libelle": "Rotule axiale (biellette de direction)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou en kit)",
+   "precision": "Longueur 210 à 320 mm selon le véhicule ; filetages M14 à M16 × 1,5 (côté crémaillère souvent M16) ; modèle représenté : environ 300 mm, M16 / M14",
+   "qte": "2 (gauche + droite)",
+   "position": "Extrémités de la crémaillère, sous les soufflets",
+   "conseil": "Se change avec le soufflet ; serrer sur la crémaillère au couple constructeur en tenant la barre ; refaire le parallélisme.",
+   "associees": [
+    "soufflet",
+    "rotule_direction",
+    "ecrous"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_axiale_g();",
+     "mat": "direction_axiale",
+     "explode": [
+      150.0,
+      45.0,
+      -90.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "dir_axiale_d();",
+     "mat": "direction_axiale",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "sous_familles": [
+    "Rotule axiale seule",
+    "Rotule axiale avec kit soufflet"
+   ],
+   "ancre": [
+    -154,
+    470,
+    370
+   ]
+  },
+  {
+   "id": "cardan_colonne",
+   "num": 5,
+   "libelle": "Cardan de colonne de direction",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "precision": "Arbre intermédiaire à 1 ou 2 croisillons, fixe ou télescopique. Modèle représenté : télescopique, 2 croisillons, chapes à pince sur le pignon et sur l'arbre de sortie du réducteur",
+   "qte": "1",
+   "position": "Entre colonne et pignon de crémaillère, à travers le tablier",
+   "conseil": "Repérer la position avant dépose pour garder le volant droit ; vis de pince neuves ; un jeu au croisillon se sent en « claquement » au volant.",
+   "associees": [
+    "colonne",
+    "cremaillere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_cardan_bas();",
+     "mat": "direction_forge",
+     "explode": [
+      -330.0,
+      0.0,
+      60.0
+     ],
+     "label": "Chape côté pignon et arbre cannelé"
+    },
+    {
+     "call": "dir_cardan_croisillons_bas();",
+     "mat": "acier",
+     "explode": [
+      -330.0,
+      0.0,
+      60.0
+     ],
+     "label": "Chape côté pignon et arbre cannelé"
+    },
+    {
+     "call": "dir_cardan_vis_bas();",
+     "mat": "direction_zingue",
+     "explode": [
+      -330.0,
+      0.0,
+      60.0
+     ],
+     "label": "Chape côté pignon et arbre cannelé"
+    },
+    {
+     "call": "dir_cardan_haut();",
+     "mat": "direction_forge",
+     "explode": [
+      -406.9,
+      45.8,
+      114.8
+     ],
+     "label": "Chape côté colonne et tube"
+    },
+    {
+     "call": "dir_cardan_croisillons_haut();",
+     "mat": "acier",
+     "explode": [
+      -406.9,
+      45.8,
+      114.8
+     ],
+     "label": "Chape côté colonne et tube"
+    },
+    {
+     "call": "dir_cardan_vis_haut();",
+     "mat": "direction_zingue",
+     "explode": [
+      -406.9,
+      45.8,
+      114.8
+     ],
+     "label": "Chape côté colonne et tube"
+    },
+    {
+     "call": "dir_cardan_tablier();",
+     "mat": "caoutchouc",
+     "explode": [
+      -348.3,
+      10.9,
+      73.0
+     ],
+     "label": "Soufflet de tablier"
+    }
+   ],
+   "sous_familles": [
+    "Cardan de colonne à 2 croisillons",
+    "Croisillon de direction seul",
+    "Accouplement élastique de direction"
+   ]
+  },
+  {
+   "id": "silent_blocs",
+   "num": 6,
+   "libelle": "Silent-bloc de crémaillère",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon réseau constructeur avec la crémaillère",
+   "precision": "Bague caoutchouc avec douille acier, dimensions selon la crémaillère. Modèle représenté : 2 silent-blocs d'axe vertical, serrés sur le berceau par 2 vis M12 ; d'autres montages ont une bride et un palier en caoutchouc autour du carter",
+   "qte": "2",
+   "position": "Pattes de fixation du carter de crémaillère, sur le berceau",
+   "conseil": "Un silent-bloc fatigué donne un flou et des à-coups dans la direction ; remplacer les deux.",
+   "associees": [
+    "cremaillere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_sb_caoutchouc_d();",
+     "mat": "caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      105.0
+     ],
+     "label": "Côté droit (silent-bloc et vis)"
+    },
+    {
+     "call": "dir_sb_douille_d();",
+     "mat": "acier",
+     "explode": [
+      0.0,
+      0.0,
+      105.0
+     ],
+     "label": "Côté droit (silent-bloc et vis)"
+    },
+    {
+     "call": "dir_sb_vis_d();",
+     "mat": "direction_zingue",
+     "explode": [
+      0.0,
+      0.0,
+      150.0
+     ],
+     "label": "Côté droit (silent-bloc et vis)"
+    },
+    {
+     "call": "dir_sb_caoutchouc_g();",
+     "mat": "caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté gauche (silent-bloc et vis)"
+    },
+    {
+     "call": "dir_sb_douille_g();",
+     "mat": "acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté gauche (silent-bloc et vis)"
+    },
+    {
+     "call": "dir_sb_vis_g();",
+     "mat": "direction_zingue",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Côté gauche (silent-bloc et vis)"
+    }
+   ],
+   "sous_familles": [
+    "Silent-bloc de crémaillère",
+    "Kit de fixation de crémaillère (silent-blocs et brides)"
+   ],
+   "ancre": [
+    -181,
+    -170,
+    310
+   ]
+  },
+  {
+   "id": "cremaillere",
+   "num": 7,
+   "libelle": "Crémaillère de direction",
+   "vendable": true,
+   "precision": "Mécanique, à assistance hydraulique ou à assistance électrique intégrée selon le véhicule. Modèle monté : crémaillère mécanique, conduite à gauche, avec assistance électrique sur la colonne. Le poussoir à ressort plaque la barre contre le pignon et rattrape le jeu. En variante, à part : le distributeur qui équipe la crémaillère hydraulique",
+   "qte": "1",
+   "position": "Berceau avant, derrière le moteur",
+   "conseil": "Souvent proposée en échange standard ; remplacer rotules axiales et soufflets usés, puis contrôle du parallélisme. Le réglage du poussoir se fait selon la méthode du constructeur : trop serré, le volant ne revient plus.",
+   "associees": [
+    "soufflet",
+    "rotule_axiale",
+    "silent_blocs",
+    "cardan_colonne"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_carter();",
+     "mat": "direction_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Carter de crémaillère"
+    },
+    {
+     "call": "dir_bouchon();",
+     "mat": "acier_noir",
+     "explode": [
+      25.8,
+      -0.0,
+      -36.9
+     ],
+     "label": "Carter de crémaillère"
+    },
+    {
+     "call": "dir_barre();",
+     "mat": "acier",
+     "explode": [
+      150.0,
+      0.0,
+      -90.0
+     ],
+     "label": "Barre de crémaillère"
+    },
+    {
+     "call": "dir_pignon();",
+     "mat": "acier",
+     "explode": [
+      -54.5,
+      0.0,
+      77.8
+     ],
+     "label": "Pignon et roulements"
+    },
+    {
+     "call": "dir_roulements();",
+     "mat": "acier_poli",
+     "explode": [
+      -54.5,
+      0.0,
+      77.8
+     ],
+     "label": "Pignon et roulements"
+    },
+    {
+     "call": "dir_joint_pignon();",
+     "mat": "caoutchouc",
+     "explode": [
+      -86.0,
+      0.0,
+      122.9
+     ],
+     "label": "Pignon et roulements"
+    },
+    {
+     "call": "dir_poussoir();",
+     "mat": "direction_nylon",
+     "explode": [
+      50.8,
+      0.0,
+      35.6
+     ],
+     "label": "Poussoir, ressort, bouchon de réglage et contre-écrou"
+    },
+    {
+     "call": "dir_poussoir_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      62.3,
+      0.0,
+      43.6
+     ],
+     "label": "Poussoir, ressort, bouchon de réglage et contre-écrou"
+    },
+    {
+     "call": "dir_poussoir_ressort();",
+     "mat": "acier",
+     "explode": [
+      75.4,
+      0.0,
+      52.8
+     ],
+     "label": "Poussoir, ressort, bouchon de réglage et contre-écrou"
+    },
+    {
+     "call": "dir_poussoir_vis();",
+     "mat": "direction_alu",
+     "explode": [
+      91.7,
+      0.0,
+      64.2
+     ],
+     "label": "Poussoir, ressort, bouchon de réglage et contre-écrou"
+    },
+    {
+     "call": "dir_poussoir_ecrou();",
+     "mat": "direction_zingue",
+     "explode": [
+      122.9,
+      0.0,
+      86.0
+     ],
+     "label": "Poussoir, ressort, bouchon de réglage et contre-écrou"
+    },
+    {
+     "call": "dir_distributeur();",
+     "mat": "direction_alu",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : distributeur rotatif de la crémaillère",
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "dir_distributeur_arbre();",
+     "mat": "acier",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : distributeur rotatif de la crémaillère",
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Crémaillère mécanique (assistance sur colonne)",
+    "Crémaillère à assistance hydraulique (distributeur et vérin)",
+    "Crémaillère à assistance électrique intégrée (pignon ou crémaillère)",
+    "Crémaillère en échange standard"
+   ],
+   "canal": "Rechange indépendante (neuve ou en échange standard) ou réseau constructeur ; version électrique : calibrage au diagnostic"
+  },
+  {
+   "id": "colonne",
+   "num": 8,
+   "libelle": "Colonne de direction",
+   "vendable": true,
+   "precision": "Mécanique ou à assistance électrique, réglable ou fixe. Modèle représenté : colonne réglable (levier sous le support), arbre sur deux roulements, antivol à barillet, platine recevant le réducteur d'assistance",
+   "qte": "1",
+   "position": "Sous la planche de bord, côté conducteur",
+   "conseil": "Après remplacement : initialisation du capteur d'angle et apprentissage des butées à la valise ; contrôler le connecteur avant de condamner le moteur.",
+   "associees": [
+    "cardan_colonne",
+    "volant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_col_platine();",
+     "mat": "direction_peinture",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_col_tube();",
+     "mat": "direction_peinture",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_col_tube_haut();",
+     "mat": "direction_zingue",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_col_axe();",
+     "mat": "direction_zingue",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_col_levier();",
+     "mat": "direction_peinture",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_col_poignee();",
+     "mat": "direction_plastique",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_antivol();",
+     "mat": "direction_alu",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_antivol_barillet();",
+     "mat": "acier",
+     "explode": [
+      21.0,
+      -40.0,
+      270.2
+     ],
+     "label": "Tubes, support, levier de réglage et antivol"
+    },
+    {
+     "call": "dir_arbre();",
+     "mat": "acier",
+     "explode": [
+      53.6,
+      -40.0,
+      392.6
+     ],
+     "label": "Arbre de direction et ses roulements"
+    },
+    {
+     "call": "dir_arbre_roulements();",
+     "mat": "acier_poli",
+     "explode": [
+      53.6,
+      -40.0,
+      392.6
+     ],
+     "label": "Arbre de direction et ses roulements"
+    }
+   ],
+   "sous_familles": [
+    "Colonne de direction mécanique",
+    "Colonne de direction à assistance électrique",
+    "Colonne en échange standard"
+   ],
+   "canal": "Réseau constructeur ou échange standard ; calibrage de l'angle et apprentissage des butées au diagnostic"
+  },
+  {
+   "id": "volant",
+   "num": 9,
+   "libelle": "Volant de direction",
+   "vendable": false,
+   "precision": "Modèle représenté : jante gainée de cuir, trois branches (celle du bas dédoublée), commandes et coussin d'airbag ; fixation par une vis centrale sur cannelures",
+   "qte": "1",
+   "position": "Haut de colonne",
+   "conseil": "Débrancher la batterie et attendre avant de déposer l'airbag ; reposer le volant droit, roues droites.",
+   "associees": [
+    "colonne"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_volant_jante();",
+     "mat": "direction_cuir",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_couture();",
+     "mat": "direction_fil",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_branches();",
+     "mat": "direction_plastique",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_inserts();",
+     "mat": "direction_satin",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_touches();",
+     "mat": "direction_touches",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_moyeu();",
+     "mat": "direction_alu",
+     "explode": [
+      -65.8,
+      -40.0,
+      308.9
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "dir_volant_vis();",
+     "mat": "direction_zingue",
+     "explode": [
+      -116.0,
+      -40.0,
+      331.3
+     ],
+     "label": "Vis centrale de volant"
+    },
+    {
+     "call": "dir_volant_coussin();",
+     "mat": "direction_plastique",
+     "explode": [
+      -148.0,
+      -40.0,
+      345.5
+     ],
+     "label": "Coussin d'airbag conducteur"
+    }
+   ],
+   "sous_familles": [
+    "Volant de direction",
+    "Coussin d'airbag conducteur"
+   ]
+  },
+  {
+   "id": "capteur_couple",
+   "libelle": "Capteur de couple et d'angle, direction assistée électrique",
+   "vendable": true,
+   "canal": "Réseau constructeur, rarement vendu seul (souvent avec la colonne ou la crémaillère) ; calibrage au diagnostic",
+   "sous_familles": [
+    "Capteur de couple (barre de torsion et capteur magnétique)",
+    "Capteur de couple et d'angle combiné",
+    "Intégré au carter de colonne",
+    "Intégré au carter de pignon (assistance sur pignon ou crémaillère)"
+   ],
+   "precision": "Mesure l'effort du conducteur sur le volant (barre de torsion) et l'angle de rotation. Modèle représenté : boîtier annulaire logé dans le carter du réducteur, au-dessus de la roue, avec une prise à 6 voies",
+   "qte": "1",
+   "position": "Colonne de direction, entre la roue du réducteur et la platine (ou carter du pignon sur l'assistance à la crémaillère)",
+   "conseil": "Symptômes : assistance absente ou dissymétrique (plus lourde d'un côté), volant qui « tire » à l'arrêt, voyant de direction. Contrôle : couple et angle lus au diagnostic, volant lâché (couple proche de zéro). Après toute intervention sur la colonne, la crémaillère, le volant ou le parallélisme : calibrage du zéro de couple et de l'angle de volant au diagnostic, roues droites.",
+   "associees": [
+    "colonne",
+    "assistance_electrique",
+    "volant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_capteur();",
+     "mat": "direction_capteur",
+     "explode": [
+      71.2,
+      -40.0,
+      247.9
+     ]
+    },
+    {
+     "call": "dir_capteur_bague();",
+     "mat": "acier_poli",
+     "explode": [
+      71.2,
+      -40.0,
+      247.9
+     ]
+    },
+    {
+     "call": "dir_capteur_contacts();",
+     "mat": "coussinet",
+     "explode": [
+      71.2,
+      -40.0,
+      247.9
+     ]
+    }
+   ],
+   "num": 10
+  },
+  {
+   "id": "assistance_electrique",
+   "libelle": "Direction assistée électrique (moteur et calculateur)",
+   "vendable": true,
+   "canal": "Réseau constructeur ou échange standard (réparation du calculateur possible) ; calibrage et apprentissage obligatoires au diagnostic",
+   "sous_familles": [
+    "Assistance sur la colonne (moteur et vis sans fin)",
+    "Assistance sur le pignon (simple ou double pignon)",
+    "Assistance sur la crémaillère (moteur parallèle ou coaxial, écrou à billes)"
+   ],
+   "precision": "Moteur électrique, réducteur, calculateur et capteur de couple ; ne coexiste jamais avec l'assistance hydraulique. Modèle monté : assistance sur la colonne, le moteur entraîne une vis sans fin et une roue à denture plastique calée sur l'arbre ; rapport de l'ordre de 20 à 1",
+   "qte": "1",
+   "position": "Colonne de direction, pignon ou crémaillère selon conception",
+   "conseil": "Symptômes : direction dure, assistance intermittente, voyant ; contrôler d'abord la tension batterie, les masses et le connecteur de puissance. Se remplace le plus souvent avec la colonne ou la crémaillère complète. Après remplacement ou intervention : calibrage de l'angle de volant et du capteur de couple, apprentissage des butées, puis contrôle du parallélisme et recalibrage de l'angle si les aides à la conduite l'exigent.",
+   "associees": [
+    "capteur_couple",
+    "cremaillere",
+    "colonne"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_red_carter();",
+     "mat": "direction_alu",
+     "explode": [
+      190.0,
+      -40.0,
+      195.0
+     ],
+     "label": "Réducteur (carter, roue et vis sans fin)"
+    },
+    {
+     "call": "dir_red_roue();",
+     "mat": "direction_nylon",
+     "explode": [
+      121.5,
+      -40.0,
+      225.5
+     ],
+     "label": "Réducteur (carter, roue et vis sans fin)"
+    },
+    {
+     "call": "dir_red_arbre();",
+     "mat": "acier",
+     "explode": [
+      121.5,
+      -40.0,
+      225.5
+     ],
+     "label": "Réducteur (carter, roue et vis sans fin)"
+    },
+    {
+     "call": "dir_red_vis();",
+     "mat": "acier",
+     "explode": [
+      190.0,
+      65.0,
+      195.0
+     ],
+     "label": "Réducteur (carter, roue et vis sans fin)"
+    },
+    {
+     "call": "dir_red_accouplement();",
+     "mat": "caoutchouc",
+     "explode": [
+      190.0,
+      85.0,
+      195.0
+     ],
+     "label": "Réducteur (carter, roue et vis sans fin)"
+    },
+    {
+     "call": "dir_moteur();",
+     "mat": "direction_peinture",
+     "explode": [
+      190.0,
+      130.0,
+      195.0
+     ],
+     "label": "Moteur électrique"
+    },
+    {
+     "call": "dir_moteur_vis();",
+     "mat": "direction_zingue",
+     "explode": [
+      190.0,
+      130.0,
+      195.0
+     ],
+     "label": "Moteur électrique"
+    },
+    {
+     "call": "dir_moteur_prise();",
+     "mat": "direction_plastique",
+     "explode": [
+      190.0,
+      130.0,
+      195.0
+     ],
+     "label": "Moteur électrique"
+    },
+    {
+     "call": "dir_calculateur_semelle();",
+     "mat": "direction_alu",
+     "explode": [
+      257.0,
+      -110.0,
+      247.2
+     ],
+     "label": "Calculateur"
+    },
+    {
+     "call": "dir_calculateur_couvercle();",
+     "mat": "direction_plastique",
+     "explode": [
+      257.0,
+      -110.0,
+      247.2
+     ],
+     "label": "Calculateur"
+    },
+    {
+     "call": "dir_calculateur_prises();",
+     "mat": "direction_prise",
+     "explode": [
+      257.0,
+      -110.0,
+      247.2
+     ],
+     "label": "Calculateur"
+    },
+    {
+     "call": "dir_calculateur_patte();",
+     "mat": "direction_zingue",
+     "explode": [
+      257.0,
+      -110.0,
+      247.2
+     ],
+     "label": "Calculateur"
+    }
+   ],
+   "num": 11
+  },
+  {
+   "id": "pompe_hydraulique",
+   "libelle": "Pompe hydraulique, direction",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuve ou en échange standard) ou réseau constructeur",
+   "sous_familles": [
+    "Pompe à palettes entraînée par la courroie d'accessoires",
+    "Électropompe (groupe électro-hydraulique)",
+    "Pompe en échange standard"
+   ],
+   "precision": "Pompe à palettes avec régulateur de débit et limiteur de pression intégrés ; n'existe que sur la direction assistée hydraulique ; Modèle représenté : pompe à poulie striée sur la courroie d'accessoires. Montée à la place de l'assistance électrique, jamais avec elle",
+   "qte": "1",
+   "position": "Moteur, côté courroie d'accessoires (électropompe : près de la crémaillère)",
+   "conseil": "Symptômes : direction dure, sifflement ou grognement en braquant, fuite au joint d'arbre. Contrôle : niveau et aspect du liquide (mousse, couleur), état et tension de la courroie, pression au manomètre selon constructeur. Au remplacement : rincer le circuit, liquide préconisé (huile ATF ou hydraulique spécifique, ne pas mélanger), purge en braquant de butée à butée moteur tournant.",
+   "associees": [
+    "reservoir_hydraulique",
+    "flexibles_hydrauliques"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_pompe();",
+     "mat": "direction_alu",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : pompe à poulie",
+     "variante": true
+    },
+    {
+     "call": "dir_pompe_poulie();",
+     "mat": "direction_peinture",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : pompe à poulie",
+     "variante": true
+    },
+    {
+     "call": "dir_pompe_embout();",
+     "mat": "acier",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : pompe à poulie",
+     "variante": true
+    }
+   ],
+   "num": 12,
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "reservoir_hydraulique",
+   "libelle": "Réservoir d'huile, direction assistée",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Réservoir séparé avec filtre intégré",
+    "Réservoir accolé à la pompe"
+   ],
+   "precision": "Réservoir avec bouchon-jauge et filtre, repères MIN / MAX ; direction assistée hydraulique seulement. Montée à la place de l'assistance électrique, jamais avec elle",
+   "qte": "1",
+   "position": "Compartiment moteur, au-dessus de la pompe",
+   "conseil": "Contrôler le niveau moteur arrêté, roues droites ; remplacer le réservoir (filtre intégré) lors d'un remplacement de pompe ou de crémaillère.",
+   "associees": [
+    "pompe_hydraulique",
+    "flexibles_hydrauliques"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_reservoir();",
+     "mat": "direction_reservoir",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : réservoir",
+     "variante": true
+    },
+    {
+     "call": "dir_reservoir_bouchon();",
+     "mat": "direction_plastique",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : réservoir",
+     "variante": true
+    }
+   ],
+   "num": 13,
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "flexibles_hydrauliques",
+   "libelle": "Flexible hydraulique, direction",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Flexible haute pression (pompe vers crémaillère)",
+    "Flexible de retour (crémaillère vers réservoir)",
+    "Durite d'aspiration (réservoir vers pompe)"
+   ],
+   "precision": "Flexible haute pression serti à raccords vissés ; retour et aspiration en durite basse pression avec colliers ; direction assistée hydraulique seulement. Montée à la place de l'assistance électrique, jamais avec elle",
+   "qte": "2 à 3",
+   "position": "Entre la pompe, le réservoir et le distributeur de la crémaillère",
+   "conseil": "Symptômes : fuite, suintement aux sertissages, niveau qui baisse. Joints neufs aux raccords, serrage au couple, purge après remplacement ; ne pas laisser le flexible toucher l'échappement.",
+   "associees": [
+    "pompe_hydraulique",
+    "reservoir_hydraulique",
+    "cremaillere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dir_hp_gaine();",
+     "mat": "caoutchouc",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : flexible haute pression",
+     "variante": true
+    },
+    {
+     "call": "dir_hp_tubes();",
+     "mat": "direction_zingue",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : flexible haute pression",
+     "variante": true
+    },
+    {
+     "call": "dir_retour();",
+     "mat": "caoutchouc",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : flexible de retour",
+     "variante": true
+    },
+    {
+     "call": "dir_retour_raccord();",
+     "mat": "direction_zingue",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : flexible de retour",
+     "variante": true
+    },
+    {
+     "call": "dir_aspiration();",
+     "mat": "caoutchouc",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : durite d'aspiration",
+     "variante": true
+    },
+    {
+     "call": "dir_hyd_colliers();",
+     "mat": "acier",
+     "explode": [
+      -20.0,
+      560.0,
+      -10.0
+     ],
+     "label": "Variante, assistance hydraulique : colliers",
+     "variante": true
+    }
+   ],
+   "num": 14,
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  }
+ ]
+}

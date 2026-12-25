@@ -1,0 +1,1097 @@
+{
+ "id": "roues",
+ "titre": "Jantes, valves, capteurs de pression et fixations",
+ "scad": "roues.scad",
+ "camera": [
+  0.75,
+  0.65,
+  0.3
+ ],
+ "materiaux": {
+  "roues_alliage": {
+   "color": [
+    0.27,
+    0.275,
+    0.29
+   ],
+   "metalness": 0.75,
+   "roughness": 0.42,
+   "clearcoat": 0.6
+  },
+  "roues_tole": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0.55,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "roues_zingue": {
+   "color": [
+    0.74,
+    0.75,
+    0.76
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "roues_capteur": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "roues_masse": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "roues_adhesif": {
+   "color": [
+    0.85,
+    0.22,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.7
+  },
+  "roues_enjoliveur": {
+   "color": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "metalness": 0.55,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  },
+  "roues_plastique": {
+   "color": [
+    0.14,
+    0.14,
+    0.15
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "roues_kit": {
+   "color": [
+    0.17,
+    0.175,
+    0.19
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5,
+   "matiere": "plastique"
+  },
+  "roues_flacon": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "roues_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.78
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.38
+  },
+  "roues_polie": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0.12,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  },
+  "roues_circuit": {
+   "color": [
+    0.05,
+    0.3,
+    0.16
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "roues_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "roues_laiton": {
+   "color": [
+    0.8,
+    0.62,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "roues_ruban": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "roues_bague": {
+   "color": [
+    0.33,
+    0.42,
+    0.54
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45,
+   "matiere": "plastique"
+  },
+  "roues_gomme": {
+   "color": [
+    0.085,
+    0.085,
+    0.09
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "roues_cle": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.35,
+   "roughness": 0.42
+  },
+  "roues_cache": {
+   "color": [
+    0.26,
+    0.265,
+    0.28
+   ],
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
+  "roues_encre": {
+   "color": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "roues_etiquette": {
+   "color": [
+    0.16,
+    0.34,
+    0.62
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "roues_etrier": {
+   "color": [
+    0.7,
+    0.05,
+    0.05
+   ],
+   "metalness": 0.3,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "enjoliveur",
+   "libelle": "Enjoliveur de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par 4), modèle d'origine au réseau constructeur",
+   "sous_familles": [
+    "Enjoliveur universel 13 à 17 pouces (cerclage)",
+    "Enjoliveur à clipser spécifique",
+    "Enjoliveur vissé (tenu par les vis de roue)"
+   ],
+   "precision": "Plastique ABS, fixé par cerclage métallique et ergots sur la jante tôle. Modèle représenté : 16 pouces à cerclage",
+   "qte": "4",
+   "position": "Face extérieure de la jante tôle",
+   "conseil": "Vérifier le diamètre de jante sur le flanc du pneu (R16 = 16 pouces) ; orienter la découpe de valve en face de la valve avant d'emboîter.",
+   "associees": [
+    "jante",
+    "valve"
+   ],
+   "explode": [
+    -411.1,
+    414.3,
+    59.4
+   ],
+   "geo": [
+    {
+     "call": "rdm_e_coque();",
+     "mat": "roues_enjoliveur",
+     "label": "Variante B (jante tôle) — enjoliveur",
+     "explode": [
+      -411.1,
+      414.3,
+      59.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_e_ergots();",
+     "mat": "roues_enjoliveur",
+     "label": "Variante B (jante tôle) — ergots de maintien",
+     "explode": [
+      -411.1,
+      414.3,
+      59.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_e_cerclage();",
+     "mat": "acier",
+     "label": "Variante B (jante tôle) — cerclage de maintien (fourni)",
+     "explode": [
+      -411.1,
+      369.3,
+      59.4
+     ],
+     "variante": true
+    }
+   ],
+   "num": 1
+  },
+  {
+   "id": "antivol",
+   "libelle": "Vis antivol de roue (avec clé)",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeux de 4 vis ou écrous codés + clé), jeu d'origine au réseau constructeur",
+   "sous_familles": [
+    "Vis antivol (portée conique, sphérique ou plate)",
+    "Écrou antivol (moyeux à goujons)",
+    "Clé de remplacement (sur code ou carte)"
+   ],
+   "precision": "Une vis codée par roue, même filetage et même portée que les vis d'origine ; ouverture avec la douille codée fournie. Modèle représenté : vis à portée conique",
+   "qte": "1 par roue + 1 clé",
+   "position": "Un trou de fixation par roue",
+   "conseil": "Noter le code ou garder la carte de la clé ; desserrer et serrer à la main avec la clé de roue (jamais au pistolet à choc) ; ranger la clé dans le véhicule.",
+   "associees": [
+    "vis",
+    "jante"
+   ],
+   "explode": [
+    291.4,
+    697.7,
+    -65.5
+   ],
+   "geo": [
+    {
+     "call": "rdm_antivol();",
+     "mat": "roues_zingue",
+     "label": "Vis antivol codée",
+     "explode": [
+      291.4,
+      697.7,
+      -65.5
+     ]
+    },
+    {
+     "call": "rdm_cle();",
+     "mat": "roues_cle",
+     "label": "Clé (douille codée) fournie",
+     "explode": [
+      291.4,
+      759.7,
+      -65.5
+     ],
+     "variante": true
+    }
+   ],
+   "num": 2
+  },
+  {
+   "id": "vis",
+   "libelle": "Vis de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par jeu), vis d'origine au réseau constructeur",
+   "sous_familles": [
+    "Portée conique 60°",
+    "Portée sphérique (bombée)",
+    "Portée plate avec rondelle imperdable",
+    "Longueur filetée adaptée à la jante (tôle ou alliage)"
+   ],
+   "precision": "M12 × 1,25 à M14 × 1,5, tête de 17 ou 19 mm ; couple de serrage : 90 à 130 N·m sur la plupart des compactes, jusqu'à 200 N·m environ sur de gros pick-up ; la valeur du constructeur fait foi. Modèle représenté : M12 × 1,25, tête de 17 mm, portée conique 60°",
+   "qte": "4 ou 5 par roue (ici 4 + 1 antivol)",
+   "position": "Trous de fixation de la jante, vissées dans le moyeu",
+   "conseil": "La portée de la vis doit correspondre à celle de la jante : changer de vis en passant d'une jante tôle à une jante alliage. Approcher à la main, serrer en étoile (en croix pour 4 vis) en deux passes, à la clé dynamométrique au couple du constructeur, pas de serrage final au pistolet à choc ; contrôler le serrage après 50 à 100 km.",
+   "associees": [
+    "antivol",
+    "jante",
+    "bague"
+   ],
+   "explode": [
+    340.3,
+    530.2,
+    -20.2
+   ],
+   "geo": [
+    {
+     "call": "rdm_vis();",
+     "mat": "roues_zingue",
+     "label": "Vis à portée conique 60° (montées)",
+     "explode": [
+      340.3,
+      530.2,
+      -20.2
+     ]
+    },
+    {
+     "call": "rdm_v_spherique();",
+     "mat": "roues_zingue",
+     "label": "Variante — vis à portée sphérique",
+     "explode": [
+      192.7,
+      632.7,
+      -7.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_v_plate();",
+     "mat": "roues_zingue",
+     "label": "Variante — vis à portée plate",
+     "explode": [
+      150.7,
+      690.3,
+      -26.7
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_v_rondelle();",
+     "mat": "acier",
+     "label": "Variante — rondelle imperdable de la vis à portée plate",
+     "explode": [
+      150.7,
+      678.3,
+      -26.7
+     ],
+     "variante": true
+    }
+   ],
+   "num": 3
+  },
+  {
+   "id": "ecrou",
+   "libelle": "Écrou de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante, écrou d'origine au réseau constructeur",
+   "sous_familles": [
+    "Portée conique 60°",
+    "Portée sphérique",
+    "Portée plate avec rondelle",
+    "Ouvert ou borgne, chromé ou zingué"
+   ],
+   "precision": "Pour moyeux équipés de goujons (filetages M12 × 1,5, M12 × 1,25 ou 1/2 pouce selon les constructeurs) ; mêmes règles de portée, de couple et d'ordre de serrage que les vis. Modèle représenté : écrou borgne M12 × 1,5 à portée conique, avec son goujon",
+   "qte": "4 ou 5 par roue",
+   "position": "Sur les goujons du moyeu (variante de fixation)",
+   "conseil": "Serrer en étoile en deux passes au couple du constructeur ; remplacer un goujon dont le filet est abîmé (il se chasse du moyeu).",
+   "associees": [
+    "vis",
+    "jante"
+   ],
+   "explode": [
+    -204.1,
+    810.1,
+    224.4
+   ],
+   "geo": [
+    {
+     "call": "rdm_v_ecrou();",
+     "mat": "acier_poli",
+     "label": "Variante — écrou borgne à portée conique",
+     "explode": [
+      -204.1,
+      810.1,
+      224.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_v_goujon();",
+     "mat": "acier",
+     "label": "Variante — goujon du moyeu",
+     "explode": [
+      -204.1,
+      755.1,
+      224.4
+     ],
+     "variante": true
+    }
+   ],
+   "num": 4
+  },
+  {
+   "id": "kit_tpms",
+   "libelle": "Kit de réparation, capteur de pression des pneus",
+   "vendable": true,
+   "canal": "Rechange indépendante (kits par type de capteur), à remplacer à chaque changement de pneu",
+   "sous_familles": [
+    "Kit valve métallique (clamp-in) : écrou, joint, obus nickelé, bouchon",
+    "Valve caoutchouc pour capteur (snap-in)",
+    "Tige de valve complète"
+   ],
+   "precision": "Joint passe-valve, rondelle, écrou de valve, obus nickelé, bouchon et, selon le modèle, vis de fixation ; pièces propres au type de capteur",
+   "qte": "1 par capteur",
+   "position": "Tige de valve du capteur, à travers la jante",
+   "conseil": "Remplacer joint, écrou, obus et bouchon à chaque démontage de pneu ; serrer l'écrou au couple donné par le fabricant du capteur (quelques N·m), jamais au jugé ; ne pas monter d'obus en laiton non nickelé sur une tige aluminium (corrosion).",
+   "associees": [
+    "capteur",
+    "valve"
+   ],
+   "explode": [
+    304.5,
+    520.1,
+    -72.9
+   ],
+   "geo": [
+    {
+     "call": "rdm_k_ecrou();",
+     "mat": "roues_zingue",
+     "label": "Écrou de valve",
+     "explode": [
+      304.5,
+      520.1,
+      -72.9
+     ]
+    },
+    {
+     "call": "rdm_k_rondelle();",
+     "mat": "roues_zingue",
+     "label": "Rondelle",
+     "explode": [
+      312.5,
+      508.9,
+      -70.3
+     ]
+    },
+    {
+     "call": "rdm_k_joint();",
+     "mat": "roues_gomme",
+     "label": "Joint (passe-valve), côté pneu",
+     "explode": [
+      315.9,
+      504.1,
+      -69.2
+     ]
+    },
+    {
+     "call": "rdm_k_obus();",
+     "mat": "acier_poli",
+     "label": "Obus nickelé",
+     "explode": [
+      295.4,
+      532.9,
+      -75.9
+     ]
+    },
+    {
+     "call": "rdm_k_obus_joint();",
+     "mat": "roues_adhesif",
+     "label": "Joint de l'obus",
+     "explode": [
+      295.4,
+      532.9,
+      -75.9
+     ]
+    },
+    {
+     "call": "rdm_k_bouchon();",
+     "mat": "roues_plastique",
+     "label": "Bouchon de valve",
+     "explode": [
+      284.0,
+      548.9,
+      -79.6
+     ]
+    },
+    {
+     "call": "rdm_c_vis();",
+     "mat": "acier",
+     "label": "Vis Torx de fixation de la valve sur le capteur",
+     "explode": [
+      363.3,
+      437.7,
+      -53.8
+     ]
+    }
+   ],
+   "num": 5
+  },
+  {
+   "id": "capteur",
+   "libelle": "Capteur de roue, système de contrôle de la pression des pneus",
+   "vendable": true,
+   "canal": "Rechange indépendante (capteur programmable ou préprogrammé) ou réseau constructeur ; apprentissage au véhicule avec un outil TPMS",
+   "sous_familles": [
+    "Capteur à valve métallique (clamp-in)",
+    "Capteur à valve caoutchouc (snap-in)",
+    "Capteur universel programmable",
+    "Système indirect (sans capteur, par les capteurs de vitesse de roue de l'ABS)"
+   ],
+   "precision": "Système direct : un capteur de pression et de température par roue, pile intégrée non remplaçable, émetteur radio vers le calculateur. Obligatoire sur les voitures particulières neuves dans l'UE depuis le 1er novembre 2014 (règlement CE 661/2009), système direct ou indirect. Modèle représenté : capteur direct à valve métallique vissée, boîtier ouvert pour montrer le circuit et la pile (le boîtier réel est scellé)",
+   "qte": "4 (1 par roue ; parfois 1 sur la roue de secours)",
+   "position": "Dans le creux de la jante, côté pneu, tenu par la tige de valve",
+   "conseil": "Au démontage du pneu, décoller le talon à l'opposé de la valve pour ne pas casser le capteur ; après remplacement ou permutation, faire l'apprentissage au véhicule (outil TPMS ou procédure du constructeur).",
+   "associees": [
+    "kit_tpms",
+    "jante"
+   ],
+   "explode": [
+    355.9,
+    448.1,
+    -56.2
+   ],
+   "geo": [
+    {
+     "call": "rdm_c_boitier();",
+     "mat": "roues_capteur",
+     "label": "Boîtier du capteur",
+     "explode": [
+      355.9,
+      448.1,
+      -56.2
+     ]
+    },
+    {
+     "call": "rdm_c_couvercle();",
+     "mat": "roues_capteur",
+     "label": "Couvercle, percé pour la prise de pression",
+     "explode": [
+      403.4,
+      448.1,
+      -40.8
+     ]
+    },
+    {
+     "call": "rdm_c_carte();",
+     "mat": "roues_circuit",
+     "label": "Circuit électronique",
+     "explode": [
+      385.3,
+      448.1,
+      -46.7
+     ]
+    },
+    {
+     "call": "rdm_c_puces();",
+     "mat": "roues_plastique",
+     "label": "Composants : mesure et émetteur",
+     "explode": [
+      385.3,
+      448.1,
+      -46.7
+     ]
+    },
+    {
+     "call": "rdm_c_metal();",
+     "mat": "acier_poli",
+     "label": "Soudures et antenne",
+     "explode": [
+      385.3,
+      448.1,
+      -46.7
+     ]
+    },
+    {
+     "call": "rdm_c_pile();",
+     "mat": "acier_poli",
+     "label": "Pile (non remplaçable)",
+     "explode": [
+      370.1,
+      448.1,
+      -51.6
+     ]
+    },
+    {
+     "call": "rdm_c_tige();",
+     "mat": "roues_alu",
+     "label": "Tige de valve métallique",
+     "explode": [
+      339.9,
+      470.5,
+      -61.4
+     ]
+    }
+   ],
+   "num": 6
+  },
+  {
+   "id": "valve",
+   "libelle": "Valve de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (sachets d'atelier), à remplacer à chaque changement de pneu",
+   "sous_familles": [
+    "Caoutchouc snap-in (jusqu'à 210 km/h et 4,5 bar)",
+    "Métallique clamp-in (au-delà de 210 km/h, jantes à fort déport)",
+    "Valve de capteur de pression (voir kit)"
+   ],
+   "precision": "Pour roue sans capteur de pression, trou de valve Ø 11,3 ou 15,7 mm selon la jante. Modèle représenté : valve caoutchouc à encliqueter, trou de 11,3 mm, sur jante tôle",
+   "qte": "1 par roue",
+   "position": "Trou de valve de la jante",
+   "conseil": "Valve caoutchouc neuve à chaque pneu neuf (le caoutchouc durcit et se fend) ; au-delà de 210 km/h, valve métallique obligatoire.",
+   "associees": [
+    "jante",
+    "kit_tpms"
+   ],
+   "explode": [
+    -229.4,
+    780.7,
+    342.0
+   ],
+   "geo": [
+    {
+     "call": "rdm_w_corps();",
+     "mat": "roues_gomme",
+     "label": "Variante B (jante tôle) — valve caoutchouc à encliqueter",
+     "explode": [
+      -229.4,
+      780.7,
+      342.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_w_tige();",
+     "mat": "roues_laiton",
+     "label": "Variante B (jante tôle) — tige en laiton",
+     "explode": [
+      -229.4,
+      780.7,
+      342.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "rd_valve_bouchon();",
+     "mat": "roues_plastique",
+     "label": "Variante B (jante tôle) — bouchon",
+     "explode": [
+      -238.5,
+      793.5,
+      339.1
+     ],
+     "variante": true
+    }
+   ],
+   "num": 7
+  },
+  {
+   "id": "masses",
+   "libelle": "Masse d'équilibrage",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommable d'atelier, boîtes et rouleaux)",
+   "sous_familles": [
+    "Adhésives en barrettes (jantes alliage)",
+    "À frapper avec agrafe (jantes tôle, rebords adaptés)",
+    "Zinc ou acier, revêtues"
+   ],
+   "precision": "Barrettes de 5 et 10 g ou masses à agrafe de 5 à 60 g ; plomb interdit pour les masses d'équilibrage dans l'UE depuis juillet 2005 (directive 2000/53/CE). Modèle représenté : barrette adhésive de 6 × 5 g",
+   "qte": "Selon l'équilibrage",
+   "position": "Intérieur du fût, derrière les branches (adhésives) ou rebords de jante (à frapper)",
+   "conseil": "Équilibrer à chaque montage de pneu ; dégraisser et sécher la jante avant de coller ; masse à frapper adaptée au profil du rebord, jamais sur une jante alliage non prévue pour.",
+   "associees": [
+    "jante"
+   ],
+   "explode": [
+    224.3,
+    406.5,
+    351.9
+   ],
+   "geo": [
+    {
+     "call": "rd_masses_adhesives();",
+     "mat": "roues_masse",
+     "label": "Masses adhésives (jante alliage)",
+     "explode": [
+      224.3,
+      406.5,
+      351.9
+     ]
+    },
+    {
+     "call": "rdm_m_ruban();",
+     "mat": "roues_ruban",
+     "label": "Ruban adhésif double face",
+     "explode": [
+      224.3,
+      406.5,
+      351.9
+     ]
+    },
+    {
+     "call": "rdm_m_frapper();",
+     "mat": "roues_masse",
+     "label": "Variante B (jante tôle) — masse à frapper",
+     "explode": [
+      -136.9,
+      783.6,
+      372.8
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_m_agrafe();",
+     "mat": "acier",
+     "label": "Variante B (jante tôle) — agrafe de la masse",
+     "explode": [
+      -136.9,
+      783.6,
+      372.8
+     ],
+     "variante": true
+    }
+   ],
+   "num": 8
+  },
+  {
+   "id": "bague",
+   "libelle": "Bague de centrage, jante",
+   "vendable": true,
+   "canal": "Rechange indépendante (jantiers, vendue par 4 avec les jantes adaptables)",
+   "sous_familles": [
+    "Plastique",
+    "Aluminium",
+    "Avec ou sans collerette"
+   ],
+   "precision": "Diamètre extérieur = alésage de la jante, diamètre intérieur = centrage du moyeu. Modèle représenté : 72,6 / 65,1 mm",
+   "qte": "4",
+   "position": "Entre le centrage du moyeu et l'alésage d'une jante adaptable",
+   "conseil": "Indispensable quand l'alésage de la jante est plus grand que le centrage du moyeu : sans elle, la roue se centre sur les vis et vibre.",
+   "associees": [
+    "jante",
+    "vis"
+   ],
+   "explode": [
+    278.0,
+    616.2,
+    -61.3
+   ],
+   "geo": [
+    {
+     "call": "rdm_bague();",
+     "mat": "roues_bague",
+     "label": "Bague de centrage",
+     "explode": [
+      278.0,
+      616.2,
+      -61.3
+     ]
+    }
+   ],
+   "num": 9
+  },
+  {
+   "id": "jante",
+   "libelle": "Jante",
+   "vendable": true,
+   "canal": "Rechange indépendante (jantiers et grossistes), jante d'origine au réseau constructeur",
+   "sous_familles": [
+    "Jante alliage coulée",
+    "Jante alliage fluotournée ou forgée",
+    "Jante tôle (acier)",
+    "Jante de roue de secours galette"
+   ],
+   "precision": "Diamètre 14 à 20 pouces, largeur 5,5 à 8 J, 4 ou 5 trous, déport (ET) et alésage propres au véhicule. Modèle représenté : alliage 16 × 6,5 J à cinq branches doubles, 5 × 108, ET 40, alésage 72,6 mm",
+   "qte": "4",
+   "position": "Sur le moyeu, à chaque roue",
+   "conseil": "Respecter dimension, entraxe, déport et alésage homologués (certificat d'immatriculation ou notice) ; contrôler le voile et le faux-rond après un choc ; nettoyer la portée sur le moyeu avant remontage.",
+   "associees": [
+    "vis",
+    "bague",
+    "capteur",
+    "masses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "rdm_j_alliage();",
+     "mat": "roues_alliage",
+     "label": "Jante alliage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "rdm_j_polie();",
+     "mat": "roues_polie",
+     "label": "Jante alliage (face usinée au tour)",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "rdm_j_cache();",
+     "mat": "roues_cache",
+     "label": "Cache-moyeu (fourni avec la jante)",
+     "explode": [
+      -6.5,
+      223.3,
+      -99.4
+     ]
+    },
+    {
+     "call": "rd_tole_fut();",
+     "mat": "roues_tole",
+     "label": "Variante B — jante tôle",
+     "explode": [
+      -348.0,
+      267.4,
+      83.1
+     ],
+     "variante": true
+    },
+    {
+     "call": "rdm_j_tole_voile();",
+     "mat": "roues_tole",
+     "label": "Variante B — jante tôle",
+     "explode": [
+      -348.0,
+      267.4,
+      83.1
+     ],
+     "variante": true
+    }
+   ],
+   "num": 10
+  },
+  {
+   "id": "kit_crevaison",
+   "libelle": "Kit de réparation de pneu (anti-crevaison)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit complet ou recharge de produit), kit d'origine au réseau constructeur",
+   "sous_familles": [
+    "Kit anti-crevaison (compresseur 12 V et produit d'étanchéité)",
+    "Recharge de produit d'étanchéité",
+    "Roue de secours galette (usage temporaire, 80 km/h maximum)",
+    "Roue de secours de dimension normale"
+   ],
+   "precision": "Compresseur 12 V avec manomètre et flacon de produit d'étanchéité à date de péremption ; inefficace sur un pneu éclaté ou une coupure de flanc",
+   "qte": "1 par véhicule",
+   "position": "Coffre (à la place de la roue de secours)",
+   "conseil": "Après réparation au kit ou montage d'une galette : 80 km/h maximum et réparation ou remplacement du pneu au plus tôt ; signaler le produit à l'atelier (pneu à nettoyer, capteur de pression à contrôler). Remplacer le flacon périmé.",
+   "associees": [
+    "capteur"
+   ],
+   "explode": [
+    -83.7,
+    400.8,
+    -32.4
+   ],
+   "geo": [
+    {
+     "call": "rdm_q_corps();",
+     "mat": "roues_kit",
+     "label": "Compresseur 12 V",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_q_noirs();",
+     "mat": "caoutchouc",
+     "label": "Flexible, câble et prise 12 V",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_q_metal();",
+     "mat": "acier",
+     "label": "Contacts et raccord",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_q_cadran();",
+     "mat": "roues_flacon",
+     "label": "Manomètre",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_q_reperes();",
+     "mat": "roues_encre",
+     "label": "Manomètre",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_q_aiguille();",
+     "mat": "roues_adhesif",
+     "label": "Manomètre",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_f_corps();",
+     "mat": "roues_flacon",
+     "label": "Flacon de produit d'étanchéité",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_f_etiquette();",
+     "mat": "roues_etiquette",
+     "label": "Flacon de produit d'étanchéité",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_f_bouchon();",
+     "mat": "roues_adhesif",
+     "label": "Bouchon raccord du flacon",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_f_flexible();",
+     "mat": "caoutchouc",
+     "label": "Flexible de gonflage",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    },
+    {
+     "call": "rdm_f_embout();",
+     "mat": "roues_plastique",
+     "label": "Embout à visser sur la valve",
+     "explode": [
+      -83.7,
+      400.8,
+      -32.4
+     ]
+    }
+   ],
+   "num": 11
+  },
+  {
+   "id": "moyeu",
+   "libelle": "Moyeu et frein à disque (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés : moyeu 5 × 108, centrage Ø 65,1 mm, disque ventilé et étrier",
+   "position": "Fusée de roue",
+   "explode": [
+    0.0,
+    -190.0,
+    0.0
+   ],
+   "geo": [
+    {
+     "call": "rd_moyeu();",
+     "mat": "roues_contexte",
+     "label": "Moyeu",
+     "explode": [
+      0.0,
+      -190.0,
+      0.0
+     ]
+    },
+    {
+     "call": "rd_disque();",
+     "mat": "roues_contexte",
+     "label": "Disque de frein",
+     "explode": [
+      0.0,
+      -190.0,
+      0.0
+     ]
+    },
+    {
+     "call": "rdm_x_etrier();",
+     "mat": "roues_etrier",
+     "label": "Étrier de frein",
+     "explode": [
+      0.0,
+      -190.0,
+      0.0
+     ]
+    }
+   ],
+   "num": 12
+  }
+ ],
+ "sources": [
+  "TPMS obligatoire depuis le 1er novembre 2014 (règlement CE 661/2009, art. 9) : https://mobiliteclub.fr/actualites/legislation/ya-pas-de-quoi-se-mettre-la-pression/",
+  "Règlement CE 661/2009 consolidé : https://www.tnpf.fr/wp-content/uploads/2020/05/Règlement-CE-N°-661-2009-consolidé-au-24-04-2019.pdf",
+  "Couple et ordre de serrage, contrôle après 50 à 100 km : https://www.continental-tires.com/fr/fr/tire-knowledge/retorquing-wheels/",
+  "Couple de serrage des roues : https://www.ornikar.com/code/cours/mecanique-vehicule/roues/couple-serrage",
+  "Valves snap-in (210 km/h, 4,5 bar) et clamp-in, fabricant de valves : https://shop.wegmann-automotive.com/en/Valve-snap-in-TR418-V2.03.4-assembled-passenger-car/0401-0023-065",
+  "Valves caoutchouc, limite 210 km/h (distributeur d'atelier) : https://eshop.wuerth.de/Product-categories/Vehicle-rubber-valve-snap-in/14016502081101.cyid/1401.cgid/en/US/EUR/",
+  "Masses en plomb (directive 2000/53/CE, juillet 2005) : https://www.largus.fr/actualite-automobile/la-fin-programmee-des-masses-en-plomb-89998.html",
+  "Roue galette et kit anti-crevaison (80 km/h) : https://www.largus.fr/actualite-automobile/roue-de-secours-combien-de-temps-peut-on-rouler-avec-une-roue-galette-30041188.html",
+  "Systèmes de secours en cas de crevaison (syndicat des professionnels du pneu) : https://www.tnpf.fr/vehicules_legers/systemes-de-secours-en-cas-de-crevaison/",
+  "Profil de jante (rebord, assise conique à 5°, hump, creux de montage, déport), manufacturier : https://www.continental-tires.com/content/dam/conti-tires-cms/continental/market-content/mx/tecnologia/download-tire-basics.pdf.coredownload.pdf",
+  "Capteur à valve métallique : ordre joint, rondelle, écrou, position dans la jante, fabricant : https://assets.sparkplugs.com/documents/installation/Denso_TPMS_Installation-Clampin-MetalStem.pdf"
+ ]
+}

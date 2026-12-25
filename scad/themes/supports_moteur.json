@@ -1,0 +1,645 @@
+{
+ "id": "supports_moteur",
+ "titre": "Supports moteur et boîte",
+ "scad": "supports_moteur.scad",
+ "materiaux": {
+  "supports_moteur_zingue": {
+   "color": [
+    0.7,
+    0.71,
+    0.72
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25,
+   "clearcoat": 0.1
+  },
+  "supports_moteur_vis": {
+   "color": [
+    0.72,
+    0.72,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "supports_moteur_alu": {
+   "color": [
+    0.77,
+    0.77,
+    0.76
+   ],
+   "metalness": 1.0,
+   "roughness": 0.46
+  },
+  "supports_moteur_cloison": {
+   "color": [
+    0.8,
+    0.8,
+    0.79
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "supports_moteur_cage": {
+   "color": [
+    0.4,
+    0.42,
+    0.45
+   ],
+   "metalness": 0.75,
+   "roughness": 0.4,
+   "clearcoat": 0.2
+  },
+  "supports_moteur_gomme": {
+   "color": [
+    0.05,
+    0.05,
+    0.053
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "supports_moteur_liquide": {
+   "color": [
+    0.25,
+    0.62,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.15,
+   "opacity": 0.48
+  },
+  "supports_moteur_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.17
+  },
+  "supports_moteur_attache": {
+   "color": [
+    0.66,
+    0.69,
+    0.73
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.42
+  },
+  "supports_moteur_caisse": {
+   "color": [
+    0.55,
+    0.6,
+    0.68
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "vis_supports",
+   "num": 1,
+   "libelle": "Kit de vis de support moteur",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante, souvent livrées avec le support",
+   "sous_familles": [
+    "Jeu de vis de support",
+    "Boulons de biellette anti-couple",
+    "Écrous autofreinés seuls"
+   ],
+   "precision": "Vis à embase de classe élevée et écrous autofreinés, propres au véhicule. Modèle représenté : 9 vis M10, boulon M12 de support de boîte, boulons de biellette M12 et M14",
+   "qte": "9 vis M10 + 3 boulons + 4 écrous (jeu complet)",
+   "position": "Supports droit, de boîte et biellette anti-couple",
+   "conseil": "Vis à serrage angulaire et écrous autofreinés, à usage unique : remplacer à chaque dépose. Serrage final groupe motopropulseur reposant sur ses supports, au couple du constructeur.",
+   "associees": [
+    "support_droit",
+    "support_boite",
+    "biellette"
+   ],
+   "explode": [
+    -606,
+    -200,
+    133
+   ],
+   "geo": [
+    {
+     "call": "sup_m_vis_bras();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -606,
+      -200,
+      133
+     ],
+     "label": "Vis du bras sur le moteur"
+    },
+    {
+     "call": "sup_m_ecrou_bras();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -606,
+      -200,
+      126
+     ],
+     "label": "Écrou du goujon (support moteur)"
+    },
+    {
+     "call": "sup_m_vis_embase();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -606,
+      -200,
+      70
+     ],
+     "label": "Vis de l'embase sur le longeron"
+    },
+    {
+     "call": "sup_m_vis_platine();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -612,
+      -488,
+      108
+     ],
+     "label": "Vis de la platine sur le longeron"
+    },
+    {
+     "call": "sup_m_vis_noyau();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -717,
+      -488,
+      72
+     ],
+     "label": "Boulon du support de boîte"
+    },
+    {
+     "call": "sup_m_ecrou_noyau();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -562,
+      -488,
+      72
+     ],
+     "label": "Écrou du support de boîte"
+    },
+    {
+     "call": "sup_m_vis_biel();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -290,
+      -554,
+      150
+     ],
+     "label": "Boulons de la biellette"
+    },
+    {
+     "call": "sup_m_ecrou_biel();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -290,
+      -359,
+      150
+     ],
+     "label": "Écrous de la biellette"
+    }
+   ]
+  },
+  {
+   "id": "support_droit",
+   "num": 2,
+   "libelle": "Support moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Hydraulique",
+    "Caoutchouc-métal",
+    "Hydraulique à commande électrique ou pneumatique",
+    "Avec ou sans bras de fixation",
+    "Côté droit (distribution) ou côté gauche"
+   ],
+   "precision": "Hydraulique (hydroélastique) ou caoutchouc-métal, avec ou sans bras. Modèle représenté : bloc hydraulique Ø 108 mm, goujon M12, embase à 3 trous, bras en aluminium à 3 vis. L'éclaté écarte un panneau pour montrer l'intérieur : cône de caoutchouc, chambre haute, canal annulaire et découpleur, chambre basse et membrane. La pièce se vend assemblée et ne se démonte pas",
+   "qte": "1",
+   "position": "Entre le longeron droit et le moteur, côté distribution",
+   "conseil": "Usé quand le moteur cogne au démarrage ou à l'embrayage, ou si le bloc suinte (fuite de liquide). Soutenir le moteur par dessous avant dépose ; changer les vis et contrôler les autres supports dans la foulée.",
+   "associees": [
+    "vis_supports",
+    "support_boite",
+    "biellette"
+   ],
+   "explode": [
+    -606,
+    -200,
+    90
+   ],
+   "geo": [
+    {
+     "call": "sup_m_bras();",
+     "mat": "supports_moteur_alu",
+     "explode": [
+      -606,
+      -200,
+      90
+     ],
+     "label": "Bras en aluminium coulé"
+    },
+    {
+     "call": "sup_m_corps_acier();",
+     "mat": "supports_moteur_zingue",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_embase();",
+     "mat": "supports_moteur_zingue",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_noyau();",
+     "mat": "supports_moteur_alu",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_goujon();",
+     "mat": "supports_moteur_vis",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_corps_gomme();",
+     "mat": "supports_moteur_gomme",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_corps_alu();",
+     "mat": "supports_moteur_cloison",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_corps_liquide();",
+     "mat": "supports_moteur_liquide",
+     "explode": [
+      -606,
+      -200,
+      28
+     ],
+     "label": "Bloc hydroélastique"
+    },
+    {
+     "call": "sup_m_panneau_acier();",
+     "mat": "supports_moteur_zingue",
+     "explode": [
+      -526,
+      -300,
+      28
+     ],
+     "label": "Panneau de coupe écarté"
+    },
+    {
+     "call": "sup_m_panneau_gomme();",
+     "mat": "supports_moteur_gomme",
+     "explode": [
+      -526,
+      -300,
+      28
+     ],
+     "label": "Panneau de coupe écarté"
+    },
+    {
+     "call": "sup_m_panneau_alu();",
+     "mat": "supports_moteur_cloison",
+     "explode": [
+      -526,
+      -300,
+      28
+     ],
+     "label": "Panneau de coupe écarté"
+    }
+   ]
+  },
+  {
+   "id": "support_boite",
+   "num": 3,
+   "libelle": "Support de boîte de vitesses",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Caoutchouc-métal",
+    "Hydraulique",
+    "Boîte manuelle ou boîte automatique",
+    "Avec ou sans platine"
+   ],
+   "precision": "Caoutchouc-métal le plus souvent. Modèle représenté : cage en tôle emboutie à platine 3 trous M10, noyau porté par deux jambes de caoutchouc, butées haute, basse et latérales, boulon M12",
+   "qte": "1",
+   "position": "Entre le longeron gauche et le carter de boîte",
+   "conseil": "Contrôler la fissuration du caoutchouc et l'affaissement du bloc ; remplacer avec le support moteur s'ils sont du même âge. Serrer en position neutre, moteur au repos.",
+   "associees": [
+    "vis_supports",
+    "support_droit"
+   ],
+   "explode": [
+    -612,
+    -488,
+    72
+   ],
+   "geo": [
+    {
+     "call": "sup_m_cage();",
+     "mat": "supports_moteur_cage",
+     "explode": [
+      -612,
+      -488,
+      72
+     ]
+    },
+    {
+     "call": "sup_m_boite_gomme();",
+     "mat": "supports_moteur_gomme",
+     "explode": [
+      -612,
+      -488,
+      72
+     ]
+    },
+    {
+     "call": "sup_m_boite_noyau();",
+     "mat": "supports_moteur_alu",
+     "explode": [
+      -612,
+      -488,
+      72
+     ]
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Support de transaxe ou de boîte de vitesses",
+     "sous_familles": [
+      "Caoutchouc-métal",
+      "Hydraulique",
+      "Transaxe hybride",
+      "Boîte automatique ou à double embrayage hybride"
+     ],
+     "position": "Entre le longeron gauche et le carter de transaxe",
+     "conseil": "Contrôler la fissuration du caoutchouc et l'affaissement du bloc ; remplacer avec le support moteur s'ils sont du même âge. Serrer en position neutre, moteur au repos. Un hybride démarre et arrête souvent son moteur : un support fatigué se sent à chaque relance."
+    }
+   }
+  },
+  {
+   "id": "biellette",
+   "num": 4,
+   "libelle": "Biellette anti-couple",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Biellette inférieure",
+    "Biellette supérieure",
+    "Avec silent-blocs montés",
+    "Caoutchouc plein ou à alvéoles"
+   ],
+   "precision": "Inférieure le plus souvent, certains véhicules ont aussi une biellette supérieure. Ne porte pas le poids : elle retient le basculement du groupe motopropulseur. Modèle représenté : inférieure arrière, aluminium coulé nervuré, entraxe 255 mm, silent-blocs Ø 39 et Ø 75",
+   "qte": "1",
+   "position": "En bas, entre le carter de boîte et le berceau",
+   "conseil": "Claquements à l'accélération et au lever de pied : contrôler en premier la biellette, la plus sollicitée. Position du groupe motopropulseur au montage selon la méthode du constructeur ; boulons neufs, serrage roues au sol.",
+   "associees": [
+    "silentblocs_biellette",
+    "vis_supports"
+   ],
+   "explode": [
+    -290,
+    -404,
+    150
+   ],
+   "geo": [
+    {
+     "call": "sup_m_biellette();",
+     "mat": "supports_moteur_alu",
+     "explode": [
+      -290,
+      -404,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silentblocs_biellette",
+   "num": 5,
+   "libelle": "Silent-bloc de biellette anti-couple",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon biellette complète",
+   "sous_familles": [
+    "Petit silent-bloc (côté boîte)",
+    "Gros silent-bloc (côté berceau)",
+    "Jeu des deux silent-blocs"
+   ],
+   "precision": "Vendus seuls sur certains véhicules seulement. Modèle représenté : Ø 39 × 32 mm côté boîte, Ø 75 × 55 mm à deux grandes alvéoles côté berceau",
+   "qte": "2 (1 de chaque)",
+   "position": "Yeux de la biellette anti-couple",
+   "conseil": "Se montent à la presse, alvéoles orientées dans l'axe de la biellette ; sinon remplacer la biellette complète, souvent plus économique en temps.",
+   "associees": [
+    "biellette"
+   ],
+   "explode": [
+    -290,
+    -484,
+    150
+   ],
+   "geo": [
+    {
+     "call": "sup_m_gros_gomme();",
+     "mat": "supports_moteur_gomme",
+     "explode": [
+      -290,
+      -484,
+      150
+     ],
+     "label": "Gros silent-bloc à alvéoles (côté berceau)"
+    },
+    {
+     "call": "sup_m_gros_bagues();",
+     "mat": "supports_moteur_zingue",
+     "explode": [
+      -290,
+      -484,
+      150
+     ],
+     "label": "Gros silent-bloc à alvéoles (côté berceau)"
+    },
+    {
+     "call": "sup_m_petit_gomme();",
+     "mat": "supports_moteur_gomme",
+     "explode": [
+      -290,
+      -459,
+      150
+     ],
+     "label": "Petit silent-bloc (côté boîte)"
+    },
+    {
+     "call": "sup_m_petit_bagues();",
+     "mat": "supports_moteur_zingue",
+     "explode": [
+      -290,
+      -459,
+      150
+     ],
+     "label": "Petit silent-bloc (côté boîte)"
+    }
+   ]
+  },
+  {
+   "id": "gmp",
+   "num": 6,
+   "libelle": "Groupe motopropulseur (contexte)",
+   "vendable": false,
+   "precision": "4 cylindres essence transversal et boîte manuelle, simplifiés",
+   "position": "Compartiment moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sup_m_moteur();",
+     "mat": "supports_moteur_contexte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Moteur"
+    },
+    {
+     "call": "sup_m_poulie();",
+     "mat": "supports_moteur_contexte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Moteur",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "sup_m_boite_v();",
+     "mat": "supports_moteur_contexte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Boîte de vitesses",
+     "selon": {
+      "hybride": {
+       "label": "Transaxe hybride"
+      }
+     }
+    },
+    {
+     "call": "sup_m_attaches();",
+     "mat": "supports_moteur_attache",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Pattes de fixation sur le moteur et la boîte"
+    }
+   ],
+   "conseil": "Pièces de contexte, non vendues dans ce thème. Soutenir le groupe motopropulseur avant de déposer un support.",
+   "selon": {
+    "hybride": {
+     "precision": "4 cylindres essence transversal et transaxe hybride, simplifiés"
+    }
+   }
+  },
+  {
+   "id": "caisse",
+   "num": 7,
+   "libelle": "Longerons et berceau (contexte)",
+   "vendable": false,
+   "precision": "Tronçons des longerons avant et de la traverse arrière du berceau, simplifiés",
+   "position": "Caisse",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sup_m_longerons();",
+     "mat": "supports_moteur_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Longerons"
+    },
+    {
+     "call": "sup_m_berceau();",
+     "mat": "supports_moteur_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Berceau"
+    }
+   ],
+   "conseil": "Pièces de contexte, non vendues dans ce thème."
+  }
+ ],
+ "camera": [
+  -0.72,
+  -0.64,
+  0.33
+ ],
+ "sources": [
+  {
+   "titre": "Volkswagen, manuel d'atelier Golf 5, vue d'ensemble des supports du groupe motopropulseur : support moteur, bras, support de boîte et bielle pendulaire, figure regardée",
+   "url": "https://workshop-manuals.com/volkswagen/golf-mk5/images/golf-mk5-13162.png"
+  },
+  {
+   "titre": "Boge, brevet US 4 697 793 : support moteur hydraulique en coupe, ressort en caoutchouc, deux chambres, canal annulaire, découpleur et membrane, figures 1 à 4 regardées",
+   "url": "https://patentimages.storage.googleapis.com/pdfs/US4697793.pdf"
+  }
+ ]
+}

@@ -1,0 +1,1478 @@
+{
+ "id": "multimedia",
+ "titre": "Combiné d'instruments, écran tactile et multimédia",
+ "scad": "multimedia.scad",
+ "camera": [
+  -0.8,
+  -0.55,
+  0.5
+ ],
+ "materiaux": {
+  "multimedia_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.22
+  },
+  "multimedia_carte": {
+   "color": [
+    0.04,
+    0.28,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "multimedia_composant": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "multimedia_embase": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "multimedia_fiche": {
+   "color": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "multimedia_gaine": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "multimedia_coque": {
+   "color": [
+    0.11,
+    0.11,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "multimedia_brillant": {
+   "color": [
+    0.02,
+    0.02,
+    0.025
+   ],
+   "metalness": 0.1,
+   "roughness": 0.12
+  },
+  "multimedia_dalle": {
+   "color": [
+    0.05,
+    0.07,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.25
+  },
+  "multimedia_image": {
+   "color": [
+    0.45,
+    0.8,
+    1.0
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "multimedia_vitre": {
+   "color": [
+    0.7,
+    0.8,
+    0.9
+   ],
+   "metalness": 0.1,
+   "roughness": 0.05,
+   "opacity": 0.25
+  },
+  "multimedia_aiguille": {
+   "color": [
+    0.9,
+    0.2,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "multimedia_blanc": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "multimedia_ceram": {
+   "color": [
+    0.85,
+    0.8,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "multimedia_batterie": {
+   "color": [
+    0.15,
+    0.35,
+    0.6
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4
+  },
+  "multimedia_membrane": {
+   "color": [
+    0.14,
+    0.14,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "multimedia_sos": {
+   "color": [
+    0.75,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "multimedia_fiche_a": {
+   "color": [
+    0.15,
+    0.3,
+    0.65
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "multimedia_fiche_b": {
+   "color": [
+    0.45,
+    0.25,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  "https://blog.piecesetpneus.com/?p=171910",
+  "https://blog.piecesetpneus.com/?p=171841",
+  "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190647-9999.pdf",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3B58243E-5655-4F56-9D8F-0CDAACAF9BA8.html",
+  "https://www.forvia.com/en/press/forvia-showcase-its-repair-and-remanufacturing-activities-rematec",
+  "https://www.actronics.co.uk/",
+  "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006987-0001.pdf",
+  "https://www.carcomplaints.com/Kia/EV6/2022/tsb/tsb-ps613-r1.shtml",
+  "https://static.nhtsa.gov/odi/tsbs/2023/MC-10241369-9999.pdf",
+  "https://static.nhtsa.gov/odi/tsbs/2022/MC-10226130-0001.pdf",
+  "https://www.taoglas.com/installation-guides/MA1044.A.ACTX.002.pdf",
+  "https://soundcertified.com/car-speaker-size-guide/",
+  "https://saabwisonline.com/9-5-9600/2006/3-electrical-system/onstar/adjustment-replacement/microphone-handsfree",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3D138C8D-2670-43C8-AAB8-50CA00ED8EE6.html",
+  "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236862-9999.pdf",
+  "https://rts.i-car.com/calv-3533.html",
+  "https://en.wikipedia.org/wiki/ECall",
+  "docs/pieces_electrique_et_electronique.md §3"
+ ],
+ "pieces": [
+  {
+   "id": "combine",
+   "num": 1,
+   "libelle": "Combiné d'instruments",
+   "vendable": true,
+   "canal": "Réseau constructeur (neuf à coder), ou réparation de la pièce du client",
+   "sous_familles": [
+    "À aiguilles, avec petit écran",
+    "À dalle numérique",
+    "Réparation de la pièce du client"
+   ],
+   "precision": "Affiche vitesse, régime ou puissance, voyants et kilométrage ; modèle représenté : combiné à dalle numérique. Variante B : combiné à aiguilles",
+   "qte": "1",
+   "position": "Planche de bord, devant le conducteur",
+   "conseil": "Échange : neuf du réseau, à coder et à mettre au kilométrage du véhicule avec l'outil du constructeur ; un combiné neuf démarre à zéro. Relever le kilométrage avant la dépose et garder une trace écrite. Sur d'autres véhicules, le kilométrage est enregistré dans le calculateur de carrosserie. Réparation de la pièce du client : courante, elle conserve codage et kilométrage. Échange standard : à vérifier dans la documentation du constructeur. Certains constructeurs lient la pièce au véhicule : déblocage en ligne nécessaire.",
+   "associees": [
+    "connecteurs",
+    "ecran_tactile"
+   ],
+   "explode": [
+    -104.6,
+    0,
+    34.0
+   ],
+   "geo": [
+    {
+     "call": "mm_comb_boitier();",
+     "mat": "multimedia_coque",
+     "label": "Boîtier",
+     "explode": [
+      -104.6,
+      0,
+      34.0
+     ]
+    },
+    {
+     "call": "mm_comb_carte();",
+     "mat": "multimedia_carte",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -156.9,
+      0,
+      51.0
+     ]
+    },
+    {
+     "call": "mm_comb_embase();",
+     "mat": "multimedia_embase",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -156.9,
+      0,
+      51.0
+     ]
+    },
+    {
+     "call": "mm_comb_composants();",
+     "mat": "multimedia_composant",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -156.9,
+      0,
+      51.0
+     ]
+    },
+    {
+     "call": "mm_comb_dalle();",
+     "mat": "multimedia_dalle",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -204.5,
+      0,
+      66.4
+     ]
+    },
+    {
+     "call": "mm_comb_image();",
+     "mat": "multimedia_image",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -204.5,
+      0,
+      66.4
+     ],
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "mm_comb_image_ve();",
+     "mat": "multimedia_image",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -204.5,
+      0,
+      66.4
+     ],
+     "motorisations": [
+      "hybride",
+      "electrique"
+     ]
+    },
+    {
+     "call": "mm_comb_cadre();",
+     "mat": "multimedia_brillant",
+     "label": "Cadre et vitre",
+     "explode": [
+      -252.0,
+      0,
+      81.9
+     ]
+    },
+    {
+     "call": "mm_comb_vitre();",
+     "mat": "multimedia_vitre",
+     "label": "Cadre et vitre",
+     "explode": [
+      -275.8,
+      0,
+      89.6
+     ]
+    },
+    {
+     "call": "mm_comb_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -71.3,
+      0,
+      23.2
+     ]
+    },
+    {
+     "call": "mm_comb_b_corps();",
+     "mat": "multimedia_coque",
+     "label": "Variante B — combiné à aiguilles",
+     "explode": [
+      -330,
+      40,
+      -190
+     ],
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "mm_comb_b_cadrans();",
+     "mat": "multimedia_blanc",
+     "label": "Variante B — combiné à aiguilles",
+     "explode": [
+      -330,
+      40,
+      -190
+     ],
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "mm_comb_b_aiguilles();",
+     "mat": "multimedia_aiguille",
+     "label": "Variante B — combiné à aiguilles",
+     "explode": [
+      -330,
+      40,
+      -190
+     ],
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "precision": "Affiche vitesse, puissance demandée ou récupérée, charge de la batterie de traction, voyants et kilométrage ; modèle représenté : combiné à dalle numérique. Le cadran de gauche montre la puissance, avec la zone de récupération au freinage",
+     "sous_familles": [
+      "À dalle numérique",
+      "Réparation de la pièce du client"
+     ]
+    },
+    "electrique": {
+     "precision": "Affiche vitesse, puissance demandée ou récupérée, charge de la batterie de traction, voyants et kilométrage ; modèle représenté : combiné à dalle numérique. Le cadran de gauche montre la puissance, avec la zone de récupération au freinage",
+     "sous_familles": [
+      "À dalle numérique",
+      "Réparation de la pièce du client"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ecran_tactile",
+   "num": 2,
+   "libelle": "Écran tactile central",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou réparation de la pièce du client (vitre tactile, dalle)",
+   "sous_familles": [
+    "Écran séparé",
+    "Écran et calculateur en un seul bloc",
+    "Vitre tactile seule",
+    "Support d'écran"
+   ],
+   "precision": "Dalle d'affichage et couche tactile remplaçables séparément selon l'écran ; modèle représenté : écran séparé du calculateur multimédia, posé sur la planche",
+   "qte": "1",
+   "position": "Planche de bord, au centre",
+   "conseil": "Symptômes : écran figé, zones mortes, appuis fantômes. Échange : la vitre tactile seule se remplace souvent en atelier spécialisé, pour bien moins cher qu'un ensemble neuf ; la pièce du client garde ses réglages. Un ensemble neuf peut demander une programmation. Image présente mais tactile muet : la couche tactile seule est en cause. Écran noir : contrôler fusible, câblage et batterie, puis le module d'affichage. Échange standard : proposé par des réparateurs pour les autoradios et la navigation.",
+   "associees": [
+    "calculateur_multimedia",
+    "connecteurs"
+   ],
+   "explode": [
+    -68.5,
+    0,
+    124.6
+   ],
+   "geo": [
+    {
+     "call": "mm_ecran_coque();",
+     "mat": "multimedia_coque",
+     "label": "Coque arrière",
+     "explode": [
+      -68.5,
+      0,
+      124.6
+     ]
+    },
+    {
+     "call": "mm_ecran_carte();",
+     "mat": "multimedia_carte",
+     "label": "Carte de commande (non vendue seule)",
+     "explode": [
+      -115.4,
+      0,
+      134.5
+     ]
+    },
+    {
+     "call": "mm_ecran_embase();",
+     "mat": "multimedia_embase",
+     "label": "Carte de commande (non vendue seule)",
+     "explode": [
+      -115.4,
+      0,
+      134.5
+     ]
+    },
+    {
+     "call": "mm_ecran_dalle();",
+     "mat": "multimedia_dalle",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -164.3,
+      0,
+      144.9
+     ]
+    },
+    {
+     "call": "mm_ecran_image();",
+     "mat": "multimedia_image",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -164.3,
+      0,
+      144.9
+     ]
+    },
+    {
+     "call": "mm_ecran_vitre();",
+     "mat": "multimedia_vitre",
+     "label": "Vitre tactile",
+     "explode": [
+      -215.2,
+      0,
+      155.7
+     ]
+    },
+    {
+     "call": "mm_ecran_pied();",
+     "mat": "acier_noir",
+     "label": "Support et vis",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "call": "mm_ecran_vis();",
+     "mat": "acier",
+     "label": "Support et vis",
+     "explode": [
+      0,
+      0,
+      85
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calculateur_multimedia",
+   "num": 3,
+   "libelle": "Calculateur multimédia (navigation, autoradio)",
+   "vendable": true,
+   "canal": "Réseau constructeur (neuf à programmer), échange standard, ou réparation de la pièce du client",
+   "sous_familles": [
+    "Autoradio simple",
+    "Navigation et multimédia",
+    "Bloc avec écran intégré",
+    "Amplificateur audio séparé"
+   ],
+   "precision": "Gère radio, navigation, téléphone, son et caméras ; modèle représenté : boîtier séparé de l'écran, quatre connecteurs à l'arrière",
+   "qte": "1",
+   "position": "Planche de bord, sous l'écran, parfois dans la boîte à gants ou le coffre",
+   "conseil": "Échange : neuf à programmer ; la réparation de la carte (condensateurs, soudures) garde l'appairage d'origine, avec une garantie d'un an en général ; échange standard proposé par des réparateurs. Une pièce venue d'un autre véhicule peut se verrouiller dès qu'elle lit un numéro de châssis différent : il faut alors réinitialiser la protection et réactiver les codes d'activation avec l'assistance du constructeur. Avant de conclure : fusible, alimentation, masse, prise d'antenne, version du logiciel.",
+   "associees": [
+    "ecran_tactile",
+    "antenne_toit",
+    "prise_usb"
+   ],
+   "explode": [
+    -470,
+    -190,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "mm_mm_bac();",
+     "mat": "acier",
+     "label": "Bac",
+     "explode": [
+      -470,
+      -190,
+      -20
+     ]
+    },
+    {
+     "call": "mm_mm_carte();",
+     "mat": "multimedia_carte",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -470,
+      -190,
+      72
+     ]
+    },
+    {
+     "call": "mm_mm_embases();",
+     "mat": "multimedia_embase",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -470,
+      -190,
+      72
+     ]
+    },
+    {
+     "call": "mm_mm_composants();",
+     "mat": "multimedia_composant",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      -470,
+      -190,
+      72
+     ]
+    },
+    {
+     "call": "mm_mm_dissipateur();",
+     "mat": "alu_fonderie",
+     "label": "Dissipateur",
+     "explode": [
+      -470,
+      -190,
+      114
+     ]
+    },
+    {
+     "call": "mm_mm_capot();",
+     "mat": "acier",
+     "label": "Capot et vis",
+     "explode": [
+      -470,
+      -190,
+      130
+     ]
+    },
+    {
+     "call": "mm_mm_vis_capot();",
+     "mat": "acier_noir",
+     "label": "Capot et vis",
+     "explode": [
+      -470,
+      -190,
+      158
+     ]
+    },
+    {
+     "call": "mm_mm_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -530,
+      -190,
+      -20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boitier_telematique",
+   "num": 4,
+   "libelle": "Boîtier télématique et appel d'urgence",
+   "vendable": true,
+   "canal": "Réseau constructeur ; configuration au diagnostic",
+   "sous_familles": [
+    "Boîtier complet",
+    "Batterie de secours seule",
+    "Bouton d'appel d'urgence"
+   ],
+   "precision": "Appelle les secours et transmet la position du véhicule après un choc ou à la demande ; obligatoire sur les nouveaux types de véhicules dans l'Union européenne depuis le 31 mars 2018. Modèle représenté : boîtier sous la traverse, batterie de secours remplaçable",
+   "qte": "1",
+   "position": "Sous la planche de bord ; emplacement variable",
+   "conseil": "Échange : pièce enregistrée au numéro de châssis chez certains constructeurs, donc non transférable d'un véhicule à l'autre ; configuration au diagnostic après la pose. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "antenne_toit",
+    "microphone",
+    "calculateur_multimedia"
+   ],
+   "explode": [
+    -330,
+    -140,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "mm_tel_boitier();",
+     "mat": "multimedia_coque",
+     "label": "Boîtier",
+     "explode": [
+      -330,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_tel_embases();",
+     "mat": "multimedia_embase",
+     "label": "Boîtier",
+     "explode": [
+      -330,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_tel_batterie();",
+     "mat": "multimedia_batterie",
+     "label": "Batterie de secours",
+     "explode": [
+      -375,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_tel_trappe();",
+     "mat": "multimedia_coque",
+     "label": "Trappe de batterie",
+     "explode": [
+      -415,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_tel_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -290,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_platine_bouton();",
+     "mat": "multimedia_sos",
+     "label": "Bouton d'appel d'urgence (dans la platine de pavillon)",
+     "explode": [
+      0,
+      0,
+      -75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antenne_toit",
+   "num": 5,
+   "libelle": "Antenne de toit (radio, GNSS, téléphone)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "En aileron, plusieurs fonctions",
+    "Fouet, radio seule (brin vendu seul)",
+    "Antenne dans la vitre, avec amplificateur",
+    "Antenne de navigation seule"
+   ],
+   "precision": "Un seul boîtier pour plusieurs réseaux : pastille céramique pour la position par satellite, circuits pour le téléphone et la radio ; modèle représenté : antenne en aileron à trois prises. Variante B : antenne fouet",
+   "qte": "1",
+   "position": "Pavillon, à l'arrière",
+   "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Couple donné par un fabricant d'antennes : 10 Nm conseillés, 13 Nm au plus ; suivre celui du véhicule. Contrôler l'écrasement du joint après serrage. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard : sans objet.",
+   "associees": [
+    "boitier_telematique",
+    "calculateur_multimedia",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "mm_ant_socle();",
+     "mat": "multimedia_coque",
+     "label": "Socle et circuits d'antenne",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "mm_ant_circuits();",
+     "mat": "multimedia_carte",
+     "label": "Socle et circuits d'antenne",
+     "explode": [
+      0,
+      0,
+      95
+     ]
+    },
+    {
+     "call": "mm_ant_pastilles();",
+     "mat": "multimedia_ceram",
+     "label": "Socle et circuits d'antenne",
+     "explode": [
+      0,
+      0,
+      112
+     ]
+    },
+    {
+     "call": "mm_ant_cordons();",
+     "mat": "multimedia_gaine",
+     "label": "Cordons et prises coaxiales",
+     "explode": [
+      0,
+      0,
+      -45
+     ]
+    },
+    {
+     "call": "mm_ant_embases();",
+     "mat": "multimedia_fiche_a",
+     "label": "Cordons et prises coaxiales",
+     "explode": [
+      0,
+      0,
+      -45
+     ]
+    },
+    {
+     "call": "mm_ant_dome();",
+     "mat": "multimedia_coque",
+     "label": "Dôme",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    },
+    {
+     "call": "mm_ant_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint d'embase",
+     "explode": [
+      0,
+      0,
+      25
+     ]
+    },
+    {
+     "call": "mm_ant_ecrou();",
+     "mat": "acier",
+     "label": "Écrou, sous le pavillon",
+     "explode": [
+      0,
+      0,
+      -95
+     ]
+    },
+    {
+     "call": "mm_ant_fouet();",
+     "mat": "multimedia_coque",
+     "label": "Variante B — antenne fouet (radio)",
+     "explode": [
+      300,
+      0,
+      60
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "haut_parleur",
+   "num": 6,
+   "libelle": "Haut-parleur",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Grave-médium de porte",
+    "Aigu (tweeter)",
+    "Coaxial (deux voies en un)",
+    "Caisson de graves"
+   ],
+   "precision": "De 89 mm (3,5 pouces) à 165 mm (6,5 pouces), ovales jusqu'à 6 × 9 pouces ; modèle représenté : grave-médium de 165 mm dans la porte et aigu séparé",
+   "qte": "4 à 12 selon l'équipement",
+   "position": "Portes, montants ou planche de bord, plage arrière",
+   "conseil": "Mesurer la profondeur disponible avant de commander : un aimant plus gros peut gêner la vitre ou le mécanisme ; l'entraxe des vis varie, d'où des entretoises. Codage : non précisé. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_multimedia",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    -110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mm_cote(1) mm_hp_saladier();",
+     "mat": "multimedia_coque",
+     "label": "Haut-parleur de porte, côté gauche",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_saladier();",
+     "mat": "multimedia_coque",
+     "label": "Haut-parleur de porte, côté droit",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_aimant();",
+     "mat": "acier",
+     "label": "Haut-parleur de porte, côté gauche",
+     "explode": [
+      0,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_aimant();",
+     "mat": "acier",
+     "label": "Haut-parleur de porte, côté droit",
+     "explode": [
+      0,
+      70,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_embase();",
+     "mat": "multimedia_embase",
+     "label": "Haut-parleur de porte, côté gauche",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_embase();",
+     "mat": "multimedia_embase",
+     "label": "Haut-parleur de porte, côté droit",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_membrane();",
+     "mat": "multimedia_membrane",
+     "label": "Membrane et suspension (non vendues seules), côté gauche",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_membrane();",
+     "mat": "multimedia_membrane",
+     "label": "Membrane et suspension (non vendues seules), côté droit",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_suspension();",
+     "mat": "caoutchouc",
+     "label": "Membrane et suspension (non vendues seules), côté gauche",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_suspension();",
+     "mat": "caoutchouc",
+     "label": "Membrane et suspension (non vendues seules), côté droit",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_vis();",
+     "mat": "acier_noir",
+     "label": "Vis, côté gauche",
+     "explode": [
+      0,
+      -190,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_vis();",
+     "mat": "acier_noir",
+     "label": "Vis, côté droit",
+     "explode": [
+      0,
+      190,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_tw_corps();",
+     "mat": "multimedia_coque",
+     "label": "Haut-parleur d'aigus, côté gauche",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_tw_corps();",
+     "mat": "multimedia_coque",
+     "label": "Haut-parleur d'aigus, côté droit",
+     "explode": [
+      0,
+      75,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_tw_dome();",
+     "mat": "multimedia_blanc",
+     "label": "Haut-parleur d'aigus, côté gauche",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_tw_dome();",
+     "mat": "multimedia_blanc",
+     "label": "Haut-parleur d'aigus, côté droit",
+     "explode": [
+      0,
+      75,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_tw_embase();",
+     "mat": "multimedia_embase",
+     "label": "Haut-parleur d'aigus, côté gauche",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_tw_embase();",
+     "mat": "multimedia_embase",
+     "label": "Haut-parleur d'aigus, côté droit",
+     "explode": [
+      0,
+      75,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "microphone",
+   "num": 7,
+   "libelle": "Microphone (mains libres)",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Microphone seul",
+    "Platine de pavillon avec microphone"
+   ],
+   "precision": "Capte la voix pour le téléphone, la commande vocale et l'appel d'urgence ; modèle représenté : microphone clipsé dans la platine de pavillon",
+   "qte": "1 ou 2",
+   "position": "Platine de pavillon, près du rétroviseur intérieur",
+   "conseil": "Dépose : ouvrir le cache de la platine, retirer la vis, laisser descendre la platine sur ses câbles, déclipser le microphone, débrancher. Sur certains véhicules, il ne se vend qu'avec la platine complète. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "boitier_telematique",
+    "calculateur_multimedia"
+   ],
+   "explode": [
+    -55,
+    0,
+    -70
+   ],
+   "geo": [
+    {
+     "call": "mm_micro();",
+     "mat": "multimedia_coque",
+     "label": "Microphone",
+     "explode": [
+      -55,
+      0,
+      -70
+     ]
+    },
+    {
+     "call": "mm_micro_embase();",
+     "mat": "multimedia_embase",
+     "label": "Microphone",
+     "explode": [
+      -55,
+      0,
+      -70
+     ]
+    },
+    {
+     "call": "mm_platine();",
+     "mat": "multimedia_coque",
+     "label": "Platine de pavillon",
+     "explode": [
+      0,
+      0,
+      -125
+     ]
+    },
+    {
+     "call": "mm_platine_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de platine",
+     "explode": [
+      0,
+      0,
+      -170
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prise_usb",
+   "num": 8,
+   "libelle": "Prise USB (module de console)",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante",
+   "sous_familles": [
+    "Charge seule",
+    "Charge et données (concentrateur)",
+    "Types A et C"
+   ],
+   "precision": "Recharge et transmission de données vers le multimédia ; modèle représenté : module à une prise de type A et une de type C",
+   "qte": "1 à 4",
+   "position": "Console centrale, accoudoir, places arrière",
+   "conseil": "Prise muette : essayer plusieurs câbles, puis contrôler le connecteur sous la console avant de remplacer le module. Dépose par-dessous ou en dégageant les agrafes. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_multimedia",
+    "connecteurs"
+   ],
+   "explode": [
+    -60,
+    140,
+    45
+   ],
+   "geo": [
+    {
+     "call": "mm_usb_corps();",
+     "mat": "multimedia_coque",
+     "label": "Module",
+     "explode": [
+      -60,
+      140,
+      45
+     ]
+    },
+    {
+     "call": "mm_usb_contacts();",
+     "mat": "multimedia_blanc",
+     "label": "Module",
+     "explode": [
+      -60,
+      140,
+      45
+     ]
+    },
+    {
+     "call": "mm_usb_embase();",
+     "mat": "multimedia_embase",
+     "label": "Module",
+     "explode": [
+      -60,
+      140,
+      45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camera_recul",
+   "num": 9,
+   "libelle": "Caméra de recul",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou rechange indépendante selon le véhicule ; calibrage à vérifier",
+   "sous_familles": [
+    "Caméra de hayon",
+    "Caméra dans la poignée ou le logo",
+    "Caméra de système à vision périphérique"
+   ],
+   "precision": "Caméra grand angle étanche, inclinée vers le sol ; modèle représenté : caméra fixée au hayon, au-dessus de la plaque",
+   "qte": "1",
+   "position": "Hayon, poignée ou bandeau de plaque",
+   "conseil": "Image absente : lire les défauts, vérifier la version du logiciel, puis les broches desserrées ou tordues dans les connecteurs de la caméra et du hayon. Après dépose, remplacement ou réparation du hayon : vérifier les lignes de guidage ; si elles sont décalées, calibrer avec l'outil de diagnostic. Calibrage obligatoire sur certains véhicules à vision périphérique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "ecran_tactile",
+    "calculateur_multimedia",
+    "connecteurs"
+   ],
+   "explode": [
+    -90,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mm_camera_corps();",
+     "mat": "multimedia_coque",
+     "label": "Caméra",
+     "explode": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_camera_objectif();",
+     "mat": "multimedia_brillant",
+     "label": "Caméra",
+     "explode": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_camera_embase();",
+     "mat": "multimedia_embase",
+     "label": "Caméra",
+     "explode": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_camera_vis();",
+     "mat": "acier_noir",
+     "label": "Vis",
+     "explode": [
+      45,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connecteurs",
+   "num": 10,
+   "libelle": "Connecteur (kit de réparation de câble)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kits) ou réseau constructeur",
+   "sous_familles": [
+    "Fiche multivoie",
+    "Fiche coaxiale codée par couleur",
+    "Cordon coaxial de rechange"
+   ],
+   "precision": "Fiches à languette pour l'alimentation et les réseaux ; fiches coaxiales à détrompage de couleur pour les antennes et les images",
+   "qte": "Selon l'équipement",
+   "position": "Sur chaque appareil",
+   "conseil": "Câble coaxial : remplacer le cordon, ou utiliser le kit de réparation prévu. Autres circuits : raccord neuf, épissures à plus de 100 mm du connecteur, jamais dans une zone qui bouge. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "associees": [
+    "cables"
+   ],
+   "explode": [
+    60,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mm_comb_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche du combiné",
+     "explode": [
+      -47.6,
+      0,
+      15.5
+     ]
+    },
+    {
+     "call": "mm_ecran_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de l'écran",
+     "explode": [
+      -29.3,
+      0,
+      66.2
+     ]
+    },
+    {
+     "call": "mm_mm_fiches();",
+     "mat": "multimedia_fiche_b",
+     "label": "Fiches du calculateur multimédia",
+     "explode": [
+      -330,
+      -190,
+      15
+     ]
+    },
+    {
+     "call": "mm_tel_fiches();",
+     "mat": "multimedia_fiche",
+     "label": "Fiches du boîtier télématique",
+     "explode": [
+      -470,
+      -140,
+      -20
+     ]
+    },
+    {
+     "call": "mm_ant_fiches();",
+     "mat": "multimedia_fiche_a",
+     "label": "Fiches coaxiales d'antenne",
+     "explode": [
+      60,
+      0,
+      -45
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de haut-parleur, côté gauche",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de haut-parleur, côté droit",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_tw_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de haut-parleur d'aigus, côté gauche",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_tw_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de haut-parleur d'aigus, côté droit",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "mm_micro_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche du microphone",
+     "explode": [
+      15,
+      0,
+      -70
+     ]
+    },
+    {
+     "call": "mm_usb_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche du module USB",
+     "explode": [
+      20,
+      140,
+      -25
+     ]
+    },
+    {
+     "call": "mm_camera_fiche();",
+     "mat": "multimedia_fiche",
+     "label": "Fiche de la caméra",
+     "explode": [
+      85,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 11,
+   "libelle": "Câbles multimédia et d'antenne",
+   "vendable": true,
+   "canal": "Réseau constructeur ; cordons et kits en rechange indépendante",
+   "sous_familles": [
+    "Faisceau de planche de bord",
+    "Faisceau de pavillon",
+    "Cordon coaxial d'antenne",
+    "Câble de caméra"
+   ],
+   "precision": "Paires pour le son et les données, câbles coaxiaux pour les antennes et la caméra ; modèle représenté : tracé simplifié",
+   "qte": "1 faisceau par zone",
+   "position": "Traverse de planche, montant, pavillon, hayon et portes",
+   "conseil": "Un constructeur interdit les épissures dans les zones qui bougent (porte, hayon, siège) : remplacer le faisceau.",
+   "associees": [
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mm_gaine();",
+     "mat": "multimedia_gaine",
+     "label": "Faisceau de planche et de pavillon"
+    },
+    {
+     "call": "mm_cables_planche();",
+     "mat": "multimedia_gaine",
+     "label": "Faisceau de planche et de pavillon"
+    },
+    {
+     "call": "mm_cables_toit();",
+     "mat": "multimedia_gaine",
+     "label": "Faisceau de planche et de pavillon"
+    },
+    {
+     "call": "mm_cote(1) mm_cables_porte();",
+     "mat": "multimedia_gaine",
+     "label": "Câbles de haut-parleurs"
+    },
+    {
+     "call": "mm_cote(-1) mm_cables_porte();",
+     "mat": "multimedia_gaine",
+     "label": "Câbles de haut-parleurs"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Planche de bord, console, pavillon, portes et hayon (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Habitacle",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mm_planche();",
+     "mat": "multimedia_contexte",
+     "label": "Planche de bord et traverse"
+    },
+    {
+     "call": "mm_supports();",
+     "mat": "multimedia_contexte",
+     "label": "Planche de bord et traverse"
+    },
+    {
+     "call": "mm_console();",
+     "mat": "multimedia_contexte",
+     "label": "Console centrale"
+    },
+    {
+     "call": "mm_pavillon();",
+     "mat": "multimedia_contexte",
+     "label": "Pavillon et montants"
+    },
+    {
+     "call": "mm_cote(1) mm_panneau_porte();",
+     "mat": "multimedia_contexte",
+     "label": "Panneaux de porte avant"
+    },
+    {
+     "call": "mm_cote(-1) mm_panneau_porte();",
+     "mat": "multimedia_contexte",
+     "label": "Panneaux de porte avant"
+    },
+    {
+     "call": "mm_hayon();",
+     "mat": "multimedia_contexte",
+     "label": "Hayon"
+    }
+   ]
+  }
+ ]
+}

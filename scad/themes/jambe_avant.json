@@ -1,0 +1,552 @@
+{
+ "id": "jambe_avant",
+ "titre": "Jambe de force avant",
+ "scad": "jambe_avant.scad",
+ "camera": [
+  0.62,
+  0.7,
+  0.36
+ ],
+ "materiaux": {
+  "jambe_avant_ressort": {
+   "color": [
+    0.06,
+    0.065,
+    0.075
+   ],
+   "metalness": 0.3,
+   "roughness": 0.36,
+   "clearcoat": 0.5
+  },
+  "jambe_avant_peinture": {
+   "color": [
+    0.13,
+    0.135,
+    0.145
+   ],
+   "metalness": 0.4,
+   "roughness": 0.4,
+   "clearcoat": 0.35
+  },
+  "jambe_avant_zingue": {
+   "color": [
+    0.72,
+    0.72,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.38
+  },
+  "jambe_avant_came": {
+   "color": [
+    0.74,
+    0.68,
+    0.5
+   ],
+   "metalness": 1.0,
+   "roughness": 0.38
+  },
+  "jambe_avant_chrome": {
+   "color": [
+    0.86,
+    0.86,
+    0.88
+   ],
+   "metalness": 1.0,
+   "roughness": 0.1
+  },
+  "jambe_avant_fonte": {
+   "color": [
+    0.36,
+    0.365,
+    0.375
+   ],
+   "metalness": 0.6,
+   "roughness": 0.56
+  },
+  "jambe_avant_cage": {
+   "color": [
+    0.55,
+    0.42,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "jambe_avant_caoutchouc": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.72
+  },
+  "jambe_avant_pu": {
+   "color": [
+    0.86,
+    0.7,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  }
+ },
+ "pieces": [
+  {
+   "id": "ecrou_tige",
+   "num": 1,
+   "libelle": "Écrou de coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent dans le kit de coupelle",
+   "sous_familles": [
+    "Écrou autofreiné à bague nylon",
+    "Écrou autofreiné tout métal"
+   ],
+   "precision": "Usage unique. Modèle représenté : M14 × 1,5 à embase, six pans de 21",
+   "qte": "1 par jambe (2 par véhicule)",
+   "position": "Haut de jambe, sur la tige d'amortisseur",
+   "conseil": "Écrou autofreiné à usage unique : toujours le remplacer. Serrer au couple constructeur en tenant la tige par son six pans creux, jamais à la pince sur la partie chromée.",
+   "associees": [
+    "coupelle",
+    "amortisseur"
+   ],
+   "explode": [
+    280.7,
+    -250.9,
+    21.9
+   ],
+   "geo": [
+    {
+     "call": "ja_ecrou_tige();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      280.7,
+      -250.9,
+      21.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coupelle",
+   "num": 2,
+   "libelle": "Coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou en kit, de préférence par paire)",
+   "sous_familles": [
+    "Coupelle seule",
+    "Kit coupelle et roulement",
+    "Kit coupelle, roulement et visserie",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Caoutchouc-métal, propre au dôme du véhicule. Modèle représenté : 3 goujons M8 sur Ø 136 mm",
+   "qte": "2 par véhicule (une par jambe)",
+   "position": "Avant gauche / avant droit, sous le dôme d'amortisseur",
+   "conseil": "Se remplace avec le roulement de coupelle, de préférence par paire sur l'essieu. Le kit de réparation de coupelle réunit en général coupelle, roulement et visserie ; l'écrou de tige se commande souvent à part. Contrôler le parallélisme après remontage.",
+   "associees": [
+    "roulement_coupelle",
+    "ecrou_tige",
+    "amortisseur"
+   ],
+   "explode": [
+    280.7,
+    -246.8,
+    -17.9
+   ],
+   "geo": [
+    {
+     "call": "ja_coupelle_metal();",
+     "mat": "jambe_avant_zingue",
+     "explode": [
+      280.7,
+      -246.8,
+      -17.9
+     ],
+     "label": "Platine, goujons et douille"
+    },
+    {
+     "call": "ja_coupelle_caoutchouc();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      280.7,
+      -246.8,
+      -17.9
+     ],
+     "label": "Caoutchouc vulcanisé"
+    }
+   ]
+  },
+  {
+   "id": "roulement_coupelle",
+   "num": 3,
+   "libelle": "Roulement de coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit de coupelle)",
+   "sous_familles": [
+    "Butée à billes seule",
+    "Butée intégrée au siège de ressort",
+    "Kit coupelle et roulement"
+   ],
+   "precision": "Butée à billes ou palier lisse. Modèle représenté : butée à billes séparée, Ø 105 mm, hauteur 12 mm",
+   "qte": "1 par jambe",
+   "position": "Entre la coupelle d'amortisseur et la coupelle supérieure de ressort",
+   "conseil": "Craquement ou point dur en braquant : roulement usé. Toujours remplacé avec la coupelle : la plupart des kits de réparation de coupelle l'incluent.",
+   "associees": [
+    "coupelle",
+    "ressort"
+   ],
+   "explode": [
+    280.7,
+    -241.1,
+    -71.6
+   ],
+   "geo": [
+    {
+     "call": "ja_rlt_chemins([1]);",
+     "mat": "acier_poli",
+     "explode": [
+      280.7,
+      -241.1,
+      -71.6
+     ],
+     "label": "Piste supérieure"
+    },
+    {
+     "call": "ja_rlt_billes();",
+     "mat": "acier_poli",
+     "explode": [
+      280.7,
+      -239.1,
+      -90.5
+     ],
+     "label": "Billes"
+    },
+    {
+     "call": "ja_rlt_cage();",
+     "mat": "jambe_avant_cage",
+     "explode": [
+      280.7,
+      -239.1,
+      -90.5
+     ],
+     "label": "Cage"
+    },
+    {
+     "call": "ja_rlt_chemins([-1]);",
+     "mat": "acier_poli",
+     "explode": [
+      280.7,
+      -237.1,
+      -109.4
+     ],
+     "label": "Piste inférieure"
+    }
+   ]
+  },
+  {
+   "id": "ressort",
+   "num": 4,
+   "libelle": "Ressort de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Cylindrique à fil constant",
+    "Fil à diamètre variable ou pas progressif",
+    "Conique ou en tonneau",
+    "Suspension standard, sport ou renforcée"
+   ],
+   "precision": "Raideur repérée par une couleur ou un code. Modèle représenté : cylindrique, fil Ø 12 mm, Ø extérieur 152 mm, 6 spires",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Essieu avant, autour de l'amortisseur",
+   "conseil": "Se remplace par paire sur un même essieu (même référence, même repère de couleur). Compresseur de ressort à mâchoires obligatoire ; caler la fin de spire contre la butée de l'assise.",
+   "associees": [
+    "assise_ressort",
+    "roulement_coupelle",
+    "amortisseur"
+   ],
+   "explode": [
+    142.2,
+    -119.7,
+    -59.7
+   ],
+   "geo": [
+    {
+     "call": "ja_ressort();",
+     "mat": "jambe_avant_ressort",
+     "explode": [
+      142.2,
+      -119.7,
+      -59.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kit_protection",
+   "num": 5,
+   "libelle": "Kit de protection d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent pour deux amortisseurs)",
+   "sous_familles": [
+    "Butée et soufflet",
+    "Butée seule",
+    "Soufflet seul",
+    "Soufflet intégré au siège de ressort"
+   ],
+   "precision": "Au diamètre de la tige. Modèle représenté : butée en mousse polyuréthane et soufflet, tige de 22 mm",
+   "qte": "1 par amortisseur (souvent vendu par essieu : 2 butées + 2 soufflets)",
+   "position": "Sur la tige, à l'intérieur du ressort",
+   "conseil": "À remplacer à chaque changement d'amortisseur : un soufflet déchiré laisse la tige se piquer et le joint fuir, une butée écrasée fait talonner.",
+   "associees": [
+    "amortisseur"
+   ],
+   "explode": [
+    280.7,
+    -214.7,
+    -323.2
+   ],
+   "geo": [
+    {
+     "call": "ja_soufflet();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      280.7,
+      -214.7,
+      -323.2
+     ],
+     "label": "Soufflet de protection"
+    },
+    {
+     "call": "ja_butee();",
+     "mat": "jambe_avant_pu",
+     "explode": [
+      280.7,
+      -225.4,
+      -220.8
+     ],
+     "label": "Butée de choc (mousse polyuréthane)"
+    }
+   ]
+  },
+  {
+   "id": "assise_ressort",
+   "num": 6,
+   "libelle": "Coupelle de ressort",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Assise caoutchouc inférieure",
+    "Assise caoutchouc supérieure",
+    "Coupelle métallique"
+   ],
+   "precision": "Forme propre à la fin de spire. Modèle représenté : assises caoutchouc basse et haute, coupelle supérieure en tôle",
+   "qte": "1 jeu par jambe",
+   "position": "Bas et haut du ressort",
+   "conseil": "Remplacer si durcie ou fendue (claquements de ressort en compression). Fin de spire en appui contre la butée de l'assise, en bas comme en haut.",
+   "associees": [
+    "ressort",
+    "amortisseur"
+   ],
+   "explode": [
+    142.2,
+    -112.9,
+    -124.3
+   ],
+   "geo": [
+    {
+     "call": "ja_assise_ressort();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      142.2,
+      -112.9,
+      -124.3
+     ],
+     "label": "Assise caoutchouc inférieure"
+    },
+    {
+     "call": "ja_assise_haute();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      142.2,
+      -126.5,
+      5.0
+     ],
+     "label": "Assise caoutchouc supérieure"
+    },
+    {
+     "call": "ja_coupelle_haute();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      280.7,
+      -232.4,
+      -154.2
+     ],
+     "label": "Coupelle supérieure (tôle emboutie)"
+    }
+   ]
+  },
+  {
+   "id": "amortisseur",
+   "num": 7,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Jambe de force à gaz (bitube)",
+    "Jambe de force à huile",
+    "Monotube à gaz",
+    "Cartouche de jambe de force",
+    "Piloté électroniquement",
+    "Jambe complète prémontée"
+   ],
+   "precision": "Jambe de force, bitube à gaz le plus souvent. Modèle représenté : tube Ø 50 mm, tige Ø 22 mm, bride 2 vis, patte de biellette, support de flexible",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Avant gauche (l'avant droit est symétrique : patte de biellette et bride inversées)",
+   "conseil": "Amortisseurs à remplacer par paire sur un même essieu, avec kits de protection et coupelles ; contrôler la géométrie (carrossage, parallélisme) après intervention.",
+   "associees": [
+    "kit_protection",
+    "coupelle",
+    "roulement_coupelle",
+    "vis_bride",
+    "ressort"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ja_amortisseur_corps();",
+     "mat": "jambe_avant_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps : tube, coupelle de ressort, bride et pattes soudées"
+    },
+    {
+     "call": "ja_tige();",
+     "mat": "jambe_avant_chrome",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Tige chromée"
+    },
+    {
+     "call": "ja_joint_tige();",
+     "mat": "jambe_avant_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Joint de tige"
+    }
+   ]
+  },
+  {
+   "id": "vis_bride",
+   "num": 8,
+   "libelle": "Vis de correction de carrossage",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Vis à excentrique (correction de carrossage)",
+    "Vis et écrou standard",
+    "Kit pour un côté ou pour l'essieu"
+   ],
+   "precision": "Au diamètre du perçage de la bride. Modèle représenté : M14 × 1,5, vis supérieure à excentrique, vis inférieure standard",
+   "qte": "2 vis + 2 écrous par jambe",
+   "position": "Bride amortisseur / pivot",
+   "conseil": "Repérer la position de la came avant dépose. Vis et écrous neufs, serrage final roue au sol, puis contrôle de géométrie obligatoire.",
+   "associees": [
+    "amortisseur",
+    "pivot"
+   ],
+   "explode": [
+    95,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ja_vis_bride();",
+     "mat": "jambe_avant_came",
+     "explode": [
+      95,
+      0,
+      0
+     ],
+     "label": "Vis (la supérieure à excentrique)"
+    },
+    {
+     "call": "ja_ecrous_bride();",
+     "mat": "jambe_avant_came",
+     "explode": [
+      -75,
+      0,
+      0
+     ],
+     "label": "Écrous autofreinés et rondelle excentrique"
+    }
+   ]
+  },
+  {
+   "id": "pivot",
+   "num": 9,
+   "libelle": "Fusée d'essieu",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Pivot nu",
+    "Pivot équipé (moyeu et roulement)",
+    "Fonte ou aluminium"
+   ],
+   "precision": "Fonte ou aluminium. Modèle représenté : fonte, logement de roulement Ø 84 mm, rotule à collier de serrage",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Avant gauche",
+   "conseil": "Se commande côté gauche ou droit. À chaque dépose, contrôler l'alésage de roulement et l'état des deux trous de la languette de bride.",
+   "associees": [
+    "vis_bride",
+    "amortisseur"
+   ],
+   "explode": [
+    -123.5,
+    159.4,
+    175.0
+   ],
+   "geo": [
+    {
+     "call": "ja_pivot();",
+     "mat": "jambe_avant_fonte",
+     "explode": [
+      -123.5,
+      159.4,
+      175.0
+     ],
+     "label": "Pivot en fonte"
+    },
+    {
+     "call": "ja_pivot_usine();",
+     "mat": "acier",
+     "explode": [
+      -123.5,
+      159.4,
+      175.0
+     ],
+     "label": "Portées usinées"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://static.nhtsa.gov/odi/tsbs/2024/MC-11011534-0001.pdf"
+ ]
+}

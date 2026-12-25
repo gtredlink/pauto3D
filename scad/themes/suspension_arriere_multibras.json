@@ -1,0 +1,1924 @@
+{
+ "id": "suspension_arriere_multibras",
+ "titre": "Suspension arrière multibras",
+ "scad": "suspension_arriere_multibras.scad",
+ "camera": [
+  0.68,
+  0.62,
+  0.5
+ ],
+ "sources": [
+  "https://patents.google.com/patent/EP0325899A1/en",
+  "https://patents.google.com/patent/US5895063A/en",
+  "https://patents.google.com/patent/US6945547B2/en",
+  "https://patents.google.com/patent/US7258355B2/en"
+ ],
+ "materiaux": {
+  "suspension_arriere_multibras_berceau": {
+   "color": [
+    0.135,
+    0.14,
+    0.15
+   ],
+   "metalness": 0.35,
+   "roughness": 0.44,
+   "clearcoat": 0.25
+  },
+  "suspension_arriere_multibras_longitudinal": {
+   "color": [
+    0.3,
+    0.33,
+    0.31
+   ],
+   "metalness": 0.4,
+   "roughness": 0.44,
+   "clearcoat": 0.2
+  },
+  "suspension_arriere_multibras_porte_ressort": {
+   "color": [
+    0.15,
+    0.215,
+    0.29
+   ],
+   "metalness": 0.35,
+   "roughness": 0.42,
+   "clearcoat": 0.3
+  },
+  "suspension_arriere_multibras_avant": {
+   "color": [
+    0.4,
+    0.375,
+    0.35
+   ],
+   "metalness": 0.85,
+   "roughness": 0.5
+  },
+  "suspension_arriere_multibras_palier": {
+   "color": [
+    0.25,
+    0.26,
+    0.275
+   ],
+   "metalness": 0.35,
+   "roughness": 0.46,
+   "clearcoat": 0.2
+  },
+  "suspension_arriere_multibras_barre": {
+   "color": [
+    0.1,
+    0.105,
+    0.115
+   ],
+   "metalness": 0.4,
+   "roughness": 0.34,
+   "clearcoat": 0.5
+  },
+  "suspension_arriere_multibras_came": {
+   "color": [
+    0.8,
+    0.7,
+    0.44
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  }
+ },
+ "pieces": [
+  {
+   "id": "coupelle_ar",
+   "num": 1,
+   "libelle": "Coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou en kit)",
+   "sous_familles": [
+    "Coupelle seule",
+    "Kit coupelle et visserie",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Fixation haute de l'amortisseur arrière, sous la caisse. Modèle représenté : platine emboutie à 2 vis M10, double tampon caoutchouc, écrou de tige M10",
+   "qte": "2 par véhicule",
+   "position": "Arrière gauche / arrière droit, sous la caisse",
+   "conseil": "Se remplace avec l'amortisseur (existe en kit de fixation). Serrer l'écrou de tige véhicule sur ses roues, tampons bien centrés.",
+   "associees": [
+    "amortisseur_ar",
+    "kit_protection_ar"
+   ],
+   "explode": [
+    0,
+    92.5,
+    369.4
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_coup_tole();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      92.5,
+      369.4
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_coup_tole_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_coup_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      92.5,
+      369.4
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_coup_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_coup_rondelles();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      92.5,
+      369.4
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_coup_rondelles_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_coup_ecrou();",
+     "mat": "acier",
+     "explode": [
+      0,
+      91.0,
+      391.3
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_coup_ecrou_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_coup_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      94.1,
+      347.5
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_coup_vis_l();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2675,
+    558,
+    646
+   ]
+  },
+  {
+   "id": "kit_protection_ar",
+   "num": 2,
+   "libelle": "Kit de protection d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent pour deux amortisseurs)",
+   "sous_familles": [
+    "Butée et soufflet",
+    "Butée seule",
+    "Capot de protection rigide"
+   ],
+   "precision": "Au diamètre de la tige. Modèle représenté : butée polyuréthane et soufflet, tige Ø 12,4 mm",
+   "qte": "1 par amortisseur (souvent vendu par essieu : 2 butées + 2 soufflets)",
+   "position": "Sur la tige d'amortisseur arrière",
+   "conseil": "À remplacer à chaque changement d'amortisseur ; une butée tassée laisse la suspension talonner en charge.",
+   "associees": [
+    "amortisseur_ar"
+   ],
+   "explode": [
+    0,
+    93.5,
+    355.4
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_soufflet();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      93.5,
+      355.4
+     ],
+     "label": "Soufflet de protection"
+    },
+    {
+     "call": "mb_d() mb_m_soufflet_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_butee();",
+     "mat": "suspension_arriere_pu",
+     "explode": [
+      0,
+      107.2,
+      159.9
+     ],
+     "label": "Butée de choc (polyuréthane)"
+    }
+   ],
+   "ancre": [
+    -2675,
+    570,
+    556
+   ]
+  },
+  {
+   "id": "amortisseur_ar",
+   "num": 3,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Bitube à gaz",
+    "Bitube à huile",
+    "Monotube à gaz",
+    "Correcteur d'assiette intégré",
+    "Piloté électroniquement"
+   ],
+   "precision": "Bitube à gaz le plus souvent. Modèle représenté : corps Ø 46 mm, tige Ø 12,4 mm, œil inférieur sur vis M12, filetage supérieur M10",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Arrière gauche / arrière droit, séparé du ressort, entre le bras porte-ressort et la caisse",
+   "conseil": "Amortisseurs à remplacer par paire sur un même essieu, avec kits de protection et coupelles. Soutenir le bras porte-ressort au cric avant de déposer l'amortisseur. Serrer l'axe inférieur véhicule sur ses roues.",
+   "associees": [
+    "kit_protection_ar",
+    "coupelle_ar",
+    "ressort_ar",
+    "bras_porte_ressort"
+   ],
+   "explode": [
+    0,
+    110.0,
+    120.0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_amo_corps();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_amo_corps_l();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_amo_tige();",
+     "mat": "suspension_arriere_chrome",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_amo_tige_l();",
+     "mat": "suspension_arriere_chrome",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_amo_goujon();",
+     "mat": "acier",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_amo_goujon_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_amo_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_g() mb_m_amo_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_amo_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_amo_douille();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      110.0,
+      120.0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_amo_douille_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2652,
+    560,
+    376
+   ]
+  },
+  {
+   "id": "ressort_ar",
+   "num": 4,
+   "libelle": "Ressort de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Cylindrique",
+    "En tonneau (encombrement réduit)",
+    "Suspension standard, sport ou renforcée"
+   ],
+   "precision": "Raideur repérée par une couleur ou un code. Modèle représenté : cylindrique, fil Ø 11,5 mm, Ø extérieur 121 mm, 6,75 spires, extrémités posées",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Entre la cuvette du bras porte-ressort et la caisse",
+   "conseil": "Par paire sur l'essieu (même référence). Comprimer le ressort avec un compresseur, ou soutenir le bras porte-ressort au cric pendant qu'on le libère, selon la méthode du constructeur : le ressort est sous tension.",
+   "associees": [
+    "assise_ressort_ar",
+    "bras_porte_ressort",
+    "amortisseur_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    95
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_ressort();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      0,
+      0,
+      95
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_ressort_l();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2615,
+    400,
+    376
+   ]
+  },
+  {
+   "id": "assise_ressort_ar",
+   "num": 5,
+   "libelle": "Coupelle de ressort",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Assise inférieure",
+    "Assise supérieure",
+    "Jeu pour l'essieu"
+   ],
+   "precision": "Caoutchouc, haute et basse. Modèle représenté : centrage du ressort Ø 97 mm",
+   "qte": "2 par ressort (4 par véhicule)",
+   "position": "Sous et sur chaque ressort arrière",
+   "conseil": "À remplacer avec les ressorts : une assise durcie fait grincer et marque le fil du ressort. Caler la fin de spire contre sa butée.",
+   "associees": [
+    "ressort_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_assise_haut();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "label": "Assise supérieure"
+    },
+    {
+     "call": "mb_d() mb_m_assise_haut_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_assise_bas();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      40
+     ],
+     "label": "Assise inférieure"
+    },
+    {
+     "call": "mb_d() mb_m_assise_bas_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2620,
+    425,
+    512
+   ]
+  },
+  {
+   "id": "bras_superieur",
+   "num": 6,
+   "libelle": "Bras supérieur de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bras équipé (silent-blocs montés)",
+    "Bras nu",
+    "Aluminium, fonte ou tôle emboutie",
+    "Kit de bras pour l'essieu"
+   ],
+   "precision": "Forgé, en fonte ou en tôle selon le véhicule. Modèle représenté : aluminium forgé, cintré, entraxe 335 mm, deux silent-blocs",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Arrière, au-dessus de l'axe de roue, entre le berceau et le porte-fusée",
+   "conseil": "Il tient le haut de la roue : un silent-bloc usé donne du carrossage et use l'intérieur du pneu. Serrer les vis véhicule sur ses roues, puis contrôler la géométrie.",
+   "associees": [
+    "silent_blocs_bras",
+    "porte_fusee",
+    "berceau_ar"
+   ],
+   "explode": [
+    60,
+    -150,
+    335
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bras_sup();",
+     "mat": "alu_fonderie",
+     "explode": [
+      60,
+      -150,
+      335
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bras_sup_l();",
+     "mat": "alu_fonderie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2558,
+    470,
+    458
+   ]
+  },
+  {
+   "id": "bras_inferieur_avant",
+   "num": 7,
+   "libelle": "Bras inférieur avant de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bras équipé (silent-blocs montés)",
+    "Bras nu",
+    "Acier forgé, fonte ou tôle emboutie",
+    "Kit de bras pour l'essieu"
+   ],
+   "precision": "Modèle représenté : acier forgé en I, entraxe 370 mm, deux silent-blocs, bossage percé pour la biellette de barre stabilisatrice",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Arrière, en bas, devant l'axe de roue",
+   "conseil": "Reprendre la biellette de barre stabilisatrice à la dépose. Serrer les vis véhicule sur ses roues, sinon les silent-blocs se déchirent. Géométrie après intervention.",
+   "associees": [
+    "silent_blocs_bras",
+    "biellette_ar",
+    "porte_fusee"
+   ],
+   "explode": [
+    130,
+    30,
+    -70
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bras_av();",
+     "mat": "suspension_arriere_multibras_avant",
+     "explode": [
+      130,
+      30,
+      -70
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bras_av_l();",
+     "mat": "suspension_arriere_multibras_avant",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2493,
+    430,
+    244
+   ]
+  },
+  {
+   "id": "bras_porte_ressort",
+   "num": 8,
+   "libelle": "Bras porte-ressort de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bras équipé (silent-blocs montés)",
+    "Bras nu",
+    "Tôle emboutie ou aluminium",
+    "Avec ou sans fixation d'amortisseur"
+   ],
+   "precision": "Le plus grand bras : il porte le ressort. Modèle représenté : tôle emboutie, entraxe 490 mm, cuvette de ressort, joues percées pour l'amortisseur",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Arrière, en bas, sous le ressort",
+   "conseil": "Ressort libéré avant toute dépose. Repérer la position de l'excentrique avant desserrage : il règle le carrossage. Contrôler la corrosion de la cuvette et des bords. Géométrie après intervention.",
+   "associees": [
+    "ressort_ar",
+    "assise_ressort_ar",
+    "vis_excentrique",
+    "silent_blocs_bras"
+   ],
+   "explode": [
+    0,
+    110,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bras_ressort();",
+     "mat": "suspension_arriere_multibras_porte_ressort",
+     "explode": [
+      0,
+      110,
+      -190
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bras_ressort_l();",
+     "mat": "suspension_arriere_multibras_porte_ressort",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2620,
+    470,
+    222
+   ]
+  },
+  {
+   "id": "bras_pincement",
+   "num": 9,
+   "libelle": "Bras de pincement de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Longueur fixe (réglage par excentrique)",
+    "Longueur réglable (manchon fileté)",
+    "Avec ou sans silent-blocs"
+   ],
+   "precision": "Aussi appelé biellette de pincement ou de parallélisme. Modèle représenté : tube d'acier Ø 18 mm, entraxe 372 mm, longueur fixe, réglage par excentrique côté berceau",
+   "qte": "1 par côté (2 par véhicule)",
+   "position": "Arrière, derrière l'axe de roue",
+   "conseil": "Repérer l'excentrique avant desserrage. Un bras tordu ou un silent-bloc usé fait tirer la voiture et use les pneus en dents de scie. Régler le parallélisme arrière après intervention.",
+   "associees": [
+    "vis_excentrique",
+    "silent_blocs_bras",
+    "porte_fusee"
+   ],
+   "explode": [
+    -235,
+    115,
+    70
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bras_pinc();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -235,
+      115,
+      70
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bras_pinc_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2760,
+    450,
+    324
+   ]
+  },
+  {
+   "id": "bras_longitudinal",
+   "num": 10,
+   "libelle": "Bras longitudinal de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bras équipé (silent-bloc avant monté)",
+    "Bras nu",
+    "Bras avec porte-fusée intégré",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Tient la roue dans le sens de la marche et reprend le freinage. Modèle représenté : lame de tôle emboutie, articulée sur le porte-fusée ; sur d'autres voitures, la lame est vissée au porte-fusée ou ne fait qu'une pièce avec lui",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Arrière, devant la roue, entre la caisse et le porte-fusée",
+   "conseil": "Ne jamais lever la voiture sous ce bras : la lame se plie. Repérer la position du palier sur la caisse avant dépose. Géométrie après intervention.",
+   "associees": [
+    "silent_blocs_bras",
+    "porte_fusee"
+   ],
+   "explode": [
+    230,
+    150,
+    -130
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bras_long();",
+     "mat": "suspension_arriere_multibras_longitudinal",
+     "explode": [
+      230,
+      150,
+      -130
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bras_long_l();",
+     "mat": "suspension_arriere_multibras_longitudinal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2385,
+    650,
+    334
+   ]
+  },
+  {
+   "id": "silent_blocs_bras",
+   "num": 11,
+   "libelle": "Silent-bloc de bras de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu) ; sinon bras complet",
+   "sous_familles": [
+    "Silent-bloc de bras transversal",
+    "Gros silent-bloc avant de bras longitudinal",
+    "Caoutchouc plein ou à alvéoles",
+    "Jeu pour l'essieu"
+   ],
+   "precision": "Non vendus seuls sur certains bras. Modèle représenté : bras transversaux Ø 42 mm, longueur 40 mm, axe M12 ; bras longitudinal, avant Ø 68 mm à deux évidements",
+   "qte": "10 par côté sur ce modèle (20 par véhicule)",
+   "position": "Aux deux bouts de chaque bras",
+   "conseil": "Bien plus nombreux que sur une traverse déformable, qui n'en a que deux : contrôler chaque articulation au levier, sans oublier les bras cachés par le ressort. Emmancher à la presse avec des bagues adaptées, orienter les évidements comme à l'origine, serrer véhicule sur ses roues.",
+   "associees": [
+    "bras_superieur",
+    "bras_inferieur_avant",
+    "bras_porte_ressort",
+    "bras_pincement",
+    "bras_longitudinal"
+   ],
+   "explode": [
+    213,
+    236,
+    -130
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_sba_metal();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      213,
+      236,
+      -130
+     ],
+     "label": "Silent-bloc avant du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_sba_metal_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sba_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      213,
+      236,
+      -130
+     ],
+     "label": "Silent-bloc avant du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_sba_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sbl_metal();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      230,
+      215,
+      -130
+     ],
+     "label": "Silent-bloc arrière du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_sbl_metal_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sbl_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      230,
+      215,
+      -130
+     ],
+     "label": "Silent-bloc arrière du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_sbl_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sb_metal_sup();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      120,
+      -150,
+      335
+     ],
+     "label": "Bras supérieur"
+    },
+    {
+     "call": "mb_g() mb_m_sb_gomme_sup();",
+     "mat": "caoutchouc",
+     "explode": [
+      120,
+      -150,
+      335
+     ],
+     "label": "Bras supérieur"
+    },
+    {
+     "call": "mb_g() mb_m_sb_metal_av();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      190,
+      30,
+      -70
+     ],
+     "label": "Bras inférieur avant"
+    },
+    {
+     "call": "mb_g() mb_m_sb_gomme_av();",
+     "mat": "caoutchouc",
+     "explode": [
+      190,
+      30,
+      -70
+     ],
+     "label": "Bras inférieur avant"
+    },
+    {
+     "call": "mb_g() mb_m_sb_metal_res();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      60,
+      110,
+      -190
+     ],
+     "label": "Bras porte-ressort"
+    },
+    {
+     "call": "mb_g() mb_m_sb_gomme_res();",
+     "mat": "caoutchouc",
+     "explode": [
+      60,
+      110,
+      -190
+     ],
+     "label": "Bras porte-ressort"
+    },
+    {
+     "call": "mb_g() mb_m_sb_metal_pin();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -175,
+      115,
+      70
+     ],
+     "label": "Bras de pincement"
+    },
+    {
+     "call": "mb_g() mb_m_sb_gomme_pin();",
+     "mat": "caoutchouc",
+     "explode": [
+      -175,
+      115,
+      70
+     ],
+     "label": "Bras de pincement"
+    },
+    {
+     "call": "mb_d() mb_m_sb_metal_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_d() mb_m_sb_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2130,
+    610,
+    346
+   ]
+  },
+  {
+   "id": "vis_excentrique",
+   "num": 12,
+   "libelle": "Vis de réglage à excentrique",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur (kit de visserie)",
+   "sous_familles": [
+    "Kit complet (vis, rondelle, écrou)",
+    "Réglage du carrossage",
+    "Réglage du parallélisme"
+   ],
+   "precision": "Une vis à disque excentré, une rondelle excentrée graduée, un écrou. Modèle représenté : M12, excentration 5 mm, lumière dans la chape du berceau",
+   "qte": "2 par côté : carrossage (bras porte-ressort) et parallélisme (bras de pincement)",
+   "position": "Côté berceau, dans les chapes à lumière",
+   "conseil": "Tracer un repère avant desserrage. Le réglage de la géométrie arrière passe par ces vis, ce que la traverse déformable ne permet pas. Elles grippent souvent : prévoir vis, rondelle et écrou neufs. Régler au banc, serrer véhicule sur ses roues.",
+   "associees": [
+    "bras_porte_ressort",
+    "bras_pincement",
+    "berceau_ar"
+   ],
+   "explode": [
+    95,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_exc_vis();",
+     "mat": "suspension_arriere_multibras_came",
+     "explode": [
+      95,
+      0,
+      0
+     ],
+     "label": "Vis à disque excentré"
+    },
+    {
+     "call": "mb_d() mb_m_exc_vis_l();",
+     "mat": "suspension_arriere_multibras_came",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_exc_came();",
+     "mat": "suspension_arriere_multibras_came",
+     "explode": [
+      -42,
+      0,
+      0
+     ],
+     "label": "Rondelle excentrée graduée"
+    },
+    {
+     "call": "mb_d() mb_m_exc_came_l();",
+     "mat": "suspension_arriere_multibras_came",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_exc_ecrou();",
+     "mat": "acier",
+     "explode": [
+      -70,
+      0,
+      0
+     ],
+     "label": "Écrou"
+    },
+    {
+     "call": "mb_d() mb_m_exc_ecrou_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2730,
+    268,
+    304
+   ]
+  },
+  {
+   "id": "visserie_bras",
+   "num": 13,
+   "libelle": "Visserie de bras de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit de visserie) ou réseau constructeur",
+   "sous_familles": [
+    "Kit de visserie pour un bras",
+    "Kit de visserie pour l'essieu",
+    "Vis et écrou à l'unité"
+   ],
+   "precision": "Vis à embase et écrous freinés, souvent à usage unique. Modèle représenté : M12 × 1,5",
+   "qte": "1 vis et 1 écrou par articulation",
+   "position": "Aux articulations des bras, côté berceau et côté roue",
+   "conseil": "Monter des vis et écrous neufs quand le constructeur le demande. Approcher suspension détendue, serrer au couple véhicule sur ses roues.",
+   "associees": [
+    "vis_excentrique",
+    "silent_blocs_bras"
+   ],
+   "explode": [
+    92,
+    300,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_vis_roue();",
+     "mat": "acier",
+     "explode": [
+      92,
+      300,
+      0
+     ],
+     "label": "Vis côté roue"
+    },
+    {
+     "call": "mb_d() mb_m_vis_roue_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_ecrous_roue();",
+     "mat": "acier",
+     "explode": [
+      -48,
+      300,
+      0
+     ],
+     "label": "Écrous côté roue"
+    },
+    {
+     "call": "mb_d() mb_m_ecrous_roue_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_vis_berceau();",
+     "mat": "acier",
+     "explode": [
+      70,
+      0,
+      0
+     ],
+     "label": "Vis côté berceau"
+    },
+    {
+     "call": "mb_d() mb_m_vis_berceau_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_ecrous_berceau();",
+     "mat": "acier",
+     "explode": [
+      -32,
+      0,
+      0
+     ],
+     "label": "Écrous côté berceau"
+    },
+    {
+     "call": "mb_d() mb_m_ecrous_berceau_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_vis_long();",
+     "mat": "acier",
+     "explode": [
+      0,
+      390,
+      0
+     ],
+     "label": "Vis du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_vis_long_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_ecrou_long();",
+     "mat": "acier",
+     "explode": [
+      0,
+      262,
+      0
+     ],
+     "label": "Vis du bras longitudinal"
+    },
+    {
+     "call": "mb_d() mb_m_ecrou_long_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sba_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      186,
+      378,
+      -130
+     ],
+     "label": "Vis du silent-bloc avant"
+    },
+    {
+     "call": "mb_d() mb_m_sba_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sba_ecrou();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      270,
+      -60,
+      -130
+     ],
+     "label": "Vis du silent-bloc avant"
+    },
+    {
+     "call": "mb_d() mb_m_sba_ecrou_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_palier_av_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      230,
+      0,
+      -75
+     ],
+     "label": "Vis du palier"
+    },
+    {
+     "call": "mb_d() mb_m_palier_av_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2460,
+    640,
+    241
+   ]
+  },
+  {
+   "id": "moyeu_ar",
+   "num": 14,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Moyeu-roulement à deux brides, codeur ABS intégré",
+    "Moyeu-roulement à bride, monté sur fusée",
+    "Roulement à emmancher",
+    "Kit avec visserie"
+   ],
+   "precision": "Moyeu-roulement d'un bloc sur la plupart des suspensions multibras. Modèle représenté : deux brides, 5 goujons M12 sur Ø 108 mm, centrage Ø 65 mm, fixé au porte-fusée par 4 vis M12, codeur ABS intégré",
+   "qte": "1 kit par côté",
+   "position": "Arrière gauche / arrière droit, vissé sur le porte-fusée",
+   "conseil": "Vis de fixation neuves, serrage au couple constructeur ; nettoyer l'alésage du porte-fusée. Ne jamais frapper sur la bride. Tenir le codeur ABS loin des aimants et de la limaille.",
+   "associees": [
+    "porte_fusee"
+   ],
+   "explode": [
+    0,
+    420,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_moyeu_bride();",
+     "mat": "acier",
+     "explode": [
+      0,
+      420,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "mb_d() mb_m_moyeu_bride_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_moyeu_fixe();",
+     "mat": "acier_forge",
+     "explode": [
+      0,
+      420,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "mb_d() mb_m_moyeu_fixe_l();",
+     "mat": "acier_forge",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_moyeu_joints();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      420,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "mb_d() mb_m_moyeu_joints_l();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_goujons();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      420,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "mb_d() mb_m_goujons_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_moyeu_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      195,
+      0
+     ],
+     "label": "Vis de fixation (4)"
+    },
+    {
+     "call": "mb_d() mb_m_moyeu_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2580,
+    752,
+    352
+   ]
+  },
+  {
+   "id": "biellette_ar",
+   "num": 15,
+   "libelle": "Biellette de barre stabilisatrice",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par paire)",
+   "sous_familles": [
+    "Deux rotules",
+    "Rotule et silent-bloc",
+    "Métal ou plastique",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Longueur propre au véhicule. Modèle représenté : entraxe d'environ 100 mm, deux rotules M10",
+   "qte": "2 par véhicule",
+   "position": "Entre le bout de la barre stabilisatrice et le bras inférieur avant",
+   "conseil": "Se remplace par paire. Serrer véhicule sur ses roues en tenant le goujon. Claquements sur route dégradée : contrôler d'abord les biellettes.",
+   "associees": [
+    "barre_ar",
+    "bras_inferieur_avant"
+   ],
+   "explode": [
+    300,
+    90,
+    100
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_bi_corps();",
+     "mat": "acier_noir",
+     "explode": [
+      300,
+      90,
+      100
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bi_corps_l();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_bi_souf();",
+     "mat": "caoutchouc",
+     "explode": [
+      300,
+      90,
+      100
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bi_souf_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_bi_goujon();",
+     "mat": "acier",
+     "explode": [
+      300,
+      90,
+      100
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_bi_goujon_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2534,
+    526,
+    292
+   ]
+  },
+  {
+   "id": "barre_ar",
+   "num": 16,
+   "libelle": "Barre stabilisatrice",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Barre seule",
+    "Barre avec paliers montés",
+    "Pleine ou creuse"
+   ],
+   "precision": "Diamètre propre à la motorisation et à la suspension. Modèle représenté : pleine, Ø 20 mm, extrémités aplaties",
+   "qte": "1 par véhicule",
+   "position": "Train arrière, devant le berceau",
+   "conseil": "Ici la barre est une pièce séparée ; sur une traverse déformable, c'est la traverse qui joue ce rôle. Remplacer biellettes et silent-blocs de barre à la même occasion.",
+   "associees": [
+    "paliers_barre_ar",
+    "biellette_ar"
+   ],
+   "explode": [
+    260,
+    0,
+    115
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_barre();",
+     "mat": "suspension_arriere_multibras_barre",
+     "explode": [
+      260,
+      0,
+      115
+     ],
+     "label": "Barre"
+    }
+   ],
+   "ancre": [
+    -2395,
+    90,
+    350
+   ]
+  },
+  {
+   "id": "paliers_barre_ar",
+   "num": 17,
+   "libelle": "Silent-bloc de barre stabilisatrice",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Palier fendu",
+    "Palier avec bride",
+    "Palier vulcanisé sur la barre (non vendu seul)"
+   ],
+   "precision": "Au diamètre de la barre. Modèle représenté : barre Ø 20 mm, palier fendu, bride à 2 vis",
+   "qte": "2 par véhicule",
+   "position": "Sous la traverse avant du berceau",
+   "conseil": "Se remplacent par paire ; vérifier le diamètre de barre avant commande. Ne pas lubrifier avec un produit pétrolier ; serrer les brides véhicule sur ses roues.",
+   "associees": [
+    "barre_ar",
+    "berceau_ar"
+   ],
+   "explode": [
+    260,
+    0,
+    115
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_palier_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      260,
+      0,
+      115
+     ],
+     "label": "Palier fendu"
+    },
+    {
+     "call": "mb_d() mb_m_palier_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_palier_bride();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      260,
+      0,
+      55
+     ],
+     "label": "Bride"
+    },
+    {
+     "call": "mb_d() mb_m_palier_bride_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_palier_vis();",
+     "mat": "acier",
+     "explode": [
+      260,
+      0,
+      20
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "mb_d() mb_m_palier_vis_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2395,
+    200,
+    322
+   ]
+  },
+  {
+   "id": "silent_blocs_berceau_ar",
+   "num": 18,
+   "libelle": "Silent-bloc de berceau",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Silent-bloc avant",
+    "Silent-bloc arrière",
+    "Jeu complet",
+    "Berceau vissé rigide (sans silent-bloc)"
+   ],
+   "precision": "Présents sur certains berceaux seulement. Modèle représenté : bague Ø 60 mm emmanchée, collerette d'appui sous la caisse, vis M12",
+   "qte": "4 par véhicule",
+   "position": "Aux quatre fixations du berceau arrière",
+   "conseil": "Se remplacent par jeu ; repérer la position du berceau avant desserrage, vis de berceau neuves, serrage au couple constructeur.",
+   "associees": [
+    "berceau_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    95
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_sbb_metal();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      95
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_sbb_metal_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sbb_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      95
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_sbb_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_sbb_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      -70
+     ],
+     "label": "Vis de berceau"
+    },
+    {
+     "call": "mb_d() mb_m_sbb_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2338,
+    390,
+    424
+   ]
+  },
+  {
+   "id": "porte_fusee",
+   "num": 19,
+   "libelle": "Porte-fusée arrière",
+   "vendable": true,
+   "canal": "Réseau constructeur ; pièce de réemploi (recyclage automobile)",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Nu ou équipé du moyeu-roulement"
+   ],
+   "precision": "Fonte ou aluminium. Modèle représenté : fonte, 5 articulations, logement de moyeu-roulement à 4 vis, oreilles du support d'étrier",
+   "qte": "1 par côté (gauche / droite)",
+   "position": "Arrière gauche / arrière droit, au centre de la roue",
+   "conseil": "Se commande côté gauche ou droit. À remplacer s'il est faussé après un choc : le carrossage ou le parallélisme ne se règle plus. Contrôler les alésages des vis de bras.",
+   "associees": [
+    "moyeu_ar",
+    "bras_superieur",
+    "bras_longitudinal"
+   ],
+   "explode": [
+    0,
+    300,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_porte_fusee();",
+     "mat": "fonte",
+     "explode": [
+      0,
+      300,
+      0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "mb_d() mb_m_porte_fusee_l();",
+     "mat": "fonte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2620,
+    688,
+    368
+   ]
+  },
+  {
+   "id": "berceau_ar",
+   "num": 20,
+   "libelle": "Berceau de suspension arrière",
+   "vendable": false,
+   "precision": "Deux demi-coques en tôle emboutie soudées bord à bord, 4 fixations sous la caisse. Il porte les bras des deux côtés",
+   "qte": "1 par véhicule",
+   "position": "Sous le plancher, entre les roues arrière",
+   "conseil": "Pièce de contexte. Différence avec la traverse déformable : chaque roue bouge seule, chacune avec ses bras. Il y a donc plus de bras et de silent-blocs à contrôler, mais la géométrie arrière se règle. Avant dépose, repérer la position du berceau sous la caisse.",
+   "associees": [
+    "bras_superieur",
+    "bras_inferieur_avant",
+    "bras_porte_ressort",
+    "bras_pincement",
+    "silent_blocs_berceau_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mb_g() mb_m_berceau();",
+     "mat": "suspension_arriere_multibras_berceau",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Berceau"
+    },
+    {
+     "call": "mb_g() mb_m_palier_av();",
+     "mat": "suspension_arriere_multibras_palier",
+     "explode": [
+      230,
+      0,
+      -130
+     ],
+     "label": "Palier du bras longitudinal (fixé à la caisse)"
+    },
+    {
+     "call": "mb_d() mb_m_palier_av_l();",
+     "mat": "suspension_arriere_multibras_palier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "mb_g() mb_m_caisse();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      225
+     ],
+     "label": "Appui du ressort sur la caisse"
+    },
+    {
+     "call": "mb_d() mb_m_caisse_l();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2675,
+    -60,
+    352
+   ]
+  }
+ ]
+}

@@ -1,0 +1,814 @@
+{
+ "id": "pneus",
+ "titre": "Pneumatiques (structure et familles)",
+ "scad": "pneus.scad",
+ "camera": [
+  0.92,
+  0.68,
+  0.46
+ ],
+ "materiaux": {
+  "pneus_gomme": {
+   "color": [
+    0.075,
+    0.075,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.78,
+   "matiere": "pneu"
+  },
+  "pneus_flanc": {
+   "color": [
+    0.095,
+    0.095,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.78,
+   "matiere": "pneu"
+  },
+  "pneus_talon": {
+   "color": [
+    0.15,
+    0.145,
+    0.145
+   ],
+   "metalness": 0,
+   "roughness": 0.8,
+   "matiere": "pneu"
+  },
+  "pneus_marquage": {
+   "color": [
+    0.36,
+    0.36,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "pneus_temoin": {
+   "color": [
+    0.4,
+    0.34,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.8,
+   "matiere": "pneu"
+  },
+  "pneus_sous_couche": {
+   "color": [
+    0.17,
+    0.105,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.8,
+   "matiere": "pneu"
+  },
+  "pneus_nappe_gomme": {
+   "color": [
+    0.36,
+    0.17,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.8,
+   "matiere": "pneu"
+  },
+  "pneus_nylon": {
+   "color": [
+    0.95,
+    0.78,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "pneus_ceinture_gomme": {
+   "color": [
+    0.12,
+    0.095,
+    0.075
+   ],
+   "metalness": 0,
+   "roughness": 0.8,
+   "matiere": "pneu"
+  },
+  "pneus_acier_laiton": {
+   "color": [
+    0.86,
+    0.68,
+    0.4
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "pneus_carcasse": {
+   "color": [
+    0.46,
+    0.4,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.85,
+   "matiere": "pneu"
+  },
+  "pneus_carcasse_fil": {
+   "color": [
+    0.95,
+    0.92,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "pneus_butyl": {
+   "color": [
+    0.13,
+    0.17,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "matiere": "pneu"
+  },
+  "pneus_bourrage": {
+   "color": [
+    0.34,
+    0.1,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.75,
+   "matiere": "pneu"
+  },
+  "pneus_etiquette": {
+   "color": [
+    0.97,
+    0.97,
+    0.96
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_bleu": {
+   "color": [
+    0.12,
+    0.27,
+    0.53
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_jaune": {
+   "color": [
+    1,
+    0.87,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_noir": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_blanc": {
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_cA": {
+   "color": [
+    0,
+    0.58,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_cB": {
+   "color": [
+    0.58,
+    0.77,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_cC": {
+   "color": [
+    1,
+    0.9,
+    0
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_cD": {
+   "color": [
+    0.97,
+    0.67,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_cE": {
+   "color": [
+    0.87,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_mA": {
+   "color": [
+    0.05,
+    0.34,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_mB": {
+   "color": [
+    0.03,
+    0.46,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_mC": {
+   "color": [
+    0.33,
+    0.62,
+    0.83
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_mD": {
+   "color": [
+    0.49,
+    0.72,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pneus_etiq_mE": {
+   "color": [
+    0.7,
+    0.87,
+    0.96
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  }
+ },
+ "pieces": [
+  {
+   "id": "etiquette",
+   "libelle": "Étiquette européenne du pneumatique (règlement UE 2020/740)",
+   "vendable": false,
+   "precision": "Obligatoire pour les pneus C1, C2 et C3 depuis le 1er mai 2021 : efficacité en carburant de A à E, adhérence sur sol mouillé de A à E, bruit de roulement externe en dB avec une classe de A à C, pictogrammes neige et verglas si le pneu y a droit, code QR vers la base européenne des produits (EPREL). Étiquette représentée : exemple de classes C et B, 71 dB ; le code QR et le nom du fournisseur sont neutralisés",
+   "qte": "1 par pneu neuf",
+   "position": "Autocollant sur la bande de roulement du pneu neuf, ou document remis au point de vente",
+   "conseil": "Le distributeur et l'atelier doivent montrer l'étiquette au point de vente et tenir la fiche d'information du produit à disposition. Une meilleure classe de résistance au roulement réduit la consommation (ou augmente l'autonomie d'un véhicule électrique) ; comparer aussi l'adhérence sur sol mouillé.",
+   "associees": [
+    "pneu"
+   ],
+   "explode": [
+    80,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_etiq_fond();",
+     "mat": "pneus_etiquette"
+    },
+    {
+     "call": "pn_etiq_bleu();",
+     "mat": "pneus_etiq_bleu"
+    },
+    {
+     "call": "pn_etiq_jaune();",
+     "mat": "pneus_etiq_jaune"
+    },
+    {
+     "call": "pn_etiq_noir();",
+     "mat": "pneus_etiq_noir"
+    },
+    {
+     "call": "pn_etiq_blanc();",
+     "mat": "pneus_etiq_blanc"
+    },
+    {
+     "call": "pn_etiq_cA();",
+     "mat": "pneus_etiq_cA"
+    },
+    {
+     "call": "pn_etiq_cB();",
+     "mat": "pneus_etiq_cB"
+    },
+    {
+     "call": "pn_etiq_cC();",
+     "mat": "pneus_etiq_cC"
+    },
+    {
+     "call": "pn_etiq_cD();",
+     "mat": "pneus_etiq_cD"
+    },
+    {
+     "call": "pn_etiq_cE();",
+     "mat": "pneus_etiq_cE"
+    },
+    {
+     "call": "pn_etiq_mA();",
+     "mat": "pneus_etiq_mA"
+    },
+    {
+     "call": "pn_etiq_mB();",
+     "mat": "pneus_etiq_mB"
+    },
+    {
+     "call": "pn_etiq_mC();",
+     "mat": "pneus_etiq_mC"
+    },
+    {
+     "call": "pn_etiq_mD();",
+     "mat": "pneus_etiq_mD"
+    },
+    {
+     "call": "pn_etiq_mE();",
+     "mat": "pneus_etiq_mE"
+    }
+   ],
+   "num": 1
+  },
+  {
+   "id": "pneu",
+   "libelle": "Pneumatique",
+   "vendable": true,
+   "canal": "Rechange indépendante (manufacturiers, grossistes et centres de montage) ; montage, équilibrage et réinitialisation des capteurs de pression en atelier",
+   "sous_familles": [
+    "Pneu été",
+    "Pneu hiver (marquage 3PMSF)",
+    "Pneu toutes saisons (3PMSF, parfois M+S seul)",
+    "Renforcé XL (Extra Load, charge supérieure)",
+    "Roulage à plat (runflat, flancs autoporteurs)",
+    "Pneu pour véhicule électrique (charge HL ou XL, faible résistance au roulement, mousse acoustique)",
+    "Pneu utilitaire (marquage C, charge renforcée)"
+   ],
+   "precision": "Radial sans chambre (TL), jantes de 14 à 20 pouces en tourisme, sculptures de 7 à 9 mm à l'état neuf. Modèle représenté : 205/55 R16 91H marqué M+S et 3PMSF (hiver ou toutes saisons)",
+   "qte": "4 (au minimum par paire sur un même essieu)",
+   "position": "Sur la jante, à chaque roue",
+   "conseil": "Même dimension, même structure et même famille (été, hiver ou toutes saisons) sur un même essieu ; indices de charge et de vitesse au moins égaux à ceux préconisés par le constructeur. Véhicule électrique monté d'origine en HL : remplacer par des pneus HL. Contrôler la pression à froid chaque mois, et réinitialiser le système de surveillance de pression après un changement de pneus.",
+   "associees": [
+    "marquage",
+    "temoins",
+    "etiquette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_corps();",
+     "mat": "pneus_gomme"
+    },
+    {
+     "call": "pn_corps_sculpture();",
+     "mat": "pneus_gomme"
+    },
+    {
+     "call": "pn_stries();",
+     "mat": "pneus_flanc"
+    },
+    {
+     "call": "pn_coupe_gomme();",
+     "mat": "pneus_sous_couche"
+    },
+    {
+     "call": "pn_coupe_nappe();",
+     "mat": "pneus_nappe_gomme"
+    },
+    {
+     "call": "pn_coupe_nylon();",
+     "mat": "pneus_nylon"
+    },
+    {
+     "call": "pn_coupe_ceintures();",
+     "mat": "pneus_ceinture_gomme"
+    },
+    {
+     "call": "pn_coupe_acier();",
+     "mat": "pneus_acier_laiton"
+    },
+    {
+     "call": "pn_coupe_carcasse();",
+     "mat": "pneus_carcasse_fil"
+    },
+    {
+     "call": "pn_coupe_liner();",
+     "mat": "pneus_butyl"
+    },
+    {
+     "call": "pn_coupe_bourrage();",
+     "mat": "pneus_bourrage"
+    },
+    {
+     "call": "pn_coupe_tringle();",
+     "mat": "acier_poli"
+    }
+   ],
+   "num": 2
+  },
+  {
+   "id": "marquage",
+   "libelle": "Marquage du flanc (lecture)",
+   "vendable": false,
+   "precision": "205 = largeur de section (mm) ; 55 = hauteur du flanc en % de la largeur (environ 113 mm) ; R = structure radiale ; 16 = diamètre de jante (pouces) ; 91 = indice de charge (615 kg par pneu) ; H = indice de vitesse (210 km/h ; V = 240 km/h) ; XL = charge renforcée ; HL = charge haute (véhicules électriques lourds) ; DOT … 2526 = fabriqué la 25e semaine de 2026",
+   "position": "Flancs du pneu",
+   "conseil": "Loi Montagne (France) : du 1er novembre au 31 mars, dans les communes fixées par arrêté préfectoral (34 départements), pneus hiver sur les 4 roues ou chaînes ou chaussettes à neige à bord pour 2 roues motrices. Depuis le 1er novembre 2024, seul le symbole 3PMSF (montagne à trois pics et flocon) vaut équipement hiver : M+S seul ne suffit plus ; amende prévue de 135 € et immobilisation possible. Âge du pneu : 4 derniers chiffres du code DOT (semaine puis année).",
+   "associees": [
+    "pneu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_marquage();",
+     "mat": "pneus_marquage"
+    }
+   ],
+   "num": 3
+  },
+  {
+   "id": "temoins",
+   "libelle": "Témoins d'usure (profondeur minimale légale)",
+   "vendable": false,
+   "precision": "Bossages de 1,6 mm de haut au fond des rainures principales, répartis sur la circonférence ; leur emplacement est repéré sur l'épaulement (triangle ou TWI)",
+   "position": "Fond des rainures longitudinales",
+   "conseil": "Profondeur minimale légale : 1,6 mm de sculpture sur toute la surface de roulement (France : Code de la route, art. R314-1 et son arrêté d'application, aligné sur la règle européenne) ; amende de 135 € en dessous. Pneu à remplacer quand la bande affleure le témoin ; un pneu hiver perd une grande partie de son efficacité sur neige bien avant, vers 4 mm.",
+   "associees": [
+    "pneu",
+    "bande_roulement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_temoins();",
+     "mat": "pneus_temoin"
+    }
+   ],
+   "num": 4
+  },
+  {
+   "id": "bande_roulement",
+   "libelle": "Bande de roulement",
+   "vendable": false,
+   "precision": "Gomme de roulement posée sur une sous-couche qui limite l'échauffement et la résistance au roulement ; 4 rainures longitudinales, rainures transversales et lamelles ; mélange et lamelles selon la famille (été : gomme plus ferme, hiver : gomme souple et nombreuses lamelles)",
+   "position": "Sommet du pneu, au contact de la route",
+   "conseil": "Usure au centre = surgonflage ; sur les deux bords = sous-gonflage ; sur un seul bord = parallélisme ou carrossage à contrôler.",
+   "associees": [
+    "temoins",
+    "nappe"
+   ],
+   "explode": [
+    46,
+    0,
+    190
+   ],
+   "geo": [
+    {
+     "call": "pn_bande_base();",
+     "mat": "pneus_gomme",
+     "label": "Gomme de roulement et sculpture",
+     "explode": [
+      46,
+      0,
+      190
+     ]
+    },
+    {
+     "call": "pn_bande_sculpture();",
+     "mat": "pneus_gomme",
+     "label": "Gomme de roulement et sculpture",
+     "explode": [
+      46,
+      0,
+      190
+     ]
+    },
+    {
+     "call": "pn_sous_couche();",
+     "mat": "pneus_sous_couche",
+     "label": "Sous-couche",
+     "explode": [
+      42,
+      0,
+      150
+     ]
+    }
+   ],
+   "num": 5
+  },
+  {
+   "id": "nappe",
+   "libelle": "Nappe de recouvrement (frettage)",
+   "vendable": false,
+   "precision": "Câblés textiles polyamide (nylon) enroulés à 0°, dans le sens de la circonférence, au-dessus des ceintures ; tiennent les ceintures à haute vitesse",
+   "position": "Entre les ceintures et la bande de roulement",
+   "associees": [
+    "ceintures",
+    "bande_roulement"
+   ],
+   "explode": [
+    38,
+    0,
+    114
+   ],
+   "geo": [
+    {
+     "call": "pn_nappe();",
+     "mat": "pneus_nappe_gomme"
+    },
+    {
+     "call": "pn_nappe_cables();",
+     "mat": "pneus_nylon"
+    }
+   ],
+   "num": 6
+  },
+  {
+   "id": "ceintures",
+   "libelle": "Ceintures acier (nappes sommet)",
+   "vendable": false,
+   "precision": "2 nappes de câbles d'acier laitonnés noyés dans la gomme, inclinés de 20 à 30° environ par rapport au sens de roulement et croisés d'une nappe à l'autre ; rigidifient le sommet (stabilité de trajectoire, résistance au roulement)",
+   "position": "Sommet, entre la carcasse et la nappe de recouvrement",
+   "conseil": "Hernie, déformation ou vibration apparue après un choc : ceinture ou carcasse endommagée, pneu à remplacer (non réparable).",
+   "associees": [
+    "nappe",
+    "carcasse"
+   ],
+   "explode": [
+    20,
+    0,
+    40
+   ],
+   "geo": [
+    {
+     "call": "pn_ceinture_1();",
+     "mat": "pneus_ceinture_gomme",
+     "label": "Ceinture 1 (intérieure, la plus large)",
+     "explode": [
+      20,
+      0,
+      40
+     ]
+    },
+    {
+     "call": "pn_ceinture_cables_1();",
+     "mat": "pneus_acier_laiton",
+     "label": "Ceinture 1 (intérieure, la plus large)",
+     "explode": [
+      20,
+      0,
+      40
+     ]
+    },
+    {
+     "call": "pn_ceinture_2();",
+     "mat": "pneus_ceinture_gomme",
+     "label": "Ceinture 2 (extérieure, câbles croisés)",
+     "explode": [
+      30,
+      0,
+      78
+     ]
+    },
+    {
+     "call": "pn_ceinture_cables_2();",
+     "mat": "pneus_acier_laiton",
+     "label": "Ceinture 2 (extérieure, câbles croisés)",
+     "explode": [
+      30,
+      0,
+      78
+     ]
+    }
+   ],
+   "num": 7
+  },
+  {
+   "id": "flancs",
+   "libelle": "Flanc",
+   "vendable": false,
+   "precision": "Gomme souple résistante à la flexion et à l'ozone, qui protège la carcasse et porte le marquage",
+   "position": "De l'épaulement au talon, de chaque côté",
+   "conseil": "Coupure, hernie ou craquelure profonde du flanc : pas de réparation possible, remplacer le pneu.",
+   "associees": [
+    "marquage",
+    "carcasse"
+   ],
+   "explode": [
+    0,
+    85,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_flanc_ext();",
+     "mat": "pneus_flanc",
+     "label": "Flanc côté extérieur du véhicule",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    },
+    {
+     "call": "pn_flanc_int();",
+     "mat": "pneus_flanc",
+     "label": "Flanc côté intérieur du véhicule",
+     "explode": [
+      0,
+      -85,
+      0
+     ]
+    }
+   ],
+   "num": 8
+  },
+  {
+   "id": "carcasse",
+   "libelle": "Carcasse radiale",
+   "vendable": false,
+   "precision": "Nappe de câblés textiles (polyester le plus souvent, parfois rayonne) tendus à 90° du sens de roulement d'un talon à l'autre et retournés autour des tringles ; tient la pression de gonflage",
+   "position": "Sous les ceintures et les flancs, sur toute la section",
+   "associees": [
+    "ceintures",
+    "talons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_carcasse();",
+     "mat": "pneus_carcasse"
+    },
+    {
+     "call": "pn_carcasse_cables();",
+     "mat": "pneus_carcasse_fil"
+    }
+   ],
+   "num": 9
+  },
+  {
+   "id": "talons",
+   "libelle": "Talon et tringle",
+   "vendable": false,
+   "precision": "La tringle (fils d'acier enroulés et gommés) ancre la carcasse, retournée autour d'elle, et serre le talon sur le siège de la jante ; le bourrage, profilé de gomme dure posé sur la tringle, raidit le bas du flanc ; le talon assure l'étanchéité d'un pneu sans chambre",
+   "position": "Bord intérieur du pneu, sur le siège de la jante",
+   "conseil": "Au montage : lubrifier les talons avec une pâte de montage, ne pas dépasser la pression de talonnage prescrite, contrôler la ligne de centrage. Talon abîmé par le démonte-pneu : pneu à remplacer.",
+   "associees": [
+    "carcasse",
+    "gomme_interieure"
+   ],
+   "explode": [
+    0,
+    45,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_tringle_ext();",
+     "mat": "acier_poli",
+     "label": "Tringle côté extérieur (fils d'acier enroulés)",
+     "explode": [
+      0,
+      45,
+      0
+     ]
+    },
+    {
+     "call": "pn_bourrage_ext();",
+     "mat": "pneus_bourrage",
+     "label": "Bourrage sur tringle, côté extérieur",
+     "explode": [
+      0,
+      75,
+      0
+     ]
+    },
+    {
+     "call": "pn_talon_ext();",
+     "mat": "pneus_talon",
+     "label": "Gomme de talon, côté extérieur",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "pn_tringle_int();",
+     "mat": "acier_poli",
+     "label": "Tringle côté intérieur (fils d'acier enroulés)",
+     "explode": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "call": "pn_bourrage_int();",
+     "mat": "pneus_bourrage",
+     "label": "Bourrage sur tringle, côté intérieur",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "call": "pn_talon_int();",
+     "mat": "pneus_talon",
+     "label": "Gomme de talon, côté intérieur",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    }
+   ],
+   "num": 10
+  },
+  {
+   "id": "gomme_interieure",
+   "libelle": "Gomme intérieure (étanchéité)",
+   "vendable": false,
+   "precision": "Couche de caoutchouc butyl (halobutyl) étanche à l'air qui remplace la chambre à air ; selon la famille, mousse acoustique collée dessus (véhicules électriques) ou couche auto-obturante",
+   "position": "Face intérieure du pneu, d'un talon à l'autre",
+   "conseil": "Crevaison réparable seulement dans la zone de la bande de roulement, par l'intérieur après démontage (pièce champignon) ; une mèche posée de l'extérieur n'est qu'un dépannage.",
+   "associees": [
+    "talons",
+    "carcasse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pn_gomme_interieure();",
+     "mat": "pneus_butyl"
+    }
+   ],
+   "num": 11
+  }
+ ],
+ "sources": [
+  "Règlement (UE) 2020/740, texte officiel et modèle de l'étiquette (annexe II, JO L 177 du 5.6.2020, p. 16 à 21) : https://eur-lex.europa.eu/eli/reg/2020/740/oj?locale=fr",
+  "Structure d'un pneu de tourisme, guide d'un manufacturier (Tyre Basics, p. 11 à 13) : https://www.continental-tires.com/content/dam/conti-tires-cms/continental/market-content/mx/tecnologia/download-tire-basics.pdf.coredownload.pdf",
+  "Section méridienne d'un pneu radial, brevet US 11,993,104 B2, figure 1 : https://patents.google.com/patent/US11993104B2/en",
+  "Règlement (UE) 2020/740, fiche ILNAS : https://portail-qualite.public.lu/dam-assets/fr/securite-sante/surveillance-marche/fiches-produits/directive/e/Factsheet-UE-2020-740.pdf",
+  "Règlement (UE) 2020/740, annexe I (classes de résistance au roulement) : https://legislation.gov.uk/eur/2020/740/annex/I/part/1",
+  "Loi Montagne, info.gouv.fr : https://www.info.gouv.fr/actualite/les-chaines-ou-les-pneus-hiver-sont-obligatoires-en-zones-montagneuses-en-periode-hivernale",
+  "Loi Montagne, 3PMSF depuis le 1er novembre 2024 : https://www.quechoisir.org/actualite-loi-montagne-le-marquage-3pmsf-obligatoire-n132198/",
+  "Profondeur minimale 1,6 mm : https://www.digischool.fr/articles/auto/equipements-voiture/temoin-usure-pneu/",
+  "Composants d'un pneu (manufacturier) : https://www.continental-tires.com/fr/fr/tire-knowledge/tire-components/",
+  "Glossaire pneus (structure radiale, TL) : https://www.quechoisir.org/glossaire-pneus-glossaire-n15977/",
+  "Lecture du flanc, indice de charge et DOT : https://www.digischool.fr/articles/auto/reglementation/comment-lire-un-pneu-dimensions-indices-marquages/",
+  "Pneus HL pour véhicules électriques (ETRTO) : https://www.continental.com/en/press/press-releases/2021-01-21-load-index-code/"
+ ]
+}

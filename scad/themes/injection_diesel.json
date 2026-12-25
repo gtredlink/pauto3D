@@ -1,0 +1,916 @@
+{
+ "id": "injection_diesel",
+ "titre": "Injection diesel à rampe commune",
+ "scad": "injection_diesel.scad",
+ "camera": [
+  0.6,
+  -0.45,
+  0.66
+ ],
+ "materiaux": {
+  "injection_diesel_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.18
+  },
+  "injection_diesel_reservoir": {
+   "color": [
+    0.55,
+    0.58,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.22
+  },
+  "injection_diesel_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "injection_diesel_retour": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "injection_diesel_raccord": {
+   "color": [
+    0.82,
+    0.82,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "injection_diesel_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_diesel_boitier": {
+   "color": [
+    0.3,
+    0.32,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_diesel_connecteur": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_diesel_filtre": {
+   "color": [
+    0.86,
+    0.74,
+    0.48
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "injection_diesel_flasque": {
+   "color": [
+    0.12,
+    0.3,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "injection_diesel_pom": {
+   "color": [
+    0.82,
+    0.81,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_diesel_crepine": {
+   "color": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "injection_diesel_alu": {
+   "color": [
+    0.74,
+    0.74,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.49
+  },
+  "injection_diesel_forge": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 1.0,
+   "roughness": 0.42
+  },
+  "injection_diesel_zingue": {
+   "color": [
+    0.72,
+    0.71,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "injection_diesel_conduite": {
+   "color": [
+    0.1,
+    0.11,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  }
+ },
+ "pieces": [
+  {
+   "id": "retour_fuite",
+   "num": 1,
+   "libelle": "Conduite de retour de fuite, injecteurs",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu complet, raccords et agrafes) ou réseau constructeur",
+   "sous_familles": [
+    "Tuyau de retour avec raccords et agrafes",
+    "Raccord / agrafe seul(e)"
+   ],
+   "precision": "Tuyau souple Ø 7 à 8 extérieur avec raccords en T encliquetables sur chaque injecteur",
+   "qte": "1 jeu (4 raccords)",
+   "position": "Têtes d’injecteurs, vers la conduite de retour commune",
+   "conseil": "Raccords durcis = suintement de gazole et prise d'air au démarrage ; agrafes neuves, ne pas forcer sur l'embout plastique de l'injecteur.",
+   "associees": [
+    "injecteurs",
+    "conduites_bp"
+   ],
+   "explode": [
+    -110,
+    0,
+    195
+   ],
+   "geo": [
+    {
+     "call": "dsl_retour_fuite();",
+     "mat": "injection_diesel_retour",
+     "label": "Tuyaux de retour"
+    },
+    {
+     "call": "dsl_retour_fuite_agrafes();",
+     "mat": "injection_diesel_raccord",
+     "label": "Raccords encliquetés"
+    }
+   ]
+  },
+  {
+   "id": "conduites_hp",
+   "num": 2,
+   "libelle": "Conduite haute pression, injection",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Rampe → injecteur",
+    "Pompe → rampe"
+   ],
+   "precision": "Tube acier Ø 6 × 1,5 à 2,25 cintré, cônes refoulés et écrous (six-pans 17 courant) ; 4 conduites de même longueur vers les injecteurs",
+   "qte": "4 + 1",
+   "position": "Entre rampe et injecteurs ; entre pompe HP et rampe",
+   "conseil": "Conduite neuve recommandée à chaque dépose, et imposée par certains constructeurs ; d'autres admettent le réemploi si le cône n'est ni déformé ni fissuré. Boucher les orifices aussitôt, serrer au couple ; une fuite haute pression est un risque d'incendie et de blessure.",
+   "associees": [
+    "rampe",
+    "injecteurs",
+    "pompe_hp"
+   ],
+   "explode": [
+    70,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "dsl_conduites_hp_inj();",
+     "mat": "injection_diesel_zingue",
+     "explode": [
+      70,
+      0,
+      130
+     ],
+     "label": "Conduites rampe → injecteurs (×4)"
+    },
+    {
+     "call": "dsl_conduites_hp_inj_ecrous();",
+     "mat": "acier",
+     "explode": [
+      70,
+      0,
+      130
+     ],
+     "label": "Conduites rampe → injecteurs (×4)"
+    },
+    {
+     "call": "dsl_conduite_hp_pompe();",
+     "mat": "injection_diesel_zingue",
+     "explode": [
+      90,
+      20,
+      25
+     ],
+     "label": "Conduite pompe → rampe"
+    },
+    {
+     "call": "dsl_conduite_hp_pompe_ecrous();",
+     "mat": "acier",
+     "explode": [
+      90,
+      20,
+      25
+     ],
+     "label": "Conduite pompe → rampe"
+    }
+   ]
+  },
+  {
+   "id": "capteur_rampe",
+   "num": 3,
+   "libelle": "Capteur, pression de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le capteur se dévisse de la rampe ; sinon réseau constructeur avec la rampe",
+   "sous_familles": [
+    "Capteur de pression de rampe (haute pression)"
+   ],
+   "precision": "Capteur piézorésistif, plage de mesure jusqu'à 1 800 à 2 500 bar selon système, connecteur 3 broches",
+   "qte": "1",
+   "position": "Extrémité droite de la rampe commune, côté distribution",
+   "conseil": "Souvent indissociable de la rampe chez le constructeur : vérifier la disponibilité seule. Dépressuriser avant dépose.",
+   "associees": [
+    "rampe",
+    "regulateur_rampe"
+   ],
+   "explode": [
+    60,
+    -45,
+    20
+   ],
+   "geo": [
+    {
+     "call": "dsl_capteur_rampe();",
+     "mat": "acier"
+    },
+    {
+     "call": "dsl_capteur_rampe_plastique();",
+     "mat": "injection_diesel_plastique"
+    }
+   ]
+  },
+  {
+   "id": "regulateur_rampe",
+   "num": 4,
+   "libelle": "Régulateur de pression, rampe commune",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Régulateur de pression sur rampe (électrovanne)",
+    "Régulateur sur pompe HP",
+    "Limiteur de pression mécanique"
+   ],
+   "precision": "Électrovanne qui ouvre la rampe vers la conduite de retour ; selon système, limiteur mécanique à la place ou régulation par la seule vanne de dosage. Modèle représenté : électrovanne sur rampe",
+   "qte": "1",
+   "position": "Extrémité gauche de la rampe commune, près de la sortie de retour",
+   "conseil": "Cône d'étanchéité neuf à chaque repose, serrage au couple ; contrôler le débit de retour avant remplacement.",
+   "associees": [
+    "rampe",
+    "capteur_rampe",
+    "conduites_bp"
+   ],
+   "explode": [
+    60,
+    40,
+    20
+   ],
+   "geo": [
+    {
+     "call": "dsl_regulateur_rampe();",
+     "mat": "acier"
+    },
+    {
+     "call": "dsl_regulateur_rampe_plastique();",
+     "mat": "injection_diesel_plastique"
+    }
+   ]
+  },
+  {
+   "id": "rampe",
+   "num": 5,
+   "libelle": "Rampe commune",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Rampe forgée",
+    "Rampe soudée"
+   ],
+   "precision": "Acier forgé, 4 sorties injecteurs + 1 entrée pompe ; pression de service 1 600 à 2 500 bar selon génération",
+   "qte": "1",
+   "position": "Au-dessus de la face avant de la culasse",
+   "conseil": "Bouchonner chaque orifice dès le démontage : la moindre impureté détruit pompe et injecteurs.",
+   "associees": [
+    "capteur_rampe",
+    "regulateur_rampe",
+    "conduites_hp",
+    "pompe_hp"
+   ],
+   "explode": [
+    60,
+    0,
+    20
+   ],
+   "geo": [
+    {
+     "call": "dsl_rampe();",
+     "mat": "injection_diesel_forge",
+     "label": "Rampe"
+    },
+    {
+     "call": "dsl_rampe_pattes();",
+     "mat": "injection_diesel_forge",
+     "label": "Rampe"
+    },
+    {
+     "call": "dsl_rampe_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      95,
+      0,
+      20
+     ],
+     "label": "Vis de fixation de la rampe"
+    }
+   ]
+  },
+  {
+   "id": "brides",
+   "num": 6,
+   "libelle": "Support, injecteur",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Bride à fourche avec vis",
+    "Bride double pour deux injecteurs"
+   ],
+   "precision": "Bride à fourche en acier, appui sur la collerette d'injecteur, 1 vis M8 par injecteur",
+   "qte": "4 brides + 4 vis",
+   "position": "Dessus de la culasse, fourche engagée sur les méplats de l’injecteur",
+   "conseil": "Vis au couple puis angle selon constructeur ; une bride mal serrée laisse souffler la rondelle de nez (calamine dans le puits).",
+   "associees": [
+    "injecteurs",
+    "rondelles"
+   ],
+   "explode": [
+    0,
+    0,
+    232
+   ],
+   "geo": [
+    {
+     "call": "dsl_brides();",
+     "mat": "acier_forge",
+     "label": "Bride de serrage"
+    },
+    {
+     "call": "dsl_brides_vis();",
+     "mat": "injection_diesel_zingue",
+     "explode": [
+      0,
+      0,
+      282
+     ],
+     "label": "Vis de bride"
+    }
+   ]
+  },
+  {
+   "id": "injecteurs",
+   "num": 7,
+   "libelle": "Injecteur",
+   "vendable": true,
+   "canal": "Échange standard (injecteur reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur ; codage au diagnostic",
+   "sous_familles": [
+    "Électromagnétique",
+    "Piézoélectrique",
+    "Neuf ou échange standard (reconditionné)"
+   ],
+   "precision": "Injecteur rampe commune multitrou, 1 600 à 2 500 bar selon génération. Modèle représenté : électromagnétique, entrée latérale",
+   "qte": "4",
+   "position": "Verticaux dans la culasse, entre les arbres à cames",
+   "conseil": "Codage (IMA / classes) à la valise après remplacement ; rondelle cuivre neuve, puits nettoyé ; débits de retour mesurés avant de condamner un injecteur.",
+   "associees": [
+    "rondelles",
+    "brides",
+    "conduites_hp",
+    "retour_fuite"
+   ],
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "dsl_injecteurs();",
+     "mat": "injection_diesel_forge"
+    },
+    {
+     "call": "dsl_injecteurs_ecrous();",
+     "mat": "acier_forge"
+    },
+    {
+     "call": "dsl_injecteurs_nez();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "dsl_injecteurs_trous();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "dsl_injecteurs_plastique();",
+     "mat": "injection_diesel_plastique"
+    }
+   ]
+  },
+  {
+   "id": "rondelles",
+   "num": 8,
+   "libelle": "Bague d'étanchéité, porte-injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit de joints) ou réseau constructeur",
+   "sous_familles": [
+    "Rondelle cuivre plate",
+    "Rondelle cuivre ondulée / à collerette"
+   ],
+   "precision": "Rondelle de nez en cuivre, épaisseur 1,5 à 3 mm selon moteur (épaisseur fixant la protrusion)",
+   "qte": "4",
+   "position": "Fond du puits d'injecteur, sous l'écrou de nez",
+   "conseil": "Jamais réutilisée ; une seule rondelle par injecteur (retirer l'ancienne restée au fond du puits).",
+   "associees": [
+    "injecteurs",
+    "brides"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "dsl_rondelles();",
+     "mat": "injection_diesel_cuivre"
+    }
+   ]
+  },
+  {
+   "id": "vanne_dosage",
+   "num": 9,
+   "libelle": "Vanne de régulation, quantité de carburant (système à rampe commune)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Vanne de dosage à l'aspiration (sur pompe HP)"
+   ],
+   "precision": "Électrovanne proportionnelle à l'entrée de la pompe HP, connecteur 2 broches",
+   "qte": "1",
+   "position": "Sur la pompe haute pression",
+   "conseil": "Pression de rampe instable ou trop basse : contrôler d'abord le filtre et la pression de gavage ; joint torique neuf, propreté absolue.",
+   "associees": [
+    "pompe_hp",
+    "regulateur_rampe"
+   ],
+   "explode": [
+    150,
+    20,
+    -10
+   ],
+   "geo": [
+    {
+     "call": "dsl_vanne_dosage();",
+     "mat": "injection_diesel_zingue"
+    },
+    {
+     "call": "dsl_vanne_dosage_plastique();",
+     "mat": "injection_diesel_plastique"
+    }
+   ]
+  },
+  {
+   "id": "pompe_hp",
+   "num": 10,
+   "libelle": "Pompe à haute pression",
+   "vendable": true,
+   "canal": "Échange standard (pompe reconditionnée contre l'ancienne) ou neuve, en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Radiale 3 pistons",
+    "En ligne 1 à 2 pistons"
+   ],
+   "precision": "1 600 à 2 500 bar selon génération, entraînée par la distribution. Modèle représenté : radiale à 3 pistons à 120°, une seule sortie haute pression, vanne de dosage à l’aspiration",
+   "qte": "1",
+   "position": "À l'avant du bloc, côté distribution",
+   "conseil": "Limaille dans le filtre = rinçage complet du circuit (rampe, conduites, injecteurs) obligatoire ; calage et poulie selon méthode constructeur.",
+   "associees": [
+    "vanne_dosage",
+    "conduites_hp",
+    "conduites_bp",
+    "rampe"
+   ],
+   "explode": [
+    90,
+    20,
+    -10
+   ],
+   "geo": [
+    {
+     "call": "dsl_pompe_hp();",
+     "mat": "injection_diesel_alu",
+     "label": "Pompe haute pression"
+    },
+    {
+     "call": "dsl_pompe_bride();",
+     "mat": "injection_diesel_alu",
+     "label": "Pompe haute pression"
+    },
+    {
+     "call": "dsl_pompe_tetes();",
+     "mat": "acier_forge",
+     "label": "Pompe haute pression"
+    },
+    {
+     "call": "dsl_pompe_acier();",
+     "mat": "injection_diesel_zingue",
+     "label": "Pompe haute pression"
+    },
+    {
+     "call": "dsl_pompe_hp_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      90,
+      55,
+      -10
+     ],
+     "label": "Vis de fixation de la pompe"
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 11,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "Cartouche (élément filtrant)",
+    "Filtre vissé complet",
+    "Filtre en ligne avec décanteur"
+   ],
+   "precision": "Élément filtrant papier ou synthétique, finesse 3 à 5 µm, joints fournis. Modèle représenté : cartouche dans boîtier",
+   "qte": "1",
+   "position": "Boîtier de filtre, compartiment moteur",
+   "conseil": "Purger l'eau à chaque vidange ; remplir ou amorcer le boîtier avant démarrage, ne jamais faire tourner la pompe HP à sec.",
+   "associees": [
+    "boitier_filtre",
+    "capteur_eau",
+    "rechauffeur"
+   ],
+   "explode": [
+    150,
+    20,
+    75
+   ],
+   "geo": [
+    {
+     "call": "dsl_cartouche();",
+     "mat": "injection_diesel_filtre",
+     "label": "Élément filtrant plissé"
+    },
+    {
+     "call": "dsl_cartouche_flasques();",
+     "mat": "injection_diesel_flasque",
+     "label": "Élément filtrant plissé"
+    },
+    {
+     "call": "dsl_joint_couvercle();",
+     "mat": "caoutchouc",
+     "explode": [
+      150,
+      20,
+      130
+     ],
+     "label": "Joint de couvercle (fourni avec l’élément)"
+    }
+   ]
+  },
+  {
+   "id": "boitier_filtre",
+   "num": 12,
+   "libelle": "Boîtier, filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Boîtier complet avec décanteur",
+    "Couvercle seul"
+   ],
+   "precision": "Boîtier avec décanteur d’eau et vis de purge, couvercle vissé à embouts Ø 8 et purge d’air",
+   "qte": "1",
+   "position": "Compartiment moteur, côté gauche",
+   "conseil": "Joint de couvercle neuf à chaque changement de cartouche ; serrer le couvercle à la main puis au couple indiqué.",
+   "associees": [
+    "filtre",
+    "capteur_eau",
+    "rechauffeur"
+   ],
+   "explode": [
+    150,
+    20,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "dsl_boitier_filtre();",
+     "mat": "injection_diesel_boitier",
+     "label": "Bol et décanteur d’eau"
+    },
+    {
+     "call": "dsl_purge_filtre();",
+     "mat": "injection_diesel_connecteur",
+     "explode": [
+      150,
+      20,
+      -90
+     ],
+     "label": "Vis de purge d’eau"
+    },
+    {
+     "call": "dsl_couvercle_filtre();",
+     "mat": "injection_diesel_alu",
+     "explode": [
+      150,
+      20,
+      150
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "dsl_couvercle_vis();",
+     "mat": "injection_diesel_zingue",
+     "explode": [
+      150,
+      20,
+      180
+     ],
+     "label": "Couvercle"
+    }
+   ]
+  },
+  {
+   "id": "rechauffeur",
+   "num": 13,
+   "libelle": "Réchauffeur de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur, parfois avec le boîtier de filtre",
+   "sous_familles": [
+    "Élément chauffant de filtre",
+    "Réchauffeur en ligne"
+   ],
+   "precision": "Élément CTP 12 V, 150 à 300 W selon modèle, vissé dans le couvercle",
+   "qte": "1",
+   "position": "Couvercle du boîtier de filtre",
+   "conseil": "Démarrages difficiles par grand froid (paraffinage) : contrôler l'alimentation et la résistance du réchauffeur.",
+   "associees": [
+    "boitier_filtre",
+    "filtre"
+   ],
+   "explode": [
+    190,
+    20,
+    150
+   ],
+   "geo": [
+    {
+     "call": "dsl_rechauffeur();",
+     "mat": "injection_diesel_plastique"
+    },
+    {
+     "call": "dsl_rechauffeur_ecrou();",
+     "mat": "injection_diesel_zingue"
+    }
+   ]
+  },
+  {
+   "id": "capteur_eau",
+   "num": 14,
+   "libelle": "Capteur de présence d'eau, filtre à gazole",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur, parfois avec le filtre",
+   "sous_familles": [
+    "Capteur vissé au fond du décanteur"
+   ],
+   "precision": "Sonde à électrodes, connecteur 2 ou 3 broches, joint torique",
+   "qte": "1",
+   "position": "Fond du boîtier de filtre",
+   "conseil": "Témoin d'eau allumé : purger le décanteur avant tout diagnostic ; joint neuf à la repose.",
+   "associees": [
+    "boitier_filtre",
+    "filtre"
+   ],
+   "explode": [
+    150,
+    20,
+    -90
+   ],
+   "geo": [
+    {
+     "call": "dsl_capteur_eau();",
+     "mat": "injection_diesel_plastique"
+    },
+    {
+     "call": "dsl_capteur_eau_sondes();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "conduites_bp",
+   "num": 15,
+   "libelle": "Conduite de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
+   "sous_familles": [
+    "Conduite d'alimentation",
+    "Conduite de retour"
+   ],
+   "precision": "Tubes PA12 Ø 8 à 10 à raccords encliquetables",
+   "qte": "2 conduites d’aller + 2 de retour",
+   "position": "Aller : réservoir → filtre → pompe haute pression. Retour : pompe, rampe et injecteurs réunis dans une conduite commune vers le réservoir",
+   "conseil": "Après toute ouverture du circuit basse pression, amorcer (pompe de gavage ou poire) et purger l'air avant démarrage.",
+   "associees": [
+    "module",
+    "filtre",
+    "pompe_hp",
+    "retour_fuite",
+    "regulateur_rampe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dsl_conduites_aller();",
+     "mat": "injection_diesel_conduite",
+     "label": "Conduites d’alimentation (réservoir → filtre → pompe)"
+    },
+    {
+     "call": "dsl_conduites_retour();",
+     "mat": "injection_diesel_retour",
+     "label": "Conduites de retour (pompe et rampe → réservoir)"
+    },
+    {
+     "call": "dsl_conduites_raccords();",
+     "mat": "injection_diesel_raccord",
+     "label": "Raccords encliquetés et tés"
+    }
+   ]
+  },
+  {
+   "id": "module",
+   "num": 16,
+   "libelle": "Unité d'alimentation en carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
+   "sous_familles": [
+    "Module de jauge complet",
+    "Pompe seule",
+    "Jauge seule"
+   ],
+   "precision": "Pompe de gavage électrique, 3 à 6 bar selon système, bol, jauge et crépine ; embouts d'aller et de retour. Modèle représenté : module de jauge complet",
+   "qte": "1",
+   "position": "Dans le réservoir",
+   "conseil": "Joint de platine et bague neufs ; certains systèmes n'ont pas de pompe électrique (pompe de transfert intégrée à la pompe HP).",
+   "associees": [
+    "conduites_bp",
+    "filtre"
+   ],
+   "explode": [
+    0,
+    30,
+    160
+   ],
+   "geo": [
+    {
+     "call": "dsl_module_platine();",
+     "mat": "injection_diesel_plastique"
+    },
+    {
+     "call": "dsl_module_bague();",
+     "mat": "injection_diesel_zingue"
+    },
+    {
+     "call": "dsl_module_bol();",
+     "mat": "injection_diesel_pom"
+    },
+    {
+     "call": "dsl_module_pompe();",
+     "mat": "acier"
+    },
+    {
+     "call": "dsl_module_tete_pompe();",
+     "mat": "injection_diesel_connecteur"
+    },
+    {
+     "call": "dsl_module_jauge();",
+     "mat": "acier"
+    },
+    {
+     "call": "dsl_module_flotteur();",
+     "mat": "injection_diesel_connecteur"
+    },
+    {
+     "call": "dsl_module_crepine();",
+     "mat": "injection_diesel_crepine"
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 17,
+   "libelle": "Moteur et réservoir (contexte)",
+   "vendable": false,
+   "precision": "Culasse, haut du bloc, plaque de distribution et poulie simplifiés ; portion de réservoir rapprochée du moteur",
+   "position": "Compartiment moteur ; réservoir sous le plancher arrière en réalité",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dsl_moteur();",
+     "mat": "injection_diesel_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "dsl_couvre_culasse();",
+     "mat": "injection_diesel_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "dsl_distribution();",
+     "mat": "injection_diesel_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "dsl_poulie_pompe();",
+     "mat": "injection_diesel_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "dsl_support_filtre();",
+     "mat": "injection_diesel_contexte",
+     "label": "Support du filtre"
+    },
+    {
+     "call": "dsl_reservoir();",
+     "mat": "injection_diesel_reservoir",
+     "label": "Réservoir (portion)"
+    }
+   ]
+  }
+ ]
+}

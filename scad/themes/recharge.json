@@ -1,0 +1,567 @@
+{
+ "id": "recharge",
+ "titre": "Recharge",
+ "scad": "recharge.scad",
+ "camera": [
+  -0.55,
+  0.95,
+  0.6
+ ],
+ "materiaux": {
+  "recharge_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "recharge_peinture": {
+   "color": [
+    0.6,
+    0.035,
+    0.045
+   ],
+   "metalness": 0.45,
+   "roughness": 0.26,
+   "clearcoat": 1.0
+  },
+  "recharge_contact": {
+   "color": [
+    0.86,
+    0.86,
+    0.87
+   ],
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "recharge_plastique": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "recharge_cable": {
+   "color": [
+    0.16,
+    0.17,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "recharge_etiquette": {
+   "color": [
+    0.95,
+    0.78,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "recharge_contexte": {
+   "color": [
+    0.25,
+    0.26,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "trappe",
+   "num": 1,
+   "libelle": "Trappe de prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Trappe complète (godet, volet, charnière)",
+    "Volet seul (à peindre)",
+    "Poussoir / verrou de trappe"
+   ],
+   "precision": "Godet, volet, charnière et poussoir d'ouverture ; verrouillage du volet par la condamnation centralisée selon les modèles. Modèle représenté : volet à charnière latérale, ouverture par pression",
+   "qte": "1",
+   "position": "Aile arrière gauche (selon les constructeurs : aile avant, aile arrière droite ou face avant)",
+   "canal": "Réseau constructeur",
+   "conseil": "Volet souvent livré en apprêt, à peindre ; contrôler le drainage du godet (eau et gel bloquent le volet).",
+   "associees": [
+    "prise",
+    "capuchons"
+   ],
+   "explode": [
+    0,
+    170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rch_volet();",
+     "mat": "recharge_peinture",
+     "label": "Volet de trappe",
+     "explode": [
+      0,
+      330,
+      0
+     ]
+    },
+    {
+     "call": "rch_charniere();",
+     "mat": "plastique_noir",
+     "label": "Charnière",
+     "explode": [
+      0,
+      330,
+      0
+     ]
+    },
+    {
+     "call": "rch_godet();",
+     "mat": "recharge_plastique",
+     "label": "Godet (boîtier de trappe) et poussoir d'ouverture"
+    },
+    {
+     "call": "rch_verrou_trappe();",
+     "mat": "plastique_noir",
+     "label": "Verrou électrique de volet",
+     "explode": [
+      -150,
+      170,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capuchons",
+   "num": 2,
+   "libelle": "Capuchon de protection, prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Capuchon Type 2 (AC)",
+    "Capuchon DC (Combo 2)",
+    "Jeu de capuchons avec attache"
+   ],
+   "precision": "Bouchons caoutchouc de la partie Type 2 et des broches DC, reliés par une attache ; fournis avec la prise",
+   "qte": "1 jeu",
+   "position": "Dans la prise, derrière le volet",
+   "canal": "Réseau constructeur",
+   "conseil": "Un capuchon perdu laisse entrer eau et poussière dans les broches : le remplacer sans attendre.",
+   "associees": [
+    "prise",
+    "trappe"
+   ],
+   "explode": [
+    0,
+    290,
+    -150
+   ],
+   "geo": [
+    {
+     "call": "rch_capuchons();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "prise",
+   "num": 3,
+   "libelle": "Prise de charge, véhicule électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Prise Type 2 seule (AC)",
+    "Prise combinée Type 2 + CCS Combo 2",
+    "Prise avec faisceau intégré"
+   ],
+   "precision": "Prise combinée Type 2 (7 broches, AC jusqu'à 32 A triphasé) + CCS Combo 2 (2 broches DC, typiquement 200 à 250 A en continu, davantage en régime renforcé), 4 vis M6. Modèle représenté : prise combinée Type 2 + CCS Combo 2",
+   "qte": "1",
+   "position": "Derrière la trappe, vissée sur la caisse",
+   "canal": "Réseau constructeur ; pose réservée aux ateliers habilités",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Souvent livrée avec son faisceau (câbles DC et AC) : vérifier la longueur et les connecteurs. Contrôler l'échauffement des broches (traces brunes) avant de condamner le chargeur.",
+   "associees": [
+    "capuchons",
+    "actionneur",
+    "capteurs_temp",
+    "faisceau",
+    "trappe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rch_prise();",
+     "mat": "recharge_plastique",
+     "label": "Prise combinée Type 2 + CCS Combo 2"
+    },
+    {
+     "call": "rch_prise_contacts();",
+     "mat": "recharge_contact",
+     "label": "Prise combinée Type 2 + CCS Combo 2"
+    },
+    {
+     "call": "rch_prise_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de bride",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "rch_prise_vis();",
+     "mat": "acier",
+     "label": "Vis M6 de fixation (non fournies)",
+     "explode": [
+      0,
+      -70,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "actionneur",
+   "num": 4,
+   "libelle": "Actionneur de verrouillage, prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Actionneur de verrouillage (côté AC)",
+    "Câble de déverrouillage de secours"
+   ],
+   "precision": "Moteur 12 V à pêne qui verrouille la fiche pendant la charge, avec déverrouillage manuel de secours par câble",
+   "qte": "1",
+   "position": "Sur le corps de la prise, au-dessus de la partie Type 2",
+   "canal": "Réseau constructeur",
+   "conseil": "Fiche bloquée dans la prise : tirer le câble de secours (accès par le coffre ou le passage de roue selon modèle). Pièce 12 V montée sur la prise haute tension : suivre la procédure du constructeur pour la dépose.",
+   "associees": [
+    "prise"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "rch_actionneur();",
+     "mat": "plastique_noir",
+     "label": "Actionneur 12 V"
+    },
+    {
+     "call": "rch_actionneur_secours();",
+     "mat": "acier",
+     "label": "Câble de déverrouillage de secours",
+     "explode": [
+      0,
+      -40,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteurs_temp",
+   "num": 5,
+   "libelle": "Capteur de température, prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Sonde PT1000 (broches DC)",
+    "Chaîne de CTP (broches AC)"
+   ],
+   "precision": "Sondes PT1000 sur les broches DC, chaîne de CTP sur les broches AC ; la charge est réduite ou coupée si les broches chauffent",
+   "qte": "2 sondes DC + 1 chaîne AC",
+   "position": "À l'arrière des broches de la prise",
+   "canal": "Réseau constructeur, souvent livré avec la prise",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Souvent indissociable de la prise : vérifier la disponibilité seule. Charge limitée ou interrompue sans raison : mesurer la résistance des sondes à froid.",
+   "associees": [
+    "prise"
+   ],
+   "explode": [
+    0,
+    -40,
+    -110
+   ],
+   "geo": [
+    {
+     "call": "rch_capteurs_dc();",
+     "mat": "plastique_noir",
+     "label": "Sondes PT1000 des broches DC"
+    },
+    {
+     "call": "rch_capteurs_fils();",
+     "mat": "plastique_noir",
+     "label": "Sondes PT1000 des broches DC"
+    },
+    {
+     "call": "rch_capteur_ac();",
+     "mat": "plastique_noir",
+     "label": "Chaîne de CTP des broches AC",
+     "explode": [
+      0,
+      -40,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau",
+   "num": 6,
+   "libelle": "Faisceau de prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Faisceau DC (prise → batterie)",
+    "Faisceau AC (prise → chargeur)",
+    "Faisceau basse tension de prise"
+   ],
+   "precision": "Câbles DC 2 × 50 à 95 mm² vers la batterie, câble AC 4 × 6 mm² + terre vers le chargeur, gaine orange ; faisceau basse tension CP/PP, capteurs et actionneur",
+   "qte": "1",
+   "position": "De la prise vers la batterie (DC) et vers le chargeur embarqué (AC), le long du passage de roue et sous le plancher de coffre",
+   "canal": "Réseau constructeur seulement ; pas de réparation hors procédure du constructeur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Connecteurs verrouillés à double verrou ; ne jamais plier les câbles DC sous leur rayon minimal. Remplacer le faisceau au moindre défaut de gaine.",
+   "associees": [
+    "prise",
+    "filtre_entree",
+    "obc",
+    "capteurs_temp",
+    "actionneur"
+   ],
+   "explode": [
+    0,
+    -90,
+    -70
+   ],
+   "geo": [
+    {
+     "call": "rch_cables_dc();",
+     "mat": "recharge_ht_orange",
+     "label": "Câbles DC → batterie"
+    },
+    {
+     "call": "rch_faisceau_connecteur_dc();",
+     "mat": "recharge_ht_orange",
+     "label": "Câbles DC → batterie",
+     "explode": [
+      -40,
+      0,
+      -90
+     ]
+    },
+    {
+     "call": "rch_cable_ac();",
+     "mat": "recharge_ht_orange",
+     "label": "Câble AC → filtre d'entrée et chargeur"
+    },
+    {
+     "call": "rch_faisceau_connecteur_ac();",
+     "mat": "recharge_ht_orange",
+     "label": "Câble AC → filtre d'entrée et chargeur",
+     "explode": [
+      0,
+      0,
+      -70
+     ]
+    },
+    {
+     "call": "rch_faisceau_bt();",
+     "mat": "plastique_noir",
+     "label": "Faisceau basse tension (CP/PP, capteurs, actionneur)",
+     "explode": [
+      0,
+      -150,
+      -40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filtre_entree",
+   "num": 7,
+   "libelle": "Filtre d'entrée de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Filtre d'entrée séparé",
+    "Intégré au chargeur embarqué"
+   ],
+   "precision": "Filtre de compatibilité électromagnétique et de protection contre les surtensions, entre la prise et l'électronique de charge ; boîtier aluminium vissé. Modèle représenté : filtre séparé sur l'entrée AC du chargeur (intégré au chargeur sur d'autres véhicules)",
+   "qte": "0 à 1",
+   "position": "Entre le faisceau de prise et le chargeur embarqué",
+   "canal": "Réseau constructeur ; rechange indépendante annoncée depuis octobre 2025 pour quelques modèles",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Défaut de charge AC avec chargeur sain : penser au filtre d'entrée quand le véhicule en possède un séparé.",
+   "associees": [
+    "faisceau",
+    "obc"
+   ],
+   "explode": [
+    0,
+    90,
+    -200
+   ],
+   "geo": [
+    {
+     "call": "rch_filtre();",
+     "mat": "alu_fonderie"
+    }
+   ]
+  },
+  {
+   "id": "obc",
+   "num": 8,
+   "libelle": "Chargeur embarqué",
+   "vendable": true,
+   "sous_familles": [
+    "Chargeur embarqué seul",
+    "Chargeur et convertisseur DC/DC réunis dans un boîtier",
+    "Monophasé 7,4 kW / triphasé 11 ou 22 kW"
+   ],
+   "precision": "Convertit le courant alternatif du réseau en continu pour la batterie : 7,4 kW (monophasé), 11 kW (triphasé, le plus courant) ou 22 kW ; boîtier aluminium refroidi par liquide, 10 à 16 kg. Modèle représenté : chargeur seul refroidi par liquide",
+   "qte": "1",
+   "position": "Arrière droit sous le plancher de coffre (selon les constructeurs : compartiment avant, au-dessus du moteur)",
+   "canal": "Réseau constructeur, neuf ; rechange indépendante annoncée depuis fin 2025 pour quelques modèles ; ou réparation de la pièce du client",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Vidanger ou pincer le circuit de refroidissement avant dépose ; mise à jour logicielle et apprentissage au diagnostic après remplacement. Avant de condamner le chargeur, essayer une autre borne et un autre câble.",
+   "associees": [
+    "faisceau",
+    "filtre_entree",
+    "cable_obc",
+    "prise"
+   ],
+   "explode": [
+    0,
+    0,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "rch_obc();",
+     "mat": "alu_fonderie",
+     "label": "Chargeur"
+    },
+    {
+     "call": "rch_obc_etiquette();",
+     "mat": "recharge_etiquette",
+     "label": "Chargeur"
+    }
+   ]
+  },
+  {
+   "id": "cable_obc",
+   "num": 9,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Chargeur → batterie",
+    "Batterie → onduleur",
+    "Batterie → compresseur / chauffage"
+   ],
+   "precision": "Paire de câbles orange blindés 16 à 35 mm², connecteurs verrouillés avec boucle de détection d'ouverture. Modèle représenté : chargeur → batterie",
+   "qte": "1",
+   "position": "Sous le plancher, du chargeur au connecteur arrière de la batterie",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "associees": [
+    "obc"
+   ],
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "geo": [
+    {
+     "call": "rch_cable_obc();",
+     "mat": "recharge_ht_orange",
+     "label": "Câble chargeur → batterie"
+    },
+    {
+     "call": "rch_cable_obc_connecteurs();",
+     "mat": "recharge_ht_orange",
+     "label": "Câble chargeur → batterie"
+    }
+   ]
+  },
+  {
+   "id": "cable_mode3",
+   "num": 10,
+   "libelle": "Câble de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Mode 3 Type 2 → Type 2, monophasé",
+    "Mode 3 Type 2 → Type 2, triphasé",
+    "Mode 2 (prise domestique, boîtier de contrôle)",
+    "Câble spiralé / avec sac de rangement"
+   ],
+   "precision": "Mode 3 (borne), fiches Type 2 aux deux bouts, 5 à 10 m : monophasé 3,7 à 7,4 kW, triphasé 11 kW (16 A) ou 22 kW (32 A, 5 × 6 mm² + pilote). Mode 2 (prise domestique, boîtier de contrôle intégré) : environ 2 kW. Modèle représenté : mode 3 Type 2 → Type 2",
+   "qte": "1",
+   "position": "Rangé dans le coffre (ou sous le plancher de coffre)",
+   "canal": "Rechange indépendante (catalogues de pièces et d'accessoires de recharge)",
+   "conseil": "Choisir le courant et le nombre de phases selon le chargeur embarqué : un câble 32 A triphasé convient à tous, un câble 16 A monophasé limite la charge. Ne pas rouler sur les fiches ; contrôler les broches et la gaine.",
+   "associees": [
+    "prise"
+   ],
+   "explode": [
+    0,
+    0,
+    260
+   ],
+   "geo": [
+    {
+     "call": "rch_mode3_cable();",
+     "mat": "recharge_cable",
+     "label": "Câble"
+    },
+    {
+     "call": "rch_mode3_bouts();",
+     "mat": "recharge_cable",
+     "label": "Câble"
+    },
+    {
+     "call": "rch_mode3_fiche_vehicule();",
+     "mat": "plastique_noir",
+     "label": "Fiche côté véhicule",
+     "explode": [
+      0,
+      -150,
+      260
+     ]
+    },
+    {
+     "call": "rch_mode3_fiche_borne();",
+     "mat": "plastique_noir",
+     "label": "Fiche côté borne",
+     "explode": [
+      0,
+      150,
+      260
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 11,
+   "libelle": "Batterie de traction (contexte)",
+   "vendable": false,
+   "precision": "Extrémité arrière du pack avec ses embases de charge (DC et chargeur)",
+   "position": "Sous le plancher, entre les essieux",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rch_batterie();",
+     "mat": "recharge_contexte"
+    }
+   ]
+  }
+ ]
+}

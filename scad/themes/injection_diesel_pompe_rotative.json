@@ -1,0 +1,391 @@
+{
+ "id": "injection_diesel_pompe_rotative",
+ "titre": "Injection diesel à pompe rotative (ancienne génération)",
+ "scad": "injection_diesel_pompe_rotative.scad",
+ "camera": [
+  0.75,
+  -0.45,
+  0.5
+ ],
+ "materiaux": {
+  "injection_diesel_pompe_rotative_contexte": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.35
+  },
+  "injection_diesel_pompe_rotative_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "injection_diesel_pompe_rotative_filtre": {
+   "color": [
+    0.55,
+    0.56,
+    0.6
+   ],
+   "metalness": 0.6,
+   "roughness": 0.45
+  },
+  "injection_diesel_pompe_rotative_decanteur": {
+   "color": [
+    0.8,
+    0.82,
+    0.85
+   ],
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "opacity": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "retour_fuite",
+   "num": 1,
+   "libelle": "Conduite de retour de fuite, injecteurs",
+   "vendable": true,
+   "canal": "Rechange indépendante (au mètre ou en jeu)",
+   "sous_familles": [
+    "Tuyau de fuite caoutchouc",
+    "Raccords en T et bouchons"
+   ],
+   "precision": "Tuyau caoutchouc Ø intérieur 3 à 4 mm entre porte-injecteurs, retour vers le réservoir",
+   "qte": "1 jeu",
+   "position": "Têtes des porte-injecteurs",
+   "conseil": "Tuyaux durcis = suintements et prise d'air (démarrage difficile) : les remplacer tous ensemble.",
+   "associees": [
+    "porte_injecteurs",
+    "conduites_bp"
+   ],
+   "explode": [
+    0,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "dpr_retour_fuite();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "conduites_hp",
+   "num": 2,
+   "libelle": "Conduite haute pression, injection",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc, ou fabrication chez un spécialiste",
+   "sous_familles": [
+    "Jeu de conduites",
+    "Conduite par cylindre"
+   ],
+   "precision": "Tubes acier Ø 6 × 2 environ, de même longueur pour chaque cylindre, écrous à cône M12 à M14",
+   "qte": "4",
+   "position": "Sorties de la pompe → porte-injecteurs",
+   "conseil": "Ne pas tordre ni intervertir les conduites ; purger en desserrant les écrous côté injecteurs au démarreur.",
+   "associees": [
+    "pompe",
+    "porte_injecteurs"
+   ],
+   "explode": [
+    40,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "dpr_conduites_hp();",
+     "mat": "acier"
+    },
+    {
+     "call": "dpr_conduites_hp_ecrous();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "porte_injecteurs",
+   "num": 3,
+   "libelle": "Porte-injecteur",
+   "vendable": true,
+   "canal": "Échange standard (porte-injecteur reconditionné et taré) ou neuf, chez les spécialistes de l'injection et en rechange indépendante",
+   "sous_familles": [
+    "Porte-injecteur à un ressort",
+    "Porte-injecteur à deux ressorts",
+    "Neuf ou reconditionné"
+   ],
+   "precision": "Porte-injecteur mécanique vissé (six-pans 27 courant), tarage 110 à 150 bar selon moteur. Modèle représenté : à un ressort, vissé",
+   "qte": "4",
+   "position": "Vissés dans la culasse, côté avant",
+   "conseil": "Tarage et pulvérisation au banc ; rondelle pare-flamme et joint neufs, serrage au couple pour ne pas déformer le corps.",
+   "associees": [
+    "nez",
+    "rondelles",
+    "conduites_hp",
+    "retour_fuite"
+   ],
+   "explode": [
+    0,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "dpr_porte_injecteurs();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "nez",
+   "num": 4,
+   "libelle": "Nez d'injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (spécialistes de l'injection)",
+   "sous_familles": [
+    "Nez à téton (injection indirecte)",
+    "Nez à trous (injection directe)"
+   ],
+   "precision": "Nez à téton pour préchambre, monté au bas du porte-injecteur. Modèle représenté : à téton",
+   "qte": "4",
+   "position": "Préchambres de la culasse",
+   "conseil": "Nez usé ou qui goutte = fumée et cliquetis ; le remplacement impose de retarer le porte-injecteur au banc.",
+   "associees": [
+    "porte_injecteurs",
+    "rondelles"
+   ],
+   "explode": [
+    0,
+    0,
+    95
+   ],
+   "geo": [
+    {
+     "call": "dpr_nez();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "rondelles",
+   "num": 5,
+   "libelle": "Rondelle pare-flamme, porte-injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Rondelle pare-flamme",
+    "Joint cuivre de porte-injecteur"
+   ],
+   "precision": "Rondelle pare-flamme acier (sens de pose impératif) et joint cuivre sous l'écrou",
+   "qte": "4 + 4",
+   "position": "Puits de chaque porte-injecteur",
+   "conseil": "Toujours neuves ; respecter le sens de la rondelle pare-flamme (bombé vers l'injecteur selon constructeur).",
+   "associees": [
+    "porte_injecteurs",
+    "nez"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpr_rondelles_pareflamme();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Rondelles pare-flamme"
+    },
+    {
+     "call": "dpr_rondelles_cuivre();",
+     "mat": "injection_diesel_pompe_rotative_cuivre",
+     "explode": [
+      0,
+      0,
+      140
+     ],
+     "label": "Joints cuivre"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_stop",
+   "num": 6,
+   "libelle": "Électrovanne d'arrêt, pompe d'injection",
+   "vendable": true,
+   "canal": "Rechange indépendante (spécialistes de l'injection) ou réseau constructeur",
+   "sous_familles": [
+    "Électrovanne de stop 12 V"
+   ],
+   "precision": "Électrovanne 12 V vissée sur la tête hydraulique, borne à écrou",
+   "qte": "1",
+   "position": "Dessus de la tête hydraulique",
+   "conseil": "Moteur qui ne démarre pas ou ne s'arrête pas : contrôler l'alimentation et le déclic à la mise du contact ; joint neuf.",
+   "associees": [
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "dpr_electrovanne_stop();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 7,
+   "libelle": "Pompe d'injection",
+   "vendable": true,
+   "canal": "Échange standard (pompe reconditionnée contre l'ancienne) ou réparation au banc chez un spécialiste de l'injection ; pièce neuve selon disponibilité",
+   "sous_familles": [
+    "Rotative à piston axial (mécanique)",
+    "Rotative à piston axial à commande électronique",
+    "Rotative à pistons radiaux (électronique)"
+   ],
+   "precision": "Pompe distributrice entraînée par la courroie, 4 sorties, régulateur et correcteur d'avance intégrés, bride à boutonnières de calage. Modèle représenté : à piston axial mécanique",
+   "qte": "1",
+   "position": "Avant du bloc, côté distribution",
+   "conseil": "Caler la pompe (pige ou comparateur) à chaque dépose ; bouchonner toutes les sorties ; purger le circuit après repose.",
+   "associees": [
+    "electrovanne_stop",
+    "conduites_hp",
+    "conduites_bp",
+    "filtre"
+   ],
+   "explode": [
+    0,
+    130,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpr_pompe();",
+     "mat": "alu_fonderie"
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 8,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "Cartouche dans boîtier",
+    "Filtre vissé",
+    "Avec pompe d'amorçage manuelle"
+   ],
+   "precision": "Cartouche avec décanteur et vis de purge, tête à pompe d'amorçage manuelle",
+   "qte": "1",
+   "position": "Compartiment moteur",
+   "conseil": "Purger l'eau régulièrement ; après remplacement, amorcer à la pompe manuelle jusqu'à sortie sans bulles.",
+   "associees": [
+    "conduites_bp",
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpr_filtre_tete();",
+     "mat": "alu_fonderie",
+     "label": "Tête de filtre et pompe d'amorçage"
+    },
+    {
+     "call": "dpr_cartouche();",
+     "mat": "injection_diesel_pompe_rotative_filtre",
+     "explode": [
+      0,
+      0,
+      -120
+     ],
+     "label": "Cartouche"
+    },
+    {
+     "call": "dpr_decanteur();",
+     "mat": "injection_diesel_pompe_rotative_decanteur",
+     "explode": [
+      0,
+      0,
+      -200
+     ],
+     "label": "Décanteur et vis de purge"
+    }
+   ]
+  },
+  {
+   "id": "conduites_bp",
+   "num": 9,
+   "libelle": "Conduite de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (tuyau au mètre, raccords et joints) ou réseau constructeur",
+   "sous_familles": [
+    "Conduite d'alimentation",
+    "Conduite de retour"
+   ],
+   "precision": "Tuyaux caoutchouc ou PA Ø 8, raccords banjo sur la pompe",
+   "qte": "2",
+   "position": "Filtre → pompe ; pompe → réservoir",
+   "conseil": "Joints cuivre neufs sur les banjos ; une prise d'air côté aspiration provoque calages et démarrages difficiles.",
+   "associees": [
+    "filtre",
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpr_conduites_bp();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 10,
+   "libelle": "Culasse, bloc et poulie de pompe (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpr_moteur();",
+     "mat": "injection_diesel_pompe_rotative_contexte"
+    },
+    {
+     "call": "dpr_poulie();",
+     "mat": "acier"
+    }
+   ]
+  }
+ ]
+}

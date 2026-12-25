@@ -1,0 +1,3027 @@
+{
+ "id": "outillage_diagnostic",
+ "titre": "Diagnostic et mesure électrique",
+ "scad": "outillage_diagnostic.scad",
+ "camera": [
+  0.74,
+  0.1,
+  0.62
+ ],
+ "materiaux": {
+  "outillage_diagnostic_coque": {
+   "color": [
+    0.05,
+    0.053,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "outillage_diagnostic_coque_claire": {
+   "color": [
+    0.2,
+    0.215,
+    0.235
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "outillage_diagnostic_bouton": {
+   "color": [
+    0.15,
+    0.165,
+    0.185
+   ],
+   "metalness": 0.0,
+   "roughness": 0.33
+  },
+  "outillage_diagnostic_gaine_bleue": {
+   "color": [
+    0.012,
+    0.1,
+    0.33
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_gaine_jaune": {
+   "color": [
+    0.84,
+    0.56,
+    0.008
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_gaine_rouge": {
+   "color": [
+    0.47,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "outillage_diagnostic_gaine_ardoise": {
+   "color": [
+    0.07,
+    0.13,
+    0.175
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_accu": {
+   "color": [
+    0.06,
+    0.1,
+    0.2
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_circuit": {
+   "color": [
+    0.008,
+    0.16,
+    0.075
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "outillage_diagnostic_puce": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_etain": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_diagnostic_piste": {
+   "color": [
+    0.8,
+    0.58,
+    0.22
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_diagnostic_laiton": {
+   "color": [
+    0.83,
+    0.64,
+    0.3
+   ],
+   "metalness": 0.95,
+   "roughness": 0.28
+  },
+  "outillage_diagnostic_cuivre": {
+   "color": [
+    0.8,
+    0.42,
+    0.24
+   ],
+   "metalness": 0.95,
+   "roughness": 0.28
+  },
+  "outillage_diagnostic_nickel": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.24
+  },
+  "outillage_diagnostic_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "outillage_diagnostic_tole": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_diagnostic_noyau": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_ceramique": {
+   "color": [
+    0.92,
+    0.91,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3
+  },
+  "outillage_diagnostic_capot": {
+   "color": [
+    0.5,
+    0.11,
+    0.004
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39
+  },
+  "outillage_diagnostic_ecran": {
+   "color": [
+    0.006,
+    0.008,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "outillage_diagnostic_fond_lcd": {
+   "color": [
+    0.6,
+    0.68,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "lueur": [
+    0.1,
+    0.13,
+    0.1
+   ]
+  },
+  "outillage_diagnostic_iso_rouge": {
+   "color": [
+    0.5,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_iso_noir": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_cable_rouge": {
+   "color": [
+    0.45,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_cable_noir": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_prise": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "outillage_diagnostic_manche": {
+   "color": [
+    0.85,
+    0.36,
+    0.03
+   ],
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "opacity": 0.5
+  },
+  "outillage_diagnostic_verre": {
+   "color": [
+    0.9,
+    0.96,
+    1.0
+   ],
+   "metalness": 0.0,
+   "roughness": 0.06,
+   "opacity": 0.25
+  },
+  "outillage_diagnostic_etiquette_grise": {
+   "color": [
+    0.72,
+    0.74,
+    0.76
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_etiquette_verte": {
+   "color": [
+    0.06,
+    0.45,
+    0.2
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_diagnostic_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_diagnostic_e_blanc": {
+   "color": [
+    0.522,
+    0.528,
+    0.533
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.451,
+    0.461,
+    0.47
+   ]
+  },
+  "outillage_diagnostic_e_gris": {
+   "color": [
+    0.303,
+    0.341,
+    0.385
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.151,
+    0.192,
+    0.245
+   ]
+  },
+  "outillage_diagnostic_e_vert": {
+   "color": [
+    0.11,
+    0.468,
+    0.231
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.02,
+    0.361,
+    0.088
+   ]
+  },
+  "outillage_diagnostic_e_ambre": {
+   "color": [
+    0.55,
+    0.341,
+    0.066
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.5,
+    0.192,
+    0.007
+   ]
+  },
+  "outillage_diagnostic_e_bleu": {
+   "color": [
+    0.044,
+    0.165,
+    0.374
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.003,
+    0.045,
+    0.231
+   ]
+  },
+  "outillage_diagnostic_e_cyan": {
+   "color": [
+    0.11,
+    0.413,
+    0.522
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.02,
+    0.281,
+    0.451
+   ]
+  },
+  "outillage_diagnostic_e_fond": {
+   "color": [
+    0.05,
+    0.072,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.004,
+    0.008,
+    0.02
+   ]
+  },
+  "outillage_diagnostic_e_grille": {
+   "color": [
+    0.099,
+    0.127,
+    0.154
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.016,
+    0.026,
+    0.039
+   ]
+  },
+  "outillage_diagnostic_e_cylindre": {
+   "color": [
+    0.165,
+    0.176,
+    0.193
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.045,
+    0.051,
+    0.061
+   ]
+  },
+  "outillage_diagnostic_e_piston": {
+   "color": [
+    0.275,
+    0.231,
+    0.187
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.125,
+    0.088,
+    0.058
+   ]
+  },
+  "outillage_diagnostic_e_suie": {
+   "color": [
+    0.066,
+    0.055,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.007,
+    0.005,
+    0.004
+   ]
+  },
+  "outillage_diagnostic_fil_noir": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_diagnostic_fil_marron": {
+   "color": [
+    0.32,
+    0.17,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_diagnostic_fil_jaune": {
+   "color": [
+    0.9,
+    0.72,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_diagnostic_fil_vert": {
+   "color": [
+    0.06,
+    0.45,
+    0.16
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_diagnostic_fil_gris": {
+   "color": [
+    0.5,
+    0.52,
+    0.55
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_diagnostic_fil_rouge": {
+   "color": [
+    0.7,
+    0.05,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  }
+ },
+ "pieces": [
+  {
+   "id": "interface_obd",
+   "libelle": "Interface de diagnostic OBD",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Lecteur de codes autonome (fonctions OBD réglementaires)",
+    "Interface multimarque Bluetooth, Wi-Fi ou USB",
+    "Interface compatible CAN FD et DoIP (véhicules récents)",
+    "Interface J2534 (PassThru) pour la reprogrammation"
+   ],
+   "precision": "Relie la prise de diagnostic à 16 broches (SAE J1962, ISO 15031-3) à la tablette ou à l'ordinateur. Broches normalisées : 4 et 5 masses, 6 et 14 CAN haut et bas (ISO 15765-4), 7 et 15 lignes K et L (ISO 9141-2, ISO 14230-4), 2 et 10 bus J1850 (véhicules américains), 16 positif permanent de la batterie ; les autres sont laissées au constructeur, et certains véhicules récents y font passer l'Ethernet de diagnostic (DoIP). Modèle représenté : type A, 12 V, languette centrale continue ; le type B (24 V) a une languette interrompue",
+   "qte": "1 par poste de diagnostic",
+   "position": "Prise OBD de l'habitacle, à portée de main du conducteur, le plus souvent sous la planche de bord",
+   "conseil": "Brancher contact coupé, sans forcer ni tirer sur les fils de la prise. Témoins éteints : contrôler d'abord le fusible de la prise et le positif en broche 16. Ne pas laisser l'interface branchée sur un véhicule stationné : elle peut décharger la batterie.",
+   "associees": [
+    "tablette",
+    "mainteneur_tension"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_interface_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Demi-coque inférieure"
+    },
+    {
+     "call": "odg_interface_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      150.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte et transmetteurs de bus"
+    },
+    {
+     "call": "odg_interface_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      150.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte et transmetteurs de bus"
+    },
+    {
+     "call": "odg_interface_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      150.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte et transmetteurs de bus"
+    },
+    {
+     "call": "odg_interface_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      150.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte et transmetteurs de bus"
+    },
+    {
+     "call": "odg_interface_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      95.0
+     ],
+     "label": "Demi-coque supérieure et témoins"
+    },
+    {
+     "call": "odg_interface_bandeau();",
+     "mat": "outillage_diagnostic_gaine_bleue",
+     "explode": [
+      150.0,
+      0.0,
+      95.0
+     ],
+     "label": "Demi-coque supérieure et témoins"
+    },
+    {
+     "call": "odg_interface_texte();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      150.0,
+      0.0,
+      95.0
+     ],
+     "label": "Demi-coque supérieure et témoins"
+    },
+    {
+     "call": "odg_interface_led();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      150.0,
+      0.0,
+      95.0
+     ],
+     "label": "Demi-coque supérieure et témoins"
+    },
+    {
+     "call": "odg_interface_fiche();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche J1962 à 16 broches"
+    },
+    {
+     "call": "odg_interface_lames();",
+     "mat": "outillage_diagnostic_laiton",
+     "explode": [
+      192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche J1962 à 16 broches"
+    },
+    {
+     "call": "odg_interface_prise();",
+     "mat": "outillage_diagnostic_prise",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_noir();",
+     "mat": "outillage_diagnostic_fil_noir",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_marron();",
+     "mat": "outillage_diagnostic_fil_marron",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_jaune();",
+     "mat": "outillage_diagnostic_fil_jaune",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_vert();",
+     "mat": "outillage_diagnostic_fil_vert",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_gris();",
+     "mat": "outillage_diagnostic_fil_gris",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_fil_rouge();",
+     "mat": "outillage_diagnostic_fil_rouge",
+     "explode": [
+      238.0,
+      0.0,
+      0.0
+     ],
+     "label": "Prise du véhicule (type A, 12 V)"
+    },
+    {
+     "call": "odg_interface_carte_fond();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_encre();",
+     "mat": "outillage_diagnostic_encre",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_gris();",
+     "mat": "outillage_diagnostic_etiquette_grise",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_noir();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_clair();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_jaune();",
+     "mat": "outillage_diagnostic_gaine_jaune",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_bleu();",
+     "mat": "outillage_diagnostic_gaine_bleue",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_vert();",
+     "mat": "outillage_diagnostic_etiquette_verte",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    },
+    {
+     "call": "odg_interface_carte_c_rouge();",
+     "mat": "outillage_diagnostic_iso_rouge",
+     "explode": [
+      220.0,
+      0.0,
+      0.0
+     ],
+     "label": "Aide-mémoire du brochage"
+    }
+   ],
+   "num": 1,
+   "ancre": [
+    0,
+    -32,
+    12
+   ]
+  },
+  {
+   "id": "tablette",
+   "libelle": "Tablette de diagnostic multimarque",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Tablette avec interface sans fil séparée",
+    "Tablette avec interface intégrée (câble OBD)",
+    "Valise constructeur (accès par abonnement)",
+    "Logiciel de diagnostic sur ordinateur"
+   ],
+   "precision": "Lit et efface les codes défaut, affiche les paramètres en direct, commande les actionneurs et lance les apprentissages. Écran représenté : P0301, raté d'allumage détecté sur le cylindre 1, et P0420, efficacité du catalyseur sous le seuil sur la rangée 1 (codes SAE J2012, ISO 15031-6) ; les ratés se concentrent bien sur le cylindre 1, et du carburant imbrûlé peut endommager le catalyseur. Écran de 8 à 13 pouces selon les modèles",
+   "qte": "1 par poste de diagnostic, avec les mises à jour du logiciel",
+   "position": "Poste de travail, reliée à l'interface de diagnostic",
+   "conseil": "Un code défaut désigne un circuit ou un symptôme, pas forcément la pièce à remplacer : contrôler avant de commander. Enregistrer les codes et les valeurs figées avant tout effacement. L'accès à certains calculateurs récents demande une authentification auprès du constructeur.",
+   "associees": [
+    "interface_obd",
+    "oscilloscope"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_tablette_gaine();",
+     "mat": "outillage_diagnostic_gaine_bleue",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine antichoc surmoulée"
+    },
+    {
+     "call": "odg_tablette_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -170.0,
+      0.0,
+      50.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_tablette_accu();",
+     "mat": "outillage_diagnostic_accu",
+     "explode": [
+      -176.0,
+      0.0,
+      82.0
+     ],
+     "label": "Accumulateur lithium-ion"
+    },
+    {
+     "call": "odg_tablette_accu_b();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      -176.0,
+      0.0,
+      82.0
+     ],
+     "label": "Accumulateur lithium-ion"
+    },
+    {
+     "call": "odg_tablette_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      -186.0,
+      0.0,
+      118.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_tablette_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      -186.0,
+      0.0,
+      118.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_tablette_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      -186.0,
+      0.0,
+      118.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_tablette_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      -186.0,
+      0.0,
+      118.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_tablette_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_bleu();",
+     "mat": "outillage_diagnostic_e_bleu",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_fond();",
+     "mat": "outillage_diagnostic_e_fond",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_ambre();",
+     "mat": "outillage_diagnostic_e_ambre",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_t_gris();",
+     "mat": "outillage_diagnostic_e_gris",
+     "explode": [
+      -200.0,
+      0.0,
+      158.0
+     ],
+     "label": "Écran tactile"
+    },
+    {
+     "call": "odg_tablette_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -262.0,
+      0.0,
+      240.0
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "odg_tablette_touche();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -262.0,
+      0.0,
+      240.0
+     ],
+     "label": "Façade"
+    }
+   ],
+   "num": 2,
+   "ancre": [
+    -75,
+    -120,
+    12
+   ]
+  },
+  {
+   "id": "multimetre",
+   "libelle": "Multimètre numérique",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Multimètre automobile (régime, rapport cyclique, température)",
+    "Multimètre TRMS CAT III 1000 V / CAT IV 600 V",
+    "Multimètre et contrôleur d'isolement pour véhicule électrique"
+   ],
+   "precision": "Mesure tensions, courants, résistances et continuité. Écran représenté : 12,64 V continus, batterie au repos bien chargée. Repères du boîtier : CAT III 1000 V (circuits de distribution du bâtiment) et CAT IV 600 V (origine de l'installation), catégories de la série IEC 61010 ; elles disent la surtension supportée, pas seulement la tension affichable. Deux fusibles à haut pouvoir de coupure protègent les entrées de courant",
+   "qte": "1 par technicien",
+   "position": "Établi ou servante",
+   "conseil": "Un multimètre ordinaire ne suffit pas sur la haute tension d'un véhicule électrique : il faut un appareil et des cordons au moins CAT III 1000 V, des gants isolants, l'habilitation NF C 18-550, et un vérificateur d'absence de tension conforme à l'EN 61243-3 pour la mise en sécurité. Ne jamais mesurer une tension avec le cordon sur une entrée de courant : c'est un court-circuit. Remplacer un fusible par le même type et la même tension.",
+   "associees": [
+    "cordons",
+    "pince_amperemetrique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_multimetre_gaine();",
+     "mat": "outillage_diagnostic_gaine_jaune",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine antichoc surmoulée"
+    },
+    {
+     "call": "odg_multimetre_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      45.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_multimetre_trappe();",
+     "mat": "outillage_diagnostic_coque_claire",
+     "explode": [
+      150.0,
+      0.0,
+      22.0
+     ],
+     "label": "Trappe de pile"
+    },
+    {
+     "call": "odg_multimetre_pile();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      150.0,
+      -78.0,
+      62.0
+     ],
+     "label": "Pile 9 V (6LR61)"
+    },
+    {
+     "call": "odg_multimetre_pile_b();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      150.0,
+      -78.0,
+      62.0
+     ],
+     "label": "Pile 9 V (6LR61)"
+    },
+    {
+     "call": "odg_multimetre_pile_c();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      150.0,
+      -78.0,
+      62.0
+     ],
+     "label": "Pile 9 V (6LR61)"
+    },
+    {
+     "call": "odg_multimetre_fus();",
+     "mat": "outillage_diagnostic_ceramique",
+     "explode": [
+      156.0,
+      60.0,
+      75.0
+     ],
+     "label": "Fusibles à haut pouvoir de coupure"
+    },
+    {
+     "call": "odg_multimetre_fus_m();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      156.0,
+      60.0,
+      75.0
+     ],
+     "label": "Fusibles à haut pouvoir de coupure"
+    },
+    {
+     "call": "odg_multimetre_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      142.0,
+      0.0,
+      95.0
+     ],
+     "label": "Carte et contacts du sélecteur"
+    },
+    {
+     "call": "odg_multimetre_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      142.0,
+      0.0,
+      95.0
+     ],
+     "label": "Carte et contacts du sélecteur"
+    },
+    {
+     "call": "odg_multimetre_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      142.0,
+      0.0,
+      95.0
+     ],
+     "label": "Carte et contacts du sélecteur"
+    },
+    {
+     "call": "odg_multimetre_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      142.0,
+      0.0,
+      95.0
+     ],
+     "label": "Carte et contacts du sélecteur"
+    },
+    {
+     "call": "odg_multimetre_dalle();",
+     "mat": "outillage_diagnostic_fond_lcd",
+     "explode": [
+      154.0,
+      0.0,
+      122.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_multimetre_t_lcd();",
+     "mat": "outillage_diagnostic_encre",
+     "explode": [
+      154.0,
+      0.0,
+      122.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_multimetre_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      52.0,
+      0.0,
+      222.0
+     ],
+     "label": "Façade et douilles de sécurité"
+    },
+    {
+     "call": "odg_multimetre_marques();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      52.0,
+      0.0,
+      222.0
+     ],
+     "label": "Façade et douilles de sécurité"
+    },
+    {
+     "call": "odg_multimetre_douilles();",
+     "mat": "outillage_diagnostic_iso_rouge",
+     "explode": [
+      52.0,
+      0.0,
+      222.0
+     ],
+     "label": "Façade et douilles de sécurité"
+    },
+    {
+     "call": "odg_multimetre_douille_n();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      52.0,
+      0.0,
+      222.0
+     ],
+     "label": "Façade et douilles de sécurité"
+    },
+    {
+     "call": "odg_multimetre_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      52.0,
+      0.0,
+      222.0
+     ],
+     "label": "Façade et douilles de sécurité"
+    },
+    {
+     "call": "odg_multimetre_bouton();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      52.0,
+      0.0,
+      262.0
+     ],
+     "label": "Sélecteur rotatif"
+    },
+    {
+     "call": "odg_multimetre_repere();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      52.0,
+      0.0,
+      262.0
+     ],
+     "label": "Sélecteur rotatif"
+    }
+   ],
+   "num": 3,
+   "ancre": [
+    168,
+    -346,
+    20
+   ]
+  },
+  {
+   "id": "cordons",
+   "libelle": "Jeu de cordons et pointes de touche",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pointes de touche à capuchon CAT III / CAT IV",
+    "Pinces crocodile isolées",
+    "Aiguilles de piquage arrière de connecteur",
+    "Grippe-fils et rallonges"
+   ],
+   "precision": "Deux cordons souples à gaine de silicone ou de PVC, fiches de sécurité de 4 mm à fourreau et pointes à garde anti-glissement. Pour la CAT III et la CAT IV, la partie métallique découverte ne dépasse pas 4 mm (IEC 61010-031), comme sur le modèle représenté",
+   "qte": "1 jeu par multimètre",
+   "position": "Bornes COM et V Ω du multimètre",
+   "conseil": "La catégorie de l'ensemble est celle de l'élément le plus faible, cordon, pointe ou appareil. Contrôler les cordons en continuité et à l'œil avant l'emploi, et les jeter si la gaine est entaillée. Mesurer par l'arrière du connecteur : ne pas percer un isolant ni écarter une cosse femelle avec la pointe.",
+   "associees": [
+    "multimetre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_multimetre_iso_rouge();",
+     "mat": "outillage_diagnostic_iso_rouge",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon rouge"
+    },
+    {
+     "call": "odg_multimetre_cable_rouge();",
+     "mat": "outillage_diagnostic_cable_rouge",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon rouge"
+    },
+    {
+     "call": "odg_multimetre_metal_rouge();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon rouge"
+    },
+    {
+     "call": "odg_multimetre_iso_noir();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon noir"
+    },
+    {
+     "call": "odg_multimetre_cable_noir();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon noir"
+    },
+    {
+     "call": "odg_multimetre_metal_noir();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon noir"
+    }
+   ],
+   "num": 4,
+   "ancre": [
+    261,
+    -262,
+    14
+   ]
+  },
+  {
+   "id": "pince_amperemetrique",
+   "libelle": "Pince ampèremétrique",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pince multimètre courant continu et alternatif (effet Hall)",
+    "Pince de faible courant pour courant de fuite (résolution de 1 à 10 mA)",
+    "Pince adaptateur pour oscilloscope ou multimètre",
+    "Pince à courant alternatif seul (transformateur)"
+   ],
+   "precision": "Mesure un courant sans ouvrir le circuit. Le noyau feuilleté des mâchoires canalise le champ magnétique du conducteur vers un capteur à effet Hall logé dans l'entrefer, ce qui permet la mesure en continu. Écran représenté : 0,03 A, soit 30 mA de consommation en veille ; quelques dizaines de milliampères au plus sont un ordre de grandeur courant une fois tous les calculateurs endormis",
+   "qte": "1 par atelier",
+   "position": "Autour d'un seul câble (câble de batterie, démarreur, alternateur)",
+   "conseil": "Entourer un seul conducteur : l'aller et le retour ensemble s'annulent. Faire le zéro mâchoires fermées, près du point de mesure, et respecter le sens de la flèche. Choisir une pince pour courant continu : un modèle à transformateur ne lit que l'alternatif. Pour une consommation de veille, attendre l'endormissement des calculateurs.",
+   "associees": [
+    "multimetre",
+    "testeur_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_pince_gaine();",
+     "mat": "outillage_diagnostic_gaine_rouge",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine surmoulée"
+    },
+    {
+     "call": "odg_pince_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      38.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_pince_accu();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      150.0,
+      0.0,
+      54.0
+     ],
+     "label": "Piles"
+    },
+    {
+     "call": "odg_pince_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      144.0,
+      0.0,
+      80.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_pince_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      144.0,
+      0.0,
+      80.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_pince_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      144.0,
+      0.0,
+      80.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_pince_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      144.0,
+      0.0,
+      80.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_pince_dalle();",
+     "mat": "outillage_diagnostic_fond_lcd",
+     "explode": [
+      144.0,
+      0.0,
+      108.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_pince_t_lcd();",
+     "mat": "outillage_diagnostic_encre",
+     "explode": [
+      144.0,
+      0.0,
+      108.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_pince_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      136.0,
+      0.0,
+      165.0
+     ],
+     "label": "Façade et sélecteur"
+    },
+    {
+     "call": "odg_pince_marques();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      136.0,
+      0.0,
+      165.0
+     ],
+     "label": "Façade et sélecteur"
+    },
+    {
+     "call": "odg_pince_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      136.0,
+      0.0,
+      165.0
+     ],
+     "label": "Façade et sélecteur"
+    },
+    {
+     "call": "odg_pince_bouton();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      136.0,
+      0.0,
+      165.0
+     ],
+     "label": "Façade et sélecteur"
+    },
+    {
+     "call": "odg_pince_repere();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      136.0,
+      0.0,
+      165.0
+     ],
+     "label": "Façade et sélecteur"
+    },
+    {
+     "call": "odg_pince_mors_d();",
+     "mat": "outillage_diagnostic_gaine_rouge",
+     "explode": [
+      20.0,
+      38.0,
+      45.0
+     ],
+     "label": "Mâchoires isolantes"
+    },
+    {
+     "call": "odg_pince_mors_g();",
+     "mat": "outillage_diagnostic_gaine_rouge",
+     "explode": [
+      20.0,
+      -38.0,
+      45.0
+     ],
+     "label": "Mâchoires isolantes"
+    },
+    {
+     "call": "odg_pince_noyau();",
+     "mat": "outillage_diagnostic_noyau",
+     "explode": [
+      20.0,
+      0.0,
+      110.0
+     ],
+     "label": "Noyau magnétique feuilleté"
+    },
+    {
+     "call": "odg_pince_hall();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      38.0,
+      0.0,
+      140.0
+     ],
+     "label": "Capteur à effet Hall (dans l'entrefer)"
+    },
+    {
+     "call": "odg_pince_levier();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      150.0,
+      -26.0,
+      0.0
+     ],
+     "label": "Levier d'ouverture"
+    }
+   ],
+   "num": 5,
+   "ancre": [
+    175,
+    -174.4,
+    18
+   ]
+  },
+  {
+   "id": "oscilloscope",
+   "libelle": "Oscilloscope automobile",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Tablette oscilloscope 2 ou 4 voies",
+    "Boîtier USB relié à un ordinateur",
+    "Module oscilloscope d'une tablette de diagnostic"
+   ],
+   "precision": "Montre la forme d'un signal dans le temps, là où un multimètre n'affiche qu'une moyenne : capteurs, injecteurs, bobines, bus CAN. Écran représenté, à 2 ms par division : capteur de régime inductif sur couronne 60 - 2 dents (trou des deux dents manquantes) et capteur d'arbre à cames à effet Hall en créneaux. Entrées BNC isolées ou à masse commune selon les modèles",
+   "qte": "1 par atelier",
+   "position": "Sur le circuit à contrôler, masse du véhicule et sortie du capteur",
+   "conseil": "Vérifier la tension maximale d'entrée : l'allumage et les injecteurs produisent des pointes de plusieurs centaines de volts ou plus, d'où une sonde atténuatrice ou une pince capacitive. Ne jamais brancher une sonde ordinaire sur la haute tension d'un véhicule électrique : il faut une sonde différentielle de catégorie adaptée.",
+   "associees": [
+    "tablette",
+    "pince_amperemetrique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_oscillo_gaine();",
+     "mat": "outillage_diagnostic_gaine_ardoise",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine antichoc surmoulée"
+    },
+    {
+     "call": "odg_oscillo_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -170.0,
+      0.0,
+      50.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_oscillo_accu();",
+     "mat": "outillage_diagnostic_accu",
+     "explode": [
+      -170.0,
+      0.0,
+      50.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_oscillo_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_bnc();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_bnc_i();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      -182.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte d'acquisition et entrées BNC"
+    },
+    {
+     "call": "odg_oscillo_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_t_grille();",
+     "mat": "outillage_diagnostic_e_grille",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_t_ambre();",
+     "mat": "outillage_diagnostic_e_ambre",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_t_cyan();",
+     "mat": "outillage_diagnostic_e_cyan",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      -196.0,
+      0.0,
+      145.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_oscillo_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -254.0,
+      0.0,
+      225.0
+     ],
+     "label": "Façade et commandes"
+    },
+    {
+     "call": "odg_oscillo_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -254.0,
+      0.0,
+      225.0
+     ],
+     "label": "Façade et commandes"
+    },
+    {
+     "call": "odg_oscillo_molette();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -254.0,
+      0.0,
+      225.0
+     ],
+     "label": "Façade et commandes"
+    },
+    {
+     "call": "odg_oscillo_s_bnc();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      -170.0,
+      40.0,
+      30.0
+     ],
+     "label": "Sonde de mesure et pince de masse"
+    },
+    {
+     "call": "odg_oscillo_s_cable();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      -170.0,
+      40.0,
+      30.0
+     ],
+     "label": "Sonde de mesure et pince de masse"
+    },
+    {
+     "call": "odg_oscillo_s_corps();",
+     "mat": "outillage_diagnostic_gaine_ardoise",
+     "explode": [
+      -170.0,
+      40.0,
+      30.0
+     ],
+     "label": "Sonde de mesure et pince de masse"
+    },
+    {
+     "call": "odg_oscillo_s_pointe();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      -170.0,
+      40.0,
+      30.0
+     ],
+     "label": "Sonde de mesure et pince de masse"
+    },
+    {
+     "call": "odg_oscillo_s_iso();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -170.0,
+      40.0,
+      30.0
+     ],
+     "label": "Sonde de mesure et pince de masse"
+    }
+   ],
+   "num": 6,
+   "ancre": [
+    -82,
+    190,
+    14
+   ]
+  },
+  {
+   "id": "testeur_batterie",
+   "libelle": "Testeur de batterie",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Testeur par conductance (batteries plomb, EFB, AGM, gel)",
+    "Testeur avec contrôle du démarreur et de l'alternateur",
+    "Testeur avec imprimante",
+    "Testeur à décharge (résistance de charge)"
+   ],
+   "precision": "Évalue une batterie de 12 V par sa conductance, sans la décharger, et la compare au courant de démarrage à froid inscrit sur l'étiquette. Chaque pince réunit deux fils séparés, l'un pour le courant et l'autre pour la mesure, afin que la résistance des câbles ne fausse pas le résultat. Écran représenté : 12,64 V, 612 A mesurés pour 660 A EN inscrits, soit 92 % de santé",
+   "qte": "1 par atelier",
+   "position": "Bornes de la batterie de 12 V",
+   "conseil": "Choisir la bonne technologie (plomb, EFB, AGM) et la bonne norme (EN, SAE, DIN) avant le test. Après un trajet ou une charge, allumer les feux un court moment puis laisser reposer, pour éliminer la charge de surface. Pinces sur le plomb des bornes, pas sur les vis. Ne convient pas à la batterie de traction.",
+   "associees": [
+    "mainteneur_tension",
+    "pince_amperemetrique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_batterie_gaine();",
+     "mat": "outillage_diagnostic_gaine_rouge",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine surmoulée"
+    },
+    {
+     "call": "odg_batterie_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      45.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_batterie_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      150.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "odg_batterie_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      150.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "odg_batterie_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      150.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "odg_batterie_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      150.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "odg_batterie_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      136.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_batterie_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      136.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_batterie_t_noir_t();",
+     "mat": "outillage_diagnostic_encre",
+     "explode": [
+      136.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_batterie_t_gris();",
+     "mat": "outillage_diagnostic_e_gris",
+     "explode": [
+      136.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_batterie_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      136.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "odg_batterie_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      70.0,
+      0.0,
+      196.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "odg_batterie_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      70.0,
+      0.0,
+      196.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "odg_batterie_manchon();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et manchon"
+    },
+    {
+     "call": "odg_batterie_gaine_c();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et manchon"
+    },
+    {
+     "call": "odg_batterie_p_metal_rouge();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_axe_rouge();",
+     "mat": "acier_poli",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_iso_rouge();",
+     "mat": "outillage_diagnostic_iso_rouge",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_cable_rouge();",
+     "mat": "outillage_diagnostic_cable_rouge",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_metal_noir();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noir à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_axe_noir();",
+     "mat": "acier_poli",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noir à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_iso_noir();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noir à quatre fils"
+    },
+    {
+     "call": "odg_batterie_p_cable_noir();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      180.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noir à quatre fils"
+    }
+   ],
+   "num": 7,
+   "ancre": [
+    130,
+    -511,
+    14
+   ]
+  },
+  {
+   "id": "lampe_temoin",
+   "libelle": "Lampe témoin 12 V",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Lampe à ampoule (6 à 24 V)",
+    "Testeur à DEL à faible courant",
+    "Testeur de circuit alimenté, avec injection de tension"
+   ],
+   "precision": "Contrôle rapide de la présence d'un positif ou d'une masse : la pince va à la masse, la pointe touche le point à vérifier et l'ampoule s'allume. L'ampoule tire de l'ordre de 0,1 à 0,3 A : elle charge vraiment le circuit et révèle un mauvais contact qu'un multimètre peut laisser passer",
+   "qte": "1 par technicien",
+   "position": "Fusibles, relais, faisceaux de 12 V",
+   "conseil": "Réserver l'ampoule aux circuits de puissance simples : son courant peut endommager la sortie d'un calculateur, à contrôler plutôt au multimètre ou au testeur à DEL. Jamais sur un circuit d'airbag ou de prétensionneur (risque de déclenchement), ni sur la haute tension.",
+   "associees": [
+    "multimetre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_lampe_manche();",
+     "mat": "outillage_diagnostic_manche",
+     "explode": [
+      110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Manche transparent"
+    },
+    {
+     "call": "odg_lampe_pointe();",
+     "mat": "acier_poli",
+     "explode": [
+      65.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pointe d'acier"
+    },
+    {
+     "call": "odg_lampe_culot();",
+     "mat": "outillage_diagnostic_laiton",
+     "explode": [
+      110.0,
+      0.0,
+      42.0
+     ],
+     "label": "Ampoule 12 V (culot à vis)"
+    },
+    {
+     "call": "odg_lampe_verre();",
+     "mat": "outillage_diagnostic_e_ambre",
+     "explode": [
+      110.0,
+      0.0,
+      42.0
+     ],
+     "label": "Ampoule 12 V (culot à vis)"
+    },
+    {
+     "call": "odg_lampe_ressort();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      110.0,
+      0.0,
+      80.0
+     ],
+     "label": "Ressort de contact"
+    },
+    {
+     "call": "odg_lampe_bouchon();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      138.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon et pince de masse"
+    },
+    {
+     "call": "odg_lampe_cordon();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      138.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon et pince de masse"
+    },
+    {
+     "call": "odg_lampe_croco();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      138.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon et pince de masse"
+    },
+    {
+     "call": "odg_lampe_croco_i();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      138.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon et pince de masse"
+    }
+   ],
+   "num": 8,
+   "ancre": [
+    60,
+    130.2,
+    13
+   ]
+  },
+  {
+   "id": "endoscope",
+   "libelle": "Endoscope d'inspection",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Appareil autonome à écran",
+    "Sonde pour tablette ou téléphone (USB, Wi-Fi)",
+    "Sonde à double caméra (avant et côté)",
+    "Sonde à tête orientable"
+   ],
+   "precision": "Caméra au bout d'une sonde semi-rigide, éclairée par des DEL réglables. Diamètre de tête courant de 4 à 9 mm : 8,5 mm pour l'usage général, 5,5 mm environ pour les passages étroits comme certains puits d'injecteur. L'écran représenté montre une calotte de piston vue par le puits de bougie, avec ses quatre dégagements de soupapes. Miroir, crochet et aimant se fixent sur la tête",
+   "qte": "1 par atelier",
+   "position": "Puits de bougie ou d'injecteur, admission, corps creux de carrosserie",
+   "conseil": "Moteur froid et arrêté, clé retirée : ne jamais faire tourner le moteur avec la sonde dans un cylindre. Vérifier que la tête et l'accessoire passent avant d'insérer, ne pas forcer ni plier court la sonde. Seule la sonde résiste aux liquides, pas l'appareil.",
+   "associees": [
+    "tablette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_endoscope_gaine();",
+     "mat": "outillage_diagnostic_gaine_ardoise",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine surmoulée"
+    },
+    {
+     "call": "odg_endoscope_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      150.0,
+      0.0,
+      45.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "odg_endoscope_accu();",
+     "mat": "outillage_diagnostic_accu",
+     "explode": [
+      150.0,
+      0.0,
+      62.0
+     ],
+     "label": "Accumulateur"
+    },
+    {
+     "call": "odg_endoscope_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      150.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_endoscope_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      150.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_endoscope_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      150.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_endoscope_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      150.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "odg_endoscope_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_t_cylindre();",
+     "mat": "outillage_diagnostic_e_cylindre",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_t_piston();",
+     "mat": "outillage_diagnostic_e_piston",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_t_suie();",
+     "mat": "outillage_diagnostic_e_suie",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      134.0,
+      0.0,
+      140.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "odg_endoscope_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      72.0,
+      0.0,
+      226.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "odg_endoscope_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      72.0,
+      0.0,
+      226.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "odg_endoscope_molette();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      72.0,
+      0.0,
+      226.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "odg_endoscope_ecrou();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide"
+    },
+    {
+     "call": "odg_endoscope_sonde();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide"
+    },
+    {
+     "call": "odg_endoscope_tete();",
+     "mat": "acier_poli",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide"
+    },
+    {
+     "call": "odg_endoscope_tete_v();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide"
+    },
+    {
+     "call": "odg_endoscope_miroir();",
+     "mat": "acier_poli",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Miroir d'angle"
+    },
+    {
+     "call": "odg_endoscope_g_tube();",
+     "mat": "acier_poli",
+     "explode": [
+      150.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_capteur();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      150.0,
+      0.0,
+      62.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_puce();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      150.0,
+      0.0,
+      62.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_objectif();",
+     "mat": "outillage_diagnostic_nickel",
+     "explode": [
+      150.0,
+      0.0,
+      84.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_lentille();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      150.0,
+      0.0,
+      84.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_led_c();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      150.0,
+      0.0,
+      108.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_led();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      150.0,
+      0.0,
+      108.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    },
+    {
+     "call": "odg_endoscope_g_verre();",
+     "mat": "outillage_diagnostic_verre",
+     "explode": [
+      150.0,
+      0.0,
+      138.0
+     ],
+     "label": "Tête de caméra (agrandie 4 fois)",
+     "variante": true
+    }
+   ],
+   "num": 9,
+   "ancre": [
+    115,
+    280.5,
+    14
+   ]
+  },
+  {
+   "id": "mainteneur_tension",
+   "libelle": "Chargeur-mainteneur de tension",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Alimentation stabilisée pour reprogrammation (de l'ordre de 50 à 120 A)",
+    "Chargeur d'atelier avec mode maintien",
+    "Chargeur d'entretien de faible courant"
+   ],
+   "precision": "Fournit une tension stable au réseau de 12 V pendant la programmation d'un calculateur ou un long diagnostic contact mis : le courant s'adapte à la consommation du véhicule. Écran représenté : 13,6 V et 42 A. Tension à régler selon le constructeur, en général de 13,5 à 14,4 V ; prévoir environ 60 A disponibles, 100 A et plus pour certains véhicules très équipés",
+   "qte": "1 par poste de programmation",
+   "position": "Bornes de la batterie de 12 V ou points de charge du compartiment moteur",
+   "conseil": "Une chute de tension pendant l'écriture peut rendre un calculateur inutilisable : installer le mainteneur avant de commencer et ne rien débrancher avant la fin. Un chargeur ordinaire ou un booster ne convient pas, faute de tension stable. Pince noire sur la masse prévue, pour ne pas fausser le capteur de batterie. Sur un électrique, il alimente seulement le réseau de 12 V.",
+   "associees": [
+    "interface_obd",
+    "tablette",
+    "testeur_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_chargeur_fond();",
+     "mat": "outillage_diagnostic_tole",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_pieds();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_tore();",
+     "mat": "outillage_diagnostic_noyau",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_bobine();",
+     "mat": "outillage_diagnostic_cuivre",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_radiateur();",
+     "mat": "outillage_diagnostic_alu",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_condens();",
+     "mat": "outillage_diagnostic_accu",
+     "explode": [
+      -170.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "odg_chargeur_helice();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -240.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "odg_chargeur_cadre_v();",
+     "mat": "outillage_diagnostic_coque_claire",
+     "explode": [
+      -240.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "odg_chargeur_arriere();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -280.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "odg_chargeur_capot();",
+     "mat": "outillage_diagnostic_capot",
+     "explode": [
+      -170.0,
+      0.0,
+      130.0
+     ],
+     "label": "Capot ajouré"
+    },
+    {
+     "call": "odg_chargeur_poignee();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -170.0,
+      0.0,
+      130.0
+     ],
+     "label": "Capot ajouré"
+    },
+    {
+     "call": "odg_chargeur_facade();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_t_ambre();",
+     "mat": "outillage_diagnostic_e_ambre",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_t_gris();",
+     "mat": "outillage_diagnostic_e_gris",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_marques();",
+     "mat": "outillage_diagnostic_encre_claire",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "odg_chargeur_c_manchon_noir();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noir"
+    },
+    {
+     "call": "odg_chargeur_c_cable_noir();",
+     "mat": "outillage_diagnostic_cable_noir",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noir"
+    },
+    {
+     "call": "odg_chargeur_c_metal_noir();",
+     "mat": "outillage_diagnostic_cuivre",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noir"
+    },
+    {
+     "call": "odg_chargeur_c_axe_noir();",
+     "mat": "acier_poli",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noir"
+    },
+    {
+     "call": "odg_chargeur_c_iso_noir();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noir"
+    },
+    {
+     "call": "odg_chargeur_c_manchon_rouge();",
+     "mat": "outillage_diagnostic_iso_noir",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "odg_chargeur_c_cable_rouge();",
+     "mat": "outillage_diagnostic_cable_rouge",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "odg_chargeur_c_metal_rouge();",
+     "mat": "outillage_diagnostic_cuivre",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "odg_chargeur_c_axe_rouge();",
+     "mat": "acier_poli",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "odg_chargeur_c_iso_rouge();",
+     "mat": "outillage_diagnostic_iso_rouge",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    }
+   ],
+   "num": 10,
+   "ancre": [
+    -195,
+    -317,
+    14
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier, 1 200 × 600 mm",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "odg_etabli_plan();",
+     "mat": "outillage_diagnostic_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "num": 11,
+   "contexte": true
+  }
+ ],
+ "sources": [
+  "SAE J1962 (ISO 15031-3), prise de diagnostic, présentation : https://saemobilus.sae.org/standards/j1962_201607-diagnostic-connector",
+  "Brochage J1962 et DoIP, dessin de la prise type A : https://obdtester.com/obd2_connector",
+  "Brochage CAN, ligne K, positif permanent : https://pinouts.ru/CarElectronics/car_obd2.shtml",
+  "Catégories de mesure et marquage IEC 61010 : https://www.rs-online.com/designspark/choosing-the-right-multimeter",
+  "Guide de sécurité des multimètres : https://www.fluke.com/fr-fr/apprendre/blog/securite/guide-multimetre",
+  "Pinces à effet Hall, noyau et entrefer : https://www.fluke.com/en-gb/learn/blog/clamps/inside-hall-effect-clamp-meters",
+  "Pince de courant pour oscilloscope, zéro et étendues : https://xdevs.com/doc/HP_Agilent_Keysight/",
+  "Oscilloscope automobile, faces et entrées : https://www.batronix.com/files/Micsig/ATO/ATO-manual-EN.pdf",
+  "Testeur de batterie par conductance, charge de surface : https://www.midtronics.com/wp-content/uploads/2019/06/PBT-200_Instruction-Manual.pdf",
+  "Testeur de batterie, notice en français : https://docs.rs-online.com/3013/A700000015961344.pdf",
+  "Endoscope, têtes de 5,5 et 8,5 mm et accessoires : https://images.carid.com/autel/items/pdf/mv480-manual.pdf",
+  "Démontage d'un multimètre (pile, carte, sélecteur) : https://www.ifixit.com/Guide/Velleman+DVM850BL+Digital+Multimeter+Teardown/73794"
+ ]
+}

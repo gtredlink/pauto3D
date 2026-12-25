@@ -1,0 +1,557 @@
+{
+ "id": "essuyage",
+ "titre": "Essuyage et lave-glace",
+ "scad": "essuyage.scad",
+ "camera": [
+  0.85,
+  -0.35,
+  0.6
+ ],
+ "materiaux": {
+  "essuyage_plastique": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "essuyage_bras": {
+   "color": [
+    0.04,
+    0.04,
+    0.045
+   ],
+   "metalness": 0.4,
+   "roughness": 0.38,
+   "clearcoat": 0.3
+  },
+  "essuyage_alu": {
+   "color": [
+    0.72,
+    0.72,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.5
+  },
+  "essuyage_reservoir": {
+   "color": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "opacity": 0.85
+  },
+  "essuyage_bouchon": {
+   "color": [
+    0.1,
+    0.35,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "essuyage_verre": {
+   "color": [
+    0.78,
+    0.86,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.2
+  }
+ },
+ "pieces": [
+  {
+   "id": "balais_av",
+   "num": 1,
+   "libelle": "Balai d'essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, jeu ou à l'unité)",
+   "sous_familles": [
+    "Plat (sans armature)",
+    "Classique à armature métallique",
+    "Hybride",
+    "À buses de lavage intégrées",
+    "Multi-adaptateurs ou spécifique"
+   ],
+   "precision": "Longueurs de 350 à 750 mm, différentes côté conducteur et passager. Modèle représenté : plats, 650 et 400 mm, adaptateur pour crochet 9 × 3",
+   "qte": "2 (jeu avant)",
+   "position": "Pare-brise",
+   "conseil": "Remplacer par jeu, une fois par an ou dès l'apparition de traces. Ne jamais laisser un bras sans balai se rabattre sur le pare-brise. Vérifier les longueurs et le type d'attache : un bras prévu pour balais plats ne reçoit pas un balai classique.",
+   "associees": [
+    "bras_av",
+    "balai_ar"
+   ],
+   "explode": [
+    113,
+    0,
+    212
+   ],
+   "geo": [
+    {
+     "call": "balai_av_cond_corps();",
+     "mat": "essuyage_plastique",
+     "label": "Côté conducteur, 650 mm"
+    },
+    {
+     "call": "balai_av_cond_raclette();",
+     "mat": "caoutchouc",
+     "label": "Côté conducteur, 650 mm"
+    },
+    {
+     "call": "balai_av_pass_corps();",
+     "mat": "essuyage_plastique",
+     "label": "Côté passager, 400 mm"
+    },
+    {
+     "call": "balai_av_pass_raclette();",
+     "mat": "caoutchouc",
+     "label": "Côté passager, 400 mm"
+    }
+   ]
+  },
+  {
+   "id": "capuchons",
+   "num": 2,
+   "libelle": "Capuchon, bras d'essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Capuchon de bras avant",
+    "Capuchon de bras arrière",
+    "Jeu de capuchons"
+   ],
+   "precision": "Clipsé sur la tête de bras. Modèle représenté : couvre un écrou M8",
+   "qte": "3 (2 avant, 1 arrière)",
+   "position": "Tête de bras",
+   "conseil": "Fragile : se casse souvent à la dépose du bras, prévoir le remplacement.",
+   "associees": [
+    "bras_av",
+    "bras_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "capuchons_av();",
+     "mat": "essuyage_plastique",
+     "explode": [
+      82,
+      0,
+      155
+     ],
+     "label": "Bras avant (×2)"
+    },
+    {
+     "call": "capuchon_ar();",
+     "mat": "essuyage_plastique",
+     "explode": [
+      -135,
+      0,
+      95
+     ],
+     "label": "Bras arrière"
+    }
+   ]
+  },
+  {
+   "id": "bras_av",
+   "num": 3,
+   "libelle": "Bras d'essuie-glace, nettoyage des vitres",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Côté conducteur",
+    "Côté passager",
+    "Crochet ou attache pour balai plat",
+    "Conduite à gauche / conduite à droite"
+   ],
+   "precision": "Cône cannelé, attache propre au balai. Modèle représenté : crochet 9 × 3, conduite à gauche",
+   "qte": "2 (gauche et droit distincts)",
+   "position": "Pare-brise",
+   "conseil": "Moteur en position repos, repérer l'angle du bras avant dépose et utiliser un arrache-bras. Écrou au couple du constructeur. Remplacer si le ressort ne plaque plus le balai.",
+   "associees": [
+    "balais_av",
+    "capuchons",
+    "tringlerie"
+   ],
+   "explode": [
+    52,
+    0,
+    97
+   ],
+   "geo": [
+    {
+     "call": "bras_av_cond();",
+     "mat": "essuyage_bras",
+     "label": "Côté conducteur"
+    },
+    {
+     "call": "bras_av_pass();",
+     "mat": "essuyage_bras",
+     "label": "Côté passager"
+    }
+   ]
+  },
+  {
+   "id": "tringlerie",
+   "num": 4,
+   "libelle": "Tringlerie d'essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Sans moteur",
+    "Avec moteur",
+    "Conduite à gauche / conduite à droite",
+    "Rotules de réparation"
+   ],
+   "precision": "Avec ou sans moteur. Modèle représenté : tandem, 2 pivots, avec manivelle, sans moteur",
+   "qte": "1",
+   "position": "Baie de pare-brise, sous la grille d'auvent",
+   "conseil": "Contrôler le jeu des rotules et des paliers (cognement, balais qui battent). Repérer l'angle de la manivelle en position repos avant de la déposer du moteur. Existe aussi en ensemble complet tringlerie + moteur.",
+   "associees": [
+    "moteur_av",
+    "bras_av"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "tringlerie_chassis();",
+     "mat": "acier"
+    },
+    {
+     "call": "tringlerie_mecanisme();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "moteur_av",
+   "num": 5,
+   "libelle": "Moteur d'essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "À deux vitesses et arrêt fixe",
+    "À commande électronique (bus de données)",
+    "Un par bras, sans tringlerie",
+    "Avec ou sans tringlerie"
+   ],
+   "precision": "12 V, à contacts ou à commande électronique. Modèle représenté : 2 vitesses et arrêt fixe, prise 5 voies",
+   "qte": "1",
+   "position": "Sur la tringlerie, baie de pare-brise",
+   "conseil": "Mettre le moteur en position repos (contact mis, commande sur arrêt) avant de reposer la manivelle, sinon les balais sont décalés. Contrôler l'étanchéité de la baie.",
+   "associees": [
+    "tringlerie"
+   ],
+   "explode": [
+    -61,
+    0,
+    -115
+   ],
+   "geo": [
+    {
+     "call": "moteur_av_carter();",
+     "mat": "essuyage_alu"
+    },
+    {
+     "call": "moteur_av_corps();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "moteur_av_prise();",
+     "mat": "essuyage_plastique"
+    }
+   ]
+  },
+  {
+   "id": "gicleurs",
+   "num": 6,
+   "libelle": "Gicleur d'eau de nettoyage, nettoyage des vitres",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Un ou plusieurs jets à bille",
+    "Jet diffusé",
+    "Chauffant",
+    "Avec clapet anti-retour"
+   ],
+   "precision": "Jets orientables ou diffusés, sur capot, auvent ou bras. Modèle représenté : double jet orientable, clipsé sur l'auvent",
+   "qte": "2",
+   "position": "Grille d'auvent",
+   "conseil": "Régler l'impact au centre du balayage avec une aiguille. Déboucher et contrôler la durite avant de remplacer.",
+   "associees": [
+    "durite",
+    "pompe"
+   ],
+   "explode": [
+    33,
+    0,
+    62
+   ],
+   "geo": [
+    {
+     "call": "gicleurs();",
+     "mat": "essuyage_plastique"
+    }
+   ]
+  },
+  {
+   "id": "durite",
+   "num": 7,
+   "libelle": "Conduite d'eau de nettoyage",
+   "vendable": true,
+   "canal": "Rechange indépendante (au mètre, ou faisceau au réseau constructeur)",
+   "sous_familles": [
+    "Tuyau caoutchouc au mètre",
+    "Tube plastique à raccords rapides",
+    "Raccords en T et clapets"
+   ],
+   "precision": "Au diamètre des embouts. Modèle représenté : caoutchouc Ø 4 × 7 mm, raccord en T",
+   "qte": "1 jeu",
+   "position": "De la pompe aux gicleurs",
+   "conseil": "Contrôler raccords et clapet anti-retour, surtout après le gel. Une durite fendue fait débiter la pompe sans jet.",
+   "associees": [
+    "pompe",
+    "gicleurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "durite_lave_glace();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 8,
+   "libelle": "Pompe d'eau de nettoyage, nettoyage des vitres",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Simple sortie (pare-brise)",
+    "Double sortie (avant et arrière)",
+    "Haute pression pour lave-phares",
+    "Avec ou sans passe-cloison"
+   ],
+   "precision": "12 V, une ou deux sorties. Modèle représenté : simple sortie, montée sur passe-cloison",
+   "qte": "1",
+   "position": "Réservoir de lave-glace, face avant",
+   "conseil": "Remplacer le passe-cloison (joint) avec la pompe. Ne pas la faire tourner à vide. Vérifier d'abord le fusible et le niveau.",
+   "associees": [
+    "reservoir",
+    "durite"
+   ],
+   "explode": [
+    110,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pompe_corps();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "pompe_prise();",
+     "mat": "essuyage_plastique"
+    }
+   ]
+  },
+  {
+   "id": "reservoir",
+   "num": 9,
+   "libelle": "Réservoir d'eau de nettoyage, nettoyage des vitres",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Avec ou sans lave-phares",
+    "Avec capteur de niveau",
+    "Bouchon ou goulotte seuls"
+   ],
+   "precision": "Contenance de 2 à 5 L courante. Modèle représenté : environ 3 L, goulotte, bouchon et logement de pompe",
+   "qte": "1",
+   "position": "Avant droit, derrière le bouclier",
+   "conseil": "Utiliser un liquide adapté à la saison (antigel en hiver). Fuite fréquente au passe-cloison de pompe : contrôler avant de remplacer le réservoir.",
+   "associees": [
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "reservoir();",
+     "mat": "essuyage_reservoir",
+     "label": "Réservoir"
+    },
+    {
+     "call": "reservoir_bouchon();",
+     "mat": "essuyage_bouchon",
+     "explode": [
+      0,
+      0,
+      90
+     ],
+     "label": "Bouchon de remplissage (existe seul)"
+    }
+   ]
+  },
+  {
+   "id": "balai_ar",
+   "num": 10,
+   "libelle": "Balai d'essuie-glace arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "À armature",
+    "Plastique monobloc",
+    "Plat",
+    "Kit bras et balai"
+   ],
+   "precision": "Attache souvent propre au véhicule. Modèle représenté : à armature, 330 mm, fixation à crochet",
+   "qte": "1",
+   "position": "Lunette arrière",
+   "conseil": "Remplacer en même temps que les balais avant. Vérifier l'adaptateur : beaucoup de bras arrière ont une fixation spécifique.",
+   "associees": [
+    "bras_ar",
+    "balais_av"
+   ],
+   "explode": [
+    -164,
+    0,
+    115
+   ],
+   "geo": [
+    {
+     "call": "balai_ar_armature();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "balai_ar_raclette();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "bras_ar",
+   "num": 11,
+   "libelle": "Bras d'essuie-glace arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bras seul",
+    "Bras avec balai",
+    "Avec capuchon"
+   ],
+   "precision": "Cône cannelé, attache souvent propre au véhicule. Modèle représenté : crochet 9 × 3",
+   "qte": "1",
+   "position": "Lunette arrière",
+   "conseil": "Repérer la position de repos avant dépose. Remplacer si le ressort est faible ou si le bras est déformé.",
+   "associees": [
+    "balai_ar",
+    "capuchons",
+    "moteur_ar"
+   ],
+   "explode": [
+    -86,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "bras_ar();",
+     "mat": "essuyage_bras"
+    }
+   ]
+  },
+  {
+   "id": "moteur_ar",
+   "num": 12,
+   "libelle": "Moteur d'essuie-glace arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Avec axe traversant la lunette",
+    "Avec axe traversant le hayon",
+    "Avec ou sans joint de traversée"
+   ],
+   "precision": "12 V, mouvement alterné intégré. Modèle représenté : axe traversant la lunette, prise 3 voies",
+   "qte": "1",
+   "position": "Hayon, sous la garniture",
+   "conseil": "Remplacer le joint de traversée de lunette. Un axe grippé se libère rarement durablement : remplacer le moteur.",
+   "associees": [
+    "bras_ar"
+   ],
+   "explode": [
+    98,
+    0,
+    -69
+   ],
+   "geo": [
+    {
+     "call": "moteur_ar_carter();",
+     "mat": "essuyage_plastique"
+    },
+    {
+     "call": "moteur_ar_corps();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "moteur_ar_axe();",
+     "mat": "acier"
+    },
+    {
+     "call": "moteur_ar_prise();",
+     "mat": "essuyage_plastique"
+    }
+   ]
+  },
+  {
+   "id": "pare_brise",
+   "num": 13,
+   "libelle": "Pare-brise (contexte, bande basse)",
+   "vendable": false,
+   "precision": "Bas du pare-brise, pour situer balais et bras",
+   "qte": "—",
+   "position": "Baie de pare-brise",
+   "conseil": "Pièce de contexte. Un pare-brise rayé par un bras sans balai ou un balai usé se remplace : changer les balais à temps.",
+   "associees": [
+    "balais_av",
+    "bras_av"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pare_brise();",
+     "mat": "essuyage_verre"
+    }
+   ]
+  }
+ ]
+}

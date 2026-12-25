@@ -1,0 +1,1319 @@
+{
+ "id": "calculateurs_securite",
+ "titre": "Calculateurs de sécurité (airbags et prétensionneurs)",
+ "scad": "calculateurs_securite.scad",
+ "camera": [
+  0.75,
+  0.7,
+  0.5
+ ],
+ "materiaux": {
+  "calculateurs_securite_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.22
+  },
+  "calculateurs_securite_siege": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.85,
+   "opacity": 0.3
+  },
+  "calculateurs_securite_carte": {
+   "color": [
+    0.04,
+    0.28,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "calculateurs_securite_composant": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "calculateurs_securite_embase": {
+   "color": [
+    0.85,
+    0.7,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_securite_jaune": {
+   "color": [
+    0.95,
+    0.75,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_securite_gaine": {
+   "color": [
+    0.9,
+    0.68,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "calculateurs_securite_toile": {
+   "color": [
+    0.88,
+    0.87,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "calculateurs_securite_noir": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "calculateurs_securite_gris": {
+   "color": [
+    0.4,
+    0.41,
+    0.44
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "calculateurs_securite_sangle": {
+   "color": [
+    0.16,
+    0.16,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "calculateurs_securite_rouge": {
+   "color": [
+    0.75,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "calculateurs_securite_capteur": {
+   "color": [
+    0.15,
+    0.16,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  "https://www.hse.gov.uk/MVR/topics/storing-handling-airbags-seat-belt.htm",
+  "https://service.tesla.com/docs/ModelY/ServiceManual/fr-ca/GUID-2AC2EEC1-B968-4A37-BC64-2C5A7CC1B3DD.html",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/es-es/GUID-45F75A2C-4B2C-439C-88BC-EB28D0D16B1B.html",
+  "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-C703660A-6536-401B-AFD9-55A614929577.html",
+  "https://rts.i-car.com/srs-8748.html",
+  "https://rts.i-car.com/srs-9041.html",
+  "https://rts.i-car.com/srs-9086.html",
+  "https://rts.i-car.com/srs-9826.html",
+  "https://www.idgarages.com/fr-fr/voyants-voiture/voyant-airbag",
+  "https://en.wikipedia.org/wiki/Airbag",
+  "https://en.wikipedia.org/wiki/Seat_belt",
+  "https://www.legislation.gov.uk/eudr/2013/29/article/7",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3B58243E-5655-4F56-9D8F-0CDAACAF9BA8.html",
+  "docs/pieces_electrique_et_electronique.md §3"
+ ],
+ "pieces": [
+  {
+   "id": "calculateur_airbag",
+   "num": 1,
+   "libelle": "Calculateur, airbag",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur, initialisation au diagnostic",
+   "sous_familles": [
+    "Avec accéléromètres intégrés",
+    "Avec capteurs de choc déportés",
+    "Avec détection de retournement"
+   ],
+   "precision": "Analyse les capteurs de choc, d'occupation et de vitesse, puis déclenche airbags et prétensionneurs ; garde une réserve d'énergie par condensateurs. Modèle représenté : boîtier aluminium à deux connecteurs",
+   "qte": "1",
+   "position": "Au centre du véhicule, sur le tunnel, sous la console",
+   "conseil": "Échange : pièce neuve du constructeur, à initialiser au diagnostic après la pose. Ne jamais monter un calculateur venant d'un autre véhicule. Après un déclenchement, la règle varie : remplacement obligatoire chez certains constructeurs, remplacement seulement si un défaut interne ou un choc enregistré ne s'efface pas chez d'autres. Remplacer aussi si le boîtier est abîmé ou le tunnel déformé autour. Sensible aux chutes ; fixations neuves au couple prescrit ; boîtier plaqué sur la tôle. Échange standard : à vérifier dans la documentation du constructeur. Réparation : exclue par un constructeur, qui fait remplacer toute pièce de retenue en défaut.",
+   "associees": [
+    "capteur_choc",
+    "faisceau_airbag",
+    "airbag_conducteur",
+    "ceinture"
+   ],
+   "explode": [
+    0,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "sc_calc_boitier();",
+     "mat": "alu_fonderie",
+     "label": "Boîtier",
+     "explode": [
+      0,
+      0,
+      70
+     ]
+    },
+    {
+     "call": "sc_calc_carte();",
+     "mat": "calculateurs_securite_carte",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "sc_calc_embases();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "sc_calc_composants();",
+     "mat": "calculateurs_securite_composant",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "sc_calc_argent();",
+     "mat": "acier",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      125
+     ]
+    },
+    {
+     "call": "sc_calc_couvercle();",
+     "mat": "calculateurs_securite_noir",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      195
+     ]
+    },
+    {
+     "call": "sc_calc_vis_couvercle();",
+     "mat": "acier",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      220
+     ]
+    },
+    {
+     "call": "sc_calc_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation sur le tunnel",
+     "explode": [
+      0,
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_choc",
+   "num": 2,
+   "libelle": "Capteur de choc (capteur d'accélération, airbag)",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "sous_familles": [
+    "Capteur frontal",
+    "Capteur latéral (accélération)",
+    "Capteur de pression de porte"
+   ],
+   "precision": "Accéléromètre miniature dans un boîtier étanche, connecteur jaune à deux voies ; modèle représenté : deux capteurs frontaux sur les longerons, deux latéraux au bas des pieds milieu",
+   "qte": "2 à 6 selon le véhicule",
+   "position": "Avant du véhicule et côtés ; les capteurs de pression sont dans les portes",
+   "conseil": "Après un choc, remplacer les capteurs situés dans la zone déformée, et ceux du côté touché après un déclenchement latéral, même sans dommage visible si le constructeur le demande. Vis de fixation neuves. Remplacer aussi un capteur dont le point de fixation est déformé. Pièce neuve seulement. Codage : à vérifier dans la documentation du constructeur. Échange standard : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_airbag",
+    "faisceau_airbag"
+   ],
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "{ sc_cote(1) sc_pose_frontal() sc_capteur_corps(); sc_cote(-1) sc_pose_frontal() sc_capteur_corps(); }",
+     "mat": "calculateurs_securite_capteur",
+     "label": "Capteurs frontaux",
+     "explode": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_pose_frontal() sc_capteur_embase(); sc_cote(-1) sc_pose_frontal() sc_capteur_embase(); }",
+     "mat": "calculateurs_securite_embase",
+     "label": "Capteurs frontaux",
+     "explode": [
+      0,
+      0,
+      90
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_pose_frontal() sc_capteur_vis(); sc_cote(-1) sc_pose_frontal() sc_capteur_vis(); }",
+     "mat": "acier",
+     "label": "Vis des capteurs frontaux",
+     "explode": [
+      0,
+      0,
+      135
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_pose_lateral() sc_capteur_corps();",
+     "mat": "calculateurs_securite_capteur",
+     "label": "Capteur latéral, côté gauche",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_pose_lateral() sc_capteur_corps();",
+     "mat": "calculateurs_securite_capteur",
+     "label": "Capteur latéral, côté droit",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_pose_lateral() sc_capteur_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Capteur latéral, côté gauche",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_pose_lateral() sc_capteur_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Capteur latéral, côté droit",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_pose_lateral() sc_capteur_vis();",
+     "mat": "acier",
+     "label": "Vis du capteur latéral, côté gauche",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_pose_lateral() sc_capteur_vis();",
+     "mat": "acier",
+     "label": "Vis du capteur latéral, côté droit",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airbag_conducteur",
+   "num": 3,
+   "libelle": "Airbag conducteur",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
+   "sous_familles": [
+    "À un étage",
+    "À deux étages (déclenchement adapté au choc)"
+   ],
+   "precision": "Module complet : couvercle à lignes de déchirure, coussin, platine, générateur de gaz ; modèle représenté : module encliqueté dans le moyeu. Les éléments sont séparés pour la compréhension seulement : ne jamais ouvrir un module",
+   "qte": "1",
+   "position": "Moyeu du volant",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace complet et neuf, jamais réparé ni ouvert. Porter le module couvercle vers l'extérieur, le poser couvercle vers le haut ; pas de multimètre sur l'allumeur. Après déclenchement : module usagé brûlant pendant 30 minutes au moins ; contrôler ou remplacer le volant et le contacteur tournant selon le constructeur. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_airbag",
+    "connecteurs",
+    "airbag_passager"
+   ],
+   "explode": [
+    -145.0,
+    0,
+    67.6
+   ],
+   "geo": [
+    {
+     "call": "sc_ac_couvercle();",
+     "mat": "calculateurs_securite_noir",
+     "label": "Couvercle",
+     "explode": [
+      -271.8,
+      0,
+      126.8
+     ]
+    },
+    {
+     "call": "sc_ac_coussin();",
+     "mat": "calculateurs_securite_toile",
+     "label": "Coussin plié",
+     "explode": [
+      -203.8,
+      0,
+      95.1
+     ]
+    },
+    {
+     "call": "sc_ac_platine();",
+     "mat": "acier",
+     "label": "Platine à pions",
+     "explode": [
+      -145.0,
+      0,
+      67.6
+     ]
+    },
+    {
+     "call": "sc_ac_generateur();",
+     "mat": "alu_fonderie",
+     "label": "Générateur de gaz",
+     "explode": [
+      -86.1,
+      0,
+      40.1
+     ]
+    },
+    {
+     "call": "sc_ac_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Générateur de gaz",
+     "explode": [
+      -86.1,
+      0,
+      40.1
+     ]
+    },
+    {
+     "call": "sc_ac_vis();",
+     "mat": "acier_noir",
+     "label": "Platine à pions",
+     "explode": [
+      -145.0,
+      0,
+      67.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airbag_passager",
+   "num": 4,
+   "libelle": "Airbag passager",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
+   "sous_familles": [
+    "Volet séparé",
+    "Volet invisible, intégré à la planche de bord"
+   ],
+   "precision": "Module plus grand que celui du conducteur : caisson acier, générateur cylindrique, coussin ; modèle représenté : module vissé sur la traverse, volet séparé",
+   "qte": "1",
+   "position": "Planche de bord, côté passager",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace complet et neuf. Après déclenchement : remplacer la planche de bord ou le volet, qui ne resservent pas, et les supports déformés ; contrôler la traverse. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_airbag",
+    "connecteurs",
+    "airbag_conducteur"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "sc_ap_caisson();",
+     "mat": "acier",
+     "label": "Caisson",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "sc_ap_generateur();",
+     "mat": "alu_fonderie",
+     "label": "Générateur de gaz",
+     "explode": [
+      0,
+      0,
+      235
+     ]
+    },
+    {
+     "call": "sc_ap_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Générateur de gaz",
+     "explode": [
+      0,
+      0,
+      235
+     ]
+    },
+    {
+     "call": "sc_ap_coussin();",
+     "mat": "calculateurs_securite_toile",
+     "label": "Coussin plié",
+     "explode": [
+      0,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "sc_ap_volet();",
+     "mat": "calculateurs_securite_noir",
+     "label": "Volet à ligne de déchirure",
+     "explode": [
+      0,
+      0,
+      390
+     ]
+    },
+    {
+     "call": "sc_ap_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airbag_lateral",
+   "num": 5,
+   "libelle": "Airbag latéral (siège)",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
+   "sous_familles": [
+    "Une chambre",
+    "Deux chambres (thorax et bassin)"
+   ],
+   "precision": "Module dans le flanc extérieur du dossier : se gonfle entre l'occupant et la porte, protège le thorax et le bassin ; modèle représenté : module à deux goujons",
+   "qte": "2 (sièges avant)",
+   "position": "Flanc extérieur du dossier",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace neuf et complet. Après déclenchement : selon le constructeur, remplacer aussi la housse et la mousse, ou le siège entier, ainsi que les capteurs du côté touché. Voyant allumé : contrôler d'abord le connecteur sous le siège, batterie débranchée. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "capteur_choc",
+    "calculateur_airbag",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    90,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sc_cote(1) sc_al_boitier();",
+     "mat": "calculateurs_securite_gris",
+     "label": "Boîtier à goujons, côté gauche",
+     "explode": [
+      0,
+      90,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_boitier();",
+     "mat": "calculateurs_securite_gris",
+     "label": "Boîtier à goujons, côté droit",
+     "explode": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_al_generateur();",
+     "mat": "alu_fonderie",
+     "label": "Générateur de gaz, côté gauche",
+     "explode": [
+      0,
+      155,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_generateur();",
+     "mat": "alu_fonderie",
+     "label": "Générateur de gaz, côté droit",
+     "explode": [
+      0,
+      -155,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_al_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Générateur de gaz, côté gauche",
+     "explode": [
+      0,
+      155,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Générateur de gaz, côté droit",
+     "explode": [
+      0,
+      -155,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_al_coussin();",
+     "mat": "calculateurs_securite_toile",
+     "label": "Coussin plié, côté gauche",
+     "explode": [
+      0,
+      205,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_coussin();",
+     "mat": "calculateurs_securite_toile",
+     "label": "Coussin plié, côté droit",
+     "explode": [
+      0,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_al_couvercle();",
+     "mat": "calculateurs_securite_noir",
+     "label": "Couvercle, côté gauche",
+     "explode": [
+      0,
+      260,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_couvercle();",
+     "mat": "calculateurs_securite_noir",
+     "label": "Couvercle, côté droit",
+     "explode": [
+      0,
+      -260,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airbag_rideau",
+   "num": 6,
+   "libelle": "Airbag rideau (tête)",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
+   "sous_familles": [
+    "Deux rangs de sièges",
+    "Trois rangs de sièges",
+    "Avec maintien en pression pour le retournement"
+   ],
+   "precision": "Coussin plié en long sous le brancard de toit, générateur à l'arrière ; protège la tête le long des vitres. Modèle représenté : rideau à cinq pattes vissées",
+   "qte": "2",
+   "position": "Sous la garniture de toit, de chaque côté",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace neuf et complet ; visserie neuve chez certains constructeurs. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "capteur_choc",
+    "calculateur_airbag",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "{ sc_cote(1) sc_ri_coussin(); sc_cote(-1) sc_ri_coussin(); }",
+     "mat": "calculateurs_securite_toile",
+     "label": "Coussin plié et générateur",
+     "explode": [
+      0,
+      0,
+      170
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_ri_generateur(); sc_cote(-1) sc_ri_generateur(); }",
+     "mat": "alu_fonderie",
+     "label": "Coussin plié et générateur",
+     "explode": [
+      0,
+      0,
+      170
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_ri_embase(); sc_cote(-1) sc_ri_embase(); }",
+     "mat": "calculateurs_securite_embase",
+     "label": "Coussin plié et générateur",
+     "explode": [
+      0,
+      0,
+      170
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_ri_pattes(); sc_cote(-1) sc_ri_pattes(); }",
+     "mat": "acier_noir",
+     "label": "Coussin plié et générateur",
+     "explode": [
+      0,
+      0,
+      170
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_ri_vis();",
+     "mat": "acier",
+     "label": "Vis, côté gauche",
+     "explode": [
+      0,
+      -60,
+      60
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_ri_vis();",
+     "mat": "acier",
+     "label": "Vis, côté droit",
+     "explode": [
+      0,
+      60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ceinture",
+   "num": 7,
+   "libelle": "Ceinture de sécurité avec enrouleur prétensionneur",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "sous_familles": [
+    "Prétensionneur sur l'enrouleur",
+    "Prétensionneur électrique réversible (en complément)",
+    "Sans prétensionneur (places arrière)"
+   ],
+   "precision": "L'enrouleur retend la sangle au début du choc par une charge pyrotechnique, puis un limiteur d'effort relâche la tension ; modèle représenté : ceinture avant à trois points, prétensionneur sur l'enrouleur",
+   "qte": "2 à l'avant ; à l'arrière selon le véhicule",
+   "position": "Pied milieu, de chaque côté",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Le prétensionneur ne sert qu'une fois : après déclenchement, la sangle est bloquée et la ceinture se remplace complète (enrouleur, sangle, boucle). Remplacer aussi toute ceinture portée pendant le choc si le constructeur le demande, et les vis. Ne pas graisser, ne pas diriger le tube vers quelqu'un. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "boucle",
+    "calculateur_airbag",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    235,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sc_cote(1) sc_enrouleur();",
+     "mat": "acier",
+     "label": "Enrouleur et prétensionneur, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_enrouleur();",
+     "mat": "acier",
+     "label": "Enrouleur et prétensionneur, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_enrouleur_pyro();",
+     "mat": "alu_fonderie",
+     "label": "Enrouleur et prétensionneur, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_enrouleur_pyro();",
+     "mat": "alu_fonderie",
+     "label": "Enrouleur et prétensionneur, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_enrouleur_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Enrouleur et prétensionneur, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_enrouleur_embase();",
+     "mat": "calculateurs_securite_embase",
+     "label": "Enrouleur et prétensionneur, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_enrouleur_vis();",
+     "mat": "acier",
+     "label": "Vis de l'enrouleur, côté gauche",
+     "explode": [
+      0,
+      185,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_enrouleur_vis();",
+     "mat": "acier",
+     "label": "Vis de l'enrouleur, côté droit",
+     "explode": [
+      0,
+      -185,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_sangle();",
+     "mat": "calculateurs_securite_sangle",
+     "label": "Sangle, languette, renvoi et ancrage, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_sangle();",
+     "mat": "calculateurs_securite_sangle",
+     "label": "Sangle, languette, renvoi et ancrage, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_languette();",
+     "mat": "acier_poli",
+     "label": "Sangle, languette, renvoi et ancrage, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_languette();",
+     "mat": "acier_poli",
+     "label": "Sangle, languette, renvoi et ancrage, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_renvoi();",
+     "mat": "acier_noir",
+     "label": "Sangle, languette, renvoi et ancrage, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_renvoi();",
+     "mat": "acier_noir",
+     "label": "Sangle, languette, renvoi et ancrage, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_ancrage();",
+     "mat": "acier_noir",
+     "label": "Sangle, languette, renvoi et ancrage, côté gauche",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_ancrage();",
+     "mat": "acier_noir",
+     "label": "Sangle, languette, renvoi et ancrage, côté droit",
+     "explode": [
+      0,
+      -235,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boucle",
+   "num": 8,
+   "libelle": "Boucle de ceinture avec prétensionneur",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "sous_familles": [
+    "Boucle avec prétensionneur pyrotechnique",
+    "Boucle simple avec contacteur"
+   ],
+   "precision": "Tire la boucle vers le bas au moment du choc. Modèle représenté : prétensionneur horizontal fixé au siège",
+   "qte": "2 à l'avant",
+   "position": "Côté tunnel de chaque siège avant",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Après déclenchement, remplacer la boucle avec la ceinture du même siège. Voyant d'airbag allumé : contrôler le connecteur sous le siège, desserré ou oxydé, avant de remplacer la pièce. Codage : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "ceinture",
+    "faisceau_airbag"
+   ],
+   "explode": [
+    0,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "{ sc_cote(1) sc_boucle(); sc_cote(-1) sc_boucle(); }",
+     "mat": "calculateurs_securite_noir",
+     "label": "Boucle et prétensionneur",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_boucle_bouton(); sc_cote(-1) sc_boucle_bouton(); }",
+     "mat": "calculateurs_securite_rouge",
+     "label": "Boucle et prétensionneur",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_boucle_pyro(); sc_cote(-1) sc_boucle_pyro(); }",
+     "mat": "alu_fonderie",
+     "label": "Boucle et prétensionneur",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_boucle_embase(); sc_cote(-1) sc_boucle_embase(); }",
+     "mat": "calculateurs_securite_embase",
+     "label": "Boucle et prétensionneur",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_boucle_vis(); sc_cote(-1) sc_boucle_vis(); }",
+     "mat": "acier",
+     "label": "Vis de fixation sur le siège",
+     "explode": [
+      0,
+      0,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connecteurs",
+   "num": 9,
+   "libelle": "Connecteur d'airbag (jaune)",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; réseau constructeur",
+   "sous_familles": [
+    "Fiche d'allumeur",
+    "Fiche de capteur",
+    "Fiche de calculateur à levier"
+   ],
+   "precision": "Couleur jaune réservée au circuit d'airbag ; fiches verrouillées",
+   "qte": "1 par organe",
+   "position": "Sur chaque organe de retenue",
+   "conseil": "Ne jamais réparer une fiche d'allumeur (airbag ou prétensionneur) : un constructeur l'exclut expressément, on remplace le faisceau ou le raccord prévu par lui. Débrancher seulement après l'attente prescrite. Aucun testeur électrique sur le circuit tant que tous les organes ne sont pas débranchés.",
+   "associees": [
+    "faisceau_airbag"
+   ],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "sc_calc_fiches();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiches du calculateur",
+     "explode": [
+      -80,
+      0,
+      70
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_pose_frontal() sc_capteur_fiche(); sc_cote(-1) sc_pose_frontal() sc_capteur_fiche(); }",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiches des capteurs de choc",
+     "explode": [
+      -60,
+      0,
+      90
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_pose_lateral() sc_capteur_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche du capteur latéral, côté gauche",
+     "explode": [
+      60,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_pose_lateral() sc_capteur_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche du capteur latéral, côté droit",
+     "explode": [
+      60,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "sc_ac_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'airbag conducteur",
+     "explode": [
+      -40.8,
+      0,
+      19.0
+     ]
+    },
+    {
+     "call": "sc_ap_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'airbag passager",
+     "explode": [
+      0,
+      -60,
+      235
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_al_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'airbag latéral, côté gauche",
+     "explode": [
+      19,
+      155,
+      -57
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_al_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'airbag latéral, côté droit",
+     "explode": [
+      19,
+      -155,
+      -57
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_ri_fiche(); sc_cote(-1) sc_ri_fiche(); }",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiches des airbags rideaux",
+     "explode": [
+      -60,
+      0,
+      170
+     ]
+    },
+    {
+     "call": "sc_cote(1) sc_enrouleur_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'enrouleur, côté gauche",
+     "explode": [
+      0,
+      235,
+      -60
+     ]
+    },
+    {
+     "call": "sc_cote(-1) sc_enrouleur_fiche();",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiche de l'enrouleur, côté droit",
+     "explode": [
+      0,
+      -235,
+      -60
+     ]
+    },
+    {
+     "call": "{ sc_cote(1) sc_boucle_fiche(); sc_cote(-1) sc_boucle_fiche(); }",
+     "mat": "calculateurs_securite_jaune",
+     "label": "Fiches des boucles",
+     "explode": [
+      70,
+      0,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau_airbag",
+   "num": 10,
+   "libelle": "Faisceau de câbles, airbag",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; réseau constructeur",
+   "sous_familles": [
+    "Faisceau de caisse",
+    "Faisceau de siège",
+    "Faisceau de planche de bord"
+   ],
+   "precision": "Gaine jaune, ou noire à repère jaune ; modèle représenté : tracé simplifié du calculateur vers chaque organe",
+   "qte": "1 ou plusieurs tronçons",
+   "position": "Plancher, bas de caisse, montants, planche de bord",
+   "conseil": "Voyant d'airbag : lire le défaut, contrôler connecteurs sous siège et contacteur tournant, réparer, puis effacer. Effacer avant de réparer ne règle rien. Réparation du câblage : interdite ou réservée au réseau chez certains constructeurs ; remplacer le tronçon. Ne pas pincer les câbles et ne pas y accoler un équipement électronique.",
+   "associees": [
+    "connecteurs",
+    "calculateur_airbag"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sc_cote(1) sc_faisceau_tronc();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Faisceau de plancher et de caisse"
+    },
+    {
+     "call": "sc_cote(-1) sc_faisceau_tronc();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Faisceau de plancher et de caisse"
+    },
+    {
+     "call": "sc_cote(1) sc_faisceau_branches();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Faisceau de plancher et de caisse"
+    },
+    {
+     "call": "sc_cote(-1) sc_faisceau_branches();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Faisceau de plancher et de caisse"
+    },
+    {
+     "call": "{ sc_cote(1) sc_faisceau_siege(); sc_cote(-1) sc_faisceau_siege(); }",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Faisceau des sièges",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sc_faisceau_conducteur();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Branche de la colonne de direction",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sc_faisceau_passager();",
+     "mat": "calculateurs_securite_gaine",
+     "label": "Branche de la planche de bord",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 11,
+   "libelle": "Structure, sièges, volant et planche de bord (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Véhicule",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sc_plancher();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Plancher, tunnel, tablier et traverse avant"
+    },
+    {
+     "call": "{ sc_cote(1) sc_structure_cote(); sc_cote(-1) sc_structure_cote(); }",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Montants, brancards et longerons",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sc_planche();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Planche de bord"
+    },
+    {
+     "call": "sc_traverse();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Planche de bord"
+    },
+    {
+     "call": "sc_volant();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Volant, contacteur tournant et colonne"
+    },
+    {
+     "call": "sc_contacteur_tournant();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Volant, contacteur tournant et colonne"
+    },
+    {
+     "call": "sc_colonne();",
+     "mat": "calculateurs_securite_contexte",
+     "label": "Volant, contacteur tournant et colonne"
+    },
+    {
+     "call": "{ sc_cote(1) sc_siege(); sc_cote(-1) sc_siege(); }",
+     "mat": "calculateurs_securite_siege",
+     "label": "Sièges avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

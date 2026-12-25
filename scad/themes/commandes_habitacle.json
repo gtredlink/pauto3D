@@ -1,0 +1,532 @@
+{
+ "id": "commandes_habitacle",
+ "titre": "Commodos, avertisseur, interrupteurs, fusibles et relais",
+ "scad": "commandes_habitacle.scad",
+ "camera": [
+  -0.75,
+  0.55,
+  0.45
+ ],
+ "materiaux": {
+  "commandes_habitacle_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "commandes_habitacle_garniture": {
+   "color": [
+    0.2,
+    0.2,
+    0.21
+   ],
+   "metalness": 0.0,
+   "roughness": 0.7
+  },
+  "commandes_habitacle_rouge": {
+   "color": [
+    0.7,
+    0.05,
+    0.04
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "commandes_habitacle_fusible": {
+   "color": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.25,
+   "opacity": 0.85
+  },
+  "commandes_habitacle_fusible_maxi": {
+   "color": [
+    0.2,
+    0.55,
+    0.15
+   ],
+   "metalness": 0.0,
+   "roughness": 0.25,
+   "opacity": 0.85
+  },
+  "commandes_habitacle_gris": {
+   "color": [
+    0.45,
+    0.46,
+    0.48
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "commandes_habitacle_noir_mat": {
+   "color": [
+    0.08,
+    0.08,
+    0.085
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  }
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Automotive_fuse",
+  "https://uk.rs-online.com/web/content/discovery/ideas-and-advice/car-fuses-guide",
+  "https://www.manualslib.com/manual/742228/Mazda-6-2002.html?page=977",
+  "https://www.manualslib.com/manual/804764/Chrysler-300m.html?page=428",
+  "https://rts.i-car.com/srs-9041.html",
+  "https://www.youcanic.com/honda-clock-spring-replacement/",
+  "docs/pieces_electrique_et_electronique.md §3"
+ ],
+ "pieces": [
+  {
+   "id": "commodo_eclairage",
+   "num": 1,
+   "libelle": "Commutateur de colonne de direction, clignotants et éclairage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; codage au diagnostic sur certains modules à électronique intégrée",
+   "sous_familles": [
+    "Commodo de clignotants seul",
+    "Commodo de clignotants et d'éclairage (feux, antibrouillards)",
+    "Module complet de commodos (avec contacteur tournant et capteur d'angle)"
+   ],
+   "precision": "Manette à gauche du volant, connecteur multibroche ; modèle représenté : commodo de clignotants et d'éclairage clipsé sur le support",
+   "qte": "1",
+   "position": "Colonne de direction, à gauche sous le volant",
+   "conseil": "Symptômes : clignotant qui ne revient plus, éclairage ou appel de phares intermittent. Contrôle : continuité des contacts selon la position, ou état lu au diagnostic sur les commodos multiplexés. Dépose : batterie débranchée et procédure airbag si le volant doit être déposé.",
+   "associees": [
+    "commodo_essuie_glace",
+    "contacteur_tournant"
+   ],
+   "explode": [
+    0,
+    80,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_commodo(1);",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "commodo_essuie_glace",
+   "num": 2,
+   "libelle": "Commutateur de colonne de direction, essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Avec commande de lave-glace",
+    "Avec fonction automatique (capteur de pluie)",
+    "Avec commande d'essuie-glace arrière"
+   ],
+   "precision": "Manette à droite du volant ; modèle représenté : commodo d'essuie-glace et de lave-glace",
+   "qte": "1",
+   "position": "Colonne de direction, à droite sous le volant",
+   "conseil": "Symptômes : vitesse ou intermittence manquante, lave-glace inopérant. Contrôle : contacts selon la position, puis moteur et relais avant de condamner le commodo.",
+   "associees": [
+    "commodo_eclairage"
+   ],
+   "explode": [
+    0,
+    -80,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_commodo(-1);",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "contacteur_tournant",
+   "num": 3,
+   "libelle": "Ressort tournant, airbag (contacteur tournant)",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante ; réservé aux personnes formées aux systèmes d'airbag",
+   "sous_familles": [
+    "Contacteur tournant seul",
+    "Avec capteur d'angle de braquage intégré",
+    "Avec contacts des commandes au volant et de l'avertisseur"
+   ],
+   "precision": "Ruban souple enroulé (ressort spiral) qui relie l'airbag, l'avertisseur et les commandes au volant au faisceau tout en laissant tourner le volant ; modèle représenté : contacteur tournant derrière le volant, index de centrage",
+   "qte": "1",
+   "position": "Sous le volant, devant le support de commodos",
+   "conseil": "Symptômes : voyant d'airbag, avertisseur ou commandes au volant inopérants, après une intervention ou en braquant. Procédure : roues droites ; couper le contact, débrancher la batterie et attendre le délai du constructeur (de 1 à plusieurs minutes, condensateur de réserve) avant de déposer le coussin d'airbag ; stocker le coussin face vers le haut. Ne jamais tourner un contacteur déposé : le neuf est livré centré et bloqué par un ergot, à ne retirer qu'après repose du volant. Rebrancher la batterie sans personne devant le volant, puis effacer les défauts et recalibrer l'angle de braquage si le constructeur le demande.",
+   "associees": [
+    "commodo_eclairage",
+    "avertisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "ch_contacteur_tournant();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "demarrage",
+   "num": 4,
+   "libelle": "Contacteur d'allumage / bouton de démarrage",
+   "vendable": true,
+   "canal": "Réseau constructeur (lié à l'antidémarrage, codage au diagnostic) ; contacteur électrique seul en rechange indépendante sur les anciens modèles",
+   "sous_familles": [
+    "Bouton de démarrage (accès sans clé)",
+    "Contacteur d'allumage avec antivol de direction (barillet et clé)",
+    "Contacteur électrique arrière seul"
+   ],
+   "precision": "Accès sans clé : bouton sur la planche de bord, l'autorisation vient de l'identifiant de la clé ; à clé : barillet et antivol sur la colonne, contacteur électrique à l'arrière ; modèle monté : bouton de démarrage, en variante : contacteur à clé",
+   "qte": "1",
+   "position": "Planche de bord à droite du volant (bouton) ou colonne de direction (contacteur à clé)",
+   "conseil": "Symptômes : démarreur muet, consommateurs qui ne s'alimentent pas, antivol bloqué. Contrôle : codes défaut, reconnaissance de la clé au diagnostic, continuité des positions du contacteur. Un barillet ou un contacteur remplacé demande souvent l'apprentissage des clés.",
+   "associees": [
+    "contacteur_tournant"
+   ],
+   "explode": [
+    -120,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_bouton_demarrage();",
+     "mat": "plastique_noir",
+     "label": "Bouton de démarrage (monté)",
+     "selon": {
+      "hybride": {
+       "label": "Bouton de mise en service"
+      },
+      "electrique": {
+       "label": "Bouton de mise en service"
+      }
+     }
+    },
+    {
+     "call": "ch_contacteur_cle();",
+     "mat": "acier",
+     "explode": [
+      -70,
+      -230,
+      -90
+     ],
+     "label": "Variante — contacteur d'allumage à clé avec antivol",
+     "variante": true,
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Bouton de mise en service",
+     "precision": "Reconnaît la clé et met le véhicule en service : le témoin « READY » (prêt) s'allume, sans bruit de démarreur. Le véhicule peut alors avancer en silence ; le moteur thermique d'un hybride démarre seul, quand il en a besoin. Modèle représenté : bouton d'un accès sans clé",
+     "conseil": "Signes de panne : appui sans effet, message de clé non reconnue, témoin « READY » absent. Contrôle : pile de la clé, contacteur de pédale de frein, batterie de 12 V, codes défaut, puis le bouton. Témoin « READY » allumé, ne pas travailler sous le capot : mettre hors service et éloigner la clé. Au remplacement : codage et apprentissage des clés selon le véhicule.",
+     "sous_familles": [
+      "Bouton de mise en service (accès sans clé)"
+     ],
+     "position": "Planche de bord, à droite du volant"
+    },
+    "electrique": {
+     "libelle": "Bouton de mise en service",
+     "precision": "Reconnaît la clé et met le véhicule en service : le témoin « READY » (prêt) s'allume, sans bruit de démarreur. Le véhicule peut alors avancer en silence. Modèle représenté : bouton d'un accès sans clé",
+     "conseil": "Signes de panne : appui sans effet, message de clé non reconnue, témoin « READY » absent. Contrôle : pile de la clé, contacteur de pédale de frein, batterie de 12 V, codes défaut, puis le bouton. Témoin « READY » allumé, ne pas travailler sous le capot : mettre hors service et éloigner la clé. Au remplacement : codage et apprentissage des clés selon le véhicule.",
+     "sous_familles": [
+      "Bouton de mise en service (accès sans clé)"
+     ],
+     "position": "Planche de bord, à droite du volant"
+    }
+   }
+  },
+  {
+   "id": "detresse",
+   "num": 5,
+   "libelle": "Interrupteur, feux de détresse",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Interrupteur seul",
+    "Intégré à un bloc de commandes central"
+   ],
+   "precision": "Touche à triangle rétroéclairée, connecteur multibroche ; modèle représenté : interrupteur seul au centre de la planche",
+   "qte": "1",
+   "position": "Centre de la planche de bord",
+   "conseil": "Symptôme : feux de détresse inopérants alors que les clignotants fonctionnent. Contrôle : contacts de l'interrupteur, puis centrale clignotante ou boîtier de servitude.",
+   "associees": [
+    "boite_fusibles"
+   ],
+   "explode": [
+    -120,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_detresse();",
+     "mat": "commandes_habitacle_rouge"
+    }
+   ]
+  },
+  {
+   "id": "leve_vitre",
+   "num": 6,
+   "libelle": "Interrupteur, lève-vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pavé de commandes conducteur (4 vitres et condamnation)",
+    "Interrupteur simple (porte passager ou arrière)",
+    "Avec fonction impulsionnelle"
+   ],
+   "precision": "Basculeurs à 2 crans (manuel, impulsionnel), connecteur multibroche ; modèle représenté : pavé 4 vitres de l'accoudoir conducteur",
+   "qte": "1 pavé conducteur, 1 par porte passager",
+   "position": "Accoudoir de la porte conducteur",
+   "conseil": "Symptômes : vitre inopérante d'une seule commande, contacts oxydés (eau, boisson). Contrôle : continuité ou état lu au diagnostic ; vérifier ensuite le moteur et le mécanisme. Après remplacement ou débranchement de la batterie : réinitialiser les butées des vitres impulsionnelles (anti-pincement).",
+   "associees": [
+    "retroviseur_inter"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "ch_leve_vitre();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "retroviseur_inter",
+   "num": 7,
+   "libelle": "Interrupteur, réglage de rétroviseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Avec sélecteur gauche / droite",
+    "Avec rabattement électrique",
+    "Avec dégivrage"
+   ],
+   "precision": "Manette à 4 directions et sélecteur de côté ; modèle représenté : interrupteur sur l'accoudoir conducteur",
+   "qte": "1",
+   "position": "Accoudoir de la porte conducteur",
+   "conseil": "Symptôme : un rétroviseur ou une direction ne répond plus. Contrôle : contacts selon la position ; tester le moteur du rétroviseur en direct avant de remplacer l'interrupteur.",
+   "associees": [
+    "leve_vitre"
+   ],
+   "explode": [
+    0,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "ch_retro_inter();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "boite_fusibles",
+   "num": 8,
+   "libelle": "Boîte à fusibles",
+   "vendable": true,
+   "canal": "Réseau constructeur (boîte de servitude souvent codée au véhicule) ; fusibles et relais en rechange indépendante",
+   "sous_familles": [
+    "Boîte à fusibles d'habitacle (souvent intégrée au boîtier de servitude)",
+    "Boîte à fusibles et relais du compartiment moteur",
+    "Porte-fusible en ligne"
+   ],
+   "precision": "Platine porte-fusibles et relais dans le bout de planche, fermée par une trappe ; modèle représenté : boîte d'habitacle côté conducteur",
+   "qte": "1 à 3 (habitacle, compartiment moteur, coffre)",
+   "position": "Bout gauche de la planche de bord, accessible porte ouverte",
+   "conseil": "Repérer le fusible avec le plan de la notice ou de la trappe ; un fusible qui fond de nouveau signale un court-circuit à rechercher. Une boîte de servitude remplacée demande le codage des options au diagnostic.",
+   "associees": [
+    "fusibles",
+    "relais"
+   ],
+   "explode": [
+    0,
+    60,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_boite_fusibles();",
+     "mat": "plastique_noir",
+     "label": "Boîte et platine"
+    },
+    {
+     "call": "ch_boite_couvercle();",
+     "mat": "commandes_habitacle_garniture",
+     "explode": [
+      0,
+      300,
+      0
+     ],
+     "label": "Trappe d'accès (vendue à part)"
+    }
+   ]
+  },
+  {
+   "id": "fusibles",
+   "num": 9,
+   "libelle": "Fusible",
+   "vendable": true,
+   "canal": "Rechange indépendante (assortiments par type et par calibre)",
+   "sous_familles": [
+    "Lame mini (environ 11 mm de large)",
+    "Lame standard (environ 19 mm)",
+    "Lame maxi (environ 29 mm)",
+    "Lame micro et mini à profil bas",
+    "Fusible de puissance à visser (méga, midi)"
+   ],
+   "precision": "Fusibles à lames, couleur selon le calibre (de 2 à 40 A pour les mini et standard, jusqu'à 80 A et plus pour les maxi) ; modèle représenté : fusibles mini et maxi",
+   "qte": "Selon la boîte",
+   "position": "Boîte à fusibles",
+   "conseil": "Toujours remplacer par le même calibre et le même type ; contrôle visuel par la fenêtre ou mesure de continuité aux points de test sur le dessus. Un fusible de calibre supérieur peut provoquer un incendie du faisceau.",
+   "associees": [
+    "boite_fusibles",
+    "relais"
+   ],
+   "explode": [
+    0,
+    170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_fusibles_mini();",
+     "mat": "commandes_habitacle_fusible",
+     "label": "Fusibles mini"
+    },
+    {
+     "call": "ch_fusibles_maxi();",
+     "mat": "commandes_habitacle_fusible_maxi",
+     "label": "Fusibles maxi"
+    }
+   ]
+  },
+  {
+   "id": "relais",
+   "num": 10,
+   "libelle": "Relais",
+   "vendable": true,
+   "canal": "Rechange indépendante (relais au format standard) ou réseau constructeur",
+   "sous_familles": [
+    "Relais mini à 4 ou 5 broches (travail, inverseur)",
+    "Relais micro",
+    "Relais temporisé ou clignotant",
+    "Relais à diode ou résistance intégrée"
+   ],
+   "precision": "Bobine sur les broches 85 et 86, contact entre 30 et 87 (87a en repos sur l'inverseur) ; modèle représenté : relais mini enfichés",
+   "qte": "Selon la boîte",
+   "position": "Boîte à fusibles et relais",
+   "conseil": "Contrôle : bobine alimentée, on doit entendre le déclic et mesurer la continuité 30-87 ; échanger avec un relais identique de la boîte pour confirmer. Respecter le schéma de broches et la référence (diode intégrée).",
+   "associees": [
+    "boite_fusibles",
+    "fusibles"
+   ],
+   "explode": [
+    0,
+    220,
+    70
+   ],
+   "geo": [
+    {
+     "call": "ch_relais();",
+     "mat": "commandes_habitacle_gris"
+    }
+   ]
+  },
+  {
+   "id": "avertisseur",
+   "num": 11,
+   "libelle": "Avertisseur sonore",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Simple ton (un avertisseur)",
+    "Double ton (grave et aigu, à monter par paire)",
+    "Escargot",
+    "Plat (à disque)"
+   ],
+   "precision": "Avertisseur électromagnétique 12 V, un ton grave et un ton aigu en version double ; modèle représenté : paire d'avertisseurs en escargot, pavillons vers l'avant",
+   "qte": "1 ou 2",
+   "position": "Derrière le bouclier avant, sur la traverse",
+   "conseil": "Symptôme : avertisseur muet ou faible. Contrôle : alimentation en direct sur la batterie, puis relais, fusible, contacteur tournant et contact du volant. Respecter l'orientation d'origine du pavillon (évacuation de l'eau) ; remplacer par paire en double ton.",
+   "associees": [
+    "contacteur_tournant",
+    "relais"
+   ],
+   "explode": [
+    0,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "ch_avertisseurs();",
+     "mat": "commandes_habitacle_noir_mat"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Volant, colonne, planche de bord, porte et traverse (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Habitacle et face avant",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_volant();",
+     "mat": "commandes_habitacle_contexte",
+     "label": "Volant et colonne de direction"
+    },
+    {
+     "call": "ch_commodo_support();",
+     "mat": "commandes_habitacle_contexte",
+     "label": "Support de commodos"
+    },
+    {
+     "call": "ch_planche();",
+     "mat": "commandes_habitacle_contexte",
+     "label": "Planche de bord et console centrale"
+    },
+    {
+     "call": "ch_porte();",
+     "mat": "commandes_habitacle_contexte",
+     "label": "Garniture de porte conducteur et accoudoir"
+    },
+    {
+     "call": "ch_traverse();",
+     "mat": "commandes_habitacle_contexte",
+     "label": "Traverse avant et support d'avertisseurs"
+    }
+   ]
+  }
+ ]
+}

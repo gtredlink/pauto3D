@@ -1,0 +1,1765 @@
+{
+ "id": "habitacle",
+ "titre": "Habitacle",
+ "scad": "habitacle.scad",
+ "camera": [
+  0.52,
+  0.86,
+  0.42
+ ],
+ "materiaux": {
+  "habitacle_tissu": {
+   "color": [
+    0.3,
+    0.34,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.92,
+   "matiere": "tissu"
+  },
+  "habitacle_cuir": {
+   "color": [
+    0.12,
+    0.124,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.55,
+   "matiere": "similicuir"
+  },
+  "habitacle_fil": {
+   "color": [
+    0.82,
+    0.84,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "habitacle_mousse": {
+   "color": [
+    0.9,
+    0.8,
+    0.56
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "habitacle_feutre": {
+   "color": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.95,
+   "matiere": "moquette"
+  },
+  "habitacle_cordon": {
+   "color": [
+    0.72,
+    0.1,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "habitacle_epoxy": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.35,
+   "roughness": 0.42
+  },
+  "habitacle_acier": {
+   "color": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "metalness": 1,
+   "roughness": 0.32
+  },
+  "habitacle_ressort": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "habitacle_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "habitacle_chrome": {
+   "color": [
+    0.88,
+    0.89,
+    0.91
+   ],
+   "metalness": 1,
+   "roughness": 0.1
+  },
+  "habitacle_plastique": {
+   "color": [
+    0.2,
+    0.205,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.68,
+   "matiere": "plastique"
+  },
+  "habitacle_plastique_clair": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0,
+   "roughness": 0.7,
+   "matiere": "plastique"
+  },
+  "habitacle_laque": {
+   "color": [
+    0.06,
+    0.06,
+    0.068
+   ],
+   "metalness": 0.1,
+   "roughness": 0.14
+  },
+  "habitacle_satin": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 0.9,
+   "roughness": 0.28
+  },
+  "habitacle_alu": {
+   "color": [
+    0.76,
+    0.77,
+    0.78
+   ],
+   "metalness": 0.95,
+   "roughness": 0.42
+  },
+  "habitacle_ciel": {
+   "color": [
+    0.8,
+    0.78,
+    0.73
+   ],
+   "metalness": 0,
+   "roughness": 0.85,
+   "matiere": "similicuir"
+  },
+  "habitacle_glace": {
+   "color": [
+    0.9,
+    0.93,
+    0.96
+   ],
+   "metalness": 1,
+   "roughness": 0.04
+  },
+  "habitacle_moquette": {
+   "color": [
+    0.17,
+    0.18,
+    0.205
+   ],
+   "metalness": 0,
+   "roughness": 0.97,
+   "matiere": "moquette"
+  },
+  "habitacle_ganse": {
+   "color": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "habitacle_gomme": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "habitacle_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "habitacle_voyant": {
+   "color": [
+    0.85,
+    0.12,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "habitacle_contexte": {
+   "color": [
+    0.72,
+    0.75,
+    0.79
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.16
+  },
+  "habitacle_vitre": {
+   "color": [
+    0.7,
+    0.8,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.1
+  }
+ },
+ "pieces": [
+  {
+   "id": "housse",
+   "num": 1,
+   "libelle": "Housse de siège avant",
+   "vendable": true,
+   "canal": "Réseau constructeur (housse d'origine) ; rechange indépendante pour les surhousses",
+   "sous_familles": [
+    "Housse d'assise",
+    "Housse de dossier",
+    "Avec ou sans ouverture d'airbag latéral",
+    "Tissu, similicuir ou cuir"
+   ],
+   "precision": "Panneau central en tissu, bourrelets en similicuir, coutures apparentes ; tendue sur la mousse par des agrafes ou des profils",
+   "qte": "1 d'assise et 1 de dossier par siège",
+   "position": "Sur la mousse, accrochée à l'armature",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. La couture du côté de l'airbag est calibrée pour s'ouvrir : ne jamais la recoudre, ni poser une surhousse non prévue pour airbag latéral. Agrafes neuves au montage.",
+   "associees": [
+    "mousse",
+    "nappe",
+    "appuie_tete"
+   ],
+   "explode": [
+    0,
+    0,
+    600
+   ],
+   "geo": [
+    {
+     "call": "hab_ass(0);",
+     "mat": "habitacle_tissu",
+     "explode": [
+      0,
+      0,
+      600
+     ],
+     "label": "Housse d'assise"
+    },
+    {
+     "call": "hab_ass(1);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      0,
+      0,
+      600
+     ],
+     "label": "Housse d'assise"
+    },
+    {
+     "call": "hab_ass(2);",
+     "mat": "habitacle_fil",
+     "explode": [
+      0,
+      0,
+      600
+     ],
+     "label": "Housse d'assise"
+    },
+    {
+     "call": "hab_dos(0);",
+     "mat": "habitacle_tissu",
+     "explode": [
+      -250,
+      0,
+      250
+     ],
+     "label": "Housse de dossier"
+    },
+    {
+     "call": "hab_dos(1);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      -250,
+      0,
+      250
+     ],
+     "label": "Housse de dossier"
+    },
+    {
+     "call": "hab_dos(2);",
+     "mat": "habitacle_fil",
+     "explode": [
+      -250,
+      0,
+      250
+     ],
+     "label": "Housse de dossier"
+    }
+   ]
+  },
+  {
+   "id": "nappe",
+   "num": 2,
+   "libelle": "Nappe chauffante de siège",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Nappe d'assise",
+    "Nappe de dossier",
+    "Avec sonde de température intégrée",
+    "Kit à recouper (universel)"
+   ],
+   "precision": "Cordon résistant posé en lacets sur un support mince, alimenté en 12 V ; puissance courante de 30 à 60 W par nappe (ordre de grandeur)",
+   "qte": "1 d'assise et 1 de dossier par siège chauffant",
+   "position": "Collée sur la mousse, sous la housse",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Panne fréquente : cordon coupé du côté de l'entrée. Mesurer la résistance et la comparer à la valeur du constructeur avant de déposer la housse. Une nappe décollée ne se réutilise pas. Ne jamais plier le cordon.",
+   "associees": [
+    "housse",
+    "mousse"
+   ],
+   "explode": [
+    0,
+    0,
+    425
+   ],
+   "geo": [
+    {
+     "call": "hab_ass(3);",
+     "mat": "habitacle_feutre",
+     "explode": [
+      0,
+      0,
+      425
+     ],
+     "label": "Nappe d'assise"
+    },
+    {
+     "call": "hab_ass(4);",
+     "mat": "habitacle_cordon",
+     "explode": [
+      0,
+      0,
+      425
+     ],
+     "label": "Nappe d'assise"
+    },
+    {
+     "call": "hab_dos(3);",
+     "mat": "habitacle_feutre",
+     "explode": [
+      -485,
+      0,
+      225
+     ],
+     "label": "Nappe de dossier"
+    },
+    {
+     "call": "hab_dos(4);",
+     "mat": "habitacle_cordon",
+     "explode": [
+      -485,
+      0,
+      225
+     ],
+     "label": "Nappe de dossier"
+    }
+   ]
+  },
+  {
+   "id": "mousse",
+   "num": 3,
+   "libelle": "Mousse de siège avant",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Mousse d'assise",
+    "Mousse de dossier"
+   ],
+   "precision": "Mousse de polyuréthane moulée ; rainures pour les tirants de housse, bourrelets plus fermes que le centre",
+   "qte": "1 d'assise et 1 de dossier par siège",
+   "position": "Entre l'armature et la housse",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Affaissement côté porte : contrôler aussi les ressorts de l'armature, sinon la mousse neuve s'affaisse à son tour. Côté passager, le capteur d'occupation peut être solidaire de la mousse : calibrage à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "housse",
+    "nappe",
+    "armature"
+   ],
+   "explode": [
+    0,
+    0,
+    235
+   ],
+   "geo": [
+    {
+     "call": "hab_ass(5);",
+     "mat": "habitacle_mousse",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Mousse d'assise"
+    },
+    {
+     "call": "hab_dos(5);",
+     "mat": "habitacle_mousse",
+     "explode": [
+      -715,
+      0,
+      200
+     ],
+     "label": "Mousse de dossier"
+    }
+   ]
+  },
+  {
+   "id": "armature",
+   "num": 4,
+   "libelle": "Armature de siège avant",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Armature d'assise",
+    "Armature de dossier",
+    "Nappe de ressorts",
+    "Articulation de dossier"
+   ],
+   "precision": "Tôles embouties de 1 à 2 mm et tubes de 20 à 26 mm ; ressorts en fil sous les mousses ; articulation à crans de chaque côté",
+   "qte": "1 d'assise et 1 de dossier par siège",
+   "position": "Sous la mousse, sur les glissières",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Pièce de sécurité : ne jamais redresser ni souder. Après un choc avec déclenchement, remplacer selon la méthode du constructeur. Grincement : ressort décroché ou articulation usée.",
+   "associees": [
+    "glissieres",
+    "mousse",
+    "reglage"
+   ],
+   "explode": [
+    0,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "hab_arm_assise();",
+     "mat": "habitacle_epoxy",
+     "explode": [
+      0,
+      0,
+      70
+     ],
+     "label": "Armature d'assise"
+    },
+    {
+     "call": "hab_ass(6);",
+     "mat": "habitacle_ressort",
+     "explode": [
+      0,
+      0,
+      70
+     ],
+     "label": "Armature d'assise"
+    },
+    {
+     "call": "hab_arm_dossier();",
+     "mat": "habitacle_epoxy",
+     "explode": [
+      -970,
+      0,
+      170
+     ],
+     "label": "Armature de dossier"
+    },
+    {
+     "call": "hab_guides();",
+     "mat": "habitacle_epoxy",
+     "explode": [
+      -970,
+      0,
+      170
+     ],
+     "label": "Armature de dossier"
+    },
+    {
+     "call": "hab_dos(7);",
+     "mat": "habitacle_ressort",
+     "explode": [
+      -970,
+      0,
+      170
+     ],
+     "label": "Armature de dossier"
+    },
+    {
+     "call": "hab_inclinaison();",
+     "mat": "habitacle_zingue",
+     "explode": [
+      0,
+      0,
+      70
+     ],
+     "label": "Armature d'assise"
+    }
+   ]
+  },
+  {
+   "id": "glissieres",
+   "num": 5,
+   "libelle": "Glissières de siège",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Paire de glissières",
+    "Barre de déverrouillage",
+    "Vis de fixation au plancher"
+   ],
+   "precision": "Profils d'acier emboîtés, verrouillés par crans ; course courante de 200 à 260 mm (ordre de grandeur)",
+   "qte": "2 par siège",
+   "position": "Entre le plancher et l'armature d'assise",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Vis de fixation à remplacer si le constructeur le demande, serrées au couple. Contrôler le verrouillage des deux côtés après repose. Nettoyer avant de graisser : une pièce de monnaie suffit à bloquer la course.",
+   "associees": [
+    "armature",
+    "reglage"
+   ],
+   "explode": [
+    0,
+    0,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "hab_glissiere(0);",
+     "mat": "habitacle_acier",
+     "explode": [
+      0,
+      0,
+      -60
+     ],
+     "label": "Glissières"
+    },
+    {
+     "call": "hab_glissiere(1);",
+     "mat": "habitacle_zingue",
+     "explode": [
+      0,
+      0,
+      -60
+     ],
+     "label": "Glissières"
+    },
+    {
+     "call": "hab_glissiere(2);",
+     "mat": "habitacle_acier",
+     "explode": [
+      0,
+      0,
+      -125
+     ],
+     "label": "Vis de fixation"
+    },
+    {
+     "call": "hab_palonnier();",
+     "mat": "habitacle_acier",
+     "explode": [
+      110,
+      0,
+      -60
+     ],
+     "label": "Barre de déverrouillage"
+    },
+    {
+     "call": "hab_palonnier_mousse();",
+     "mat": "habitacle_gomme",
+     "explode": [
+      110,
+      0,
+      -60
+     ],
+     "label": "Barre de déverrouillage"
+    }
+   ]
+  },
+  {
+   "id": "reglage",
+   "num": 6,
+   "libelle": "Commandes de réglage de siège",
+   "vendable": true,
+   "canal": "Réseau constructeur ; moteur aussi en réemploi",
+   "sous_familles": [
+    "Habillage latéral",
+    "Poignée de réglage en hauteur",
+    "Molette d'inclinaison",
+    "Moteur de réglage (siège électrique)"
+   ],
+   "precision": "Réglage manuel par poignée à pompe et molette, ou électrique : moteur 12 V à réducteur et vis",
+   "qte": "1 habillage par côté ; 1 à 4 moteurs par siège électrique",
+   "position": "Côté porte du siège ; moteurs sous l'assise",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Siège électrique immobile : contrôler fusible, connecteur sous le siège et interrupteur avant le moteur. Réinitialiser les butées sur un siège à mémoire. Poignée cassée : la dépose de l'habillage est souvent nécessaire.",
+   "associees": [
+    "armature",
+    "glissieres"
+   ],
+   "explode": [
+    -260,
+    330,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "hab_habillage();",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      -260,
+      330,
+      -60
+     ],
+     "label": "Habillage latéral"
+    },
+    {
+     "call": "hab_poignee();",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -260,
+      430,
+      -60
+     ],
+     "label": "Poignée de réglage en hauteur"
+    },
+    {
+     "call": "hab_molette();",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -260,
+      440,
+      -60
+     ],
+     "label": "Molette d'inclinaison"
+    },
+    {
+     "call": "hab_moteur(0);",
+     "mat": "habitacle_acier",
+     "explode": [
+      -500,
+      60,
+      20
+     ],
+     "label": "Moteur de réglage (siège électrique)",
+     "variante": true
+    },
+    {
+     "call": "hab_moteur(1);",
+     "mat": "habitacle_alu",
+     "explode": [
+      -500,
+      60,
+      20
+     ],
+     "label": "Moteur de réglage (siège électrique)",
+     "variante": true
+    },
+    {
+     "call": "hab_moteur(2);",
+     "mat": "habitacle_zingue",
+     "explode": [
+      -500,
+      60,
+      20
+     ],
+     "label": "Moteur de réglage (siège électrique)",
+     "variante": true
+    },
+    {
+     "call": "hab_moteur(3);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -500,
+      60,
+      20
+     ],
+     "label": "Moteur de réglage (siège électrique)",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "appuie_tete",
+   "num": 7,
+   "libelle": "Appuie-tête",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Appuie-tête complet",
+    "Douilles de guidage",
+    "Appuie-tête actif"
+   ],
+   "precision": "Mousse garnie sur deux tiges d'acier à crans, Ø 10 à 14 mm (ordre de grandeur) ; une douille verrouille, l'autre guide",
+   "qte": "1 par siège",
+   "position": "En haut du dossier",
+   "conseil": "Appuyer sur le verrou de la douille pour déposer. Douille cassée : l'appuie-tête ne tient plus en hauteur, la remplacer. Haut de l'appuie-tête au niveau du sommet du crâne. Appuie-tête actif : vérifier le mécanisme après un choc arrière.",
+   "associees": [
+    "housse",
+    "armature"
+   ],
+   "explode": [
+    -250,
+    0,
+    400
+   ],
+   "geo": [
+    {
+     "call": "hab_tete(0);",
+     "mat": "habitacle_tissu",
+     "explode": [
+      -250,
+      0,
+      400
+     ],
+     "label": "Appuie-tête"
+    },
+    {
+     "call": "hab_tete(1);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      -250,
+      0,
+      400
+     ],
+     "label": "Appuie-tête"
+    },
+    {
+     "call": "hab_tete(2);",
+     "mat": "habitacle_fil",
+     "explode": [
+      -250,
+      0,
+      400
+     ],
+     "label": "Appuie-tête"
+    },
+    {
+     "call": "hab_tiges();",
+     "mat": "habitacle_chrome",
+     "explode": [
+      -250,
+      0,
+      400
+     ],
+     "label": "Appuie-tête"
+    },
+    {
+     "call": "hab_douilles();",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -250,
+      0,
+      330
+     ],
+     "label": "Douilles de guidage"
+    }
+   ]
+  },
+  {
+   "id": "console",
+   "num": 8,
+   "libelle": "Console centrale et accoudoir",
+   "vendable": true,
+   "canal": "Réseau constructeur ; accoudoirs adaptables en rechange indépendante",
+   "sous_familles": [
+    "Corps de console",
+    "Accoudoir central",
+    "Porte-gobelets",
+    "Enjoliveurs"
+   ],
+   "precision": "Coque en plastique grainé de 2,5 à 3 mm ; accoudoir garni sur charnière",
+   "qte": "1",
+   "position": "Entre les sièges avant, sur le tunnel",
+   "conseil": "Vis souvent cachées sous le soufflet, le fond de bac ou l'accoudoir. Débrancher les connecteurs avant de soulever. Accoudoir qui ne tient plus : charnière usée, souvent fournie avec l'accoudoir complet. Prise USB et écran : voir la vue multimédia.",
+   "associees": [
+    "levier_vitesses",
+    "frein_main",
+    "selecteur_marche"
+   ],
+   "explode": [
+    450,
+    -40,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "hab_console();",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      450,
+      -40,
+      -60
+     ],
+     "label": "Corps de console"
+    },
+    {
+     "call": "hab_console_joncs();",
+     "mat": "habitacle_satin",
+     "explode": [
+      450,
+      -40,
+      40
+     ],
+     "label": "Enjoliveurs"
+    },
+    {
+     "call": "hab_gobelets();",
+     "mat": "habitacle_laque",
+     "explode": [
+      450,
+      -40,
+      110
+     ],
+     "label": "Porte-gobelets"
+    },
+    {
+     "call": "hab_acc(0);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Accoudoir central"
+    },
+    {
+     "call": "hab_acc(1);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Accoudoir central"
+    },
+    {
+     "call": "hab_acc(2);",
+     "mat": "habitacle_fil",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Accoudoir central"
+    },
+    {
+     "call": "hab_acc_pied();",
+     "mat": "habitacle_plastique",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Accoudoir central"
+    }
+   ]
+  },
+  {
+   "id": "levier_vitesses",
+   "num": 9,
+   "libelle": "Pommeau et soufflet de levier de vitesses",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Pommeau",
+    "Soufflet avec ou sans cadre",
+    "Ensemble pommeau et soufflet"
+   ],
+   "precision": "Soufflet en similicuir ou cuir cousu ; pommeau vissé, clipsé ou à bague selon le modèle. Modèle représenté : boîte manuelle ; absent d'un véhicule électrique ou à sélecteur électronique",
+   "qte": "1",
+   "position": "Sur la console, au-dessus de la commande de boîte",
+   "conseil": "Relever le filetage ou le diamètre de la tige avant de commander. Pommeau clipsé ou collé : il peut casser à la dépose. Vérifier la grille des vitesses, position de la marche arrière comprise. Levier dur ou flou : contrôler les câbles et la rotule avant l'habillage.",
+   "associees": [
+    "console"
+   ],
+   "explode": [
+    450,
+    -40,
+    170
+   ],
+   "geo": [
+    {
+     "call": "hab_levier(0);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Soufflet"
+    },
+    {
+     "call": "hab_levier(1);",
+     "mat": "habitacle_acier",
+     "explode": [
+      450,
+      -40,
+      240
+     ],
+     "label": "Tige de levier"
+    },
+    {
+     "call": "hab_levier(2);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      450,
+      -40,
+      330
+     ],
+     "label": "Pommeau"
+    },
+    {
+     "call": "hab_levier(3);",
+     "mat": "habitacle_satin",
+     "explode": [
+      450,
+      -40,
+      330
+     ],
+     "label": "Pommeau"
+    },
+    {
+     "call": "hab_levier(4);",
+     "mat": "habitacle_laque",
+     "explode": [
+      450,
+      -40,
+      330
+     ],
+     "label": "Pommeau"
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "selecteur_marche",
+   "num": 9.5,
+   "libelle": "Sélecteur de marche électronique",
+   "vendable": true,
+   "motorisations": [
+    "electrique",
+    "hybride"
+   ],
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Sélecteur rotatif",
+    "Levier à impulsion",
+    "Palette ou touches"
+   ],
+   "precision": "Remplace le levier de vitesses : aucune liaison mécanique avec la transmission, il envoie la demande P, R, N ou D au calculateur. Modèle représenté : molette rotative à témoins ; il existe aussi en levier, en touches ou sur la colonne de direction",
+   "qte": "1",
+   "position": "Sur la console, à la place du levier de vitesses",
+   "conseil": "Marche refusée ou témoin clignotant : lire les défauts avant de remplacer, le contacteur de frein ou la tension de la batterie 12 V sont souvent en cause. Un liquide renversé sur la console suffit à le mettre en panne. Pièce neuve : codage et apprentissage selon le constructeur.",
+   "associees": [
+    "console"
+   ],
+   "explode": [
+    450,
+    -40,
+    170
+   ],
+   "geo": [
+    {
+     "call": "hab_selecteur(0);",
+     "mat": "habitacle_laque",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Platine"
+    },
+    {
+     "call": "hab_selecteur(1);",
+     "mat": "habitacle_satin",
+     "explode": [
+      450,
+      -40,
+      260
+     ],
+     "label": "Molette"
+    },
+    {
+     "call": "hab_selecteur(2);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      450,
+      -40,
+      260
+     ],
+     "label": "Molette"
+    },
+    {
+     "call": "hab_selecteur(3);",
+     "mat": "habitacle_blanc",
+     "explode": [
+      450,
+      -40,
+      170
+     ],
+     "label": "Platine"
+    }
+   ]
+  },
+  {
+   "id": "frein_main",
+   "num": 10,
+   "libelle": "Levier de frein à main",
+   "vendable": true,
+   "canal": "Réseau constructeur ; soufflet et poignée en rechange indépendante",
+   "sous_familles": [
+    "Levier complet",
+    "Poignée et soufflet",
+    "Contacteur de frein de stationnement électrique"
+   ],
+   "precision": "Levier à secteur denté et cliquet tirant sur les câbles ; course courante de 4 à 8 crans (ordre de grandeur). Variante : commande électrique à palette",
+   "qte": "1",
+   "position": "Sur le tunnel, entre les sièges",
+   "conseil": "Course trop longue : régler d'abord les freins arrière, puis la tension des câbles, jamais l'inverse. Commande électrique : passer les étriers arrière en mode entretien avec l'outil de diagnostic avant toute intervention. Câbles : voir la vue frein arrière.",
+   "associees": [
+    "console"
+   ],
+   "explode": [
+    450,
+    -40,
+    150
+   ],
+   "geo": [
+    {
+     "call": "hab_frein(0);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      450,
+      -40,
+      150
+     ],
+     "label": "Levier complet"
+    },
+    {
+     "call": "hab_frein(1);",
+     "mat": "habitacle_satin",
+     "explode": [
+      450,
+      -40,
+      150
+     ],
+     "label": "Levier complet"
+    },
+    {
+     "call": "hab_frein(4);",
+     "mat": "habitacle_acier",
+     "explode": [
+      450,
+      -40,
+      150
+     ],
+     "label": "Levier complet"
+    },
+    {
+     "call": "hab_frein(3);",
+     "mat": "habitacle_zingue",
+     "explode": [
+      450,
+      -40,
+      150
+     ],
+     "label": "Levier complet"
+    },
+    {
+     "call": "hab_frein(2);",
+     "mat": "habitacle_cuir",
+     "explode": [
+      450,
+      -40,
+      80
+     ],
+     "label": "Soufflet"
+    },
+    {
+     "call": "hab_epb(0);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      450,
+      180,
+      60
+     ],
+     "label": "Contacteur de frein de stationnement électrique",
+     "variante": true
+    },
+    {
+     "call": "hab_epb(1);",
+     "mat": "habitacle_satin",
+     "explode": [
+      450,
+      180,
+      60
+     ],
+     "label": "Contacteur de frein de stationnement électrique",
+     "variante": true
+    },
+    {
+     "call": "hab_epb(2);",
+     "mat": "habitacle_voyant",
+     "explode": [
+      450,
+      180,
+      60
+     ],
+     "label": "Contacteur de frein de stationnement électrique",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "tapis",
+   "num": 11,
+   "libelle": "Tapis de sol",
+   "vendable": true,
+   "canal": "Rechange indépendante et accessoires",
+   "sous_familles": [
+    "Jeu de tapis textile",
+    "Jeu de tapis caoutchouc",
+    "Fixations au plancher"
+   ],
+   "precision": "Moquette bordée d'une ganse, talonnette en gomme, dessous antidérapant ; deux fixations côté conducteur",
+   "qte": "1 jeu de 2 ou 4",
+   "position": "Sur la moquette de plancher",
+   "conseil": "Côté conducteur : un seul tapis, fixé, jamais superposé à un autre. Vérifier après pose que les pédales reviennent librement et vont à fond. Moquette humide dessous : chercher une fuite avant de remplacer.",
+   "associees": [
+    "glissieres"
+   ],
+   "explode": [
+    300,
+    110,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "hab_tapis(0);",
+     "mat": "habitacle_moquette",
+     "explode": [
+      300,
+      110,
+      -60
+     ]
+    },
+    {
+     "call": "hab_tapis(1);",
+     "mat": "habitacle_ganse",
+     "explode": [
+      300,
+      110,
+      -60
+     ]
+    },
+    {
+     "call": "hab_tapis(2);",
+     "mat": "habitacle_gomme",
+     "explode": [
+      300,
+      110,
+      -60
+     ]
+    },
+    {
+     "call": "hab_tapis(3);",
+     "mat": "habitacle_satin",
+     "explode": [
+      300,
+      110,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pare_soleil",
+   "num": 12,
+   "libelle": "Pare-soleil",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Conducteur ou passager",
+    "Avec miroir de courtoisie",
+    "Avec éclairage",
+    "Support ou agrafe seule"
+   ],
+   "precision": "Panneau garni, pivotant sur une tige coudée ; miroir de courtoisie selon la finition",
+   "qte": "2",
+   "position": "Au pavillon, devant chaque occupant",
+   "conseil": "Pare-soleil qui retombe : pivot usé, remplacer l'ensemble. Débrancher l'éclairage avant de tirer. Côté passager, l'étiquette d'avertissement d'airbag est obligatoire : vérifier sa présence sur la pièce neuve. Ne rien accrocher près d'un airbag rideau.",
+   "associees": [
+    "retroviseur_int"
+   ],
+   "explode": [
+    0,
+    -130,
+    140
+   ],
+   "geo": [
+    {
+     "call": "hab_soleil(0);",
+     "mat": "habitacle_ciel",
+     "explode": [
+      0,
+      -130,
+      140
+     ],
+     "label": "Panneau"
+    },
+    {
+     "call": "hab_soleil(1);",
+     "mat": "habitacle_glace",
+     "explode": [
+      0,
+      -130,
+      140
+     ],
+     "label": "Panneau"
+    },
+    {
+     "call": "hab_soleil(2);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      -130,
+      140
+     ],
+     "label": "Panneau"
+    },
+    {
+     "call": "hab_soleil(3);",
+     "mat": "habitacle_acier",
+     "explode": [
+      0,
+      -130,
+      140
+     ],
+     "label": "Panneau"
+    },
+    {
+     "call": "hab_soleil(4);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      -130,
+      230
+     ],
+     "label": "Supports de pavillon"
+    },
+    {
+     "call": "hab_f_soleil(0);",
+     "mat": "habitacle_ciel",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Second pare-soleil, côté miroir",
+     "variante": true
+    },
+    {
+     "call": "hab_f_soleil(1);",
+     "mat": "habitacle_glace",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Second pare-soleil, côté miroir",
+     "variante": true
+    },
+    {
+     "call": "hab_f_soleil(2);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Second pare-soleil, côté miroir",
+     "variante": true
+    },
+    {
+     "call": "hab_f_soleil(3);",
+     "mat": "habitacle_acier",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Second pare-soleil, côté miroir",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "retroviseur_int",
+   "num": 13,
+   "libelle": "Rétroviseur intérieur",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Jour et nuit manuel",
+    "Électrochrome",
+    "Embase et colle"
+   ],
+   "precision": "Glace prismatique à basculement manuel, ou électrochrome alimenté ; tenu au pare-brise par une embase collée",
+   "qte": "1",
+   "position": "En haut du pare-brise, au centre",
+   "conseil": "Embase décollée : utiliser une colle spéciale verre et métal, sur surface dégraissée, et respecter le temps de prise. Forcer la rotation peut fendre le pare-brise. Caméra ou capteur de pluie à proximité : contrôler son calibrage si elle a été déposée.",
+   "associees": [
+    "pare_soleil"
+   ],
+   "explode": [
+    30,
+    -130,
+    160
+   ],
+   "geo": [
+    {
+     "call": "hab_retro(0);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      30,
+      -130,
+      160
+     ]
+    },
+    {
+     "call": "hab_retro(1);",
+     "mat": "habitacle_glace",
+     "explode": [
+      30,
+      -130,
+      160
+     ]
+    },
+    {
+     "call": "hab_retro(2);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      30,
+      -130,
+      160
+     ]
+    },
+    {
+     "call": "hab_retro(3);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      30,
+      -130,
+      160
+     ]
+    },
+    {
+     "call": "hab_f_retro(0);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Côté glace",
+     "variante": true
+    },
+    {
+     "call": "hab_f_retro(1);",
+     "mat": "habitacle_glace",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Côté glace",
+     "variante": true
+    },
+    {
+     "call": "hab_f_retro(2);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Côté glace",
+     "variante": true
+    },
+    {
+     "call": "hab_f_retro(3);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Côté glace",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "boite_gants",
+   "num": 14,
+   "libelle": "Boîte à gants",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Boîte complète",
+    "Couvercle seul",
+    "Serrure ou poignée",
+    "Charnière et amortisseur"
+   ],
+   "precision": "Bac et couvercle en plastique moulé ; ouverture freinée selon la finition",
+   "qte": "1",
+   "position": "Planche de bord, côté passager",
+   "conseil": "Souvent à déposer pour atteindre le filtre d'habitacle ou le pulseur : dégager les butées latérales sans forcer. Couvercle qui ne ferme plus : contrôler gâche et charnières. Airbag passager au-dessus : ne pas toucher à son connecteur sans mise hors service.",
+   "associees": [
+    "aerateur"
+   ],
+   "explode": [
+    20,
+    -130,
+    230
+   ],
+   "geo": [
+    {
+     "call": "hab_gants_bac();",
+     "mat": "habitacle_plastique",
+     "explode": [
+      20,
+      -130,
+      230
+     ],
+     "label": "Bac"
+    },
+    {
+     "call": "hab_gants(0);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      -210,
+      -130,
+      180
+     ],
+     "label": "Couvercle et poignée"
+    },
+    {
+     "call": "hab_gants(1);",
+     "mat": "habitacle_laque",
+     "explode": [
+      -210,
+      -130,
+      180
+     ],
+     "label": "Couvercle et poignée"
+    },
+    {
+     "call": "hab_gants(2);",
+     "mat": "habitacle_satin",
+     "explode": [
+      -210,
+      -130,
+      180
+     ],
+     "label": "Couvercle et poignée"
+    },
+    {
+     "call": "hab_gants(3);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -210,
+      -130,
+      180
+     ],
+     "label": "Couvercle et poignée"
+    },
+    {
+     "call": "hab_f_gants(0);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Couvercle seul, côté poignée",
+     "variante": true
+    },
+    {
+     "call": "hab_f_gants(1);",
+     "mat": "habitacle_laque",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Couvercle seul, côté poignée",
+     "variante": true
+    },
+    {
+     "call": "hab_f_gants(2);",
+     "mat": "habitacle_satin",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Couvercle seul, côté poignée",
+     "variante": true
+    },
+    {
+     "call": "hab_f_gants(3);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Couvercle seul, côté poignée",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "aerateur",
+   "num": 15,
+   "libelle": "Aérateur de planche de bord",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Aérateur central",
+    "Aérateur latéral",
+    "Ailettes ou curseur seuls"
+   ],
+   "precision": "Boîtier clipsé, ailettes horizontales devant, verticales derrière, orientées par un curseur",
+   "qte": "4 en général : 2 au centre, 2 sur les côtés",
+   "position": "Façade de planche de bord",
+   "conseil": "Ailette qui pend : biellette ou ergot cassé, l'aérateur se remplace souvent complet. Déclipser avec un outil plastique, en protégeant la planche. Débit faible sur toutes les bouches : contrôler d'abord le filtre d'habitacle.",
+   "associees": [
+    "boite_gants"
+   ],
+   "explode": [
+    -30,
+    -130,
+    310
+   ],
+   "geo": [
+    {
+     "call": "hab_aer(0);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -30,
+      -130,
+      310
+     ]
+    },
+    {
+     "call": "hab_aer(1);",
+     "mat": "habitacle_satin",
+     "explode": [
+      -30,
+      -130,
+      310
+     ]
+    },
+    {
+     "call": "hab_aer(3);",
+     "mat": "habitacle_laque",
+     "explode": [
+      -30,
+      -130,
+      310
+     ]
+    },
+    {
+     "call": "hab_aer(4);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      -30,
+      -130,
+      310
+     ]
+    },
+    {
+     "call": "hab_aer(5);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      -30,
+      -130,
+      310
+     ]
+    },
+    {
+     "call": "hab_f_aer(0);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Aérateur latéral, côté occupant",
+     "variante": true
+    },
+    {
+     "call": "hab_f_aer(1);",
+     "mat": "habitacle_satin",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Aérateur latéral, côté occupant",
+     "variante": true
+    },
+    {
+     "call": "hab_f_aer(3);",
+     "mat": "habitacle_laque",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Aérateur latéral, côté occupant",
+     "variante": true
+    },
+    {
+     "call": "hab_f_aer(4);",
+     "mat": "habitacle_plastique",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Aérateur latéral, côté occupant",
+     "variante": true
+    },
+    {
+     "call": "hab_f_aer(5);",
+     "mat": "habitacle_plastique_clair",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Aérateur latéral, côté occupant",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 16,
+   "libelle": "Plancher, planche de bord, pare-brise et pavillon (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Véhicule",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "hab_plancher();",
+     "mat": "habitacle_contexte",
+     "explode": [
+      0,
+      0,
+      -190
+     ]
+    },
+    {
+     "call": "hab_planche();",
+     "mat": "habitacle_contexte",
+     "explode": [
+      170,
+      -130,
+      290
+     ]
+    },
+    {
+     "call": "hab_structure();",
+     "mat": "habitacle_contexte",
+     "explode": [
+      170,
+      -130,
+      290
+     ]
+    },
+    {
+     "call": "hab_pavillon();",
+     "mat": "habitacle_contexte",
+     "explode": [
+      170,
+      -130,
+      290
+     ]
+    },
+    {
+     "call": "hab_parebrise();",
+     "mat": "habitacle_vitre",
+     "explode": [
+      170,
+      -130,
+      290
+     ]
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Audi A2, réparation de la sellerie : vue éclatée du siège avant (armature, glissières, cuvette, mousse, housse, habillage), figure regardée",
+   "url": "https://workshop-manuals.com/audi/a2/body/general_body_repairs_interior/seat_frames/front_seats_(standard_seat_sports_seat)/exploded_view_of_seat_components/"
+  },
+  {
+   "titre": "Tesla, manuel de réparation : remplacement de la mousse d'assise, ordre mousse, nappe chauffante, housse",
+   "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/fr-ca/GUID-B909EB48-B052-447E-878D-EE9C1FDE0317.html"
+  }
+ ]
+}

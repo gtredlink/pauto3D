@@ -1,0 +1,1092 @@
+{
+ "id": "climatisation",
+ "titre": "Circuit de climatisation",
+ "scad": "climatisation.scad",
+ "camera": [
+  0.5,
+  -0.8,
+  0.8
+ ],
+ "materiaux": {
+  "climatisation_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "climatisation_ailettes": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 1,
+   "roughness": 0.46
+  },
+  "climatisation_usine": {
+   "color": [
+    0.84,
+    0.84,
+    0.85
+   ],
+   "metalness": 1,
+   "roughness": 0.27
+  },
+  "climatisation_plastique_noir": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.42,
+   "matiere": "plastique"
+  },
+  "climatisation_plastique_gris": {
+   "color": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.42,
+   "matiere": "plastique"
+  },
+  "climatisation_connecteur": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "climatisation_connecteur_gris": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "climatisation_bouchon_hp": {
+   "color": [
+    0.72,
+    0.07,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "climatisation_bouchon_bp": {
+   "color": [
+    0.07,
+    0.2,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "climatisation_joint": {
+   "color": [
+    0.08,
+    0.42,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "climatisation_bouteille": {
+   "color": [
+    0.74,
+    0.75,
+    0.76
+   ],
+   "metalness": 1,
+   "roughness": 0.42
+  },
+  "climatisation_inox": {
+   "color": [
+    0.74,
+    0.74,
+    0.75
+   ],
+   "metalness": 1,
+   "roughness": 0.26
+  },
+  "climatisation_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "climatisation_laiton": {
+   "color": [
+    0.83,
+    0.66,
+    0.36
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "climatisation_bobine": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.5,
+   "roughness": 0.42
+  },
+  "climatisation_resine": {
+   "color": [
+    0.32,
+    0.12,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "climatisation_mousse": {
+   "color": [
+    0.09,
+    0.09,
+    0.095
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "climatisation_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.17
+  },
+  "climatisation_boitier": {
+   "color": [
+    0.55,
+    0.6,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "opacity": 0.2
+  }
+ },
+ "pieces": [
+  {
+   "id": "valves",
+   "num": 1,
+   "libelle": "Valve de remplissage, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Valve haute pression",
+    "Valve basse pression",
+    "Obus seul",
+    "Bouchon de valve"
+   ],
+   "precision": "Raccords rapides de diamètres différents en haute et basse pression, propres au fluide (R134a ou R1234yf). Modèle représenté : R1234yf, Ø 17 mm en haute pression, Ø 14 mm en basse pression",
+   "qte": "2 (HP + BP)",
+   "position": "HP sur la conduite liquide, BP sur la conduite d'aspiration",
+   "conseil": "Récupérer le fluide avant de changer un obus de valve qui fuit. Toujours remettre les bouchons : ils assurent l'étanchéité de secours.",
+   "associees": [
+    "conduite_hp",
+    "conduite_bp"
+   ],
+   "explode": [
+    28,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "cl_valve_hp_corps();",
+     "mat": "climatisation_alu",
+     "label": "Valve haute pression (bouchon rouge)",
+     "explode": [
+      28,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "cl_valve_hp_obus();",
+     "mat": "climatisation_laiton",
+     "label": "Valve haute pression (bouchon rouge)",
+     "explode": [
+      28,
+      0,
+      238
+     ]
+    },
+    {
+     "call": "cl_valve_hp_bouchon();",
+     "mat": "climatisation_bouchon_hp",
+     "label": "Valve haute pression (bouchon rouge)",
+     "explode": [
+      28,
+      0,
+      272
+     ]
+    },
+    {
+     "call": "cl_valve_bp_corps();",
+     "mat": "climatisation_alu",
+     "label": "Valve basse pression (bouchon bleu)",
+     "explode": [
+      28,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "cl_valve_bp_obus();",
+     "mat": "climatisation_laiton",
+     "label": "Valve basse pression (bouchon bleu)",
+     "explode": [
+      28,
+      0,
+      238
+     ]
+    },
+    {
+     "call": "cl_valve_bp_bouchon();",
+     "mat": "climatisation_bouchon_bp",
+     "label": "Valve basse pression (bouchon bleu)",
+     "explode": [
+      28,
+      0,
+      272
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints_toriques",
+   "num": 2,
+   "libelle": "Kit de joints toriques, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité, kit véhicule ou coffret)",
+   "sous_familles": [
+    "Kit pour un véhicule",
+    "Coffret d'atelier",
+    "Joints torique et métal-caoutchouc"
+   ],
+   "precision": "Élastomère HNBR compatible R134a et R1234yf, au diamètre du raccord. Modèle représenté : tubes de 9 à 18 mm",
+   "qte": "10 (un par raccord)",
+   "position": "À chaque raccord : compresseur, condenseur, bouteille, détendeur",
+   "conseil": "Joint neuf à chaque raccord ouvert, huilé avec l'huile prescrite pour le compresseur. Jamais remonté sec ni réutilisé.",
+   "associees": [
+    "conduite_hp",
+    "conduite_bp",
+    "detendeur",
+    "bouteille"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cl_joints_compresseur();",
+     "mat": "climatisation_joint",
+     "label": "Joints du compresseur",
+     "explode": [
+      42,
+      -120,
+      -25
+     ]
+    },
+    {
+     "call": "cl_joint_entree();",
+     "mat": "climatisation_joint",
+     "label": "Joints du condenseur",
+     "explode": [
+      125,
+      -35,
+      0
+     ]
+    },
+    {
+     "call": "cl_joints_liaison();",
+     "mat": "climatisation_joint",
+     "label": "Joints du condenseur",
+     "explode": [
+      165,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "cl_joint_filtre_entree();",
+     "mat": "climatisation_joint",
+     "label": "Joints du filtre déshydrateur",
+     "explode": [
+      165,
+      125,
+      0
+     ]
+    },
+    {
+     "call": "cl_joint_filtre_sortie();",
+     "mat": "climatisation_joint",
+     "label": "Joints du filtre déshydrateur",
+     "explode": [
+      97,
+      42,
+      95
+     ]
+    },
+    {
+     "call": "cl_joints_detendeur();",
+     "mat": "climatisation_joint",
+     "label": "Joints du détendeur",
+     "explode": [
+      -10,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "cl_joints_evaporateur();",
+     "mat": "climatisation_joint",
+     "label": "Joints du détendeur",
+     "explode": [
+      -96,
+      0,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduite_hp",
+   "num": 3,
+   "libelle": "Conduite haute pression, climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Refoulement (compresseur vers condenseur)",
+    "Liquide (condenseur vers détendeur)",
+    "Avec échangeur interne (R1234yf)"
+   ],
+   "precision": "Tube aluminium, flexible serti côté compresseur. Plus fine que la basse pression. Modèle représenté : refoulement Ø 12, liaison Ø 10, liquide Ø 9",
+   "qte": "3 (refoulement, liaison, liquide)",
+   "position": "Refoulement côté droit ; liaison et liquide côté gauche, puis vers le tablier",
+   "conseil": "Une trace grasse sur un sertissage ou un raccord signale la fuite (l'huile suit le fluide). Après remplacement : tirage au vide, puis charge au poids de l'étiquette sous capot.",
+   "associees": [
+    "compresseur",
+    "condenseur",
+    "bouteille",
+    "detendeur",
+    "joints_toriques",
+    "valves"
+   ],
+   "explode": [
+    28,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "cl_refoulement_tubes();",
+     "mat": "climatisation_alu",
+     "label": "Refoulement (compresseur → condenseur)",
+     "explode": [
+      85,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "cl_refoulement_flexible();",
+     "mat": "caoutchouc",
+     "label": "Refoulement (compresseur → condenseur)",
+     "explode": [
+      85,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "cl_refoulement_sertissages();",
+     "mat": "climatisation_usine",
+     "label": "Refoulement (compresseur → condenseur)",
+     "explode": [
+      85,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "cl_refoulement_brides();",
+     "mat": "climatisation_alu",
+     "label": "Refoulement (compresseur → condenseur)",
+     "explode": [
+      85,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "cl_refoulement_vis();",
+     "mat": "climatisation_zingue",
+     "label": "Refoulement (compresseur → condenseur)",
+     "explode": [
+      85,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "cl_liaison_tube();",
+     "mat": "climatisation_alu",
+     "label": "Liaison (condenseur → filtre déshydrateur)",
+     "explode": [
+      165,
+      165,
+      0
+     ]
+    },
+    {
+     "call": "cl_liaison_brides();",
+     "mat": "climatisation_alu",
+     "label": "Liaison (condenseur → filtre déshydrateur)",
+     "explode": [
+      165,
+      165,
+      0
+     ]
+    },
+    {
+     "call": "cl_liaison_vis();",
+     "mat": "climatisation_zingue",
+     "label": "Liaison (condenseur → filtre déshydrateur)",
+     "explode": [
+      165,
+      165,
+      0
+     ]
+    },
+    {
+     "call": "cl_liquide_tube();",
+     "mat": "climatisation_alu",
+     "label": "Conduite liquide (filtre déshydrateur → détendeur)",
+     "explode": [
+      28,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "cl_liquide_brides();",
+     "mat": "climatisation_alu",
+     "label": "Conduite liquide (filtre déshydrateur → détendeur)",
+     "explode": [
+      28,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "cl_liquide_vis();",
+     "mat": "climatisation_zingue",
+     "label": "Conduite liquide (filtre déshydrateur → détendeur)",
+     "explode": [
+      28,
+      0,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduite_bp",
+   "num": 4,
+   "libelle": "Conduite basse pression, climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Aspiration simple",
+    "Avec échangeur interne (R1234yf)",
+    "Avec valve de remplissage"
+   ],
+   "precision": "Tube aluminium et flexible serti, plus gros diamètre du circuit. Modèle représenté : tube Ø 18",
+   "qte": "1",
+   "position": "Du tablier au compresseur, côté droit",
+   "conseil": "Conduite froide en fonctionnement. Givre au détendeur ou conduite tiède : défaut de charge ou de détente. Joints neufs à chaque raccord.",
+   "associees": [
+    "detendeur",
+    "compresseur",
+    "valves",
+    "joints_toriques"
+   ],
+   "explode": [
+    28,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "cl_aspiration_tubes();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_aspiration_flexible();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "cl_aspiration_sertissages();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "cl_aspiration_brides();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_aspiration_vis();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "pressostat",
+   "num": 5,
+   "libelle": "Pressostat, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur de pression (3 broches, signal continu)",
+    "Pressostat à contacts (2 à 4 broches)"
+   ],
+   "precision": "Capteur à signal continu sur les véhicules récents. Modèle représenté : 3 broches, M10 × 1,25, monté sur valve (dépose sans vidanger)",
+   "qte": "1",
+   "position": "Côté haute pression, sur la tête du filtre déshydrateur",
+   "conseil": "Compresseur qui ne s'enclenche pas : lire la pression au diagnostic avant de changer le capteur. Joint torique neuf au remontage.",
+   "associees": [
+    "bouteille",
+    "joints_toriques"
+   ],
+   "explode": [
+    165,
+    85,
+    75
+   ],
+   "geo": [
+    {
+     "call": "cl_pressostat_corps();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "cl_pressostat_connecteur();",
+     "mat": "climatisation_connecteur"
+    },
+    {
+     "call": "cl_pressostat_broches();",
+     "mat": "climatisation_laiton"
+    }
+   ]
+  },
+  {
+   "id": "bouteille",
+   "num": 6,
+   "libelle": "Filtre déshydrateur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Bouteille complète",
+    "Cartouche déshydratante (condenseur à bouteille intégrée)",
+    "Accumulateur (circuit à orifice calibré, côté basse pression)"
+   ],
+   "precision": "Contient le dessiccant qui retient l'humidité. Modèle représenté : bouteille séparée Ø 56 × 280 mm, entrée et sortie en tête, bridée sur le condenseur",
+   "qte": "1",
+   "position": "Contre le condenseur, côté gauche",
+   "conseil": "À remplacer à chaque ouverture du circuit (le dessiccant sature à l'air) et avec tout compresseur neuf. La poser en dernier, bouchons retirés au moment du montage. Ne se rince pas.",
+   "associees": [
+    "condenseur",
+    "pressostat",
+    "conduite_hp",
+    "joints_toriques"
+   ],
+   "explode": [
+    165,
+    85,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cl_bouteille();",
+     "mat": "climatisation_bouteille"
+    },
+    {
+     "call": "cl_bouteille_raccords();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "cl_bouteille_collier();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "condenseur",
+   "num": 7,
+   "libelle": "Condenseur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Sans bouteille",
+    "Avec bouteille déshydratante intégrée",
+    "Avec cartouche remplaçable"
+   ],
+   "precision": "Aluminium brasé à flux parallèles, tubes plats et ailettes. Modèle représenté : 600 × 350 × 16 mm, entrée du gaz en haut, sortie du liquide en bas, bouteille séparée",
+   "qte": "1",
+   "position": "Face avant, devant le radiateur de refroidissement",
+   "conseil": "Ailettes fragiles : manipuler à plat, ne jamais nettoyer au jet haute pression. Remplacer le filtre déshydrateur avec le condenseur, joints neufs, charge au poids.",
+   "associees": [
+    "bouteille",
+    "conduite_hp",
+    "joints_toriques"
+   ],
+   "explode": [
+    165,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cl_condenseur_ailettes();",
+     "mat": "climatisation_ailettes"
+    },
+    {
+     "call": "cl_condenseur_tubes();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_condenseur_collecteurs();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_condenseur_pattes_bouteille();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_condenseur_vis();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "embrayage",
+   "num": 8,
+   "libelle": "Embrayage magnétique, compresseur de climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (complet ou en éléments) ; sinon compresseur complet",
+   "sous_familles": [
+    "Embrayage complet",
+    "Poulie avec roulement",
+    "Plateau d'entraînement",
+    "Bobine seule"
+   ],
+   "precision": "Absent sur les compresseurs à cylindrée variable pilotés sans embrayage. Modèle représenté : bobine 12 V, poulie à 6 nervures Ø 113 mm",
+   "qte": "1",
+   "position": "Avant du compresseur, dans le plan de la courroie d'accessoires",
+   "conseil": "Se remplace sans ouvrir le circuit. Régler l'entrefer avec les cales, à la valeur du constructeur. Un roulement de poulie bruyant se traite avec l'embrayage, pas avec le compresseur.",
+   "associees": [
+    "compresseur"
+   ],
+   "explode": [
+    0,
+    -215,
+    -50
+   ],
+   "geo": [
+    {
+     "call": "cl_embrayage_bobine();",
+     "mat": "climatisation_bobine",
+     "label": "Bobine électromagnétique et connecteur",
+     "explode": [
+      0,
+      -217,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_connecteur();",
+     "mat": "climatisation_connecteur",
+     "label": "Bobine électromagnétique et connecteur",
+     "explode": [
+      0,
+      -217,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_poulie();",
+     "mat": "climatisation_bobine",
+     "label": "Poulie à roulement",
+     "explode": [
+      0,
+      -277,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_piste();",
+     "mat": "climatisation_usine",
+     "label": "Poulie à roulement",
+     "explode": [
+      0,
+      -277,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_roulement();",
+     "mat": "climatisation_inox",
+     "label": "Poulie à roulement",
+     "explode": [
+      0,
+      -277,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_flasques();",
+     "mat": "caoutchouc",
+     "label": "Poulie à roulement",
+     "explode": [
+      0,
+      -277,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_plateau();",
+     "mat": "acier",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      0,
+      -325,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_moyeu();",
+     "mat": "climatisation_zingue",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      0,
+      -325,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_tampons();",
+     "mat": "caoutchouc",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      0,
+      -325,
+      -50
+     ]
+    },
+    {
+     "call": "cl_embrayage_ecrou();",
+     "mat": "climatisation_zingue",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      0,
+      -355,
+      -50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compresseur",
+   "num": 9,
+   "libelle": "Compresseur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuf ou en échange standard) ou réseau constructeur ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Cylindrée variable",
+    "Cylindrée fixe à pistons",
+    "À palettes",
+    "À spirales",
+    "Avec embrayage ou à poulie sans embrayage",
+    "Neuf ou en échange standard"
+   ],
+   "precision": "Huile et quantité propres au véhicule (PAG le plus souvent). Modèle représenté : à plateau oscillant, cylindrée variable de 100 cm³, 4 pattes",
+   "qte": "1",
+   "position": "Face avant du moteur, en bas à droite, sur son support",
+   "conseil": "Avec un compresseur neuf : rincer le circuit (le compresseur, la bouteille et le détendeur ne se rincent pas), remplacer filtre déshydrateur et détendeur, ajuster le type et la quantité d'huile, tourner au moins 10 tours à la main avant la mise en route.",
+   "associees": [
+    "embrayage",
+    "bouteille",
+    "detendeur",
+    "conduite_hp",
+    "conduite_bp"
+   ],
+   "explode": [
+    0,
+    -165,
+    -50
+   ],
+   "geo": [
+    {
+     "call": "cl_compresseur_corps();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "cl_compresseur_raccords();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "cl_compresseur_vis();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "detendeur",
+   "num": 10,
+   "libelle": "Détendeur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Thermostatique à bloc (valve en H)",
+    "Thermostatique d'angle (ancien)",
+    "Orifice calibré (avec accumulateur)",
+    "Électronique"
+   ],
+   "precision": "Thermostatique ou orifice calibré selon le circuit. Modèle représenté : valve en H, 4 orifices à bride",
+   "qte": "1",
+   "position": "Contre le tablier, côté passager, à l'entrée de l'évaporateur",
+   "conseil": "Givrage de l'évaporateur ou basse pression trop basse : contrôler le détendeur. Se remplace avec ses joints toriques et le filtre déshydrateur.",
+   "associees": [
+    "evaporateur",
+    "conduite_hp",
+    "conduite_bp",
+    "joints_toriques"
+   ],
+   "explode": [
+    -55,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "cl_detendeur_bloc();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "cl_detendeur_tete();",
+     "mat": "climatisation_inox"
+    }
+   ]
+  },
+  {
+   "id": "evaporateur",
+   "num": 11,
+   "libelle": "Évaporateur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Évaporateur seul",
+    "Évaporateur avec détendeur"
+   ],
+   "precision": "Aluminium, propre au bloc de climatisation. Modèle représenté : à plaques, 180 × 230 × 38 mm",
+   "qte": "1",
+   "position": "Bloc de climatisation, derrière la planche de bord",
+   "conseil": "Dépose longue (planche de bord). Mauvaises odeurs : nettoyant désinfectant et filtre d'habitacle neuf. Une fuite se confirme au détecteur ou au traceur UV.",
+   "associees": [
+    "detendeur",
+    "pulseur"
+   ],
+   "explode": [
+    -145,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "cl_evaporateur_ailettes();",
+     "mat": "climatisation_ailettes"
+    },
+    {
+     "call": "cl_evaporateur_plaques();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_evaporateur_tubulures();",
+     "mat": "climatisation_alu"
+    },
+    {
+     "call": "cl_evaporateur_mousses();",
+     "mat": "climatisation_mousse"
+    }
+   ]
+  },
+  {
+   "id": "pulseur",
+   "num": 12,
+   "libelle": "Pulseur d'air habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Moteur avec turbine",
+    "Avec régulateur électronique intégré",
+    "Conduite à gauche / conduite à droite"
+   ],
+   "precision": "12 V, à balais ou sans balais. Modèle représenté : turbine Ø 150 mm, fixation 3 vis",
+   "qte": "1",
+   "position": "Sous la planche de bord, côté passager",
+   "conseil": "Bruit ou vibration : débris dans la turbine ou roulement usé. Une vitesse qui manque vient d'abord de la résistance.",
+   "associees": [
+    "resistance",
+    "evaporateur"
+   ],
+   "explode": [
+    0,
+    0,
+    -165
+   ],
+   "geo": [
+    {
+     "call": "cl_pulseur_moteur();",
+     "mat": "climatisation_bobine"
+    },
+    {
+     "call": "cl_pulseur_flasque();",
+     "mat": "climatisation_plastique_noir"
+    },
+    {
+     "call": "cl_pulseur_turbine();",
+     "mat": "climatisation_plastique_gris"
+    },
+    {
+     "call": "cl_pulseur_vis();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "resistance",
+   "num": 13,
+   "libelle": "Résistance, pulseur d'air habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bloc de résistances (climatisation manuelle)",
+    "Régulateur électronique (climatisation automatique)",
+    "Faisceau de réparation du connecteur"
+   ],
+   "precision": "Résistances à étages ou régulateur électronique. Modèle représenté : 4 vitesses, fusible thermique, connecteur 5 voies",
+   "qte": "1",
+   "position": "Dans le conduit d'air, en sortie de pulseur",
+   "conseil": "Seule la vitesse maxi fonctionne : résistance hors service. Contrôler aussi la consommation du pulseur, un moteur qui force la détruit à nouveau.",
+   "associees": [
+    "pulseur"
+   ],
+   "explode": [
+    0,
+    0,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "cl_resistance_platine();",
+     "mat": "climatisation_plastique_noir"
+    },
+    {
+     "call": "cl_resistance_element();",
+     "mat": "climatisation_inox"
+    },
+    {
+     "call": "cl_resistance_metal();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 14,
+   "libelle": "Moteur, radiateur et bloc de climatisation (contexte)",
+   "vendable": false,
+   "precision": "4 cylindres essence transversal, radiateur de refroidissement et boîtier d'air, translucides, pour situer le circuit",
+   "qte": "1",
+   "position": "Compartiment moteur et habitacle",
+   "conseil": "Pièce de contexte, non vendue dans ce thème.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cl_ctx_bloc();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_ctx_culasse();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_ctx_couvre();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_ctx_carter();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_ctx_distribution();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "cl_ctx_support();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "cl_ctx_radiateur();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_radiateur_boite(1);",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_radiateur_boite(-1);",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "rf_radiateur_collecteurs();",
+     "mat": "climatisation_contexte"
+    },
+    {
+     "call": "cl_ctx_boitier();",
+     "mat": "climatisation_boitier"
+    },
+    {
+     "call": "cl_ctx_tablier();",
+     "mat": "climatisation_boitier"
+    }
+   ]
+  }
+ ]
+}

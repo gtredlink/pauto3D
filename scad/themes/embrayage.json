@@ -1,0 +1,676 @@
+{
+ "id": "embrayage",
+ "titre": "Embrayage",
+ "scad": "embrayage.scad",
+ "materiaux": {
+  "embrayage_garniture": {
+   "color": [
+    0.3,
+    0.265,
+    0.225
+   ],
+   "metalness": 0,
+   "roughness": 0.92
+  },
+  "embrayage_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "embrayage_alu": {
+   "color": [
+    0.74,
+    0.74,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.49
+  },
+  "embrayage_outil": {
+   "color": [
+    0.92,
+    0.5,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "embrayage_tole": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "embrayage_ressort": {
+   "color": [
+    0.76,
+    0.72,
+    0.64
+   ],
+   "metalness": 1.0,
+   "roughness": 0.27
+  },
+  "embrayage_diaphragme": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0.5,
+   "roughness": 0.34
+  },
+  "embrayage_fonte": {
+   "color": [
+    0.38,
+    0.385,
+    0.4
+   ],
+   "metalness": 0.85,
+   "roughness": 0.46
+  },
+  "embrayage_cuivre": {
+   "color": [
+    0.85,
+    0.55,
+    0.34
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "embrayage_frein_filet": {
+   "color": [
+    0.05,
+    0.5,
+    0.52
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "embrayage_polyamide": {
+   "color": [
+    0.8,
+    0.78,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "embrayage_vis": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0.54,
+   "roughness": 0.34
+  },
+  "embrayage_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  },
+  "embrayage_arbre": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "embrayage_friction": {
+   "color": [
+    0.8,
+    0.8,
+    0.81
+   ],
+   "metalness": 0.7,
+   "roughness": 0.24
+  }
+ },
+ "pieces": [
+  {
+   "id": "conduite",
+   "num": 1,
+   "libelle": "Flexible / conduite d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Tubes rigides en acier et flexible serti, raccords à agrafe ou vissés selon le véhicule",
+   "qte": "1",
+   "position": "Entre l'émetteur (tablier) et le raccord de la butée hydraulique, au-dessus de la cloche",
+   "conseil": "Liquide de frein de la classe prescrite (DOT 4 le plus souvent). Après toute ouverture du circuit, purger par la vis placée sur le raccord de la butée.",
+   "associees": [
+    "emetteur",
+    "butee"
+   ],
+   "explode": [
+    330,
+    40,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_conduite();",
+     "mat": "acier",
+     "label": "Tubes rigides et raccords"
+    },
+    {
+     "call": "embr_conduite_sertis();",
+     "mat": "embrayage_tole",
+     "label": "Tubes rigides et raccords"
+    },
+    {
+     "call": "embr_flexible();",
+     "mat": "caoutchouc",
+     "label": "Flexible"
+    }
+   ],
+   "sous_familles": [
+    "Flexible d'embrayage",
+    "Conduite d'embrayage rigide",
+    "Conduite complète (rigide et flexible)"
+   ]
+  },
+  {
+   "id": "emetteur",
+   "num": 2,
+   "libelle": "Émetteur d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Corps plastique ou aluminium, piquage vers le réservoir de liquide de frein, tige à rotule clipsée sur la pédale ; modèle représenté : corps plastique à bride deux trous",
+   "qte": "1",
+   "position": "Pédalier, tablier côté conducteur",
+   "conseil": "Une pédale qui reste au plancher ou remonte lentement : contrôler émetteur et butée ; purger après remplacement.",
+   "associees": [
+    "conduite",
+    "butee"
+   ],
+   "explode": [
+    330,
+    90,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_emetteur();",
+     "mat": "embrayage_plastique"
+    },
+    {
+     "call": "embr_emetteur_tige();",
+     "mat": "acier"
+    },
+    {
+     "call": "embr_emetteur_cage();",
+     "mat": "embrayage_polyamide"
+    },
+    {
+     "call": "embr_emetteur_soufflet();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "embr_emetteur_inserts();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Émetteur d'embrayage",
+    "Émetteur avec capteur de position de pédale"
+   ]
+  },
+  {
+   "id": "butee",
+   "num": 3,
+   "libelle": "Butée d'embrayage hydraulique",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans le kit d'embrayage) ou réseau constructeur",
+   "precision": "Modèle représenté : récepteur concentrique à corps en aluminium, soufflet, roulement et vis de purge sur le raccord, fixé par 3 vis",
+   "qte": "1",
+   "position": "Dans la cloche, autour de l'arbre primaire, en appui sur les doigts du diaphragme",
+   "conseil": "Se remplace avec le kit d'embrayage : la boîte est déjà déposée. Ne pas actionner la pédale butée déposée. Serrer les vis à la main puis au couple du constructeur.",
+   "associees": [
+    "mecanisme",
+    "disque",
+    "conduite"
+   ],
+   "explode": [
+    740,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_butee_corps();",
+     "mat": "embrayage_alu"
+    },
+    {
+     "call": "embr_butee_roulement();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "embr_butee_soufflet();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "embr_butee_joint();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "embr_butee_vis();",
+     "mat": "embrayage_vis"
+    },
+    {
+     "call": "embr_butee_purge();",
+     "mat": "acier"
+    },
+    {
+     "call": "embr_butee_agrafe();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Butée hydraulique concentrique (récepteur intégré)",
+    "Butée à roulement mécanique (commande par câble ou récepteur externe)"
+   ]
+  },
+  {
+   "id": "vis_mecanisme",
+   "num": 4,
+   "libelle": "Vis de mécanisme d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent fournies dans le kit d'embrayage",
+   "precision": "Vis à embase, classe 8.8 ou plus ; 6 à 9 par mécanisme le plus souvent. Modèle représenté : 6 vis M8 à empreinte six lobes",
+   "qte": "6",
+   "position": "Couvercle du mécanisme sur le volant",
+   "conseil": "Souvent fournies dans le kit. Serrer en croix et progressivement pour comprimer le diaphragme sans voiler le couvercle ; couple constructeur.",
+   "associees": [
+    "mecanisme",
+    "volant_bimasse"
+   ],
+   "explode": [
+    660,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_vis_mecanisme();",
+     "mat": "embrayage_vis"
+    }
+   ],
+   "sous_familles": [
+    "Jeu de vis de mécanisme",
+    "Vis fournies dans le kit d'embrayage"
+   ]
+  },
+  {
+   "id": "mecanisme",
+   "num": 5,
+   "libelle": "Mécanisme d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit d'embrayage, équipementiers), kit d'origine au réseau constructeur",
+   "precision": "Ø 200 à 240 mm selon le moteur ; modèle représenté : couvercle en tôle emboutie, diaphragme à 18 doigts, plateau de pression en fonte relié par 3 paquets de languettes",
+   "qte": "1",
+   "position": "Sur le volant moteur",
+   "conseil": "Vendu en kit 3 pièces (mécanisme, disque, butée hydraulique) ou en kit complet avec volant bimasse et vis : remplacer l'ensemble. Engager le couvercle sur les pions de centrage du volant avant de serrer.",
+   "associees": [
+    "disque",
+    "butee",
+    "volant_bimasse",
+    "vis_mecanisme"
+   ],
+   "explode": [
+    610,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_mecanisme_couvercle();",
+     "mat": "embrayage_tole"
+    },
+    {
+     "call": "embr_mecanisme_plateau();",
+     "mat": "embrayage_friction"
+    },
+    {
+     "call": "embr_mecanisme_diaphragme();",
+     "mat": "embrayage_diaphragme"
+    },
+    {
+     "call": "embr_mecanisme_rivets();",
+     "mat": "acier"
+    },
+    {
+     "call": "embr_mecanisme_languettes();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Mécanisme à diaphragme",
+    "Mécanisme à rattrapage d'usure automatique"
+   ]
+  },
+  {
+   "id": "disque",
+   "num": 6,
+   "libelle": "Disque d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent dans le kit d'embrayage)",
+   "precision": "Ø 200 à 240 mm, de 14 à 28 cannelures selon la boîte. Modèle représenté : Ø 215 mm, 22 cannelures, 6 ressorts amortisseurs, long bout du moyeu côté boîte. Avec un volant bimasse, le disque est souvent rigide, sans ressorts",
+   "qte": "1",
+   "position": "Entre volant et mécanisme",
+   "conseil": "Respecter le marquage près du moyeu (« côté volant » / « côté boîte ») ; sans marquage, reproduire le sens de l'ancien disque. Graisser légèrement les cannelures.",
+   "associees": [
+    "mecanisme",
+    "butee",
+    "outil_centrage"
+   ],
+   "explode": [
+    405,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_disque_garnitures();",
+     "mat": "embrayage_garniture"
+    },
+    {
+     "call": "embr_disque_toles();",
+     "mat": "embrayage_tole"
+    },
+    {
+     "call": "embr_disque_moyeu();",
+     "mat": "acier_forge"
+    },
+    {
+     "call": "embr_disque_ressorts();",
+     "mat": "embrayage_ressort"
+    },
+    {
+     "call": "embr_disque_progressive();",
+     "mat": "acier"
+    },
+    {
+     "call": "embr_disque_rivets();",
+     "mat": "embrayage_cuivre"
+    },
+    {
+     "call": "embr_disque_bague();",
+     "mat": "embrayage_polyamide"
+    }
+   ],
+   "sous_familles": [
+    "Disque à amortisseur de torsion (ressorts)",
+    "Disque rigide pour volant bimasse"
+   ]
+  },
+  {
+   "id": "outil_centrage",
+   "num": 7,
+   "libelle": "Outil de centrage d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (outillage d'atelier), parfois fourni avec le kit d'embrayage",
+   "precision": "Mandrin cannelé spécifique ou coffret universel à douilles ; modèle représenté : mandrin cannelé en plastique",
+   "qte": "1",
+   "position": "Accessoire d'atelier (moyeu du disque)",
+   "conseil": "Centrer le disque avant de serrer le mécanisme, puis retirer l'outil : la boîte s'emmanche sans forcer.",
+   "associees": [
+    "disque",
+    "mecanisme"
+   ],
+   "explode": [
+    440,
+    -60,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "embr_outil_centrage();",
+     "mat": "embrayage_outil",
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Mandrin de centrage spécifique",
+    "Coffret de centrage universel"
+   ]
+  },
+  {
+   "id": "vis_volant",
+   "num": 8,
+   "libelle": "Vis de volant moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent fournies avec le volant ; sinon réseau constructeur",
+   "precision": "6 à 8 vis le plus souvent, usage unique, avec frein-filet. Modèle représenté : 8 vis M10 à empreinte six lobes",
+   "qte": "8",
+   "position": "Volant sur le vilebrequin",
+   "conseil": "Toujours des vis neuves (souvent fournies avec le volant bimasse). Elles passent par les trous de la masse secondaire ; serrage en croix au couple puis à l'angle.",
+   "associees": [
+    "volant_bimasse"
+   ],
+   "explode": [
+    335,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_vis_volant();",
+     "mat": "embrayage_vis"
+    },
+    {
+     "call": "embr_vis_volant_frein();",
+     "mat": "embrayage_frein_filet"
+    }
+   ],
+   "sous_familles": [
+    "Jeu de vis de volant moteur",
+    "Vis fournies avec le volant bimasse"
+   ]
+  },
+  {
+   "id": "volant_bimasse",
+   "num": 9,
+   "libelle": "Volant moteur bimasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec l'embrayage) ou réseau constructeur",
+   "precision": "Pour embrayage Ø 200 à 240 mm, couronne de démarreur intégrée. Modèle représenté : deux ressorts en arc, flasque riveté à la masse secondaire, roulement à billes. L'éclaté sépare les deux masses pour montrer l'intérieur : la pièce se vend assemblée et ne se démonte pas",
+   "qte": "1",
+   "position": "Sortie de vilebrequin, côté boîte",
+   "conseil": "Ne se répare pas : contrôler le jeu angulaire et le basculement de la masse secondaire, remplacer l'ensemble s'il est hors tolérance ou bleui.",
+   "associees": [
+    "vis_volant",
+    "mecanisme",
+    "disque"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_volant_primaire();",
+     "mat": "acier_forge",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_couronne();",
+     "mat": "acier",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_butees();",
+     "mat": "acier_forge",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_ressorts();",
+     "mat": "embrayage_ressort",
+     "label": "Ressorts en arc",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_flasque();",
+     "mat": "embrayage_tole",
+     "label": "Flasque à deux ailes",
+     "explode": [
+      75,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_couvercle();",
+     "mat": "embrayage_tole",
+     "label": "Couvercle primaire",
+     "explode": [
+      115,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_secondaire();",
+     "mat": "embrayage_fonte",
+     "label": "Masse secondaire",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_face();",
+     "mat": "embrayage_friction",
+     "label": "Masse secondaire",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_rivets();",
+     "mat": "acier",
+     "label": "Masse secondaire",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_roulement();",
+     "mat": "acier_poli",
+     "label": "Masse secondaire",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_volant_roulement_joint();",
+     "mat": "plastique_noir",
+     "label": "Masse secondaire",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Volant moteur bimasse",
+    "Volant moteur rigide (monomasse)",
+    "Kit de conversion volant rigide et embrayage"
+   ]
+  },
+  {
+   "id": "boite_moteur",
+   "num": 10,
+   "libelle": "Vilebrequin, arbre primaire et cloche (contexte)",
+   "vendable": false,
+   "precision": "Bride de vilebrequin à 8 trous, arbre primaire cannelé et cloche de boîte en demi-coupe, simplifiés",
+   "qte": "1",
+   "position": "Entre moteur et boîte de vitesses",
+   "conseil": "Pièces de contexte, non vendues dans ce thème.",
+   "associees": [],
+   "explode": [
+    740,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "embr_ctx_vilebrequin();",
+     "mat": "embrayage_arbre",
+     "label": "Bride du vilebrequin",
+     "explode": [
+      -170,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "embr_ctx_arbre();",
+     "mat": "embrayage_arbre",
+     "label": "Arbre primaire et tube-guide"
+    },
+    {
+     "call": "embr_ctx_cloche();",
+     "mat": "embrayage_contexte",
+     "label": "Cloche en demi-coupe"
+    }
+   ]
+  }
+ ],
+ "camera": [
+  0.68,
+  -0.7,
+  0.35
+ ],
+ "sources": [
+  {
+   "titre": "Schaeffler LuK, Dual Mass Flywheel, Technology / Failure Diagnosis : p. 7, 9, 10 et 13, volant bimasse éclaté, masses, flasque, figures regardées",
+   "url": "https://lott.de/media/documents/tecdoc_broschuere/16730792_broschuere_154619593049371.pdf"
+  },
+  {
+   "titre": "Schaeffler LuK, Failure Diagnosis, Clutch System : p. 26, 28, 42 et 44, languettes, disque, kit complet et commande hydraulique en coupe, figures regardées",
+   "url": "https://www.phoenixfriction.com/images/LuK%20Failure%20Guide.pdf"
+  }
+ ]
+}

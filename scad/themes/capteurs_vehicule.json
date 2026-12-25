@@ -1,0 +1,746 @@
+{
+ "id": "capteurs_vehicule",
+ "titre": "Capteurs du véhicule (châssis, habitacle, aide à la conduite)",
+ "scad": "capteurs_vehicule.scad",
+ "camera": [
+  0.55,
+  0.75,
+  0.45
+ ],
+ "materiaux": {
+  "capteurs_vehicule_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.3,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "capteurs_vehicule_metal": {
+   "color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "metalness": 0.5,
+   "roughness": 0.45,
+   "opacity": 0.5
+  },
+  "capteurs_vehicule_pneu": {
+   "color": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "metalness": 0.0,
+   "roughness": 0.9,
+   "opacity": 0.35
+  },
+  "capteurs_vehicule_vitre": {
+   "color": [
+    0.55,
+    0.62,
+    0.64
+   ],
+   "metalness": 0.0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.25
+  },
+  "capteurs_vehicule_gel": {
+   "color": [
+    0.7,
+    0.85,
+    0.9
+   ],
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "opacity": 0.6
+  },
+  "capteurs_vehicule_bocal": {
+   "color": [
+    0.88,
+    0.87,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "opacity": 0.6
+  }
+ },
+ "sources": [
+  "https://www.hella.com/techworld/uk/Technical/Sensors-and-actuators/Check-change-ABS-sensor-4074/",
+  "https://www.tirereview.com/wheel-speed-sensor-diagnostics-for-meters-and-scopes/",
+  "https://www.motor.com/magazine-summary/trouble-shooter-october-2016/",
+  "https://www.snapon.com/EN/UK/Diagnostics/News-Centre/Technical-Focus-Archive/Steering-Angle-Sensor-Reset",
+  "https://saabwisonline.com/docs/9600/2004/doc30718.htm",
+  "https://www.snapon.com/Diagnostics/US/KB/DQT-S4-MM-BMW-Rain-Sensor-Calibration.htm",
+  "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-926FA8A2-E7A5-4AF7-B6B8-7651D89002D7.html",
+  "https://www.theimi.org.uk/industry-latest/motorpro/post-repair-adas-calibration-new-code-practice",
+  "https://www.autoglass.co.uk/glass-repair-and-replacement/windscreen-calibration/",
+  "docs/pieces_electrique_et_electronique.md §3.3"
+ ],
+ "pieces": [
+  {
+   "id": "capteur_abs",
+   "num": 1,
+   "libelle": "Capteur ABS (vitesse de roue)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Actif (effet Hall ou magnétorésistif, alimenté, signal carré)",
+    "Passif (inductif, 2 fils, signal sinusoïdal)",
+    "Lecture axiale d'une bague magnétique de roulement",
+    "Lecture radiale d'une couronne dentée"
+   ],
+   "precision": "Un capteur par roue, avec câble et connecteur ; le capteur actif lit la bague magnétique intégrée au joint du roulement ; modèle représenté : capteur actif axial, roue avant gauche",
+   "qte": "4 (un par roue, références avant / arrière et gauche / droite souvent différentes)",
+   "position": "Pivot de chaque roue, câble clipsé jusqu'au passage de roue",
+   "conseil": "Symptômes : voyant ABS / ESP, ABS qui se déclenche à basse vitesse, compteur ou régulateur inopérant ; codes C00xx selon constructeur. Contrôle : vitesses des quatre roues comparées au diagnostic en roulant ; capteur passif, résistance à comparer à la valeur du constructeur et signal sinusoïdal ; capteur actif, alimentation puis signal carré, jamais de mesure de résistance. Nettoyer le logement, ne pas aimanter ni rayer la bague magnétique du roulement.",
+   "associees": [
+    "temoin_usure"
+   ],
+   "explode": [
+    -260,
+    -100,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_abs();",
+     "mat": "plastique_noir",
+     "label": "Capteur avec câble et connecteur"
+    },
+    {
+     "call": "cpv_abs_cable();",
+     "mat": "caoutchouc",
+     "label": "Capteur avec câble et connecteur"
+    },
+    {
+     "call": "cpv_abs_connecteur();",
+     "mat": "plastique_noir",
+     "label": "Capteur avec câble et connecteur"
+    },
+    {
+     "call": "cpv_abs_vis();",
+     "mat": "acier",
+     "explode": [
+      -260,
+      -150,
+      0
+     ],
+     "label": "Vis de fixation"
+    }
+   ]
+  },
+  {
+   "id": "temoin_usure",
+   "num": 2,
+   "libelle": "Contact d'avertissement, usure des plaquettes de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent livré avec le jeu de plaquettes ou à part",
+   "sous_familles": [
+    "Contact électrique à fil (coupure du circuit)",
+    "Fil surmoulé dans la plaquette",
+    "Témoin acoustique (lamelle métallique, sans fil)"
+   ],
+   "precision": "Clipsé sur la plaquette intérieure, longueur de fil selon l'emplacement du connecteur ; un ou deux par essieu selon les véhicules",
+   "qte": "1 ou 2 par essieu",
+   "position": "Plaquette intérieure, roue avant gauche (et/ou arrière)",
+   "conseil": "Symptôme : témoin d'usure allumé (plaquettes usées ou fil coupé). Contrôle : continuité du contact, épaisseur des garnitures. Se remplace avec les plaquettes, car un contact usé reste coupé ; clipser le fil loin du disque et de la roue.",
+   "associees": [
+    "capteur_abs"
+   ],
+   "explode": [
+    0,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "cpv_temoin();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "cpv_temoin_fil();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "cpv_temoin_connecteur();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "angle_volant",
+   "num": 3,
+   "libelle": "Capteur d'angle de braquage",
+   "vendable": true,
+   "canal": "Réseau constructeur le plus souvent (module sous volant), parfois rechange indépendante ; calibrage obligatoire au diagnostic",
+   "sous_familles": [
+    "Intégré au module sous volant (avec contacteur tournant)",
+    "Capteur seul sur la colonne",
+    "Intégré à la direction assistée électrique"
+   ],
+   "precision": "Mesure l'angle et la vitesse de rotation du volant pour l'ESP, l'éclairage directionnel et les aides à la conduite ; modèle représenté : capteur annulaire sous le volant, derrière le contacteur tournant",
+   "qte": "1",
+   "position": "Colonne de direction, sous le volant",
+   "conseil": "Symptômes : voyant ESP après un parallélisme ou un remplacement, aides au maintien de voie indisponibles ; codes défaut propres au constructeur. Contrôle : angle lu au diagnostic, roues droites et volant droit (0° ± quelques degrés). Après remplacement du capteur, du contacteur tournant, de la colonne ou un réglage du parallélisme : calibrage du zéro au diagnostic, géométrie faite et défauts ABS effacés d'abord. Batterie débranchée et procédure airbag pour toute dépose sous le volant.",
+   "associees": [],
+   "explode": [
+    0,
+    -260,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_angle_volant();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "hauteur_caisse",
+   "num": 4,
+   "libelle": "Capteur, niveau de phare (hauteur de caisse)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; initialisation au diagnostic après remplacement",
+   "sous_familles": [
+    "Capteur à levier et biellette (correcteur de projecteurs)",
+    "Capteur avant et arrière (suspension pilotée)",
+    "Biellette seule"
+   ],
+   "precision": "Capteur à levier fixé à la caisse, relié au bras de suspension par une biellette ; sert au correcteur automatique de portée des projecteurs, monté surtout avec les projecteurs au xénon ou à DEL ; modèle représenté : capteur arrière gauche sur bras tiré",
+   "qte": "1 (arrière) ou 2 (avant et arrière)",
+   "position": "Sous le plancher arrière, au-dessus du bras de suspension arrière gauche",
+   "conseil": "Symptômes : projecteurs qui éblouissent ou éclairent trop bas, voyant de correcteur ; levier ou biellette cassés après un choc. Contrôle : tension de signal ou valeur au diagnostic en levant et baissant la caisse. Après remplacement : initialisation de la position de référence au diagnostic, véhicule à vide sur sol plat, puis réglage des projecteurs.",
+   "associees": [],
+   "explode": [
+    0,
+    -200,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "cpv_hauteur();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis"
+    },
+    {
+     "call": "cpv_hauteur_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis"
+    },
+    {
+     "call": "cpv_hauteur_biellette();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      -110,
+      0
+     ],
+     "label": "Biellette à rotules (vendue aussi seule)"
+    }
+   ]
+  },
+  {
+   "id": "pluie_luminosite",
+   "num": 5,
+   "libelle": "Capteur de pluie et de luminosité",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante ; coussinet de gel et support vendus avec le pare-brise ou en kit",
+   "sous_familles": [
+    "Pluie seul",
+    "Pluie et luminosité",
+    "Pluie, luminosité et humidité / buée (capteur combiné)"
+   ],
+   "precision": "Capteur optique clipsé dans un support collé au pare-brise, couplé au verre par un coussinet de gel transparent ; modèle représenté : capteur pluie et luminosité derrière le rétroviseur",
+   "qte": "1",
+   "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
+   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; vérifier le coussinet (bulles, décollement). Au remplacement du pare-brise : coussinet de gel neuf posé sans bulle sur verre propre et sec, puis adaptation au diagnostic si le constructeur la demande.",
+   "associees": [
+    "camera"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_pluie();",
+     "mat": "plastique_noir",
+     "explode": [
+      -76,
+      0,
+      -152
+     ],
+     "label": "Capteur"
+    },
+    {
+     "call": "cpv_pluie_gel();",
+     "mat": "capteurs_vehicule_gel",
+     "explode": [
+      -56,
+      0,
+      -112
+     ],
+     "label": "Coussinet de gel optique (à remplacer à chaque dépose)"
+    },
+    {
+     "call": "cpv_pluie_support();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Support collé au pare-brise (livré avec le pare-brise)"
+    }
+   ]
+  },
+  {
+   "id": "temperature_exterieure",
+   "num": 6,
+   "libelle": "Capteur, température extérieure",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Dans le bouclier avant ou derrière la calandre",
+    "Dans le rétroviseur extérieur"
+   ],
+   "precision": "Thermistance CTN 2 broches dans un corps clipsable, placée à l'abri de la chaleur du moteur ; modèle représenté : capteur clipsé derrière la grille basse du bouclier avant",
+   "qte": "1",
+   "position": "Bouclier avant (côté droit ici) ou rétroviseur extérieur",
+   "conseil": "Symptômes : température affichée fausse ou figée, alerte de verglas erronée, climatisation automatique perturbée. Contrôle : valeur au diagnostic comparée à un thermomètre, résistance selon la courbe du constructeur. Ne pas confondre avec la sonde d'air de la climatisation.",
+   "associees": [],
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_temp_ext();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "capteurs_stationnement",
+   "num": 7,
+   "libelle": "Capteur, auxiliaire de stationnement",
+   "vendable": true,
+   "canal": "Rechange indépendante (capteurs à ultrasons) ou réseau constructeur ; à peindre, avec support à coller",
+   "sous_familles": [
+    "Capteur à ultrasons droit",
+    "Capteur à ultrasons coudé (angle de pare-chocs)",
+    "Support / bague de fixation à coller",
+    "Kit capteurs et calculateur (montage en accessoire)"
+   ],
+   "precision": "Membrane piézoélectrique affleurant le pare-chocs, électronique et connecteur 3 broches à l'arrière ; tenu dans un support collé derrière la peau du pare-chocs ; modèle représenté : 4 capteurs avant et 4 arrière",
+   "qte": "4 à 12 (4 avant, 4 arrière, parfois latéraux)",
+   "position": "Pare-chocs avant et arrière",
+   "conseil": "Symptômes : bip continu, zone inopérante, message de défaut. Contrôle : codes défaut et test des capteurs au diagnostic. Peindre la membrane en couche fine (pas de vernis épais) ; support neuf collé à l'emplacement d'origine sur un pare-chocs de remplacement ; certains véhicules demandent un apprentissage.",
+   "associees": [
+    "radar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_pdc(true);",
+     "mat": "plastique_noir",
+     "explode": [
+      170,
+      0,
+      0
+     ],
+     "label": "Capteurs du pare-chocs avant"
+    },
+    {
+     "call": "cpv_pdc(false);",
+     "mat": "plastique_noir",
+     "explode": [
+      -170,
+      0,
+      0
+     ],
+     "label": "Capteurs du pare-chocs arrière"
+    },
+    {
+     "call": "cpv_pdc_supports(true);",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Supports collés (pare-chocs avant)"
+    },
+    {
+     "call": "cpv_pdc_supports(false);",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Supports collés (pare-chocs arrière)"
+    }
+   ]
+  },
+  {
+   "id": "contacteur_stop",
+   "num": 8,
+   "libelle": "Contacteur de feux stop",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Contacteur mécanique à poussoir (2 ou 4 broches)",
+    "Contacteur double (feux stop et information calculateur)",
+    "Capteur de course sans contact"
+   ],
+   "precision": "Fixé sur le support de pédalier, poussoir en appui sur le bras de pédale ; souvent double contact (feux stop et calculateur moteur ou ESP) ; modèle représenté : contacteur à poussoir 4 broches",
+   "qte": "1",
+   "position": "Habitacle, support de la pédale de frein",
+   "conseil": "Symptômes : feux stop allumés en permanence ou éteints, régulateur de vitesse qui se coupe ou refuse de s'enclencher, levier de boîte automatique bloqué en P, voyant ; code P0571 ou code de cohérence des contacts. Contrôle : continuité ou valeur au diagnostic, pédale relâchée puis appuyée. Régler la course selon le constructeur (contacteur à verrouillage par quart de tour souvent à usage unique).",
+   "associees": [
+    "niveau_lf"
+   ],
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_stop();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "contacteur_recul",
+   "num": 9,
+   "libelle": "Contacteur de feux de recul",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Vissé dans le carter de boîte manuelle",
+    "Information de rapport par capteur de position (boîte robotisée ou automatique)"
+   ],
+   "precision": "Interrupteur à bille ou à poussoir actionné par la commande de marche arrière ; boîte manuelle seulement (le véhicule électrique n'a pas de boîte, l'information vient du sélecteur) ; modèle représenté : contacteur vissé à six pans",
+   "qte": "1",
+   "position": "Carter de boîte de vitesses manuelle",
+   "conseil": "Symptômes : feux de recul éteints, caméra ou radar de recul qui ne s'active pas. Contrôle : continuité en marche arrière engagée. Joint ou rondelle neuve, serrage au couple, niveau d'huile de boîte à vérifier.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "cpv_recul();",
+     "mat": "acier"
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "niveau_lr",
+   "num": 10,
+   "libelle": "Capteur, niveau du liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur, ou avec le vase d'expansion",
+   "sous_familles": [
+    "Sonde à contacts au fond du vase",
+    "Contact à lame souple et flotteur",
+    "Intégré au vase d'expansion (vendu avec)"
+   ],
+   "precision": "Clipsé sous le vase d'expansion, connecteur 2 broches ; modèle représenté : sonde à contacts introduite par le fond du vase",
+   "qte": "1",
+   "position": "Fond du vase d'expansion",
+   "conseil": "Symptômes : alerte de niveau alors que le niveau est bon (sonde encrassée ou défectueuse), ou pas d'alerte. Contrôle : niveau réel, puis continuité selon le niveau. Vidanger partiellement avant dépose ; joint torique neuf.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    -160
+   ],
+   "geo": [
+    {
+     "call": "cpv_niveau_lr();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "niveau_lf",
+   "num": 11,
+   "libelle": "Contacteur, niveau du liquide de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur, ou avec le bocal de liquide de frein",
+   "sous_familles": [
+    "Contact à lame souple et flotteur, enfiché dans le bocal",
+    "Intégré au bouchon du bocal",
+    "Intégré au bocal (vendu avec)"
+   ],
+   "precision": "Un flotteur magnétique ferme un contact à lame souple quand le niveau baisse ; modèle représenté : contacteur enfiché sur le côté du bocal",
+   "qte": "1",
+   "position": "Bocal du maître-cylindre, compartiment moteur côté conducteur",
+   "conseil": "Symptôme : voyant de freinage allumé. Contrôle : niveau réel d'abord — une baisse vient de l'usure des plaquettes ou d'une fuite, jamais d'un simple complément sans recherche ; puis continuité du contact. Liquide de frein : remplacer selon le constructeur (tous les 2 ans en général).",
+   "associees": [
+    "contacteur_stop"
+   ],
+   "explode": [
+    0,
+    150,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_niveau_lf();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "tpms",
+   "num": 12,
+   "libelle": "Capteur de roue, système de contrôle de la pression des pneus",
+   "vendable": true,
+   "canal": "Rechange indépendante (capteur programmable ou préprogrammé) ou réseau constructeur ; apprentissage au véhicule",
+   "sous_familles": [
+    "Valve métallique (vissée)",
+    "Valve caoutchouc (clipsée)",
+    "Capteur programmable",
+    "Capteur préprogrammé"
+   ],
+   "precision": "Capteur à pile intégrée monté sur la valve, à l'intérieur du pneu ; détail du capteur et de son kit de réparation : voir le thème « Roues »",
+   "qte": "4",
+   "position": "Jante de chaque roue, sur la valve (roue arrière gauche représentée)",
+   "conseil": "Symptômes : voyant de pression permanent ou clignotant (capteur absent, pile usée, défaut système). Contrôle : lecture des capteurs à l'outil TPMS (identifiant, pression, état de pile). Remplacer le kit de valve à chaque changement de pneu ; serrage de l'écrou au couple ; apprentissage après remplacement ou permutation selon le véhicule.",
+   "associees": [],
+   "explode": [
+    0,
+    260,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_tpms();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "cpv_tpms_valve();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "radar",
+   "num": 13,
+   "libelle": "Capteur radar (aide à la conduite)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage obligatoire après remplacement, dépose du radar ou du pare-chocs",
+   "sous_familles": [
+    "Radar avant longue portée (régulateur adaptatif, freinage d'urgence)",
+    "Radars d'angle (angle mort, trafic transversal)",
+    "Support de radar"
+   ],
+   "precision": "Radar à ondes millimétriques fixé par un support réglable derrière le pare-chocs ou le logo ; modèle représenté : radar avant central sur la poutre de pare-chocs",
+   "qte": "1 (avant), plus 2 à 4 radars d'angle selon équipement",
+   "position": "Derrière le pare-chocs avant, au centre",
+   "conseil": "Symptômes : régulateur adaptatif ou freinage d'urgence indisponibles, message « capteur obstrué ». Contrôle : codes défaut, propreté et dégâts de la zone du pare-chocs devant le radar. Calibrage obligatoire (statique sur cible ou dynamique sur route selon constructeur) après remplacement du radar, de son support, du pare-chocs, ou un choc ; ne pas repeindre ni épaissir la zone devant le radar.",
+   "associees": [
+    "camera",
+    "capteurs_stationnement"
+   ],
+   "explode": [
+    0,
+    0,
+    270
+   ],
+   "geo": [
+    {
+     "call": "cpv_radar();",
+     "mat": "plastique_noir",
+     "label": "Radar"
+    },
+    {
+     "call": "cpv_radar_support();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      180
+     ],
+     "label": "Support réglable de radar"
+    }
+   ]
+  },
+  {
+   "id": "camera",
+   "num": 14,
+   "libelle": "Caméra (aide à la conduite)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage obligatoire après remplacement de la caméra ou du pare-brise",
+   "sous_familles": [
+    "Caméra frontale de pare-brise (maintien de voie, panneaux, feux de route automatiques)",
+    "Caméra de recul",
+    "Caméras de vision panoramique (rétroviseurs, calandre)"
+   ],
+   "precision": "Caméra clipsée dans un support collé au pare-brise, sous un cache ; modèle représenté : caméra frontale derrière le rétroviseur",
+   "qte": "1 (frontale)",
+   "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
+   "conseil": "Symptômes : aides au maintien de voie ou à la lecture des panneaux indisponibles après un remplacement de pare-brise. Contrôle : codes défaut, état du pare-brise devant l'objectif. Le remplacement du pare-brise (support collé neuf, tolérances du verre) impose un calibrage de la caméra, statique ou dynamique selon le constructeur ; le faire aussi après un réglage de géométrie si le constructeur le prévoit.",
+   "associees": [
+    "pluie_luminosite",
+    "radar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_camera();",
+     "mat": "plastique_noir",
+     "explode": [
+      -72,
+      0,
+      -143
+     ],
+     "label": "Caméra"
+    },
+    {
+     "call": "cpv_camera_support();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Support collé au pare-brise (livré avec le pare-brise)"
+    }
+   ]
+  },
+  {
+   "id": "organes",
+   "num": 15,
+   "libelle": "Organes porteurs (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés : moyeu, pivot et frein avant gauche, colonne et volant, pédale de frein, servofrein et maître-cylindre, groupe motopropulseur, vase d'expansion, essieu arrière, rétroviseur intérieur",
+   "qte": "1",
+   "position": "Véhicule",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_moyeu();",
+     "mat": "capteurs_vehicule_metal",
+     "label": "Moyeu, pivot et disque avant gauche"
+    },
+    {
+     "call": "cpv_etrier();",
+     "mat": "capteurs_vehicule_metal",
+     "label": "Étrier et plaquette intérieure"
+    },
+    {
+     "call": "cpv_colonne();",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Volant et colonne de direction"
+    },
+    {
+     "call": "cpv_pedalier();",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Pédale de frein, servofrein, maître-cylindre et bocal"
+    },
+    {
+     "call": "cpv_gmp();",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Moteur et boîte de vitesses"
+    },
+    {
+     "call": "cpv_vase();",
+     "mat": "capteurs_vehicule_bocal",
+     "label": "Vase d'expansion"
+    },
+    {
+     "call": "cpv_essieu_ar();",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Essieu arrière à traverse"
+    },
+    {
+     "call": "cpv_retro_int();",
+     "mat": "plastique_noir",
+     "label": "Rétroviseur intérieur"
+    }
+   ]
+  },
+  {
+   "id": "caisse",
+   "num": 16,
+   "libelle": "Caisse simplifiée (contexte)",
+   "vendable": false,
+   "precision": "Plancher, tablier, passages de roue, pare-brise, pare-chocs et roues, simplifiés",
+   "qte": "1",
+   "position": "Véhicule",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_plancher();",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Plancher, tablier et passages de roue"
+    },
+    {
+     "call": "cpv_pare_brise();",
+     "mat": "capteurs_vehicule_vitre",
+     "label": "Pare-brise"
+    },
+    {
+     "call": "cpv_pare_chocs(true);",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Pare-chocs avant et arrière"
+    },
+    {
+     "call": "cpv_pare_chocs(false);",
+     "mat": "capteurs_vehicule_contexte",
+     "label": "Pare-chocs avant et arrière"
+    },
+    {
+     "call": "cpv_pneus();",
+     "mat": "capteurs_vehicule_pneu",
+     "label": "Roues"
+    },
+    {
+     "call": "cpv_jantes();",
+     "mat": "capteurs_vehicule_metal",
+     "label": "Roues"
+    }
+   ]
+  }
+ ]
+}

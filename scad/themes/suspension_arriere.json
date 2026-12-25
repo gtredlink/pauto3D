@@ -1,0 +1,1042 @@
+{
+ "id": "suspension_arriere",
+ "titre": "Suspension arrière à traverse déformable",
+ "scad": "suspension_arriere.scad",
+ "camera": [
+  0.66,
+  0.74,
+  0.42
+ ],
+ "materiaux": {
+  "suspension_arriere_essieu": {
+   "color": [
+    0.15,
+    0.155,
+    0.165
+   ],
+   "metalness": 0.35,
+   "roughness": 0.44,
+   "clearcoat": 0.25
+  },
+  "suspension_arriere_palier": {
+   "color": [
+    0.25,
+    0.26,
+    0.275
+   ],
+   "metalness": 0.35,
+   "roughness": 0.46,
+   "clearcoat": 0.2
+  },
+  "suspension_arriere_peinture": {
+   "color": [
+    0.095,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.4,
+   "roughness": 0.32,
+   "clearcoat": 0.6
+  },
+  "suspension_arriere_ressort": {
+   "color": [
+    0.07,
+    0.2,
+    0.42
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "suspension_arriere_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "suspension_arriere_chrome": {
+   "color": [
+    0.9,
+    0.9,
+    0.92
+   ],
+   "metalness": 1.0,
+   "roughness": 0.07
+  },
+  "suspension_arriere_pu": {
+   "color": [
+    0.86,
+    0.7,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "suspension_arriere_codeur": {
+   "color": [
+    0.24,
+    0.17,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "suspension_arriere_caisse": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.24
+  }
+ },
+ "pieces": [
+  {
+   "id": "coupelle_ar",
+   "num": 1,
+   "libelle": "Coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou en kit)",
+   "sous_familles": [
+    "Coupelle seule",
+    "Kit coupelle et visserie",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Fixation haute de l'amortisseur arrière, sous la caisse. Modèle représenté : platine emboutie à 2 vis M10, double tampon caoutchouc, écrou de tige M10",
+   "qte": "2 par véhicule",
+   "position": "Arrière gauche / arrière droit, sous la caisse",
+   "conseil": "Se remplace avec l'amortisseur (existe en kit de fixation). Serrer l'écrou de tige véhicule sur ses roues, tampons bien centrés.",
+   "associees": [
+    "amortisseur_ar",
+    "kit_protection_ar"
+   ],
+   "explode": [
+    54.5,
+    0,
+    256.3
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_coup_tole();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      54.5,
+      0,
+      256.3
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_coup_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      54.5,
+      0,
+      256.3
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_coup_rondelles();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      54.5,
+      0,
+      256.3
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_coup_ecrou();",
+     "mat": "acier",
+     "explode": [
+      58.2,
+      0,
+      273.9
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_coup_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      49.9,
+      0,
+      234.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_d() sa_m_coup_tole_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_coup_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_coup_rondelles_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_coup_ecrou_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_coup_vis_l();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2591.1,
+    622,
+    666.9
+   ]
+  },
+  {
+   "id": "kit_protection_ar",
+   "num": 2,
+   "libelle": "Kit de protection d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent pour deux amortisseurs)",
+   "sous_familles": [
+    "Butée et soufflet",
+    "Butée seule",
+    "Capot de protection rigide"
+   ],
+   "precision": "Au diamètre de la tige. Modèle représenté : butée polyuréthane et soufflet, tige Ø 12,4 mm",
+   "qte": "1 par amortisseur (souvent vendu par essieu : 2 butées + 2 soufflets)",
+   "position": "Sur la tige d'amortisseur arrière",
+   "conseil": "À remplacer à chaque changement d'amortisseur ; une butée tassée laisse l'essieu talonner en charge.",
+   "associees": [
+    "amortisseur_ar"
+   ],
+   "explode": [
+    52.0,
+    0,
+    244.5
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_soufflet();",
+     "mat": "caoutchouc",
+     "explode": [
+      52.0,
+      0,
+      244.5
+     ],
+     "label": "Soufflet de protection"
+    },
+    {
+     "call": "sa_g() sa_m_butee();",
+     "mat": "suspension_arriere_pu",
+     "explode": [
+      9.4,
+      0,
+      44.0
+     ],
+     "label": "Butée de choc (polyuréthane)"
+    },
+    {
+     "call": "sa_d() sa_m_soufflet_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2609.4,
+    622,
+    580.8
+   ]
+  },
+  {
+   "id": "amortisseur_ar",
+   "num": 3,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Bitube à gaz",
+    "Bitube à huile",
+    "Monotube à gaz",
+    "Correcteur d'assiette intégré",
+    "Piloté électroniquement"
+   ],
+   "precision": "Bitube à gaz le plus souvent. Modèle représenté : corps Ø 46 mm, tige Ø 12,4 mm, œil inférieur sur vis M12, filetage supérieur M10",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Arrière gauche / arrière droit, entre la chape du bras et la caisse",
+   "conseil": "Amortisseurs à remplacer par paire sur un même essieu, avec kits de protection et coupelles. Serrer l'axe inférieur véhicule sur ses roues (silent-bloc en position neutre).",
+   "associees": [
+    "kit_protection_ar",
+    "coupelle_ar",
+    "ressort_ar"
+   ],
+   "explode": [
+    11.4,
+    0,
+    53.8
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_amo_corps();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_amo_tige();",
+     "mat": "suspension_arriere_chrome",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_amo_goujon();",
+     "mat": "acier",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_amo_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_amo_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_amo_douille();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      11.4,
+      0,
+      53.8
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_d() sa_m_amo_corps_l();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_amo_goujon_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_amo_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_amo_douille_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2652.8,
+    620,
+    404.7
+   ]
+  },
+  {
+   "id": "ressort_ar",
+   "num": 4,
+   "libelle": "Ressort de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Cylindrique",
+    "En tonneau (encombrement réduit)",
+    "Suspension standard, sport ou renforcée"
+   ],
+   "precision": "Raideur repérée par une couleur ou un code. Modèle représenté : cylindrique, fil Ø 11,5 mm, Ø extérieur 121 mm, 6,75 spires, extrémités posées",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Entre la coupelle du bras d'essieu et la caisse",
+   "conseil": "Par paire sur l'essieu (même référence). Dépose essieu détendu : amortisseurs déposés, bras soutenu au cric, sans compresseur sur la plupart des essieux à traverse.",
+   "associees": [
+    "assise_ressort_ar",
+    "amortisseur_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    80
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_ressort();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      0,
+      0,
+      80
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_d() sa_m_ressort_l();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2502,
+    518,
+    426
+   ]
+  },
+  {
+   "id": "assise_ressort_ar",
+   "num": 5,
+   "libelle": "Coupelle de ressort",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Assise inférieure",
+    "Assise supérieure",
+    "Jeu pour l'essieu"
+   ],
+   "precision": "Caoutchouc, haute et basse. Modèle représenté : centrage du ressort Ø 97 mm",
+   "qte": "2 par ressort (4 par véhicule)",
+   "position": "Sous et sur chaque ressort arrière",
+   "conseil": "À remplacer avec les ressorts : une assise durcie fait grincer et marque le fil du ressort. Caler la fin de spire contre sa butée.",
+   "associees": [
+    "ressort_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    50
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_assise_bas();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      50
+     ],
+     "label": "Assise inférieure"
+    },
+    {
+     "call": "sa_g() sa_m_assise_haut();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      140
+     ],
+     "label": "Assise supérieure"
+    },
+    {
+     "call": "sa_d() sa_m_assise_bas_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_assise_haut_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2497,
+    523,
+    553
+   ]
+  },
+  {
+   "id": "moyeu_ar",
+   "num": 6,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Moyeu-roulement à bride, codeur ABS intégré",
+    "Roulement à emmancher",
+    "Tambour ou disque avec roulement monté",
+    "Kit avec écrou et capuchon"
+   ],
+   "precision": "Moyeu-roulement d'un bloc ou roulement à emmancher selon le frein. Modèle représenté : bride à 4 goujons M12 sur Ø 108 mm, codeur magnétique ABS, fusée Ø 25 mm, écrou M20 × 1,5",
+   "qte": "1 kit par côté",
+   "position": "Arrière gauche / arrière droit, sur la fusée",
+   "conseil": "Écrou et capuchon neufs (fournis), serrage au couple constructeur ; ne jamais frapper sur la bride. Tenir le codeur ABS loin des aimants et de la limaille. Sur un frein à tambour, le roulement est souvent logé dans le tambour : voir la vue Freinage arrière à tambour.",
+   "associees": [
+    "essieu"
+   ],
+   "explode": [
+    0,
+    125,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_moyeu();",
+     "mat": "acier",
+     "explode": [
+      0,
+      125,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "sa_g() sa_m_moyeu_bagues();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      125,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "sa_g() sa_m_moyeu_joints();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      125,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "sa_g() sa_m_moyeu_abs();",
+     "mat": "suspension_arriere_codeur",
+     "explode": [
+      0,
+      125,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "sa_g() sa_m_goujons();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      125,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "sa_g() sa_m_moyeu_ecrou();",
+     "mat": "acier",
+     "explode": [
+      0,
+      165,
+      0
+     ],
+     "label": "Écrou (usage unique)"
+    },
+    {
+     "call": "sa_g() sa_m_moyeu_capuchon();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      205,
+      0
+     ],
+     "label": "Capuchon"
+    },
+    {
+     "call": "sa_d() sa_m_moyeu_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_moyeu_bagues_l();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_moyeu_joints_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_moyeu_abs_l();",
+     "mat": "suspension_arriere_codeur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_goujons_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_moyeu_capuchon_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2580,
+    752,
+    344
+   ]
+  },
+  {
+   "id": "silent_blocs_essieu",
+   "num": 7,
+   "libelle": "Silent-bloc d'essieu",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Caoutchouc à alvéoles",
+    "Hydraulique",
+    "Jeu pour l'essieu"
+   ],
+   "precision": "Propre à l'essieu, sens de montage repéré. Modèle représenté : Ø 68 mm à collerette, deux évidements, douille intérieure de 90 mm, axe M12",
+   "qte": "2 par véhicule",
+   "position": "Articulations avant des bras de l'essieu, dans les paliers fixés à la caisse",
+   "conseil": "Se remplacent par paire, à la presse avec l'outil adapté ; repérer la position des évidements avant la dépose et la reproduire. Serrer les axes véhicule sur ses roues.",
+   "associees": [
+    "essieu"
+   ],
+   "explode": [
+    -35.9,
+    98.7,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_silent_metal();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -35.9,
+      98.7,
+      0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_g() sa_m_silent_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      -35.9,
+      98.7,
+      0
+     ],
+     "label": "Côté gauche"
+    },
+    {
+     "call": "sa_d() sa_m_silent_metal_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "sa_d() sa_m_silent_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2140,
+    590,
+    330
+   ]
+  },
+  {
+   "id": "essieu",
+   "num": 8,
+   "libelle": "Essieu arrière à traverse déformable",
+   "vendable": false,
+   "precision": "Deux bras tirés creux soudés à une traverse en tôle ouverte vers le bas, qui se tord quand une seule roue se lève et joue le rôle de barre stabilisatrice. Fusées vissées (4 vis), coupelles de ressort intégrées",
+   "qte": "1 par véhicule",
+   "position": "Essieu arrière",
+   "conseil": "Pièce de contexte. Essieu non réglable : un défaut de parallélisme ou de carrossage arrière signale un bras ou une fusée faussés après un choc. Ne jamais lever la voiture sous la traverse.",
+   "associees": [
+    "silent_blocs_essieu",
+    "moyeu_ar",
+    "ressort_ar",
+    "amortisseur_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sa_g() sa_m_traverse();",
+     "mat": "suspension_arriere_essieu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps d'essieu"
+    },
+    {
+     "call": "sa_g() sa_m_bras();",
+     "mat": "suspension_arriere_essieu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps d'essieu"
+    },
+    {
+     "call": "sa_d() sa_m_bras();",
+     "mat": "suspension_arriere_essieu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps d'essieu"
+    },
+    {
+     "call": "sa_g() sa_m_cordons();",
+     "mat": "suspension_arriere_essieu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps d'essieu"
+    },
+    {
+     "call": "sa_d() sa_m_cordons();",
+     "mat": "suspension_arriere_essieu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps d'essieu"
+    },
+    {
+     "call": "sa_g() sa_m_fusee();",
+     "mat": "acier",
+     "explode": [
+      0,
+      42,
+      0
+     ],
+     "label": "Fusée et ses 4 vis"
+    },
+    {
+     "call": "sa_d() sa_m_fusee_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Fusée et ses 4 vis"
+    },
+    {
+     "call": "sa_g() sa_m_fusee_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      108,
+      0
+     ],
+     "label": "Fusée et ses 4 vis"
+    },
+    {
+     "call": "sa_d() sa_m_fusee_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Fusée et ses 4 vis"
+    },
+    {
+     "call": "sa_g() sa_m_palier();",
+     "mat": "suspension_arriere_palier",
+     "explode": [
+      0,
+      0,
+      95
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_d() sa_m_palier_l();",
+     "mat": "suspension_arriere_palier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_g() sa_m_palier_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      55
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_d() sa_m_palier_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_g() sa_m_silent_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -80.4,
+      220.8,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_d() sa_m_silent_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_g() sa_m_silent_ecrou();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      15.4,
+      -42.3,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_d() sa_m_silent_ecrou_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Palier d'articulation et sa visserie"
+    },
+    {
+     "call": "sa_g() sa_m_amo_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      75,
+      0
+     ],
+     "label": "Vis inférieure d'amortisseur"
+    },
+    {
+     "call": "sa_d() sa_m_amo_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Vis inférieure d'amortisseur"
+    },
+    {
+     "call": "sa_g() sa_m_amo_ecrou();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      -45,
+      0
+     ],
+     "label": "Vis inférieure d'amortisseur"
+    },
+    {
+     "call": "sa_d() sa_m_amo_ecrou_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Vis inférieure d'amortisseur"
+    },
+    {
+     "call": "sa_g() sa_m_caisse();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      190
+     ],
+     "label": "Appui du ressort sur la caisse"
+    },
+    {
+     "call": "sa_d() sa_m_caisse_l();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Appui du ressort sur la caisse"
+    }
+   ],
+   "ancre": [
+    -2338,
+    -60,
+    346
+   ]
+  }
+ ]
+}

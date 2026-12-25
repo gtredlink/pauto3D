@@ -1,0 +1,813 @@
+{
+ "id": "freinage_avant",
+ "titre": "Freinage avant à disque",
+ "scad": "freinage_avant.scad",
+ "camera": [
+  0.72,
+  0.68,
+  0.29
+ ],
+ "materiaux": {
+  "freinage_avant_revetement": {
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "metalness": 0.45,
+   "roughness": 0.46
+  },
+  "freinage_avant_garniture": {
+   "color": [
+    0.17,
+    0.155,
+    0.145
+   ],
+   "metalness": 0.1,
+   "roughness": 0.92
+  },
+  "freinage_avant_cuivre": {
+   "color": [
+    0.85,
+    0.48,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "freinage_avant_zingue": {
+   "color": [
+    0.75,
+    0.76,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "freinage_avant_piste": {
+   "color": [
+    0.82,
+    0.82,
+    0.83
+   ],
+   "metalness": 0.8,
+   "roughness": 0.25
+  },
+  "freinage_avant_etrier": {"color": [0.55, 0.04, 0.03], "metalness": 0.0, "roughness": 0.35, "clearcoat": 0.6},
+  "freinage_avant_support": {
+   "color": [
+    0.25,
+    0.255,
+    0.265
+   ],
+   "metalness": 0.34,
+   "roughness": 0.5
+  },
+  "freinage_avant_tole": {
+   "color": [
+    0.5,
+    0.505,
+    0.49
+   ],
+   "metalness": 0.54,
+   "roughness": 0.46
+  },
+  "freinage_avant_chrome": {
+   "color": [
+    0.8,
+    0.8,
+    0.81
+   ],
+   "metalness": 0.88,
+   "roughness": 0.2
+  },
+  "freinage_avant_cale": {
+   "color": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "freinage_avant_inox": {
+   "color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "freinage_avant_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.3
+  },
+  "freinage_avant_joint": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "flexible",
+   "num": 1,
+   "libelle": "Flexible de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Raccord banjo et embout femelle",
+    "Raccords mâle et femelle",
+    "Caoutchouc",
+    "Tressé inox",
+    "Avant gauche / avant droit si différents"
+   ],
+   "precision": "Longueur et raccords propres au véhicule. Modèle représenté : 250 mm raccords compris, banjo Ø 10 mm côté étrier, femelle M10 × 1 côté caisse",
+   "qte": "2 (1 par roue)",
+   "position": "Essieu avant, entre étrier et conduite rigide",
+   "conseil": "Rondelles cuivre neuves à chaque démontage, vis banjo au couple du constructeur. Vérifier l'absence de torsion roues braquées, puis purger avec le liquide préconisé. À contrôler, et à remplacer si besoin, avec l'étrier.",
+   "associees": [
+    "etrier",
+    "vis_purge"
+   ],
+   "explode": [
+    0,
+    -290,
+    152
+   ],
+   "geo": [
+    {
+     "call": "fa_flexible_gaine();",
+     "mat": "caoutchouc",
+     "label": "Flexible serti (banjo et embout)"
+    },
+    {
+     "call": "fa_flexible_raccords();",
+     "mat": "freinage_avant_zingue",
+     "label": "Flexible serti (banjo et embout)"
+    },
+    {
+     "call": "fa_flexible_vis();",
+     "mat": "freinage_avant_zingue",
+     "label": "Vis banjo et rondelles cuivre (fournies)",
+     "explode": [
+      0,
+      -335,
+      152
+     ]
+    },
+    {
+     "call": "fa_flexible_rondelles();",
+     "mat": "freinage_avant_cuivre",
+     "label": "Vis banjo et rondelles cuivre (fournies)",
+     "explode": [
+      0,
+      -252,
+      152
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vis_purge",
+   "num": 2,
+   "libelle": "Vis de purge",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en sachet)",
+   "sous_familles": [
+    "Vis de purge avec capuchon",
+    "Capuchon seul",
+    "Vis avec clapet anti-retour"
+   ],
+   "precision": "Filetages M6 à M10 courants. Modèle représenté : M7 × 1, longueur 30 mm, six-pans de 8 mm",
+   "qte": "1 par étrier",
+   "position": "Étrier avant, en partie haute",
+   "conseil": "Serrer au couple du constructeur, sans forcer : la vis est creuse et casse facilement. Purger avec du liquide neuf jusqu'à disparition des bulles, puis remettre le capuchon.",
+   "associees": [
+    "etrier",
+    "flexible"
+   ],
+   "explode": [
+    0,
+    -205,
+    238
+   ],
+   "geo": [
+    {
+     "call": "fa_vis_purge();",
+     "mat": "acier",
+     "label": "Vis de purge"
+    },
+    {
+     "call": "fa_vis_purge_capuchon();",
+     "mat": "caoutchouc",
+     "label": "Capuchon (fourni)",
+     "explode": [
+      0,
+      -205,
+      252
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guidage",
+   "num": 3,
+   "libelle": "Kit de guidage d'étrier",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Kit colonnettes et soufflets",
+    "Soufflets seuls",
+    "Colonnettes ou vis de guidage seules"
+   ],
+   "precision": "Colonnettes, soufflets et vis selon la référence. Modèle représenté : 2 colonnettes Ø 11 mm, 2 vis à embase, tête six pans de 13 mm, 2 soufflets",
+   "qte": "1 kit par étrier",
+   "position": "Entre étrier et support",
+   "conseil": "Vérifier la composition selon la référence : certains kits sont livrés sans vis ni soufflets. Graisser les colonnettes à la graisse silicone spéciale freins ; vis neuves au couple du constructeur ; remplacer tout soufflet fendu.",
+   "associees": [
+    "etrier",
+    "support_etrier"
+   ],
+   "explode": [
+    0,
+    -15,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_colonnettes();",
+     "mat": "acier",
+     "label": "Colonnettes de guidage (2)"
+    },
+    {
+     "call": "fa_guidage_vis();",
+     "mat": "freinage_avant_zingue",
+     "label": "Vis à embase de l'étrier (2)",
+     "explode": [
+      0,
+      -65,
+      212
+     ]
+    },
+    {
+     "call": "fa_guidage_soufflets();",
+     "mat": "caoutchouc",
+     "label": "Soufflets de colonnettes (2)",
+     "explode": [
+      0,
+      65,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etrier",
+   "num": 4,
+   "libelle": "Étrier de frein",
+   "vendable": true,
+   "canal": "Échange standard (remanufacturé, majoritaire) ou neuf, en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Flottant, 1 ou 2 pistons",
+    "Fixe, 2 à 6 pistons opposés",
+    "Bloc hydraulique seul (sans support)",
+    "Étrier complet avec support",
+    "Neuf ou en échange standard"
+   ],
+   "precision": "Fonte ou aluminium, flottant sur la plupart des voitures compactes. Modèle représenté : flottant, 1 piston Ø 54 mm, fonte, à l'avant du disque",
+   "qte": "2 (gauche et droite, non interchangeables)",
+   "position": "Essieu avant",
+   "conseil": "Souvent vendu en échange standard : rendre l'ancien étrier complet, dans l'emballage, pour récupérer la consigne. Vis de purge en haut pour identifier gauche et droite ; contrôler le support et le flexible en même temps ; purger après la pose.",
+   "associees": [
+    "plaquettes",
+    "piston",
+    "guidage",
+    "flexible",
+    "vis_purge"
+   ],
+   "explode": [
+    0,
+    -205,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_etrier();",
+     "mat": "freinage_avant_etrier"
+    }
+   ]
+  },
+  {
+   "id": "piston",
+   "num": 5,
+   "libelle": "Piston d'étrier / kit de réparation",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Kit joints (joint carré et cache-poussière)",
+    "Kit joints et piston",
+    "Piston seul"
+   ],
+   "precision": "Piston acier chromé ou résine phénolique ; kit au diamètre du piston. Modèle représenté : acier chromé, Ø 54 mm",
+   "qte": "1 par étrier",
+   "position": "Dans l'étrier, côté intérieur",
+   "conseil": "Joint et cache-poussière toujours neufs, lubrifiés à la pâte de montage. Ne jamais réutiliser un piston rayé ou piqué ; repousser le piston au repoussoir.",
+   "associees": [
+    "etrier"
+   ],
+   "explode": [
+    0,
+    38,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_piston();",
+     "mat": "freinage_avant_chrome",
+     "label": "Piston"
+    },
+    {
+     "call": "fa_joint_carre();",
+     "mat": "freinage_avant_joint",
+     "label": "Joint carré et cache-poussière (kit de réparation)",
+     "explode": [
+      0,
+      -70,
+      212
+     ]
+    },
+    {
+     "call": "fa_soufflet_piston();",
+     "mat": "caoutchouc",
+     "label": "Joint carré et cache-poussière (kit de réparation)",
+     "explode": [
+      0,
+      -40,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plaquettes",
+   "num": 6,
+   "libelle": "Jeu de plaquettes de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), plaquettes d'origine au réseau constructeur",
+   "sous_familles": [
+    "Sans témoin d'usure",
+    "Avec témoin électrique",
+    "Avec témoin acoustique",
+    "Organique à faible teneur en métal",
+    "Céramique (peu poussiéreuse)",
+    "Avec ou sans accessoires"
+   ],
+   "precision": "Forme et épaisseur propres à l'étrier. Modèle représenté : 146 mm de large, 16,4 mm d'épaisseur hors cale antibruit, préparé pour témoin d'usure",
+   "qte": "1 jeu (4 plaquettes) par essieu",
+   "position": "Essieu avant",
+   "conseil": "Toujours par essieu, avec contrôle des disques. Nettoyer les appuis du support, repousser le piston, puis roder sans freinage appuyé sur les premières centaines de kilomètres.",
+   "associees": [
+    "disque",
+    "temoin_usure",
+    "accessoires",
+    "support_etrier"
+   ],
+   "explode": [
+    0,
+    325,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_plaquettes_garniture(1);",
+     "mat": "freinage_avant_garniture",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      352,
+      212
+     ]
+    },
+    {
+     "call": "fa_plaquettes_support(1);",
+     "mat": "acier_noir",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      352,
+      212
+     ]
+    },
+    {
+     "call": "fa_plaquettes_cale(1);",
+     "mat": "freinage_avant_cale",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      352,
+      212
+     ]
+    },
+    {
+     "call": "fa_plaquettes_garniture(-1);",
+     "mat": "freinage_avant_garniture",
+     "label": "Plaquette intérieure (côté piston, avec témoin)",
+     "explode": [
+      0,
+      298,
+      212
+     ]
+    },
+    {
+     "call": "fa_plaquettes_support(-1);",
+     "mat": "acier_noir",
+     "label": "Plaquette intérieure (côté piston, avec témoin)",
+     "explode": [
+      0,
+      298,
+      212
+     ]
+    },
+    {
+     "call": "fa_plaquettes_cale(-1);",
+     "mat": "freinage_avant_cale",
+     "label": "Plaquette intérieure (côté piston, avec témoin)",
+     "explode": [
+      0,
+      298,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "id": "temoin_usure",
+   "num": 7,
+   "libelle": "Contact d'avertissement, usure des plaquettes de frein",
+   "vendable": true,
+   "precision": "Contact électrique clipsé dans la plaquette intérieure, fil de 150 à 1 000 mm selon l'emplacement du connecteur, connecteur 2 voies ; modèle représenté : contact à fil, roue avant gauche",
+   "qte": "1 par essieu",
+   "position": "Plaquette intérieure, roue avant gauche",
+   "conseil": "À remplacer avec les plaquettes : un contact usé reste coupé. Symptôme : témoin d'usure allumé (garnitures usées ou fil coupé) ; contrôle : continuité du contact et épaisseur des garnitures. Clipser le fil à l'écart du disque et de la roue.",
+   "associees": [
+    "plaquettes"
+   ],
+   "explode": [
+    75,
+    310,
+    137
+   ],
+   "geo": [
+    {
+     "call": "fa_temoin_corps();",
+     "mat": "plastique_noir",
+     "label": "Contact et fil avec connecteur"
+    },
+    {
+     "call": "fa_temoin_fil();",
+     "mat": "caoutchouc",
+     "label": "Contact et fil avec connecteur"
+    }
+   ],
+   "sous_familles": [
+    "Contact électrique à fil (coupure du circuit)",
+    "Fil surmoulé dans la plaquette",
+    "Témoin acoustique (lamelle métallique, sans fil)"
+   ],
+   "canal": "Rechange indépendante, souvent livré avec le jeu de plaquettes ou vendu à part"
+  },
+  {
+   "id": "accessoires",
+   "num": 8,
+   "libelle": "Kit d'accessoires, plaquette de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante, parfois livré avec les plaquettes",
+   "sous_familles": [
+    "Agrafes d'appui",
+    "Ressorts anti-bruit",
+    "Kit complet pour l'essieu",
+    "Axes et goupilles (étrier fixe)"
+   ],
+   "precision": "Composition selon l'étrier. Modèle représenté, par étrier : 4 agrafes de glissière inox et 2 ressorts de rappel des plaquettes",
+   "qte": "1 kit par essieu",
+   "position": "Support et étrier",
+   "conseil": "Kit distinct du kit de guidage de l'étrier. À remplacer à chaque changement de plaquettes : une agrafe déformée fait grincer et bloque la plaquette. Graisse spéciale freins sur les appuis uniquement.",
+   "associees": [
+    "plaquettes",
+    "support_etrier"
+   ],
+   "explode": [
+    0,
+    195,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_agrafes();",
+     "mat": "freinage_avant_inox",
+     "label": "Agrafes de glissière inox du support (4)"
+    },
+    {
+     "call": "fa_ressorts_rappel();",
+     "mat": "freinage_avant_inox",
+     "label": "Ressorts de rappel des plaquettes (2)",
+     "explode": [
+      0,
+      325,
+      242
+     ]
+    }
+   ]
+  },
+  {
+   "id": "support_etrier",
+   "num": 9,
+   "libelle": "Support d'étrier de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec l'étrier) ou réseau constructeur",
+   "sous_familles": [
+    "Support seul",
+    "Support avec colonnettes et soufflets",
+    "Vis de fixation seules"
+   ],
+   "precision": "Propre au diamètre et à l'épaisseur du disque. Modèle représenté : fonte, entraxe de fixation 124 mm, pour disque de 300 × 28 mm",
+   "qte": "2 (gauche et droite)",
+   "position": "Fixé sur le pivot, côté intérieur",
+   "conseil": "Vis de fixation neuves enduites de frein-filet, serrées au couple du constructeur. Brosser les appuis des plaquettes avant remontage ; contrôler l'état des guides.",
+   "associees": [
+    "etrier",
+    "guidage",
+    "accessoires"
+   ],
+   "explode": [
+    0,
+    125,
+    212
+   ],
+   "geo": [
+    {
+     "call": "fa_support_etrier();",
+     "mat": "freinage_avant_support",
+     "label": "Support d'étrier"
+    },
+    {
+     "call": "fa_support_vis();",
+     "mat": "freinage_avant_zingue",
+     "label": "Vis de fixation sur le pivot (2)",
+     "explode": [
+      0,
+      65,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vis_disque",
+   "num": 10,
+   "libelle": "Vis, disque de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent livrée avec le disque",
+   "sous_familles": [
+    "Vis fraisée à empreinte six lobes",
+    "Vis fraisée à empreinte six pans creux",
+    "Goupille ou agrafe de maintien"
+   ],
+   "precision": "Maintient le disque roue déposée. Modèle représenté : M6 × 1 × 16, tête fraisée, empreinte six lobes",
+   "qte": "2 par disque",
+   "position": "Bol du disque",
+   "conseil": "Vis de maintien seulement : c'est la roue qui serre le disque. Nettoyer la face du moyeu avant pose ; remplacer toute vis à l'empreinte abîmée.",
+   "associees": [
+    "disque"
+   ],
+   "explode": [
+    0,
+    130,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fa_vis_disque();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "disque",
+   "num": 11,
+   "libelle": "Disque de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire ; disque d'origine au réseau constructeur",
+   "sous_familles": [
+    "Ventilé",
+    "Plein",
+    "Revêtu anticorrosion",
+    "Percé ou rainuré",
+    "Composite (bol rapporté)",
+    "Avec roulement intégré (certains essieux arrière)"
+   ],
+   "precision": "Ventilé à l'avant, Ø 260 à 330 mm courant sur une compacte. Modèle représenté : Ø 300 × 28 mm, 5 trous, centrage 66 mm",
+   "qte": "2 (par essieu)",
+   "position": "Essieu avant",
+   "conseil": "Se remplace par paire, avec des plaquettes neuves. Épaisseur minimale gravée sur le disque ; voile mesuré au comparateur et comparé à la tolérance du constructeur, portée du moyeu nettoyée.",
+   "associees": [
+    "plaquettes",
+    "vis_disque"
+   ],
+   "explode": [
+    0,
+    72,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fa_disque();",
+     "mat": "freinage_avant_revetement"
+    },
+    {
+     "call": "fa_disque_pistes();",
+     "mat": "freinage_avant_piste"
+    }
+   ]
+  },
+  {
+   "id": "capteur_abs",
+   "num": 12,
+   "libelle": "Capteur ABS (vitesse de roue)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Actif (effet Hall ou magnétorésistif, alimenté, signal carré)",
+    "Passif (inductif, 2 fils, signal sinusoïdal)",
+    "Lecture d'une bague magnétique de roulement",
+    "Lecture d'une couronne dentée"
+   ],
+   "precision": "Actif sur les véhicules récents, 2 broches. Modèle représenté : actif à effet Hall, câble court d’environ 150 mm",
+   "qte": "2 (gauche et droite)",
+   "position": "Pivot avant, face à la couronne",
+   "conseil": "Contrôler au diagnostic avant de remplacer. Nettoyer le logement et la cible, monter sans forcer ni frapper ; vis au couple du constructeur.",
+   "associees": [
+    "couronne_abs"
+   ],
+   "explode": [
+    130,
+    -350,
+    -200
+   ],
+   "geo": [
+    {
+     "call": "fa_capteur_abs();",
+     "mat": "plastique_noir",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fa_capteur_abs_cable();",
+     "mat": "caoutchouc",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fa_capteur_abs_joint();",
+     "mat": "caoutchouc",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fa_capteur_abs_vis();",
+     "mat": "freinage_avant_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      113,
+      -350,
+      -175
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couronne_abs",
+   "num": 13,
+   "libelle": "Bague de capteur, ABS",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Couronne dentée à fretter",
+    "Bague magnétique",
+    "Cible intégrée au roulement (non vendue seule)"
+   ],
+   "precision": "Nombre de dents et alésage propres au véhicule. Modèle représenté : 48 dents, alésage Ø 60 mm, montage serré",
+   "qte": "1 par roue",
+   "position": "Sur le moyeu, côté intérieur",
+   "conseil": "Se pose à la presse, à froid. Remplacer une bague fêlée, oxydée ou aux dents abîmées : défaut ABS assuré.",
+   "associees": [
+    "capteur_abs"
+   ],
+   "explode": [
+    0,
+    -365,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fa_couronne_abs();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "deflecteur",
+   "num": 14,
+   "libelle": "Déflecteur, disque de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Tôle zinguée ou aluminium"
+   ],
+   "precision": "Tôle de protection vissée ou rivetée. Modèle représenté : acier zingué, 3 vis M5",
+   "qte": "2 (gauche et droite)",
+   "position": "Derrière le disque, sur le pivot",
+   "conseil": "Redresser ou remplacer une tôle qui frotte sur le disque. Vis neuves serrées au couple du constructeur.",
+   "associees": [
+    "disque"
+   ],
+   "explode": [
+    0,
+    -165,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fa_deflecteur();",
+     "mat": "freinage_avant_tole",
+     "label": "Tôle de protection"
+    },
+    {
+     "call": "fa_deflecteur_pied();",
+     "mat": "freinage_avant_tole",
+     "label": "Tôle de protection"
+    },
+    {
+     "call": "fa_deflecteur_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de fixation (3)",
+     "explode": [
+      0,
+      -125,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pivot",
+   "num": 15,
+   "libelle": "Pivot et moyeu de roue (contexte)",
+   "vendable": false,
+   "precision": "Pivot en fonte, moyeu 5 × 108",
+   "qte": "Contexte",
+   "position": "Essieu avant",
+   "conseil": "Roulement, moyeu et rotule sont traités dans le thème Train avant.",
+   "associees": [],
+   "explode": [
+    0,
+    -245,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fa_pivot();",
+     "mat": "freinage_avant_contexte",
+     "label": "Pivot (porte-fusée)"
+    },
+    {
+     "call": "fa_moyeu();",
+     "mat": "freinage_avant_contexte",
+     "label": "Moyeu de roue",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.brakeandfrontend.com/electric-brake-pad-wear-sensors/",
+  "https://www.delphiautoparts.com/en-gb/mom/how-to/article/the-what-when-and-wear-of-brake-pad-wear-sensors",
+  "https://static.nhtsa.gov/odi/tsbs/2014/SB-10056876-6003.pdf",
+  "https://static.nhtsa.gov/odi/tsbs/2021/MC-10190038-0001.pdf"
+ ]
+}

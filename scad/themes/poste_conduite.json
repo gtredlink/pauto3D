@@ -1,0 +1,1695 @@
+{
+ "id": "poste_conduite",
+ "titre": "Poste de conduite : volant, instruments, commandes",
+ "scad": "poste_conduite.scad",
+ "camera": [
+  -0.74,
+  -0.5,
+  0.4
+ ],
+ "materiaux": {
+  "poste_conduite_cuir": {
+   "color": [
+    0.075,
+    0.075,
+    0.082
+   ],
+   "metalness": 0,
+   "roughness": 0.58,
+   "matiere": "similicuir"
+  },
+  "poste_conduite_commodo": {
+   "color": [
+    0.25,
+    0.255,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "poste_conduite_fil": {
+   "color": [
+    0.72,
+    0.74,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "poste_conduite_plastique": {
+   "color": [
+    0.15,
+    0.155,
+    0.168
+   ],
+   "metalness": 0,
+   "roughness": 0.62,
+   "matiere": "plastique"
+  },
+  "poste_conduite_plastique_clair": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.62,
+   "matiere": "plastique"
+  },
+  "poste_conduite_laque": {
+   "color": [
+    0.045,
+    0.046,
+    0.052
+   ],
+   "metalness": 0.1,
+   "roughness": 0.14
+  },
+  "poste_conduite_touche": {
+   "color": [
+    0.17,
+    0.175,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "poste_conduite_satin": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.9,
+   "roughness": 0.27
+  },
+  "poste_conduite_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.64
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "poste_conduite_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.145
+   ],
+   "metalness": 0.45,
+   "roughness": 0.42
+  },
+  "poste_conduite_zingue": {
+   "color": [
+    0.76,
+    0.73,
+    0.62
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "poste_conduite_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.76
+   ],
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "poste_conduite_jaune": {
+   "color": [
+    0.93,
+    0.74,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "poste_conduite_orange": {
+   "color": [
+    0.95,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "poste_conduite_ruban": {
+   "color": [
+    0.83,
+    0.56,
+    0.2
+   ],
+   "metalness": 0.35,
+   "roughness": 0.35
+  },
+  "poste_conduite_blanc": {
+   "color": [
+    0.95,
+    0.96,
+    0.98
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "poste_conduite_rouge": {
+   "color": [
+    0.86,
+    0.09,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "poste_conduite_vert": {
+   "color": [
+    0.12,
+    0.78,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "poste_conduite_ambre": {
+   "color": [
+    0.98,
+    0.62,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "poste_conduite_bleu": {
+   "color": [
+    0.12,
+    0.45,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "poste_conduite_carte": {
+   "color": [
+    0.13,
+    0.2,
+    0.27
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "poste_conduite_tuile": {
+   "color": [
+    0.13,
+    0.15,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "poste_conduite_route": {
+   "color": [
+    0.33,
+    0.42,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "poste_conduite_cadran": {
+   "color": [
+    0.03,
+    0.03,
+    0.036
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "poste_conduite_ecran": {
+   "color": [
+    0.05,
+    0.075,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "poste_conduite_gomme": {
+   "color": [
+    0.06,
+    0.06,
+    0.066
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "poste_conduite_planche": {
+   "color": [
+    0.29,
+    0.3,
+    0.325
+   ],
+   "metalness": 0,
+   "roughness": 0.72,
+   "matiere": "plastique"
+  },
+  "poste_conduite_glace": {
+   "color": [
+    0.75,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "opacity": 0.16
+  },
+  "poste_conduite_contexte": {
+   "color": [
+    0.72,
+    0.75,
+    0.79
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.16
+  }
+ },
+ "pieces": [
+  {
+   "id": "airbag",
+   "num": 1,
+   "libelle": "Airbag conducteur",
+   "vendable": true,
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
+   "sous_familles": [
+    "À un étage",
+    "À deux étages (déclenchement adapté au choc)"
+   ],
+   "precision": "Gonfle un coussin entre le conducteur et le volant lors d'un choc frontal, commandé par le calculateur d'airbag. Module complet : couvercle à lignes de déchirure, coussin plié, platine, générateur de gaz à un ou deux allumeurs. Modèle représenté : module encliqueté sur trois points, deux étages",
+   "qte": "1",
+   "position": "Moyeu du volant",
+   "conseil": "Pièce pyrotechnique, personnel formé seulement. Dépose : contact coupé, borne négative débranchée et isolée, puis attente de la décharge du calculateur : 1 à 3 minutes selon le constructeur, délai à lire dans sa documentation. Jamais de multimètre sur l'allumeur. Porter le module couvercle tourné loin de soi, le poser couvercle vers le haut, à l'écart de la chaleur. Après déclenchement : brûlant, ne pas y toucher avant 30 minutes. À remplacer : module déclenché, couvercle fendu, décollé ou recouvert, voyant d'airbag allumé avec défaut du module ; toujours complet et neuf, à la référence du véhicule. À la repose : verrous des connecteurs enclenchés, avertisseur essayé, batterie rebranchée sans personne devant le volant, voyant allumé quelques secondes au contact puis éteint.",
+   "associees": [
+    "volant",
+    "contacteur_tournant"
+   ],
+   "explode": [
+    -869.8,
+    0,
+    405.7
+   ],
+   "geo": [
+    {
+     "call": "pf_ab_couvercle();",
+     "mat": "poste_conduite_cuir",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    },
+    {
+     "call": "pf_ab_badge();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    },
+    {
+     "call": "pc_airbag_mot();",
+     "mat": "poste_conduite_touche",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    },
+    {
+     "call": "pf_ab_platine();",
+     "mat": "poste_conduite_zingue",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    },
+    {
+     "call": "pf_ab_gaz();",
+     "mat": "poste_conduite_alu",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    },
+    {
+     "call": "pf_ab_prise();",
+     "mat": "poste_conduite_jaune",
+     "explode": [
+      -869.8,
+      0,
+      405.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volant",
+   "num": 2,
+   "libelle": "Volant de direction",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi ; regarnissage de la jante par un sellier",
+   "sous_familles": [
+    "Volant gainé de cuir",
+    "Volant en mousse",
+    "Volant chauffant",
+    "Touches de commande au volant"
+   ],
+   "precision": "Transmet l'effort du conducteur à la colonne et porte l'airbag, l'avertisseur et les touches. Diamètre courant 350 à 390 mm. Modèle représenté : trois branches, jante gainée et cousue, touches de régulateur et d'audio, vis centrale sur cannelures",
+   "qte": "1",
+   "position": "Haut de la colonne de direction",
+   "conseil": "Usure : cuir lisse ou décousu, mousse collante, touches effacées ou muettes. Jeu ou claquement : contrôler la vis, puis la colonne et ses cardans. Dépose : airbag déposé selon sa procédure, roues droites, repère tracé entre volant et colonne. Repose sur les repères, vis neuve quand le constructeur l'impose ; serrage propre à chaque modèle, par exemple 30 Nm + 90° ou 80 Nm. Volant de travers en ligne droite : régler la géométrie, ne pas décaler le volant d'une cannelure. Finir par le recalage de l'angle de volant au diagnostic. Touches muettes avec avertisseur muet et voyant d'airbag : suspecter le contacteur tournant.",
+   "associees": [
+    "airbag",
+    "contacteur_tournant"
+   ],
+   "explode": [
+    -616.1,
+    0,
+    287.4
+   ],
+   "geo": [
+    {
+     "call": "pf_jante();",
+     "mat": "poste_conduite_cuir",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_couture();",
+     "mat": "poste_conduite_fil",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_branches();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_satin_vol();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_moyeu();",
+     "mat": "poste_conduite_alu",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_vis();",
+     "mat": "poste_conduite_zingue",
+     "explode": [
+      -616.1,
+      0,
+      287.4
+     ],
+     "label": "Volant"
+    },
+    {
+     "call": "pf_touches_fond();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -738.4,
+      0,
+      344.4
+     ],
+     "label": "Touches au volant"
+    },
+    {
+     "call": "pf_touches();",
+     "mat": "poste_conduite_touche",
+     "explode": [
+      -738.4,
+      0,
+      344.4
+     ],
+     "label": "Touches au volant"
+    },
+    {
+     "call": "pf_touches_satin();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -738.4,
+      0,
+      344.4
+     ],
+     "label": "Touches au volant"
+    },
+    {
+     "call": "pc_touches_signes();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -738.4,
+      0,
+      344.4
+     ],
+     "label": "Touches au volant"
+    }
+   ]
+  },
+  {
+   "id": "contacteur_tournant",
+   "num": 3,
+   "libelle": "Ressort tournant, airbag (contacteur tournant)",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante ; réservé aux personnes formées aux systèmes d'airbag",
+   "sous_familles": [
+    "Contacteur tournant seul",
+    "Avec capteur d'angle de braquage intégré",
+    "Avec contacts des commandes au volant et de l'avertisseur"
+   ],
+   "precision": "Ruban souple enroulé en spirale : il relie l'airbag, l'avertisseur et les touches au faisceau fixe pendant que le volant tourne. Course limitée, de l'ordre de 5 à 7 tours de butée à butée. Modèle représenté : ruban visible sous la glace, connecteur jaune d'airbag, verrou de centrage orange",
+   "qte": "1",
+   "position": "Entre le volant et le support de commodos",
+   "conseil": "Usure : voyant d'airbag, avertisseur ou touches coupés par moments en braquant, frottement en tournant. Dépose : procédure airbag (batterie débranchée, attente), roues droites. Un contacteur neuf arrive centré et bloqué : retirer le verrou une fois monté, ne pas le tourner avant. Centrage perdu : tourner sans forcer jusqu'en butée, puis revenir du nombre de tours donné par le constructeur (par exemple 2 tours ¾). Monté décentré, le ruban casse au premier braquage complet. Après remplacement : défauts effacés, angle de volant recalé au diagnostic si le capteur est intégré.",
+   "associees": [
+    "airbag",
+    "volant",
+    "commodo_eclairage"
+   ],
+   "explode": [
+    -407.7,
+    0,
+    190.2
+   ],
+   "geo": [
+    {
+     "call": "pf_ct_corps();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    },
+    {
+     "call": "pf_ct_ruban();",
+     "mat": "poste_conduite_ruban",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    },
+    {
+     "call": "pf_ct_glace();",
+     "mat": "poste_conduite_glace",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    },
+    {
+     "call": "pf_ct_prise();",
+     "mat": "poste_conduite_jaune",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    },
+    {
+     "call": "pf_ct_prise_noire();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    },
+    {
+     "call": "pf_ct_ergot();",
+     "mat": "poste_conduite_orange",
+     "explode": [
+      -407.7,
+      0,
+      190.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commodo_eclairage",
+   "num": 4,
+   "libelle": "Commutateur de colonne de direction, clignotants et éclairage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; codage au diagnostic sur certains modules à électronique intégrée",
+   "sous_familles": [
+    "Commodo de clignotants seul",
+    "Commodo de clignotants et d'éclairage (feux, antibrouillards)",
+    "Module complet de commodos (avec contacteur tournant et capteur d'angle)"
+   ],
+   "precision": "Commande clignotants, appel et feux de route, et sur beaucoup de véhicules tout l'éclairage par une bague. Modèle représenté : manette à bague, emboîtée dans le support qui reçoit aussi le commodo d'essuie-glace et le contacteur tournant",
+   "qte": "1",
+   "position": "Colonne de direction, à gauche sous le volant",
+   "conseil": "Usure : clignotant qui ne revient plus ou ne tient plus, feux intermittents, bague sans crans. Contrôle : état de chaque position lu au diagnostic, ou continuité des contacts ; vérifier ampoules, fusibles et masse avant. Dépose : souvent après l'airbag et le volant, avec la procédure airbag ; sinon coques de colonne seulement. Au remplacement : même nombre de broches et mêmes fonctions (antibrouillards, régulateur, allumage automatique), rappel automatique essayé des deux côtés. Module complet avec capteur d'angle : codage et recalage de l'angle de volant.",
+   "associees": [
+    "commodo_essuie_glace",
+    "contacteur_tournant",
+    "habillage"
+   ],
+   "explode": [
+    -228.0,
+    120,
+    244.3
+   ],
+   "geo": [
+    {
+     "call": "pf_com_corps_g();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -228.0,
+      120,
+      244.3
+     ],
+     "label": "Commodo"
+    },
+    {
+     "call": "pf_com_manette_g();",
+     "mat": "poste_conduite_commodo",
+     "explode": [
+      -228.0,
+      120,
+      244.3
+     ],
+     "label": "Commodo"
+    },
+    {
+     "call": "pf_com_bague_g();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -228.0,
+      120,
+      244.3
+     ],
+     "label": "Commodo"
+    },
+    {
+     "call": "pc_com_signes_g();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -228.0,
+      120,
+      244.3
+     ],
+     "label": "Commodo"
+    },
+    {
+     "call": "pf_support();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -262.7,
+      0,
+      122.6
+     ],
+     "label": "Support des commodos"
+    }
+   ]
+  },
+  {
+   "id": "commodo_essuie_glace",
+   "num": 5,
+   "libelle": "Commutateur de colonne de direction, essuie-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Avec commande de lave-glace",
+    "Avec fonction automatique (capteur de pluie)",
+    "Avec commande d'essuie-glace arrière"
+   ],
+   "precision": "Commande les vitesses d'essuyage, l'intermittence, le lave-glace et parfois l'ordinateur de bord. Modèle représenté : manette à bague de cadence",
+   "qte": "1",
+   "position": "Colonne de direction, à droite sous le volant",
+   "conseil": "Usure : une vitesse ou l'intermittence manque, lave-glace muet, balayage qui ne s'arrête plus. Contrôle : état des positions au diagnostic ou contacts au multimètre, puis fusible, relais et moteur avant de condamner le commodo. Au remplacement : vérifier la présence des fonctions capteur de pluie, essuie-glace arrière et ordinateur de bord sur la référence. Dépose sous le volant : procédure airbag.",
+   "associees": [
+    "commodo_eclairage",
+    "habillage"
+   ],
+   "explode": [
+    -307.7,
+    -200,
+    49.8
+   ],
+   "geo": [
+    {
+     "call": "pf_com_corps_d();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -307.7,
+      -200,
+      49.8
+     ]
+    },
+    {
+     "call": "pf_com_manette_d();",
+     "mat": "poste_conduite_commodo",
+     "explode": [
+      -307.7,
+      -200,
+      49.8
+     ]
+    },
+    {
+     "call": "pf_com_bague_d();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -307.7,
+      -200,
+      49.8
+     ]
+    },
+    {
+     "call": "pc_com_signes_d();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -307.7,
+      -200,
+      49.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habillage",
+   "num": 6,
+   "libelle": "Habillage de colonne de direction",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Coque supérieure",
+    "Coque inférieure",
+    "Jeu de vis et agrafes"
+   ],
+   "precision": "Deux coques qui protègent commodos, contacteur tournant et câblage, et laissent passer les manettes. Modèle représenté : coques vissées par dessous et clipsées entre elles",
+   "qte": "1 jeu de 2 coques",
+   "position": "Autour du haut de colonne",
+   "conseil": "Usure : clips cassés, grincement, coque qui frotte sur le volant. Dépose : volant tourné d'un quart de tour de chaque côté pour atteindre les vis quand elles sont devant, colonne sortie et abaissée au maximum. À la repose : aucun fil pincé entre les coques, manettes libres sur toute leur course, réglage de colonne essayé en hauteur et en profondeur.",
+   "associees": [
+    "commodo_eclairage",
+    "commodo_essuie_glace"
+   ],
+   "explode": [
+    -134.4,
+    0,
+    255.7
+   ],
+   "geo": [
+    {
+     "call": "pf_coque_h();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -134.4,
+      0,
+      255.7
+     ],
+     "label": "Coque supérieure"
+    },
+    {
+     "call": "pf_coque_b();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -276.0,
+      0,
+      -47.8
+     ],
+     "label": "Coque inférieure"
+    }
+   ]
+  },
+  {
+   "id": "combine",
+   "num": 7,
+   "libelle": "Combiné d'instruments",
+   "vendable": true,
+   "canal": "Réseau constructeur (neuf à coder), ou réparation de la pièce du client",
+   "sous_familles": [
+    "À aiguilles, avec petit écran",
+    "À dalle numérique",
+    "Réparation de la pièce du client"
+   ],
+   "precision": "Affiche vitesse, régime, voyants, alertes et kilométrage. Modèle représenté : combiné à aiguilles avec petit écran central ; sur un combiné à dalle numérique, un seul écran remplace les cadrans. Éléments séparés pour la compréhension, vendus ensemble",
+   "qte": "1",
+   "position": "Planche de bord, devant le conducteur",
+   "conseil": "Signes de panne : aiguille bloquée ou qui saute, segments d'écran effacés, éclairage partiel, extinctions. Contrôle d'abord : fusible, alimentation, masse, réseau de données et codes défaut. Relever le kilométrage avant la dépose et l'écrire sur l'ordre de réparation. Un combiné neuf se code au véhicule et reçoit son kilométrage réel avec l'outil du constructeur ; modifier un kilométrage pour tromper est un délit. La réparation de la pièce du client conserve codage et kilométrage. Au remplacement : tous les voyants s'allument au contact puis s'éteignent, aiguilles à zéro, éclairage et alertes sonores essayés.",
+   "associees": [
+    "ecran"
+   ],
+   "explode": [
+    60,
+    -50,
+    325
+   ],
+   "geo": [
+    {
+     "call": "pf_cb_boitier();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      60,
+      -50,
+      325
+     ],
+     "label": "Boîtier"
+    },
+    {
+     "call": "pf_cb_prise();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      60,
+      -50,
+      325
+     ],
+     "label": "Boîtier"
+    },
+    {
+     "call": "pf_cb_fond();",
+     "mat": "poste_conduite_cadran",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pf_cb_anneaux();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pf_cb_ecran();",
+     "mat": "poste_conduite_ecran",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pc_cb_blanc();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "pc_cb_rouge();",
+     "mat": "poste_conduite_rouge",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "pc_cb_vert();",
+     "mat": "poste_conduite_vert",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pc_cb_ambre();",
+     "mat": "poste_conduite_ambre",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pf_cb_aiguilles();",
+     "mat": "poste_conduite_orange",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pf_cb_moyeux();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles"
+    },
+    {
+     "call": "pf_cb_cadre();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -330,
+      310,
+      355
+     ],
+     "label": "Glace et son cadre"
+    },
+    {
+     "call": "pf_cb_glace();",
+     "mat": "poste_conduite_glace",
+     "explode": [
+      -330,
+      310,
+      355
+     ],
+     "label": "Glace et son cadre"
+    },
+    {
+     "call": "pc_cb_blanc_ve();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles",
+     "motorisations": [
+      "electrique",
+      "hybride"
+     ]
+    },
+    {
+     "call": "pc_cb_rouge_ve();",
+     "mat": "poste_conduite_rouge",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles",
+     "motorisations": [
+      "electrique",
+      "hybride"
+     ]
+    },
+    {
+     "call": "pc_cb_vert_ve();",
+     "mat": "poste_conduite_vert",
+     "explode": [
+      -150,
+      60,
+      335
+     ],
+     "label": "Cadran et aiguilles",
+     "motorisations": [
+      "electrique",
+      "hybride"
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Affiche vitesse, puissance demandée ou récupérée, voyants, alertes et kilométrage. Modèle représenté : cadran de puissance à la place du compte-tours, zone verte de récupération et témoin « READY », qui signale un véhicule prêt à rouler sans bruit ; souvent une dalle numérique remplace les cadrans. Éléments séparés pour la compréhension, vendus ensemble"
+    },
+    "hybride": {
+     "precision": "Affiche vitesse, puissance demandée ou récupérée, voyants, alertes et kilométrage. Modèle représenté : cadran de puissance (certains hybrides gardent un compte-tours), zone verte de récupération et témoin « READY », qui signale un véhicule prêt à rouler sans bruit ; souvent une dalle numérique remplace les cadrans. Éléments séparés pour la compréhension, vendus ensemble"
+    }
+   }
+  },
+  {
+   "id": "ecran",
+   "num": 8,
+   "libelle": "Écran tactile central",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou réparation de la pièce du client (vitre tactile, dalle)",
+   "sous_familles": [
+    "Écran séparé",
+    "Écran et calculateur en un seul bloc",
+    "Vitre tactile seule",
+    "Support d'écran"
+   ],
+   "precision": "Affiche et commande navigation, audio, téléphone, caméra et souvent la climatisation. Diagonale courante 7 à 15 pouces. Modèle représenté : écran séparé, posé sur la planche et légèrement tourné vers le conducteur",
+   "qte": "1",
+   "position": "Planche de bord, au centre",
+   "conseil": "Signes de panne : écran noir ou figé, zones mortes, appuis fantômes, bulles ou décollement de la dalle. Écran noir : contrôler fusible, alimentation et cordon vidéo avant la dalle. Image correcte mais tactile muet : la vitre tactile seule est en cause. Dépose : outils en plastique, planche protégée, ne pas appuyer sur la dalle. Au remplacement : référence et version de logiciel compatibles, programmation éventuelle, puis essai du tactile sur toute la surface, de la caméra de recul et du son.",
+   "associees": [
+    "combine",
+    "climatisation"
+   ],
+   "explode": [
+    -120,
+    -190,
+    250
+   ],
+   "geo": [
+    {
+     "call": "pf_ec_dalle();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pf_ec_coque();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pf_ec_jonc();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pf_ec_prise();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_carte();",
+     "mat": "poste_conduite_carte",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_tuiles();",
+     "mat": "poste_conduite_tuile",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_routes();",
+     "mat": "poste_conduite_route",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_trajet();",
+     "mat": "poste_conduite_bleu",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_blanc();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pc_ec_repere();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -120,
+      -190,
+      250
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "pf_ec_pied();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -20,
+      -190,
+      190
+     ],
+     "label": "Support d'écran"
+    }
+   ]
+  },
+  {
+   "id": "climatisation",
+   "num": 9,
+   "libelle": "Façade de commande de climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur (codage selon le véhicule) ; réparation de la pièce du client ; aussi en réemploi",
+   "sous_familles": [
+    "Climatisation manuelle (molettes, câbles ou volets motorisés)",
+    "Climatisation automatique, une ou deux zones",
+    "Façade avec touche de feux de détresse intégrée",
+    "Commande intégrée à l'écran tactile"
+   ],
+   "precision": "Règle température, débit, répartition d'air, dégivrage et recyclage ; en automatique, elle contient souvent le calculateur de climatisation. Modèle représenté : automatique deux zones, touche de feux de détresse intégrée au bloc (elle existe aussi en interrupteur séparé)",
+   "qte": "1",
+   "position": "Planche de bord, au centre",
+   "conseil": "Signes de panne : affichage éteint ou partiel, touches muettes, molette sans effet, réglage bloqué. Façade entièrement éteinte : fusible et connecteur d'abord. Réglage sans effet mais affichage normal : lire les défauts, puis contrôler moteurs de volets, sonde d'habitacle et résistance de pulseur. Au remplacement : référence identique (une ou deux zones, sièges chauffants, dégivrage), codage si demandé, puis apprentissage des butées de volets au diagnostic. Finir par l'essai du dégivrage et des feux de détresse, qui doivent fonctionner contact coupé.",
+   "associees": [
+    "ecran",
+    "demarrage"
+   ],
+   "explode": [
+    -230,
+    -130,
+    30
+   ],
+   "geo": [
+    {
+     "call": "pf_cl_facade();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_cl_corps();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_cl_molettes();",
+     "mat": "poste_conduite_touche",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_cl_bagues();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_cl_lcd();",
+     "mat": "poste_conduite_ecran",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_cl_touches();",
+     "mat": "poste_conduite_touche",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pc_cl_blanc();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pc_cl_lcd();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pc_cl_bleu();",
+     "mat": "poste_conduite_bleu",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pc_cl_rouge();",
+     "mat": "poste_conduite_rouge",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pf_detresse();",
+     "mat": "poste_conduite_rouge",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Touche de feux de détresse"
+    },
+    {
+     "call": "pc_triangle();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -230,
+      -130,
+      30
+     ],
+     "label": "Touche de feux de détresse"
+    }
+   ]
+  },
+  {
+   "id": "demarrage",
+   "num": 10,
+   "libelle": "Contacteur d'allumage / bouton de démarrage",
+   "vendable": true,
+   "canal": "Réseau constructeur (lié à l'antidémarrage, codage au diagnostic) ; contacteur électrique seul en rechange indépendante sur les anciens modèles",
+   "sous_familles": [
+    "Bouton de démarrage (accès sans clé)",
+    "Contacteur d'allumage avec antivol de direction (barillet et clé)",
+    "Contacteur électrique arrière seul"
+   ],
+   "precision": "Autorise et lance le démarrage après reconnaissance de la clé. Modèle représenté : bouton de démarrage d'un accès sans clé ; avec une clé classique, un contacteur à barillet et antivol se trouve sur la colonne",
+   "qte": "1",
+   "position": "Planche de bord, à droite du volant (bouton) ou colonne de direction (contacteur à clé)",
+   "conseil": "Signes de panne : appui sans effet, contact qui se coupe, message de clé non reconnue ; avec une clé, barillet dur ou positions sans contact. Contrôle : pile de la clé, contacteur de pédale (frein ou embrayage), codes défaut, puis le bouton. Clé à pile vide : la présenter à l'endroit prévu par le constructeur, souvent contre le bouton. Au remplacement : codage et apprentissage des clés selon le véhicule, arrêt et redémarrage essayés.",
+   "associees": [
+    "combine"
+   ],
+   "explode": [
+    -120,
+    0,
+    32
+   ],
+   "geo": [
+    {
+     "call": "pf_dm_corps();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -120,
+      0,
+      32
+     ]
+    },
+    {
+     "call": "pf_dm_bague();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      -120,
+      0,
+      32
+     ]
+    },
+    {
+     "call": "pf_dm_touche();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -120,
+      0,
+      32
+     ]
+    },
+    {
+     "call": "pc_dm_mot();",
+     "mat": "poste_conduite_blanc",
+     "explode": [
+      -120,
+      0,
+      32
+     ]
+    },
+    {
+     "call": "pc_dm_voyant();",
+     "mat": "poste_conduite_ambre",
+     "explode": [
+      -120,
+      0,
+      32
+     ]
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Bouton de mise en service",
+     "precision": "Reconnaît la clé et met le véhicule en service : le témoin « READY » (prêt) s'allume, sans bruit de démarreur. Le véhicule peut alors avancer en silence ; le moteur thermique d'un hybride démarre seul, quand il en a besoin. Modèle représenté : bouton d'un accès sans clé",
+     "conseil": "Signes de panne : appui sans effet, message de clé non reconnue, témoin « READY » absent. Contrôle : pile de la clé, contacteur de pédale de frein, batterie de 12 V, codes défaut, puis le bouton. Témoin « READY » allumé, ne pas travailler sous le capot : mettre hors service et éloigner la clé. Au remplacement : codage et apprentissage des clés selon le véhicule.",
+     "sous_familles": [
+      "Bouton de mise en service (accès sans clé)"
+     ],
+     "position": "Planche de bord, à droite du volant"
+    },
+    "electrique": {
+     "libelle": "Bouton de mise en service",
+     "precision": "Reconnaît la clé et met le véhicule en service : le témoin « READY » (prêt) s'allume, sans bruit de démarreur. Le véhicule peut alors avancer en silence. Modèle représenté : bouton d'un accès sans clé",
+     "conseil": "Signes de panne : appui sans effet, message de clé non reconnue, témoin « READY » absent. Contrôle : pile de la clé, contacteur de pédale de frein, batterie de 12 V, codes défaut, puis le bouton. Témoin « READY » allumé, ne pas travailler sous le capot : mettre hors service et éloigner la clé. Au remplacement : codage et apprentissage des clés selon le véhicule.",
+     "sous_familles": [
+      "Bouton de mise en service (accès sans clé)"
+     ],
+     "position": "Planche de bord, à droite du volant"
+    }
+   }
+  },
+  {
+   "id": "pedalier",
+   "num": 11,
+   "libelle": "Pédalier d'embrayage et de frein",
+   "vendable": true,
+   "canal": "Réseau constructeur ; patins de pédale en rechange indépendante ; aussi en réemploi",
+   "sous_familles": [
+    "Pédale de frein",
+    "Pédale d'embrayage",
+    "Support de pédalier",
+    "Patins de pédale",
+    "Ressort de rappel ou d'assistance"
+   ],
+   "precision": "Multiplie l'effort du pied vers le servofrein et l'émetteur d'embrayage. Modèle représenté : deux pédales suspendues sur un axe commun ; boîte automatique et véhicule électrique : pas de pédale d'embrayage",
+   "qte": "1",
+   "position": "Sous la planche de bord, fixé au tablier",
+   "conseil": "Usure : patin lisse, décollé ou manquant, jeu latéral, grincement de l'axe, retour incomplet. Pédale de frein qui s'enfonce : fuite ou air ; pédale dure : assistance de freinage ; pédale d'embrayage qui reste en bas : émetteur, récepteur ou butée. Au remplacement : axe et bagues graissés selon le constructeur, tiges de poussée agrafées, contacteur de feux stop réglé, retour franc des pédales et absence de gêne par le tapis. Patin de frein usé, mal fixé ou absent : défaillance majeure au contrôle technique, à remplacer aussitôt.",
+   "associees": [
+    "accelerateur"
+   ],
+   "explode": [
+    -250,
+    50,
+    -170
+   ],
+   "geo": [
+    {
+     "call": "pf_pd_bras_emb();",
+     "mat": "poste_conduite_acier_noir",
+     "explode": [
+      -250,
+      50,
+      -170
+     ],
+     "label": "Pédale d'embrayage",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "pf_pd_semelle_emb();",
+     "mat": "poste_conduite_acier_noir",
+     "explode": [
+      -250,
+      50,
+      -170
+     ],
+     "label": "Pédale d'embrayage",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "pf_pd_patin_emb();",
+     "mat": "poste_conduite_gomme",
+     "explode": [
+      -250,
+      50,
+      -170
+     ],
+     "label": "Pédale d'embrayage",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "pf_pd_bras_fr();",
+     "mat": "poste_conduite_acier_noir",
+     "explode": [
+      -250,
+      0,
+      -170
+     ],
+     "label": "Pédale de frein"
+    },
+    {
+     "call": "pf_pd_semelle_fr();",
+     "mat": "poste_conduite_acier_noir",
+     "explode": [
+      -250,
+      0,
+      -170
+     ],
+     "label": "Pédale de frein"
+    },
+    {
+     "call": "pf_pd_patin_fr();",
+     "mat": "poste_conduite_gomme",
+     "explode": [
+      -250,
+      0,
+      -170
+     ],
+     "label": "Pédale de frein"
+    },
+    {
+     "call": "pf_pd_support();",
+     "mat": "poste_conduite_zingue",
+     "explode": [
+      -90,
+      0,
+      -170
+     ],
+     "label": "Support, axe et ressort"
+    },
+    {
+     "call": "pf_pd_axe();",
+     "mat": "poste_conduite_acier",
+     "explode": [
+      -90,
+      0,
+      -170
+     ],
+     "label": "Support, axe et ressort"
+    },
+    {
+     "call": "pf_pd_ressort();",
+     "mat": "poste_conduite_acier",
+     "explode": [
+      -90,
+      0,
+      -170
+     ],
+     "label": "Support, axe et ressort"
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "libelle": "Pédale de frein",
+     "precision": "Transmet l'effort du pied à l'assistance de freinage ; sur un électrique ou un hybride, son capteur de course permet de répartir le ralentissement entre la récupération et les freins. Modèle représenté : une pédale suspendue ; pas de pédale d'embrayage, la transmission n'a pas d'embrayage à commander au pied",
+     "conseil": "Usure : patin lisse, décollé ou manquant, jeu latéral, retour incomplet. Pédale qui s'enfonce : fuite ou air dans le circuit ; pédale dure : assistance de freinage. Au remplacement : contacteur de feux stop réglé, capteur de course recalé selon le constructeur, retour franc de la pédale et absence de gêne par le tapis. Patin de frein usé, mal fixé ou absent : défaillance majeure au contrôle technique, à remplacer aussitôt."
+    },
+    "hybride": {
+     "libelle": "Pédale de frein",
+     "precision": "Transmet l'effort du pied à l'assistance de freinage ; sur un électrique ou un hybride, son capteur de course permet de répartir le ralentissement entre la récupération et les freins. Modèle représenté : une pédale suspendue ; pas de pédale d'embrayage, la transmission est automatique. Exception : un hybride léger 48 V à boîte manuelle garde la sienne",
+     "conseil": "Usure : patin lisse, décollé ou manquant, jeu latéral, retour incomplet. Pédale qui s'enfonce : fuite ou air dans le circuit ; pédale dure : assistance de freinage. Au remplacement : contacteur de feux stop réglé, capteur de course recalé selon le constructeur, retour franc de la pédale et absence de gêne par le tapis. Patin de frein usé, mal fixé ou absent : défaillance majeure au contrôle technique, à remplacer aussitôt."
+    }
+   }
+  },
+  {
+   "id": "accelerateur",
+   "num": 12,
+   "libelle": "Capteur, position de la pédale d'accélérateur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur, module complet",
+   "sous_familles": [
+    "Module de pédale avec capteur intégré (pédale suspendue)",
+    "Module de pédale au plancher (articulée en bas)",
+    "Capteur seul (ancien)"
+   ],
+   "precision": "Traduit la course du pied en deux signaux indépendants ; le calculateur les compare et passe en mode dégradé s'ils divergent. Capteur sans contact (inductif ou à effet Hall), à potentiomètres sur les anciens. Modèle représenté : pédale suspendue, capteur intégré au carter",
+   "qte": "1",
+   "position": "Habitacle, côté conducteur, fixé au tablier",
+   "conseil": "Signes de panne : ralenti accéléré, pas de réponse à la pédale, puissance limitée, voyant moteur ; codes P2122 à P2140, dont P2138 (écart entre les deux signaux). Contrôle : connecteur et faisceau, alimentation et masse, puis les deux signaux pédale enfoncée lentement : montée régulière, sans coupure. Leur rapport est propre au modèle, souvent du simple au double. Au remplacement : module complet, apprentissage des positions si le constructeur le demande, retour franc et tapis fixé, loin de la pédale.",
+   "associees": [
+    "pedalier"
+   ],
+   "explode": [
+    -250,
+    -110,
+    -170
+   ],
+   "geo": [
+    {
+     "call": "pf_ac_corps();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    },
+    {
+     "call": "pf_ac_capteur();",
+     "mat": "poste_conduite_plastique_clair",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    },
+    {
+     "call": "pf_ac_prise();",
+     "mat": "poste_conduite_laque",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    },
+    {
+     "call": "pf_ac_bras();",
+     "mat": "poste_conduite_touche",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    },
+    {
+     "call": "pf_ac_pale();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    },
+    {
+     "call": "pf_ac_vis();",
+     "mat": "poste_conduite_zingue",
+     "explode": [
+      -250,
+      -110,
+      -170
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Traduit la course du pied en deux signaux indépendants ; le calculateur les compare et passe en mode dégradé s'ils divergent. Capteur sans contact (inductif ou à effet Hall), à potentiomètres sur les anciens. Modèle représenté : pédale suspendue, capteur intégré au carter. Sur un électrique et la plupart des hybrides, lever le pied commande aussi la récupération d'énergie"
+    },
+    "hybride": {
+     "precision": "Traduit la course du pied en deux signaux indépendants ; le calculateur les compare et passe en mode dégradé s'ils divergent. Capteur sans contact (inductif ou à effet Hall), à potentiomètres sur les anciens. Modèle représenté : pédale suspendue, capteur intégré au carter. Sur un électrique et la plupart des hybrides, lever le pied commande aussi la récupération d'énergie"
+    }
+   }
+  },
+  {
+   "id": "contexte",
+   "num": 13,
+   "libelle": "Planche de bord, colonne, traverse et tablier (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés ; aérateurs détaillés dans la vue des sièges et de l'aménagement intérieur",
+   "qte": "1",
+   "position": "Habitacle",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "contexte": true,
+   "geo": [
+    {
+     "call": "pf_planche();",
+     "mat": "poste_conduite_planche",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_aer_cadre();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_aer_ailettes();",
+     "mat": "poste_conduite_plastique",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_jonc();",
+     "mat": "poste_conduite_satin",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_colonne();",
+     "mat": "poste_conduite_acier",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_tablier();",
+     "mat": "poste_conduite_contexte",
+     "explode": [
+      0,
+      0,
+      -170
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Constructeur allemand, notice d'atelier : commodos, support, contacteur tournant et capteur d'angle, vue éclatée regardée",
+   "url": "https://workshop-manuals.com/volkswagen/r32_4motion/v6-3.2l_(cbra)/lighting_and_horns/turn_signals/combination_switch/component_information/locations/"
+  },
+  {
+   "titre": "Notice d'atelier : dépose et repose du volant, repères, vis neuve, 30 Nm + 90°",
+   "url": "https://workshop-manuals.com/volkswagen/golf-mk5/running_gear_axles_steering/steering/steering_wheel/removing_and_installing_steering_wheel/"
+  },
+  {
+   "titre": "Tesla, manuel de réparation : précautions airbag (stockage, 30 minutes, pas de multimètre)",
+   "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-2AC2EEC1-B968-4A37-BC64-2C5A7CC1B3DD.html"
+  },
+  {
+   "titre": "Tesla, manuel de réparation : dépose de l'airbag conducteur, attente d'une minute",
+   "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-091C66CC-E2B0-48D8-A698-207C42F2F5DC.html"
+  },
+  {
+   "titre": "Tesla, manuel de réparation : volant, vis neuve, 80 Nm",
+   "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-A8654666-5B69-4082-ADE0-4373AE46C154.html"
+  },
+  {
+   "titre": "Mazda, notice d'atelier : réglage du contacteur tournant, 2 tours ¾",
+   "url": "https://www.manualslib.com/manual/742228/Mazda-6-2002.html?page=977"
+  },
+  {
+   "titre": "Mazda, notice d'atelier : contacteur tournant et capteur d'angle",
+   "url": "https://foxed.ca/rx7manual/2003mazdarx8/esicont/en/srvc/html/BHE081066123W01.html"
+  },
+  {
+   "titre": "Hella, info technique : capteur de position de pédale d'accélérateur",
+   "url": "https://www.hella.com/tibi/ti/fr/electronics/ti_fr_electronics_capteur_de_position_de_pedale_d_accelerateur.pdf"
+  },
+  {
+   "titre": "HSE : stockage et manipulation des airbags",
+   "url": "https://www.hse.gov.uk/MVR/topics/storing-handling-airbags-seat-belt.htm"
+  },
+  {
+   "titre": "FNA, instruction technique de contrôle : freinage, pédale",
+   "url": "https://fna.fr/wp-content/uploads/2023/05/IT-VL-F1E-FREINAGE-171018.pdf"
+  }
+ ]
+}

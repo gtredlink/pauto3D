@@ -1,0 +1,900 @@
+{
+ "id": "injection_directe_essence",
+ "titre": "Injection directe essence",
+ "scad": "injection_directe_essence.scad",
+ "camera": [
+  0.4,
+  0.62,
+  0.62
+ ],
+ "materiaux": {
+  "injection_directe_essence_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.17
+  },
+  "injection_directe_essence_collecteur": {
+   "color": [
+    0.55,
+    0.58,
+    0.63
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.13
+  },
+  "injection_directe_essence_soupape": {
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "opacity": 0.38
+  },
+  "injection_directe_essence_viton": {
+   "color": [
+    0.42,
+    0.17,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "injection_directe_essence_raccord": {
+   "color": [
+    0.82,
+    0.82,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "injection_directe_essence_pom": {
+   "color": [
+    0.82,
+    0.81,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_directe_essence_crepine": {
+   "color": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "injection_directe_essence_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_directe_essence_connecteur": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "injection_directe_essence_conduite": {
+   "color": [
+    0.1,
+    0.11,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "injection_directe_essence_canister": {
+   "color": [
+    0.78,
+    0.78,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "injection_directe_essence_inox": {
+   "color": [
+    0.7,
+    0.7,
+    0.69
+   ],
+   "metalness": 1.0,
+   "roughness": 0.24
+  },
+  "injection_directe_essence_zingue": {
+   "color": [
+    0.72,
+    0.71,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "injection_directe_essence_injecteur": {
+   "color": [
+    0.13,
+    0.14,
+    0.17
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "injection_directe_essence_ptfe": {
+   "color": [
+    0.93,
+    0.92,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "injection_directe_essence_forge": {
+   "color": [
+    0.6,
+    0.6,
+    0.61
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "injection_directe_essence_corps": {
+   "color": [
+    0.66,
+    0.65,
+    0.63
+   ],
+   "metalness": 1.0,
+   "roughness": 0.33
+  },
+  "injection_directe_essence_chapeau": {
+   "color": [
+    0.78,
+    0.77,
+    0.74
+   ],
+   "metalness": 1.0,
+   "roughness": 0.24
+  },
+  "injection_directe_essence_ressort": {
+   "color": [
+    0.5,
+    0.5,
+    0.53
+   ],
+   "metalness": 1.0,
+   "roughness": 0.27
+  },
+  "injection_directe_essence_came": {
+   "color": [
+    0.7,
+    0.69,
+    0.68
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "injection_directe_essence_pompe_moteur": {
+   "color": [
+    0.7,
+    0.7,
+    0.69
+   ],
+   "metalness": 1.0,
+   "roughness": 0.24
+  }
+ },
+ "pieces": [
+  {
+   "id": "capteur_pression",
+   "num": 1,
+   "libelle": "Capteur, pression de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le capteur se dévisse de la rampe ; sinon réseau constructeur avec la rampe",
+   "sous_familles": [
+    "Capteur de pression de rampe (haute pression)"
+   ],
+   "precision": "Plage de mesure 0 à 200, jusqu'à 350 bar selon génération ; filetage M12 à M14, connecteur 3 broches",
+   "qte": "1",
+   "position": "Extrémité droite de la rampe haute pression",
+   "conseil": "Dépressuriser le circuit HP (moteur arrêté, attendre la chute de pression) avant de le dévisser ; couple constructeur, joint ou siège neuf selon modèle.",
+   "associees": [
+    "rampe",
+    "pompe_hp"
+   ],
+   "explode": [
+    161.6,
+    -30,
+    58.8
+   ],
+   "geo": [
+    {
+     "call": "idi_capteur_pression();",
+     "mat": "injection_directe_essence_inox"
+    },
+    {
+     "call": "idi_capteur_pression_plastique();",
+     "mat": "injection_directe_essence_plastique"
+    }
+   ]
+  },
+  {
+   "id": "rampe",
+   "num": 2,
+   "libelle": "Rampe d'injection haute pression",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Rampe forgée",
+    "Rampe soudée"
+   ],
+   "precision": "Acier, 4 coupelles d'injecteur, entrée haute pression filetée, fixée sur la culasse ; pression de service typiquement 150 à 350 bar",
+   "qte": "1",
+   "position": "Face avant de la culasse, sous le collecteur d'admission",
+   "conseil": "Ne jamais réutiliser les joints des injecteurs après dépose de la rampe ; serrer les vis en plusieurs passes pour engager les injecteurs droits.",
+   "associees": [
+    "injecteurs",
+    "joints_injecteur",
+    "conduite_hp",
+    "capteur_pression"
+   ],
+   "explode": [
+    161.6,
+    0,
+    58.8
+   ],
+   "geo": [
+    {
+     "call": "idi_rampe();",
+     "mat": "injection_directe_essence_forge",
+     "label": "Rampe"
+    },
+    {
+     "call": "idi_rampe_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      199.2,
+      0,
+      72.5
+     ],
+     "label": "Vis de fixation de la rampe"
+    }
+   ]
+  },
+  {
+   "id": "conduite_hp",
+   "num": 3,
+   "libelle": "Conduite haute pression, injection",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Pompe → rampe"
+   ],
+   "precision": "Tube acier Ø 8 environ, cintré, écrous à cône (filetage M12 à M14)",
+   "qte": "1",
+   "position": "Entre la pompe haute pression et la rampe",
+   "conseil": "Conduite à usage unique sur beaucoup de moteurs (cônes d'étanchéité déformés au serrage) : la remplacer après dépose et serrer au couple.",
+   "associees": [
+    "pompe_hp",
+    "rampe"
+   ],
+   "explode": [
+    25,
+    88,
+    -58
+   ],
+   "geo": [
+    {
+     "call": "idi_conduite_hp();",
+     "mat": "injection_directe_essence_inox"
+    },
+    {
+     "call": "idi_conduite_hp_ecrous();",
+     "mat": "injection_directe_essence_zingue"
+    }
+   ]
+  },
+  {
+   "id": "injecteurs",
+   "num": 4,
+   "libelle": "Injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; codage au diagnostic selon le véhicule",
+   "sous_familles": [
+    "Électromagnétique",
+    "Piézoélectrique",
+    "Neuf ou reconditionné"
+   ],
+   "precision": "Injecteur haute pression multitrou, 150 à 350 bar selon génération, position latérale ou centrale selon moteur. Modèle représenté : électromagnétique en position latérale",
+   "qte": "4",
+   "position": "Culasse, face avant, sous les conduits d'admission, nez débouchant dans la chambre entre les deux soupapes d'admission",
+   "conseil": "Bague PTFE de chambre toujours neuve, posée avec l'outil de calibrage ; reposer l'injecteur rapidement après calibrage de la bague. Codage des injecteurs à la valise si le constructeur l'exige.",
+   "associees": [
+    "joints_injecteur",
+    "brides",
+    "rampe"
+   ],
+   "explode": [
+    103.4,
+    0,
+    37.6
+   ],
+   "geo": [
+    {
+     "call": "idi_injecteurs();",
+     "mat": "injection_directe_essence_inox"
+    },
+    {
+     "call": "idi_injecteurs_plastique();",
+     "mat": "injection_directe_essence_injecteur"
+    },
+    {
+     "call": "idi_injecteurs_trous();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "brides",
+   "num": 5,
+   "libelle": "Support, injecteur",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante, parfois dans le kit de montage",
+   "sous_familles": [
+    "Bride par injecteur",
+    "Bride double"
+   ],
+   "precision": "Bride de serrage en acier, 1 vis par injecteur (certains moteurs : injecteur tenu par la rampe)",
+   "qte": "4 brides + 4 vis",
+   "position": "Face avant de la culasse, sur l'épaulement de chaque injecteur",
+   "conseil": "Vérifier l'appui à plat de la bride sur l'épaulement ; une bride déformée laisse fuir la bague de chambre.",
+   "associees": [
+    "injecteurs"
+   ],
+   "explode": [
+    80.8,
+    -6,
+    -17.4
+   ],
+   "geo": [
+    {
+     "call": "idi_brides();",
+     "mat": "injection_directe_essence_zingue",
+     "label": "Bride de serrage"
+    },
+    {
+     "call": "idi_brides_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      107.1,
+      -6,
+      -7.8
+     ],
+     "label": "Vis de bride"
+    }
+   ]
+  },
+  {
+   "id": "joints_injecteur",
+   "num": 6,
+   "libelle": "Kit de joints, injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit par injecteur) ou réseau constructeur",
+   "sous_familles": [
+    "Kit complet par injecteur",
+    "Bagues PTFE seules"
+   ],
+   "precision": "Par injecteur : bague PTFE de chambre de combustion, élément de découplage, joint torique et bague d'appui côté rampe",
+   "qte": "4 kits",
+   "position": "Nez, épaulement et tête de chaque injecteur",
+   "conseil": "Kit à remplacer à chaque dépose ; ne pas lubrifier la bague PTFE, nettoyer le puits sans outil coupant. Joint torique côté rampe légèrement huilé.",
+   "associees": [
+    "injecteurs",
+    "rampe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "idi_joints_ptfe();",
+     "mat": "injection_directe_essence_ptfe",
+     "explode": [
+      60.1,
+      0,
+      21.9
+     ],
+     "label": "Bague PTFE de chambre de combustion"
+    },
+    {
+     "call": "idi_joints_decouplage();",
+     "mat": "acier",
+     "explode": [
+      52.6,
+      0,
+      19.2
+     ],
+     "label": "Élément de découplage (sous l'épaulement)"
+    },
+    {
+     "call": "idi_joints_haut();",
+     "mat": "injection_directe_essence_viton",
+     "explode": [
+      133.4,
+      0,
+      48.6
+     ],
+     "label": "Joint torique et bague d'appui (côté rampe)"
+    },
+    {
+     "call": "idi_joints_appui();",
+     "mat": "injection_directe_essence_ptfe",
+     "explode": [
+      119.3,
+      0,
+      43.4
+     ],
+     "label": "Joint torique et bague d'appui (côté rampe)"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_dosage",
+   "num": 7,
+   "libelle": "Électrovanne de dosage, pompe haute pression",
+   "vendable": true,
+   "canal": "Réseau constructeur, le plus souvent avec la pompe ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Vanne de dosage sur pompe HP"
+   ],
+   "precision": "Vanne de régulation de débit à commande électrique, intégrée à la pompe HP, connecteur 2 broches (vendue seule sur certains modèles)",
+   "qte": "1",
+   "position": "Flanc de la pompe haute pression",
+   "conseil": "Pression de rampe instable ou trop basse : contrôler la commande de la vanne et la basse pression avant de condamner la pompe.",
+   "associees": [
+    "pompe_hp",
+    "capteur_pression"
+   ],
+   "explode": [
+    20,
+    76,
+    132
+   ],
+   "geo": [
+    {
+     "call": "idi_electrovanne_dosage();",
+     "mat": "injection_directe_essence_inox"
+    },
+    {
+     "call": "idi_electrovanne_plastique();",
+     "mat": "injection_directe_essence_plastique"
+    }
+   ]
+  },
+  {
+   "id": "pompe_hp",
+   "num": 8,
+   "libelle": "Pompe à haute pression",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Monopiston entraînée par came"
+   ],
+   "precision": "150 à 350 bar selon génération (typiquement 200 bar), limiteur de pression et amortisseur de pulsations intégrés. Modèle représenté : monopiston entraînée par came",
+   "qte": "1",
+   "position": "Sur la culasse, côté boîte, entraînée par l'arbre à cames d'admission",
+   "conseil": "Contrôler la basse pression (3 à 6 bar selon système) et l'usure du poussoir avant remplacement ; joint torique et vis neufs, poussoir sur le cercle de base de la came au serrage.",
+   "associees": [
+    "poussoir",
+    "electrovanne_dosage",
+    "conduite_hp",
+    "conduites_bp"
+   ],
+   "explode": [
+    0,
+    0,
+    132
+   ],
+   "geo": [
+    {
+     "call": "idi_pompe_corps();",
+     "mat": "injection_directe_essence_corps",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_bride();",
+     "mat": "injection_directe_essence_corps",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_amortisseur();",
+     "mat": "injection_directe_essence_chapeau",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_embout();",
+     "mat": "injection_directe_essence_raccord",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_piston();",
+     "mat": "acier_poli",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_ressort();",
+     "mat": "injection_directe_essence_ressort",
+     "label": "Pompe HP (limiteur de pression intégré)"
+    },
+    {
+     "call": "idi_pompe_hp_joint();",
+     "mat": "injection_directe_essence_viton",
+     "explode": [
+      0,
+      0,
+      84
+     ],
+     "label": "Joint torique de bride"
+    },
+    {
+     "call": "idi_pompe_hp_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      178
+     ],
+     "label": "Vis de fixation de la pompe"
+    }
+   ]
+  },
+  {
+   "id": "poussoir",
+   "num": 9,
+   "libelle": "Poussoir, pompe haute pression",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec la pompe) ou réseau constructeur",
+   "sous_familles": [
+    "Poussoir à galet",
+    "Poussoir plat (coupelle)"
+   ],
+   "precision": "Ø 22 à 30 mm selon pompe, entre la came et le piston ; la came porte 2, 3 ou 4 bossages selon le moteur. Modèle représenté : à galet, came à 4 bossages",
+   "qte": "1",
+   "position": "Alésage du socle de pompe, sur l'arbre à cames d'admission",
+   "conseil": "Un poussoir usé use la came : le remplacer avec la pompe ou dès que le galet présente du jeu ; huiler à la pose.",
+   "associees": [
+    "pompe_hp"
+   ],
+   "explode": [
+    0,
+    0,
+    72
+   ],
+   "geo": [
+    {
+     "call": "idi_poussoir();",
+     "mat": "acier"
+    },
+    {
+     "call": "idi_poussoir_galet();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "conduites_bp",
+   "num": 10,
+   "libelle": "Conduite de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
+   "sous_familles": [
+    "Conduite d'alimentation basse pression"
+   ],
+   "precision": "Tube PA12 Ø 8 à 10 à raccords encliquetables (module → filtre → pompe HP)",
+   "qte": "2 tronçons",
+   "position": "Module → filtre → pompe haute pression",
+   "conseil": "Circuit sans retour : une fuite ou un pincement fait chuter la basse pression et la pression de rampe ; changer la bague de verrouillage des raccords usés.",
+   "associees": [
+    "module",
+    "filtre",
+    "pompe_hp"
+   ],
+   "explode": [
+    -10,
+    20,
+    65
+   ],
+   "geo": [
+    {
+     "call": "idi_conduites_bp(0);",
+     "mat": "injection_directe_essence_conduite",
+     "explode": [
+      0,
+      15,
+      46
+     ],
+     "label": "Conduite module / filtre"
+    },
+    {
+     "call": "idi_conduites_bp_raccords(0);",
+     "mat": "injection_directe_essence_raccord",
+     "explode": [
+      0,
+      15,
+      46
+     ],
+     "label": "Conduite module / filtre"
+    },
+    {
+     "call": "idi_conduites_bp(1);",
+     "mat": "injection_directe_essence_conduite",
+     "explode": [
+      -25,
+      40,
+      112
+     ],
+     "label": "Conduite filtre / pompe haute pression"
+    },
+    {
+     "call": "idi_conduites_bp_raccords(1);",
+     "mat": "injection_directe_essence_raccord",
+     "explode": [
+      -25,
+      40,
+      112
+     ],
+     "label": "Conduite filtre / pompe haute pression"
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 11,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "En ligne",
+    "Intégré au module de pompe"
+   ],
+   "precision": "Filtration 8 à 15 µm, raccords encliquetables Ø 8 à 10. Modèle représenté : en ligne",
+   "qte": "1",
+   "position": "Sous la caisse, conduite basse pression (ramené près du moteur dans la vue)",
+   "conseil": "Respecter la flèche de sens ; un filtre colmaté se traduit d'abord par une basse pression insuffisante en charge.",
+   "associees": [
+    "conduites_bp",
+    "module"
+   ],
+   "explode": [
+    0,
+    15,
+    82
+   ],
+   "geo": [
+    {
+     "call": "idi_filtre();",
+     "mat": "injection_directe_essence_canister"
+    },
+    {
+     "call": "idi_filtre_embouts();",
+     "mat": "injection_directe_essence_raccord"
+    },
+    {
+     "call": "idi_filtre_collier();",
+     "mat": "injection_directe_essence_zingue"
+    }
+   ]
+  },
+  {
+   "id": "regulateur_bp",
+   "num": 12,
+   "libelle": "Régulateur de pression du carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le régulateur est séparé ; sinon avec le module de pompe",
+   "sous_familles": [
+    "Intégré au module de pompe (sans retour)",
+    "Pompe de gavage à régime piloté (sans régulateur mécanique)"
+   ],
+   "precision": "À membrane, basse pression 3 à 6 bar selon système ; l'excédent retourne directement dans le bol du module. Modèle représenté : régulateur intégré au module",
+   "qte": "1",
+   "position": "Module de pompe, dans le réservoir",
+   "conseil": "Mesurer la basse pression au manomètre en amont de la pompe HP avant de le remplacer.",
+   "associees": [
+    "module",
+    "conduites_bp"
+   ],
+   "explode": [
+    70,
+    10,
+    95
+   ],
+   "geo": [
+    {
+     "call": "ali_regulateur();",
+     "mat": "injection_directe_essence_zingue"
+    },
+    {
+     "call": "ali_regulateur_joints();",
+     "mat": "injection_directe_essence_viton"
+    }
+   ]
+  },
+  {
+   "id": "module",
+   "num": 13,
+   "libelle": "Unité d'alimentation en carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
+   "sous_familles": [
+    "Module de jauge complet",
+    "Pompe seule",
+    "Jauge seule"
+   ],
+   "precision": "Pompe de gavage électrique (3 à 6 bar) avec bol, régulateur intégré, jauge à flotteur et crépine ; bague de serrage. Modèle représenté : module de jauge complet",
+   "qte": "1",
+   "position": "Dans le réservoir, sous la banquette arrière (ramené près du moteur dans la vue)",
+   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans source d'ignition.",
+   "associees": [
+    "regulateur_bp",
+    "filtre",
+    "conduites_bp"
+   ],
+   "explode": [
+    -68,
+    10,
+    205
+   ],
+   "geo": [
+    {
+     "call": "ali_pompe_platine();",
+     "mat": "injection_directe_essence_plastique",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_bague();",
+     "mat": "injection_directe_essence_zingue",
+     "explode": [
+      -68,
+      10,
+      250
+     ],
+     "label": "Bague de serrage"
+    },
+    {
+     "call": "ali_pompe_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      -68,
+      10,
+      57
+     ],
+     "label": "Joint de platine"
+    },
+    {
+     "call": "ali_pompe_reservoir();",
+     "mat": "injection_directe_essence_pom",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_moteur();",
+     "mat": "injection_directe_essence_pompe_moteur",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_tete();",
+     "mat": "injection_directe_essence_connecteur",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_jauge();",
+     "mat": "acier",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_flotteur();",
+     "mat": "injection_directe_essence_connecteur",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_crepine();",
+     "mat": "injection_directe_essence_crepine",
+     "label": "Module de pompe et jauge"
+    }
+   ]
+  },
+  {
+   "id": "culasse",
+   "num": 14,
+   "libelle": "Culasse et arbre à cames (contexte)",
+   "vendable": false,
+   "precision": "Culasse, soupapes d'admission et arbre à cames d'admission ; came de pompe à 4 bossages en bout d'arbre, côté boîte",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "idi_culasse();",
+     "mat": "injection_directe_essence_contexte"
+    },
+    {
+     "call": "idi_soupapes();",
+     "mat": "injection_directe_essence_soupape"
+    },
+    {
+     "call": "idi_arbre_cames();",
+     "mat": "injection_directe_essence_came"
+    },
+    {
+     "call": "idi_came_pompe();",
+     "mat": "injection_directe_essence_came"
+    }
+   ]
+  },
+  {
+   "id": "collecteur",
+   "num": 15,
+   "libelle": "Collecteur d'admission (contexte)",
+   "vendable": false,
+   "precision": "Polyamide chargé verre, 4 pipes et plénum, au-dessus des injecteurs",
+   "position": "Face avant de la culasse",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "idi_collecteur();",
+     "mat": "injection_directe_essence_collecteur"
+    }
+   ]
+  },
+  {
+   "id": "reservoir",
+   "libelle": "Réservoir (contexte)",
+   "vendable": false,
+   "precision": "Portion de la paroi supérieure, ouverture du module",
+   "position": "Sous la banquette arrière (ramené près du moteur dans la vue)",
+   "num": 16,
+   "explode": [
+    -68,
+    10,
+    47
+   ],
+   "geo": [
+    {
+     "call": "ali_reservoir();",
+     "mat": "injection_directe_essence_contexte"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_334_FSI_Fuel_Systems.pdf",
+  "https://www.bosch-motorsport.com/media/catalog_content/downloads_catalog/pdf_catalog/offer_drawing_422459531_hp_fuel_pump_hdp_5_evo_4.pdf",
+  "https://www.boschaftermarket.com/xrm/media/images/country_specific/ea/parts_17/gasoline_parts_3/pdf_19/gdi_repair_en.pdf",
+  "docs/motorisations.md §3"
+ ]
+}

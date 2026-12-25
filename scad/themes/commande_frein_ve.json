@@ -1,0 +1,1649 @@
+{
+ "id": "commande_frein_ve",
+ "titre": "Commande de freinage (électrique)",
+ "scad": "commande_frein_ve.scad",
+ "camera": [
+  -0.6,
+  -0.78,
+  0.4
+ ],
+ "materiaux": {
+  "commande_frein_ve_circuit": {
+   "color": [
+    0.03,
+    0.22,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "commande_frein_ve_puce": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "commande_frein_ve_flacon": {
+   "color": [
+    0.1,
+    0.19,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "commande_frein_ve_bouchon": {
+   "color": [
+    0.72,
+    0.13,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "commande_frein_ve_etiquette": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  }
+ },
+ "pieces": [
+  {
+   "id": "bouchon",
+   "num": 1,
+   "libelle": "Bouchon, réservoir de liquide de frein",
+   "vendable": true,
+   "sous_familles": [
+    "Bouchon avec capteur de niveau",
+    "Bouchon simple"
+   ],
+   "precision": "Avec ou sans capteur de niveau. Modèle représenté : capteur à flotteur et contact à lames souples, connecteur 2 broches",
+   "qte": "1",
+   "position": "Sur le bocal",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Témoin allumé : contrôler l'usure des plaquettes et l'étanchéité avant tout appoint ; sur un véhicule électrique, les plaquettes s'usent peu, un niveau qui baisse fait donc d'abord penser à une fuite. Test du capteur : flotteur tiré vers le bas, le témoin doit s'allumer.",
+   "associees": [
+    "bocal"
+   ],
+   "explode": [
+    185,
+    0,
+    280
+   ],
+   "geo": [
+    {
+     "call": "cfv_av() cf_bouchon();",
+     "mat": "commande_frein_plastique",
+     "label": "Bouchon et contact de niveau",
+     "explode": [
+      185,
+      0,
+      280
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bouchon_broches();",
+     "mat": "commande_frein_laiton",
+     "label": "Bouchon et contact de niveau",
+     "explode": [
+      185,
+      0,
+      280
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bouchon_joint();",
+     "mat": "commande_frein_joint",
+     "label": "Bouchon et contact de niveau",
+     "explode": [
+      185,
+      0,
+      280
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bouchon_tige();",
+     "mat": "commande_frein_blanc",
+     "label": "Tige et flotteur",
+     "explode": [
+      185,
+      0,
+      280
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bouchon_flotteur();",
+     "mat": "commande_frein_flotteur",
+     "label": "Tige et flotteur",
+     "explode": [
+      185,
+      0,
+      280
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bocal",
+   "num": 2,
+   "libelle": "Vase d'expansion, liquide de frein",
+   "vendable": true,
+   "sous_familles": [
+    "Bocal",
+    "Joint de bocal"
+   ],
+   "precision": "Plastique translucide, 2 sorties vers le maître-cylindre, repères MIN et MAX. Modèle représenté : environ 0,3 L ; la petite sortie latérale, prévue pour un embrayage hydraulique, est bouchée ou absente sur un véhicule électrique",
+   "qte": "1",
+   "position": "Sur le maître-cylindre",
+   "canal": "Réseau constructeur ; quelques références en rechange indépendante",
+   "associees": [
+    "bouchon",
+    "maitre_cylindre"
+   ],
+   "explode": [
+    185,
+    0,
+    217
+   ],
+   "geo": [
+    {
+     "call": "cfv_av() cf_bocal();",
+     "mat": "commande_frein_bocal",
+     "label": "Bocal",
+     "explode": [
+      185,
+      0,
+      217
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bocal_liquide();",
+     "mat": "commande_frein_liquide",
+     "label": "Bocal",
+     "explode": [
+      185,
+      0,
+      217
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bocal_reperes();",
+     "mat": "commande_frein_reperes",
+     "label": "Bocal",
+     "explode": [
+      185,
+      0,
+      217
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bocal_joints();",
+     "mat": "commande_frein_joint",
+     "label": "Joints de bocal (2, à remplacer)",
+     "explode": [
+      180,
+      0,
+      195
+     ]
+    },
+    {
+     "call": "cfv_av() cf_bocal_goupille();",
+     "mat": "commande_frein_acier",
+     "label": "Goupille de maintien",
+     "explode": [
+      185,
+      -45,
+      217
+     ]
+    }
+   ],
+   "conseil": "Niveau entre MIN et MAX. Un niveau qui baisse signale une usure des plaquettes ou une fuite : en chercher la cause avant de compléter. Joints de bocal neufs à chaque dépose."
+  },
+  {
+   "id": "conduites",
+   "num": 3,
+   "libelle": "Conduite de frein",
+   "vendable": true,
+   "sous_familles": [
+    "Conduite rigide prête à monter",
+    "Tube en couronne et raccords"
+   ],
+   "precision": "Tube Ø 4,75 mm le plus courant, cupronickel ou acier revêtu, écrous M10 × 1 : 2 conduites du maître-cylindre au groupe ABS / ESP, puis 4 départs vers les roues",
+   "qte": "6",
+   "position": "Entre maître-cylindre, groupe ESP et roues",
+   "canal": "Rechange indépendante",
+   "conseil": "Purger tout le circuit après ouverture, en suivant la procédure du constructeur (purge pilotée à l'outil de diagnostic pour le groupe ABS / ESP). Écrous au couple du constructeur.",
+   "associees": [
+    "maitre_cylindre",
+    "groupe_esp"
+   ],
+   "explode": [
+    325,
+    -50,
+    20
+   ],
+   "geo": [
+    {
+     "call": "cfv_av() cf_conduites([0,1]);",
+     "mat": "commande_frein_cunifer",
+     "label": "Maître-cylindre → groupe ABS (2 circuits)",
+     "explode": [
+      325,
+      -50,
+      20
+     ]
+    },
+    {
+     "call": "cfv_raccords([0:3]);",
+     "mat": "commande_frein_zingue",
+     "label": "Maître-cylindre → groupe ABS (2 circuits)",
+     "explode": [
+      325,
+      -50,
+      20
+     ]
+    },
+    {
+     "call": "cfv_av() cf_conduites([2,3,4,5]);",
+     "mat": "commande_frein_cunifer",
+     "label": "Groupe ABS → roues (4 départs)",
+     "explode": [
+      390,
+      -50,
+      40
+     ]
+    },
+    {
+     "call": "cfv_raccords([4:11]);",
+     "mat": "commande_frein_zingue",
+     "label": "Groupe ABS → roues (4 départs)",
+     "explode": [
+      390,
+      -50,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maitre_cylindre",
+   "num": 4,
+   "libelle": "Maître-cylindre de frein",
+   "vendable": true,
+   "sous_familles": [
+    "Maître-cylindre tandem",
+    "Maître-cylindre avec capteur de pression"
+   ],
+   "precision": "Tandem à 2 circuits séparés, 20 à 25 mm de diamètre courant, 2 sorties M10 × 1. Modèle représenté : Ø 22,2 mm, bride à 2 goujons (entraxe 90 mm), vissé sur le servofrein électromécanique",
+   "qte": "1",
+   "position": "Devant le servofrein, côté conducteur",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "conseil": "Selon le constructeur, maître-cylindre et servofrein électromécanique se remplacent séparément ou ensemble : vérifier avant commande. Écrous neufs, purge complète et apprentissage à l'outil de diagnostic.",
+   "associees": [
+    "servo",
+    "bocal",
+    "conduites"
+   ],
+   "explode": [
+    175,
+    0,
+    180
+   ],
+   "geo": [
+    {
+     "call": "cfv_av() cf_maitre_cylindre();",
+     "mat": "commande_frein_alu",
+     "label": "Corps de maître-cylindre",
+     "explode": [
+      175,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_bouchon();",
+     "mat": "commande_frein_acier",
+     "label": "Corps de maître-cylindre",
+     "explode": [
+      175,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_ecrous();",
+     "mat": "commande_frein_acier",
+     "label": "Écrous de fixation (2)",
+     "explode": [
+      200,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_joint();",
+     "mat": "commande_frein_joint",
+     "label": "Joint torique côté servo-frein",
+     "explode": [
+      150,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_piston2();",
+     "mat": "commande_frein_anodise",
+     "label": "Piston secondaire, coupelles et ressort",
+     "explode": [
+      3,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_coupelles2();",
+     "mat": "commande_frein_joint",
+     "label": "Piston secondaire, coupelles et ressort",
+     "explode": [
+      3,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_ressort2();",
+     "mat": "commande_frein_ressort",
+     "label": "Piston secondaire, coupelles et ressort",
+     "explode": [
+      3,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_piston1();",
+     "mat": "commande_frein_anodise",
+     "label": "Piston primaire, coupelles et ressort",
+     "explode": [
+      -5,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_coupelles1();",
+     "mat": "commande_frein_joint",
+     "label": "Piston primaire, coupelles et ressort",
+     "explode": [
+      -5,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_ressort1();",
+     "mat": "commande_frein_ressort",
+     "label": "Piston primaire, coupelles et ressort",
+     "explode": [
+      -5,
+      0,
+      180
+     ]
+    },
+    {
+     "call": "cfv_av() cf_mc_circlip();",
+     "mat": "commande_frein_ressort",
+     "label": "Circlip",
+     "explode": [
+      -20,
+      0,
+      180
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servo",
+   "num": 5,
+   "libelle": "Servofrein électromécanique",
+   "vendable": true,
+   "sous_familles": [
+    "Servofrein électromécanique",
+    "Module de freinage intégré",
+    "Servofrein à dépression + pompe à vide électrique"
+   ],
+   "precision": "Assistance sans dépression. L'appui sur la pédale déplace la tige et l'aimant du capteur de course ; le calculateur alimente le moteur, qui fait tourner l'écrou par deux étages d'engrenages ; la vis creuse avance et pousse le maître-cylindre avec le pied du conducteur, par le même disque de réaction. Ordres de grandeur : 12 V, jusqu'à 6 kN d'assistance, 4 à 5 kg. En panne, la tige pousse directement le maître-cylindre : la voiture freine encore, pédale dure. Variante B, qui remplace l'ensemble servofrein, maître-cylindre et groupe ABS / ESP : le module de freinage intégré, où un moteur pousse un piston qui crée la pression",
+   "qte": "1",
+   "position": "Contre le tablier, côté conducteur",
+   "canal": "Réseau constructeur ; calibrage au diagnostic après remplacement",
+   "conseil": "Pièce de sécurité, vendue complète : ne pas l'ouvrir ni la réparer. Après remplacement : calibrage et apprentissage à l'outil de diagnostic (capteur de course, passage entre récupération et freinage hydraulique), puis purge. Avant dépose, mettre le véhicule hors tension et attendre la mise en veille : le servofrein peut s'activer seul.",
+   "associees": [
+    "maitre_cylindre",
+    "capteur_course",
+    "groupe_esp"
+   ],
+   "explode": [
+    -6,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cf_servo_joint();",
+     "mat": "commande_frein_silent",
+     "label": "Joint de tablier",
+     "explode": [
+      -6,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_soufflet();",
+     "mat": "caoutchouc",
+     "label": "Soufflet",
+     "explode": [
+      -25,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_tige();",
+     "mat": "commande_frein_acier",
+     "label": "Tige de pédale et ressort",
+     "explode": [
+      -100,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_ressort_tige();",
+     "mat": "commande_frein_ressort",
+     "label": "Tige de pédale et ressort",
+     "explode": [
+      -100,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cf_chape();",
+     "mat": "commande_frein_zingue",
+     "label": "Chape, axe et écrous",
+     "explode": [
+      -105,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cf_chape_axe();",
+     "mat": "commande_frein_acier",
+     "label": "Chape, axe et écrous",
+     "explode": [
+      -105,
+      -35,
+      0
+     ]
+    },
+    {
+     "call": "cfv_ecrous_ar();",
+     "mat": "commande_frein_acier",
+     "label": "Chape, axe et écrous",
+     "explode": [
+      -40,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_carter_ar();",
+     "mat": "commande_frein_alu",
+     "label": "Carter arrière et goujons de tablier",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_goujons_ar();",
+     "mat": "commande_frein_acier",
+     "label": "Carter arrière et goujons de tablier",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_ecrou_roulement();",
+     "mat": "commande_frein_acier",
+     "label": "Roulement de l'écrou",
+     "explode": [
+      38,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_roue();",
+     "mat": "commande_frein_blanc",
+     "label": "Roue de l'écrou",
+     "explode": [
+      62,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_ecrou();",
+     "mat": "bronze",
+     "label": "Écrou tournant",
+     "explode": [
+      112,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_inter_grande();",
+     "mat": "commande_frein_blanc",
+     "label": "Roue intermédiaire double et son axe",
+     "explode": [
+      68,
+      0,
+      -42
+     ]
+    },
+    {
+     "call": "cfv_inter_petite();",
+     "mat": "commande_frein_acier",
+     "label": "Roue intermédiaire double et son axe",
+     "explode": [
+      68,
+      0,
+      -42
+     ]
+    },
+    {
+     "call": "cfv_inter_axe();",
+     "mat": "commande_frein_acier",
+     "label": "Roue intermédiaire double et son axe",
+     "explode": [
+      24,
+      0,
+      -42
+     ]
+    },
+    {
+     "call": "cfv_vis_creuse();",
+     "mat": "commande_frein_acier",
+     "label": "Vis creuse et plateau guidé",
+     "explode": [
+      178,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_plateau();",
+     "mat": "commande_frein_tole",
+     "label": "Vis creuse et plateau guidé",
+     "explode": [
+      178,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_douilles();",
+     "mat": "commande_frein_plastique",
+     "label": "Vis creuse et plateau guidé",
+     "explode": [
+      178,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_plongeur();",
+     "mat": "commande_frein_anodise",
+     "label": "Plongeur et aimant du capteur de course",
+     "explode": [
+      232,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_aimant_support();",
+     "mat": "commande_frein_plastique_gris",
+     "label": "Plongeur et aimant du capteur de course",
+     "explode": [
+      232,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_aimant();",
+     "mat": "graphite",
+     "label": "Plongeur et aimant du capteur de course",
+     "explode": [
+      232,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_reaction();",
+     "mat": "commande_frein_joint",
+     "label": "Disque de réaction",
+     "explode": [
+      240,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_poussoir();",
+     "mat": "commande_frein_acier",
+     "label": "Poussoir et ressort de rappel",
+     "explode": [
+      252,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_ressort();",
+     "mat": "commande_frein_ressort",
+     "label": "Poussoir et ressort de rappel",
+     "explode": [
+      252,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_rotor();",
+     "mat": "commande_frein_tole",
+     "label": "Moteur : rotor, pignon et roulements",
+     "explode": [
+      165,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_aimants_rotor();",
+     "mat": "graphite",
+     "label": "Moteur : rotor, pignon et roulements",
+     "explode": [
+      165,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_pignon();",
+     "mat": "commande_frein_acier",
+     "label": "Moteur : rotor, pignon et roulements",
+     "explode": [
+      165,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_rotor_roulements();",
+     "mat": "commande_frein_acier",
+     "label": "Moteur : rotor, pignon et roulements",
+     "explode": [
+      165,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_flasque_moteur();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Moteur : flasque",
+     "explode": [
+      105,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_stator();",
+     "mat": "commande_frein_tole",
+     "label": "Moteur : stator et bobines",
+     "explode": [
+      262,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_bobines();",
+     "mat": "commande_frein_cuivre",
+     "label": "Moteur : stator et bobines",
+     "explode": [
+      262,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_stator_isolant();",
+     "mat": "commande_frein_blanc",
+     "label": "Moteur : stator et bobines",
+     "explode": [
+      262,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_phases();",
+     "mat": "commande_frein_cuivre",
+     "label": "Moteur : stator et bobines",
+     "explode": [
+      262,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "cfv_carter_av();",
+     "mat": "commande_frein_alu",
+     "label": "Carter avant et colonnes de guidage",
+     "explode": [
+      405,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_goujons_av();",
+     "mat": "commande_frein_acier",
+     "label": "Carter avant et colonnes de guidage",
+     "explode": [
+      405,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_carter_vis();",
+     "mat": "commande_frein_zingue",
+     "label": "Vis de carter (8)",
+     "explode": [
+      365,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cfv_calc_boitier();",
+     "mat": "commande_frein_plastique",
+     "label": "Calculateur : boîtier et connecteur",
+     "explode": [
+      185,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_broches();",
+     "mat": "commande_frein_laiton",
+     "label": "Calculateur : boîtier et connecteur",
+     "explode": [
+      185,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Calculateur : boîtier et connecteur",
+     "explode": [
+      185,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_carte();",
+     "mat": "commande_frein_ve_circuit",
+     "label": "Calculateur : circuit",
+     "explode": [
+      88,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_puces();",
+     "mat": "commande_frein_ve_puce",
+     "label": "Calculateur : circuit",
+     "explode": [
+      88,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_pattes();",
+     "mat": "commande_frein_zingue",
+     "label": "Calculateur : circuit",
+     "explode": [
+      88,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_condos();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Calculateur : circuit",
+     "explode": [
+      88,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "cfv_calc_couvercle();",
+     "mat": "commande_frein_alu",
+     "label": "Calculateur : couvercle à ailettes",
+     "explode": [
+      -8,
+      -40,
+      -190
+     ]
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_bloc();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Variante B : module de freinage intégré, bloc hydraulique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_billes();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, bloc hydraulique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, piston et vis",
+     "explode": [
+      70,
+      -45,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_plongeur();",
+     "mat": "commande_frein_anodise",
+     "label": "Variante B : module de freinage intégré, piston et vis",
+     "explode": [
+      70,
+      -45,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_moteur();",
+     "mat": "commande_frein_tole",
+     "label": "Variante B : module de freinage intégré, moteur",
+     "explode": [
+      150,
+      -60,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_moteur_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, moteur",
+     "explode": [
+      150,
+      -60,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_vannes();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, électrovannes",
+     "explode": [
+      -25,
+      75,
+      10
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_bobines();",
+     "mat": "commande_frein_cuivre",
+     "label": "Variante B : module de freinage intégré, électrovannes",
+     "explode": [
+      -25,
+      75,
+      10
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_calc();",
+     "mat": "commande_frein_plastique",
+     "label": "Variante B : module de freinage intégré, calculateur",
+     "explode": [
+      -55,
+      150,
+      20
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_couvercle();",
+     "mat": "commande_frein_alu",
+     "label": "Variante B : module de freinage intégré, calculateur",
+     "explode": [
+      -55,
+      150,
+      20
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_carte();",
+     "mat": "commande_frein_ve_circuit",
+     "label": "Variante B : module de freinage intégré, calculateur",
+     "explode": [
+      -55,
+      150,
+      20
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_puces();",
+     "mat": "commande_frein_ve_puce",
+     "label": "Variante B : module de freinage intégré, calculateur",
+     "explode": [
+      -55,
+      150,
+      20
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_reservoir();",
+     "mat": "commande_frein_bocal",
+     "label": "Variante B : module de freinage intégré, réservoir",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_liquide();",
+     "mat": "commande_frein_liquide",
+     "label": "Variante B : module de freinage intégré, réservoir",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_joints();",
+     "mat": "commande_frein_joint",
+     "label": "Variante B : module de freinage intégré, réservoir",
+     "explode": [
+      0,
+      0,
+      30
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_platine();",
+     "mat": "commande_frein_alu",
+     "label": "Variante B : module de freinage intégré, tige, soufflet et platine",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_goujons();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, tige, soufflet et platine",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_soufflet();",
+     "mat": "caoutchouc",
+     "label": "Variante B : module de freinage intégré, tige, soufflet et platine",
+     "explode": [
+      -75,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PB) cfv_mi_tige();",
+     "mat": "commande_frein_acier",
+     "label": "Variante B : module de freinage intégré, tige, soufflet et platine",
+     "explode": [
+      -75,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "capteur_course",
+   "num": 6,
+   "libelle": "Capteur, course de la pédale de frein",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur sur l'axe de pédale",
+    "Intégré au servofrein"
+   ],
+   "precision": "Capteur magnétique sans contact, vissé sur le servofrein, face à un aimant porté par le plongeur ; 4 broches sur le modèle représenté. Selon le système, il est intégré au servofrein et non vendu seul, ou placé sur l'axe de pédale",
+   "qte": "1",
+   "position": "Sur le servofrein (modèle représenté) ou sur le pédalier",
+   "canal": "Réseau constructeur",
+   "conseil": "Vérifier d'abord s'il est vendu seul pour ce véhicule. Après remplacement : apprentissage de la position de repos à l'outil de diagnostic. Son signal commande souvent aussi les feux stop.",
+   "associees": [
+    "servo",
+    "pedale"
+   ],
+   "explode": [
+    232,
+    0,
+    34
+   ],
+   "geo": [
+    {
+     "call": "cfv_capteur();",
+     "mat": "commande_frein_plastique",
+     "label": "Capteur de course",
+     "explode": [
+      232,
+      0,
+      34
+     ]
+    },
+    {
+     "call": "cfv_capteur_broches();",
+     "mat": "commande_frein_laiton",
+     "label": "Capteur de course",
+     "explode": [
+      232,
+      0,
+      34
+     ]
+    },
+    {
+     "call": "cfv_capteur_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Vis (2)",
+     "explode": [
+      232,
+      0,
+      58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "groupe_esp",
+   "num": 7,
+   "libelle": "Groupe hydraulique ABS / ESP",
+   "vendable": true,
+   "sous_familles": [
+    "Groupe complet",
+    "Calculateur seul (réparation ou échange)",
+    "Support"
+   ],
+   "precision": "Bloc hydraulique (12 électrovannes et pompe) et calculateur assemblés : 2 arrivées du maître-cylindre, 4 départs vers les roues. Module la pression roue par roue et participe à la répartition avec la récupération d'énergie. Absent si le véhicule a un module de freinage intégré",
+   "qte": "1",
+   "position": "Compartiment avant, près du servofrein",
+   "canal": "Réseau constructeur, ou réparation de la pièce du client pour le calculateur ; codage et purge au diagnostic",
+   "conseil": "Codage et purge pilotée au diagnostic après remplacement ; un calculateur réparé évite en général le codage.",
+   "associees": [
+    "conduites",
+    "servo"
+   ],
+   "explode": [
+    205,
+    -50,
+    -172
+   ],
+   "geo": [
+    {
+     "call": "cfv_av() cf_abs_bloc();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Bloc hydraulique",
+     "explode": [
+      205,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_bouchons();",
+     "mat": "commande_frein_acier",
+     "label": "Bloc hydraulique",
+     "explode": [
+      205,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_moteur();",
+     "mat": "commande_frein_peinture",
+     "label": "Moteur de pompe",
+     "explode": [
+      265,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_abs_moteur_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Moteur de pompe",
+     "explode": [
+      265,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_abs_vannes();",
+     "mat": "commande_frein_acier",
+     "label": "Électrovannes et bobines (12)",
+     "explode": [
+      145,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_abs_bobines();",
+     "mat": "commande_frein_cuivre",
+     "label": "Électrovannes et bobines (12)",
+     "explode": [
+      145,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_calculateur();",
+     "mat": "commande_frein_plastique",
+     "label": "Calculateur",
+     "explode": [
+      75,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_couvercle();",
+     "mat": "commande_frein_alu",
+     "label": "Calculateur",
+     "explode": [
+      75,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_broches();",
+     "mat": "commande_frein_laiton",
+     "label": "Calculateur",
+     "explode": [
+      75,
+      -50,
+      -172
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_support();",
+     "mat": "commande_frein_peinture",
+     "label": "Support et silentblocs",
+     "explode": [
+      205,
+      -50,
+      -220
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_silentblocs();",
+     "mat": "commande_frein_silent",
+     "label": "Support et silentblocs",
+     "explode": [
+      205,
+      -50,
+      -220
+     ]
+    },
+    {
+     "call": "cfv_av() cf_abs_support_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Support et silentblocs",
+     "explode": [
+      205,
+      -50,
+      -220
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompe_vide",
+   "num": 8,
+   "libelle": "Pompe à vide électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe à vide électrique",
+    "Clapet anti-retour",
+    "Flexible de dépression"
+   ],
+   "precision": "Montage différent, qui remplace le servofrein électromécanique : le véhicule garde un servofrein à dépression, et cette pompe crée le vide que le moteur électrique ne fournit pas. Pompe à palettes sèche (sans huile), 12 V, 10 à 18 A selon le modèle, posée sur 3 silent-blocs, avec flexible et clapet anti-retour",
+   "qte": "0 à 1",
+   "position": "Compartiment avant, seulement avec un servofrein à dépression (voir la vue « Commande de freinage »)",
+   "canal": "Rechange indépendante",
+   "conseil": "Pompe qui tourne sans arrêt : chercher une prise d'air sur le flexible, le clapet ou le servofrein avant de la remplacer. Bruit dans l'habitacle : contrôler les silent-blocs. Respecter le sens du clapet, repéré par une flèche.",
+   "associees": [
+    "servo"
+   ],
+   "explode": [
+    -60,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate(CFV_PC) cfv_pv_moteur();",
+     "mat": "commande_frein_peinture",
+     "label": "Autre montage (servofrein à dépression) : moteur 12 V",
+     "explode": [
+      -60,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_cable();",
+     "mat": "commande_frein_plastique",
+     "label": "Autre montage (servofrein à dépression) : moteur 12 V",
+     "explode": [
+      -60,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_connecteur();",
+     "mat": "commande_frein_plastique_gris",
+     "label": "Autre montage (servofrein à dépression) : moteur 12 V",
+     "explode": [
+      -60,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_platine();",
+     "mat": "commande_frein_alu",
+     "label": "Autre montage (servofrein à dépression) : platine et silent-blocs (3)",
+     "explode": [
+      -10,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_silentblocs();",
+     "mat": "commande_frein_silent",
+     "label": "Autre montage (servofrein à dépression) : platine et silent-blocs (3)",
+     "explode": [
+      -10,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_entretoises();",
+     "mat": "commande_frein_zingue",
+     "label": "Autre montage (servofrein à dépression) : platine et silent-blocs (3)",
+     "explode": [
+      -10,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_rotor();",
+     "mat": "commande_frein_tole",
+     "label": "Autre montage (servofrein à dépression) : rotor et palettes",
+     "explode": [
+      24,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_palettes();",
+     "mat": "commande_frein_palette",
+     "label": "Autre montage (servofrein à dépression) : rotor et palettes",
+     "explode": [
+      24,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_anneau();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Autre montage (servofrein à dépression) : anneau et flasque de pompe",
+     "explode": [
+      56,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_flasque();",
+     "mat": "commande_frein_alu_usine",
+     "label": "Autre montage (servofrein à dépression) : anneau et flasque de pompe",
+     "explode": [
+      84,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_vis();",
+     "mat": "commande_frein_acier",
+     "label": "Autre montage (servofrein à dépression) : anneau et flasque de pompe",
+     "explode": [
+      112,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_capot();",
+     "mat": "commande_frein_plastique",
+     "label": "Autre montage (servofrein à dépression) : capot insonorisant",
+     "explode": [
+      116,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_flexible();",
+     "mat": "caoutchouc",
+     "label": "Autre montage (servofrein à dépression) : flexible et clapet anti-retour",
+     "explode": [
+      10,
+      0,
+      -25
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_clapet();",
+     "mat": "commande_frein_plastique_gris",
+     "label": "Autre montage (servofrein à dépression) : flexible et clapet anti-retour",
+     "explode": [
+      10,
+      0,
+      -25
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PC) cfv_pv_colliers();",
+     "mat": "commande_frein_acier",
+     "label": "Autre montage (servofrein à dépression) : flexible et clapet anti-retour",
+     "explode": [
+      10,
+      0,
+      -25
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "liquide",
+   "num": 9,
+   "libelle": "Liquide de frein",
+   "vendable": true,
+   "sous_familles": [
+    "DOT 4",
+    "DOT 4 basse viscosité (ESP)",
+    "DOT 5.1"
+   ],
+   "precision": "Classe prescrite par le constructeur : DOT 4 le plus souvent, DOT 4 basse viscosité avec un ESP récent, parfois DOT 5.1. Certains fabricants proposent un liquide « pour véhicule électrique » à faible conductivité. Modèle représenté : flacon de 1 litre, vendu à part",
+   "qte": "1 L environ",
+   "canal": "Rechange indépendante (flacons de 0,5 à 1 L, bidons d'atelier), liquide d'origine au réseau constructeur",
+   "conseil": "À remplacer selon le plan d'entretien, en général tous les 2 ans : il absorbe l'humidité même si les freins servent peu. Flacon ouvert : à utiliser rapidement. Ne jamais mélanger avec un liquide à base de silicone (DOT 5).",
+   "associees": [
+    "bocal"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate(CFV_PF) cfv_flacon();",
+     "mat": "commande_frein_ve_flacon",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PF) cfv_flacon_bouchon();",
+     "mat": "commande_frein_ve_bouchon",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PF) cfv_flacon_etiquette();",
+     "mat": "commande_frein_ve_etiquette",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PF) cfv_flacon_bande();",
+     "mat": "commande_frein_ve_bouchon",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PF) cfv_flacon_texte();",
+     "mat": "commande_frein_reperes",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate(CFV_PF) cfv_flacon_dot();",
+     "mat": "commande_frein_ve_etiquette",
+     "label": "Flacon de 1 litre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "position": "Dans le bocal et tout le circuit hydraulique"
+  },
+  {
+   "id": "pedale",
+   "num": 10,
+   "libelle": "Pédale de frein et pédalier (contexte)",
+   "vendable": false,
+   "precision": "Pédale suspendue, démultiplication 2,5:1",
+   "position": "Habitacle, derrière le tablier",
+   "explode": [
+    -160,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cf_pedale();",
+     "mat": "commande_frein_pedale",
+     "label": "Pédale de frein",
+     "explode": [
+      -160,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cf_pedale_axe();",
+     "mat": "commande_frein_acier",
+     "label": "Pédale de frein",
+     "explode": [
+      -160,
+      -40,
+      0
+     ]
+    },
+    {
+     "call": "cf_pedale_patin();",
+     "mat": "caoutchouc",
+     "label": "Pédale de frein",
+     "explode": [
+      -160,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cf_pedalier();",
+     "mat": "commande_frein_contexte",
+     "label": "Support de pédalier et tablier",
+     "explode": [
+      -60,
+      166,
+      10
+     ]
+    },
+    {
+     "call": "cf_tablier();",
+     "mat": "commande_frein_contexte",
+     "label": "Support de pédalier et tablier",
+     "explode": [
+      -60,
+      166,
+      10
+     ]
+    }
+   ],
+   "qte": "1"
+  }
+ ],
+ "sources": [
+  "https://patents.google.com/patent/US10604133B2/en",
+  "https://patents.google.com/patent/US11814021B2/en",
+  "https://www.bosch-mobility.com/en/solutions/driving-safety/ibooster",
+  "https://www.bosch-mobility.com/en/solutions/driving-safety/integrated-power-brake",
+  "https://www.hella.com/techworld/uk/ti/electric-vacuum-pumps"
+ ]
+}

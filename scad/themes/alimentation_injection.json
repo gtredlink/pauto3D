@@ -1,0 +1,834 @@
+{
+ "id": "alimentation_injection",
+ "titre": "Injection essence indirecte (multipoint)",
+ "scad": "alimentation_injection.scad",
+ "camera": [
+  -0.5,
+  -0.5,
+  0.7
+ ],
+ "materiaux": {
+  "alimentation_injection_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.17
+  },
+  "alimentation_injection_collecteur": {
+   "color": [
+    0.55,
+    0.58,
+    0.63
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.2
+  },
+  "alimentation_injection_soupape": {
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "opacity": 0.38
+  },
+  "alimentation_injection_viton": {
+   "color": [
+    0.42,
+    0.17,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "alimentation_injection_raccord": {
+   "color": [
+    0.82,
+    0.82,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "alimentation_injection_pom": {
+   "color": [
+    0.82,
+    0.81,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "alimentation_injection_crepine": {
+   "color": [
+    0.88,
+    0.88,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "alimentation_injection_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "alimentation_injection_connecteur": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "alimentation_injection_injecteur": {
+   "color": [
+    0.06,
+    0.1,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "alimentation_injection_filtre": {
+   "color": [
+    0.75,
+    0.55,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "alimentation_injection_alu": {
+   "color": [
+    0.74,
+    0.74,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.44
+  },
+  "alimentation_injection_alu_canister": {
+   "color": [
+    0.78,
+    0.78,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "alimentation_injection_inox": {
+   "color": [
+    0.7,
+    0.7,
+    0.69
+   ],
+   "metalness": 1.0,
+   "roughness": 0.24
+  },
+  "alimentation_injection_zingue": {
+   "color": [
+    0.72,
+    0.71,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "alimentation_injection_laiton": {
+   "color": [
+    0.83,
+    0.66,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.24
+  },
+  "alimentation_injection_conduite": {
+   "color": [
+    0.1,
+    0.11,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  }
+ },
+ "pieces": [
+  {
+   "id": "debitmetre",
+   "num": 1,
+   "libelle": "Débitmètre de masse d'air",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuf ou en échange standard, complet ou élément enfichable) ou réseau constructeur",
+   "sous_familles": [
+    "Débitmètre avec tube",
+    "Élément capteur seul (à enficher)"
+   ],
+   "precision": "À film chaud, Ø de tube 60 à 90 mm selon cylindrée, sonde de température d'air souvent intégrée. Modèle représenté : débitmètre avec tube",
+   "qte": "1",
+   "position": "Entre filtre à air et boîtier papillon",
+   "conseil": "Ne jamais toucher ni nettoyer l'élément sensible ; vérifier d'abord le filtre à air et l'étanchéité du conduit (prise d'air parasite = mélange pauvre).",
+   "associees": [
+    "conduit_air",
+    "boitier_papillon"
+   ],
+   "explode": [
+    -85,
+    185,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_maf_tube();",
+     "mat": "alimentation_injection_plastique",
+     "label": "Tube du débitmètre"
+    },
+    {
+     "call": "ali_maf_grille();",
+     "mat": "alimentation_injection_zingue",
+     "label": "Tube du débitmètre"
+    },
+    {
+     "call": "ali_maf_capteur();",
+     "mat": "alimentation_injection_connecteur",
+     "label": "Élément capteur à film chaud",
+     "explode": [
+      -85,
+      185,
+      75
+     ]
+    },
+    {
+     "call": "ali_maf_film();",
+     "mat": "alimentation_injection_inox",
+     "label": "Élément capteur à film chaud",
+     "explode": [
+      -85,
+      185,
+      75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduit_air",
+   "num": 2,
+   "libelle": "Durite d'admission d'air",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Durite entre débitmètre et papillon",
+    "Durite de filtre à air"
+   ],
+   "precision": "Manchon caoutchouc annelé, Ø intérieur 50 à 80 mm, colliers à vis sans fin",
+   "qte": "1",
+   "position": "Entre débitmètre et boîtier papillon",
+   "conseil": "Une durite fendue derrière le débitmètre crée une prise d'air non mesurée : contrôler les plis à la main, moteur tournant.",
+   "associees": [
+    "debitmetre",
+    "boitier_papillon"
+   ],
+   "explode": [
+    -10,
+    185,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_conduit_air();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ali_conduit_air_colliers();",
+     "mat": "alimentation_injection_zingue"
+    },
+    {
+     "call": "ali_conduit_air_vis();",
+     "mat": "alimentation_injection_zingue"
+    }
+   ]
+  },
+  {
+   "id": "boitier_papillon",
+   "num": 3,
+   "libelle": "Boîtier papillon",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; apprentissage des butées au diagnostic",
+   "sous_familles": [
+    "Motorisé (commande électronique)",
+    "À câble avec moteur de ralenti"
+   ],
+   "precision": "Ø de passage 45 à 70 mm selon cylindrée, bride 3 ou 4 trous. Modèle représenté : motorisé",
+   "qte": "1",
+   "position": "Entrée du collecteur d'admission (côté gauche)",
+   "conseil": "Nettoyer sans forcer le volet ; après remplacement ou nettoyage, faire l'apprentissage des butées à la valise. Joint de bride neuf.",
+   "associees": [
+    "conduit_air",
+    "debitmetre",
+    "capteur_map"
+   ],
+   "explode": [
+    0,
+    110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_papillon_corps();",
+     "mat": "alimentation_injection_alu",
+     "label": "Corps et volet"
+    },
+    {
+     "call": "ali_papillon_volet();",
+     "mat": "alimentation_injection_laiton",
+     "label": "Corps et volet"
+    },
+    {
+     "call": "ali_papillon_engrenages();",
+     "mat": "alimentation_injection_connecteur",
+     "label": "Corps et volet"
+    },
+    {
+     "call": "ali_papillon_pignon();",
+     "mat": "acier",
+     "label": "Corps et volet"
+    },
+    {
+     "call": "ali_papillon_vis();",
+     "mat": "acier_noir",
+     "label": "Corps et volet"
+    },
+    {
+     "call": "ali_papillon_couvercle();",
+     "mat": "alimentation_injection_connecteur",
+     "label": "Couvercle et connecteur",
+     "explode": [
+      -75,
+      110,
+      40
+     ]
+    },
+    {
+     "call": "ali_papillon_couvercle_vis();",
+     "mat": "alimentation_injection_zingue",
+     "label": "Couvercle et connecteur",
+     "explode": [
+      -75,
+      110,
+      40
+     ]
+    },
+    {
+     "call": "ali_papillon_joint();",
+     "mat": "alimentation_injection_viton",
+     "label": "Joint de bride",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_map",
+   "num": 4,
+   "libelle": "Capteur, pression du tuyau d'admission",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "MAP seul",
+    "MAP avec sonde de température d'air"
+   ],
+   "precision": "Pression absolue du collecteur (plage courante 0,1 à 1,1 bar en atmosphérique, jusqu'à 2,5 à 3 bar en suralimenté), fixation par vis et joint torique. Modèle représenté : MAP avec sonde de température",
+   "qte": "1",
+   "position": "Sur le plénum du collecteur d'admission",
+   "conseil": "Contrôler la valeur au ralenti (≈ 0,3 bar abs.) et l'encrassement de la sonde par les vapeurs d'huile ; joint torique neuf.",
+   "associees": [
+    "boitier_papillon"
+   ],
+   "explode": [
+    -25,
+    45,
+    60
+   ],
+   "geo": [
+    {
+     "call": "ali_capteur_map();",
+     "mat": "alimentation_injection_plastique"
+    },
+    {
+     "call": "ali_capteur_map_sonde();",
+     "mat": "alimentation_injection_laiton"
+    },
+    {
+     "call": "ali_capteur_map_vis();",
+     "mat": "alimentation_injection_zingue"
+    },
+    {
+     "call": "ali_capteur_map_joint();",
+     "mat": "alimentation_injection_viton"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_purge",
+   "num": 5,
+   "libelle": "Valve, filtre à charbon actif",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Électrovanne de purge seule",
+    "Avec durites"
+   ],
+   "precision": "Électrovanne 12 V commandée en rapport cyclique, embouts Ø 6 à 10, connecteur 2 broches",
+   "qte": "1",
+   "position": "À côté du collecteur, raccordée juste après le papillon ; l'autre durite vient du canister",
+   "conseil": "Bloquée ouverte : ralenti instable et démarrage difficile après le plein. Vérifier le sens de montage (flèche) et les durites.",
+   "associees": [
+    "durites"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "ali_electrovanne_purge();",
+     "mat": "alimentation_injection_plastique"
+    },
+    {
+     "call": "ali_purge_support();",
+     "mat": "alimentation_injection_zingue"
+    }
+   ]
+  },
+  {
+   "id": "durites",
+   "num": 6,
+   "libelle": "Conduite de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
+   "sous_familles": [
+    "Conduite d'alimentation (sans retour)",
+    "Conduite de retour (circuit avec retour, ancienne génération)",
+    "Durite de purge"
+   ],
+   "precision": "Tube PA12 Ø 8 × 1 à raccords encliquetables, une seule conduite d'alimentation (circuit sans retour) ; durites caoutchouc de purge",
+   "qte": "2 tronçons d'alimentation + 2 durites de purge",
+   "position": "Pompe → filtre → rampe ; électrovanne de purge → plénum et → canister",
+   "conseil": "Dépressuriser le circuit avant d'ouvrir ; raccords rapides : remplacer la bague de verrouillage si elle a servi plusieurs fois.",
+   "associees": [
+    "pompe",
+    "filtre_carburant",
+    "rampe",
+    "electrovanne_purge"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_conduites_carburant();",
+     "mat": "alimentation_injection_conduite",
+     "label": "Conduite d'alimentation pompe / filtre / rampe"
+    },
+    {
+     "call": "ali_conduites_raccords();",
+     "mat": "alimentation_injection_raccord",
+     "label": "Conduite d'alimentation pompe / filtre / rampe"
+    },
+    {
+     "call": "ali_durites_purge();",
+     "mat": "caoutchouc",
+     "label": "Durites de purge du canister",
+     "explode": [
+      0,
+      0,
+      120
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rampe",
+   "num": 7,
+   "libelle": "Rampe d'injection",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Rampe borgne, circuit sans retour (courant)",
+    "Rampe plastique",
+    "Rampe avec régulateur et retour (ancienne génération)"
+   ],
+   "precision": "4 coupelles d'injecteur, une seule entrée Ø 8 encliquetable, extrémité borgne ; parfois une prise de pression (valve) pour le manomètre. Modèle représenté : rampe inox sans retour",
+   "qte": "1",
+   "position": "Sur le collecteur d'admission, au-dessus des injecteurs",
+   "conseil": "Déposer rampe et injecteurs ensemble ; huiler légèrement les joints toriques au montage, serrer les vis au couple du constructeur.",
+   "associees": [
+    "injecteurs",
+    "joints_injecteur",
+    "durites"
+   ],
+   "explode": [
+    67.4,
+    0.0,
+    56.6
+   ],
+   "geo": [
+    {
+     "call": "ali_rampe();",
+     "mat": "alimentation_injection_inox"
+    },
+    {
+     "call": "ali_rampe_vis();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "regulateur",
+   "num": 8,
+   "libelle": "Régulateur de pression du carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le régulateur est séparé ; sinon avec le module de pompe",
+   "sous_familles": [
+    "Intégré au module de pompe, pression constante (circuit sans retour, courant)",
+    "Sur rampe, référencé à la dépression, avec conduite de retour (ancienne génération)"
+   ],
+   "precision": "À membrane, pression constante typiquement 3 à 4 bar, non référencé au collecteur ; l'excédent retourne directement dans le bol du module. Modèle représenté : intégré au module de pompe",
+   "qte": "1",
+   "position": "Module de pompe, dans le réservoir (ramené près du moteur dans la vue)",
+   "conseil": "Se contrôle au manomètre sur la rampe (prise de pression ou raccord en T) : pression stable au ralenti comme en charge, sans variation avec la dépression. Souvent vendu avec le module : dépose du module et joint de platine neuf. Sur l'ancienne génération (régulateur sur la rampe) : essence dans la durite de dépression = membrane percée.",
+   "associees": [
+    "pompe",
+    "rampe",
+    "durites"
+   ],
+   "explode": [
+    -75,
+    20,
+    80
+   ],
+   "geo": [
+    {
+     "call": "ali_regulateur();",
+     "mat": "alimentation_injection_zingue"
+    },
+    {
+     "call": "ali_regulateur_joints();",
+     "mat": "alimentation_injection_viton"
+    }
+   ]
+  },
+  {
+   "id": "joints_injecteur",
+   "num": 9,
+   "libelle": "Kit de joints, injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit par injecteur) ou réseau constructeur",
+   "sous_familles": [
+    "Kit complet par injecteur",
+    "Joints toriques seuls",
+    "Coiffes seules"
+   ],
+   "precision": "Joints toriques fluorocarbone haut (coupelle) et bas (collecteur) + coiffe de protection, par injecteur",
+   "qte": "4 jeux",
+   "position": "Têtes et nez des injecteurs",
+   "conseil": "À remplacer à chaque dépose d'injecteur, jamais réutilisés ; lubrifier à l'huile moteur, pas à la graisse. Fuite par le haut = joint côté rampe ; joint bas durci = prise d'air et ralenti instable.",
+   "associees": [
+    "injecteurs",
+    "rampe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_joints_injecteur_haut();",
+     "mat": "alimentation_injection_viton",
+     "label": "Joint torique haut (côté rampe)",
+     "explode": [
+      48.2,
+      0.0,
+      40.5
+     ]
+    },
+    {
+     "call": "ali_joints_injecteur_bas();",
+     "mat": "alimentation_injection_viton",
+     "label": "Joint torique bas (côté collecteur)",
+     "explode": [
+      16.8,
+      0.0,
+      14.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "injecteurs",
+   "num": 10,
+   "libelle": "Injecteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Multipoint basse pression (électromagnétique)",
+    "Neuf ou reconditionné"
+   ],
+   "precision": "Électromagnétique haute impédance (12 à 16 Ω), 1 à 12 trous selon pulvérisation, connecteur 2 broches. Modèle représenté : multipoint basse pression",
+   "qte": "4",
+   "position": "Collecteur d'admission, un par cylindre",
+   "conseil": "Se remplacent de préférence par jeu de 4 de même débit ; joints neufs, contrôle d'étanchéité de la rampe sous pression. Contrôler l'agrafe de maintien sur la rampe.",
+   "associees": [
+    "joints_injecteur",
+    "rampe"
+   ],
+   "explode": [
+    35.2,
+    0.0,
+    29.6
+   ],
+   "geo": [
+    {
+     "call": "ali_injecteurs();",
+     "mat": "alimentation_injection_inox",
+     "label": "Injecteur"
+    },
+    {
+     "call": "ali_injecteurs_plastique();",
+     "mat": "alimentation_injection_injecteur",
+     "label": "Injecteur"
+    },
+    {
+     "call": "ali_injecteurs_filtre();",
+     "mat": "alimentation_injection_filtre",
+     "label": "Injecteur"
+    },
+    {
+     "call": "ali_injecteurs_agrafes();",
+     "mat": "acier_poli",
+     "label": "Agrafe de maintien sur la rampe",
+     "explode": [
+      50.7,
+      0.0,
+      11.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filtre_carburant",
+   "num": 11,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "En ligne",
+    "Intégré au module de pompe"
+   ],
+   "precision": "Filtration 8 à 15 µm, raccords encliquetables Ø 8 à 10. Modèle représenté : en ligne",
+   "qte": "1",
+   "position": "Sous la caisse, conduite d'alimentation (ramené près du moteur dans la vue)",
+   "conseil": "Respecter la flèche de sens ; dépressuriser avant dépose. Remplacer selon le plan d'entretien (sur beaucoup d'essence, filtre intégré au module de pompe).",
+   "associees": [
+    "durites",
+    "pompe"
+   ],
+   "explode": [
+    -55,
+    0,
+    -25
+   ],
+   "geo": [
+    {
+     "call": "ali_filtre_carburant();",
+     "mat": "alimentation_injection_alu_canister"
+    },
+    {
+     "call": "ali_filtre_embouts();",
+     "mat": "alimentation_injection_raccord"
+    },
+    {
+     "call": "ali_filtre_carburant_collier();",
+     "mat": "alimentation_injection_zingue"
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 12,
+   "libelle": "Unité d'alimentation en carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
+   "sous_familles": [
+    "Module de jauge complet sans retour (régulateur intégré)",
+    "Module avec retour (ancienne génération)",
+    "Pompe seule",
+    "Jauge seule"
+   ],
+   "precision": "Pompe électrique 3 à 6 bar avec bol, régulateur intégré, jauge à flotteur et crépine, un seul embout de départ, bague de serrage. Modèle représenté : module complet sans retour",
+   "qte": "1",
+   "position": "Dans le réservoir, sous la banquette arrière",
+   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans source d'ignition.",
+   "associees": [
+    "filtre_carburant",
+    "durites",
+    "regulateur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_pompe_platine();",
+     "mat": "alimentation_injection_plastique",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_bague();",
+     "mat": "alimentation_injection_zingue",
+     "label": "Bague de serrage",
+     "explode": [
+      0,
+      0,
+      75
+     ]
+    },
+    {
+     "call": "ali_pompe_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de platine",
+     "explode": [
+      0,
+      0,
+      -185
+     ]
+    },
+    {
+     "call": "ali_pompe_reservoir();",
+     "mat": "alimentation_injection_pom",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_moteur();",
+     "mat": "alimentation_injection_inox",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_tete();",
+     "mat": "alimentation_injection_connecteur",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_jauge();",
+     "mat": "acier",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_flotteur();",
+     "mat": "alimentation_injection_connecteur",
+     "label": "Module de pompe et jauge"
+    },
+    {
+     "call": "ali_pompe_crepine();",
+     "mat": "alimentation_injection_crepine",
+     "label": "Module de pompe et jauge"
+    }
+   ]
+  },
+  {
+   "id": "collecteur_admission",
+   "num": 13,
+   "libelle": "Collecteur d'admission (contexte)",
+   "vendable": false,
+   "precision": "Polyamide chargé verre, 4 pipes et plénum",
+   "position": "Face avant de la culasse",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_collecteur_admission_corps();",
+     "mat": "alimentation_injection_collecteur"
+    },
+    {
+     "call": "ali_collecteur_admission();",
+     "mat": "alimentation_injection_collecteur"
+    }
+   ]
+  },
+  {
+   "id": "culasse",
+   "num": 14,
+   "libelle": "Culasse (contexte)",
+   "vendable": false,
+   "precision": "Tronçon côté admission, conduits et soupapes d'admission",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ali_culasse();",
+     "mat": "alimentation_injection_contexte"
+    },
+    {
+     "call": "ali_soupapes();",
+     "mat": "alimentation_injection_soupape"
+    }
+   ]
+  },
+  {
+   "id": "reservoir",
+   "num": 15,
+   "libelle": "Réservoir (contexte)",
+   "vendable": false,
+   "precision": "Portion de la paroi supérieure, ouverture du module",
+   "position": "Sous la banquette arrière (ramené près du moteur dans la vue)",
+   "explode": [
+    0,
+    0,
+    -205
+   ],
+   "geo": [
+    {
+     "call": "ali_reservoir();",
+     "mat": "alimentation_injection_contexte"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.aa1car.com/library/returnless_efi.htm",
+  "https://www.brakeandfrontend.com/tech-feature-returnless-fuel-injection-systems/",
+  "https://www.motor.com/magazine-summary/diagnosing-returnless-fuel-systems/",
+  "docs/motorisations.md §1.2, §2.2, §2.7, §10.2",
+  "https://motor.com/wp-content/uploads/Diagnosing-Returnless-Fuel-Systems-March-2013.pdf",
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9726124",
+  "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5996559"
+ ]
+}

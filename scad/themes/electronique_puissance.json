@@ -1,0 +1,464 @@
+{
+ "id": "electronique_puissance",
+ "titre": "Onduleur et convertisseur DC/DC",
+ "scad": "electronique_puissance.scad",
+ "camera": [
+  0.7,
+  -0.8,
+  0.75
+ ],
+ "materiaux": {
+  "electronique_puissance_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "electronique_puissance_couvercle": {
+   "color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "electronique_puissance_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "electronique_puissance_carte": {
+   "color": [
+    0.08,
+    0.36,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "electronique_puissance_module": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "electronique_puissance_condensateur": {
+   "color": [
+    0.85,
+    0.72,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "electronique_puissance_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "electronique_puissance_etiquette": {
+   "color": [
+    0.95,
+    0.78,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "electronique_puissance_rouge": {
+   "color": [
+    0.7,
+    0.06,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "electronique_puissance_contexte": {
+   "color": [
+    0.25,
+    0.26,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "couvercle",
+   "num": 1,
+   "libelle": "Couvercle d'onduleur, joint et vis (non vendus seuls)",
+   "vendable": false,
+   "precision": "Couvercle aluminium vissé sur joint, étiquette de danger haute tension",
+   "qte": "1",
+   "position": "Dessus de l'onduleur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "associees": [
+    "onduleur"
+   ],
+   "explode": [
+    0,
+    0,
+    380
+   ],
+   "geo": [
+    {
+     "call": "elp_couvercle();",
+     "mat": "electronique_puissance_couvercle",
+     "label": "Couvercle"
+    },
+    {
+     "call": "elp_etiquette();",
+     "mat": "electronique_puissance_etiquette",
+     "label": "Couvercle"
+    },
+    {
+     "call": "elp_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint",
+     "explode": [
+      0,
+      0,
+      330
+     ]
+    },
+    {
+     "call": "elp_couvercle_vis();",
+     "mat": "acier",
+     "label": "Vis",
+     "explode": [
+      0,
+      0,
+      440
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carte",
+   "num": 2,
+   "libelle": "Carte de commande et de pilotage (non vendue seule)",
+   "vendable": false,
+   "precision": "Calculateur de l'onduleur et pilotes de grille des modules de puissance, sur entretoises",
+   "qte": "1",
+   "position": "Sous le couvercle",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "associees": [
+    "onduleur",
+    "modules"
+   ],
+   "explode": [
+    0,
+    0,
+    280
+   ],
+   "geo": [
+    {
+     "call": "elp_carte();",
+     "mat": "electronique_puissance_carte",
+     "label": "Carte"
+    },
+    {
+     "call": "elp_carte_entretoises();",
+     "mat": "acier",
+     "label": "Entretoises",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barres",
+   "num": 3,
+   "libelle": "Barres omnibus et capteurs de courant (non vendus seuls)",
+   "vendable": false,
+   "precision": "Barre continue feuilletée (+ et −) du condensateur aux modules, 3 barres de phase vers les bornes du moteur, capteurs de courant sur les phases",
+   "qte": "1 jeu",
+   "position": "Dans l'onduleur ; les barres de phase traversent le fond vers la boîte à bornes du moteur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Couples de serrage des barres selon le constructeur.",
+   "associees": [
+    "onduleur",
+    "modules",
+    "condensateur"
+   ],
+   "explode": [
+    0,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "elp_barre_dc();",
+     "mat": "electronique_puissance_cuivre",
+     "label": "Barre continue feuilletée (+ / −)"
+    },
+    {
+     "call": "elp_barres_phase();",
+     "mat": "electronique_puissance_cuivre",
+     "label": "Barres de phase vers le moteur (U, V, W)",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    },
+    {
+     "call": "elp_capteurs_courant();",
+     "mat": "plastique_noir",
+     "label": "Capteurs de courant de phase",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modules",
+   "num": 4,
+   "libelle": "Modules de puissance IGBT / SiC (non vendus seuls)",
+   "vendable": false,
+   "precision": "Semi-conducteurs de puissance qui découpent le courant continu en triphasé : IGBT silicium (400 V) ou MOSFET carbure de silicium (surtout 800 V). Modèle représenté : 3 demi-ponts (un par phase) ; un module « six interrupteurs » unique sur d'autres onduleurs",
+   "qte": "3 (ou 1)",
+   "position": "Sur la plaque froide de l'onduleur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Pâte ou film thermique neuf si une réparation est prévue par le constructeur.",
+   "associees": [
+    "onduleur",
+    "barres"
+   ],
+   "explode": [
+    0,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "elp_modules();",
+     "mat": "electronique_puissance_module"
+    }
+   ]
+  },
+  {
+   "id": "condensateur",
+   "num": 5,
+   "libelle": "Condensateur de bus continu (non vendu seul)",
+   "vendable": false,
+   "precision": "Bloc de condensateurs à film qui lisse la tension continue ; il garde une charge dangereuse après la coupure",
+   "qte": "1",
+   "position": "Dans l'onduleur, côté entrée continue",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Respecter le délai de décharge du constructeur avant ouverture.",
+   "associees": [
+    "onduleur",
+    "barres"
+   ],
+   "explode": [
+    -240,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "elp_condensateur();",
+     "mat": "electronique_puissance_condensateur"
+    }
+   ]
+  },
+  {
+   "id": "onduleur",
+   "num": 6,
+   "libelle": "Onduleur de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Onduleur séparé",
+    "Onduleur intégré au groupe moto-réducteur",
+    "Onduleur neuf ou reconditionné"
+   ],
+   "precision": "Convertit le continu de la batterie (300 à 420 V, ou 800 V) en triphasé pour le moteur, et l'inverse en récupération ; carter aluminium à plaque froide liquide. Modèle représenté : onduleur séparé vissé sur le moteur",
+   "qte": "1",
+   "position": "Sur le groupe moto-réducteur, entre les roues avant",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Apprentissage du capteur de position du rotor et mise à jour logicielle au diagnostic après remplacement ; purge du circuit de refroidissement.",
+   "associees": [
+    "couvercle",
+    "carte",
+    "modules",
+    "condensateur",
+    "barres",
+    "cables_ht",
+    "durites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "elp_carter();",
+     "mat": "electronique_puissance_alu",
+     "label": "Carter et plaque froide"
+    }
+   ]
+  },
+  {
+   "id": "dcdc",
+   "num": 7,
+   "libelle": "Convertisseur continu-continu (DC/DC)",
+   "vendable": true,
+   "sous_familles": [
+    "Convertisseur DC/DC séparé",
+    "Chargeur et DC/DC réunis",
+    "Intégré à l'onduleur"
+   ],
+   "precision": "Abaisse la haute tension en 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V : 2 à 4 kW, jusqu'à 200 à 250 A ; refroidi par liquide (ou par air). Modèle représenté : convertisseur séparé refroidi par liquide",
+   "qte": "1",
+   "position": "Compartiment avant, à côté de l'onduleur",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se décharge véhicule en marche : contrôler la tension de sortie du convertisseur (13,5 à 14,5 V) avant de condamner la batterie.",
+   "associees": [
+    "cables_ht",
+    "durites",
+    "onduleur"
+   ],
+   "explode": [
+    0,
+    220,
+    130
+   ],
+   "geo": [
+    {
+     "call": "elp_dcdc();",
+     "mat": "electronique_puissance_alu",
+     "label": "Convertisseur"
+    },
+    {
+     "call": "elp_dcdc_cable12();",
+     "mat": "electronique_puissance_rouge",
+     "label": "Câble de sortie 12 V (vers la batterie 12 V)",
+     "explode": [
+      0,
+      330,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables_ht",
+   "num": 8,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Batterie → onduleur",
+    "Onduleur → convertisseur DC/DC",
+    "Onduleur → moteur (selon montage)"
+   ],
+   "precision": "Câbles orange blindés à connecteurs verrouillés et boucle de détection d'ouverture. Modèle représenté : batterie → onduleur et onduleur → convertisseur DC/DC",
+   "qte": "2",
+   "position": "Du pack au compartiment avant, puis entre les boîtiers",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Remplacer plutôt que réparer hors procédure du constructeur.",
+   "associees": [
+    "onduleur",
+    "dcdc"
+   ],
+   "explode": [
+    -160,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "elp_cable_batterie();",
+     "mat": "electronique_puissance_ht_orange",
+     "label": "Batterie → onduleur"
+    },
+    {
+     "call": "elp_cable_dcdc();",
+     "mat": "electronique_puissance_ht_orange",
+     "label": "Onduleur → convertisseur DC/DC",
+     "explode": [
+      0,
+      140,
+      120
+     ]
+    }
+   ]
+  },
+  {
+   "id": "durites",
+   "num": 9,
+   "libelle": "Durite, liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Durite moulée",
+    "Collier à ressort"
+   ],
+   "precision": "Durites EPDM Ø 20 à 25 mm entre convertisseur et onduleur, colliers à ressort",
+   "qte": "2 durites + colliers",
+   "position": "Face avant des boîtiers",
+   "canal": "Réseau constructeur (offre indépendante non vérifiée)",
+   "conseil": "Pincer avant dépose ; purge pilotée au diagnostic après remplissage.",
+   "associees": [
+    "onduleur",
+    "dcdc"
+   ],
+   "explode": [
+    120,
+    0,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "elp_durites();",
+     "mat": "caoutchouc",
+     "label": "Durites"
+    },
+    {
+     "call": "elp_durites_colliers();",
+     "mat": "acier",
+     "label": "Colliers"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 10,
+   "libelle": "Groupe moto-réducteur (contexte)",
+   "vendable": false,
+   "precision": "Moteur, réducteur et boîte à bornes de phase simplifiés",
+   "position": "Entre les roues avant",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "elp_contexte();",
+     "mat": "electronique_puissance_contexte"
+    }
+   ]
+  }
+ ]
+}

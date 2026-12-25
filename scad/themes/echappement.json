@@ -1,0 +1,936 @@
+{
+ "id": "echappement",
+ "titre": "Ligne d'échappement essence",
+ "scad": "echappement.scad",
+ "camera": [
+  -0.46,
+  0.84,
+  0.36
+ ],
+ "materiaux": {
+  "echappement_inox": {
+   "color": [
+    0.7,
+    0.685,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "echappement_alu": {
+   "color": [
+    0.7,
+    0.7,
+    0.705
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "echappement_tresse": {
+   "color": [
+    0.8,
+    0.79,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "echappement_poli": {
+   "color": [
+    0.9,
+    0.9,
+    0.92
+   ],
+   "metalness": 1.0,
+   "roughness": 0.09
+  },
+  "echappement_zingue": {
+   "color": [
+    0.74,
+    0.74,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "echappement_cuivre": {
+   "color": [
+    0.78,
+    0.47,
+    0.3
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "echappement_graphite": {
+   "color": [
+    0.2,
+    0.2,
+    0.215
+   ],
+   "metalness": 0.3,
+   "roughness": 0.7
+  },
+  "echappement_ceramique": {
+   "color": [
+    0.78,
+    0.7,
+    0.58
+   ],
+   "metalness": 0.0,
+   "roughness": 0.85
+  },
+  "echappement_bouchon": {
+   "color": [
+    0.5,
+    0.43,
+    0.35
+   ],
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "echappement_nappe": {
+   "color": [
+    0.86,
+    0.85,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  }
+ },
+ "pieces": [
+  {
+   "id": "silencieux_arriere",
+   "num": 1,
+   "libelle": "Silencieux arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Silencieux arrière transversal",
+    "Silencieux arrière longitudinal",
+    "Avec embout (une ou deux sorties)"
+   ],
+   "precision": "Acier aluminisé ou inox, corps ovale serti, volume courant 10 à 25 L selon la motorisation, entrée à manchon Ø 45 à 60. Modèle représenté : transversal, entrée et sortie par les fonds, trois tubes perforés entre deux cloisons, une sortie avec embout",
+   "qte": "1",
+   "position": "Arrière, sous le plancher de coffre",
+   "conseil": "Se monte avec collier et suspentes neufs ; graisser le manchon à la pâte d'échappement, aligner l'embout avant de serrer le collier.",
+   "associees": [
+    "colliers",
+    "suspentes",
+    "silencieux_intermediaire"
+   ],
+   "explode": [
+    430,
+    -40,
+    520
+   ],
+   "geo": [
+    {
+     "call": "ech_arriere_corps();",
+     "mat": "echappement_alu",
+     "explode": [
+      430,
+      -40,
+      520
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_arriere_fenetre();",
+     "mat": "echappement_alu",
+     "explode": [
+      140,
+      -100,
+      590
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_arriere_tubes();",
+     "mat": "echappement_inox",
+     "explode": [
+      430,
+      -40,
+      520
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_embout();",
+     "mat": "echappement_poli",
+     "explode": [
+      350,
+      -40,
+      520
+     ],
+     "label": "Embout de sortie"
+    }
+   ]
+  },
+  {
+   "id": "suspentes",
+   "num": 2,
+   "libelle": "Silent-bloc, suspente d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit)",
+   "sous_familles": [
+    "Anneau 2 trous",
+    "Silent-bloc à tige (Ø 10 à 12)"
+   ],
+   "precision": "Caoutchouc EPDM, 2 trous Ø 10 à 14, enfilés sur les crochets soudés de la ligne et de la caisse",
+   "qte": "4",
+   "position": "Tube intermédiaire (2) et silencieux arrière (2)",
+   "conseil": "Une suspente craquelée ou étirée fait cogner la ligne sous la caisse : les changer toutes à chaque remplacement de silencieux ; eau savonneuse pour les enfiler, jamais de graisse minérale.",
+   "associees": [
+    "silencieux_arriere",
+    "silencieux_intermediaire"
+   ],
+   "explode": [
+    -120,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_suspentes_inter();",
+     "mat": "caoutchouc",
+     "explode": [
+      550,
+      20,
+      520
+     ],
+     "label": "Suspentes du tube intermédiaire (×2)"
+    },
+    {
+     "call": "ech_suspentes_arriere();",
+     "mat": "caoutchouc",
+     "explode": [
+      430,
+      -40,
+      565
+     ],
+     "label": "Suspentes du silencieux arrière (×2)"
+    }
+   ]
+  },
+  {
+   "id": "colliers",
+   "num": 3,
+   "libelle": "Collier d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit de montage)",
+   "sous_familles": [
+    "Collier à manchon (bride large)",
+    "Collier étrier en U",
+    "Collier à bride en V"
+   ],
+   "precision": "Ø 40 à 65 mm selon la ligne. Modèle représenté : à manchon, 2 vis",
+   "qte": "2",
+   "position": "Raccords filtre à particules (GPF) / tube intermédiaire et tube intermédiaire / silencieux arrière",
+   "conseil": "Changer les joints de bride et les colliers à chaque démontage ; serrer les deux vis alternativement après avoir aligné la ligne.",
+   "associees": [
+    "silencieux_intermediaire",
+    "silencieux_arriere",
+    "filtre_particules"
+   ],
+   "explode": [
+    -120,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_collier_1_bande();",
+     "mat": "echappement_inox",
+     "explode": [
+      625,
+      -40,
+      520
+     ],
+     "label": "Collier filtre à particules (GPF) / tube intermédiaire"
+    },
+    {
+     "call": "ech_collier_1_vis();",
+     "mat": "echappement_zingue",
+     "explode": [
+      625,
+      -40,
+      520
+     ],
+     "label": "Collier filtre à particules (GPF) / tube intermédiaire"
+    },
+    {
+     "call": "ech_collier_2_bande();",
+     "mat": "echappement_inox",
+     "explode": [
+      485,
+      -40,
+      520
+     ],
+     "label": "Collier tube intermédiaire / silencieux arrière"
+    },
+    {
+     "call": "ech_collier_2_vis();",
+     "mat": "echappement_zingue",
+     "explode": [
+      485,
+      -40,
+      520
+     ],
+     "label": "Collier tube intermédiaire / silencieux arrière"
+    }
+   ]
+  },
+  {
+   "id": "silencieux_intermediaire",
+   "num": 4,
+   "libelle": "Silencieux intermédiaire",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Avec tube intermédiaire",
+    "Silencieux seul (à souder ou à collier)"
+   ],
+   "precision": "Acier aluminisé, tube Ø 45 à 55, manchon d'entrée. Modèle représenté : avec tube intermédiaire, corps ovale traversé par un tube perforé et deux cloisons",
+   "qte": "1",
+   "position": "Sous le plancher, entre le filtre à particules (GPF) et le silencieux arrière",
+   "conseil": "Souvent vendu tube compris : vérifier le passage au-dessus de l'essieu arrière ; colliers et suspentes neufs.",
+   "associees": [
+    "colliers",
+    "suspentes",
+    "filtre_particules",
+    "silencieux_arriere"
+   ],
+   "explode": [
+    550,
+    -40,
+    520
+   ],
+   "geo": [
+    {
+     "call": "ech_inter_corps();",
+     "mat": "echappement_alu",
+     "explode": [
+      550,
+      -40,
+      520
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_inter_fenetre();",
+     "mat": "echappement_alu",
+     "explode": [
+      550,
+      20,
+      630
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_inter_perfore();",
+     "mat": "echappement_inox",
+     "explode": [
+      550,
+      -40,
+      520
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "capteur_pression",
+   "num": 5,
+   "libelle": "Capteur, pression des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur de pression différentielle (filtre à particules)"
+   ],
+   "precision": "Compare la pression avant et après le filtre à particules essence pour estimer son colmatage ; 3 broches, durites amont / aval Ø 6 à 8. Présent seulement sur les lignes équipées d'un GPF ; certaines n'ont qu'une prise de pression, en amont. Modèle représenté : différentiel, deux prises",
+   "qte": "1",
+   "position": "Sur la caisse, au-dessus du filtre à particules",
+   "conseil": "Avant de condamner le capteur, contrôler les durites (fendues, inversées amont/aval) : défaut fréquent de régénération.",
+   "associees": [
+    "filtre_particules"
+   ],
+   "explode": [
+    -415,
+    -20,
+    30
+   ],
+   "geo": [
+    {
+     "call": "ech_capteur();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "ech_capteur_patte();",
+     "mat": "echappement_zingue"
+    },
+    {
+     "call": "ech_capteur_durites();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ech_capteur_colliers();",
+     "mat": "echappement_zingue"
+    }
+   ]
+  },
+  {
+   "id": "filtre_particules",
+   "num": 6,
+   "libelle": "Filtre à particules / à suie, échappement",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Filtre à particules essence (GPF) sous plancher",
+    "GPF couplé au catalyseur (proche moteur)",
+    "Catalyseur à revêtement filtrant (cGPF)"
+   ],
+   "precision": "Céramique cordiérite à parois filtrantes : canaux bouchés en quinconce, les gaz traversent la paroi. Généralisé avec Euro 6d (présence variable selon le modèle), Ø 120 à 170 mm. Modèle représenté : GPF sous plancher, après le catalyseur, avec deux prises de pression",
+   "qte": "1",
+   "position": "Sous le plancher, derrière le catalyseur",
+   "conseil": "Toujours après le catalyseur trois voies ; rechercher la cause du colmatage (trajets courts en hiver, consommation d'huile) avant remplacement ; réinitialiser l'apprentissage du capteur à la valise.",
+   "associees": [
+    "capteur_pression",
+    "joints_bride",
+    "kit_montage",
+    "colliers"
+   ],
+   "explode": [
+    -415,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_filtre_corps();",
+     "mat": "echappement_inox",
+     "explode": [
+      -415,
+      0,
+      -40
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_filtre_fenetre();",
+     "mat": "echappement_inox",
+     "explode": [
+      -415,
+      40,
+      -205
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_filtre_monolithe();",
+     "mat": "echappement_ceramique",
+     "explode": [
+      -415,
+      0,
+      -40
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_filtre_nappe();",
+     "mat": "echappement_nappe",
+     "explode": [
+      -415,
+      0,
+      -40
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_filtre_bouchons();",
+     "mat": "echappement_bouchon",
+     "explode": [
+      -415,
+      0,
+      -40
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "sonde_aval",
+   "num": 7,
+   "libelle": "Sonde lambda (aval)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Sonde binaire (saut de tension)",
+    "Sonde large bande"
+   ],
+   "precision": "Chauffée, 4 fils, filetage M18 × 1,5 (six-pans 22). Rôle : surveillance de l'efficacité du catalyseur. Modèle représenté : binaire",
+   "qte": "1",
+   "position": "Tube de sortie du catalyseur",
+   "conseil": "Graisse anti-grippage sur le filetage (pas sur le doigt de mesure), serrer au couple avec une douille fendue ; contrôler l'efficacité du catalyseur.",
+   "associees": [
+    "catalyseur",
+    "sonde_amont"
+   ],
+   "explode": [
+    -315,
+    42,
+    51
+   ],
+   "geo": [
+    {
+     "call": "ech_sonde_aval();",
+     "mat": "echappement_zingue"
+    },
+    {
+     "call": "ech_sonde_aval_cable();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "catalyseur",
+   "num": 8,
+   "libelle": "Catalyseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur, neuf ou en échange standard selon la référence",
+   "sous_familles": [
+    "Catalyseur trois voies principal (sous plancher)",
+    "Catalyseur couplé (proche moteur ou au turbo)",
+    "Précatalyseur"
+   ],
+   "precision": "Catalyseur trois voies (CO, HC, NOx), monolithe céramique en nid d'abeille tenu par une nappe fibreuse, volume courant 0,8 à 1,6 L, brides 2 trous. Modèle représenté : principal sous plancher, corps ovale ; les canaux sont dessinés plus gros qu'en réalité",
+   "qte": "1",
+   "position": "Sous le plancher, après le flexible",
+   "conseil": "Un catalyseur détruit est une conséquence (ratés d'allumage, consommation d'huile) : traiter la cause. Joints et kit de montage neufs. Respecter la flèche de sens des gaz frappée sur le corps.",
+   "associees": [
+    "sonde_aval",
+    "joints_bride",
+    "kit_montage",
+    "flexible"
+   ],
+   "explode": [
+    -315,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_catalyseur_corps();",
+     "mat": "echappement_inox",
+     "explode": [
+      -315,
+      0,
+      -40
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_catalyseur_fenetre();",
+     "mat": "echappement_inox",
+     "explode": [
+      -315,
+      40,
+      -205
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_catalyseur_monolithe();",
+     "mat": "echappement_ceramique",
+     "explode": [
+      -315,
+      0,
+      -40
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ech_catalyseur_nappe();",
+     "mat": "echappement_nappe",
+     "explode": [
+      -315,
+      0,
+      -40
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "kit_montage",
+   "num": 9,
+   "libelle": "Kit de montage, système d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit par pièce ou visserie seule)",
+   "sous_familles": [
+    "Kit de montage catalyseur",
+    "Kit de montage silencieux",
+    "Vis et écrous seuls"
+   ],
+   "precision": "Vis M8 à M10 à embase, écrous autofreinés, écrous cuivrés de collecteur, vis à épaulement et ressorts de rotule ; selon la référence, joint de bride inclus",
+   "qte": "1 jeu (8 goujons, 6 vis, 2 ressorts, 17 écrous)",
+   "position": "Culasse et brides de la ligne avant",
+   "conseil": "Vis et écrous d'échappement sont à usage unique ; dégripper les anciens au chaud, serrer de façon alternée au couple du constructeur. Les vis de rotule se serrent jusqu'à l'épaulement : le ressort donne l'effort.",
+   "associees": [
+    "joints_bride",
+    "tube_descente",
+    "flexible",
+    "catalyseur",
+    "filtre_particules"
+   ],
+   "explode": [
+    -120,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_goujons();",
+     "mat": "echappement_zingue",
+     "explode": [
+      70,
+      0,
+      70
+     ],
+     "label": "Goujons et écrous cuivrés M8, collecteur / culasse (×8)"
+    },
+    {
+     "call": "ech_ecrous_collecteur();",
+     "mat": "echappement_cuivre",
+     "explode": [
+      -88,
+      0,
+      70
+     ],
+     "label": "Goujons et écrous cuivrés M8, collecteur / culasse (×8)"
+    },
+    {
+     "call": "ech_ecrous_descente();",
+     "mat": "echappement_cuivre",
+     "explode": [
+      -120,
+      0,
+      -72
+     ],
+     "label": "Écrous cuivrés M10, bride collecteur / tube de descente (×3)"
+    },
+    {
+     "call": "ech_vis_rotule();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -335,
+      0,
+      -40
+     ],
+     "label": "Vis à épaulement, ressorts et écrous, rotule du flexible (×2)"
+    },
+    {
+     "call": "ech_ressorts_rotule();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -242,
+      0,
+      -40
+     ],
+     "label": "Vis à épaulement, ressorts et écrous, rotule du flexible (×2)"
+    },
+    {
+     "call": "ech_ecrous_rotule();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -80,
+      0,
+      -40
+     ],
+     "label": "Vis à épaulement, ressorts et écrous, rotule du flexible (×2)"
+    },
+    {
+     "call": "ech_vis_3();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -288,
+      0,
+      -165
+     ],
+     "label": "Vis et écrous, bride flexible / catalyseur (×2)"
+    },
+    {
+     "call": "ech_ecrous_3();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -238,
+      0,
+      -165
+     ],
+     "label": "Vis et écrous, bride flexible / catalyseur (×2)"
+    },
+    {
+     "call": "ech_vis_4();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -388,
+      0,
+      -165
+     ],
+     "label": "Vis et écrous, bride catalyseur / filtre à particules (GPF) (×2)"
+    },
+    {
+     "call": "ech_ecrous_4();",
+     "mat": "echappement_zingue",
+     "explode": [
+      -338,
+      0,
+      -165
+     ],
+     "label": "Vis et écrous, bride catalyseur / filtre à particules (GPF) (×2)"
+    }
+   ]
+  },
+  {
+   "id": "joints_bride",
+   "num": 10,
+   "libelle": "Joint d'étanchéité, tuyau d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit de montage)",
+   "sous_familles": [
+    "Joint de bride 2 ou 3 trous",
+    "Joint annulaire (rotule)",
+    "Joint de collecteur / descente"
+   ],
+   "precision": "Graphite armé, acier multicouche ou bague annulaire de rotule selon l'emplacement",
+   "qte": "4",
+   "position": "Brides de la ligne avant",
+   "conseil": "Changer les joints de bride et les colliers à chaque démontage ; plans de joint propres et secs, sans pâte.",
+   "associees": [
+    "kit_montage",
+    "colliers"
+   ],
+   "explode": [
+    -120,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_joint_1();",
+     "mat": "joint_metal",
+     "explode": [
+      -100,
+      0,
+      20
+     ],
+     "label": "Joint bride collecteur / tube de descente (3 trous)"
+    },
+    {
+     "call": "ech_joint_2();",
+     "mat": "echappement_graphite",
+     "explode": [
+      -165,
+      0,
+      -40
+     ],
+     "label": "Joint annulaire (rotule) tube de descente / flexible"
+    },
+    {
+     "call": "ech_joint_3();",
+     "mat": "echappement_graphite",
+     "explode": [
+      -265,
+      0,
+      -40
+     ],
+     "label": "Joint bride flexible / catalyseur"
+    },
+    {
+     "call": "ech_joint_4();",
+     "mat": "echappement_graphite",
+     "explode": [
+      -365,
+      0,
+      -40
+     ],
+     "label": "Joint bride catalyseur / filtre à particules (GPF)"
+    }
+   ]
+  },
+  {
+   "id": "flexible",
+   "num": 11,
+   "libelle": "Tuyau flexible, échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (adaptable au diamètre et à la longueur), ou avec le tube au réseau constructeur",
+   "sous_familles": [
+    "Tresse avec brides",
+    "Tresse à souder / à collier",
+    "Avec liner intérieur"
+   ],
+   "precision": "Inox tressé, Ø 45 à 60 × 150 à 250 mm. Modèle représenté : soufflet inox sous tresse, bride à ressorts côté moteur, bride plate côté catalyseur",
+   "qte": "1",
+   "position": "Entre tube de descente et catalyseur",
+   "conseil": "Ne jamais vriller ni plier le flexible au montage ; un flexible fuyard fausse la sonde lambda amont.",
+   "associees": [
+    "tube_descente",
+    "catalyseur",
+    "joints_bride",
+    "kit_montage"
+   ],
+   "explode": [
+    -215,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_flexible_corps();",
+     "mat": "echappement_inox"
+    },
+    {
+     "call": "ech_flexible_soufflet();",
+     "mat": "echappement_inox"
+    },
+    {
+     "call": "ech_flexible_tresse();",
+     "mat": "echappement_tresse"
+    }
+   ]
+  },
+  {
+   "id": "sonde_amont",
+   "num": 12,
+   "libelle": "Sonde lambda (amont)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Sonde large bande (régulation)",
+    "Sonde binaire"
+   ],
+   "precision": "Chauffée, 4 à 5 fils, filetage M18 × 1,5 (six-pans 22), avant catalyseur. Modèle représenté : large bande 5 fils",
+   "qte": "1",
+   "position": "Col du tube de descente, sortie du collecteur",
+   "conseil": "Déposer moteur tiède, graisse céramique sur le filetage seulement ; ne pas confondre avec la sonde aval (connecteurs différents).",
+   "associees": [
+    "tube_descente",
+    "sonde_aval"
+   ],
+   "explode": [
+    -198,
+    55,
+    -10
+   ],
+   "geo": [
+    {
+     "call": "ech_sonde_amont();",
+     "mat": "echappement_zingue"
+    },
+    {
+     "call": "ech_sonde_amont_cable();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "tube_descente",
+   "num": 13,
+   "libelle": "Précatalyseur / tube de descente",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Tube de descente avec précatalyseur",
+    "Tube de descente seul"
+   ],
+   "precision": "Bride 3 goujons côté collecteur, bride 2 trous côté flexible. Modèle représenté : avec précatalyseur rapproché et portée de rotule",
+   "qte": "1",
+   "position": "Sortie collecteur, arrière du moteur",
+   "conseil": "Soutenir la ligne avant de déposer ; joints de bride et écrous neufs, serrage progressif et alterné.",
+   "associees": [
+    "sonde_amont",
+    "joints_bride",
+    "kit_montage",
+    "collecteur",
+    "flexible"
+   ],
+   "explode": [
+    -120,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ech_descente();",
+     "mat": "echappement_inox"
+    }
+   ]
+  },
+  {
+   "id": "collecteur",
+   "num": 14,
+   "libelle": "Collecteur d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Collecteur fonte",
+    "Collecteur tubulaire inox",
+    "Collecteur intégré à la culasse (moteurs turbo récents)"
+   ],
+   "precision": "4 en 1, fonte ou tubes inox soudés, bride côté culasse à 5 à 10 goujons M8. Modèle représenté : tubulaire inox, bride à 8 goujons, moteur atmosphérique",
+   "qte": "1",
+   "position": "Culasse, côté tablier",
+   "conseil": "Contrôler la planéité de la bride (fissures entre cylindres) ; joint et écrous neufs, serrage du centre vers l'extérieur.",
+   "associees": [
+    "joint_collecteur",
+    "joints_bride",
+    "tube_descente"
+   ],
+   "explode": [
+    -60,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "ech_collecteur_tubes();",
+     "mat": "echappement_inox"
+    },
+    {
+     "call": "ech_collecteur_corps();",
+     "mat": "echappement_inox"
+    }
+   ]
+  },
+  {
+   "id": "joint_collecteur",
+   "num": 15,
+   "libelle": "Joint, collecteur d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec goujons et écrous)",
+   "sous_familles": [
+    "Joint monobloc multicouche (MLS)",
+    "Joints individuels par cylindre"
+   ],
+   "precision": "Acier multicouche, 4 lumières. Modèle représenté : monobloc",
+   "qte": "1",
+   "position": "Entre culasse et collecteur",
+   "conseil": "Toujours neuf, sans pâte ; resserrer les écrous de collecteur après le premier cycle de chauffe si le constructeur le prévoit.",
+   "associees": [
+    "collecteur"
+   ],
+   "explode": [
+    10,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "ech_joint_collecteur();",
+     "mat": "joint_metal"
+    }
+   ]
+  }
+ ]
+}

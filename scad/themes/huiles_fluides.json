@@ -1,0 +1,1894 @@
+{
+ "id": "huiles_fluides",
+ "titre": "Huiles et fluides",
+ "scad": "huiles_fluides.scad",
+ "camera": [
+  0.95,
+  0.1,
+  0.33
+ ],
+ "materiaux": {
+  "huiles_fluides_et_moteur": {
+   "color": [
+    0.84,
+    0.53,
+    0.03
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_refroidissement": {
+   "color": [
+    0.78,
+    0.22,
+    0.44
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_frein": {
+   "color": [
+    0.13,
+    0.27,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_dot5": {
+   "color": [
+    0.45,
+    0.22,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_boite": {
+   "color": [
+    0.5,
+    0.32,
+    0.19
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_atf": {
+   "color": [
+    0.7,
+    0.13,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_reducteur": {
+   "color": [
+    0.07,
+    0.5,
+    0.47
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_direction": {
+   "color": [
+    0.25,
+    0.5,
+    0.19
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_aus32": {
+   "color": [
+    0.1,
+    0.3,
+    0.68
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_lave_glace": {
+   "color": [
+    0.1,
+    0.55,
+    0.7
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_frigorigene": {
+   "color": [
+    0.72,
+    0.1,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_et_compresseur": {
+   "color": [
+    0.42,
+    0.46,
+    0.52
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_etiquette": {
+   "color": [
+    0.93,
+    0.93,
+    0.91
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "huiles_fluides_encre": {
+   "color": [
+    0.09,
+    0.1,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39
+  },
+  "huiles_fluides_encre_claire": {
+   "color": [
+    0.97,
+    0.97,
+    0.96
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39
+  },
+  "huiles_fluides_graphite": {
+   "color": [
+    0.23,
+    0.25,
+    0.28
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36,
+   "clearcoat": 0.15
+  },
+  "huiles_fluides_gris": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0.25,
+   "roughness": 0.34
+  },
+  "huiles_fluides_blanc": {
+   "color": [
+    0.86,
+    0.87,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "huiles_fluides_noir": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42,
+   "matiere": "plastique"
+  },
+  "huiles_fluides_translucide": {
+   "color": [
+    0.93,
+    0.95,
+    0.96
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32,
+   "opacity": 0.3
+  },
+  "huiles_fluides_verre": {
+   "color": [
+    0.92,
+    0.96,
+    0.98
+   ],
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "opacity": 0.16
+  },
+  "huiles_fluides_opercule": {
+   "color": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "metalness": 0.9,
+   "roughness": 0.24
+  },
+  "huiles_fluides_bague": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "huiles_fluides_tole_laquee": {
+   "color": [
+    0.84,
+    0.85,
+    0.86
+   ],
+   "metalness": 0.1,
+   "roughness": 0.33,
+   "clearcoat": 0.3
+  },
+  "huiles_fluides_rouge_laque": {
+   "color": [
+    0.7,
+    0.09,
+    0.08
+   ],
+   "metalness": 0.1,
+   "roughness": 0.33,
+   "clearcoat": 0.35
+  },
+  "huiles_fluides_laiton": {
+   "color": [
+    0.8,
+    0.61,
+    0.27
+   ],
+   "metalness": 0.95,
+   "roughness": 0.3
+  },
+  "huiles_fluides_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "huiles_fluides_presentoir": {
+   "color": [
+    0.8,
+    0.84,
+    0.88
+   ],
+   "metalness": 0.0,
+   "roughness": 0.25,
+   "opacity": 0.3
+  },
+  "huiles_fluides_l_refroidissement": {
+   "color": [
+    0.93,
+    0.36,
+    0.5
+   ],
+   "metalness": 0.0,
+   "roughness": 0.2
+  },
+  "huiles_fluides_l_aus32": {
+   "color": [
+    0.8,
+    0.88,
+    0.93
+   ],
+   "metalness": 0.0,
+   "roughness": 0.15
+  },
+  "huiles_fluides_l_lave_glace": {
+   "color": [
+    0.22,
+    0.62,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.15
+  },
+  "huiles_fluides_l_ambre": {
+   "color": [
+    0.7,
+    0.33,
+    0.02
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "huiles_fluides_l_miel": {
+   "color": [
+    0.8,
+    0.5,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "huiles_fluides_l_rouge": {
+   "color": [
+    0.58,
+    0.02,
+    0.03
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "huiles_fluides_l_paille": {
+   "color": [
+    0.9,
+    0.8,
+    0.38
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "huiles_fluides_l_violet": {
+   "color": [
+    0.34,
+    0.08,
+    0.52
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "huiles_fluides_l_clair": {
+   "color": [
+    0.88,
+    0.89,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  }
+ },
+ "pieces": [
+  {
+   "id": "huile_moteur",
+   "libelle": "Huile moteur",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ],
+   "canal": "Rechange indépendante (pétroliers et distributeurs), huile d'origine au réseau constructeur",
+   "sous_familles": [
+    "Grades SAE J300 : 0W-20, 0W-30, 5W-30, 5W-40 ; très basse viscosité 0W-16 ou 0W-8 sur des moteurs récents",
+    "ACEA A/B (ex. A3/B4, A7/B7) : moteurs sans post-traitement sensible aux cendres",
+    "ACEA C (C2 à C7) : faible teneur en cendres, compatibles filtre à particules et catalyseur",
+    "Homologation constructeur (norme propre à chaque constructeur, indiquée dans le carnet d'entretien)",
+    "Conditionnements 1 L, 4 à 5 L, fût d'atelier"
+   ],
+   "precision": "Essence et diesel uniquement : pas d'huile moteur sur un véhicule électrique. Trois critères à respecter ensemble : grade SAE (viscosité à froid « W », puis à chaud), séquence ACEA et homologation du constructeur. Modèles représentés : bidon de 5 L (5W-30, ACEA C3) et bidon de 1 L (0W-20, ACEA C5), donnés en exemple",
+   "qte": "Capacité du moteur, souvent 4 à 5 L avec le filtre",
+   "position": "Moteur (remplissage par le bouchon du couvre-culasse)",
+   "conseil": "Choisir d'abord l'homologation exigée par le constructeur, puis le grade ; vidange avec filtre à huile et joint de bouchon neufs ; ne pas mettre une huile ACEA A/B dans un moteur à filtre à particules qui exige une ACEA C.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_moteur5_corps();",
+     "mat": "huiles_fluides_graphite",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bidon 5 L"
+    },
+    {
+     "call": "hfl_moteur5_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bidon 5 L"
+    },
+    {
+     "call": "hfl_moteur5_couleur();",
+     "mat": "huiles_fluides_et_moteur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bidon 5 L"
+    },
+    {
+     "call": "hfl_moteur5_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bidon 5 L"
+    },
+    {
+     "call": "hfl_moteur5_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bidon 5 L"
+    },
+    {
+     "call": "hfl_moteur5_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      0,
+      0,
+      26
+     ],
+     "label": "Bidon 5 L : bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_moteur5_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      0,
+      0,
+      46
+     ],
+     "label": "Bidon 5 L : opercule scellé"
+    },
+    {
+     "call": "hfl_moteur5_bouchon();",
+     "mat": "huiles_fluides_et_moteur",
+     "explode": [
+      0,
+      0,
+      84
+     ],
+     "label": "Bidon 5 L : bouchon à visser"
+    },
+    {
+     "call": "hfl_moteur1_corps();",
+     "mat": "huiles_fluides_graphite",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Bidon 1 L"
+    },
+    {
+     "call": "hfl_moteur1_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Bidon 1 L"
+    },
+    {
+     "call": "hfl_moteur1_couleur();",
+     "mat": "huiles_fluides_et_moteur",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Bidon 1 L"
+    },
+    {
+     "call": "hfl_moteur1_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Bidon 1 L"
+    },
+    {
+     "call": "hfl_moteur1_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Bidon 1 L"
+    },
+    {
+     "call": "hfl_moteur1_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "Bidon 1 L : bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_moteur1_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "Bidon 1 L : opercule scellé"
+    },
+    {
+     "call": "hfl_moteur1_bouchon();",
+     "mat": "huiles_fluides_et_moteur",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "Bidon 1 L : bouchon à visser"
+    },
+    {
+     "call": "hfl_coupelles_v_moteur1();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_moteur1();",
+     "mat": "huiles_fluides_l_ambre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    }
+   ],
+   "num": 1
+  },
+  {
+   "id": "refroidissement",
+   "libelle": "Liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante (concentré ou prêt à l'emploi), liquide d'origine au réseau constructeur",
+   "sous_familles": [
+    "OAT (inhibiteurs organiques)",
+    "HOAT (organiques et inorganiques)",
+    "Si-OAT (organiques et silicates)",
+    "P-OAT / P-HOAT (avec phosphates)",
+    "Concentré, à diluer à l'eau déminéralisée",
+    "Prêt à l'emploi (protection indiquée sur l'emballage)"
+   ],
+   "precision": "Glycol et inhibiteurs de corrosion ; c'est la technologie d'inhibiteurs, et non la couleur, qui fixe la compatibilité. Toutes motorisations : sur un électrique, circuits de la batterie et de l'électronique de puissance avec le liquide du constructeur. Modèle représenté : bidon translucide de 5 L, niveau visible",
+   "qte": "Capacité du circuit (5 à 8 L sur une compacte thermique, souvent plus sur un électrique)",
+   "position": "Vase d'expansion",
+   "conseil": "Respecter la norme du constructeur et ne pas mélanger deux technologies ; diluer un concentré à l'eau déminéralisée (à 50 %, protection de l'ordre de -35 à -38 °C) ; purger l'air du circuit après remplissage.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_refroid_corps();",
+     "mat": "huiles_fluides_translucide",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_liquide();",
+     "mat": "huiles_fluides_l_refroidissement",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_couleur();",
+     "mat": "huiles_fluides_et_refroidissement",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_refroid_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      0,
+      0,
+      26
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_refroid_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      0,
+      0,
+      46
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_refroid_bouchon();",
+     "mat": "huiles_fluides_et_refroidissement",
+     "explode": [
+      0,
+      0,
+      84
+     ],
+     "label": "bouchon à visser"
+    }
+   ],
+   "num": 2
+  },
+  {
+   "id": "frein",
+   "libelle": "Liquide de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (flacons de 0,5 à 1 L, bidons d'atelier), liquide d'origine au réseau constructeur",
+   "sous_familles": [
+    "DOT 3 (base glycol)",
+    "DOT 4 (base glycol)",
+    "DOT 5.1 (base glycol)",
+    "DOT 5 (silicone) : à part, non miscible avec les autres"
+   ],
+   "precision": "Points d'ébullition minimaux sec / humide : DOT 3 205 / 140 °C, DOT 4 230 / 155 °C, DOT 5.1 260 / 180 °C ; les liquides glycol absorbent l'humidité de l'air. Toutes motorisations. Modèles représentés : flacon de 500 ml et flacon de DOT 5 silicone, à ne pas confondre. Fluide neuf : incolore à ambré pour les DOT 3, 4 et 5.1, violet pour le DOT 5",
+   "qte": "Environ 1 L pour une purge complète",
+   "position": "Réservoir du maître-cylindre",
+   "conseil": "Remplacer selon le plan d'entretien du constructeur (le liquide vieillit en absorbant l'eau) ; DOT 3, 4 et 5.1 sont miscibles entre eux, jamais avec du DOT 5 silicone ni avec un liquide minéral ; refermer aussitôt un flacon entamé.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_dot4_corps();",
+     "mat": "huiles_fluides_gris",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 4 (glycol)"
+    },
+    {
+     "call": "hfl_dot4_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 4 (glycol)"
+    },
+    {
+     "call": "hfl_dot4_couleur();",
+     "mat": "huiles_fluides_et_frein",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 4 (glycol)"
+    },
+    {
+     "call": "hfl_dot4_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 4 (glycol)"
+    },
+    {
+     "call": "hfl_dot4_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 4 (glycol)"
+    },
+    {
+     "call": "hfl_dot4_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "DOT 4 (glycol) : bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_dot4_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "DOT 4 (glycol) : opercule scellé"
+    },
+    {
+     "call": "hfl_dot4_bouchon();",
+     "mat": "huiles_fluides_noir",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "DOT 4 (glycol) : bouchon à visser"
+    },
+    {
+     "call": "hfl_coupelles_v_dot4();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_dot4();",
+     "mat": "huiles_fluides_l_paille",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_dot5_corps();",
+     "mat": "huiles_fluides_gris",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 5 silicone (à part, non miscible)"
+    },
+    {
+     "call": "hfl_dot5_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 5 silicone (à part, non miscible)"
+    },
+    {
+     "call": "hfl_dot5_couleur();",
+     "mat": "huiles_fluides_et_dot5",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 5 silicone (à part, non miscible)"
+    },
+    {
+     "call": "hfl_dot5_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 5 silicone (à part, non miscible)"
+    },
+    {
+     "call": "hfl_dot5_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "DOT 5 silicone (à part, non miscible)"
+    },
+    {
+     "call": "hfl_dot5_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "DOT 5 silicone (à part, non miscible) : bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_dot5_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "DOT 5 silicone (à part, non miscible) : opercule scellé"
+    },
+    {
+     "call": "hfl_dot5_bouchon();",
+     "mat": "huiles_fluides_et_dot5",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "DOT 5 silicone (à part, non miscible) : bouchon à visser"
+    },
+    {
+     "call": "hfl_coupelles_v_dot5();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_dot5();",
+     "mat": "huiles_fluides_l_violet",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    }
+   ],
+   "num": 3
+  },
+  {
+   "id": "boite_manuelle",
+   "libelle": "Huile de boîte de vitesses manuelle",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel"
+   ],
+   "canal": "Rechange indépendante (bidons de 1 L à bec, bidons d'atelier), huile d'origine au réseau constructeur",
+   "sous_familles": [
+    "API GL-4 (boîtes à synchroniseurs)",
+    "API GL-5 (ponts et renvois à couple conique)",
+    "Grades SAE J306 : 75W, 75W-80, 75W-90",
+    "Huile spécifique constructeur"
+   ],
+   "precision": "Classification API et grade de viscosité ; essence et diesel (pas de boîte de vitesses sur un électrique, voir huile de réducteur). Modèle représenté : bidon de 1 L (75W-80, API GL-4) avec bec verseur souple",
+   "qte": "Souvent 1,5 à 2,5 L",
+   "position": "Carter de boîte de vitesses",
+   "conseil": "GL-5 seulement si le constructeur l'autorise (additifs extrême pression agressifs pour certains synchroniseurs) ; remplir jusqu'au bord de l'orifice de remplissage, véhicule à plat ; bouchons et joints neufs.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_manuelle_corps();",
+     "mat": "huiles_fluides_graphite",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_manuelle_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_manuelle_couleur();",
+     "mat": "huiles_fluides_et_boite",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_manuelle_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_manuelle_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_manuelle_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_manuelle_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_manuelle_bouchon();",
+     "mat": "huiles_fluides_noir",
+     "explode": [
+      130,
+      0,
+      64
+     ],
+     "label": "Bec verseur souple à visser"
+    },
+    {
+     "call": "hfl_manuelle_pointe();",
+     "mat": "huiles_fluides_et_boite",
+     "explode": [
+      130,
+      0,
+      96
+     ],
+     "label": "Capuchon du bec"
+    },
+    {
+     "call": "hfl_coupelles_v_manuelle();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_manuelle();",
+     "mat": "huiles_fluides_l_miel",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    }
+   ],
+   "num": 4
+  },
+  {
+   "id": "boite_auto",
+   "libelle": "Huile de boîte automatique (ATF) et de boîte à double embrayage",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ],
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "sous_familles": [
+    "ATF pour boîte automatique à convertisseur",
+    "Fluide de boîte à variation continue (CVT)",
+    "Huile de boîte à double embrayage à bain d'huile (DCT)"
+   ],
+   "precision": "Fluide propre à chaque type de boîte (frottement des embrayages et des freins internes) : seule la spécification du constructeur fait foi ; essence, diesel et hybrides. Souvent teintée en rouge, mais la couleur n'indique pas la compatibilité. Modèle représenté : bidon de 1 L",
+   "qte": "Vidange partielle 3 à 4 L, plus en vidange complète par machine",
+   "position": "Boîte automatique ou à double embrayage",
+   "conseil": "Vidange avec filtre et joint de carter quand la boîte en a ; contrôle du niveau à chaud selon la procédure du constructeur (température souvent lue à l'outil de diagnostic).",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_auto_corps();",
+     "mat": "huiles_fluides_graphite",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_auto_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_auto_couleur();",
+     "mat": "huiles_fluides_et_atf",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_auto_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_auto_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_auto_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_auto_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_auto_bouchon();",
+     "mat": "huiles_fluides_et_atf",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "bouchon à visser"
+    },
+    {
+     "call": "hfl_coupelles_v_auto();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_auto();",
+     "mat": "huiles_fluides_l_rouge",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    }
+   ],
+   "num": 5,
+   "selon": {
+    "hybride": {
+     "libelle": "Huile de transaxe hybride",
+     "precision": "Lubrifie le train épicycloïdal et refroidit les deux machines électriques ; à la référence exacte du constructeur, car elle est au contact des bobinages. Sur un hybride à boîte automatique ou à double embrayage, c'est l'huile de cette boîte. Modèle représenté : bidon d'huile de type ATF",
+     "conseil": "Ne jamais remplacer par une huile de boîte générique. Contrôler le niveau et l'aspect à l'intervalle prévu par le constructeur ; une huile noircie ou chargée de particules demande un diagnostic du transaxe. Circuit haute tension consigné selon la procédure du constructeur avant toute ouverture."
+    }
+   }
+  },
+  {
+   "id": "reducteur_ve",
+   "libelle": "Huile de réducteur (véhicule électrique)",
+   "vendable": true,
+   "motorisations": [
+    "electrique"
+   ],
+   "canal": "Réseau constructeur ou rechange indépendante (fluides homologués), selon le véhicule",
+   "sous_familles": [
+    "Fluide de réducteur à faible viscosité",
+    "Fluide de transmission électrifiée en contact avec le moteur (propriétés diélectriques)"
+   ],
+   "precision": "Électrique uniquement. Faible viscosité (environ 5 à 6 mm²/s à 100 °C pour les fluides courants), propriétés diélectriques et compatibilité avec le cuivre quand le fluide refroidit aussi le moteur. Modèle représenté : bidon de 1 L",
+   "position": "Réducteur ou ensemble moteur-réducteur",
+   "qte": "Selon le constructeur",
+   "conseil": "Uniquement le fluide préconisé par le constructeur ; vidange selon le plan d'entretien, parfois prévue « à vie » ; consignation haute tension avant toute intervention sur l'ensemble moteur-réducteur.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_reducteur_corps();",
+     "mat": "huiles_fluides_blanc",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_reducteur_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_reducteur_couleur();",
+     "mat": "huiles_fluides_et_reducteur",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_reducteur_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_reducteur_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_reducteur_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_reducteur_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_reducteur_bouchon();",
+     "mat": "huiles_fluides_et_reducteur",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "bouchon à visser"
+    }
+   ],
+   "num": 6
+  },
+  {
+   "id": "direction",
+   "libelle": "Huile de direction assistée",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel"
+   ],
+   "canal": "Rechange indépendante, fluide d'origine au réseau constructeur",
+   "sous_familles": [
+    "Fluide hydraulique de direction (minéral ou synthétique selon le constructeur)",
+    "ATF utilisé en direction assistée (selon constructeur)"
+   ],
+   "precision": "Seulement sur les directions à assistance hydraulique ou électro-hydraulique ; beaucoup de véhicules récents, et les électriques, ont une assistance électrique sans fluide. Modèle représenté : bidon de 1 L",
+   "qte": "Environ 1 L",
+   "position": "Réservoir de direction assistée",
+   "conseil": "Ne jamais mélanger un fluide minéral et un fluide synthétique (les joints n'y résistent pas) ; contrôler le niveau selon le repère du réservoir (à froid ou à chaud).",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_direction_corps();",
+     "mat": "huiles_fluides_graphite",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_direction_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_direction_couleur();",
+     "mat": "huiles_fluides_et_direction",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_direction_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_direction_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_direction_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      130,
+      0,
+      22
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_direction_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_direction_bouchon();",
+     "mat": "huiles_fluides_et_direction",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "bouchon à visser"
+    }
+   ],
+   "num": 7
+  },
+  {
+   "id": "aus32",
+   "libelle": "Solution d'urée AUS 32 (ISO 22241)",
+   "vendable": true,
+   "motorisations": [
+    "diesel"
+   ],
+   "canal": "Rechange indépendante (bidons et vrac en station), conforme ISO 22241",
+   "sous_familles": [
+    "Bidon de 5 à 10 L avec bec verseur",
+    "Vrac à la pompe",
+    "Fût ou cuve d'atelier"
+   ],
+   "precision": "Diesel uniquement (catalyseur de réduction sélective des NOx). Urée de haute pureté à 32,5 % dans l'eau déminéralisée ; désignation normalisée AUS 32 (le nom commercial courant est une marque déposée). Modèle représenté : bidon translucide de 10 L, bec verseur flexible logé dans la face avant",
+   "qte": "Réservoir de 10 à 20 L environ selon le véhicule",
+   "position": "Réservoir d'urée (trappe à carburant ou coffre)",
+   "conseil": "Ne jamais diluer ni ajouter d'additif ; bec et goulotte propres (la moindre impureté pollue l'injecteur et le catalyseur) ; le produit gèle vers -11 °C et cristallise en séchant.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_aus32_corps();",
+     "mat": "huiles_fluides_translucide",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_liquide();",
+     "mat": "huiles_fluides_l_aus32",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_couleur();",
+     "mat": "huiles_fluides_et_aus32",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_aus32_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      0,
+      0,
+      26
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_aus32_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      0,
+      0,
+      46
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_aus32_bouchon();",
+     "mat": "huiles_fluides_et_aus32",
+     "explode": [
+      0,
+      0,
+      84
+     ],
+     "label": "bouchon à visser"
+    },
+    {
+     "call": "hfl_aus32_bec();",
+     "mat": "huiles_fluides_et_aus32",
+     "explode": [
+      55,
+      0,
+      0
+     ],
+     "label": "Bec verseur flexible (fourni)"
+    }
+   ],
+   "num": 8
+  },
+  {
+   "id": "lave_glace",
+   "libelle": "Liquide de lave-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (grande distribution et distributeurs)",
+   "sous_familles": [
+    "Été (anti-insectes)",
+    "Hiver (antigel, protection indiquée sur l'emballage)",
+    "Concentré ou prêt à l'emploi"
+   ],
+   "precision": "Toutes motorisations. Modèle représenté : bidon translucide de 5 L, prêt à l'emploi pour l'hiver",
+   "qte": "Réservoir de 2 à 5 L",
+   "position": "Réservoir de lave-glace",
+   "conseil": "En hiver, ne pas compléter avec de l'eau : le mélange perd sa protection contre le gel et peut geler gicleurs et pompe.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_lave_corps();",
+     "mat": "huiles_fluides_translucide",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_liquide();",
+     "mat": "huiles_fluides_l_lave_glace",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_couleur();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_lave_bague();",
+     "mat": "huiles_fluides_bague",
+     "explode": [
+      0,
+      0,
+      26
+     ],
+     "label": "bague d'inviolabilité"
+    },
+    {
+     "call": "hfl_lave_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      0,
+      0,
+      46
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_lave_bouchon();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "explode": [
+      0,
+      0,
+      84
+     ],
+     "label": "bouchon à visser"
+    },
+    {
+     "call": "hfl_lave_anse();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Anse de portage"
+    }
+   ],
+   "num": 9
+  },
+  {
+   "id": "frigorigene",
+   "libelle": "Fluide frigorigène de climatisation",
+   "vendable": true,
+   "canal": "Réservé aux ateliers dont le personnel détient l'attestation de manipulation des fluides frigorigènes (climatisation des véhicules)",
+   "sous_familles": [
+    "R1234yf (véhicules neufs depuis 2017)",
+    "R134a (véhicules plus anciens)",
+    "R744 (CO₂, quelques véhicules récents)"
+   ],
+   "precision": "Directive 2006/40/CE : fluide à potentiel de réchauffement global inférieur à 150 pour tous les véhicules neufs depuis 2017, d'où le R1234yf ; raccords de service différents selon le fluide. Toutes motorisations. Modèle représenté : bouteille rechargeable de R1234yf, robinet protégé par une collerette",
+   "qte": "Charge indiquée sur l'étiquette sous le capot",
+   "position": "Circuit de climatisation (station de charge)",
+   "conseil": "Récupération, tirage au vide, contrôle d'étanchéité puis charge à la station, à la quantité de l'étiquette ; jamais de mélange de fluides ni de « recharge » sans recherche de fuite.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_frigo_corps();",
+     "mat": "huiles_fluides_tole_laquee",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_frigo_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_frigo_couleur();",
+     "mat": "huiles_fluides_et_frigorigene",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_frigo_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_frigo_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_frigo_pied();",
+     "mat": "huiles_fluides_tole_laquee",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Pied"
+    },
+    {
+     "call": "hfl_frigo_collerette();",
+     "mat": "huiles_fluides_rouge_laque",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Collerette de protection du robinet"
+    },
+    {
+     "call": "hfl_frigo_vanne();",
+     "mat": "huiles_fluides_laiton",
+     "explode": [
+      0,
+      0,
+      130
+     ],
+     "label": "Robinet"
+    },
+    {
+     "call": "hfl_frigo_volant();",
+     "mat": "huiles_fluides_et_direction",
+     "explode": [
+      0,
+      0,
+      165
+     ],
+     "label": "Volant du robinet"
+    },
+    {
+     "call": "hfl_frigo_obturateur();",
+     "mat": "huiles_fluides_laiton",
+     "explode": [
+      48,
+      0,
+      130
+     ],
+     "label": "Bouchon de sortie"
+    }
+   ],
+   "num": 10
+  },
+  {
+   "id": "huile_compresseur",
+   "libelle": "Huile de compresseur de climatisation",
+   "vendable": true,
+   "canal": "Réservé aux ateliers de climatisation (station compatible avec les compresseurs électriques)",
+   "sous_familles": [
+    "PAG (compresseurs entraînés par courroie), viscosités ISO 46, 100…",
+    "POE (compresseurs électriques haute tension : isolante)",
+    "Traceur UV de recherche de fuite"
+   ],
+   "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de PAG 46",
+   "qte": "Quantité retirée à la récupération, ou selon le constructeur",
+   "position": "Circuit de climatisation (compresseur)",
+   "conseil": "Réinjecter la quantité d'huile retirée ; sur compresseur électrique, station dédiée ou rincée (pas de PAG résiduel) et huile du constructeur uniquement.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_comp_corps();",
+     "mat": "huiles_fluides_alu",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_comp_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_comp_couleur();",
+     "mat": "huiles_fluides_et_compresseur",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_comp_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hfl_comp_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "hfl_comp_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "explode": [
+      130,
+      0,
+      38
+     ],
+     "label": "opercule scellé"
+    },
+    {
+     "call": "hfl_comp_bouchon();",
+     "mat": "huiles_fluides_noir",
+     "explode": [
+      130,
+      0,
+      70
+     ],
+     "label": "bouchon à visser"
+    },
+    {
+     "call": "hfl_coupelles_v_comp();",
+     "mat": "huiles_fluides_verre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_coupelles_f_comp();",
+     "mat": "huiles_fluides_l_clair",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "label": "Couleur du fluide neuf (indicative)"
+    },
+    {
+     "call": "hfl_comp_ve_texte();",
+     "mat": "huiles_fluides_encre",
+     "explode": [
+      130,
+      0,
+      0
+     ],
+     "motorisations": [
+      "electrique",
+      "hybride"
+     ]
+    }
+   ],
+   "num": 11,
+   "selon": {
+    "electrique": {
+     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
+    },
+    "hybride": {
+     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
+    }
+   }
+  },
+  {
+   "id": "presentoir",
+   "libelle": "Présentoir d'atelier (contexte)",
+   "vendable": false,
+   "precision": "Deux niveaux : grands bidons et bouteille en haut, flacons devant ; le bidon de 10 L reste au sol",
+   "position": "Magasin ou atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hfl_presentoir_haut();",
+     "mat": "huiles_fluides_presentoir"
+    },
+    {
+     "call": "hfl_presentoir_bas();",
+     "mat": "huiles_fluides_presentoir",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    }
+   ],
+   "num": 12,
+   "contexte": true
+  }
+ ],
+ "sources": [
+  "ACEA, séquences d'huiles 2023 (moteurs légers) : https://www.acea.auto/publication/acea-oil-sequences-2023/",
+  "ACEA 2023, nouvelle catégorie C7 (additiviers) : https://360.lubrizol.com/2023/ACEA-Announces-2023-Update-to-Oil-Sequences-for-Light-Duty-Engines",
+  "Liquide de frein, points d'ébullition (49 CFR 571.116) : https://www.law.cornell.edu/cfr/text/49/571.116",
+  "Liquide de frein DOT 5.1, valeurs minimales et non-miscibilité avec le silicone (fiche technique) : https://www.hella.com/techworld/cz/ti/pdf/oil-pressure-switch/brake-fluid.pdf",
+  "AUS 32, ISO 22241 et marque déposée : https://www.vda.de/en/topics/innovations/emission-reduction/adblue",
+  "AUS 32, composition 32,5 % (fiche d'essais) : https://www.sgs.com/-/media/sgscorp/documents/corporate/brochures/sgs_ogc_adblue_a4_fr_v4_335_lr.cdn.fr-DZ.pdf",
+  "Directive 2006/40/CE (résumé EUR-Lex) : https://eur-lex.europa.eu/summary/EN/l24280",
+  "Directive 2006/40/CE, art. 5 (véhicules neufs, 1er janvier 2017) : https://www.legislation.gov.uk/eudr/2006/40/article/5",
+  "Certification des personnes pour la climatisation des véhicules : https://www.francecompetences.fr/recherche/rs/7911",
+  "Huile POE et compresseurs électriques (équipementier) : https://www.delphiautoparts.com/apac/mom/how-to/article/ev-and-hybrid-car-air-conditioning-service-a-full-guide-to-ac-maintenance",
+  "Huile PAG conductrice, compresseurs hybrides : https://www.aa1car.com/library/pagoil.htm",
+  "Technologies de liquide de refroidissement (OAT, Si-OAT, dilution) : https://lubricants.repsol.com/content/dam/repsol-corporate/fr/productos-y-servicios/lubricantes-documentos/guard-refrigerante-organico-si-oat-mq-50_FR.pdf",
+  "Fluides de réducteur de véhicule électrique (fiche technique) : https://lubricants.repsol.com/content/dam/repsol-lubricantes/fr/productos-y-servicios/lubricantes-documentos/ev-fluids-drive-atf.pdf"
+ ]
+}

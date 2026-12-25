@@ -1,0 +1,1098 @@
+{
+ "id": "pont_elevateur",
+ "titre": "Pont élévateur",
+ "scad": "pont_elevateur.scad",
+ "camera": [
+  -1,
+  -1.15,
+  0.5
+ ],
+ "materiaux": {
+  "pe_bleu": {
+   "color": [
+    0.03,
+    0.16,
+    0.36
+   ],
+   "metalness": 0.15,
+   "roughness": 0.38
+  },
+  "pe_gris": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.25,
+   "roughness": 0.42
+  },
+  "pe_sombre": {
+   "color": [
+    0.075,
+    0.08,
+    0.09
+   ],
+   "metalness": 0.2,
+   "roughness": 0.45
+  },
+  "pe_acier": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "pe_chrome": {
+   "color": [
+    0.86,
+    0.87,
+    0.89
+   ],
+   "metalness": 1,
+   "roughness": 0.12
+  },
+  "pe_jaune": {
+   "color": [
+    0.85,
+    0.58,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "pe_noir": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "pe_gomme": {
+   "color": [
+    0.035,
+    0.035,
+    0.037
+   ],
+   "metalness": 0,
+   "roughness": 0.82
+  },
+  "pe_rouge": {
+   "color": [
+    0.55,
+    0.02,
+    0.02
+   ],
+   "metalness": 0.05,
+   "roughness": 0.38
+  },
+  "pe_vert": {
+   "color": [
+    0.03,
+    0.4,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "pe_bronze": {
+   "color": [
+    0.72,
+    0.47,
+    0.2
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "pe_moteur": {
+   "color": [
+    0.16,
+    0.2,
+    0.25
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45
+  },
+  "pe_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "pe_zinc": {
+   "color": [
+    0.68,
+    0.68,
+    0.66
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "pe_armoire": {
+   "color": [
+    0.5,
+    0.52,
+    0.55
+   ],
+   "metalness": 0.15,
+   "roughness": 0.4
+  },
+  "pe_ecran": {
+   "color": [
+    0.1,
+    0.35,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "lueur": [
+    0.1,
+    0.7,
+    0.3
+   ]
+  }
+ },
+ "sources": [
+  "Cotes, capacité, temps de levée, bagues et cliquet : brochure « ponts à doubles ciseaux » 3,0 et 3,5 t, https://ravaglioli.com/wp-content/uploads/brb_media/00550395_double-scissor-lifts-rav518-rav535-br-fr-2025-10-screen.pdf",
+  "Cotes, sol, huile, commandes, entretien : notice d'un pont double ciseaux 3,5 t, https://www.clas.com/media/pdf/manuals/PE%206004M_NO_A.pdf",
+  "Vérification périodique de 12 mois : https://lorraine.msa.fr/lfp/documents/98910/101660182/Fiche+-+La+v%C3%A9rification+des+engins+et+accessoires+de+levage.pdf",
+  "Norme des ponts élévateurs : https://standards.iteh.ai/catalog/standards/cen/1e1ecf22-75d2-4fe1-8193-103b5b4b1b0e/en-1493-2022"
+ ],
+ "pieces": [
+  {
+   "id": "pont",
+   "num": 1,
+   "libelle": "Pont élévateur à double ciseaux",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage ; pose et mise en service par un installateur",
+   "sous_familles": [
+    "À ciseaux, posé au sol ou encastré",
+    "À deux colonnes, bras asymétriques ou symétriques",
+    "À quatre colonnes, chemins de roulement (géométrie, contrôle)",
+    "À ciseaux à chemins de roulement, avec levage auxiliaire",
+    "Mobile à ciseaux, faible levée (pneumatiques, freins)",
+    "À vérins enterrés"
+   ],
+   "precision": "Soulève le véhicule par le bas de caisse : les roues pendent, les quatre côtés restent libres. Ordre de grandeur pour cette famille : 3 à 3,5 t, levée de 1,9 à 2 m en 30 à 40 s, 100 à 105 mm replié. Norme de construction : EN 1493. Modèle représenté : 3,5 t, plateaux de 1 420 mm plus deux rallonges, largeur 610 mm, écart 800 mm, montré à 1,30 m",
+   "qte": "1",
+   "position": "Au sol, avec environ 1 m libre autour et 4 m de hauteur sous plafond",
+   "conseil": "Vérification générale périodique tous les 12 mois par une personne compétente, rapport conservé (arrêté du 1er mars 2004). Avant chaque levée : poids sous la capacité, véhicule centré, tampons sous les points de levage du constructeur. Lever de quelques centimètres, contrôler l'assise, puis monter. Descendre sur le cliquet avant de passer dessous. Personne dans la zone pendant le mouvement. La dépose d'un organe lourd déplace le centre de gravité : ajouter une chandelle.",
+   "associees": [
+    "tampons",
+    "pupitre",
+    "verins"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pe_tout_plateau();",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_tout_bras();",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_tout_axes();",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_tout_sombre();",
+     "mat": "pe_sombre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_tout_rouge();",
+     "mat": "pe_rouge",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_g() pt_hachures(PE_H);",
+     "mat": "pe_jaune",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_tampons(1);",
+     "mat": "pe_gomme",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_larmes(1);",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_larmes_r(1, -1);",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    },
+    {
+     "call": "pe_larmes_r(1, 1);",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Chemin gauche, assemblé"
+    }
+   ],
+   "ancre": [
+    300,
+    705,
+    1300
+   ]
+  },
+  {
+   "id": "tampons",
+   "num": 2,
+   "libelle": "Tampon de levage en caoutchouc",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage",
+   "sous_familles": [
+    "Bloc rainuré, plusieurs hauteurs",
+    "Tampon à encoche pour bas de caisse à arête",
+    "Rehausse empilable pour utilitaire ou 4×4",
+    "Tampon rond pour bras de pont à colonnes"
+   ],
+   "precision": "Interposé entre le plateau et le point de levage : il répartit l'effort, protège la tôle et empêche le glissement. Hauteur selon la garde au sol. Modèle représenté : 130 × 110 × 60 mm",
+   "qte": "4",
+   "position": "Sur le plateau, sous les quatre points de levage prévus par le constructeur",
+   "conseil": "Remplacer un tampon fendu, durci, gras ou écrasé : le véhicule peut glisser. Jamais de cale en bois ni de pile improvisée. Véhicule électrique : appui sur les seuls points prévus, jamais sous la batterie.",
+   "associees": [
+    "pont",
+    "plateau"
+   ],
+   "explode": [
+    0,
+    0,
+    1180
+   ],
+   "geo": [
+    {
+     "call": "pe_tampons(-1);",
+     "mat": "pe_gomme",
+     "explode": [
+      0,
+      0,
+      1180
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plateau",
+   "num": 3,
+   "libelle": "Plateau de levage",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Plateau en tôle larmée",
+    "Plateau à rallonge coulissante",
+    "Plateau encastré à fleur de sol"
+   ],
+   "precision": "Porte les tampons et guide les patins du haut dans ses rails. Modèle représenté : tôle larmée de 8 mm, 1 420 × 610 mm, retombées latérales de rigidité",
+   "qte": "2",
+   "position": "Au sommet des ciseaux",
+   "conseil": "Contrôler planéité, soudures et rails. Un plateau voilé ou réparé hors procédure du fabricant met le pont hors service.",
+   "associees": [
+    "rallonges",
+    "patins"
+   ],
+   "explode": [
+    0,
+    0,
+    960
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_plateau(PE_H);",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      960
+     ]
+    },
+    {
+     "call": "pe_larmes(-1);",
+     "mat": "pe_bleu",
+     "explode": [
+      0,
+      0,
+      960
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rallonges",
+   "num": 4,
+   "libelle": "Rallonge rabattable, rampe d'accès",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Rallonge rabattable articulée",
+    "Rampe additionnelle pour véhicule surbaissé"
+   ],
+   "precision": "Baissée, elle sert de rampe d'accès au pont replié ; relevée, elle allonge l'appui pour un empattement long. Modèle représenté : 265 mm de chaque côté, relevée",
+   "qte": "4",
+   "position": "Aux deux extrémités de chaque plateau",
+   "conseil": "Contrôler l'axe d'articulation et le verrouillage en position relevée avant d'y placer un tampon.",
+   "associees": [
+    "plateau"
+   ],
+   "explode": [
+    -230,
+    0,
+    960
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_rallonge(PE_H, -1);",
+     "mat": "pe_bleu",
+     "explode": [
+      -230,
+      0,
+      960
+     ]
+    },
+    {
+     "call": "pe_d() pt_rallonge(PE_H, 1);",
+     "mat": "pe_bleu",
+     "explode": [
+      230,
+      0,
+      960
+     ]
+    },
+    {
+     "call": "pe_larmes_r(-1, -1);",
+     "mat": "pe_bleu",
+     "explode": [
+      -230,
+      0,
+      960
+     ]
+    },
+    {
+     "call": "pe_larmes_r(-1, 1);",
+     "mat": "pe_bleu",
+     "explode": [
+      230,
+      0,
+      960
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bras",
+   "num": 5,
+   "libelle": "Bras de ciseaux",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Bras extérieur",
+    "Bras intérieur",
+    "Paire de bras avec bagues montées"
+   ],
+   "precision": "Deux étages de bras croisés : chaque étage monte de la moitié de la course, d'où une grande levée pour un pont court. Bras et plateau restent parallèles au sol par construction. Modèle représenté : entraxe 1 340 mm",
+   "qte": "8 par chemin",
+   "position": "Entre le châssis et le plateau",
+   "conseil": "Chercher fissures aux soudures, bras plié et jeu aux pivots, pont vide puis chargé. Ne jamais redresser ni souder un bras. Garder les bandes jaunes visibles : risque d'écrasement.",
+   "associees": [
+    "axes",
+    "patins"
+   ],
+   "explode": [
+    0,
+    0,
+    600
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_bras(PE_H, 1);",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      600
+     ],
+     "label": "Étage du haut"
+    },
+    {
+     "call": "pe_d() pt_bras(PE_H, 0);",
+     "mat": "pe_gris",
+     "explode": [
+      0,
+      0,
+      200
+     ],
+     "label": "Étage du bas"
+    },
+    {
+     "call": "pe_d() pt_hachures(PE_H);",
+     "mat": "pe_jaune",
+     "explode": [
+      0,
+      0,
+      200
+     ],
+     "label": "Étage du bas"
+    }
+   ]
+  },
+  {
+   "id": "axes",
+   "num": 6,
+   "libelle": "Axe de pivot et bague",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Axe avec arrêt en translation",
+    "Bague autolubrifiante",
+    "Bague à graisser",
+    "Kit axes et bagues"
+   ],
+   "precision": "Les axes en acier tournent dans des bagues, autolubrifiantes ou à graisser selon le pont. Modèle représenté : axes Ø 37 mm, bagues à collerette",
+   "qte": "1 jeu par chemin",
+   "position": "À chaque croisement et à chaque bout de bras",
+   "conseil": "Jeu, bruit ou poussière métallique au pivot : remplacer axe et bagues ensemble. Bagues à graisser : suivre l'intervalle du fabricant.",
+   "associees": [
+    "bras"
+   ],
+   "explode": [
+    0,
+    -420,
+    400
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_axes(PE_H);",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      -420,
+      400
+     ],
+     "label": "Axes"
+    },
+    {
+     "call": "pe_d() pt_bagues(PE_H);",
+     "mat": "pe_bronze",
+     "explode": [
+      0,
+      -560,
+      400
+     ],
+     "label": "Bagues"
+    }
+   ]
+  },
+  {
+   "id": "patins",
+   "num": 7,
+   "libelle": "Patin de glissement",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Bloc coulissant en bronze ou polymère",
+    "Galet sur roulement"
+   ],
+   "precision": "Quand le pont monte, les pieds des ciseaux se rapprochent : un côté pivote sur place, l'autre coulisse sur ses patins, en bas dans le châssis et en haut sous le plateau. Certains ponts ont des galets",
+   "qte": "4 par chemin",
+   "position": "Extrémités mobiles des bras",
+   "conseil": "Rails propres et lubrifiés. Mouvement par à-coups ou plateau penché : contrôler l'usure des patins et l'état des rails.",
+   "associees": [
+    "bras",
+    "chassis"
+   ],
+   "explode": [
+    180,
+    0,
+    800
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_patins(PE_H, true);",
+     "mat": "pe_bronze",
+     "explode": [
+      180,
+      0,
+      800
+     ]
+    },
+    {
+     "call": "pe_d() pt_patins(PE_H, false);",
+     "mat": "pe_bronze",
+     "explode": [
+      260,
+      0,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verins",
+   "num": 8,
+   "libelle": "Vérin hydraulique de levage",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; pochette de joints chez les spécialistes de l'hydraulique",
+   "sous_familles": [
+    "Vérin maître",
+    "Vérin esclave",
+    "Pochette de joints de vérin",
+    "Clapet de sécurité (parachute) de vérin"
+   ],
+   "precision": "Pousse l'étage du haut depuis l'étage du bas. Un clapet arrête la descente si un flexible se rompt. La synchronisation des deux chemins est hydraulique (vérin maître qui alimente le vérin de l'autre côté) ou surveillée par cellules. Modèle représenté : deux vérins par chemin, course de 780 mm environ",
+   "qte": "2 par chemin",
+   "position": "Entre les bras du bas et ceux du haut",
+   "conseil": "Suintement à la tige, descente lente en charge ou plateaux décalés : contrôler joints, clapet et purge. Tige rayée ou piquée : remplacer le vérin, un joint neuf n'y tiendra pas. Déposer pont vide, mécaniquement calé, circuit sans pression.",
+   "associees": [
+    "flexibles",
+    "centrale",
+    "cliquet"
+   ],
+   "explode": [
+    -120,
+    -700,
+    40
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_verin_corps(PE_H);",
+     "mat": "pe_sombre",
+     "explode": [
+      -120,
+      -700,
+      40
+     ],
+     "label": "Corps de vérin"
+    },
+    {
+     "call": "pe_d() pt_verin_tige(PE_H);",
+     "mat": "pe_chrome",
+     "explode": [
+      80,
+      -700,
+      280
+     ],
+     "label": "Tige et tête"
+    },
+    {
+     "call": "pe_d() pt_verin_tete(PE_H);",
+     "mat": "pe_sombre",
+     "explode": [
+      80,
+      -700,
+      280
+     ],
+     "label": "Tige et tête"
+    },
+    {
+     "call": "pe_d() pt_traverses(PE_H);",
+     "mat": "pe_acier",
+     "explode": [
+      0,
+      -350,
+      150
+     ],
+     "label": "Axes d'attache"
+    }
+   ]
+  },
+  {
+   "id": "cliquet",
+   "num": 9,
+   "libelle": "Crémaillère et cliquet de sécurité",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Crémaillère",
+    "Cliquet",
+    "Vérin pneumatique de déverrouillage",
+    "Électrovanne d'air"
+   ],
+   "precision": "Sécurité mécanique : à la montée, le cliquet saute de dent en dent ; à l'arrêt, le pont redescend de quelques millimètres et repose sur la crémaillère, sans compter sur l'huile. Pour descendre, un petit vérin à air soulève le cliquet",
+   "qte": "1 par chemin",
+   "position": "Le long d'un vérin, sur chaque chemin",
+   "conseil": "Écouter les deux cliquets à la montée : ils doivent s'enclencher ensemble. Contrôler dents, ressort et retour du cliquet, pression d'air. Ne jamais neutraliser le cliquet ni travailler sous un pont tenu par la seule hydraulique.",
+   "associees": [
+    "verins",
+    "pupitre"
+   ],
+   "explode": [
+    -330,
+    -760,
+    60
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_cremaillere(PE_H);",
+     "mat": "pe_alu",
+     "explode": [
+      -330,
+      -760,
+      60
+     ],
+     "label": "Crémaillère"
+    },
+    {
+     "call": "pe_d() pt_cliquet(PE_H);",
+     "mat": "pe_rouge",
+     "explode": [
+      -430,
+      -760,
+      260
+     ],
+     "label": "Cliquet"
+    },
+    {
+     "call": "pe_d() pt_verin_air(PE_H);",
+     "mat": "pe_alu",
+     "explode": [
+      -560,
+      -760,
+      330
+     ],
+     "label": "Vérin pneumatique et son équerre"
+    }
+   ]
+  },
+  {
+   "id": "chassis",
+   "num": 10,
+   "libelle": "Châssis et chevilles d'ancrage",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; chevilles en fourniture professionnelle",
+   "sous_familles": [
+    "Châssis posé au sol",
+    "Cadre d'encastrement",
+    "Chevilles mécaniques",
+    "Scellement chimique"
+   ],
+   "precision": "Répartit la charge sur la dalle. Ordre de grandeur demandé par une notice : béton de 150 mm au moins, sol plan à 5 mm près. Modèle représenté : huit chevilles M16 par chemin",
+   "qte": "1 par chemin",
+   "position": "Au sol",
+   "conseil": "Suivre l'épaisseur, la qualité de béton et le couple donnés par le fabricant. Contrôler le serrage des chevilles à chaque vérification. Cheville qui tourne ou béton fissuré : pont arrêté.",
+   "associees": [
+    "patins"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pe_d() pt_chassis();",
+     "mat": "pe_sombre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Châssis"
+    },
+    {
+     "call": "pe_d() pt_chevilles();",
+     "mat": "pe_zinc",
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "label": "Chevilles"
+    }
+   ]
+  },
+  {
+   "id": "pupitre",
+   "num": 11,
+   "libelle": "Pupitre de commande",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Pupitre complet",
+    "Bouton de montée, de descente, d'appui sur sécurité",
+    "Arrêt d'urgence",
+    "Interrupteur général cadenassable",
+    "Carte ou relais de commande"
+   ],
+   "precision": "Commande à action maintenue : relâcher le bouton arrête le mouvement. Boutons de montée, de descente et de pose sur le cliquet, arrêt d'urgence, interrupteur général ; signal sonore en fin de descente. Alimentation 230 V ou 400 V triphasée selon le modèle",
+   "qte": "1",
+   "position": "À côté du pont, hors de la zone de levage, avec vue sur le véhicule",
+   "conseil": "Essayer l'arrêt d'urgence et le relâchement des boutons. Couper et cadenasser l'interrupteur général avant d'ouvrir. Réservé à un électricien habilité.",
+   "associees": [
+    "centrale",
+    "cellules"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_armoire();",
+     "mat": "pe_armoire",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Armoire"
+    },
+    {
+     "call": "pt_socle();",
+     "mat": "pe_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Armoire"
+    },
+    {
+     "call": "pt_facade();",
+     "mat": "pe_noir",
+     "explode": [
+      -160,
+      0,
+      60
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "pt_boutons_noirs();",
+     "mat": "pe_sombre",
+     "explode": [
+      -240,
+      0,
+      60
+     ],
+     "label": "Boutons"
+    },
+    {
+     "call": "pt_bouton_jaune();",
+     "mat": "pe_jaune",
+     "explode": [
+      -240,
+      0,
+      60
+     ],
+     "label": "Boutons"
+    },
+    {
+     "call": "pt_bouton_vert();",
+     "mat": "pe_vert",
+     "explode": [
+      -240,
+      0,
+      60
+     ],
+     "label": "Boutons"
+    },
+    {
+     "call": "pt_bouton_rouge();",
+     "mat": "pe_rouge",
+     "explode": [
+      -240,
+      0,
+      60
+     ],
+     "label": "Boutons"
+    },
+    {
+     "call": "pt_afficheur();",
+     "mat": "pe_ecran",
+     "explode": [
+      -240,
+      0,
+      60
+     ],
+     "label": "Boutons"
+    },
+    {
+     "call": "pt_porte();",
+     "mat": "pe_armoire",
+     "explode": [
+      -820,
+      0,
+      0
+     ],
+     "label": "Porte"
+    }
+   ]
+  },
+  {
+   "id": "centrale",
+   "num": 12,
+   "libelle": "Centrale hydraulique",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ; huile en fourniture professionnelle",
+   "sous_familles": [
+    "Groupe moteur et pompe",
+    "Électrovanne de descente",
+    "Limiteur de pression",
+    "Réservoir, filtre, huile hydraulique"
+   ],
+   "precision": "Moteur électrique, pompe à engrenages, réservoir et bloc de valves. Ordre de grandeur : 2,2 à 2,6 kW et une douzaine de litres d'huile. Le limiteur de pression empêche de lever plus que la capacité ; une vis de secours permet de descendre sans courant",
+   "qte": "1",
+   "position": "Dans le pupitre",
+   "conseil": "Niveau et vidange pont replié, huile de la viscosité demandée (souvent ISO VG 46), une fois par an sur certains modèles. Mousse, bruit ou levée lente : niveau, aspiration, filtre. Ne pas dérégler le limiteur de pression.",
+   "associees": [
+    "pupitre",
+    "flexibles"
+   ],
+   "explode": [
+    -420,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "pt_moteur();",
+     "mat": "pe_moteur",
+     "explode": [
+      -420,
+      0,
+      120
+     ],
+     "label": "Moteur"
+    },
+    {
+     "call": "pt_pompe();",
+     "mat": "pe_alu",
+     "explode": [
+      -420,
+      0,
+      0
+     ],
+     "label": "Pompe et bloc de valves"
+    },
+    {
+     "call": "pt_manometre();",
+     "mat": "pe_zinc",
+     "explode": [
+      -520,
+      0,
+      0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "pt_reservoir();",
+     "mat": "pe_sombre",
+     "explode": [
+      -420,
+      0,
+      -60
+     ],
+     "label": "Réservoir"
+    }
+   ]
+  },
+  {
+   "id": "flexibles",
+   "num": 13,
+   "libelle": "Flexible hydraulique et protection au sol",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage ou atelier de flexibles hydrauliques",
+   "sous_familles": [
+    "Flexible haute pression serti",
+    "Raccord et joint",
+    "Tuyau d'air du cliquet",
+    "Goulotte de protection au sol"
+   ],
+   "precision": "Relient la centrale aux vérins ; la goulotte les protège du passage des roues et des chariots. Longueur, diamètre et pression de service marqués sur le flexible",
+   "qte": "1 jeu",
+   "position": "Du pupitre aux deux châssis, sous la goulotte",
+   "conseil": "Craquelure, cloque, armature visible ou suintement : remplacer par un flexible de même pression. Ne jamais chercher une fuite à la main : un jet d'huile sous pression traverse la peau. Purger puis vérifier que les plateaux montent ensemble.",
+   "associees": [
+    "verins",
+    "centrale"
+   ],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "pt_flexibles(PE_H);",
+     "mat": "pe_noir",
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "label": "Flexibles"
+    },
+    {
+     "call": "pt_goulotte();",
+     "mat": "pe_jaune",
+     "explode": [
+      0,
+      0,
+      170
+     ],
+     "label": "Goulotte"
+    }
+   ]
+  },
+  {
+   "id": "cellules",
+   "num": 14,
+   "libelle": "Cellule photoélectrique et fin de course",
+   "vendable": true,
+   "canal": "Réseau du fabricant du pont ou distributeurs d'équipement de garage",
+   "sous_familles": [
+    "Cellule photoélectrique de synchronisation",
+    "Interrupteur de fin de course haut",
+    "Interrupteur de fin de course bas"
+   ],
+   "precision": "La cellule compare la hauteur des deux plateaux et arrête le pont s'ils se décalent. Le fin de course bas stoppe la descente à 200 ou 300 mm du sol : l'opérateur vérifie que rien ne dépasse, puis termine en maintenant le bouton, signal sonore en marche",
+   "qte": "1 paire",
+   "position": "Sous les plateaux, face à face ; au pied du ciseau pour le fin de course",
+   "conseil": "Pont arrêté sans raison : nettoyer les cellules et contrôler leur alignement avant tout démontage. Ne pas ponter un capteur.",
+   "associees": [
+    "pupitre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_cellules(PE_H);",
+     "mat": "pe_jaune",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Cellules"
+    },
+    {
+     "call": "pt_fin_course();",
+     "mat": "pe_rouge",
+     "explode": [
+      0,
+      -150,
+      120
+     ],
+     "label": "Fin de course"
+    }
+   ]
+  },
+  {
+   "id": "traverses",
+   "num": 15,
+   "libelle": "Traverse pour véhicule à châssis",
+   "vendable": true,
+   "canal": "Distributeurs d'équipement et d'outillage de garage",
+   "sous_familles": [
+    "Traverse à tampons réglables, 4×4 et utilitaires",
+    "Rehausse de tampon"
+   ],
+   "precision": "Accessoire : posée en travers des deux plateaux, elle atteint les longerons d'un véhicule à châssis séparé. Tampons coulissants et réglables en hauteur",
+   "qte": "2 (accessoire)",
+   "position": "En travers des deux plateaux",
+   "conseil": "Respecter la charge marquée sur la traverse. Placer les tampons sous les longerons, à égale distance du milieu, et vérifier que rien ne touche le bas de caisse.",
+   "associees": [
+    "tampons"
+   ],
+   "explode": [
+    620,
+    0,
+    420
+   ],
+   "geo": [
+    {
+     "call": "pt_traverse(PE_H, 330);",
+     "mat": "pe_jaune",
+     "explode": [
+      620,
+      0,
+      420
+     ],
+     "label": "Traverse",
+     "variante": true
+    },
+    {
+     "call": "pt_traverse_tampons(PE_H, 330);",
+     "mat": "pe_gomme",
+     "explode": [
+      620,
+      0,
+      460
+     ],
+     "label": "Tampons",
+     "variante": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1289 @@
+{
+ "id": "refroidissement",
+ "titre": "Circuit de refroidissement",
+ "scad": "refroidissement.scad",
+ "camera": [
+  0.55,
+  -0.8,
+  0.62
+ ],
+ "materiaux": {
+  "refroidissement_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "refroidissement_plastique_noir": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "refroidissement_plastique_gris": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "refroidissement_plastique_blanc": {
+   "color": [
+    0.86,
+    0.86,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "refroidissement_vase": {
+   "color": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.28,
+   "opacity": 0.34
+  },
+  "refroidissement_connecteur": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "refroidissement_ailettes": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.46
+  },
+  "refroidissement_bloc": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  },
+  "refroidissement_froid": {
+   "color": [
+    0.16,
+    0.44,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.42
+  },
+  "refroidissement_chaud": {
+   "color": [
+    0.9,
+    0.3,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.42
+  },
+  "refroidissement_liquide_vase": {
+   "color": [
+    0.85,
+    0.08,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.25
+  },
+  "refroidissement_reperes": {
+   "color": [
+    0.1,
+    0.1,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "refroidissement_alu_moule": {
+   "color": [
+    0.72,
+    0.73,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.46
+  },
+  "refroidissement_inox": {
+   "color": [
+    0.74,
+    0.74,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.26
+  },
+  "refroidissement_laiton": {
+   "color": [
+    0.83,
+    0.66,
+    0.36
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "refroidissement_cire": {
+   "color": [
+    0.93,
+    0.92,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "refroidissement_mousse": {
+   "color": [
+    0.09,
+    0.09,
+    0.095
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "refroidissement_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "refroidissement_joint": {
+   "color": [
+    0.1,
+    0.22,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  }
+ },
+ "pieces": [
+  {
+   "id": "vase_bouchon",
+   "num": 1,
+   "libelle": "Bouchon, réservoir de liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bouchon taré à soupapes",
+    "Bouchon sans soupape",
+    "Vissé ou à baïonnette"
+   ],
+   "precision": "Pression de tarage gravée sur le bouchon (1 à 1,5 bar courant). Modèle représenté : vissé, soupapes de pression et de dépression dans le corps central, joint torique, Ø 57 mm",
+   "qte": "1",
+   "position": "Sur le vase d'expansion",
+   "conseil": "Ne jamais l'ouvrir moteur chaud. Une soupape qui fuit fait baisser le niveau et chauffer le moteur : se contrôle au testeur de pression, se remplace au moindre doute.",
+   "associees": [
+    "vase_expansion"
+   ],
+   "explode": [
+    0,
+    -70,
+    78
+   ],
+   "geo": [
+    {
+     "call": "rf_vase_bouchon();",
+     "mat": "refroidissement_plastique_noir"
+    },
+    {
+     "call": "rf_vase_bouchon_soupape();",
+     "mat": "refroidissement_plastique_gris"
+    },
+    {
+     "call": "rf_vase_bouchon_joint();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "colliers",
+   "num": 2,
+   "libelle": "Collier de serrage (durite)",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en boîte)",
+   "sous_familles": [
+    "À vis sans fin",
+    "Élastique (à oreilles ou à bande)",
+    "À sertir",
+    "Agrafe de raccord rapide"
+   ],
+   "precision": "Au diamètre extérieur de la durite. Modèle représenté : à vis, bande de 9 mm (durites de radiateur) ; élastiques à oreilles (petites durites)",
+   "qte": "14 (2 par durite)",
+   "position": "Aux deux extrémités de chaque durite",
+   "conseil": "Remplacer les colliers avec la durite : un collier élastique fatigué ne serre plus, un collier à vis trop serré entaille le caoutchouc.",
+   "associees": [
+    "durite_superieure",
+    "durite_inferieure",
+    "durites_vase",
+    "durites_chauffage",
+    "conduite_eau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rf_colliers_superieure();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      95,
+      20,
+      120
+     ],
+     "label": "Colliers de la durite supérieure (×2, à vis)"
+    },
+    {
+     "call": "rf_colliers_inferieure();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      80,
+      -20,
+      -90
+     ],
+     "label": "Colliers de la durite inférieure (×2, à vis)"
+    },
+    {
+     "call": "rf_colliers_derivation();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      70,
+      95,
+      25
+     ],
+     "label": "Colliers de la durite de dérivation (×2, élastiques)"
+    },
+    {
+     "call": "rf_colliers_chauffage_aller();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      50,
+      20,
+      90
+     ],
+     "label": "Colliers de la durite d'aller du chauffage (×2, élastiques)"
+    },
+    {
+     "call": "rf_colliers_chauffage_retour();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      60,
+      80,
+      -10
+     ],
+     "label": "Colliers de la durite de retour du chauffage (×2, élastiques)"
+    },
+    {
+     "call": "rf_colliers_degazage();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      130,
+      -60,
+      60
+     ],
+     "label": "Colliers de la durite de dégazage (×2, élastiques)"
+    },
+    {
+     "call": "rf_colliers_retour_vase();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      45,
+      -95,
+      -5
+     ],
+     "label": "Colliers de la durite de retour du vase (×2, élastiques)"
+    }
+   ]
+  },
+  {
+   "id": "durite_superieure",
+   "num": 3,
+   "libelle": "Durite de radiateur supérieure",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Caoutchouc préformé",
+    "Avec raccords rapides",
+    "Ensemble avec embout ou té plastique"
+   ],
+   "precision": "EPDM armé, préformée, au diamètre des tubulures. Modèle représenté : Ø intérieur 34 mm, paroi 4,5 mm",
+   "qte": "1",
+   "position": "Couvercle du boîtier de thermostat → entrée du radiateur (boîte à eau gauche)",
+   "conseil": "Contrôler à chaque entretien : durite gonflée, craquelée ou spongieuse à remplacer. Remplir et purger le circuit après remplacement.",
+   "associees": [
+    "colliers",
+    "boitier_thermostat",
+    "radiateur"
+   ],
+   "explode": [
+    95,
+    20,
+    120
+   ],
+   "geo": [
+    {
+     "call": "rf_durite_superieure();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "durite_inferieure",
+   "num": 4,
+   "libelle": "Durite de radiateur inférieure",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Caoutchouc préformé",
+    "Avec raccords rapides",
+    "Ensemble avec embout ou té plastique"
+   ],
+   "precision": "EPDM armé, préformée, au diamètre des tubulures. Modèle représenté : Ø intérieur 38 mm, paroi 4,5 mm",
+   "qte": "1",
+   "position": "Sortie du radiateur (boîte à eau droite) → coude d'entrée de la pompe à eau",
+   "conseil": "Durite d'aspiration de la pompe : un écrasement interne ne se voit pas et fait chauffer en charge. Vidanger par le bouchon du radiateur avant dépose.",
+   "associees": [
+    "colliers",
+    "conduite_eau",
+    "pompe_eau",
+    "radiateur"
+   ],
+   "explode": [
+    80,
+    -20,
+    -90
+   ],
+   "geo": [
+    {
+     "call": "rf_durite_inferieure();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "durites_vase",
+   "num": 5,
+   "libelle": "Durite de vase d'expansion",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Durite de dégazage",
+    "Durite de retour",
+    "Tube plastique à raccords rapides"
+   ],
+   "precision": "Petits diamètres, caoutchouc ou plastique. Modèle représenté : dégazage Ø intérieur 8 mm, retour Ø intérieur 10 mm",
+   "qte": "2",
+   "position": "Haut du radiateur → vase (dégazage) ; vase → coude d'entrée de la pompe (retour)",
+   "conseil": "Une durite de dégazage bouchée ou pincée empêche l'air de s'évacuer : poches d'air et surchauffe. Vérifier qu'elle n'est pas pliée au remontage.",
+   "associees": [
+    "vase_expansion",
+    "colliers",
+    "conduite_eau"
+   ],
+   "explode": [
+    130,
+    -60,
+    60
+   ],
+   "geo": [
+    {
+     "call": "rf_durite_degazage();",
+     "mat": "caoutchouc",
+     "explode": [
+      130,
+      -60,
+      60
+     ],
+     "label": "Durite de dégazage (radiateur → vase)"
+    },
+    {
+     "call": "rf_durite_vase();",
+     "mat": "caoutchouc",
+     "explode": [
+      45,
+      -95,
+      -5
+     ],
+     "label": "Durite de retour (vase → aspiration de la pompe)"
+    }
+   ]
+  },
+  {
+   "id": "vase_expansion",
+   "num": 6,
+   "libelle": "Vase d'expansion, liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Avec bouchon",
+    "Sans bouchon",
+    "Avec capteur de niveau"
+   ],
+   "precision": "Plastique translucide, repères MIN et MAX. Modèle représenté : environ 1,8 L, 2 piquages (dégazage en haut, retour en bas)",
+   "qte": "1",
+   "position": "Aile avant droite, compartiment moteur",
+   "conseil": "Contrôler le niveau moteur froid, entre MIN et MAX. Vase jauni ou suintant à la soudure : à remplacer, avec un bouchon neuf.",
+   "associees": [
+    "vase_bouchon",
+    "durites_vase"
+   ],
+   "explode": [
+    0,
+    -70,
+    15
+   ],
+   "geo": [
+    {
+     "call": "rf_vase();",
+     "mat": "refroidissement_vase"
+    },
+    {
+     "call": "rf_vase_liquide();",
+     "mat": "refroidissement_liquide_vase"
+    },
+    {
+     "call": "rf_vase_reperes();",
+     "mat": "refroidissement_reperes"
+    }
+   ]
+  },
+  {
+   "id": "motoventilateur",
+   "num": 7,
+   "libelle": "Ventilateur, refroidissement du moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique)",
+   "sous_familles": [
+    "Groupe complet avec buse",
+    "Moteur et hélice sans buse",
+    "Un ou deux ventilateurs",
+    "Commande par résistance ou module électronique",
+    "Module de commande ou résistance seul"
+   ],
+   "precision": "Un ou deux ventilateurs 12 V, à deux vitesses ou à vitesse variable. Modèle représenté : environ 300 W, hélice Ø 360 mm à 7 pales, avec buse",
+   "qte": "1",
+   "position": "Derrière le radiateur",
+   "conseil": "Vérifier l'enclenchement au diagnostic ou à la température prévue par le constructeur. S'il ne tourne pas, contrôler fusible, relais et résistance ou module avant de changer le groupe.",
+   "associees": [
+    "radiateur"
+   ],
+   "explode": [
+    150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rf_ventilateur_buse();",
+     "mat": "refroidissement_plastique_noir",
+     "explode": [
+      150,
+      0,
+      0
+     ],
+     "label": "Buse et support de moteur"
+    },
+    {
+     "call": "rf_ventilateur_cable();",
+     "mat": "refroidissement_connecteur",
+     "explode": [
+      150,
+      0,
+      0
+     ],
+     "label": "Buse et support de moteur"
+    },
+    {
+     "call": "rf_ventilateur_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      150,
+      0,
+      0
+     ],
+     "label": "Buse et support de moteur"
+    },
+    {
+     "call": "rf_ventilateur_helice();",
+     "mat": "refroidissement_plastique_gris",
+     "explode": [
+      212,
+      0,
+      0
+     ],
+     "label": "Hélice"
+    },
+    {
+     "call": "rf_ventilateur_moteur();",
+     "mat": "acier_noir",
+     "explode": [
+      85,
+      0,
+      0
+     ],
+     "label": "Moteur électrique"
+    }
+   ]
+  },
+  {
+   "id": "radiateur",
+   "num": 8,
+   "libelle": "Radiateur, refroidissement du moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ou réseau constructeur",
+   "sous_familles": [
+    "Faisceau aluminium brasé",
+    "Faisceau à ailettes assemblées mécaniquement",
+    "Boîte manuelle ou boîte automatique (échangeur intégré)",
+    "Avec ou sans climatisation",
+    "Raccords à collier ou raccords rapides"
+   ],
+   "precision": "Dimensions du faisceau et raccords propres au véhicule. Modèle représenté : tubes plats et ailettes en aluminium brasé, 600 × 400 × 26 mm, boîtes à eau en plastique serties, entrée Ø 34, sortie Ø 38",
+   "qte": "1",
+   "position": "Face avant, derrière le condenseur de climatisation",
+   "conseil": "Après remplacement : rincer le circuit, liquide neuf à la norme du constructeur, purge soignée. Remplacer les silentblocs s'ils sont durcis.",
+   "associees": [
+    "durite_superieure",
+    "durite_inferieure",
+    "motoventilateur",
+    "vase_bouchon"
+   ],
+   "explode": [
+    300,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rf_radiateur_ailettes();",
+     "mat": "refroidissement_ailettes",
+     "label": "Radiateur (faisceau, boîtes à eau)"
+    },
+    {
+     "call": "rf_radiateur_tubes();",
+     "mat": "refroidissement_alu",
+     "label": "Radiateur (faisceau, boîtes à eau)"
+    },
+    {
+     "call": "rf_radiateur_boite(1);",
+     "mat": "refroidissement_plastique_noir",
+     "label": "Radiateur (faisceau, boîtes à eau)"
+    },
+    {
+     "call": "rf_radiateur_boite(-1);",
+     "mat": "refroidissement_plastique_noir",
+     "label": "Radiateur (faisceau, boîtes à eau)"
+    },
+    {
+     "call": "rf_radiateur_collecteurs();",
+     "mat": "refroidissement_alu",
+     "label": "Radiateur (faisceau, boîtes à eau)"
+    },
+    {
+     "call": "rf_radiateur_bouchon_vidange();",
+     "mat": "refroidissement_plastique_blanc",
+     "label": "Bouchon de vidange (boîte à eau droite)"
+    },
+    {
+     "call": "rf_radiateur_silentblocs();",
+     "mat": "caoutchouc",
+     "label": "Silentblocs de fixation (×4)"
+    }
+   ]
+  },
+  {
+   "id": "sonde_temperature",
+   "num": 9,
+   "libelle": "Sonde, température du liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "CTN 2 broches (calculateur)",
+    "1 broche (indicateur de tableau de bord)",
+    "Double (calculateur et indicateur)",
+    "Fixation par agrafe",
+    "Vissée (filetage M12 à M14 courant)"
+   ],
+   "precision": "Thermistance CTN, vissée ou tenue par agrafe. Modèle représenté : M12 × 1,5, 2 broches, joint fourni",
+   "qte": "1",
+   "position": "Sur le corps du boîtier de thermostat, en amont du thermostat : elle mesure le liquide même thermostat fermé",
+   "conseil": "Remplacer moteur froid, joint neuf, serrage au couple du constructeur. Avant de la changer, mesurer sa résistance : une sonde qui dérive perturbe le démarrage à froid et le ventilateur.",
+   "associees": [
+    "boitier_thermostat"
+   ],
+   "explode": [
+    75,
+    110,
+    60
+   ],
+   "geo": [
+    {
+     "call": "rf_sonde_corps();",
+     "mat": "refroidissement_laiton"
+    },
+    {
+     "call": "rf_sonde_connecteur();",
+     "mat": "refroidissement_connecteur"
+    }
+   ]
+  },
+  {
+   "id": "boitier_thermostat",
+   "num": 10,
+   "libelle": "Boîtier du thermostat",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Boîtier seul",
+    "Boîtier avec thermostat intégré",
+    "Plastique ou aluminium",
+    "Avec sonde de température"
+   ],
+   "precision": "Plastique ou aluminium, souvent livré avec le thermostat. Modèle représenté : polyamide, couvercle à 3 vis ; sorties radiateur Ø 34, chauffage Ø 16 et dérivation Ø 20 ; vis de purge au point haut",
+   "qte": "1",
+   "position": "Bout de culasse, côté boîte de vitesses",
+   "conseil": "Plastique qui se fissure avec l'âge : le changer avec le thermostat et son joint. Plan de joint propre, serrage progressif au couple du constructeur.",
+   "associees": [
+    "thermostat",
+    "sonde_temperature",
+    "durite_superieure",
+    "durites_chauffage",
+    "conduite_eau"
+   ],
+   "explode": [
+    0,
+    110,
+    60
+   ],
+   "geo": [
+    {
+     "call": "rf_boitier_thermostat();",
+     "mat": "refroidissement_plastique_noir",
+     "explode": [
+      0,
+      110,
+      60
+     ],
+     "label": "Corps (sorties chauffage et dérivation) et ses vis"
+    },
+    {
+     "call": "rf_boitier_piquages();",
+     "mat": "refroidissement_plastique_noir",
+     "explode": [
+      0,
+      110,
+      60
+     ],
+     "label": "Corps (sorties chauffage et dérivation) et ses vis"
+    },
+    {
+     "call": "rf_boitier_vis_culasse();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      0,
+      110,
+      60
+     ],
+     "label": "Corps (sorties chauffage et dérivation) et ses vis"
+    },
+    {
+     "call": "rf_boitier_couvercle();",
+     "mat": "refroidissement_plastique_noir",
+     "explode": [
+      0,
+      110,
+      305
+     ],
+     "label": "Couvercle (sortie vers le radiateur) et ses vis"
+    },
+    {
+     "call": "rf_boitier_purge();",
+     "mat": "refroidissement_laiton",
+     "explode": [
+      0,
+      110,
+      305
+     ],
+     "label": "Couvercle (sortie vers le radiateur) et ses vis"
+    },
+    {
+     "call": "rf_boitier_vis();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      0,
+      110,
+      305
+     ],
+     "label": "Couvercle (sortie vers le radiateur) et ses vis"
+    }
+   ]
+  },
+  {
+   "id": "thermostat",
+   "num": 11,
+   "libelle": "Thermostat d'eau",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Élément seul avec joint",
+    "Intégré à son boîtier",
+    "Piloté électriquement"
+   ],
+   "precision": "Température d'ouverture gravée (80 à 90 °C courant, davantage sur un thermostat piloté). Modèle représenté : à cire, à double effet, Ø 54 mm. La cire fond et pousse le piston contre le pont : la capsule descend, le clapet principal ouvre vers le radiateur et le clapet de dérivation ferme le retour direct à la pompe",
+   "qte": "1",
+   "position": "Dans le boîtier, en sortie de culasse, sous le couvercle",
+   "conseil": "Se remplace avec son joint. Bloqué ouvert : moteur long à chauffer, chauffage tiède ; bloqué fermé : surchauffe rapide. Au montage : capsule côté moteur, siège propre, joint neuf à chaque dépose.",
+   "associees": [
+    "boitier_thermostat"
+   ],
+   "explode": [
+    0,
+    110,
+    150
+   ],
+   "geo": [
+    {
+     "call": "rf_thermostat_embase();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      0,
+      110,
+      238
+     ],
+     "label": "Embase, siège et pont"
+    },
+    {
+     "call": "rf_thermostat_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      110,
+      263
+     ],
+     "label": "Joint (fourni avec le thermostat)"
+    },
+    {
+     "call": "rf_thermostat_clapet();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      0,
+      110,
+      210
+     ],
+     "label": "Capsule à cire, piston et clapet principal"
+    },
+    {
+     "call": "rf_thermostat_capsule();",
+     "mat": "refroidissement_laiton",
+     "explode": [
+      0,
+      110,
+      210
+     ],
+     "label": "Capsule à cire, piston et clapet principal"
+    },
+    {
+     "call": "rf_thermostat_piston();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      0,
+      110,
+      210
+     ],
+     "label": "Capsule à cire, piston et clapet principal"
+    },
+    {
+     "call": "rf_thermostat_ressort();",
+     "mat": "acier",
+     "explode": [
+      0,
+      110,
+      156
+     ],
+     "label": "Ressort principal et cage"
+    },
+    {
+     "call": "rf_thermostat_cage();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      0,
+      110,
+      123
+     ],
+     "label": "Ressort principal et cage"
+    },
+    {
+     "call": "rf_thermostat_derivation();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      0,
+      110,
+      117
+     ],
+     "label": "Clapet de dérivation et son ressort"
+    },
+    {
+     "call": "rf_thermostat_ressort_derivation();",
+     "mat": "acier",
+     "explode": [
+      0,
+      110,
+      117
+     ],
+     "label": "Clapet de dérivation et son ressort"
+    },
+    {
+     "call": "rf_coupe_laiton();",
+     "mat": "refroidissement_laiton",
+     "explode": [
+      -70,
+      110,
+      150
+     ],
+     "label": "Coupe de la capsule : cire, membrane, piston (pour comprendre)",
+     "variante": true
+    },
+    {
+     "call": "rf_coupe_cire();",
+     "mat": "refroidissement_cire",
+     "explode": [
+      -70,
+      110,
+      150
+     ],
+     "label": "Coupe de la capsule : cire, membrane, piston (pour comprendre)",
+     "variante": true
+    },
+    {
+     "call": "rf_coupe_membrane();",
+     "mat": "caoutchouc",
+     "explode": [
+      -70,
+      110,
+      150
+     ],
+     "label": "Coupe de la capsule : cire, membrane, piston (pour comprendre)",
+     "variante": true
+    },
+    {
+     "call": "rf_coupe_piston();",
+     "mat": "refroidissement_inox",
+     "explode": [
+      -70,
+      110,
+      150
+     ],
+     "label": "Coupe de la capsule : cire, membrane, piston (pour comprendre)",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "conduite_eau",
+   "libelle": "Conduite de liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Tube métallique le long du bloc",
+    "Coude ou bride d'entrée de pompe",
+    "Durite de dérivation",
+    "Conduite plastique à raccords rapides"
+   ],
+   "precision": "Tube, coude ou bride selon le moteur, livré avec ou sans joints. Modèle représenté : tube acier Ø 22 mm, coude aluminium, durite de dérivation Ø intérieur 20 mm",
+   "qte": "1 jeu",
+   "position": "Le long du bloc, du boîtier de thermostat à l'aspiration de la pompe à eau",
+   "conseil": "Thermostat fermé, le liquide revient à la pompe par ce tube : le moteur chauffe vite et d'une température égale. Tube corrodé ou joint durci : fuite lente, souvent cachée. Joints neufs à chaque dépose, portée nettoyée et mouillée au montage.",
+   "associees": [
+    "pompe_eau",
+    "boitier_thermostat",
+    "durite_inferieure",
+    "durites_chauffage",
+    "colliers"
+   ],
+   "explode": [
+    60,
+    40,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "rf_conduite_coude();",
+     "mat": "refroidissement_alu_moule",
+     "explode": [
+      60,
+      40,
+      -60
+     ],
+     "label": "Coude d'entrée de pompe, joint et vis"
+    },
+    {
+     "call": "rf_conduite_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      60,
+      20,
+      -70
+     ],
+     "label": "Coude d'entrée de pompe, joint et vis"
+    },
+    {
+     "call": "rf_conduite_coude_vis();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      60,
+      40,
+      -60
+     ],
+     "label": "Coude d'entrée de pompe, joint et vis"
+    },
+    {
+     "call": "rf_conduite_tube();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      60,
+      40,
+      -60
+     ],
+     "label": "Tube de dérivation et ses vis"
+    },
+    {
+     "call": "rf_conduite_tube_vis();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      85,
+      40,
+      -70
+     ],
+     "label": "Tube de dérivation et ses vis"
+    },
+    {
+     "call": "rf_durite_derivation();",
+     "mat": "caoutchouc",
+     "explode": [
+      70,
+      95,
+      25
+     ],
+     "label": "Durite de dérivation (boîtier de thermostat → tube)"
+    }
+   ],
+   "num": 12
+  },
+  {
+   "id": "pompe_eau",
+   "num": 13,
+   "libelle": "Pompe à eau",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Entraînée par la courroie d'accessoires",
+    "Entraînée par la courroie de distribution (voir le kit de distribution)",
+    "Électrique",
+    "Débrayable ou à débit variable",
+    "Avec ou sans corps"
+   ],
+   "precision": "Entraînement par les accessoires, par la distribution ou électrique selon le moteur. Modèle représenté : cartouche à 5 vis, corps aluminium, turbine à 7 aubes, poulie à 6 nervures Ø 90 mm",
+   "qte": "1",
+   "position": "Bout droit du bloc, côté radiateur, entraînée par la courroie d'accessoires",
+   "conseil": "Remplacer la courroie d'accessoires et son galet tendeur en même temps. Fuite au trou témoin ou jeu à la poulie : pompe à changer. Joint neuf, plan propre, pas de pâte en excès.",
+   "associees": [
+    "conduite_eau",
+    "durite_inferieure"
+   ],
+   "explode": [
+    0,
+    -95,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rf_pompe_bride();",
+     "mat": "refroidissement_alu_moule",
+     "label": "Pompe (corps, turbine, axe, vis)"
+    },
+    {
+     "call": "rf_pompe_corps();",
+     "mat": "refroidissement_alu_moule",
+     "label": "Pompe (corps, turbine, axe, vis)"
+    },
+    {
+     "call": "rf_pompe_turbine();",
+     "mat": "refroidissement_inox",
+     "label": "Pompe (corps, turbine, axe, vis)"
+    },
+    {
+     "call": "rf_pompe_axe();",
+     "mat": "acier",
+     "label": "Pompe (corps, turbine, axe, vis)"
+    },
+    {
+     "call": "rf_pompe_poulie();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      -165,
+      0
+     ],
+     "label": "Poulie et ses vis",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "rf_pompe_moteur();",
+     "mat": "refroidissement_alu_moule",
+     "explode": [
+      0,
+      -165,
+      0
+     ],
+     "label": "Moteur électrique et sa prise",
+     "motorisations": [
+      "hybride"
+     ]
+    },
+    {
+     "call": "rf_pompe_prise();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      -165,
+      0
+     ],
+     "label": "Moteur électrique et sa prise",
+     "motorisations": [
+      "hybride"
+     ]
+    },
+    {
+     "call": "rf_pompe_joint();",
+     "mat": "refroidissement_joint",
+     "explode": [
+      0,
+      -50,
+      0
+     ],
+     "label": "Joint de pompe (fourni avec la pompe)"
+    },
+    {
+     "call": "rf_pompe_vis();",
+     "mat": "refroidissement_zingue",
+     "explode": [
+      0,
+      -120,
+      0
+     ],
+     "label": "Pompe (corps, turbine, axe, vis)"
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Pompe à eau électrique",
+     "sous_familles": [
+      "Électrique, circuit du moteur thermique",
+      "Électrique auxiliaire, circuit de l'électronique et des machines",
+      "Entraînée par courroie (hybride léger 48 V, certains hybrides)"
+     ],
+     "precision": "Entraînée par son propre moteur, sans courroie : elle règle son débit et peut tourner moteur thermique arrêté. Une seconde pompe électrique refroidit souvent l'électronique de puissance, sur un circuit séparé (non représenté). Modèle représenté : cartouche à 5 vis, turbine à 7 aubes, moteur électrique étanche",
+     "position": "Bout droit du bloc, côté radiateur",
+     "conseil": "Purger selon la procédure du constructeur, souvent avec l'outil de diagnostic, qui fait tourner la pompe : de l'air resté dans le circuit la fait s'emballer et surchauffer le moteur. Lire les codes défaut avant de remplacer. Mettre le véhicule hors service avant d'ouvrir : la pompe et les ventilateurs peuvent démarrer seuls. Joint neuf."
+    }
+   }
+  },
+  {
+   "id": "durites_chauffage",
+   "num": 14,
+   "libelle": "Durite de chauffage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Durite d'aller",
+    "Durite de retour",
+    "Ensemble avec té ou vanne",
+    "Avec raccords rapides"
+   ],
+   "precision": "Caoutchouc EPDM ou tube plastique. Modèle représenté : Ø intérieur 16 mm, paroi 4 mm",
+   "qte": "2",
+   "position": "Moteur → radiateur de chauffage, à travers le tablier",
+   "conseil": "Chauffage froid avec un circuit plein : purger l'air au point haut. Repérer l'aller et le retour avant dépose.",
+   "associees": [
+    "radiateur_chauffage",
+    "boitier_thermostat",
+    "conduite_eau",
+    "colliers"
+   ],
+   "explode": [
+    50,
+    20,
+    90
+   ],
+   "geo": [
+    {
+     "call": "rf_durite_chauffage_aller();",
+     "mat": "caoutchouc",
+     "explode": [
+      50,
+      20,
+      90
+     ],
+     "label": "Durite d'aller (boîtier de thermostat → radiateur de chauffage)"
+    },
+    {
+     "call": "rf_durite_chauffage_retour();",
+     "mat": "caoutchouc",
+     "explode": [
+      60,
+      80,
+      -10
+     ],
+     "label": "Durite de retour (radiateur de chauffage → tube de dérivation)"
+    }
+   ]
+  },
+  {
+   "id": "radiateur_chauffage",
+   "num": 15,
+   "libelle": "Radiateur de chauffage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique)",
+   "sous_familles": [
+    "Aluminium brasé",
+    "Aluminium assemblé mécaniquement",
+    "Avec ou sans tubulures",
+    "Joints de tubulure seuls"
+   ],
+   "precision": "Dimensions propres au bloc de chauffage. Modèle représenté : 160 × 130 × 30 mm, 2 tubulures Ø 16",
+   "qte": "1",
+   "position": "Bloc de chauffage, derrière la planche de bord",
+   "conseil": "Odeur sucrée ou buée grasse dans l'habitacle : fuite probable. Rincer le circuit avant de monter le neuf pour ne pas le boucher, puis purger.",
+   "associees": [
+    "durites_chauffage"
+   ],
+   "explode": [
+    40,
+    20,
+    20
+   ],
+   "geo": [
+    {
+     "call": "rf_chauffage_ailettes();",
+     "mat": "refroidissement_ailettes",
+     "label": "Radiateur de chauffage"
+    },
+    {
+     "call": "rf_chauffage_tubes();",
+     "mat": "refroidissement_alu",
+     "label": "Radiateur de chauffage"
+    },
+    {
+     "call": "rf_chauffage_boites();",
+     "mat": "refroidissement_alu",
+     "label": "Radiateur de chauffage"
+    },
+    {
+     "call": "rf_chauffage_joint();",
+     "mat": "refroidissement_mousse",
+     "label": "Joint de passage de tablier"
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 16,
+   "libelle": "Moteur (contexte)",
+   "vendable": false,
+   "precision": "4 cylindres essence transversal, simplifié et translucide. En bleu, le liquide qui entre dans le bloc ; en rouge, le liquide chaud qui sort par la culasse",
+   "qte": "1",
+   "position": "Compartiment moteur",
+   "conseil": "Pièce de contexte, non vendue dans ce thème.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rf_ctx_bloc();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_ctx_culasse();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_ctx_couvre();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_ctx_carter();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_ctx_distribution();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_ctx_volute();",
+     "mat": "refroidissement_bloc",
+     "label": "Moteur"
+    },
+    {
+     "call": "rf_liquide_bloc();",
+     "mat": "refroidissement_froid",
+     "label": "Liquide dans le bloc (il arrive de la pompe)"
+    },
+    {
+     "call": "rf_liquide_amenee();",
+     "mat": "refroidissement_froid",
+     "label": "Liquide dans le bloc (il arrive de la pompe)"
+    },
+    {
+     "call": "rf_liquide_culasse();",
+     "mat": "refroidissement_chaud",
+     "label": "Liquide dans la culasse (chaud, vers le boîtier)"
+    },
+    {
+     "call": "rf_liquide_passages();",
+     "mat": "refroidissement_chaud",
+     "label": "Liquide dans la culasse (chaud, vers le boîtier)"
+    }
+   ]
+  }
+ ]
+}

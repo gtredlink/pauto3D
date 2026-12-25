@@ -1,0 +1,1005 @@
+{
+  "titre": "Après-vente auto — démonstrateur 3D",
+  "rubriques": [
+    {
+      "id": "moteur",
+      "titre": "Moteur",
+      "resume": "Embiellage, culasse, lubrification, supports moteur",
+      "themes": [
+        {
+          "id": "embiellage",
+          "titre": "Embiellage"
+        },
+        {
+          "id": "culasse",
+          "titre": "Culasse"
+        },
+        {
+          "id": "lubrification",
+          "titre": "Lubrification et carter d'huile"
+        },
+        {
+          "id": "supports_moteur",
+          "titre": "Supports moteur et boîte"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "resumes": {
+        "hybride": "Embiellage, culasse, lubrification, supports : moteur essence à cycle Atkinson, souvent arrêté en roulant"
+      }
+    },
+    {
+      "id": "distribution",
+      "titre": "Distribution et courroies",
+      "resume": "Kit de distribution à courroie ou à chaîne, pompe à eau, courroie d'accessoires",
+      "themes": [
+        {
+          "id": "kit_distribution",
+          "titre": "Kit de distribution",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        },
+        {
+          "id": "kit_chaine_distribution",
+          "titre": "Kit de chaîne de distribution",
+          "motorisations": [
+            "essence",
+            "diesel",
+            "hybride"
+          ]
+        },
+        {
+          "id": "courroie_accessoires",
+          "titre": "Courroie d'accessoires",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "titres": {
+        "hybride": "Distribution par chaîne"
+      },
+      "resumes": {
+        "hybride": "Kit de chaîne de distribution ; pas de courroie d'accessoires, pompe à eau et compresseur sont électriques"
+      }
+    },
+    {
+      "id": "suralimentation",
+      "titre": "Suralimentation",
+      "resume": "Turbocompresseur, échangeur d'air (intercooler), durites, actionneur, capteurs",
+      "motorisations": [
+        "essence",
+        "diesel"
+      ],
+      "themes": [
+        {
+          "id": "suralimentation",
+          "titre": "Turbo essence à wastegate et circuit d'air suralimenté",
+          "motorisations": [
+            "essence"
+          ]
+        },
+        {
+          "id": "suralimentation_diesel",
+          "titre": "Turbo diesel à géométrie variable et circuit d'air suralimenté",
+          "motorisations": [
+            "diesel"
+          ]
+        }
+      ],
+      "resumes": {
+        "essence": "Turbocompresseur à soupape de décharge, clapet de décharge, échangeur, durites, capteurs",
+        "diesel": "Turbocompresseur à géométrie variable, échangeur, durites, actionneur, capteurs"
+      }
+    },
+    {
+      "id": "freinage",
+      "titre": "Freinage",
+      "resume": "Disques, plaquettes, étriers, tambours, maître-cylindre",
+      "themes": [
+        {
+          "id": "freinage_avant",
+          "titre": "Freinage avant à disque"
+        },
+        {
+          "id": "freinage_arriere",
+          "titre": "Freinage arrière à tambour"
+        },
+        {
+          "id": "commande_frein",
+          "titre": "Commande de freinage",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        },
+        {
+          "id": "commande_frein_ve",
+          "titre": "Commande de freinage (électrique et hybride)",
+          "motorisations": [
+            "hybride",
+            "electrique"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "resumes": {
+        "electrique": "Disques, plaquettes, étriers, freinage régénératif, assistance de freinage électrique",
+        "hybride": "Disques, plaquettes, étriers, freinage récupératif, assistance de freinage électrique"
+      }
+    },
+    {
+      "id": "filtration",
+      "titre": "Filtration",
+      "resume": "Filtres à huile, à air, à carburant, d'habitacle",
+      "themes": [
+        {
+          "id": "filtration",
+          "titre": "Filtration",
+          "motorisations": [
+            "essence",
+            "diesel",
+            "hybride"
+          ]
+        },
+        {
+          "id": "filtre_habitacle_ve",
+          "titre": "Filtre d'habitacle",
+          "motorisations": [
+            "electrique"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "titres": {
+        "electrique": "Filtration"
+      },
+      "resumes": {
+        "electrique": "Filtre d'habitacle — pas de filtre à huile, à air moteur ni à carburant sur un électrique",
+        "hybride": "Filtres à huile, à air, à carburant, d'habitacle : le moteur essence garde tous les siens"
+      }
+    },
+    {
+      "id": "consommables",
+      "titre": "Huiles, fluides et consommables",
+      "resume": "Huile moteur, liquides de refroidissement et de frein, huiles de boîte, solution d'urée AUS 32 (AdBlue), lave-glace, graisses, nettoyants, gants, vêtements de travail",
+      "resumes": {
+        "electrique": "Liquide de refroidissement, liquide de frein, huile de réducteur, huile de compresseur POE, lave-glace, graisses, gants, vêtements de travail",
+        "diesel": "Huile moteur, liquides de refroidissement et de frein, huile de boîte, solution d'urée AUS 32 (AdBlue), lave-glace, graisses, nettoyants, gants, vêtements de travail",
+        "hybride": "Huile moteur, liquides de refroidissement et de frein, huile de transaxe hybride, huile de compresseur POE, lave-glace, graisses, gants, vêtements de travail"
+      },
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "huiles_fluides",
+          "titre": "Huiles et fluides"
+        },
+        {
+          "id": "produits_atelier",
+          "titre": "Graisses, nettoyants et produits d'atelier"
+        },
+        {
+          "id": "vetements_protection",
+          "titre": "Vêtements de travail et protection",
+          "a_venir": true
+        },
+        {
+          "id": "petites_fournitures",
+          "titre": "Petites fournitures : colliers, fusibles, abrasifs, adhésifs",
+          "a_venir": true
+        }
+      ]
+    },
+    {
+      "id": "embrayage",
+      "titre": "Embrayage",
+      "resume": "Kit d'embrayage, volant moteur, émetteur et récepteur",
+      "themes": [
+        {
+          "id": "embrayage",
+          "titre": "Embrayage"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel"
+      ]
+    },
+    {
+      "id": "transmission",
+      "titre": "Transmission",
+      "resume": "Cardans, soufflets, joints homocinétiques",
+      "themes": [
+        {
+          "id": "cardan",
+          "titre": "Transmission et cardan"
+        },
+        {
+          "id": "boite_manuelle",
+          "titre": "Boîte de vitesses manuelle",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "boite_double_embrayage",
+          "titre": "Boîte à double embrayage",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "boite_automatique",
+          "titre": "Boîte automatique à convertisseur de couple",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "boite_cvt",
+          "titre": "Boîte à variation continue (CVT)",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ],
+          "a_venir": true
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "resumes": {
+        "hybride": "Cardans, soufflets, joints homocinétiques ; le transaxe hybride est dans la rubrique Hybridation"
+      }
+    },
+    {
+      "id": "suspension",
+      "titre": "Suspension et train roulant",
+      "resume": "Amortisseurs, ressorts, triangles, rotules, roulements",
+      "themes": [
+        {
+          "id": "jambe_avant",
+          "titre": "Jambe de force avant (McPherson)"
+        },
+        {
+          "id": "train_avant",
+          "titre": "Train avant (McPherson)"
+        },
+        {
+          "id": "suspension_avant_double_triangle",
+          "titre": "Suspension avant à double triangle",
+          "a_venir": true
+        },
+        {
+          "id": "suspension_arriere",
+          "titre": "Suspension arrière à traverse déformable"
+        },
+        {
+          "id": "suspension_arriere_multibras",
+          "titre": "Suspension arrière multibras"
+        },
+        {
+          "id": "suspension_arriere_bras_tires",
+          "titre": "Suspension arrière à bras tirés et barres de torsion",
+          "a_venir": true
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ]
+    },
+    {
+      "id": "pneumatiques",
+      "titre": "Pneumatiques et roues",
+      "resume": "Pneus été, hiver, toutes saisons, jantes, valves et capteurs de pression, écrous et antivols",
+      "resumes": {
+        "electrique": "Pneus pour véhicule électrique (faible résistance au roulement, charge renforcée), jantes, capteurs de pression"
+      },
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "pneus",
+          "titre": "Pneumatiques (structure et familles)"
+        },
+        {
+          "id": "roues",
+          "titre": "Jantes, valves, capteurs de pression et fixations"
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "titre": "Direction",
+      "resume": "Crémaillère, rotules, biellettes, soufflets",
+      "themes": [
+        {
+          "id": "direction",
+          "titre": "Direction"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ]
+    },
+    {
+      "id": "echappement",
+      "titre": "Échappement",
+      "resume": "Catalyseur, FAP, silencieux, sondes lambda, fixations",
+      "themes": [
+        {
+          "id": "echappement",
+          "titre": "Ligne d'échappement essence",
+          "motorisations": [
+            "essence",
+            "hybride"
+          ]
+        },
+        {
+          "id": "echappement_diesel",
+          "titre": "Ligne d'échappement et post-traitement diesel (FAP, SCR, AdBlue)",
+          "motorisations": [
+            "diesel"
+          ]
+        },
+        {
+          "id": "egr",
+          "titre": "Recirculation des gaz d'échappement (EGR)",
+          "motorisations": [
+            "essence",
+            "diesel",
+            "hybride"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "resumes": {
+        "essence": "Catalyseur trois voies, filtre à particules essence, silencieux, sondes lambda",
+        "diesel": "Catalyseur d'oxydation, FAP, SCR et AdBlue, EGR, silencieux, sondes",
+        "hybride": "Catalyseur trois voies, filtre à particules essence, silencieux, sondes lambda, recirculation des gaz (EGR)"
+      }
+    },
+    {
+      "id": "refroidissement",
+      "titre": "Refroidissement",
+      "resume": "Radiateur, pompe à eau, thermostat, durites, ventilateur",
+      "themes": [
+        {
+          "id": "refroidissement",
+          "titre": "Circuit de refroidissement"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "resumes": {
+        "hybride": "Radiateur, thermostat, durites, ventilateur ; pompe à eau électrique et second circuit pour l'onduleur et les machines"
+      }
+    },
+    {
+      "id": "climatisation",
+      "titre": "Climatisation",
+      "resume": "Compresseur, condenseur, évaporateur, déshydrateur",
+      "themes": [
+        {
+          "id": "climatisation",
+          "titre": "Circuit de climatisation",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        },
+        {
+          "id": "climatisation_ve",
+          "titre": "Climatisation et pompe à chaleur (électrique et hybride)",
+          "motorisations": [
+            "hybride",
+            "electrique"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "resumes": {
+        "electrique": "Compresseur électrique, pompe à chaleur, condenseur, évaporateur, déshydrateur",
+        "hybride": "Compresseur électrique haute tension, pompe à chaleur, refroidissement de la batterie, condenseur, évaporateur"
+      }
+    },
+    {
+      "id": "allumage",
+      "titre": "Allumage et préchauffage",
+      "resume": "Bougies, bobines, faisceaux, capteurs",
+      "themes": [
+        {
+          "id": "allumage",
+          "titre": "Allumage",
+          "motorisations": [
+            "essence",
+            "hybride"
+          ]
+        },
+        {
+          "id": "prechauffage",
+          "titre": "Préchauffage diesel",
+          "motorisations": [
+            "diesel"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "titres": {
+        "essence": "Allumage",
+        "diesel": "Préchauffage",
+        "hybride": "Allumage"
+      },
+      "resumes": {
+        "essence": "Bougies d'allumage, bobines, capteurs de régime et de cliquetis",
+        "diesel": "Bougies de préchauffage, boîtier de préchauffage, capteurs",
+        "hybride": "Bougies d'allumage, bobines, capteurs de régime et de cliquetis"
+      }
+    },
+    {
+      "id": "alimentation",
+      "titre": "Alimentation et injection",
+      "resume": "Injection indirecte et directe essence, rampe commune, pompe-injecteur et pompe rotative diesel, circuit de carburant",
+      "themes": [
+        {
+          "id": "alimentation_injection",
+          "titre": "Injection essence indirecte (multipoint)",
+          "motorisations": [
+            "essence",
+            "hybride"
+          ]
+        },
+        {
+          "id": "injection_directe_essence",
+          "titre": "Injection directe essence",
+          "motorisations": [
+            "essence",
+            "hybride"
+          ]
+        },
+        {
+          "id": "injection_diesel",
+          "titre": "Injection diesel à rampe commune (génération actuelle)",
+          "motorisations": [
+            "diesel"
+          ]
+        },
+        {
+          "id": "injection_diesel_pompe_injecteur",
+          "titre": "Injection diesel à pompe-injecteur (génération précédente)",
+          "motorisations": [
+            "diesel"
+          ]
+        },
+        {
+          "id": "injection_diesel_pompe_rotative",
+          "titre": "Injection diesel à pompe rotative (ancienne génération)",
+          "motorisations": [
+            "diesel"
+          ]
+        },
+        {
+          "id": "circuit_carburant",
+          "titre": "Réservoir et circuit de carburant",
+          "motorisations": [
+            "essence",
+            "diesel",
+            "hybride"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride"
+      ],
+      "resumes": {
+        "hybride": "Injection indirecte et directe essence, réservoir et circuit de carburant"
+      }
+    },
+    {
+      "id": "demarrage_charge",
+      "titre": "Démarrage et charge",
+      "resume": "Batterie, alternateur, démarreur",
+      "themes": [
+        {
+          "id": "demarrage_charge",
+          "titre": "Démarrage et charge",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        },
+        {
+          "id": "batterie_12v_ve",
+          "titre": "Batterie 12 V et convertisseur DC/DC",
+          "motorisations": [
+            "hybride",
+            "electrique"
+          ]
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "titres": {
+        "electrique": "Batterie 12 V",
+        "hybride": "Batterie 12 V"
+      },
+      "resumes": {
+        "electrique": "Batterie 12 V de servitude, rechargée par le convertisseur DC/DC — ni démarreur ni alternateur sur un électrique",
+        "hybride": "Batterie 12 V rechargée par le convertisseur DC/DC ; ni démarreur ni alternateur, la machine électrique 1 lance le moteur"
+      }
+    },
+    {
+      "id": "eclairage",
+      "titre": "Éclairage et signalisation",
+      "resume": "Projecteurs, feux, ampoules",
+      "themes": [
+        {
+          "id": "eclairage_avant",
+          "titre": "Projecteurs et feux avant"
+        },
+        {
+          "id": "eclairage_arriere",
+          "titre": "Feux arrière et éclairage de plaque"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ]
+    },
+    {
+      "id": "essuyage",
+      "titre": "Essuyage et visibilité",
+      "resume": "Balais, bras, moteur, lave-glace",
+      "themes": [
+        {
+          "id": "essuyage",
+          "titre": "Essuyage et lave-glace"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ]
+    },
+    {
+      "id": "carrosserie",
+      "titre": "Carrosserie et habitacle",
+      "resume": "Rétroviseurs, lève-vitres, vérins de hayon",
+      "themes": [
+        {
+          "id": "carrosserie",
+          "titre": "Éléments extérieurs"
+        },
+        {
+          "id": "carrosserie_portiere",
+          "titre": "Portière et rétroviseur"
+        },
+        {
+          "id": "carrosserie_capot",
+          "titre": "Capot"
+        },
+        {
+          "id": "carrosserie_hayon",
+          "titre": "Coffre et hayon"
+        },
+        {
+          "id": "poste_conduite",
+          "titre": "Poste de conduite : volant, instruments, commandes"
+        },
+        {
+          "id": "habitacle",
+          "titre": "Sièges et aménagement intérieur"
+        }
+      ],
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ]
+    },
+    {
+      "id": "vitrage",
+      "titre": "Vitrage",
+      "resume": "Pare-brise, vitres latérales, lunette arrière, toit vitré, collage et capteurs",
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "pare_brise",
+          "titre": "Pare-brise : feuilleté, collage, capteurs",
+          "a_venir": true
+        },
+        {
+          "id": "vitres_laterales",
+          "titre": "Vitres latérales, lunette arrière et toit vitré",
+          "a_venir": true
+        }
+      ]
+    },
+    {
+      "id": "hybridation",
+      "titre": "Hybridation",
+      "resume": "Les technologies hybrides : 48 V, train épicycloïdal, machine dans la boîte, crabots, essieu électrique, rechargeable",
+      "resumes": {
+        "essence": "Hybridation légère 48 V : alterno-démarreur à courroie, batterie 48 V, convertisseur",
+        "diesel": "Hybridation légère 48 V : alterno-démarreur à courroie, batterie 48 V, convertisseur"
+      },
+      "motorisations": [
+        "hybride",
+        "essence",
+        "diesel"
+      ],
+      "themes": [
+        {
+          "id": "hybride_leger_48v",
+          "titre": "Hybride léger 48 V : alterno-démarreur, batterie et convertisseur",
+          "motorisations": [
+            "hybride",
+            "essence",
+            "diesel"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "hybride_epicycloidal",
+          "titre": "Hybride à train épicycloïdal : deux machines, sans embrayage ni démarreur",
+          "motorisations": [
+            "hybride"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "hybride_boite_integree",
+          "titre": "Machine électrique et embrayage de coupure entre moteur et boîte",
+          "motorisations": [
+            "hybride"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "hybride_multimode",
+          "titre": "Hybride série à prise directe et boîte à crabots sans embrayage",
+          "motorisations": [
+            "hybride"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "hybride_essieu_arriere",
+          "titre": "Essieu arrière électrique (quatre roues motrices sans arbre)",
+          "motorisations": [
+            "hybride"
+          ],
+          "a_venir": true
+        },
+        {
+          "id": "hybride_rechargeable",
+          "titre": "Hybride rechargeable : batterie, chargeur embarqué et prise",
+          "motorisations": [
+            "hybride"
+          ],
+          "a_venir": true
+        }
+      ]
+    },
+    {
+      "id": "batterie_ht",
+      "titre": "Batterie haute tension",
+      "resume": "Pack de traction, modules, BMS, contacteurs, câbles haute tension",
+      "themes": [
+        {
+          "id": "batterie_traction",
+          "titre": "Batterie de traction"
+        }
+      ],
+      "motorisations": [
+        "hybride",
+        "electrique"
+      ],
+      "resumes": {
+        "hybride": "Pack de traction plus petit que sur un électrique, modules, BMS, contacteurs, câbles haute tension"
+      }
+    },
+    {
+      "id": "traction_electrique",
+      "titre": "Traction électrique",
+      "resume": "Moteur électrique, réducteur, onduleur, convertisseur, gestion thermique",
+      "themes": [
+        {
+          "id": "moteur_electrique",
+          "titre": "Moteur électrique et réducteur",
+          "motorisations": [
+            "electrique"
+          ]
+        },
+        {
+          "id": "electronique_puissance",
+          "titre": "Onduleur et convertisseur DC/DC"
+        },
+        {
+          "id": "gestion_thermique_ve",
+          "titre": "Gestion thermique du véhicule électrique",
+          "motorisations": [
+            "electrique"
+          ]
+        }
+      ],
+      "motorisations": [
+        "hybride",
+        "electrique"
+      ],
+      "titres": {
+        "hybride": "Électronique de puissance"
+      },
+      "resumes": {
+        "hybride": "Onduleur des deux machines et convertisseur DC/DC ; les machines sont dans la rubrique Hybridation"
+      }
+    },
+    {
+      "id": "recharge",
+      "titre": "Recharge",
+      "resume": "Prise de recharge, chargeur embarqué, câble de recharge",
+      "themes": [
+        {
+          "id": "recharge",
+          "titre": "Recharge"
+        }
+      ],
+      "motorisations": [
+        "hybride",
+        "electrique"
+      ],
+      "resumes": {
+        "hybride": "Prise de recharge en courant alternatif, chargeur embarqué, câble de recharge"
+      }
+    },
+    {
+      "id": "infrastructure_recharge",
+      "titre": "Infrastructure de recharge",
+      "resume": "Bornes murales et sur pied, raccordement et protections, comptage, gestion de charge, câbles et accessoires (vente B2B)",
+      "motorisations": [
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "borne_murale",
+          "titre": "Borne murale AC (wallbox)"
+        },
+        {
+          "id": "borne_sur_pied",
+          "titre": "Borne sur pied à deux points de charge"
+        },
+        {
+          "id": "raccordement_borne",
+          "titre": "Raccordement d'une borne (tableau, protections, liaison, terre)"
+        },
+        {
+          "id": "accessoires_recharge",
+          "titre": "Câbles et accessoires de recharge"
+        }
+      ]
+    },
+    {
+      "id": "electronique",
+      "titre": "Électronique et calculateurs",
+      "resume": "Calculateurs, boîtier de servitude, sécurité, combiné et écran multimédia, aides à la conduite",
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "capteurs_moteur",
+          "titre": "Capteurs de gestion moteur (implantation)",
+          "motorisations": [
+            "essence",
+            "diesel",
+            "hybride"
+          ]
+        },
+        {
+          "id": "capteurs_vehicule",
+          "titre": "Capteurs du véhicule (châssis, habitacle, aide à la conduite)"
+        },
+        {
+          "id": "commandes_habitacle",
+          "titre": "Commodos, avertisseur, interrupteurs, fusibles et relais"
+        },
+        {
+          "id": "calculateurs_groupe",
+          "titre": "Calculateurs moteur et boîte (ou de traction)"
+        },
+        {
+          "id": "calculateurs_habitacle",
+          "titre": "Boîtier de servitude et calculateurs d'habitacle"
+        },
+        {
+          "id": "calculateurs_securite",
+          "titre": "Airbags et ceintures (calculateur de sécurité)"
+        },
+        {
+          "id": "multimedia",
+          "titre": "Combiné d'instruments, écran tactile et multimédia"
+        },
+        {
+          "id": "adas",
+          "titre": "Aides à la conduite (radar, caméra, capteurs)"
+        }
+      ]
+    },
+    {
+      "id": "outillage",
+      "titre": "Outillage d'atelier",
+      "resume": "Diagnostic, outils à main, serrage, levage, extracteurs, pneumatiques, fluides, haute tension",
+      "motorisations": [
+        "essence",
+        "diesel",
+        "hybride",
+        "electrique"
+      ],
+      "themes": [
+        {
+          "id": "outillage_diagnostic",
+          "titre": "Diagnostic et mesure électrique"
+        },
+        {
+          "id": "outillage_main",
+          "titre": "Outils à main et servante",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_serrage",
+          "titre": "Serrage : clés dynamométriques, clés à chocs, douilles",
+          "a_venir": true
+        },
+        {
+          "id": "pont_elevateur",
+          "titre": "Pont élévateur"
+        },
+        {
+          "id": "outillage_levage",
+          "titre": "Levage et soutien : crics, chandelles, grue",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_moteur",
+          "titre": "Contrôle et calage moteur",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_trains",
+          "titre": "Freinage, trains roulants et extracteurs",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_pneu",
+          "titre": "Pneumatiques et géométrie",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_fluides",
+          "titre": "Vidange, fluides et climatisation",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_haute_tension",
+          "titre": "Intervention haute tension et protection",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_etabli",
+          "titre": "Établi : étau, presse, perçage et soudage",
+          "a_venir": true
+        },
+        {
+          "id": "outillage_carrosserie",
+          "titre": "Carrosserie et vitrage",
+          "a_venir": true
+        }
+      ]
+    }
+  ],
+  "motorisations": [
+    {
+      "id": "essence",
+      "titre": "Essence",
+      "vehicule": "vehicule"
+    },
+    {
+      "id": "diesel",
+      "titre": "Diesel",
+      "vehicule": "vehicule_diesel"
+    },
+    {
+      "id": "hybride",
+      "titre": "Hybride",
+      "vehicule": "vehicule_hybride"
+    },
+    {
+      "id": "electrique",
+      "titre": "Électrique",
+      "vehicule": "vehicule_ev"
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+ "id": "filtre_habitacle_ve",
+ "titre": "Filtre d'habitacle",
+ "scad": "filtre_habitacle_ve.scad",
+ "camera": [
+  -0.76,
+  0.66,
+  0.46
+ ],
+ "materiaux": {
+  "filtration_non_tisse": {
+   "color": [
+    0.88,
+    0.89,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "filtration_charbon": {
+   "color": [
+    0.075,
+    0.075,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.95,
+   "matiere": "moquette"
+  },
+  "filtration_voile": {
+   "color": [
+    0.62,
+    0.7,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "filtration_marquage": {
+   "color": [
+    0.08,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "filtre_habitacle_ve_bloc": {
+   "color": [
+    0.15,
+    0.156,
+    0.168
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "filtre_habitacle_ve_tranche": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "filtre_habitacle_ve_verre": {
+   "color": [
+    0.6,
+    0.68,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.08
+  },
+  "filtre_habitacle_ve_couvercle": {
+   "color": [
+    0.1,
+    0.103,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "filtre_habitacle_ve_blanc": {
+   "color": [
+    0.82,
+    0.83,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "filtre_habitacle_ve_mousse": {
+   "color": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "filtre_habitacle_ve_volet": {
+   "color": [
+    0.62,
+    0.6,
+    0.54
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "filtre_habitacle_ve_turbine": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "filtre_habitacle_ve_moteur": {
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "filtre_habitacle_ve_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "filtre_habitacle_ve_ailettes": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 1,
+   "roughness": 0.46
+  },
+  "filtre_habitacle_ve_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "filtre_habitacle_ve_air": {
+   "color": [
+    0.05,
+    0.36,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "filtre_habitacle_ve_air_froid": {
+   "color": [
+    0.3,
+    0.75,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "filtre_habitacle_ve_aerosol": {
+   "color": [
+    0.86,
+    0.89,
+    0.9
+   ],
+   "metalness": 0.1,
+   "roughness": 0.28,
+   "clearcoat": 0.6
+  },
+  "filtre_habitacle_ve_decor": {
+   "color": [
+    0.03,
+    0.27,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "filtre_habitacle_ve_diffuseur": {
+   "color": [
+    0.04,
+    0.3,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "filtre_habitacle_ve_canule": {
+   "color": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  }
+ },
+ "pieces": [
+  {
+   "id": "couvercle",
+   "num": 1,
+   "libelle": "Couvercle, logement du filtre d'habitacle",
+   "vendable": true,
+   "sous_familles": [
+    "Couvercle de logement",
+    "Agrafe seule"
+   ],
+   "precision": "Couvercle plastique fermant la fente du logement : charnière d'un côté, clip à œillet de l'autre, joint mousse au dos",
+   "qte": "1",
+   "position": "Derrière la boîte à gants, côté passager (selon modèle : sous la boîte à gants ou sous l'auvent)",
+   "canal": "Réseau constructeur",
+   "conseil": "Presser le clip, faire pivoter puis dégager la charnière ; clips fragiles à froid. Un couvercle mal fermé laisse passer de l'air non filtré et siffle. Dépose de la boîte à gants nécessaire sur certains modèles.",
+   "associees": [
+    "filtre"
+   ],
+   "explode": [
+    -450,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fhv() fhv_couvercle();",
+     "mat": "filtre_habitacle_ve_couvercle"
+    },
+    {
+     "call": "fhv() fhv_couvercle_joint();",
+     "mat": "filtre_habitacle_ve_mousse"
+    },
+    {
+     "call": "fhv_couvercle_marquage();",
+     "mat": "filtre_habitacle_ve_blanc"
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 2,
+   "libelle": "Filtre d'habitacle",
+   "vendable": true,
+   "sous_familles": [
+    "Filtre à particules (pollen)",
+    "Filtre à charbon actif",
+    "Filtre biofonctionnel / antiallergène",
+    "Filtre haute efficacité (type HEPA)"
+   ],
+   "precision": "Panneau plissé, environ 200 à 300 × 180 à 250 × 20 à 40 mm selon modèle, flèche de sens d'air. Modèle représenté : charbon actif, un coin ouvert pour montrer les trois couches ; existe aussi en particules seules et en haute efficacité",
+   "qte": "1",
+   "position": "Fente du bloc de climatisation, entre l'entrée d'air et le pulseur",
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "conseil": "Monter la flèche dans le sens de l'air, ici vers le bas (vers le pulseur). Remplacer selon le plan d'entretien ; ne pas souffler ni laver un filtre pour le réutiliser. Filtre colmaté : débit d'air réduit, pulseur plus sollicité et désembuage moins efficace.",
+   "associees": [
+    "couvercle",
+    "nettoyant"
+   ],
+   "explode": [
+    -335,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fhv_filtre_pollen();",
+     "mat": "filtration_non_tisse",
+     "label": "Couche à particules (côté air entrant)"
+    },
+    {
+     "call": "fhv_filtre_charbon();",
+     "mat": "filtration_charbon",
+     "label": "Couche de charbon actif"
+    },
+    {
+     "call": "fhv_filtre_support();",
+     "mat": "filtration_voile",
+     "label": "Voile support (côté pulseur)"
+    },
+    {
+     "call": "fhv_filtre_cadre();",
+     "mat": "filtration_non_tisse",
+     "label": "Cadre et languette"
+    },
+    {
+     "call": "fhv_filtre_languette();",
+     "mat": "filtration_non_tisse",
+     "label": "Cadre et languette"
+    },
+    {
+     "call": "fhv_filtre_marquage();",
+     "mat": "filtration_marquage",
+     "label": "Cadre et languette"
+    }
+   ]
+  },
+  {
+   "id": "nettoyant",
+   "num": 3,
+   "libelle": "Nettoyant de climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Aérosol à diffusion par les aérateurs",
+    "Mousse pour évaporateur (avec canule)"
+   ],
+   "precision": "Aérosol désinfectant pour évaporateur et conduits, appliqué au remplacement du filtre. Modèle représenté : mousse avec canule souple",
+   "qte": "1",
+   "canal": "Rechange indépendante",
+   "conseil": "Contact coupé pour la mousse ; poser le filtre neuf après le traitement. Suivre le temps d'action du produit, puis aérer l'habitacle.",
+   "associees": [
+    "filtre"
+   ],
+   "explode": [
+    0,
+    -125,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fhv_a() fhv_aerosol_corps();",
+     "mat": "filtre_habitacle_ve_aerosol"
+    },
+    {
+     "call": "fhv_a() fhv_aerosol_metal();",
+     "mat": "filtre_habitacle_ve_alu"
+    },
+    {
+     "call": "fhv_aerosol_decor();",
+     "mat": "filtre_habitacle_ve_decor"
+    },
+    {
+     "call": "fhv_a() fhv_aerosol_diffuseur();",
+     "mat": "filtre_habitacle_ve_diffuseur"
+    },
+    {
+     "call": "fhv_a() fhv_aerosol_canule();",
+     "mat": "filtre_habitacle_ve_canule"
+    },
+    {
+     "call": "fhv_a() fhv_aerosol_embout();",
+     "mat": "filtre_habitacle_ve_diffuseur"
+    }
+   ],
+   "position": "Mousse injectée à la canule vers l'évaporateur ; aérosol à diffusion posé dans l'habitacle, en air recyclé"
+  },
+  {
+   "id": "contexte",
+   "num": 4,
+   "libelle": "Bloc de climatisation et pulseur (contexte)",
+   "vendable": false,
+   "precision": "Bloc ouvert en coupe pour montrer le trajet de l'air : entrée, volet de recyclage, filtre, turbine du pulseur, évaporateur, puis chauffage et répartition",
+   "position": "Sous la planche de bord, côté passager",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fhv() fhv_paroi();",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_tranche();",
+     "mat": "filtre_habitacle_ve_tranche",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_nervures();",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_bossages();",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_glissieres();",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_vis();",
+     "mat": "filtre_habitacle_ve_zingue",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_joint_entree();",
+     "mat": "filtre_habitacle_ve_mousse",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_pavillon();",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv_plaque(1);",
+     "mat": "filtre_habitacle_ve_bloc",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_paroi_retiree();",
+     "mat": "filtre_habitacle_ve_verre",
+     "label": "Bloc de climatisation (ouvert en coupe)"
+    },
+    {
+     "call": "fhv() fhv_volet();",
+     "mat": "filtre_habitacle_ve_volet",
+     "label": "Volet de recyclage et son actionneur"
+    },
+    {
+     "call": "fhv() fhv_volet_joint();",
+     "mat": "filtre_habitacle_ve_mousse",
+     "label": "Volet de recyclage et son actionneur"
+    },
+    {
+     "call": "fhv() fhv_actionneur();",
+     "mat": "filtre_habitacle_ve_couvercle",
+     "label": "Volet de recyclage et son actionneur"
+    },
+    {
+     "call": "fhv() fhv_actionneur_vis();",
+     "mat": "filtre_habitacle_ve_zingue",
+     "label": "Volet de recyclage et son actionneur"
+    },
+    {
+     "call": "fhv() fhv_actionneur_broches();",
+     "mat": "filtre_habitacle_ve_zingue",
+     "label": "Volet de recyclage et son actionneur"
+    },
+    {
+     "call": "fhv_pulseur_turbine();",
+     "mat": "filtre_habitacle_ve_turbine",
+     "label": "Pulseur d'air"
+    },
+    {
+     "call": "fhv_pulseur_moteur();",
+     "mat": "filtre_habitacle_ve_moteur",
+     "label": "Pulseur d'air"
+    },
+    {
+     "call": "fhv_pulseur_flasque();",
+     "mat": "filtre_habitacle_ve_couvercle",
+     "label": "Pulseur d'air"
+    },
+    {
+     "call": "fhv_pulseur_vis();",
+     "mat": "filtre_habitacle_ve_zingue",
+     "label": "Pulseur d'air"
+    },
+    {
+     "call": "fhv_evap_ailettes();",
+     "mat": "filtre_habitacle_ve_ailettes",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "fhv_evap_plaques();",
+     "mat": "filtre_habitacle_ve_alu",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "fhv_evap_mousses();",
+     "mat": "filtre_habitacle_ve_mousse",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "fhv() fhv_air_entree();",
+     "mat": "filtre_habitacle_ve_air",
+     "label": "Sens de l'air"
+    },
+    {
+     "call": "fhv() fhv_air_volute();",
+     "mat": "filtre_habitacle_ve_air",
+     "label": "Sens de l'air"
+    },
+    {
+     "call": "fhv() fhv_air_sortie();",
+     "mat": "filtre_habitacle_ve_air_froid",
+     "label": "Sens de l'air"
+    }
+   ]
+  }
+ ]
+}

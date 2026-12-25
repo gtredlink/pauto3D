@@ -1,0 +1,319 @@
+{
+ "id": "allumage",
+ "titre": "Allumage",
+ "scad": "allumage.scad",
+ "materiaux": {
+  "allumage_connecteur": {
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "allumage_couvre_culasse": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "faisceau_bobines",
+   "num": 1,
+   "libelle": "Faisceau d'allumage / connecteurs de bobines",
+   "vendable": true,
+   "canal": "Réseau constructeur ; câbles d'allumage haute tension et connecteurs de réparation en rechange indépendante",
+   "precision": "Faisceau multibroche avec une fiche verrouillable par bobine ; modèle représenté : faisceau 4 sorties pour bobines crayon",
+   "qte": "1",
+   "position": "Sur le couvre-culasse, côté arrière",
+   "conseil": "Déverrouiller chaque fiche avant de la tirer ; remplacer une fiche dont le verrou est cassé (ratés d'allumage intermittents).",
+   "associees": [
+    "bobines"
+   ],
+   "explode": [
+    -130,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "alu_faisceau_gaine();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "alu_faisceau_connecteurs();",
+     "mat": "allumage_connecteur"
+    }
+   ],
+   "sous_familles": [
+    "Faisceau de bobines crayon",
+    "Jeu de câbles d'allumage haute tension (bobine unique ou jumostatique)"
+   ]
+  },
+  {
+   "id": "bobines",
+   "num": 2,
+   "libelle": "Bobine d'allumage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou en jeu) ou réseau constructeur",
+   "precision": "Bobine crayon : connecteur 3 ou 4 broches, fixation 1 vis ; modèle représenté : bobine crayon",
+   "qte": "4",
+   "position": "Dans les puits de bougies, sur la culasse",
+   "conseil": "Remplacer à l'unité si la bobine est en cause ; graisse diélectrique dans le capuchon, contrôler le capuchon silicone à chaque changement de bougies.",
+   "associees": [
+    "bougies",
+    "faisceau_bobines"
+   ],
+   "explode": [
+    0,
+    0,
+    175
+   ],
+   "geo": [
+    {
+     "call": "alu_bobines_corps();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "alu_bobines_capuchons();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "alu_bobines_vis();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Bobine crayon (une par cylindre)",
+    "Bobine bloc / rampe (4 sorties)",
+    "Bobine jumostatique (double étincelle)"
+   ]
+  },
+  {
+   "id": "bougies",
+   "num": 3,
+   "libelle": "Bougie d'allumage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), bougies d'origine au réseau constructeur",
+   "precision": "Filetage M14 × 1,25 le plus courant (aussi M12 × 1,25 et M10 × 1), siège plat à joint ou conique ; modèle représenté : M14 à joint plat",
+   "qte": "4 (jeu)",
+   "position": "Culasse, au fond des puits",
+   "conseil": "Remplacer le jeu complet, moteur froid ; visser à la main jusqu'au contact du joint, puis serrer de l'angle indiqué sur l'emballage (≈ 1/2 à 2/3 de tour pour une bougie neuve à joint plat) ou au couple constructeur (de l'ordre de 20 à 25 N·m en culasse alu) ; ne pas graisser le filetage, souffler le puits avant dépose.",
+   "associees": [
+    "bobines"
+   ],
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "geo": [
+    {
+     "call": "alu_bougies_culots();",
+     "mat": "acier"
+    },
+    {
+     "call": "alu_bougies_sixpans();",
+     "mat": "acier"
+    },
+    {
+     "call": "alu_bougies_isolants();",
+     "mat": "ceramique"
+    },
+    {
+     "call": "alu_bougies_electrodes();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "alu_bougies_joints();",
+     "mat": "joint_metal"
+    }
+   ],
+   "sous_familles": [
+    "Électrode nickel",
+    "Électrode platine",
+    "Électrode iridium"
+   ]
+  },
+  {
+   "id": "capteur_arbre_cames",
+   "num": 4,
+   "libelle": "Capteur de position d'arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Capteur 3 broches avec joint torique, fixation 1 vis ; modèle représenté : capteur à effet Hall axial",
+   "qte": "1",
+   "position": "Bout de culasse, côté distribution",
+   "conseil": "Remplacer le joint torique ; contrôler la cible et la propreté (limaille) de la tête de lecture.",
+   "associees": [
+    "capteur_vilebrequin"
+   ],
+   "explode": [
+    0,
+    -80,
+    0
+   ],
+   "geo": [
+    {
+     "call": "alu_capteur_cames();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "alu_capteur_cames_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint torique (fourni avec le capteur)",
+     "explode": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "call": "alu_capteur_cames_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation"
+    }
+   ],
+   "sous_familles": [
+    "Capteur à effet Hall",
+    "Capteur inductif"
+   ]
+  },
+  {
+   "id": "capteur_vilebrequin",
+   "num": 5,
+   "libelle": "Capteur de position de vilebrequin (PMH)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Lecture d'une cible 60-2 dents, entrefer de l'ordre de 0,5 à 1,5 mm ; modèle représenté : capteur inductif radial",
+   "qte": "1",
+   "position": "Bloc-cylindres, côté distribution, face à la roue d'impulsions",
+   "conseil": "Respecter l'entrefer (cale fournie le cas échéant) ; un capteur défaillant donne un moteur qui ne démarre pas sans voyant.",
+   "associees": [
+    "roue_impulsions",
+    "capteur_arbre_cames"
+   ],
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "alu_capteur_pmh();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "alu_capteur_pmh_vis();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Capteur inductif (2 broches)",
+    "Capteur à effet Hall (3 broches)"
+   ]
+  },
+  {
+   "id": "roue_impulsions",
+   "num": 6,
+   "libelle": "Roue d'impulsions de vilebrequin",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "precision": "Couronne 60-2 dents ; modèle représenté : cible en bout de vilebrequin",
+   "qte": "1",
+   "position": "Nez de vilebrequin, derrière la poulie",
+   "conseil": "Vérifier dents et voile lors du remplacement du capteur PMH ou du kit de distribution.",
+   "associees": [
+    "capteur_vilebrequin"
+   ],
+   "explode": [
+    0,
+    -70,
+    0
+   ],
+   "geo": [
+    {
+     "call": "alu_roue_impulsions();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Cible sur le vilebrequin",
+    "Cible intégrée au volant moteur ou à la poulie"
+   ]
+  },
+  {
+   "id": "capteur_cliquetis",
+   "num": 7,
+   "libelle": "Capteur de cliquetis",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Fixation par vis ou goujon M8, serrage typique 20 N·m ; modèle représenté : capteur à vis centrale",
+   "qte": "1",
+   "position": "Bloc-cylindres, côté admission, entre les cylindres 2 et 3",
+   "conseil": "Portée propre et sèche, sans rondelle ni graisse ; serrer au couple prescrit (20 ± 5 N·m typique) : un mauvais serrage fausse la mesure.",
+   "associees": [
+    "bougies"
+   ],
+   "explode": [
+    -80,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "alu_capteur_cliquetis();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "alu_capteur_cliquetis_vis();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Capteur piézoélectrique à vis centrale",
+    "Capteur sur goujon"
+   ]
+  },
+  {
+   "id": "moteur_contexte",
+   "num": 8,
+   "libelle": "Bloc et culasse essence (contexte)",
+   "vendable": false,
+   "precision": "Moteur 4 cylindres essence en coupe (contexte)",
+   "qte": "1",
+   "position": "Moteur",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "alu_bloc();",
+     "mat": "fonte",
+     "label": "Bloc-cylindres (contexte)"
+    },
+    {
+     "call": "alu_culasse();",
+     "mat": "alu_fonderie",
+     "label": "Culasse et couvre-culasse, en coupe (contexte)"
+    },
+    {
+     "call": "alu_couvre_culasse();",
+     "mat": "allumage_couvre_culasse",
+     "label": "Culasse et couvre-culasse, en coupe (contexte)"
+    }
+   ]
+  }
+ ]
+}

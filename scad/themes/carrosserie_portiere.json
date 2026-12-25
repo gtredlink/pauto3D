@@ -1,0 +1,1191 @@
+{
+ "id": "carrosserie_portiere",
+ "titre": "Portière et rétroviseur",
+ "scad": "carrosserie_portiere.scad",
+ "camera": [
+  -1.1,
+  -1,
+  0.42
+ ],
+ "materiaux": {
+  "pan_peinture": {
+   "color": [
+    0.035,
+    0.13,
+    0.4
+   ],
+   "metalness": 0.45,
+   "roughness": 0.24,
+   "clearcoat": 1
+  },
+  "pan_plastique": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "matiere": "plastique"
+  },
+  "pan_grain": {
+   "color": [
+    0.085,
+    0.088,
+    0.095
+   ],
+   "metalness": 0,
+   "roughness": 0.72,
+   "matiere": "plastique"
+  },
+  "pan_acier": {
+   "color": [
+    0.66,
+    0.68,
+    0.71
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "pan_verre": {
+   "color": [
+    0.42,
+    0.56,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.34
+  },
+  "pan_miroir": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 1,
+   "roughness": 0.02
+  },
+  "pan_clignotant": {
+   "color": [
+    1,
+    0.5,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1
+  },
+  "por_tissu": {
+   "color": [
+    0.3,
+    0.34,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.92,
+   "matiere": "tissu"
+  },
+  "por_cuir": {
+   "color": [
+    0.12,
+    0.124,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.55,
+   "matiere": "similicuir"
+  },
+  "por_fil": {
+   "color": [
+    0.82,
+    0.84,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "por_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "por_chrome": {
+   "color": [
+    0.88,
+    0.89,
+    0.91
+   ],
+   "metalness": 1,
+   "roughness": 0.1
+  },
+  "por_plastique": {
+   "color": [
+    0.2,
+    0.205,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.68,
+   "matiere": "plastique"
+  },
+  "por_plastique_clair": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0,
+   "roughness": 0.7,
+   "matiere": "plastique"
+  },
+  "por_gomme": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "por_satin": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 0.9,
+   "roughness": 0.28
+  },
+  "por_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "por_acier": {
+   "color": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "metalness": 1,
+   "roughness": 0.32
+  },
+  "por_contexte": {
+   "color": [
+    0.72,
+    0.75,
+    0.79
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.16
+  },
+  "por_doublure": {
+   "color": [
+    0.05,
+    0.14,
+    0.36
+   ],
+   "metalness": 0.38,
+   "roughness": 0.36,
+   "clearcoat": 0.5
+  },
+  "por_film": {
+   "color": [
+    0.86,
+    0.9,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.5
+  },
+  "por_butyle": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "por_nylon": {
+   "color": [
+    0.9,
+    0.89,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "por_cable": {
+   "color": [
+    0.62,
+    0.63,
+    0.66
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  }
+ },
+ "pieces": [
+  {
+   "id": "panneau_porte",
+   "libelle": "Panneau de porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les modèles courants",
+   "sous_familles": [
+    "Porte nue complète (apprêtée)",
+    "Panneau extérieur seul (tôle à coller et à sertir)",
+    "Panneau partiel (bas de porte)"
+   ],
+   "precision": "Tôle extérieure de 0,7 à 0,8 mm en général, bord replié sur la doublure sur 10 mm environ ; doublure emboutie et ajourée ; barre de renfort latéral tubulaire",
+   "qte": "1 par porte (gauche et droite distinctes)",
+   "position": "Portière avant gauche",
+   "conseil": "Un enfoncement léger se redresse ; tôle déchirée ou barre de renfort touchée : remplacer la porte nue. La barre de renfort, en acier à haute résistance, ne se redresse pas. Protéger les corps creux et étancher le serti avant peinture.",
+   "associees": [
+    "charnieres_porte",
+    "joint_porte",
+    "garniture_porte"
+   ],
+   "geo": [
+    {
+     "call": "pf_panneau();",
+     "mat": "pan_peinture",
+     "label": "Panneau extérieur",
+     "explode": [
+      -150,
+      570,
+      0
+     ]
+    },
+    {
+     "call": "pf_serti();",
+     "mat": "pan_peinture",
+     "label": "Bord serti",
+     "explode": [
+      -150,
+      570,
+      0
+     ]
+    },
+    {
+     "call": "pf_renfort();",
+     "mat": "pan_acier",
+     "label": "Barre de renfort latéral",
+     "explode": [
+      -80,
+      300,
+      0
+     ]
+    },
+    {
+     "call": "pf_doublure();",
+     "mat": "por_doublure",
+     "label": "Doublure et cadre de vitre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pf_cadre();",
+     "mat": "pan_plastique",
+     "label": "Enjoliveur de cadre de vitre",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "num": 1,
+   "explode": [
+    -150,
+    570,
+    0
+   ]
+  },
+  {
+   "id": "charnieres_porte",
+   "libelle": "Charnières et tirant de porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les modèles courants",
+   "sous_familles": [
+    "Charnière supérieure",
+    "Charnière inférieure",
+    "Axes et bagues de charnière",
+    "Tirant (arrêt de porte)"
+   ],
+   "precision": "2 charnières en acier à axe vertical ; tirant à crans, retenu par des galets à ressort",
+   "qte": "2 charnières et 1 tirant par porte",
+   "position": "Entre le pied avant et la porte",
+   "conseil": "Porte qui retombe à l'ouverture : contrôler le jeu des axes avant de régler la gâche. Tracer la position des charnières et soutenir la porte avant dépose. Claquement à l'ouverture : tirant ou sa fixation.",
+   "associees": [
+    "panneau_porte",
+    "gache"
+   ],
+   "geo": [
+    {
+     "call": "charnieres();",
+     "mat": "pan_acier",
+     "label": "Charnières"
+    },
+    {
+     "call": "charn_axes();",
+     "mat": "por_acier",
+     "label": "Axes de charnière"
+    },
+    {
+     "call": "charn_vis();",
+     "mat": "por_zingue",
+     "label": "Vis de charnière"
+    },
+    {
+     "call": "tirant_bras();",
+     "mat": "por_acier",
+     "label": "Bras du tirant"
+    },
+    {
+     "call": "tirant_butee();",
+     "mat": "por_gomme",
+     "label": "Butée d'ouverture"
+    },
+    {
+     "call": "tirant_boite();",
+     "mat": "pan_plastique",
+     "label": "Boîtier à galets"
+    },
+    {
+     "call": "tirant_patte();",
+     "mat": "por_zingue",
+     "label": "Patte du tirant sur le pied avant"
+    }
+   ],
+   "num": 2,
+   "explode": [
+    120,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "joint_porte",
+   "libelle": "Joint de porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Joint sur la porte",
+    "Joint d'entrée de porte (sur la caisse)",
+    "Joint de bas de porte",
+    "Joint au mètre"
+   ],
+   "precision": "Boudin creux en caoutchouc cellulaire (EPDM) sur semelle, sur tout le pourtour de la porte",
+   "qte": "1 par porte",
+   "position": "Pourtour de la porte, côté habitacle",
+   "conseil": "Bruit d'air ou entrée d'eau : chercher d'abord un joint pincé, décollé ou coupé dans les angles. Nettoyer la portée avant collage ou agrafage. Silicone ou talc l'hiver contre le collage par le gel.",
+   "associees": [
+    "panneau_porte"
+   ],
+   "geo": [
+    {
+     "call": "pf_joint();",
+     "mat": "por_gomme",
+     "label": "Joint de porte"
+    }
+   ],
+   "num": 3,
+   "explode": [
+    60,
+    -130,
+    0
+   ]
+  },
+  {
+   "id": "etancheite_vitre",
+   "libelle": "Lécheur et coulisse de vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Lécheur extérieur (avec ou sans enjoliveur chromé)",
+    "Lécheur intérieur",
+    "Coulisse de vitre (joint de cadre)"
+   ],
+   "precision": "Caoutchouc à lèvres floquées ; coulisse d'une seule pièce dans le cadre et les guides, lécheurs agrafés au bord de la porte",
+   "qte": "1 coulisse et 2 lécheurs par porte",
+   "position": "Cadre de vitre et ligne de ceinture",
+   "conseil": "Vitre lente ou qui grince : contrôler la coulisse avant de condamner le moteur. Vitre rayée en bandes verticales : lécheur usé ou chargé de sable. Lubrifiant sec au silicone, jamais de graisse.",
+   "associees": [
+    "leve_vitre",
+    "garniture_porte"
+   ],
+   "geo": [
+    {
+     "call": "pf_coulisse();",
+     "mat": "por_gomme",
+     "label": "Coulisse de vitre",
+     "explode": [
+      -40,
+      60,
+      150
+     ]
+    },
+    {
+     "call": "pf_lecheur_ext();",
+     "mat": "pan_plastique",
+     "label": "Lécheur extérieur",
+     "explode": [
+      -150,
+      570,
+      110
+     ]
+    },
+    {
+     "call": "pf_lecheur_int();",
+     "mat": "por_gomme",
+     "label": "Lécheur intérieur",
+     "explode": [
+      0,
+      -130,
+      70
+     ]
+    }
+   ],
+   "num": 4,
+   "explode": [
+    -40,
+    60,
+    150
+   ]
+  },
+  {
+   "id": "leve_vitre",
+   "libelle": "Lève-vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (avec ou sans moteur) ou réseau constructeur",
+   "sous_familles": [
+    "Lève-vitre électrique à câbles (simple ou double rail)",
+    "Lève-vitre électrique à bras (ciseaux)",
+    "Lève-vitre manuel (à manivelle)",
+    "Kit de réparation (câbles et chariots)"
+   ],
+   "precision": "Modèle représenté : électrique à câbles, simple rail, vendu sans moteur (existe avec moteur et à double rail)",
+   "qte": "1 par porte",
+   "position": "Portière avant gauche",
+   "conseil": "Vitre maintenue au ruban adhésif avant de libérer le chariot. Le lève-vitre se vend avec ou sans moteur : vérifier. Réinitialiser la fonction anti-pincement après remontage.",
+   "associees": [
+    "moteur_leve_vitre",
+    "etancheite_vitre",
+    "film_etancheite"
+   ],
+   "geo": [
+    {
+     "call": "pf_rail();",
+     "mat": "por_satin",
+     "label": "Rail de guidage"
+    },
+    {
+     "call": "lv_platines();",
+     "mat": "por_satin",
+     "label": "Pattes de fixation du rail"
+    },
+    {
+     "call": "lv_visserie();",
+     "mat": "pan_acier",
+     "label": "Vis et écrous de fixation"
+    },
+    {
+     "call": "lv_poulies();",
+     "mat": "por_nylon",
+     "label": "Poulies de renvoi"
+    },
+    {
+     "call": "lv_axes();",
+     "mat": "por_acier",
+     "label": "Axes de poulies"
+    },
+    {
+     "call": "pf_cables();",
+     "mat": "por_cable",
+     "label": "Câbles de montée et de descente"
+    },
+    {
+     "call": "lv_tambour();",
+     "mat": "por_nylon",
+     "label": "Tambour d'enroulement"
+    },
+    {
+     "call": "lv_boitier();",
+     "mat": "pan_plastique",
+     "label": "Support de tambour"
+    },
+    {
+     "call": "lv_chariot();",
+     "mat": "pan_plastique",
+     "label": "Chariot porte-vitre"
+    },
+    {
+     "call": "lv_serre();",
+     "mat": "por_zingue",
+     "label": "Vis de pince et arrêts de câble"
+    }
+   ],
+   "num": 5,
+   "explode": [
+    0,
+    -230,
+    0
+   ]
+  },
+  {
+   "id": "moteur_leve_vitre",
+   "libelle": "Moteur de lève-vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec le lève-vitre) ou réseau constructeur ; apprentissage des butées après pose",
+   "sous_familles": [
+    "Moteur seul (2 voies)",
+    "Moteur avec module de commande (anti-pincement)"
+   ],
+   "precision": "12 V, à vis sans fin, 3 vis ; entraîne le tambour à travers la doublure ; prise 2 à 6 voies (avec ou sans module anti-pincement)",
+   "qte": "1 par porte",
+   "position": "Sur la doublure, face au tambour du lève-vitre",
+   "conseil": "Vitre calée avant de dévisser le moteur (le tambour se libère). Après pose, apprentissage des fins de course : vitre en butée haute, maintenir l'interrupteur quelques secondes.",
+   "associees": [
+    "leve_vitre"
+   ],
+   "geo": [
+    {
+     "call": "mlv_carter();",
+     "mat": "pan_plastique",
+     "label": "Réducteur à vis sans fin"
+    },
+    {
+     "call": "mlv_moteur();",
+     "mat": "pan_acier",
+     "label": "Moteur 12 V"
+    },
+    {
+     "call": "mlv_axe();",
+     "mat": "por_acier",
+     "label": "Axe cannelé de sortie"
+    },
+    {
+     "call": "mlv_vis();",
+     "mat": "por_zingue",
+     "label": "Vis de fixation"
+    },
+    {
+     "call": "mlv_prise();",
+     "mat": "por_plastique_clair",
+     "label": "Prise électrique"
+    }
+   ],
+   "num": 6,
+   "explode": [
+    0,
+    -330,
+    0
+   ]
+  },
+  {
+   "id": "serrure",
+   "libelle": "Serrure de porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Serrure avec moteur de verrouillage centralisé",
+    "Serrure mécanique",
+    "Actionneur de verrouillage seul"
+   ],
+   "precision": "Modèle représenté : avant gauche, fourche et cliquet, moteur de verrouillage centralisé ; prise 6 à 9 voies selon version",
+   "qte": "1 par porte",
+   "position": "Bord arrière de la portière",
+   "conseil": "Vérifier le côté et le nombre de broches (gauche et droite diffèrent souvent). Vis de têtière à frein-filet, au couple du constructeur ; tester ouverture extérieure, intérieure et verrouillage avant de reposer la garniture.",
+   "associees": [
+    "gache",
+    "poignee_ext",
+    "barillet"
+   ],
+   "geo": [
+    {
+     "call": "ser_boitier();",
+     "mat": "pan_plastique",
+     "label": "Boîtier et module de verrouillage"
+    },
+    {
+     "call": "ser_prise();",
+     "mat": "por_plastique_clair",
+     "label": "Prise électrique"
+    },
+    {
+     "call": "ser_fourche();",
+     "mat": "por_acier",
+     "label": "Fourche (pêne)"
+    },
+    {
+     "call": "ser_cliquet();",
+     "mat": "por_zingue",
+     "label": "Cliquet"
+    },
+    {
+     "call": "ser_axes();",
+     "mat": "pan_acier",
+     "label": "Axes de fourche et de cliquet"
+    },
+    {
+     "call": "ser_ressorts();",
+     "mat": "por_acier",
+     "label": "Ressorts de rappel"
+    },
+    {
+     "call": "ser_leviers();",
+     "mat": "por_zingue",
+     "label": "Leviers d'ouverture"
+    },
+    {
+     "call": "ser_cable();",
+     "mat": "por_gomme",
+     "label": "Câble de poignée intérieure"
+    },
+    {
+     "call": "ser_embouts();",
+     "mat": "por_nylon",
+     "label": "Embouts de câble"
+    },
+    {
+     "call": "ser_tetiere();",
+     "mat": "por_zingue",
+     "label": "Têtière",
+     "explode": [
+      -150,
+      -260,
+      0
+     ]
+    },
+    {
+     "call": "ser_vis();",
+     "mat": "pan_acier",
+     "label": "Vis de têtière",
+     "explode": [
+      -150,
+      -260,
+      0
+     ]
+    }
+   ],
+   "num": 7,
+   "explode": [
+    -40,
+    -260,
+    0
+   ]
+  },
+  {
+   "id": "gache",
+   "libelle": "Gâche de porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Gâche à étrier",
+    "Gâche avec plaque et cales de réglage",
+    "Vis de gâche"
+   ],
+   "precision": "Étrier en acier de 8 mm de diamètre environ, serti sur une plaque réglable fixée par 2 vis",
+   "qte": "1 par porte",
+   "position": "Pied milieu, en face de la serrure",
+   "conseil": "Repérer la position avant desserrage. Se règle pour que la porte affleure et ferme sans se soulever. Serrer au couple du constructeur : c'est un organe de sécurité.",
+   "associees": [
+    "serrure",
+    "charnieres_porte"
+   ],
+   "geo": [
+    {
+     "call": "gache_plaque();",
+     "mat": "por_zingue",
+     "label": "Plaque de gâche"
+    },
+    {
+     "call": "gache_etrier();",
+     "mat": "por_satin",
+     "label": "Étrier"
+    },
+    {
+     "call": "gache_vis();",
+     "mat": "pan_acier",
+     "label": "Vis de gâche"
+    }
+   ],
+   "num": 8,
+   "explode": [
+    -300,
+    -200,
+    0
+   ]
+  },
+  {
+   "id": "poignee_ext",
+   "libelle": "Poignée de porte extérieure",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Poignée tirée (à levier)",
+    "Poignée basculante (à volet)",
+    "Poignée avec emplacement de barillet",
+    "Support de poignée seul"
+   ],
+   "precision": "Modèle représenté : poignée tirée, à la teinte de la caisse, avec support, ressort et tringle vers la serrure",
+   "qte": "1 par porte",
+   "position": "Portière avant gauche",
+   "conseil": "Garniture de porte déposée, régler la tringle sans jeu vers la serrure. Livrée apprêtée : à peindre. Prévoir les clips de tringle.",
+   "associees": [
+    "serrure",
+    "barillet"
+   ],
+   "geo": [
+    {
+     "call": "pf_poignee();",
+     "mat": "pan_peinture",
+     "label": "Palette de poignée"
+    },
+    {
+     "call": "poi_pieds();",
+     "mat": "pan_plastique",
+     "label": "Pieds de palette"
+    },
+    {
+     "call": "poi_support();",
+     "mat": "pan_plastique",
+     "label": "Support de poignée"
+    },
+    {
+     "call": "poi_levier();",
+     "mat": "por_nylon",
+     "label": "Levier de renvoi"
+    },
+    {
+     "call": "poi_ressort();",
+     "mat": "por_acier",
+     "label": "Ressort de rappel"
+    },
+    {
+     "call": "poi_tringle();",
+     "mat": "por_zingue",
+     "label": "Tringle vers la serrure"
+    }
+   ],
+   "num": 9,
+   "explode": [
+    -150,
+    760,
+    260
+   ]
+  },
+  {
+   "id": "barillet",
+   "libelle": "Barillet de porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les modèles courants",
+   "sous_familles": [
+    "Barillet seul avec clés",
+    "Jeu de barillets assortis (portes, coffre, contact)",
+    "Barillet à assembler sur la clé d'origine"
+   ],
+   "precision": "Rotor à paillettes, tourné par la lame de la clé ; came arrière vers la serrure",
+   "qte": "1 en général (porte conducteur) ; aucun sur les versions sans clé apparente",
+   "position": "Poignée de la porte conducteur",
+   "conseil": "Barillet dur : lubrifiant sec, pas d'huile. Commander avec le numéro de clé ou de série pour garder une seule clé ; pièce de sécurité, justificatif de propriété souvent demandé.",
+   "associees": [
+    "poignee_ext",
+    "serrure"
+   ],
+   "geo": [
+    {
+     "call": "bar_corps();",
+     "mat": "por_satin",
+     "label": "Corps du barillet"
+    },
+    {
+     "call": "bar_rotor();",
+     "mat": "por_chrome",
+     "label": "Rotor et entrée de clé"
+    },
+    {
+     "call": "bar_came();",
+     "mat": "por_zingue",
+     "label": "Came de commande"
+    }
+   ],
+   "num": 10,
+   "explode": [
+    -150,
+    870,
+    260
+   ]
+  },
+  {
+   "id": "film_etancheite",
+   "libelle": "Film d'étanchéité de porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les modèles courants",
+   "sous_familles": [
+    "Film plastique découpé",
+    "Mousse étanche découpée",
+    "Cordon de butyle"
+   ],
+   "precision": "Film plastique ou mousse mince, collé à la doublure par un cordon de butyle ; poche au droit du moteur de lève-vitre",
+   "qte": "1 par porte",
+   "position": "Entre la doublure et la garniture",
+   "conseil": "À reposer sans pli ni trou après toute intervention dans la porte : un film mal collé laisse l'eau entrer dans l'habitacle. Remplacer le film déchiré et refaire le cordon plutôt que d'ajouter du ruban adhésif.",
+   "associees": [
+    "garniture_porte",
+    "leve_vitre"
+   ],
+   "geo": [
+    {
+     "call": "pf_film();",
+     "mat": "por_film",
+     "label": "Film d'étanchéité"
+    },
+    {
+     "call": "pf_butyle();",
+     "mat": "por_butyle",
+     "label": "Cordon de butyle"
+    }
+   ],
+   "num": 11,
+   "explode": [
+    300,
+    -840,
+    0
+   ]
+  },
+  {
+   "id": "garniture_porte",
+   "libelle": "Garniture de porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les modèles courants",
+   "sous_familles": [
+    "Garniture complète",
+    "Poignée intérieure d'ouverture",
+    "Accoudoir",
+    "Bac de rangement",
+    "Agrafes de garniture"
+   ],
+   "precision": "Plastique grainé, médaillon en tissu, accoudoir rembourré, bac et grille de haut-parleur ; tenue par des agrafes et quelques vis",
+   "qte": "1 par porte (gauche et droite distinctes)",
+   "position": "Portière avant gauche, côté habitacle",
+   "conseil": "Chercher les vis cachées (accoudoir, poignée) avant de tirer. Dégrafer avec un levier plat, par le bas, puis soulever. Débrancher les interrupteurs et décrocher le câble de poignée. Prévoir des agrafes neuves.",
+   "associees": [
+    "film_etancheite",
+    "etancheite_vitre"
+   ],
+   "geo": [
+    {
+     "call": "pf_garniture();",
+     "mat": "por_plastique",
+     "label": "Garniture"
+    },
+    {
+     "call": "pf_insert();",
+     "mat": "por_tissu",
+     "label": "Médaillon en tissu"
+    },
+    {
+     "call": "pf_fil();",
+     "mat": "por_fil",
+     "label": "Surpiqûre"
+    },
+    {
+     "call": "pf_jonc();",
+     "mat": "por_satin",
+     "label": "Jonc décoratif"
+    },
+    {
+     "call": "pf_accoudoir();",
+     "mat": "por_cuir",
+     "label": "Accoudoir"
+    },
+    {
+     "call": "pf_bac();",
+     "mat": "por_plastique",
+     "label": "Bac de rangement"
+    },
+    {
+     "call": "pf_bac_bord();",
+     "mat": "por_plastique_clair",
+     "label": "Bord du bac"
+    },
+    {
+     "call": "pf_hp();",
+     "mat": "por_plastique_clair",
+     "label": "Grille de haut-parleur"
+    },
+    {
+     "call": "pf_hp_trous();",
+     "mat": "por_gomme",
+     "label": "Perçages de la grille"
+    },
+    {
+     "call": "gar_cuvette();",
+     "mat": "por_satin",
+     "label": "Entourage de poignée"
+    },
+    {
+     "call": "gar_poignee();",
+     "mat": "por_chrome",
+     "label": "Poignée intérieure"
+    },
+    {
+     "call": "gar_axe();",
+     "mat": "por_acier",
+     "label": "Axe de poignée"
+    },
+    {
+     "call": "gar_agrafes();",
+     "mat": "por_nylon",
+     "label": "Agrafes"
+    }
+   ],
+   "num": 12,
+   "explode": [
+    400,
+    -1270,
+    0
+   ]
+  },
+  {
+   "id": "glace_retro",
+   "libelle": "Glace de rétroviseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Glace avec platine, chauffante",
+    "Glace avec platine, non chauffante",
+    "Glace asphérique (grand angle)"
+   ],
+   "precision": "Modèle représenté : convexe, chauffante, avec platine clipsée",
+   "qte": "1 par côté",
+   "position": "Rétroviseur gauche",
+   "conseil": "Déclipser en tirant le bas de la glace vers soi, glace basculée au maximum ; débrancher les cosses de dégivrage. Gants conseillés (verre cassé).",
+   "associees": [
+    "moteur_retro",
+    "coque_retro"
+   ],
+   "geo": [
+    {
+     "call": "pf_retro_glace();",
+     "mat": "pan_miroir",
+     "label": "Glace"
+    },
+    {
+     "call": "gla_platine();",
+     "mat": "pan_plastique",
+     "label": "Platine et couronne de clipsage"
+    },
+    {
+     "call": "gla_cosses();",
+     "mat": "por_zingue",
+     "label": "Cosses de dégivrage"
+    }
+   ],
+   "num": 13,
+   "explode": [
+    -60,
+    -700,
+    240
+   ]
+  },
+  {
+   "id": "moteur_retro",
+   "libelle": "Moteur de réglage, rétroviseur extérieur",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou rétroviseur complet ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Moteur de réglage de glace (2 axes)",
+    "Moteur de rabattement de rétroviseur"
+   ],
+   "precision": "2 axes, 12 V, rotule centrale et 2 poussoirs ; prise 3 à 4 voies",
+   "qte": "1 par côté",
+   "position": "Derrière la glace du rétroviseur",
+   "conseil": "Contrôler d'abord commande et fusible. Glace déposée, 3 vis ; mettre les poussoirs en position médiane avant de reclipser la glace.",
+   "associees": [
+    "glace_retro"
+   ],
+   "geo": [
+    {
+     "call": "mre_corps();",
+     "mat": "pan_plastique",
+     "label": "Boîtier du moteur"
+    },
+    {
+     "call": "mre_rotule();",
+     "mat": "por_nylon",
+     "label": "Rotule centrale"
+    },
+    {
+     "call": "mre_poussoirs();",
+     "mat": "por_nylon",
+     "label": "Poussoirs"
+    },
+    {
+     "call": "mre_vis();",
+     "mat": "por_zingue",
+     "label": "Vis de fixation"
+    }
+   ],
+   "num": 14,
+   "explode": [
+    100,
+    -700,
+    240
+   ]
+  },
+  {
+   "id": "coque_retro",
+   "libelle": "Coque de rétroviseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Coque apprêtée à peindre",
+    "Coque noire grainée",
+    "Coque chromée ou décor"
+   ],
+   "precision": "Modèle représenté : à la teinte de la caisse, avec découpe de clignotant",
+   "qte": "1 par côté",
+   "position": "Rétroviseur gauche",
+   "conseil": "Se déclipse glace déposée. Livrée apprêtée : à peindre avant pose.",
+   "associees": [
+    "clignotant_retro",
+    "glace_retro"
+   ],
+   "geo": [
+    {
+     "call": "pf_retro_coque();",
+     "mat": "pan_peinture",
+     "label": "Coque"
+    }
+   ],
+   "num": 15,
+   "explode": [
+    520,
+    -700,
+    240
+   ]
+  },
+  {
+   "id": "clignotant_retro",
+   "libelle": "Feu clignotant de rétroviseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Clignotant de rétroviseur à LED",
+    "Clignotant de rétroviseur à ampoule"
+   ],
+   "precision": "Modèle représenté : à LED, glace orange ou fumée, clipsé dans la coque",
+   "qte": "1 par côté",
+   "position": "Rétroviseur gauche",
+   "conseil": "Se remplace complet (LED). Déposer la coque pour y accéder.",
+   "associees": [
+    "coque_retro"
+   ],
+   "geo": [
+    {
+     "call": "pf_retro_clig();",
+     "mat": "pan_clignotant",
+     "label": "Répétiteur"
+    }
+   ],
+   "num": 16,
+   "explode": [
+    680,
+    -700,
+    240
+   ]
+  },
+  {
+   "id": "contexte_retro",
+   "num": 17,
+   "libelle": "Pied et carcasse de rétroviseur",
+   "contexte": true,
+   "explode": [
+    560,
+    -700,
+    60
+   ],
+   "geo": [
+    {
+     "call": "pf_retro_bas();",
+     "mat": "pan_plastique",
+     "label": "Entourage"
+    },
+    {
+     "call": "pf_retro_pied();",
+     "mat": "pan_plastique",
+     "label": "Pied"
+    },
+    {
+     "call": "ret_carcasse();",
+     "mat": "pan_plastique",
+     "label": "Carcasse",
+     "explode": [
+      260,
+      -700,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte_vitre",
+   "num": 18,
+   "libelle": "Vitre de porte",
+   "contexte": true,
+   "explode": [
+    -150,
+    240,
+    190
+   ],
+   "geo": [
+    {
+     "call": "pf_vitre();",
+     "mat": "pan_verre",
+     "label": "Vitre"
+    }
+   ]
+  },
+  {
+   "id": "contexte_pieds",
+   "num": 19,
+   "libelle": "Pieds avant et milieu",
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ctx_pieds();",
+     "mat": "por_contexte",
+     "label": "Pieds de caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

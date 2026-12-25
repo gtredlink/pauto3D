@@ -1,0 +1,671 @@
+{
+ "id": "cardan",
+ "titre": "Transmission et cardan",
+ "scad": "cardan.scad",
+ "materiaux": {
+  "cardan_thermoplastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "cardan_caoutchouc": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0.36,
+   "roughness": 0.7
+  },
+  "cardan_levre": {
+   "color": [
+    0.2,
+    0.09,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "cardan_zingue": {
+   "color": [
+    0.72,
+    0.72,
+    0.7
+   ],
+   "metalness": 0.54,
+   "roughness": 0.34
+  },
+  "cardan_forge": {
+   "color": [
+    0.4,
+    0.41,
+    0.43
+   ],
+   "metalness": 0.85,
+   "roughness": 0.46
+  },
+  "cardan_cage": {
+   "color": [
+    0.5,
+    0.505,
+    0.52
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "cardan_peinture": {
+   "color": [
+    0.13,
+    0.135,
+    0.145
+   ],
+   "metalness": 0.4,
+   "roughness": 0.4,
+   "clearcoat": 0.35
+  },
+  "cardan_support": {
+   "color": [
+    0.72,
+    0.72,
+    0.71
+   ],
+   "metalness": 0.54,
+   "roughness": 0.45
+  },
+  "cardan_vis": {
+   "color": [
+    0.3,
+    0.305,
+    0.32
+   ],
+   "metalness": 0.7,
+   "roughness": 0.36
+  },
+  "cardan_usine": {
+   "color": [
+    0.68,
+    0.685,
+    0.7
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  }
+ },
+ "pieces": [
+  {
+   "id": "ecrou",
+   "num": 1,
+   "libelle": "Écrou de transmission",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent dans le kit de joint ou de roulement",
+   "precision": "M18 à M24 × 1,5 selon le véhicule, à collerette à sertir ou autofreiné, avec rondelle",
+   "qte": "1 (par côté)",
+   "position": "Bout de fusée, dans le moyeu de roue",
+   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (roue au sol ou outil de maintien), puis sertir la collerette dans la rainure de la fusée.",
+   "associees": [
+    "joint_roue",
+    "arbre"
+   ],
+   "explode": [
+    0,
+    -70,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "car_ecrou();",
+     "mat": "cardan_zingue",
+     "explode": [
+      0,
+      -70,
+      -120
+     ],
+     "label": "Écrou"
+    },
+    {
+     "call": "car_ecrou_rondelle();",
+     "mat": "cardan_zingue",
+     "explode": [
+      0,
+      -109,
+      -120
+     ],
+     "label": "Rondelle"
+    }
+   ],
+   "sous_familles": [
+    "Écrou à collerette à sertir",
+    "Écrou autofreiné",
+    "Kit écrou et rondelle"
+   ]
+  },
+  {
+   "id": "palier_relais",
+   "num": 2,
+   "libelle": "Palier relais de transmission",
+   "vendable": true,
+   "canal": "Rechange indépendante (roulement seul ou palier complet) ou réseau constructeur",
+   "precision": "Roulement à billes étanche dans un support fixé au bloc-moteur (arbre long uniquement)",
+   "qte": "1",
+   "position": "Bloc-moteur, transmission droite",
+   "conseil": "Contrôler le jeu et le bruit à la rotation : un palier relais usé fait vibrer à l'accélération ; remplacer le circlip et les écrous du palier au remontage.",
+   "associees": [
+    "arbre",
+    "joint_spi"
+   ],
+   "explode": [
+    0,
+    -53,
+    125
+   ],
+   "geo": [
+    {
+     "call": "car_palier_roulement();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      -53,
+      125
+     ],
+     "label": "Roulement du palier"
+    },
+    {
+     "call": "car_palier_joints();",
+     "mat": "cardan_caoutchouc",
+     "explode": [
+      0,
+      -53,
+      125
+     ],
+     "label": "Roulement du palier"
+    },
+    {
+     "call": "car_palier_circlips();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -86,
+      125
+     ],
+     "label": "Circlips du roulement (arbre et support)"
+    },
+    {
+     "call": "car_palier_support();",
+     "mat": "cardan_support",
+     "explode": [
+      0,
+      16,
+      125
+     ],
+     "label": "Support de palier (sur le bloc-moteur)"
+    },
+    {
+     "call": "car_palier_vis();",
+     "mat": "cardan_vis",
+     "explode": [
+      0,
+      16,
+      125
+     ],
+     "label": "Support de palier (sur le bloc-moteur)"
+    }
+   ],
+   "sous_familles": [
+    "Roulement de palier relais seul",
+    "Palier relais complet (support et roulement)"
+   ]
+  },
+  {
+   "id": "joint_spi",
+   "num": 3,
+   "libelle": "Joint spi de sortie de boîte",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Bague à lèvre de sortie de boîte / différentiel, avec lèvre anti-poussière",
+   "qte": "1 (par côté)",
+   "position": "Sortie de différentiel côté droit",
+   "conseil": "À remplacer à chaque dépose de transmission ; huiler la lèvre et compléter le niveau d'huile de boîte.",
+   "associees": [
+    "arbre",
+    "tripode"
+   ],
+   "explode": [
+    0,
+    25,
+    125
+   ],
+   "geo": [
+    {
+     "call": "car_joint_spi();",
+     "mat": "cardan_levre",
+     "explode": [
+      0,
+      25,
+      125
+     ]
+    },
+    {
+     "call": "car_spi_ressort();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      25,
+      125
+     ]
+    },
+    {
+     "call": "car_spi_armature();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      25,
+      125
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Joint spi de sortie de boîte côté droit",
+    "Joint spi de sortie de boîte côté gauche"
+   ]
+  },
+  {
+   "id": "arbre",
+   "num": 4,
+   "libelle": "Arbre de transmission",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuf ou en échange standard selon la référence) ou réseau constructeur",
+   "precision": "Transmission complète équipée (joints, soufflets, selon le cas couronne ABS) ; modèle représenté : côté droit à palier relais, arbre plein cannelé aux deux bouts, avec amortisseur de vibrations",
+   "qte": "1",
+   "position": "Avant droit, entre boîte et moyeu",
+   "conseil": "Échange standard possible ; contrôler soufflets et jeu des joints avant de remplacer l'arbre complet.",
+   "associees": [
+    "ecrou",
+    "joint_spi",
+    "palier_relais"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "car_arbre();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "car_arbre_batteur();",
+     "mat": "cardan_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "car_batteur_gomme();",
+     "mat": "cardan_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Arbre de transmission complet (neuf)",
+    "Arbre de transmission en échange standard",
+    "Arbre côté gauche (court)",
+    "Arbre côté droit (long, à palier relais)"
+   ]
+  },
+  {
+   "id": "joint_roue",
+   "num": 5,
+   "libelle": "Joint homocinétique côté roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit complet, équipementiers)",
+   "precision": "Joint à billes (6 billes) ; fusée de 21 à 36 cannelures selon le véhicule, filetage M18 à M24 × 1,5 (souvent M20) ; modèle représenté : joint à billes 6 pistes",
+   "qte": "1 (par côté)",
+   "position": "Côté roue, dans le moyeu",
+   "conseil": "Livré en kit avec soufflet, colliers, graisse et circlip ; le nombre de cannelures, le filetage et la couronne ABS doivent correspondre à l'origine. Claquement en braquage = joint à remplacer.",
+   "associees": [
+    "soufflet_roue",
+    "ecrou",
+    "couronne_abs"
+   ],
+   "explode": [
+    0,
+    -218,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "car_bol_roue();",
+     "mat": "cardan_forge",
+     "explode": [
+      0,
+      -218,
+      -120
+     ],
+     "label": "Bol à six gorges et fusée cannelée"
+    },
+    {
+     "call": "car_bol_fusee();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -218,
+      -120
+     ],
+     "label": "Bol à six gorges et fusée cannelée"
+    },
+    {
+     "call": "car_homo_noix();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -392,
+      -120
+     ],
+     "label": "Noix à six gorges"
+    },
+    {
+     "call": "car_homo_cage();",
+     "mat": "cardan_cage",
+     "explode": [
+      0,
+      -300,
+      -120
+     ],
+     "label": "Cage et 6 billes"
+    },
+    {
+     "call": "car_homo_billes();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      -300,
+      -120
+     ],
+     "label": "Cage et 6 billes"
+    },
+    {
+     "call": "car_circlip_roue();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -358,
+      -120
+     ],
+     "label": "Circlip d'arrêt de la noix"
+    }
+   ],
+   "sous_familles": [
+    "Kit joint côté roue (joint, soufflet, colliers, circlip, graisse)",
+    "Joint côté roue avec couronne ABS",
+    "Joint côté roue sans couronne ABS"
+   ]
+  },
+  {
+   "id": "couronne_abs",
+   "num": 6,
+   "libelle": "Couronne ABS",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule) ou livrée avec le joint côté roue",
+   "precision": "De 29 à 48 dents selon le véhicule (souvent 44 à 48), frettée sur le bol ; modèle représenté : 48 dents",
+   "qte": "1 (par côté)",
+   "position": "Sur le bol du joint côté roue",
+   "conseil": "Monter à la presse sans frapper ; une dent cassée ou rouillée fausse le signal (voyant ABS allumé).",
+   "associees": [
+    "joint_roue"
+   ],
+   "explode": [
+    0,
+    -89,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "car_couronne_abs();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -89,
+      -120
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Couronne ABS seule (à fretter)",
+    "Joint côté roue avec couronne intégrée"
+   ]
+  },
+  {
+   "id": "soufflet_roue",
+   "num": 7,
+   "libelle": "Kit soufflet de cardan côté roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit avec colliers et graisse)",
+   "precision": "Thermoplastique ou caoutchouc, livré avec 2 colliers et graisse ; collets adaptés au joint ; modèle représenté : thermoplastique à plis coniques",
+   "qte": "1 (par côté)",
+   "position": "Côté roue, sur le joint homocinétique",
+   "conseil": "Un soufflet fendu se remplace sans attendre : graisse perdue et eau détruisent le joint en quelques semaines.",
+   "associees": [
+    "joint_roue",
+    "arbre"
+   ],
+   "explode": [
+    0,
+    -482,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "car_soufflet_roue();",
+     "mat": "cardan_thermoplastique",
+     "explode": [
+      0,
+      -482,
+      -120
+     ],
+     "label": "Soufflet (graisse fournie)"
+    },
+    {
+     "call": "car_collier_roue(0);",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -440,
+      -120
+     ],
+     "label": "Grand collier"
+    },
+    {
+     "call": "car_collier_roue(1);",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -522,
+      -120
+     ],
+     "label": "Petit collier"
+    }
+   ],
+   "sous_familles": [
+    "Kit soufflet caoutchouc",
+    "Kit soufflet thermoplastique",
+    "Soufflet universel extensible"
+   ]
+  },
+  {
+   "id": "tripode",
+   "num": 8,
+   "libelle": "Joint tripode côté boîte",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit) ; tulipe le plus souvent avec l'arbre complet",
+   "precision": "Joint à galets côté boîte : tulipe à tige ou à emboîtement selon la transmission ; modèle représenté : tulipe à tige avec tripode à 3 galets",
+   "qte": "1 (par côté)",
+   "position": "Côté boîte, avant le palier relais",
+   "conseil": "Vibrations à l'accélération : contrôler galets et pistes ; repérer la position du tripode sur l'arbre avant dépose.",
+   "associees": [
+    "soufflet_boite",
+    "joint_spi",
+    "palier_relais"
+   ],
+   "explode": [
+    0,
+    274,
+    125
+   ],
+   "geo": [
+    {
+     "call": "car_tulipe();",
+     "mat": "cardan_forge",
+     "explode": [
+      0,
+      274,
+      125
+     ],
+     "label": "Tulipe et arbre intermédiaire"
+    },
+    {
+     "call": "car_tulipe_tige();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      274,
+      125
+     ],
+     "label": "Tulipe et arbre intermédiaire"
+    },
+    {
+     "call": "car_tripode();",
+     "mat": "cardan_cage",
+     "explode": [
+      0,
+      435,
+      125
+     ],
+     "label": "Croisillon et 3 galets à aiguilles"
+    },
+    {
+     "call": "car_galets();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      435,
+      125
+     ],
+     "label": "Croisillon et 3 galets à aiguilles"
+    },
+    {
+     "call": "car_aiguilles();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      435,
+      125
+     ],
+     "label": "Croisillon et 3 galets à aiguilles"
+    },
+    {
+     "call": "car_circlip_tripode();",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      395,
+      125
+     ],
+     "label": "Circlip d'arrêt du croisillon"
+    }
+   ],
+   "sous_familles": [
+    "Kit tripode (croisillon à galets, soufflet, colliers, graisse)",
+    "Joint côté boîte complet (tulipe et tripode)",
+    "Tulipe seule"
+   ]
+  },
+  {
+   "id": "soufflet_boite",
+   "num": 9,
+   "libelle": "Kit soufflet de cardan côté boîte",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit avec colliers et graisse)",
+   "precision": "Caoutchouc ou thermoplastique, profil rond ou trilobe selon la tulipe, livré avec 2 colliers et graisse ; modèle représenté : caoutchouc, profil rond",
+   "qte": "1 (par côté)",
+   "position": "Côté boîte, sur la tulipe",
+   "conseil": "Mettre toute la graisse fournie et chasser l'air sous la lèvre avant de serrer les colliers à la pince.",
+   "associees": [
+    "tripode",
+    "arbre"
+   ],
+   "explode": [
+    0,
+    -192,
+    0
+   ],
+   "geo": [
+    {
+     "call": "car_soufflet_boite();",
+     "mat": "cardan_caoutchouc",
+     "explode": [
+      0,
+      -192,
+      0
+     ],
+     "label": "Soufflet (graisse fournie)"
+    },
+    {
+     "call": "car_collier_boite(0);",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -235,
+      0
+     ],
+     "label": "Grand collier"
+    },
+    {
+     "call": "car_collier_boite(1);",
+     "mat": "cardan_usine",
+     "explode": [
+      0,
+      -154,
+      0
+     ],
+     "label": "Petit collier"
+    }
+   ],
+   "sous_familles": [
+    "Kit soufflet thermoplastique",
+    "Kit soufflet caoutchouc",
+    "Soufflet universel extensible"
+   ]
+  }
+ ],
+ "camera": [
+  0.75,
+  -0.62,
+  0.22
+ ],
+ "sources": [
+  {
+   "titre": "NTN, Constant Velocity Joints, cat. 5603-E : p. 6 et 7, joint à billes à bol éclaté (bol, cage, noix, billes, circlip, soufflet, colliers, arbre), figures regardées",
+   "url": "https://www.ntnglobal.com/en/products/catalog/pdf/5603E.pdf"
+  },
+  {
+   "titre": "Ford, manuel d'atelier 205-04, Front Drive Halfshafts, Disassembly and Assembly : p. 1 à 9, joint tripode, circlip, soufflet et colliers, figures regardées",
+   "url": "https://servicemanuals-backend.fly.storage.tigris.dev/manuals/Ford/Ranger/2019/PX3/205-04%20Front%20Drive%20Halfshafts%20-%20Disassembly%20and%20Assembly%20-%20Front%20Halfshaft.pdf"
+  }
+ ]
+}

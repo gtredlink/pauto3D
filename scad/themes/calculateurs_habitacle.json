@@ -1,0 +1,874 @@
+{
+ "id": "calculateurs_habitacle",
+ "titre": "Boîtier de servitude et calculateurs d'habitacle",
+ "scad": "calculateurs_habitacle.scad",
+ "camera": [
+  -0.95,
+  -0.45,
+  0.6
+ ],
+ "materiaux": {
+  "calculateurs_habitacle_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.28
+  },
+  "calculateurs_habitacle_carte": {
+   "color": [
+    0.04,
+    0.28,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "calculateurs_habitacle_composant": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_embase": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_fiche": {
+   "color": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_gaine": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "calculateurs_habitacle_boitier": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "calculateurs_habitacle_capot": {
+   "color": [
+    0.2,
+    0.2,
+    0.21
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "calculateurs_habitacle_passerelle": {
+   "color": [
+    0.16,
+    0.2,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_confort": {
+   "color": [
+    0.24,
+    0.22,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "calculateurs_habitacle_recepteur": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_obd": {
+   "color": [
+    0.5,
+    0.12,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_habitacle_cle": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "calculateurs_habitacle_puce": {
+   "color": [
+    0.75,
+    0.55,
+    0.1
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "calculateurs_habitacle_laiton": {
+   "color": [
+    0.8,
+    0.62,
+    0.3
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  }
+ },
+ "sources": [
+  "https://fiches-auto.fr/articles-auto/fonctionnement-d-une-auto/s-732-role-du-boitier-bsi-boitier-de-servitude-intelligent.php",
+  "https://blog.piecesetpneus.com/?p=171949",
+  "https://wiki.ross-tech.com/wiki/index.php/VW_Golf_(1K)_Comfort_System",
+  "https://wiki.ross-tech.com/wiki/index.php/VW_Golf_(1K)_CAN-Gateway",
+  "https://workshop-manuals.com/bmw/7_series_e65/735i_n62_sal/2_repair_instructions/65__audio_navigation_and_information_system/77__airbag_trigger_device_diagnosis_unit/12_ra__removing_and_installing_replacing_central_gateway_module_(up_to_build_date_03_20/",
+  "https://www.noerr.com/en/insights/delegated-regulation-eu-2026-699-sets-out-new-guidelines-for-secure-gateways-obd-access-and-rmi",
+  "https://saabwisonline.com/9-3-9440/2003/8-body/doors-and-locks/adjustment-replacement/control-module-door",
+  "https://en.wikipedia.org/wiki/Immobiliser",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/en-au/air/GUID-D4602B46-0EC1-423B-A013-CC24FDCC8B2C.html",
+  "https://conseils.hellopro.fr/comment-effectuer-une-programmation-de-cle-de-voiture-5416.html",
+  "https://en.wikipedia.org/wiki/Data_link_connector_(automotive)",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3B58243E-5655-4F56-9D8F-0CDAACAF9BA8.html",
+  "docs/pieces_electrique_et_electronique.md §3 et §4"
+ ],
+ "pieces": [
+  {
+   "id": "boitier_servitude",
+   "num": 1,
+   "libelle": "Boîtier de servitude intelligent (calculateur de carrosserie)",
+   "vendable": true,
+   "canal": "Réseau constructeur (neuf à programmer), échange standard, ou réparation de la pièce du client",
+   "sous_familles": [
+    "Boîtier neuf à programmer",
+    "Boîtier reconditionné en échange standard",
+    "Réparation de la pièce du client",
+    "Avec boîte à fusibles intégrée"
+   ],
+   "precision": "Centralise les informations des capteurs et des calculateurs et pilote éclairage, essuie-glaces, vitres, verrouillage et codage antidémarrage ; modèle représenté : boîtier à quatre connecteurs, carte unique",
+   "qte": "1",
+   "position": "Le plus souvent sous la planche de bord côté conducteur, parfois derrière la colonne, au-dessus de la boîte à gants ou sous la moquette avant",
+   "conseil": "Échange : neuf à programmer ; échange standard (reconditionné contre l'ancien) ; réparation de la pièce du client, avec une garantie de 6 à 12 mois le plus souvent. Codage nécessaire dans la plupart des cas : numéro de châssis, clés, options ; sur une pièce d'occasion, il faut d'abord effacer les données d'origine. Initialiser ensuite les vitres et, selon le véhicule, l'angle de braquage. Avant de conclure : fusibles, connexions, batterie, traces d'eau (joint de pare-brise). Dépose : batterie débranchée, 15 minutes d'attente, connecteurs repérés, protection contre l'électricité statique.",
+   "associees": [
+    "passerelle",
+    "antenne_antidemarrage",
+    "cle",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_bsi_fond();",
+     "mat": "calculateurs_habitacle_boitier",
+     "label": "Boîtier (fond)"
+    },
+    {
+     "call": "hb_bsi_carte();",
+     "mat": "calculateurs_habitacle_carte",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      -62,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_embases();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      -62,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_composants();",
+     "mat": "calculateurs_habitacle_composant",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      -62,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_argent();",
+     "mat": "acier",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      -62,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_capot();",
+     "mat": "calculateurs_habitacle_capot",
+     "label": "Capot et vis",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_vis_capot();",
+     "mat": "acier_noir",
+     "label": "Capot et vis",
+     "explode": [
+      -165,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_bsi_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -40,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passerelle",
+   "num": 2,
+   "libelle": "Passerelle réseau (calculateur d'interconnexion)",
+   "vendable": true,
+   "canal": "Réseau constructeur ; codage obligatoire après la pose",
+   "sous_familles": [
+    "Boîtier séparé",
+    "Fonction intégrée au boîtier de servitude"
+   ],
+   "precision": "Relie entre eux les réseaux du véhicule et la prise de diagnostic ; modèle représenté : boîtier séparé à un connecteur. La fonction est intégrée au boîtier de servitude sur certains véhicules",
+   "qte": "1",
+   "position": "Sous la planche de bord, sur le tablier ou dans un support de calculateurs",
+   "conseil": "Échange : codage ou programmation obligatoire après la pose ; la liste des calculateurs présents y est enregistrée, la relever avant la dépose. Échange standard et réparation : à vérifier dans la documentation du constructeur. Les véhicules récents peuvent exiger l'authentification de l'outil de diagnostic, et celle de l'atelier pour les opérations qui modifient le véhicule.",
+   "associees": [
+    "boitier_servitude",
+    "prise_diagnostic"
+   ],
+   "explode": [
+    -75,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_passerelle();",
+     "mat": "calculateurs_habitacle_passerelle",
+     "label": "Calculateur"
+    },
+    {
+     "call": "hb_passerelle_embase();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Calculateur"
+    },
+    {
+     "call": "hb_passerelle_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -115,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "module_confort",
+   "num": 3,
+   "libelle": "Calculateur, système confort",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou réparation de la pièce du client ; codage nécessaire",
+   "sous_familles": [
+    "Module séparé",
+    "Fonction intégrée au boîtier de servitude"
+   ],
+   "precision": "Gère verrouillage centralisé, alarme, confort à la télécommande ; modèle représenté : boîtier séparé à deux connecteurs. Absent sur les véhicules où le boîtier de servitude reprend ces fonctions",
+   "qte": "0 ou 1",
+   "position": "Sous la planche de bord ou sous la moquette avant, selon le véhicule",
+   "conseil": "Échange : enregistrer le codage complet de l'ancien module avant la dépose et le reporter dans le neuf ; sur certains véhicules, désactiver le mode usine (irréversible), puis réapprendre toutes les télécommandes, qui doivent être présentes. Vérifier ensuite verrouillage et éclairage. Échange standard : à vérifier dans la documentation du constructeur ; des réparateurs traitent les calculateurs d'habitacle du client.",
+   "associees": [
+    "boitier_servitude",
+    "recepteur",
+    "module_porte"
+   ],
+   "explode": [
+    -75,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_confort();",
+     "mat": "calculateurs_habitacle_confort",
+     "label": "Calculateur"
+    },
+    {
+     "call": "hb_confort_embases();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Calculateur"
+    },
+    {
+     "call": "hb_confort_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -115,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recepteur",
+   "num": 4,
+   "libelle": "Récepteur, télécommande de verrouillage",
+   "vendable": true,
+   "canal": "Réseau constructeur ; apprentissage des télécommandes",
+   "sous_familles": [
+    "Récepteur séparé",
+    "Récepteur intégré au boîtier de servitude"
+   ],
+   "precision": "Reçoit le signal radio de la clé ; modèle représenté : récepteur séparé vissé sur une patte. Sur d'autres véhicules, il fait partie du boîtier de servitude",
+   "qte": "0 ou 1",
+   "position": "Variable selon le véhicule ; ici au-dessus de la traverse",
+   "conseil": "Télécommande muette : pile neuve, puis resynchroniser la clé (ouvrir avec la lame, déverrouiller à la télécommande, mettre puis couper le contact). Réapprentissage des télécommandes après remplacement ; le nombre de clés enregistrées est limité, à quatre sur certains systèmes. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "cle",
+    "module_confort",
+    "boitier_servitude"
+   ],
+   "explode": [
+    -62,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_recepteur();",
+     "mat": "calculateurs_habitacle_recepteur",
+     "label": "Récepteur"
+    },
+    {
+     "call": "hb_recepteur_embase();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Récepteur"
+    },
+    {
+     "call": "hb_recepteur_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de fixation",
+     "explode": [
+      -95,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antenne_antidemarrage",
+   "num": 5,
+   "libelle": "Antenne d'antidémarrage (lecteur de transpondeur)",
+   "vendable": true,
+   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "sous_familles": [
+    "Anneau autour du barillet",
+    "Antenne intégrée au bouton de démarrage"
+   ],
+   "precision": "Boucle qui alimente la puce de la clé par champ magnétique et lit son code ; modèle représenté : anneau autour du barillet. Variante : bouton de démarrage pour badge mains libres",
+   "qte": "1",
+   "position": "Autour du barillet de contact, ou dans le bouton de démarrage",
+   "conseil": "Le calculateur compare le code de la clé à celui qu'il a en mémoire ; s'il diffère, l'injection et l'allumage sont bloqués. Codage de l'antenne seule, échange standard, réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "cle",
+    "boitier_servitude"
+   ],
+   "explode": [
+    0,
+    -75,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_antenne();",
+     "mat": "calculateurs_habitacle_recepteur",
+     "label": "Antenne autour du barillet"
+    },
+    {
+     "call": "hb_antenne_embase();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Antenne autour du barillet"
+    },
+    {
+     "call": "hb_bouton();",
+     "mat": "calculateurs_habitacle_cle",
+     "label": "Variante — bouton de démarrage à antenne intégrée",
+     "explode": [
+      -60,
+      -50,
+      -170
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cle",
+   "num": 6,
+   "libelle": "Clé avec transpondeur et télécommande",
+   "vendable": true,
+   "canal": "Réservé : programmation dans le véhicule, atelier équipé et agréé ; réseau constructeur ou clé de rechange indépendante",
+   "sous_familles": [
+    "Clé à lame fixe",
+    "Clé pliante",
+    "Carte ou badge mains libres",
+    "Coque seule (sans électronique)",
+    "Pile"
+   ],
+   "precision": "Trois fonctions dans une pièce : lame taillée, puce d'antidémarrage, télécommande radio ; modèle représenté : clé à lame fixe, badge mains libres en variante",
+   "qte": "2 à 8 clés mémorisées selon le véhicule",
+   "position": "Barillet de contact",
+   "conseil": "Une clé neuve demande trois opérations : tailler la lame, programmer la puce dans le véhicule, synchroniser la télécommande. La programmation passe par l'outil de diagnostic, souvent avec un code confidentiel ; certains véhicules récents n'acceptent que l'outil du constructeur. Présenter toutes les clés pendant la même séance : une clé absente peut être effacée. Batterie du véhicule bien chargée. La puce fonctionne sans la pile : une pile vide n'empêche pas le démarrage avec une clé à barillet. L'accès aux informations antivol peut exiger un agrément de l'atelier.",
+   "associees": [
+    "antenne_antidemarrage",
+    "recepteur"
+   ],
+   "explode": [
+    -60,
+    -150,
+    -170
+   ],
+   "geo": [
+    {
+     "call": "hb_cle_lame();",
+     "mat": "acier",
+     "label": "Lame et coque",
+     "explode": [
+      -60,
+      -150,
+      -170
+     ]
+    },
+    {
+     "call": "hb_cle_coque();",
+     "mat": "calculateurs_habitacle_cle",
+     "label": "Lame et coque",
+     "explode": [
+      -60,
+      -150,
+      -170
+     ]
+    },
+    {
+     "call": "hb_cle_carte();",
+     "mat": "calculateurs_habitacle_carte",
+     "label": "Circuit de la télécommande",
+     "explode": [
+      -50.8,
+      -150,
+      -150.1
+     ]
+    },
+    {
+     "call": "hb_cle_transpondeur();",
+     "mat": "calculateurs_habitacle_puce",
+     "label": "Puce d'antidémarrage (transpondeur)",
+     "explode": [
+      -44.0,
+      -150,
+      -135.6
+     ]
+    },
+    {
+     "call": "hb_cle_pile();",
+     "mat": "acier_poli",
+     "label": "Pile",
+     "explode": [
+      -39.0,
+      -150,
+      -124.7
+     ]
+    },
+    {
+     "call": "hb_cle_dessus();",
+     "mat": "calculateurs_habitacle_cle",
+     "label": "Couvercle à touches",
+     "explode": [
+      -27.2,
+      -150,
+      -99.3
+     ]
+    },
+    {
+     "call": "hb_badge();",
+     "mat": "calculateurs_habitacle_cle",
+     "label": "Variante — badge mains libres",
+     "explode": [
+      -70,
+      -290,
+      -170
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "prise_diagnostic",
+   "num": 7,
+   "libelle": "Prise de diagnostic (16 voies)",
+   "vendable": true,
+   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "sous_familles": [
+    "Type A (12 V)",
+    "Type B (24 V, utilitaires lourds)"
+   ],
+   "precision": "Prise normalisée en forme de D, 2 rangées de 8 voies, type A pour les véhicules 12 V ; modèle représenté : prise encliquetée dans une patte",
+   "qte": "1",
+   "position": "À moins de 61 cm du volant, en général sous la planche de bord côté conducteur",
+   "conseil": "Contrôles, codage, échange standard et réparation : à vérifier dans la documentation du constructeur. Sur les véhicules récents, un outil peut devoir s'authentifier auprès du véhicule.",
+   "associees": [
+    "passerelle"
+   ],
+   "explode": [
+    -90,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_obd();",
+     "mat": "calculateurs_habitacle_obd",
+     "label": "Prise"
+    },
+    {
+     "call": "hb_obd_embase();",
+     "mat": "calculateurs_habitacle_obd",
+     "label": "Prise"
+    },
+    {
+     "call": "hb_obd_patte();",
+     "mat": "acier_noir",
+     "label": "Patte de fixation et vis",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_obd_patte_vis();",
+     "mat": "acier",
+     "label": "Patte de fixation et vis",
+     "explode": [
+      -32,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "module_porte",
+   "num": 8,
+   "libelle": "Calculateur, porte (module de porte)",
+   "vendable": true,
+   "canal": "Réseau constructeur ; calibrage de l'anti-pincement après la pose",
+   "sous_familles": [
+    "Porte conducteur",
+    "Porte passager",
+    "Porte arrière"
+   ],
+   "precision": "Commande le lève-vitre, la serrure et le rétroviseur de sa porte ; modèle représenté : module séparé, porte conducteur.",
+   "qte": "1 par porte équipée",
+   "position": "Dans la porte, derrière la garniture",
+   "conseil": "Déposer d'abord la garniture de porte. Après remplacement : recalibrer les fins de course de la vitre ; tant que ce n'est pas fait, la fermeture automatique et l'anti-pincement sont inactifs. Respecter l'appariement entre module et moteur de lève-vitre : un mauvais couple peut fausser l'anti-pincement. Codage selon le véhicule. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "module_confort",
+    "soufflet_porte"
+   ],
+   "explode": [
+    -95,
+    -95,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_module_porte();",
+     "mat": "calculateurs_habitacle_boitier",
+     "label": "Module"
+    },
+    {
+     "call": "hb_module_porte_embases();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Module"
+    },
+    {
+     "call": "hb_module_porte_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -95,
+      -135,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connecteurs",
+   "num": 9,
+   "libelle": "Connecteur (kit de réparation de câble)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kits par organe) ou réseau constructeur",
+   "sous_familles": [
+    "Boîtier de fiche seul",
+    "Fiche avec fils à épisser",
+    "Broches et joints de fil"
+   ],
+   "precision": "Boîtiers de fiche à languette ; chaque fiche n'entre que dans son embase",
+   "qte": "Selon le véhicule",
+   "position": "Extrémités du faisceau d'habitacle",
+   "conseil": "Repérer ou photographier les fiches avant la dépose. Réparation : raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "associees": [
+    "faisceau"
+   ],
+   "explode": [
+    -160,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_bsi_fiches();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiches du boîtier de servitude",
+     "explode": [
+      -235,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_passerelle_fiche();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiche de la passerelle",
+     "explode": [
+      -160,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_confort_fiches();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiches du module de confort",
+     "explode": [
+      -160,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_recepteur_fiche();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiche du récepteur",
+     "explode": [
+      -135,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hb_antenne_fiche();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiche de l'antenne d'antidémarrage",
+     "explode": [
+      19,
+      -75,
+      41
+     ]
+    },
+    {
+     "call": "hb_obd_fiche();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiche de la prise de diagnostic",
+     "explode": [
+      26,
+      0,
+      -55
+     ]
+    },
+    {
+     "call": "hb_module_porte_fiches();",
+     "mat": "calculateurs_habitacle_fiche",
+     "label": "Fiches du module de porte",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau",
+   "num": 10,
+   "libelle": "Faisceau de câbles, planche de bord et porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; réparation par kits en rechange indépendante",
+   "sous_familles": [
+    "Faisceau de planche de bord",
+    "Faisceau de porte"
+   ],
+   "precision": "Gaine principale posée sur la traverse, une dérivation par calculateur ; modèle représenté : partie utile à ces calculateurs",
+   "qte": "1 par zone",
+   "position": "Planche de bord et porte conducteur",
+   "conseil": "Un constructeur interdit les épissures dans les zones qui bougent, comme la porte : il faut alors remplacer le faisceau de porte.",
+   "associees": [
+    "connecteurs",
+    "soufflet_porte"
+   ],
+   "explode": [
+    0,
+    0,
+    165
+   ],
+   "geo": [
+    {
+     "call": "hb_gaine();",
+     "mat": "calculateurs_habitacle_gaine",
+     "label": "Faisceau de planche de bord"
+    },
+    {
+     "call": "hb_derivations();",
+     "mat": "calculateurs_habitacle_gaine",
+     "label": "Faisceau de planche de bord"
+    },
+    {
+     "call": "hb_colliers();",
+     "mat": "calculateurs_habitacle_embase",
+     "label": "Colliers sur la traverse"
+    },
+    {
+     "call": "hb_faisceau_porte();",
+     "mat": "calculateurs_habitacle_gaine",
+     "label": "Faisceau de porte",
+     "explode": [
+      0,
+      135,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soufflet_porte",
+   "num": 11,
+   "libelle": "Soufflet de passage de faisceau, porte",
+   "vendable": true,
+   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "sous_familles": [
+    "Soufflet seul",
+    "Soufflet avec faisceau de réparation"
+   ],
+   "precision": "Caoutchouc, une collerette côté caisse et une côté porte",
+   "qte": "1 par porte",
+   "position": "Entre le pied avant et le chant de porte",
+   "conseil": "Contrôles et remplacement : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "faisceau",
+    "module_porte"
+   ],
+   "explode": [
+    0,
+    70,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_soufflet_porte();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Tablier, traverse, colonne et porte (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Habitacle",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hb_tablier();",
+     "mat": "calculateurs_habitacle_contexte",
+     "label": "Tablier"
+    },
+    {
+     "call": "hb_traverse();",
+     "mat": "calculateurs_habitacle_contexte",
+     "label": "Traverse de planche de bord"
+    },
+    {
+     "call": "hb_colonne();",
+     "mat": "calculateurs_habitacle_contexte",
+     "label": "Colonne de direction et barillet"
+    },
+    {
+     "call": "hb_porte_contexte();",
+     "mat": "calculateurs_habitacle_contexte",
+     "label": "Pied avant et panneau de porte conducteur"
+    }
+   ]
+  }
+ ]
+}

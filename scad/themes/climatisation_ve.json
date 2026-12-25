@@ -1,0 +1,549 @@
+{
+ "id": "climatisation_ve",
+ "titre": "Climatisation et pompe à chaleur (électrique)",
+ "scad": "climatisation_ve.scad",
+ "camera": [
+  0.45,
+  -0.85,
+  0.8
+ ],
+ "materiaux": {
+  "climatisation_ve_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "climatisation_ve_tube": {
+   "color": [
+    0.82,
+    0.83,
+    0.85
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "climatisation_ve_flexible": {
+   "color": [
+    0.08,
+    0.08,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "climatisation_ve_noir": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5
+  },
+  "climatisation_ve_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "climatisation_ve_bouchon_hp": {
+   "color": [
+    0.75,
+    0.1,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "climatisation_ve_bouchon_bp": {
+   "color": [
+    0.1,
+    0.25,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "climatisation_ve_huile": {
+   "color": [
+    0.92,
+    0.8,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.8
+  },
+  "climatisation_ve_contexte": {
+   "color": [
+    0.25,
+    0.26,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "valves",
+   "num": 1,
+   "libelle": "Valve de remplissage, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Valve haute pression",
+    "Valve basse pression",
+    "Bouchon de valve"
+   ],
+   "precision": "Raccords de service haute et basse pression avec bouchons, valve type Schrader",
+   "qte": "2",
+   "position": "Sur les conduites, compartiment avant",
+   "canal": "Rechange indépendante",
+   "conseil": "Toujours remettre les bouchons : ils assurent l'étanchéité secondaire.",
+   "associees": [
+    "conduites"
+   ],
+   "explode": [
+    0,
+    0,
+    100
+   ],
+   "geo": [
+    {
+     "call": "clv_valves();",
+     "mat": "climatisation_ve_alu",
+     "label": "Valves"
+    },
+    {
+     "call": "clv_bouchon_hp();",
+     "mat": "climatisation_ve_bouchon_hp",
+     "label": "Bouchons (HP rouge, BP bleu)",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    },
+    {
+     "call": "clv_bouchon_bp();",
+     "mat": "climatisation_ve_bouchon_bp",
+     "label": "Bouchons (HP rouge, BP bleu)",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteurs",
+   "num": 2,
+   "libelle": "Capteur de pression et température, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur haute pression",
+    "Capteur basse pression",
+    "Capteur pression-température combiné"
+   ],
+   "precision": "Capteurs combinés pression-température sur les lignes haute et basse pression et en sortie de chiller, connecteur 3 ou 4 broches",
+   "qte": "2 à 5 selon le circuit",
+   "position": "Sur les conduites",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Valeurs comparées au repos : les deux pressions doivent être proches.",
+   "associees": [
+    "conduites",
+    "compresseur"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "clv_capteurs();",
+     "mat": "climatisation_ve_noir"
+    }
+   ]
+  },
+  {
+   "id": "electrovannes",
+   "num": 3,
+   "libelle": "Électrovanne, circuit de fluide frigorigène",
+   "vendable": true,
+   "sous_familles": [
+    "Électrovanne d'arrêt",
+    "Vanne à trois voies"
+   ],
+   "precision": "Vannes d'arrêt tout-ou-rien qui orientent le fluide entre les modes climatisation, pompe à chaleur et refroidissement de batterie",
+   "qte": "2 à 4",
+   "position": "Sur les conduites, compartiment avant",
+   "canal": "Réseau constructeur",
+   "conseil": "Récupérer le fluide avant dépose ; joints toriques neufs lubrifiés à l'huile prescrite.",
+   "associees": [
+    "conduites",
+    "detendeurs"
+   ],
+   "explode": [
+    0,
+    0,
+    160
+   ],
+   "geo": [
+    {
+     "call": "clv_electrovannes();",
+     "mat": "climatisation_ve_noir"
+    }
+   ]
+  },
+  {
+   "id": "detendeurs",
+   "num": 4,
+   "libelle": "Détendeur électronique, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Détendeur électronique",
+    "Détendeur thermostatique (évaporateur, selon modèle)"
+   ],
+   "precision": "Vanne de détente à moteur pas à pas pilotée par le calculateur de climatisation ; un par échangeur selon l'architecture",
+   "qte": "2 à 3",
+   "position": "Au tablier, sur le chiller, près de l'échangeur de façade",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Après remplacement : initialisation au diagnostic ; récupération du fluide et joints neufs.",
+   "associees": [
+    "evaporateur",
+    "chiller",
+    "conduites"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "clv_exv_evap();",
+     "mat": "acier",
+     "label": "Côté évaporateur (au tablier)"
+    },
+    {
+     "call": "clv_exv_chiller();",
+     "mat": "acier",
+     "label": "Côté refroidisseur de batterie",
+     "explode": [
+      -150,
+      -120,
+      140
+     ]
+    },
+    {
+     "call": "clv_exv_pac();",
+     "mat": "acier",
+     "label": "Côté échangeur de façade (pompe à chaleur)",
+     "explode": [
+      120,
+      0,
+      -120
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduites",
+   "num": 5,
+   "libelle": "Conduite de climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Conduite haute pression",
+    "Conduite basse pression",
+    "Kit de joints toriques"
+   ],
+   "precision": "Tubes aluminium et flexibles : haute pression (Ø 8 à 10) et basse pression (Ø 16 à 19), raccords à brides et joints toriques",
+   "qte": "1 jeu",
+   "position": "Entre compresseur, échangeur de façade, détendeurs, évaporateur et chiller",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Boucher immédiatement chaque orifice ouvert (l'huile POE absorbe l'humidité) ; joints toriques neufs.",
+   "associees": [
+    "compresseur",
+    "condenseur",
+    "detendeurs",
+    "valves"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_conduites_hp();",
+     "mat": "climatisation_ve_tube",
+     "label": "Conduites haute pression (refoulement, ligne liquide)"
+    },
+    {
+     "call": "clv_conduites_bp();",
+     "mat": "climatisation_ve_flexible",
+     "label": "Conduites basse pression (aspiration)"
+    },
+    {
+     "call": "clv_conduites_passages();",
+     "mat": "caoutchouc",
+     "label": "Passe-tablier"
+    }
+   ]
+  },
+  {
+   "id": "deshydrateur",
+   "num": 6,
+   "libelle": "Filtre déshydrateur, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Cartouche déshydratante",
+    "Bouteille complète"
+   ],
+   "precision": "Cartouche dessiccante dans la bouteille du condenseur, bouchon fileté avec joints",
+   "qte": "1",
+   "position": "Bouteille verticale sur le côté gauche du condenseur",
+   "canal": "Rechange indépendante",
+   "conseil": "À remplacer à chaque ouverture prolongée du circuit et avec le compresseur.",
+   "associees": [
+    "condenseur"
+   ],
+   "explode": [
+    220,
+    0,
+    380
+   ],
+   "geo": [
+    {
+     "call": "clv_deshydrateur();",
+     "mat": "climatisation_ve_alu"
+    }
+   ]
+  },
+  {
+   "id": "condenseur",
+   "num": 7,
+   "libelle": "Condenseur, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Condenseur à air (façade)",
+    "Condenseur à eau (pompe à chaleur)",
+    "Condenseur avec bouteille intégrée"
+   ],
+   "precision": "Échangeur de façade aluminium à bouteille déshydratante intégrée ; en mode pompe à chaleur, il devient évaporateur extérieur. Sur certaines architectures, un condenseur à eau s'ajoute",
+   "qte": "1",
+   "position": "Façade, devant le radiateur basse température",
+   "canal": "Rechange indépendante",
+   "conseil": "Vérifier l'état des ailettes ; rinçage du circuit et déshydrateur neuf si le compresseur a lâché.",
+   "associees": [
+    "deshydrateur",
+    "conduites"
+   ],
+   "explode": [
+    220,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_condenseur();",
+     "mat": "climatisation_ve_alu",
+     "label": "Condenseur"
+    },
+    {
+     "call": "clv_condenseur_boites();",
+     "mat": "climatisation_ve_alu",
+     "label": "Condenseur"
+    }
+   ]
+  },
+  {
+   "id": "compresseur",
+   "num": 8,
+   "libelle": "Compresseur, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Compresseur électrique haute tension",
+    "Neuf ou en échange standard"
+   ],
+   "precision": "Compresseur électrique haute tension à spirales, onduleur et calculateur intégrés, sans poulie ni embrayage ; débit réglé par la vitesse ; huile POE isolante",
+   "qte": "1",
+   "position": "Compartiment avant, en bas (sur le berceau ou le groupe moto-réducteur selon modèle)",
+   "canal": "Rechange indépendante pour une partie du parc ; sinon réseau constructeur, neuf ou en échange standard",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Uniquement l'huile isolante prescrite (POE le plus souvent) : 1 % d'huile PAG ordinaire suffit à dégrader l'isolement. Station de recharge et flexibles dédiés ou rincés ; rinçage du circuit et déshydrateur neuf à chaque remplacement.",
+   "associees": [
+    "huile",
+    "conduites",
+    "capteurs"
+   ],
+   "explode": [
+    -220,
+    0,
+    -160
+   ],
+   "geo": [
+    {
+     "call": "clv_compresseur();",
+     "mat": "climatisation_ve_alu",
+     "label": "Compresseur"
+    },
+    {
+     "call": "clv_compresseur_connecteurs();",
+     "mat": "climatisation_ve_ht_orange",
+     "label": "Compresseur"
+    },
+    {
+     "call": "clv_compresseur_ht();",
+     "mat": "climatisation_ve_ht_orange",
+     "label": "Câble haute tension du compresseur",
+     "explode": [
+      -220,
+      140,
+      -160
+     ]
+    },
+    {
+     "call": "clv_silentblocs();",
+     "mat": "caoutchouc",
+     "label": "Silentblocs de fixation",
+     "explode": [
+      -220,
+      0,
+      -250
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chiller",
+   "num": 9,
+   "libelle": "Refroidisseur de batterie (chiller)",
+   "vendable": true,
+   "sous_familles": [
+    "Chiller seul",
+    "Chiller avec détendeur électronique",
+    "Chiller avec détendeur thermostatique"
+   ],
+   "precision": "Échangeur à plaques brasées liquide / fluide frigorigène, partagé avec la gestion thermique ; maintient la batterie vers 15 à 30 °C",
+   "qte": "1",
+   "position": "Compartiment avant, bas, près du tablier",
+   "canal": "Rechange indépendante (équipementiers de la thermique), gamme en extension",
+   "conseil": "Voir aussi le thème « Gestion thermique » ; récupérer le fluide et pincer les durites avant dépose.",
+   "associees": [
+    "detendeurs",
+    "conduites"
+   ],
+   "explode": [
+    -150,
+    -120,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_chiller();",
+     "mat": "climatisation_ve_alu"
+    }
+   ]
+  },
+  {
+   "id": "evaporateur",
+   "num": 10,
+   "libelle": "Évaporateur, climatisation",
+   "vendable": true,
+   "sous_familles": [
+    "Évaporateur",
+    "Évaporateur avec détendeur"
+   ],
+   "precision": "Échangeur aluminium dans le bloc de climatisation, tubulures traversant le tablier",
+   "qte": "1",
+   "position": "Bloc de climatisation, derrière le tablier",
+   "canal": "Rechange indépendante",
+   "conseil": "Dépose souvent longue (planche de bord) ; contrôler l'écoulement des condensats.",
+   "associees": [
+    "detendeurs"
+   ],
+   "explode": [
+    -220,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_evaporateur();",
+     "mat": "climatisation_ve_alu"
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 11,
+   "libelle": "Huile de compresseur de climatisation (POE)",
+   "vendable": true,
+   "sous_familles": [
+    "Huile POE",
+    "Huile PVE (selon constructeur)",
+    "PAG spécifique non conductrice (selon constructeur)",
+    "Huile PAO, seulement si le constructeur l'approuve"
+   ],
+   "precision": "Huile isolante prescrite par le constructeur : polyolester (POE) le plus souvent, parfois PVE ou PAG spécifique non conductrice ; en flacon dosé ; jamais de PAG standard. Modèle représenté : POE",
+   "qte": "Selon quantité prescrite",
+   "canal": "Rechange indépendante",
+   "conseil": "1 % d'huile PAG suffit à dégrader l'isolement d'un compresseur haute tension : flexibles et station dédiés ou rincés, type et quantité d'huile prescrits par le constructeur.",
+   "associees": [
+    "compresseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_huile();",
+     "mat": "climatisation_ve_huile",
+     "label": "Flacon"
+    },
+    {
+     "call": "clv_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Flacon"
+    }
+   ],
+   "position": "Dans le compresseur et le circuit de fluide frigorigène"
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Tablier et radiateur basse température (contexte)",
+   "vendable": false,
+   "precision": "Tôle de tablier avec passages, radiateur derrière le condenseur",
+   "position": "Compartiment avant",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "clv_tablier();",
+     "mat": "climatisation_ve_contexte",
+     "label": "Tablier"
+    },
+    {
+     "call": "clv_radiateur_bt();",
+     "mat": "climatisation_ve_contexte",
+     "label": "Radiateur basse température"
+    }
+   ]
+  }
+ ]
+}

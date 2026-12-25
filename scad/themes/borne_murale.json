@@ -1,0 +1,855 @@
+{
+ "id": "borne_murale",
+ "titre": "Borne murale AC (wallbox)",
+ "scad": "borne_murale.scad",
+ "camera": [
+  -0.9,
+  -0.62,
+  0.45
+ ],
+ "materiaux": {
+  "borne_murale_coque": {
+   "color": [
+    0.92,
+    0.92,
+    0.9
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_murale_capot": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  },
+  "borne_murale_fenetre": {
+   "color": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "opacity": 0.55
+  },
+  "borne_murale_voyant": {
+   "color": [
+    0.15,
+    0.65,
+    1.0
+   ],
+   "metalness": 0.0,
+   "roughness": 0.2,
+   "opacity": 0.85
+  },
+  "borne_murale_carte": {
+   "color": [
+    0.05,
+    0.34,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_modulaire": {
+   "color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_manette": {
+   "color": [
+    0.15,
+    0.36,
+    0.75
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "borne_murale_ecran": {
+   "color": [
+    0.3,
+    0.38,
+    0.32
+   ],
+   "metalness": 0.0,
+   "roughness": 0.12
+  },
+  "borne_murale_bornier": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_bleu": {
+   "color": [
+    0.12,
+    0.32,
+    0.78
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_murale_vert_jaune": {
+   "color": [
+    0.55,
+    0.72,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_murale_brun": {
+   "color": [
+    0.42,
+    0.24,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_gris": {
+   "color": [
+    0.55,
+    0.56,
+    0.57
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_noir": {
+   "color": [
+    0.08,
+    0.08,
+    0.09
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_connecteur": {
+   "color": [
+    0.1,
+    0.55,
+    0.28
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_cable": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.65
+  },
+  "borne_murale_obturateur": {
+   "color": [
+    0.95,
+    0.45,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_murale_mur": {
+   "color": [
+    0.8,
+    0.78,
+    0.74
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "borne_murale_socle": {
+   "color": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_murale_cuivre": {
+   "color": [
+    0.86,
+    0.55,
+    0.35
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "capot",
+   "num": 1,
+   "libelle": "Capot avant de borne (façade)",
+   "vendable": true,
+   "sous_familles": [
+    "Capot plastique de borne compacte",
+    "Façade métal de borne en coffret",
+    "Capot avec ou sans afficheur"
+   ],
+   "precision": "Coque plastique (borne compacte) ou façade métal (borne en coffret), avec fenêtre du lecteur de badge et voyant d'état ; IP54 à IP55 et IK08 à IK10 selon le modèle. Modèle représenté : coque fixée par 2 vis par le dessous. Joint périphérique : à vérifier dans la documentation du fabricant",
+   "qte": "1",
+   "position": "Face avant",
+   "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
+   "conseil": "Couper et consigner le départ au tableau avant toute dépose. Un capot fendu fait perdre l'indice IP et IK annoncé : le remplacer, ne pas le recoller. Le Consuel contrôle des indices IP et IK minimaux selon l'emplacement (intérieur, extérieur, parking).",
+   "associees": [
+    "cache",
+    "carte",
+    "borne"
+   ],
+   "explode": [
+    0,
+    -470,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_capot();",
+     "mat": "borne_murale_capot",
+     "label": "Capot avec fenêtre du lecteur de badge et voyant"
+    },
+    {
+     "call": "bm_capot_fenetre();",
+     "mat": "borne_murale_fenetre",
+     "label": "Capot avec fenêtre du lecteur de badge et voyant"
+    },
+    {
+     "call": "bm_capot_voyant();",
+     "mat": "borne_murale_voyant",
+     "label": "Capot avec fenêtre du lecteur de badge et voyant"
+    },
+    {
+     "call": "bm_capot_vis();",
+     "mat": "acier",
+     "label": "Vis de capot (2, par le dessous)",
+     "explode": [
+      0,
+      -470,
+      -90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cache",
+   "num": 2,
+   "libelle": "Cache de maintenance (non vendu seul)",
+   "vendable": false,
+   "precision": "Plaque isolante vissée qui couvre l'électronique et les parties sous tension, sous le capot ; nombre de vis selon le modèle (6 représentées)",
+   "qte": "1",
+   "position": "Sous le capot avant",
+   "conseil": "Toujours le remettre avant de refermer : la grille du Consuel contrôle un IP2X ou IPXXB quand la porte d'un coffret extérieur est ouverte. Présent pour la compréhension ; non vendu seul d'après les sources consultées.",
+   "associees": [
+    "capot"
+   ],
+   "explode": [
+    0,
+    -340,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_cache();",
+     "mat": "borne_murale_coque"
+    }
+   ]
+  },
+  {
+   "id": "socle_cable",
+   "num": 3,
+   "libelle": "Socle de prise Type 2 ou câble de recharge attaché",
+   "vendable": true,
+   "sous_familles": [
+    "Socle Type 2 à obturateurs (T2S) avec couvercle",
+    "Socle Type 2 sans obturateur (hors rattachement à un bâtiment)",
+    "Câble attaché Type 2 monophasé",
+    "Câble attaché Type 2 triphasé"
+   ],
+   "precision": "Interface vers le véhicule selon IEC 62196-2 Type 2 (7 contacts : CP, PP, phases, neutre, terre). Variante A représentée sur la borne : socle à obturateurs et couvercle ; variante B (visible à l'éclaté, à côté) : câble attaché, raccordé sur un bornier interne et remplaçable. Actionneur de verrouillage de la fiche côté borne : à vérifier dans la documentation du fabricant",
+   "qte": "1 par point de recharge",
+   "position": "Bas de la face avant (socle) ; sortie par le dessous (câble attaché)",
+   "canal": "Réseau du fabricant de la borne (remplacement prévu par certains fabricants) ; pose par un installateur qualifié IRVE",
+   "conseil": "En France, le socle Type 2 doit avoir des obturateurs quand le point de recharge est rattaché au point de livraison d'un bâtiment (décret n° 2017-26) ; le Consuel les contrôle jusqu'à 22 kW. Une borne à socle oblige l'utilisateur à avoir un câble mode 3 ; une borne à câble attaché n'en a pas besoin. Câble attaché usé ou écrasé : le remplacer complet, jamais le réparer.",
+   "associees": [
+    "borniers",
+    "capot"
+   ],
+   "explode": [
+    0,
+    -260,
+    -50
+   ],
+   "geo": [
+    {
+     "call": "bm_socle();",
+     "mat": "borne_murale_socle",
+     "label": "Variante A — socle Type 2 à obturateurs (T2S) et couvercle"
+    },
+    {
+     "call": "bm_socle_obturateurs();",
+     "mat": "borne_murale_obturateur",
+     "label": "Variante A — socle Type 2 à obturateurs (T2S) et couvercle"
+    },
+    {
+     "call": "bm_socle_couvercle();",
+     "mat": "borne_murale_socle",
+     "label": "Variante A — socle Type 2 à obturateurs (T2S) et couvercle"
+    },
+    {
+     "call": "bm_cable_attache();",
+     "mat": "borne_murale_cable",
+     "label": "Variante B — câble Type 2 attaché (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      -90,
+      -90,
+      -160
+     ],
+     "variante": true
+    },
+    {
+     "call": "bm_cable_attache_embout();",
+     "mat": "borne_murale_socle",
+     "label": "Variante B — câble Type 2 attaché (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      -90,
+      -90,
+      -160
+     ],
+     "variante": true
+    },
+    {
+     "call": "bm_cable_attache_cosses();",
+     "mat": "borne_murale_cuivre",
+     "label": "Variante B — câble Type 2 attaché (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      -90,
+      -90,
+      -160
+     ],
+     "variante": true
+    },
+    {
+     "call": "bm_cable_attache_fiche();",
+     "mat": "borne_murale_socle",
+     "label": "Variante B — câble Type 2 attaché (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      -90,
+      -90,
+      -160
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "carte",
+   "num": 4,
+   "libelle": "Carte de contrôle et de communication de borne",
+   "vendable": true,
+   "sous_familles": [
+    "Carte de contrôle (pilote CP / PP, unité centrale)",
+    "Carte ou module de communication (Ethernet, Wi-Fi, 4G)",
+    "Lecteur de badge RFID"
+   ],
+   "precision": "Dialogue avec le véhicule selon IEC 61851-1 (signal CP ±12 V à 1 kHz, lecture de la résistance PP), unité centrale, Ethernet, Wi-Fi, Bluetooth, 4G avec carte SIM selon les versions, supervision OCPP 1.6 (2.0.1 annoncé par certains) ; lecteur de badge 13,56 MHz ISO/IEC 14443. Découpage en une ou plusieurs cartes : à vérifier dans la documentation du fabricant",
+   "qte": "1",
+   "position": "Haut de l'enveloppe ; lecteur de badge derrière la fenêtre du capot",
+   "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité des cartes à vérifier auprès de lui",
+   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Un lecteur de badge doit être compatible au minimum CEN/TS 16794 (décret n° 2017-26). Carte sensible aux décharges électrostatiques : manipuler avec un bracelet relié à la terre.",
+   "associees": [
+    "capot",
+    "contacteur",
+    "compteur"
+   ],
+   "explode": [
+    0,
+    -230,
+    30
+   ],
+   "geo": [
+    {
+     "call": "bm_carte();",
+     "mat": "borne_murale_carte",
+     "label": "Carte de contrôle et de communication"
+    },
+    {
+     "call": "bm_carte_composants();",
+     "mat": "plastique_noir",
+     "label": "Carte de contrôle et de communication"
+    },
+    {
+     "call": "bm_rfid();",
+     "mat": "borne_murale_carte",
+     "label": "Lecteur de badge RFID (derrière la fenêtre du capot)",
+     "explode": [
+      0,
+      -430,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "protection",
+   "num": 5,
+   "libelle": "Protection différentielle 30 mA et détection de courant continu 6 mA",
+   "vendable": true,
+   "sous_familles": [
+    "Disjoncteur différentiel 30 mA type A ou F (intégré à la borne)",
+    "Interrupteur ou disjoncteur différentiel 30 mA type B (au tableau)",
+    "Module de détection de courant continu de fuite 6 mA (IEC 62955)"
+   ],
+   "precision": "Un différentiel ≤ 30 mA dédié à chaque point de recharge. En mode 3 : type B, ou type A ou F associé à une détection du courant continu de fuite de 6 mA conforme à l'IEC 62955. Selon la borne : différentiel et détection intégrés (variante A, représentée) ; détection intégrée et différentiel type A ou F au tableau ; aucune détection et différentiel type B au tableau (variante B, visible à l'éclaté, à côté)",
+   "qte": "1 différentiel par point de recharge",
+   "position": "Rail DIN de la borne (variante A) ou tableau (variante B)",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Le type de différentiel dépend de la borne : lire sa notice avant de commander. La grille du Consuel (NF C 15-100 section 722) contrôle un différentiel individuel par point de recharge AC, sans réenclenchement automatique. Deux pratiques existent : type B au tableau, ou type F avec une borne qui détecte elle-même le courant continu de 6 mA.",
+   "associees": [
+    "contacteur",
+    "borne"
+   ],
+   "explode": [
+    -45,
+    -160,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_diff();",
+     "mat": "borne_murale_modulaire",
+     "label": "Variante A — intégrée : disjoncteur différentiel 30 mA type A ou F"
+    },
+    {
+     "call": "bm_diff_manette();",
+     "mat": "borne_murale_manette",
+     "label": "Variante A — intégrée : disjoncteur différentiel 30 mA type A ou F"
+    },
+    {
+     "call": "bm_detection();",
+     "mat": "borne_murale_modulaire",
+     "label": "Variante A — intégrée : détection 6 mA DC (module et tore)",
+     "explode": [
+      45,
+      -160,
+      0
+     ]
+    },
+    {
+     "call": "bm_detection_tore();",
+     "mat": "plastique_noir",
+     "label": "Variante A — intégrée : détection 6 mA DC (module et tore)",
+     "explode": [
+      45,
+      -160,
+      0
+     ]
+    },
+    {
+     "call": "bm_detection_voyant();",
+     "mat": "borne_murale_voyant",
+     "label": "Variante A — intégrée : détection 6 mA DC (module et tore)",
+     "explode": [
+      45,
+      -160,
+      0
+     ]
+    },
+    {
+     "call": "bm_tab_diff();",
+     "mat": "borne_murale_modulaire",
+     "label": "Variante B — au tableau : différentiel 30 mA type B (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      0,
+      -70,
+      -170
+     ],
+     "variante": true
+    },
+    {
+     "call": "bm_tab_diff_manette();",
+     "mat": "borne_murale_manette",
+     "label": "Variante B — au tableau : différentiel 30 mA type B (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      0,
+      -70,
+      -170
+     ],
+     "variante": true
+    },
+    {
+     "call": "bm_tab_rail();",
+     "mat": "acier",
+     "label": "Variante B — au tableau : différentiel 30 mA type B (montré à côté, seulement à l'éclaté)",
+     "explode": [
+      0,
+      -70,
+      -170
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contacteur",
+   "num": 6,
+   "libelle": "Contacteur de borne (relais d'isolation AC)",
+   "vendable": true,
+   "sous_familles": [
+    "Contacteur modulaire bipolaire (monophasé)",
+    "Contacteur modulaire tétrapolaire (triphasé)",
+    "Relais de puissance sur carte (borne compacte)"
+   ],
+   "precision": "Met le socle ou le câble sous tension seulement quand le véhicule est prêt à charger (état C du fil pilote). Modèle représenté : contacteur modulaire sur rail DIN (borne en coffret) ; relais sur carte dans une borne compacte. Détection de contacteur soudé selon le modèle",
+   "qte": "1 par point de recharge",
+   "position": "Rail DIN, sur la ligne de puissance",
+   "canal": "Distribution de matériel électrique (contacteur modulaire) ; relais sur carte : pièce de service du fabricant",
+   "conseil": "Remplacer à l'identique : calibre, nombre de pôles et tension de bobine. Borne qui autorise la charge sans délivrer de courant : contrôler le contacteur (bobine, contacts) après consignation.",
+   "associees": [
+    "carte",
+    "protection",
+    "compteur"
+   ],
+   "explode": [
+    -15,
+    -160,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_contacteur();",
+     "mat": "borne_murale_modulaire"
+    },
+    {
+     "call": "bm_contacteur_voyant();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "compteur",
+   "num": 7,
+   "libelle": "Compteur d'énergie de borne (certifié MID)",
+   "vendable": true,
+   "sous_familles": [
+    "Compteur modulaire MID monophasé",
+    "Compteur modulaire MID triphasé",
+    "Mesure intégrée à la carte, non certifiée",
+    "Compteur externe relié en Modbus RTU (RS485)"
+   ],
+   "precision": "Mesure l'énergie de chaque session ; certifié MID pour refacturer (salariés, copropriétaires, visiteurs). Intégré à la carte, modulaire sur rail DIN (représenté) ou externe relié par bus RS485",
+   "qte": "1 par point de recharge",
+   "position": "Rail DIN, sur la ligne de puissance",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Refacturer la recharge suppose un compteur certifié MID ; certaines bornes existent en version « mesure non certifiée », d'autres ont le MID en option : le vérifier à la commande.",
+   "associees": [
+    "carte",
+    "contacteur",
+    "borniers"
+   ],
+   "explode": [
+    15,
+    -160,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_compteur();",
+     "mat": "borne_murale_modulaire"
+    },
+    {
+     "call": "bm_compteur_ecran();",
+     "mat": "borne_murale_ecran"
+    }
+   ]
+  },
+  {
+   "id": "borniers",
+   "num": 8,
+   "libelle": "Bornier de raccordement de borne (puissance et communication)",
+   "vendable": true,
+   "sous_familles": [
+    "Bornes à vis sur rail DIN",
+    "Bornier débrochable RS485 et contacts secs",
+    "Bornier sur carte (borne compacte)"
+   ],
+   "precision": "Arrivée L, N, PE (monophasé) ou L1, L2, L3, N, PE (triphasé), à vis, de 2,5 à 10 mm² sur une borne compacte ; bornier débrochable pour compteur externe (RS485) et contacts secs (délestage, heures creuses)",
+   "qte": "1 jeu",
+   "position": "Bas de l'enveloppe, au-dessus de l'entrée d'alimentation",
+   "canal": "Distribution de matériel électrique (bornes sur rail) ; bornier sur carte : pièce de service du fabricant",
+   "conseil": "Dénuder à la longueur et serrer au couple de la notice ; resserrer après la mise en service si la notice le prévoit. Conducteur de protection de même section que les phases (notice d'un fabricant). Un contact sec bien câblé permet le délestage ou l'asservissement aux heures creuses.",
+   "associees": [
+    "entrees",
+    "alim",
+    "compteur"
+   ],
+   "explode": [
+    0,
+    -115,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_bornier(0);",
+     "mat": "borne_murale_bornier",
+     "label": "Bornier d'arrivée L1, L2, L3, N, PE"
+    },
+    {
+     "call": "bm_bornier(1);",
+     "mat": "borne_murale_bornier",
+     "label": "Bornier d'arrivée L1, L2, L3, N, PE"
+    },
+    {
+     "call": "bm_bornier(2);",
+     "mat": "borne_murale_bornier",
+     "label": "Bornier d'arrivée L1, L2, L3, N, PE"
+    },
+    {
+     "call": "bm_bornier(3);",
+     "mat": "borne_murale_bleu",
+     "label": "Bornier d'arrivée L1, L2, L3, N, PE"
+    },
+    {
+     "call": "bm_bornier(4);",
+     "mat": "borne_murale_vert_jaune",
+     "label": "Bornier d'arrivée L1, L2, L3, N, PE"
+    },
+    {
+     "call": "bm_bornier_com();",
+     "mat": "borne_murale_carte",
+     "label": "Bornier de communication RS485 et contacts secs"
+    },
+    {
+     "call": "bm_bornier_com_fiche();",
+     "mat": "borne_murale_connecteur",
+     "label": "Bornier de communication RS485 et contacts secs"
+    }
+   ]
+  },
+  {
+   "id": "entrees",
+   "num": 9,
+   "libelle": "Presse-étoupe, membrane et bride anti-traction",
+   "vendable": true,
+   "sous_familles": [
+    "Presse-étoupe plastique (M20 à M32)",
+    "Membrane passe-câble à percer",
+    "Bride anti-traction (fournie avec la borne)"
+   ],
+   "precision": "Passage étanche des câbles par le dessous : membranes à percer (variante A) ou presse-étoupes vissés (variante B) selon la borne ; les deux sont montrés ici sur des entrées différentes. La bride serre le câble d'alimentation sur le fond",
+   "qte": "1 par entrée de câble",
+   "position": "Face inférieure de l'enveloppe",
+   "canal": "Distribution de matériel électrique ; membranes et bride fournies avec la borne",
+   "conseil": "Percer la membrane au diamètre du câble sans la fendre ; choisir le presse-étoupe selon le diamètre extérieur du câble. L'étanchéité des entrées conditionne l'indice IP de la borne.",
+   "associees": [
+    "borniers",
+    "alim"
+   ],
+   "explode": [
+    0,
+    0,
+    -110
+   ],
+   "geo": [
+    {
+     "call": "bm_membranes();",
+     "mat": "caoutchouc",
+     "label": "Variante A — membranes à percer (Ethernet, compteur externe)",
+     "explode": [
+      0,
+      0,
+      -95
+     ]
+    },
+    {
+     "call": "bm_presse_etoupe();",
+     "mat": "plastique_noir",
+     "label": "Variante B — presse-étoupe vissé (entrée d'alimentation)",
+     "explode": [
+      0,
+      0,
+      -130
+     ]
+    },
+    {
+     "call": "bm_bride();",
+     "mat": "plastique_noir",
+     "label": "Bride anti-traction (fournie avec la borne)",
+     "explode": [
+      0,
+      -95,
+      -15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "borne",
+   "num": 10,
+   "libelle": "Borne murale AC (wallbox)",
+   "vendable": true,
+   "sous_familles": [
+    "Monophasée 3,7 ou 7,4 kW",
+    "Triphasée 11 ou 22 kW",
+    "À socle Type 2 à obturateurs (T2S)",
+    "À câble attaché",
+    "Mixte socle T2S et prise domestique",
+    "Protections intégrées ou au tableau",
+    "Communicante (OCPP, badge, compteur MID) ou non"
+   ],
+   "precision": "3,7 ou 7,4 kW en monophasé 230 V (16 ou 32 A) ; 11 ou 22 kW en triphasé 400 V (16 ou 32 A) ; le véhicule ne prend que ce que son chargeur embarqué accepte. IP54 à IP55, IK08 à IK10 selon les fiches. Modèle représenté : borne en coffret à protections intégrées (environ 260 × 400 × 135 mm) ; les bornes compactes à protections au tableau sont plus petites",
+   "qte": "1 par point de recharge",
+   "position": "Mur ; prise entre 0,90 et 1,20 m du sol (CCTP d'un fabricant)",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Installation par une entreprise qualifiée IRVE au-delà de 3,7 kW (décret n° 2017-26). Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100 section 722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou en cas de changement de puissance du point de livraison ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Un professionnel doit proposer un pilotage de la charge pour un point non ouvert au public (contacts secs, capteur ou compteur).",
+   "associees": [
+    "protection",
+    "fixation",
+    "socle_cable",
+    "entrees"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_fond();",
+     "mat": "borne_murale_coque",
+     "label": "Enveloppe (fond)"
+    },
+    {
+     "call": "bm_fond_rails();",
+     "mat": "acier",
+     "label": "Rails DIN et entretoises"
+    }
+   ]
+  },
+  {
+   "id": "fixation",
+   "num": 11,
+   "libelle": "Kit de fixation murale de borne",
+   "vendable": true,
+   "sous_familles": [
+    "Vis et chevilles (fixation directe)",
+    "Platine murale",
+    "Gabarit de perçage",
+    "Kit de fixation avec façade (borne en coffret)"
+   ],
+   "precision": "Variante A représentée : accrochage direct sur 2 vis supérieures, puis 2 vis inférieures, chevilles selon le support ; variante B (visible à l'éclaté, à côté) : platine murale en tôle sur laquelle la borne s'accroche. Gabarit de perçage fourni sur un modèle lu",
+   "qte": "1 kit",
+   "position": "Mur, derrière la borne",
+   "canal": "Distribution de matériel électrique et d'après-vente ; souvent fourni avec la borne",
+   "conseil": "Choisir les chevilles selon le mur (plein, creux, béton). Respecter les dégagements de la notice au-dessus et au-dessous de la borne. Une platine permet de poser et câbler avant d'accrocher la borne.",
+   "associees": [
+    "borne"
+   ],
+   "explode": [
+    0,
+    100,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_vis_mur();",
+     "mat": "acier",
+     "label": "Variante A — fixation directe : vis M6"
+    },
+    {
+     "call": "bm_chevilles();",
+     "mat": "borne_murale_gris",
+     "label": "Variante A — chevilles",
+     "explode": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "call": "bm_platine();",
+     "mat": "acier",
+     "label": "Variante B — platine murale (montrée à côté, seulement à l'éclaté)",
+     "explode": [
+      0,
+      -60,
+      330
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "alim",
+   "num": 12,
+   "libelle": "Câble d'alimentation de la borne (contexte)",
+   "vendable": false,
+   "precision": "3G en monophasé, 5G en triphasé ; section selon la note de calcul (minimums cités de 2,5 à 10 mm² selon la puissance et la longueur, voir la vue Raccordement)",
+   "position": "Arrive par le dessous, depuis le tableau",
+   "explode": [
+    0,
+    0,
+    -270
+   ],
+   "geo": [
+    {
+     "call": "bm_alim_gaine();",
+     "mat": "borne_murale_cable"
+    },
+    {
+     "call": "bm_alim_conducteur(0);",
+     "mat": "borne_murale_brun"
+    },
+    {
+     "call": "bm_alim_conducteur(1);",
+     "mat": "borne_murale_noir"
+    },
+    {
+     "call": "bm_alim_conducteur(2);",
+     "mat": "borne_murale_gris"
+    },
+    {
+     "call": "bm_alim_conducteur(3);",
+     "mat": "borne_murale_bleu"
+    },
+    {
+     "call": "bm_alim_conducteur(4);",
+     "mat": "borne_murale_vert_jaune"
+    }
+   ]
+  },
+  {
+   "id": "mur",
+   "num": 13,
+   "libelle": "Mur (contexte)",
+   "vendable": false,
+   "precision": "Support plein ou creux ; la fixation dépend du support",
+   "explode": [
+    0,
+    260,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bm_mur();",
+     "mat": "borne_murale_mur"
+    }
+   ]
+  }
+ ]
+}

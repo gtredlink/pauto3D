@@ -1,0 +1,6 @@
+__pycache__/
+web/models/
+web/thumbs/
+web/themes.json
+web/site.json
+stl/

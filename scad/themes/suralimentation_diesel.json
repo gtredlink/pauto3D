@@ -1,0 +1,1206 @@
+{
+ "id": "suralimentation_diesel",
+ "titre": "Turbo diesel à géométrie variable et circuit d'air suralimenté",
+ "scad": "suralimentation_diesel.scad",
+ "camera": [
+  -0.72,
+  0.55,
+  0.5
+ ],
+ "sources": [
+  {
+   "titre": "Volkswagen, Self-study programme 190, turbocompresseur à géométrie variable : p. 7, 11 et 12 (figures regardées), p. 13, 16 et 17 (texte)",
+   "url": "https://www.volkspage.net/technik/ssp/ssp/SSP_190.pdf"
+  }
+ ],
+ "materiaux": {
+  "suralimentation_diesel_acier_moule": {
+   "color": [
+    0.43,
+    0.38,
+    0.34
+   ],
+   "metalness": 0.85,
+   "roughness": 0.6
+  },
+  "suralimentation_diesel_alu": {
+   "color": [
+    0.77,
+    0.78,
+    0.79
+   ],
+   "metalness": 0.95,
+   "roughness": 0.56
+  },
+  "suralimentation_diesel_zingue": {
+   "color": [
+    0.78,
+    0.72,
+    0.5
+   ],
+   "metalness": 0.9,
+   "roughness": 0.38
+  },
+  "suralimentation_diesel_inconel": {
+   "color": [
+    0.5,
+    0.47,
+    0.43
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "suralimentation_diesel_cuivre": {
+   "color": [
+    0.8,
+    0.43,
+    0.25
+   ],
+   "metalness": 1,
+   "roughness": 0.32
+  },
+  "suralimentation_diesel_durite": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "suralimentation_diesel_tube": {
+   "color": [
+    0.12,
+    0.125,
+    0.135
+   ],
+   "metalness": 0.05,
+   "roughness": 0.45
+  },
+  "suralimentation_diesel_flexible": {
+   "color": [
+    0.07,
+    0.13,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "suralimentation_diesel_moteur": {
+   "color": [
+    0.55,
+    0.58,
+    0.62
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.2
+  },
+  "suralimentation_diesel_collecteur_ech": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.3,
+   "roughness": 0.6,
+   "opacity": 0.4
+  },
+  "suralimentation_diesel_collecteur_adm": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.5
+  },
+  "suralimentation_diesel_monolithe": {
+   "color": [
+    0.72,
+    0.66,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.9,
+   "opacity": 0.55
+  }
+ },
+ "pieces": [
+  {
+   "id": "durites",
+   "num": 1,
+   "libelle": "Gaine de suralimentation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Durite turbo → échangeur",
+    "Durite échangeur → papillon",
+    "Durite silicone ou caoutchouc renforcé",
+    "Tube rigide plastique ou aluminium",
+    "Durite à raccord rapide avec joint"
+   ],
+   "precision": "Ø intérieur courant 45 à 70 mm. Modèle représenté : deux durites et un tube rigide par ligne, à colliers",
+   "qte": "2 lignes (4 durites et 2 tubes rigides)",
+   "position": "Du compresseur à l'échangeur par le côté boîte de vitesses, puis de l'échangeur au papillon côté distribution",
+   "conseil": "Perte de puissance, fumée noire et sifflement en charge : rechercher une fissure ou une durite huileuse qui saute. Contrôler l'étanchéité à basse pression (fumigène). Embouts dégraissés et secs, colliers neufs.",
+   "associees": [
+    "colliers",
+    "echangeur",
+    "capteur_pression",
+    "papillon"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_durite(SUD_PA1);",
+     "mat": "suralimentation_diesel_durite",
+     "explode": [
+      -20,
+      70,
+      190
+     ],
+     "label": "Turbo → échangeur : durite côté turbo"
+    },
+    {
+     "call": "sud_tube_a();",
+     "mat": "suralimentation_diesel_tube",
+     "explode": [
+      20,
+      170,
+      190
+     ],
+     "label": "Turbo → échangeur : tube rigide"
+    },
+    {
+     "call": "sud_durite(SUD_PA3);",
+     "mat": "suralimentation_diesel_durite",
+     "explode": [
+      130,
+      200,
+      110
+     ],
+     "label": "Turbo → échangeur : durite côté échangeur"
+    },
+    {
+     "call": "sud_durite(SUD_PB1);",
+     "mat": "suralimentation_diesel_durite",
+     "explode": [
+      150,
+      -110,
+      -60
+     ],
+     "label": "Échangeur → papillon : durite côté échangeur"
+    },
+    {
+     "call": "sud_tube_b();",
+     "mat": "suralimentation_diesel_tube",
+     "explode": [
+      60,
+      -190,
+      -30
+     ],
+     "label": "Échangeur → papillon : tube rigide porte-capteur"
+    },
+    {
+     "call": "sud_durite(SUD_PB3);",
+     "mat": "suralimentation_diesel_durite",
+     "explode": [
+      30,
+      -130,
+      70
+     ],
+     "label": "Échangeur → papillon : durite côté papillon"
+    }
+   ]
+  },
+  {
+   "id": "colliers",
+   "num": 2,
+   "libelle": "Collier de serrage, gaine de suralimentation",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou avec la durite) ou réseau constructeur",
+   "sous_familles": [
+    "Collier à vis tangente",
+    "Collier à ressort",
+    "Agrafe de raccord rapide"
+   ],
+   "precision": "Plage de serrage courante 50 à 75 mm, largeur 9 à 13 mm. Modèle représenté : à vis tangente",
+   "qte": "8",
+   "position": "Aux deux bouts de chaque durite",
+   "conseil": "Collier neuf si la bande est marquée ; dégraisser l'embout (avec de l'huile, la durite saute en charge) ; ne pas serrer en excès.",
+   "associees": [
+    "durites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_collier_n(0);",
+     "mat": "acier",
+     "explode": [
+      -20,
+      70,
+      145
+     ],
+     "label": "Circuit turbo → échangeur"
+    },
+    {
+     "call": "sud_collier_n(1);",
+     "mat": "acier",
+     "explode": [
+      -20,
+      118,
+      190
+     ],
+     "label": "Circuit turbo → échangeur"
+    },
+    {
+     "call": "sud_collier_n(2);",
+     "mat": "acier",
+     "explode": [
+      70,
+      200,
+      110
+     ],
+     "label": "Circuit turbo → échangeur"
+    },
+    {
+     "call": "sud_collier_n(3);",
+     "mat": "acier",
+     "explode": [
+      178,
+      200,
+      110
+     ],
+     "label": "Circuit turbo → échangeur"
+    },
+    {
+     "call": "sud_collier_n(4);",
+     "mat": "acier",
+     "explode": [
+      200,
+      -110,
+      -60
+     ],
+     "label": "Circuit échangeur → papillon"
+    },
+    {
+     "call": "sud_collier_n(5);",
+     "mat": "acier",
+     "explode": [
+      150,
+      -110,
+      -15
+     ],
+     "label": "Circuit échangeur → papillon"
+    },
+    {
+     "call": "sud_collier_n(6);",
+     "mat": "acier",
+     "explode": [
+      30,
+      -130,
+      25
+     ],
+     "label": "Circuit échangeur → papillon"
+    },
+    {
+     "call": "sud_collier_n(7);",
+     "mat": "acier",
+     "explode": [
+      30,
+      -85,
+      70
+     ],
+     "label": "Circuit échangeur → papillon"
+    }
+   ]
+  },
+  {
+   "id": "capteur_pression",
+   "num": 3,
+   "libelle": "Capteur, pression de suralimentation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur de pression et de température d'air (4 broches)",
+    "Capteur de pression seul (3 broches)"
+   ],
+   "precision": "Mesure absolue, étendue courante jusqu'à 2,5 à 4 bar selon le moteur, alimentation 5 V, fixation 1 vis et joint torique. Modèle représenté : pression et température",
+   "qte": "1",
+   "position": "Sur le tube entre l'échangeur et le papillon",
+   "conseil": "Sonde encrassée par les vapeurs d'huile = valeurs fausses : nettoyer au nettoyant contact avant de remplacer ; joint torique neuf.",
+   "associees": [
+    "durites",
+    "echangeur"
+   ],
+   "explode": [
+    60,
+    -275,
+    -30
+   ],
+   "geo": [
+    {
+     "call": "sud_capteur();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "sud_capteur_vis();",
+     "mat": "acier",
+     "explode": [
+      60,
+      -315,
+      -30
+     ]
+    }
+   ]
+  },
+  {
+   "id": "echangeur",
+   "num": 4,
+   "libelle": "Intercooler, échangeur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ou réseau constructeur",
+   "sous_familles": [
+    "Air / air en façade",
+    "Air / eau soudé dans le collecteur d'admission (radiateur basse température et pompe)"
+   ],
+   "precision": "Faisceau aluminium à boîtes plastique ou alu, embouts Ø 50 à 70. Modèle représenté : air / air en façade",
+   "qte": "1",
+   "position": "Façade, bas avant, devant ou sous le radiateur",
+   "conseil": "Huile dans l'échangeur : contrôler turbo et reniflard ; une casse de turbo impose rinçage ou remplacement de l'échangeur et des durites.",
+   "associees": [
+    "durites",
+    "colliers"
+   ],
+   "explode": [
+    260,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_ech_faisceau();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "sud_ech_boite(1);",
+     "mat": "suralimentation_diesel_alu"
+    },
+    {
+     "call": "sud_ech_boite(-1);",
+     "mat": "suralimentation_diesel_alu"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne",
+   "num": 5,
+   "libelle": "Électrovanne de commande, turbocompresseur à géométrie variable",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Électrovanne de dépression à 3 voies (actionneur pneumatique)",
+    "Convertisseur électropneumatique",
+    "Absente avec un actionneur électrique"
+   ],
+   "precision": "12 V, commande à rapport cyclique. Trois voies : dépression venant de la pompe à vide, capsule, mise à l'air par un filtre",
+   "qte": "1",
+   "position": "Près du turbo, sur support ; reliée à la pompe à vide",
+   "conseil": "Mesurer la dépression à l'entrée, puis à la capsule, avant de condamner l'électrovanne ou le turbo. Non alimentée, elle met la capsule à l'air : ailettes ouvertes, moteur mou à bas régime.",
+   "associees": [
+    "flexibles",
+    "actionneur",
+    "turbo"
+   ],
+   "explode": [
+    -260,
+    480,
+    208
+   ],
+   "geo": [
+    {
+     "call": "sud_electrovanne();",
+     "mat": "plastique_noir",
+     "explode": [
+      -260,
+      480,
+      208
+     ],
+     "label": "Électrovanne et filtre de mise à l'air"
+    },
+    {
+     "call": "sud_filtre_air();",
+     "mat": "suralimentation_diesel_tube",
+     "explode": [
+      -260,
+      480,
+      182
+     ],
+     "label": "Électrovanne et filtre de mise à l'air"
+    },
+    {
+     "call": "sud_support_ev();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      400,
+      190
+     ],
+     "label": "Support et vis"
+    }
+   ]
+  },
+  {
+   "id": "flexibles",
+   "num": 6,
+   "libelle": "Flexible de dépression, commande de turbocompresseur",
+   "vendable": true,
+   "canal": "Réseau constructeur (formés) ; flexible au mètre en rechange indépendante",
+   "sous_familles": [
+    "Flexible formé",
+    "Flexible au mètre"
+   ],
+   "precision": "Caoutchouc renforcé, Ø intérieur 3 à 5 mm",
+   "qte": "2",
+   "position": "Entre la pompe à vide, l'électrovanne et la capsule",
+   "conseil": "Un flexible fendu, débranché ou fondu laisse les ailettes ouvertes : manque de couple à bas régime et mode dégradé. Contrôler à la pompe à dépression avant de condamner le turbo.",
+   "associees": [
+    "electrovanne",
+    "actionneur"
+   ],
+   "explode": [
+    -250,
+    500,
+    150
+   ],
+   "geo": [
+    {
+     "call": "sud_flexible(0);",
+     "mat": "suralimentation_diesel_flexible",
+     "explode": [
+      -330,
+      560,
+      200
+     ],
+     "label": "De l'électrovanne à la capsule"
+    },
+    {
+     "call": "sud_flexible(1);",
+     "mat": "suralimentation_diesel_flexible",
+     "explode": [
+      -110,
+      500,
+      150
+     ],
+     "label": "De la pompe à vide à l'électrovanne"
+    }
+   ]
+  },
+  {
+   "id": "actionneur",
+   "num": 7,
+   "libelle": "Actionneur, turbocompresseur à géométrie variable",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon livré et réglé avec le turbocompresseur",
+   "sous_familles": [
+    "Capsule à dépression simple",
+    "Capsule à dépression avec capteur de position",
+    "Actionneur électrique rotatif (électronique intégrée)"
+   ],
+   "precision": "La dépression rentre la tige et ferme les ailettes ; sans dépression, le ressort sort la tige et les ouvre. Modèle représenté : capsule à dépression avec capteur de position, au repos",
+   "qte": "1",
+   "position": "Sur le carter de compresseur ; la tige travaille dans un plan perpendiculaire à l'arbre du turbo",
+   "conseil": "Avant de remplacer : débrancher la tige et vérifier que le levier tourne librement (ailettes bloquées par la suie). La butée d'ouverture minimale se règle au banc, ne pas y toucher. Apprentissage des butées à l'outil de diagnostic pour un actionneur électrique.",
+   "associees": [
+    "electrovanne",
+    "flexibles",
+    "turbo"
+   ],
+   "explode": [
+    -580,
+    270,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "sud_capsule();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -580,
+      270,
+      -20
+     ],
+     "label": "Capsule à dépression et tige"
+    },
+    {
+     "call": "sud_tige();",
+     "mat": "acier_poli",
+     "explode": [
+      -562,
+      270,
+      -87
+     ],
+     "label": "Capsule à dépression et tige"
+    },
+    {
+     "call": "sud_capteur_position();",
+     "mat": "plastique_noir",
+     "explode": [
+      -591,
+      270,
+      21
+     ],
+     "label": "Capteur de position"
+    },
+    {
+     "call": "sud_support_capsule();",
+     "mat": "acier",
+     "explode": [
+      -571,
+      270,
+      -53
+     ],
+     "label": "Support de capsule, vis et écrous"
+    },
+    {
+     "call": "sud_act_elec_corps();",
+     "mat": "suralimentation_diesel_alu",
+     "explode": [
+      -470,
+      390,
+      -250
+     ],
+     "label": "Variante B — actionneur électrique rotatif",
+     "variante": true
+    },
+    {
+     "call": "sud_act_elec_couvercle();",
+     "mat": "plastique_noir",
+     "explode": [
+      -470,
+      390,
+      -250
+     ],
+     "label": "Variante B — actionneur électrique rotatif",
+     "variante": true
+    },
+    {
+     "call": "sud_act_elec_biellette();",
+     "mat": "acier_poli",
+     "explode": [
+      -470,
+      390,
+      -250
+     ],
+     "label": "Variante B — actionneur électrique rotatif",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "conduites_huile",
+   "num": 8,
+   "libelle": "Conduite d'huile, turbocompresseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seules ou en kit de montage de turbo) ou réseau constructeur",
+   "sous_familles": [
+    "Conduite d'alimentation",
+    "Conduite de retour"
+   ],
+   "precision": "Alimentation sous pression Ø intérieur 3 à 5 mm, par le haut ; retour par gravité Ø 14 à 20 mm, par le bas",
+   "qte": "1 alimentation et 1 retour",
+   "position": "Du moteur à la cartouche, puis retour vers le carter d'huile",
+   "conseil": "Toujours neuves avec un turbo neuf (calamine et limaille) ; pas de pâte à joint sur le retour ; remplir le palier d'huile avant le premier démarrage.",
+   "associees": [
+    "turbo",
+    "cartouche",
+    "kit_montage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_huile_alim();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      300,
+      115
+     ],
+     "label": "Conduite d'alimentation"
+    },
+    {
+     "call": "sud_huile_alim_vis();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -250,
+      300,
+      155
+     ],
+     "label": "Conduite d'alimentation"
+    },
+    {
+     "call": "sud_huile_retour();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      300,
+      -150
+     ],
+     "label": "Conduite de retour"
+    },
+    {
+     "call": "sud_huile_retour_vis();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -250,
+      300,
+      -190
+     ],
+     "label": "Conduite de retour"
+    },
+    {
+     "call": "sud_huile_retour_vis_bloc();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -295,
+      300,
+      -150
+     ],
+     "label": "Conduite de retour"
+    }
+   ]
+  },
+  {
+   "id": "conduites_eau",
+   "num": 9,
+   "libelle": "Conduite de liquide de refroidissement, turbocompresseur",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Conduite d'arrivée",
+    "Conduite de retour"
+   ],
+   "precision": "Présentes seulement si la cartouche est refroidie par eau ; beaucoup de turbos diesel ne sont refroidis que par l'huile. Modèle représenté : tubes à raccords banjo, Ø 8 à 12 mm",
+   "qte": "2",
+   "position": "Du bloc et de la culasse à la cartouche",
+   "conseil": "Joints cuivre neufs aux raccords ; purger le circuit de refroidissement.",
+   "associees": [
+    "cartouche",
+    "kit_montage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_eau_arrivee();",
+     "mat": "acier",
+     "explode": [
+      -160,
+      300,
+      0
+     ],
+     "label": "Conduite d'arrivée"
+    },
+    {
+     "call": "sud_eau_arrivee_vis();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -120,
+      300,
+      0
+     ],
+     "label": "Conduite d'arrivée"
+    },
+    {
+     "call": "sud_eau_sortie();",
+     "mat": "acier",
+     "explode": [
+      -325,
+      300,
+      0
+     ],
+     "label": "Conduite de retour"
+    },
+    {
+     "call": "sud_eau_sortie_vis();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -358,
+      300,
+      0
+     ],
+     "label": "Conduite de retour"
+    }
+   ]
+  },
+  {
+   "id": "kit_montage",
+   "num": 10,
+   "libelle": "Kit de montage, turbocompresseur",
+   "vendable": true,
+   "canal": "Rechange indépendante, vendu à part ou livré avec le turbocompresseur",
+   "sous_familles": [
+    "Jeu de joints seul",
+    "Kit joints, goujons et écrous",
+    "Kit avec conduite d'huile"
+   ],
+   "precision": "Joints métalliques d'entrée et de sortie de turbine, joints de retour d'huile, rondelles cuivre, goujons et écrous M8 à M10",
+   "qte": "1 jeu",
+   "position": "Toutes les interfaces du turbo",
+   "conseil": "Goujons, écrous autofreinés et joints neufs à chaque pose de turbo ; serrage en croix au couple constructeur.",
+   "associees": [
+    "turbo",
+    "conduites_huile",
+    "conduites_eau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_goujons_entree();",
+     "mat": "acier",
+     "explode": [
+      -50,
+      0,
+      0
+     ],
+     "label": "Goujons, collecteur / turbine"
+    },
+    {
+     "call": "sud_joint_entree();",
+     "mat": "joint_metal",
+     "explode": [
+      -110,
+      0,
+      0
+     ],
+     "label": "Joint, collecteur / turbine"
+    },
+    {
+     "call": "sud_ecrous_entree();",
+     "mat": "bronze",
+     "explode": [
+      -264,
+      0,
+      0
+     ],
+     "label": "Écrous, collecteur / turbine"
+    },
+    {
+     "call": "sud_goujons_sortie();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      -60,
+      0
+     ],
+     "label": "Goujons, sortie de turbine"
+    },
+    {
+     "call": "sud_joint_sortie();",
+     "mat": "joint_metal",
+     "explode": [
+      -250,
+      -105,
+      0
+     ],
+     "label": "Joint, sortie de turbine"
+    },
+    {
+     "call": "sud_ecrous_sortie();",
+     "mat": "bronze",
+     "explode": [
+      -250,
+      -178,
+      0
+     ],
+     "label": "Écrous, sortie de turbine"
+    },
+    {
+     "call": "sud_rondelles(SUD_HA,[0,0,1]);",
+     "mat": "suralimentation_diesel_cuivre",
+     "explode": [
+      -250,
+      300,
+      55
+     ],
+     "label": "Rondelles cuivre des raccords banjo"
+    },
+    {
+     "call": "sud_rondelles(SUD_EA,[1,0,0]);",
+     "mat": "suralimentation_diesel_cuivre",
+     "explode": [
+      -205,
+      300,
+      0
+     ],
+     "label": "Rondelles cuivre des raccords banjo"
+    },
+    {
+     "call": "sud_rondelles(SUD_ER,[-1,0,0]);",
+     "mat": "suralimentation_diesel_cuivre",
+     "explode": [
+      -288,
+      300,
+      0
+     ],
+     "label": "Rondelles cuivre des raccords banjo"
+    },
+    {
+     "call": "sud_joint_retour();",
+     "mat": "joint_metal",
+     "explode": [
+      -250,
+      300,
+      -125
+     ],
+     "label": "Joint, retour d'huile côté turbo"
+    },
+    {
+     "call": "sud_joint_retour_bloc();",
+     "mat": "joint_metal",
+     "explode": [
+      -215,
+      300,
+      -150
+     ],
+     "label": "Joint, retour d'huile côté moteur"
+    }
+   ]
+  },
+  {
+   "id": "turbo",
+   "num": 11,
+   "libelle": "Turbocompresseur",
+   "vendable": true,
+   "canal": "Échange standard (turbo reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur ; cartouche seule chez les spécialistes",
+   "sous_familles": [
+    "Géométrie variable à commande par dépression",
+    "Géométrie variable à commande électrique",
+    "Géométrie fixe à soupape de décharge (petits diesels)"
+   ],
+   "precision": "Des ailettes pivotantes règlent la section de passage devant la roue de turbine : resserrées à bas régime, ouvertes à haut régime. Ni soupape de décharge ni clapet de recirculation. Ordre de grandeur : gaz jusqu'à 800 à 850 °C. Modèle représenté : 11 ailettes, position de repos (ouvertes)",
+   "qte": "1",
+   "position": "Arrière du moteur (côté tablier), sur le collecteur d'échappement",
+   "conseil": "Trouver la cause de la casse avant de remonter un turbo : graissage, corps étranger, filtre à particules colmaté. Trajets courts et suie grippent les ailettes. Vidange et filtre neufs, conduites neuves, échangeur propre.",
+   "associees": [
+    "kit_montage",
+    "conduites_huile",
+    "cartouche",
+    "actionneur"
+   ],
+   "explode": [
+    -250,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_carter_turbine();",
+     "mat": "suralimentation_diesel_acier_moule",
+     "explode": [
+      -250,
+      0,
+      0
+     ],
+     "label": "Carter de turbine"
+    },
+    {
+     "call": "sud_disque_ailettes();",
+     "mat": "suralimentation_diesel_inconel",
+     "explode": [
+      -250,
+      70,
+      0
+     ],
+     "label": "Couronne d'ailettes pivotantes et biellettes"
+    },
+    {
+     "call": "sud_ailettes();",
+     "mat": "suralimentation_diesel_inconel",
+     "explode": [
+      -250,
+      70,
+      0
+     ],
+     "label": "Couronne d'ailettes pivotantes et biellettes"
+    },
+    {
+     "call": "sud_biellettes();",
+     "mat": "bronze",
+     "explode": [
+      -250,
+      70,
+      0
+     ],
+     "label": "Couronne d'ailettes pivotantes et biellettes"
+    },
+    {
+     "call": "sud_anneau();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      125,
+      0
+     ],
+     "label": "Anneau de synchronisation"
+    },
+    {
+     "call": "sud_manivelle();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -250,
+      208,
+      0
+     ],
+     "label": "Commande : levier, axe et manivelle à doigt"
+    },
+    {
+     "call": "sud_levier();",
+     "mat": "suralimentation_diesel_zingue",
+     "explode": [
+      -355,
+      300,
+      -60
+     ],
+     "label": "Commande : levier, axe et manivelle à doigt"
+    },
+    {
+     "call": "sud_collier_v();",
+     "mat": "acier",
+     "explode": [
+      -250,
+      215,
+      0
+     ],
+     "label": "Collier en V turbine / cartouche"
+    },
+    {
+     "call": "sud_circlip();",
+     "mat": "acier_noir",
+     "explode": [
+      -250,
+      328,
+      0
+     ],
+     "label": "Circlip cartouche / compresseur"
+    },
+    {
+     "call": "sud_carter_compresseur();",
+     "mat": "suralimentation_diesel_alu",
+     "explode": [
+      -250,
+      448,
+      0
+     ],
+     "label": "Carter de compresseur"
+    }
+   ]
+  },
+  {
+   "id": "cartouche",
+   "num": 12,
+   "libelle": "Cartouche centrale, turbocompresseur (CHRA)",
+   "vendable": true,
+   "canal": "Rechange indépendante (réparateurs de turbos) ; équilibrage obligatoire",
+   "sous_familles": [
+    "Cartouche refroidie par huile",
+    "Cartouche refroidie par huile et eau",
+    "Cartouche avec couronne d'ailettes"
+   ],
+   "precision": "Carter de paliers, arbre et roues équilibrés ensemble ; le flasque côté turbine porte l'axe de commande des ailettes. Modèle représenté : refroidie par huile et eau",
+   "qte": "1",
+   "position": "Entre turbine et compresseur",
+   "conseil": "Ne jamais desserrer l'écrou de l'arbre : l'équilibrage serait perdu. Après échange de la cartouche, la butée d'ouverture minimale des ailettes se contrôle au banc de débit.",
+   "associees": [
+    "turbo",
+    "kit_montage"
+   ],
+   "explode": [
+    -250,
+    300,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_chra_corps();",
+     "mat": "fonte",
+     "explode": [
+      -250,
+      300,
+      0
+     ],
+     "label": "Carter de paliers"
+    },
+    {
+     "call": "sud_roue_turbine();",
+     "mat": "suralimentation_diesel_inconel",
+     "explode": [
+      -250,
+      175,
+      0
+     ],
+     "label": "Arbre et roue de turbine"
+    },
+    {
+     "call": "sud_arbre();",
+     "mat": "acier_poli",
+     "explode": [
+      -250,
+      175,
+      0
+     ],
+     "label": "Arbre et roue de turbine"
+    },
+    {
+     "call": "sud_roue_compresseur();",
+     "mat": "alu_piston",
+     "explode": [
+      -250,
+      338,
+      0
+     ],
+     "label": "Roue de compresseur et écrou"
+    },
+    {
+     "call": "sud_ecrou_arbre();",
+     "mat": "acier_noir",
+     "explode": [
+      -250,
+      362,
+      0
+     ],
+     "label": "Roue de compresseur et écrou"
+    }
+   ]
+  },
+  {
+   "id": "papillon",
+   "num": 13,
+   "libelle": "Boîtier papillon",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Papillon motorisé (volet d'air diesel)",
+    "Volet à commande par dépression"
+   ],
+   "precision": "Ouvert en marche normale ; se ferme pour aider le recyclage des gaz, la régénération du filtre à particules et l'arrêt sans à-coups. Ø 40 à 60 mm",
+   "qte": "1",
+   "position": "Entrée du collecteur d'admission",
+   "conseil": "Apprentissage des butées à l'outil de diagnostic après nettoyage ou remplacement.",
+   "associees": [
+    "durites"
+   ],
+   "explode": [
+    0,
+    -60,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_papillon();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "sud_papillon_volet();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 14,
+   "libelle": "Moteur, collecteurs, pompe à vide et échappement (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés, pour situer le circuit",
+   "position": "Moteur transversal, distribution à droite",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sud_ctx_moteur();",
+     "mat": "suralimentation_diesel_moteur",
+     "label": "Moteur"
+    },
+    {
+     "call": "sud_ctx_collecteur_ech();",
+     "mat": "suralimentation_diesel_collecteur_ech",
+     "label": "Collecteur d'échappement"
+    },
+    {
+     "call": "sud_ctx_collecteur_ech_ecrous();",
+     "mat": "acier",
+     "label": "Collecteur d'échappement"
+    },
+    {
+     "call": "sud_ctx_collecteur_adm();",
+     "mat": "suralimentation_diesel_collecteur_adm",
+     "label": "Collecteur d'admission"
+    },
+    {
+     "call": "sud_ctx_pompe_vide();",
+     "mat": "suralimentation_diesel_collecteur_ech",
+     "label": "Pompe à vide (voir commande de frein)"
+    },
+    {
+     "call": "sud_ctx_pompe_vide_vis();",
+     "mat": "acier",
+     "label": "Pompe à vide (voir commande de frein)"
+    },
+    {
+     "call": "sud_ctx_catalyseur();",
+     "mat": "suralimentation_diesel_collecteur_ech",
+     "explode": [
+      -250,
+      -150,
+      0
+     ],
+     "label": "Catalyseur d'oxydation et filtre à particules"
+    },
+    {
+     "call": "sud_ctx_monolithe(-216,82);",
+     "mat": "suralimentation_diesel_monolithe",
+     "explode": [
+      -250,
+      -150,
+      0
+     ],
+     "label": "Catalyseur d'oxydation et filtre à particules"
+    },
+    {
+     "call": "sud_ctx_monolithe(-343,102);",
+     "mat": "suralimentation_diesel_monolithe",
+     "explode": [
+      -250,
+      -150,
+      0
+     ],
+     "label": "Catalyseur d'oxydation et filtre à particules"
+    }
+   ]
+  }
+ ]
+}

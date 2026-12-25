@@ -1,0 +1,666 @@
+{
+ "id": "batterie_traction",
+ "titre": "Batterie de traction",
+ "scad": "batterie_traction.scad",
+ "camera": [
+  0.55,
+  0.85,
+  0.42
+ ],
+ "materiaux": {
+  "batterie_traction_bac": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "batterie_traction_couvercle": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "batterie_traction_module": {
+   "color": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "batterie_traction_cellule": {
+   "color": [
+    0.1,
+    0.22,
+    0.42
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "batterie_traction_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "batterie_traction_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "batterie_traction_carte": {
+   "color": [
+    0.08,
+    0.36,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "batterie_traction_plastique": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "batterie_traction_bidon": {
+   "color": [
+    0.85,
+    0.86,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "batterie_traction_liquide": {
+   "color": [
+    0.2,
+    0.5,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  }
+ },
+ "pieces": [
+  {
+   "id": "couvercle",
+   "num": 1,
+   "libelle": "Couvercle, joint et vis du pack (non vendus seuls)",
+   "vendable": false,
+   "precision": "Couvercle embouti (acier ou composite) vissé tout autour du bord sur un joint ; ouverture réservée aux ateliers habilités",
+   "qte": "1 couvercle, 1 joint, environ 40 vis",
+   "position": "Dessus du pack, contre le plancher",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Joint et vis neufs à chaque ouverture ; contrôle d'étanchéité du pack après fermeture selon le constructeur.",
+   "associees": [
+    "batterie",
+    "sectionneur"
+   ],
+   "explode": [
+    0,
+    0,
+    420
+   ],
+   "geo": [
+    {
+     "call": "btr_couvercle();",
+     "mat": "batterie_traction_couvercle",
+     "label": "Couvercle"
+    },
+    {
+     "call": "btr_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de couvercle",
+     "explode": [
+      0,
+      0,
+      350
+     ]
+    },
+    {
+     "call": "btr_vis_couvercle();",
+     "mat": "acier",
+     "label": "Vis périphériques",
+     "explode": [
+      0,
+      0,
+      490
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sectionneur",
+   "num": 2,
+   "libelle": "Sectionneur de service, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Sectionneur sur le pack (sous la banquette)",
+    "Prise de service sous le capot",
+    "Fusible-interrupteur en boîte à fusibles"
+   ],
+   "precision": "Connecteur de coupure manuelle inséré au milieu de la chaîne de modules, avec verrou ; souvent avec fusible intégré. Modèle représenté : sur le pack, sous l'assise de la banquette arrière",
+   "qte": "1",
+   "position": "Variable selon les constructeurs : sous la banquette arrière, sous le capot ou dans une boîte à fusibles",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le retrait du sectionneur fait partie de la consignation : suivre l'ordre et le délai de décharge du constructeur, garder la poignée sur soi.",
+   "associees": [
+    "batterie",
+    "boite_jonction"
+   ],
+   "explode": [
+    0,
+    0,
+    540
+   ],
+   "geo": [
+    {
+     "call": "btr_sectionneur_embase();",
+     "mat": "batterie_traction_plastique",
+     "label": "Embase (sur le pack)"
+    },
+    {
+     "call": "btr_sectionneur_poignee();",
+     "mat": "batterie_traction_ht_orange",
+     "label": "Poignée amovible",
+     "explode": [
+      0,
+      0,
+      620
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barres",
+   "num": 3,
+   "libelle": "Barres omnibus et câbles internes du pack (non vendus seuls)",
+   "vendable": false,
+   "precision": "Barres de cuivre vissées entre modules, câbles de puissance vers la boîte de jonction et vers le sectionneur",
+   "qte": "1 jeu",
+   "position": "Sur les modules",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Couple de serrage des barres selon le constructeur, vis neuves si prescrit ; outillage isolé.",
+   "associees": [
+    "modules",
+    "boite_jonction",
+    "sectionneur"
+   ],
+   "explode": [
+    0,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "btr_barres();",
+     "mat": "batterie_traction_cuivre",
+     "label": "Barres omnibus inter-modules"
+    },
+    {
+     "call": "btr_cables_internes();",
+     "mat": "batterie_traction_ht_orange",
+     "label": "Câbles de puissance internes",
+     "explode": [
+      0,
+      0,
+      280
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bms",
+   "num": 4,
+   "libelle": "Calculateur de gestion de batterie (BMS)",
+   "vendable": true,
+   "sous_familles": [
+    "Calculateur maître",
+    "Carte de surveillance des cellules"
+   ],
+   "precision": "Calculateur maître et cartes de surveillance des modules (tensions des cellules, températures, isolement)",
+   "qte": "1 maître + 1 carte par module",
+   "position": "Dans le pack, à l'avant (maître) et sur chaque module (cartes)",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; programmation au diagnostic du constructeur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Programmation et apprentissage au diagnostic du constructeur. Le calculateur conserve l'état de santé de la batterie.",
+   "associees": [
+    "modules",
+    "boite_jonction"
+   ],
+   "explode": [
+    150,
+    150,
+    260
+   ],
+   "geo": [
+    {
+     "call": "btr_bms();",
+     "mat": "alu_fonderie",
+     "label": "Calculateur maître"
+    },
+    {
+     "call": "btr_cmu();",
+     "mat": "batterie_traction_carte",
+     "label": "Cartes de surveillance des modules",
+     "explode": [
+      0,
+      0,
+      250
+     ]
+    },
+    {
+     "call": "btr_faisceau_bt();",
+     "mat": "plastique_noir",
+     "label": "Faisceau de surveillance",
+     "explode": [
+      0,
+      0,
+      230
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modules",
+   "num": 5,
+   "libelle": "Module de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Module neuf",
+    "Module reconditionné (selon constructeur)"
+   ],
+   "precision": "Module de cellules lithium-ion (prismatiques, poches ou cylindriques selon le pack) avec plaques d'extrémité et sangles ; 8 à 16 modules selon le pack. Modèle représenté : 12 modules de 12 cellules prismatiques",
+   "qte": "12",
+   "position": "Sur la plaque de refroidissement, en deux rangées",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Remplacement par module seulement dans les centres agréés ; équilibrage des tensions avant remontage. Impossible sur un pack sans modules (« cell-to-pack »).",
+   "associees": [
+    "cellules",
+    "bms",
+    "barres",
+    "plaque"
+   ],
+   "explode": [
+    0,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "btr_modules();",
+     "mat": "batterie_traction_module",
+     "label": "Modules de batterie (×11)"
+    },
+    {
+     "call": "btr_module_ouvert();",
+     "mat": "batterie_traction_module",
+     "label": "Module représenté ouvert (boîtier et sangles)"
+    }
+   ]
+  },
+  {
+   "id": "cellules",
+   "num": 6,
+   "libelle": "Cellules (non vendues seules)",
+   "vendable": false,
+   "precision": "Cellules lithium-ion prismatiques de 3,6 à 3,7 V nominal, 12 en série par module ici",
+   "qte": "12 par module",
+   "position": "Dans chaque module",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ne se remplacent pas à l'unité en atelier ; une cellule défaillante entraîne le remplacement du module ou du pack.",
+   "associees": [
+    "modules"
+   ],
+   "explode": [
+    -420,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "btr_module_cellules();",
+     "mat": "batterie_traction_cellule"
+    }
+   ]
+  },
+  {
+   "id": "pyrofusible",
+   "num": 7,
+   "libelle": "Pyrofusible",
+   "vendable": true,
+   "sous_familles": [
+    "Pyrofusible seul",
+    "Intégré à la boîte de jonction"
+   ],
+   "precision": "Coupure pyrotechnique irréversible d'une barre de puissance, en quelques millisecondes, déclenchée par le calculateur d'airbag ou le BMS ; typiquement jusqu'à 400 V et 300 A permanents pour une compacte",
+   "qte": "1",
+   "position": "Dans le pack, près de la boîte de jonction",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. À remplacer après tout déclenchement (choc avec airbags) ; vis neuves et enregistrement de la pièce selon le constructeur.",
+   "associees": [
+    "boite_jonction"
+   ],
+   "explode": [
+    300,
+    180,
+    300
+   ],
+   "geo": [
+    {
+     "call": "btr_pyrofusible();",
+     "mat": "batterie_traction_plastique"
+    }
+   ]
+  },
+  {
+   "id": "boite_jonction",
+   "num": 8,
+   "libelle": "Boîte de jonction, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Boîte de jonction complète",
+    "Contacteur",
+    "Résistance de précharge",
+    "Fusible haute tension",
+    "Capteur de courant"
+   ],
+   "precision": "Unité de coupure : contacteurs + et −, contacteur et résistance de précharge, fusible principal, capteur de courant ; remplaçable d'un bloc",
+   "qte": "1",
+   "position": "Dans le pack, à l'avant (accessible pour une dépose d'un bloc)",
+   "canal": "Réseau constructeur, neuf ou en échange standard",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Pièce la plus souvent remplacée du pack (contacteurs collés, défaut de précharge) ; disponibilité des éléments seuls variable selon le constructeur.",
+   "associees": [
+    "pyrofusible",
+    "bms",
+    "cables_ht",
+    "barres"
+   ],
+   "explode": [
+    260,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "btr_bdu_boitier();",
+     "mat": "batterie_traction_plastique",
+     "label": "Boîtier"
+    },
+    {
+     "call": "btr_bdu_contacteurs();",
+     "mat": "plastique_noir",
+     "label": "Contacteurs principaux (+ et −)",
+     "explode": [
+      260,
+      0,
+      240
+     ]
+    },
+    {
+     "call": "btr_bdu_precharge();",
+     "mat": "plastique_noir",
+     "label": "Contacteur et résistance de précharge",
+     "explode": [
+      260,
+      0,
+      240
+     ]
+    },
+    {
+     "call": "btr_bdu_fusible();",
+     "mat": "batterie_traction_plastique",
+     "label": "Fusible principal",
+     "explode": [
+      260,
+      0,
+      240
+     ]
+    },
+    {
+     "call": "btr_bdu_capteur();",
+     "mat": "plastique_noir",
+     "label": "Capteur de courant",
+     "explode": [
+      260,
+      0,
+      240
+     ]
+    },
+    {
+     "call": "btr_bdu_barres();",
+     "mat": "batterie_traction_cuivre",
+     "label": "Barres internes de la boîte de jonction",
+     "explode": [
+      260,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables_ht",
+   "num": 9,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Batterie → onduleur",
+    "Batterie → chargeur",
+    "Batterie → compresseur / chauffage"
+   ],
+   "precision": "Paire de câbles orange blindés 35 à 70 mm², connecteur principal verrouillé avec boucle de détection d'ouverture ; connecteur basse tension du BMS. Modèle représenté : batterie → onduleur",
+   "qte": "1",
+   "position": "Face avant du pack, puis sous le plancher vers le compartiment avant",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ne pas lever le véhicule sous la zone avant du pack, où passent les câbles. Remplacer le câble plutôt que de le réparer hors procédure du constructeur.",
+   "associees": [
+    "boite_jonction",
+    "batterie"
+   ],
+   "explode": [
+    180,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "btr_embase_ht();",
+     "mat": "batterie_traction_ht_orange",
+     "label": "Embase haute tension du pack",
+     "explode": [
+      70,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "btr_fiche_ht();",
+     "mat": "batterie_traction_ht_orange",
+     "label": "Câble batterie → onduleur"
+    },
+    {
+     "call": "btr_cables_ht();",
+     "mat": "batterie_traction_ht_orange",
+     "label": "Câble batterie → onduleur"
+    },
+    {
+     "call": "btr_connecteur_bt();",
+     "mat": "plastique_noir",
+     "label": "Connecteur basse tension (BMS)",
+     "explode": [
+      120,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valve",
+   "num": 10,
+   "libelle": "Valve d'équilibrage de pression, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Évent à membrane",
+    "Évent avec soupape de décharge"
+   ],
+   "precision": "Évent à membrane microporeuse qui équilibre la pression (altitude, température) en bloquant l'eau, et s'ouvre en grand en cas d'emballement thermique",
+   "qte": "1 à 2",
+   "position": "Paroi du bac (ici face avant)",
+   "canal": "Réseau constructeur",
+   "conseil": "Membrane colmatée ou percée = condensation dans le pack ; ne jamais nettoyer au jet haute pression.",
+   "associees": [
+    "batterie"
+   ],
+   "explode": [
+    120,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "btr_valve();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "plaque",
+   "num": 11,
+   "libelle": "Plaque de refroidissement (intégrée au bac, non vendue seule)",
+   "vendable": false,
+   "precision": "Plaque aluminium à canaux sous les modules, collecteurs aller et retour, raccords rapides sur la face avant",
+   "qte": "1",
+   "position": "Fond du pack, sous les modules",
+   "conseil": "Contrôle d'étanchéité du circuit avant remontage des modules ; une fuite interne déclenche un défaut d'isolement.",
+   "associees": [
+    "modules",
+    "liquide"
+   ],
+   "explode": [
+    0,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "btr_plaque();",
+     "mat": "batterie_traction_bac"
+    }
+   ]
+  },
+  {
+   "id": "fixations",
+   "num": 12,
+   "libelle": "Vis de fixation, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Vis périphériques",
+    "Vis centrales"
+   ],
+   "precision": "Vis M10 à M12 périphériques dans les brides latérales et vis centrales dans les douilles du pack, 20 à 30 vis selon le pack",
+   "qte": "14 périphériques + 3 centrales (ici)",
+   "position": "Sous le pack, dans le bas de caisse et les traverses",
+   "canal": "Réseau constructeur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Dépose du pack à la table élévatrice, après vidange et débranchement : il sort par le bas. Vis à usage unique selon constructeur, couple et angle prescrits.",
+   "associees": [
+    "batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    -200
+   ],
+   "geo": [
+    {
+     "call": "btr_vis_fixation();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "liquide",
+   "num": 13,
+   "libelle": "Liquide de refroidissement de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Liquide glycolé selon spécification constructeur",
+    "Liquide à faible conductivité"
+   ],
+   "precision": "Liquide glycolé selon la spécification du constructeur, parfois à faible conductivité électrique",
+   "qte": "Selon contenance du circuit",
+   "position": "Circuit de la plaque de refroidissement (rempli par le vase du compartiment avant)",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Jamais un liquide « universel » sans la référence du constructeur ; remplissage sous vide et purge pilotée.",
+   "associees": [
+    "plaque"
+   ],
+   "explode": [
+    150,
+    150,
+    0
+   ],
+   "geo": [
+    {
+     "call": "btr_bidon();",
+     "mat": "batterie_traction_bidon",
+     "label": "Bidon"
+    },
+    {
+     "call": "btr_bidon_bouchon();",
+     "mat": "batterie_traction_liquide",
+     "label": "Bidon"
+    }
+   ]
+  },
+  {
+   "id": "batterie",
+   "num": 14,
+   "libelle": "Batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Pack neuf",
+    "Pack reconditionné en échange standard"
+   ],
+   "precision": "Pack complet 40 à 65 kWh, 300 à 420 V, 300 à 400 kg ; vendu complet, neuf ou reconditionné. Représenté : bac inférieur de structure (non vendu seul), avec brides de fixation au bas de caisse",
+   "qte": "1",
+   "position": "Sous le plancher, des roues avant à l'essieu arrière",
+   "canal": "Réseau constructeur, neuf ou en échange standard",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Diagnostic de l'état de santé avant toute décision ; passeport batterie à partir de 2027. Pack endommagé : stockage en zone isolée, risque de réinflammation.",
+   "associees": [
+    "couvercle",
+    "modules",
+    "boite_jonction",
+    "fixations",
+    "cables_ht"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "btr_bac();",
+     "mat": "batterie_traction_bac",
+     "label": "Bac inférieur (structure, non vendu seul)"
+    }
+   ]
+  }
+ ]
+}

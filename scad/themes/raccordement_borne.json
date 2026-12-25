@@ -1,0 +1,835 @@
+{
+ "id": "raccordement_borne",
+ "titre": "Raccordement d'une borne (tableau, protections, liaison, terre)",
+ "scad": "raccordement_borne.scad",
+ "camera": [
+  -0.45,
+  -1.0,
+  0.35
+ ],
+ "materiaux": {
+  "raccordement_borne_coffret": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "raccordement_borne_modulaire": {
+   "color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "raccordement_borne_manette": {
+   "color": [
+    0.15,
+    0.36,
+    0.75
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "raccordement_borne_manette_rouge": {
+   "color": [
+    0.75,
+    0.12,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "raccordement_borne_voyant": {
+   "color": [
+    0.2,
+    0.8,
+    0.3
+   ],
+   "metalness": 0.0,
+   "roughness": 0.2
+  },
+  "raccordement_borne_etiquette": {
+   "color": [
+    0.97,
+    0.8,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "raccordement_borne_cable": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.65
+  },
+  "raccordement_borne_cable_com": {
+   "color": [
+    0.2,
+    0.45,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "raccordement_borne_tpc": {
+   "color": [
+    0.8,
+    0.12,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "raccordement_borne_tpc_vert": {
+   "color": [
+    0.15,
+    0.55,
+    0.25
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "raccordement_borne_grillage": {
+   "color": [
+    0.95,
+    0.3,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "raccordement_borne_vert_jaune": {
+   "color": [
+    0.55,
+    0.72,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "raccordement_borne_cuivre": {
+   "color": [
+    0.86,
+    0.55,
+    0.35
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "raccordement_borne_piquet": {
+   "color": [
+    0.75,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.45
+  },
+  "raccordement_borne_isolant": {
+   "color": [
+    0.15,
+    0.15,
+    0.16
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "raccordement_borne_compteur": {
+   "color": [
+    0.85,
+    0.87,
+    0.82
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "raccordement_borne_ecran": {
+   "color": [
+    0.3,
+    0.38,
+    0.32
+   ],
+   "metalness": 0.0,
+   "roughness": 0.12
+  },
+  "raccordement_borne_panneau": {
+   "color": [
+    0.62,
+    0.5,
+    0.36
+   ],
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "raccordement_borne_borne_coque": {
+   "color": [
+    0.92,
+    0.92,
+    0.9
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "raccordement_borne_borne_capot": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  },
+  "raccordement_borne_borne_fenetre": {
+   "color": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "opacity": 0.55
+  },
+  "raccordement_borne_mur": {
+   "color": [
+    0.8,
+    0.78,
+    0.74
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "raccordement_borne_sol": {
+   "color": [
+    0.55,
+    0.45,
+    0.33
+   ],
+   "metalness": 0.0,
+   "roughness": 1.0,
+   "opacity": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "borne",
+   "num": 1,
+   "libelle": "Borne de recharge (contexte, voir Borne murale)",
+   "vendable": false,
+   "precision": "Borne murale AC en bloc ; le raccordement est le même pour une borne sur pied (une ligne par point ou une ligne commune)",
+   "position": "Bout du trajet, sur le mur du parking",
+   "explode": [
+    190,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_borne(0);",
+     "mat": "raccordement_borne_borne_coque"
+    },
+    {
+     "call": "rb_borne(1);",
+     "mat": "raccordement_borne_borne_capot"
+    },
+    {
+     "call": "rb_borne(2);",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "rb_borne(3);",
+     "mat": "raccordement_borne_borne_fenetre"
+    },
+    {
+     "call": "rb_borne(4);",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "alim",
+   "num": 2,
+   "libelle": "Câble d'alimentation de borne (3G ou 5G)",
+   "vendable": true,
+   "sous_familles": [
+    "3G de 2,5 à 16 mm² (monophasé)",
+    "5G de 2,5 à 16 mm² (triphasé)",
+    "Colliers et attaches de fixation"
+   ],
+   "precision": "Section selon la note de calcul. Minimums cités : 2,5 mm² pour 3,7 kW ; 10 mm² pour 7,4 kW (6 mm² recommandés par un autre fabricant) ; 2,5 ou 6 mm² pour 11 kW selon la source ; 10 à 16 mm² pour 22 kW selon la longueur",
+   "qte": "1 par point de recharge",
+   "position": "Du coffret à la borne : le long du mur, puis en fourreau enterré",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Toutes les sources renvoient à la longueur (chute de tension) et au mode de pose : seule une note de calcul tranche. Un circuit spécialisé par point de recharge (décret n° 2017-26). Conducteur de protection de même section que les phases (notice d'un fabricant).",
+   "associees": [
+    "fourreaux",
+    "disjoncteur",
+    "differentiel"
+   ],
+   "explode": [
+    0,
+    -240,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_alim();",
+     "mat": "raccordement_borne_cable",
+     "label": "Câble d'alimentation"
+    },
+    {
+     "call": "rb_colliers();",
+     "mat": "plastique_noir",
+     "label": "Colliers de fixation",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fourreaux",
+   "num": 3,
+   "libelle": "Fourreau TPC et grillage avertisseur",
+   "vendable": true,
+   "sous_familles": [
+    "Gaine TPC rouge annelée (énergie)",
+    "Fourreau de communication",
+    "Grillage avertisseur rouge"
+   ],
+   "precision": "Gaine TPC rouge pour l'énergie, fourreau séparé pour la communication (vert usuel, couleur à vérifier), grillage avertisseur au-dessus quand le câble est enterré. Profondeurs représentées : usuelles, données à titre indicatif",
+   "qte": "Selon la longueur du trajet",
+   "position": "Tranchée, entre le bâtiment et la borne",
+   "canal": "Distribution de travaux publics ou de matériel électrique, vente B2B",
+   "conseil": "La protection mécanique du câble est contrôlée par le Consuel. En résidentiel neuf de plus de 10 places, toutes les places sont pré-équipées (fourreaux d'au moins 100 mm, tableau dimensionné pour au moins 20 % des places), d'après un organisme de promotion en mars 2025.",
+   "associees": [
+    "alim",
+    "com"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_fourreau_alim();",
+     "mat": "raccordement_borne_tpc",
+     "label": "Fourreau d'énergie (TPC rouge)"
+    },
+    {
+     "call": "rb_fourreau_com();",
+     "mat": "raccordement_borne_tpc_vert",
+     "label": "Fourreau de communication"
+    },
+    {
+     "call": "rb_grillage();",
+     "mat": "raccordement_borne_grillage",
+     "label": "Grillage avertisseur",
+     "explode": [
+      0,
+      0,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disjoncteur",
+   "num": 4,
+   "libelle": "Disjoncteur courbe C de départ borne",
+   "vendable": true,
+   "sous_familles": [
+    "1P+N 20 A (borne 16 A)",
+    "1P+N 40 A (borne 32 A)",
+    "4P 20 A (11 kW)",
+    "4P 40 A (22 kW)",
+    "Fusible (admis en NF C 17-200)"
+   ],
+   "precision": "Un par point de connexion, sur un circuit dédié ; 20 A pour une borne de 16 A, 40 A pour 32 A (fabricants). Modèle représenté : 1P+N, 2 modules",
+   "qte": "1 par point de recharge",
+   "position": "Coffret de protection, départ borne",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "La grille du Consuel vérifie le calibre adapté au câble, le pouvoir de coupure adapté au courant de court-circuit, la coupure et le sectionnement omnipolaires à l'origine du circuit.",
+   "associees": [
+    "differentiel",
+    "alim",
+    "coffret"
+   ],
+   "explode": [
+    60,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_disj();",
+     "mat": "raccordement_borne_modulaire"
+    },
+    {
+     "call": "rb_disj_manette();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "differentiel",
+   "num": 5,
+   "libelle": "Interrupteur différentiel 30 mA de départ borne",
+   "vendable": true,
+   "sous_familles": [
+    "Type B",
+    "Type A ou F, avec détection 6 mA DC dans la borne (IEC 62955)",
+    "Disjoncteur différentiel (protection combinée)"
+   ],
+   "precision": "Un ≤ 30 mA par point, sans réenclenchement automatique. Mode 3 : type B, ou type A ou F si la borne détecte le courant continu de fuite de 6 mA. Modèle représenté : interrupteur différentiel type B, 4 modules",
+   "qte": "1 par point de recharge",
+   "position": "Coffret de protection, en amont du disjoncteur",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Grille du Consuel, NF C 15-100 section 722 : mode 2 monophasé type A ou F, mode 2 triphasé type B, mode 3 type B ou équivalent (A ou F avec détection DC IEC 62955). Installations extérieures (NF C 17-200) : monophasé type A, triphasé type B ou équivalent. Lire la notice de la borne avant de commander.",
+   "associees": [
+    "mx",
+    "disjoncteur"
+   ],
+   "explode": [
+    30,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_diff();",
+     "mat": "raccordement_borne_modulaire"
+    },
+    {
+     "call": "rb_diff_manette();",
+     "mat": "raccordement_borne_manette"
+    }
+   ]
+  },
+  {
+   "id": "parafoudre",
+   "num": 6,
+   "libelle": "Parafoudre type 2",
+   "vendable": true,
+   "sous_familles": [
+    "Type 2 monophasé (1P+N)",
+    "Type 2 triphasé (3P+N)",
+    "Cartouches de remplacement"
+   ],
+   "precision": "Protège la borne contre les surtensions ; recommandé par un fabricant de bornes (cahier des charges et catalogue), non cité par la grille du Consuel. Modèle représenté : 1P+N à cartouches débrochables et voyants",
+   "qte": "1",
+   "position": "Coffret de protection, en tête",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Voyant de fin de vie allumé : remplacer la cartouche concernée (pratique usuelle des parafoudres débrochables).",
+   "associees": [
+    "coffret"
+   ],
+   "explode": [
+    -30,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_parafoudre();",
+     "mat": "raccordement_borne_modulaire"
+    },
+    {
+     "call": "rb_parafoudre_cartouches();",
+     "mat": "raccordement_borne_modulaire"
+    },
+    {
+     "call": "rb_parafoudre_voyants();",
+     "mat": "raccordement_borne_voyant"
+    }
+   ]
+  },
+  {
+   "id": "mx",
+   "num": 7,
+   "libelle": "Déclencheur à émission de tension",
+   "vendable": true,
+   "sous_familles": [
+    "Déclencheur à émission de tension modulaire",
+    "Déclencheur à minimum de tension"
+   ],
+   "precision": "Accolé au différentiel du départ ; le fait déclencher sur le signal de sécurité de la borne, par une liaison 2 × 1,5 mm². Prévu par un fabricant, non cité par la grille du Consuel",
+   "qte": "1 par point de recharge",
+   "position": "Coffret de protection, accolé au différentiel",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Choisir le déclencheur de la même gamme que l'appareil qu'il commande, à la tension du signal de la borne.",
+   "associees": [
+    "differentiel",
+    "com"
+   ],
+   "explode": [
+    0,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_mx();",
+     "mat": "raccordement_borne_modulaire"
+    },
+    {
+     "call": "rb_mx_manette();",
+     "mat": "raccordement_borne_manette_rouge"
+    }
+   ]
+  },
+  {
+   "id": "delestage",
+   "num": 8,
+   "libelle": "Module de délestage ou capteur de courant",
+   "vendable": true,
+   "sous_familles": [
+    "Module relié à la sortie TIC du compteur communicant",
+    "Capteur de courant à tore ouvrant",
+    "Compteur externe relié en Modbus RTU (RS485)",
+    "Contrôleur de gestion de charge (parking)"
+   ],
+   "precision": "La borne lit la consommation du bâtiment et baisse ou suspend la charge pour rester sous la puissance souscrite : par la sortie TIC du compteur (variante A), un capteur de courant sur l'arrivée (variante B) ou un compteur externe ; pilotage tout ou rien ou modulation de la charge",
+   "qte": "1",
+   "position": "Coffret (module), arrivée (capteur), compteur (liaison TIC)",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Un professionnel qui installe un point non ouvert au public doit proposer un système de mesure et de contrôle de la charge (décret n° 2017-26, art. 8). Vérifier la puissance du compteur avant la pose.",
+   "associees": [
+    "com",
+    "coffret"
+   ],
+   "explode": [
+    -60,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_delestage();",
+     "mat": "raccordement_borne_modulaire",
+     "label": "Module de délestage (rail DIN)"
+    },
+    {
+     "call": "rb_delestage_voyants();",
+     "mat": "raccordement_borne_voyant",
+     "label": "Module de délestage (rail DIN)"
+    },
+    {
+     "call": "rb_tic();",
+     "mat": "raccordement_borne_cable_com",
+     "label": "Variante A — liaison TIC depuis le compteur communicant",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "rb_tore();",
+     "mat": "plastique_noir",
+     "label": "Variante B — capteur de courant à tore ouvrant sur l'arrivée",
+     "explode": [
+      -150,
+      -150,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "rb_tore_cordon();",
+     "mat": "plastique_noir",
+     "label": "Variante B — capteur de courant à tore ouvrant sur l'arrivée",
+     "explode": [
+      -150,
+      -150,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "com",
+   "num": 9,
+   "libelle": "Câble de communication de borne",
+   "vendable": true,
+   "sous_familles": [
+    "Ethernet catégorie 6A",
+    "Câble blindé pour RS485",
+    "Câble 2 × 1,5 mm² (déclencheur, contacts secs)"
+   ],
+   "precision": "Ethernet ou bus RS485 (compteur externe, gestion de charge) du coffret ou de la box vers la borne, dans un fourreau séparé de l'énergie ; liaison 2 × 1,5 mm² du signal de sécurité vers le déclencheur à émission. La supervision peut aussi passer par la 4G de la borne",
+   "qte": "1 par borne",
+   "position": "Du coffret à la borne, fourreau de communication",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Séparer communication et énergie. Câble blindé pour le bus RS485.",
+   "associees": [
+    "fourreaux",
+    "delestage",
+    "mx"
+   ],
+   "explode": [
+    0,
+    -135,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_com();",
+     "mat": "raccordement_borne_cable_com",
+     "label": "Câble Ethernet ou RS485"
+    },
+    {
+     "call": "rb_liaison_mx();",
+     "mat": "raccordement_borne_cable",
+     "label": "Liaison du déclencheur à émission (2 × 1,5 mm²)"
+    }
+   ]
+  },
+  {
+   "id": "terre",
+   "num": 10,
+   "libelle": "Mise à la terre : conducteur, barrette et piquet",
+   "vendable": true,
+   "sous_familles": [
+    "Conducteur vert-jaune",
+    "Barrette de terre (coupure et mesure)",
+    "Câblette cuivre nu",
+    "Piquet de terre",
+    "Collier de piquet"
+   ],
+   "precision": "Conducteur de protection de même section que les phases (notice d'un fabricant) ; pour une borne isolée, barrette de terre, câblette cuivre et piquet. Piquet représenté de 1 m : longueur usuelle, non sourcée",
+   "qte": "1 ensemble",
+   "position": "De la borne au sol",
+   "canal": "Distribution de matériel électrique ou de travaux publics, vente B2B",
+   "conseil": "Le Consuel contrôle la continuité des conducteurs de protection et, en schéma TT, relève la valeur de la prise de terre quand la borne est raccordée directement. Un fabricant accepte les schémas TT, TN-S, TN-C-S et IT.",
+   "associees": [
+    "alim",
+    "borne"
+   ],
+   "explode": [
+    230,
+    -110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_pe();",
+     "mat": "raccordement_borne_vert_jaune",
+     "label": "Conducteur vert-jaune borne → barrette",
+     "explode": [
+      210,
+      -110,
+      40
+     ]
+    },
+    {
+     "call": "rb_barrette();",
+     "mat": "raccordement_borne_isolant",
+     "label": "Barrette de terre"
+    },
+    {
+     "call": "rb_barrette_cuivre();",
+     "mat": "raccordement_borne_cuivre",
+     "label": "Barrette de terre"
+    },
+    {
+     "call": "rb_barrette_vis();",
+     "mat": "acier",
+     "label": "Barrette de terre"
+    },
+    {
+     "call": "rb_cablette();",
+     "mat": "raccordement_borne_cuivre",
+     "label": "Câblette cuivre nu",
+     "explode": [
+      230,
+      -110,
+      -70
+     ]
+    },
+    {
+     "call": "rb_piquet();",
+     "mat": "raccordement_borne_piquet",
+     "label": "Piquet de terre et collier",
+     "explode": [
+      230,
+      -110,
+      -180
+     ]
+    },
+    {
+     "call": "rb_collier_piquet();",
+     "mat": "raccordement_borne_cuivre",
+     "label": "Piquet de terre et collier",
+     "explode": [
+      230,
+      -110,
+      -180
+     ]
+    }
+   ]
+  },
+  {
+   "id": "branchement",
+   "num": 11,
+   "libelle": "Compteur et disjoncteur de branchement (contexte)",
+   "vendable": false,
+   "precision": "Point de livraison du gestionnaire de réseau. Raccordement indirect : la borne est alimentée depuis ce point de livraison ; direct : elle a le sien. 36 kVA séparent la puissance limitée de la puissance surveillée (pièces à fournir au Consuel)",
+   "position": "Arrivée du bâtiment",
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_panneau();",
+     "mat": "raccordement_borne_panneau"
+    },
+    {
+     "call": "rb_compteur();",
+     "mat": "raccordement_borne_compteur"
+    },
+    {
+     "call": "rb_compteur_ecran();",
+     "mat": "raccordement_borne_ecran"
+    },
+    {
+     "call": "rb_disj_branchement();",
+     "mat": "raccordement_borne_compteur"
+    },
+    {
+     "call": "rb_disj_branchement_manette();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "rb_branchement();",
+     "mat": "raccordement_borne_cable"
+    }
+   ]
+  },
+  {
+   "id": "coffret",
+   "num": 12,
+   "libelle": "Coffret de protection IRVE",
+   "vendable": true,
+   "sous_familles": [
+    "Coffret IRVE précâblé",
+    "Coffret à équiper",
+    "Rangée dédiée dans le tableau existant"
+   ],
+   "precision": "Coffret modulaire à rail DIN, plastron et presse-étoupes, dédié au départ de la borne ; un départ par point de recharge",
+   "qte": "1",
+   "position": "Près du tableau du bâtiment",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Protections choisies selon la borne (différentiel type B, ou A ou F si la borne détecte le 6 mA DC). Installateur qualifié IRVE au-delà de 3,7 kW. Consuel obligatoire pour toute nouvelle borne en immeuble collectif d'habitation, ailleurs au-delà de 36 kW ou en cas de changement de puissance du point de livraison ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Pour un coffret extérieur, IP2X ou IPXXB porte ouverte.",
+   "associees": [
+    "disjoncteur",
+    "differentiel",
+    "parafoudre",
+    "mx",
+    "delestage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_coffret();",
+     "mat": "raccordement_borne_coffret",
+     "label": "Coffret (fond et rail DIN)"
+    },
+    {
+     "call": "rb_presse_etoupes();",
+     "mat": "plastique_noir",
+     "label": "Presse-étoupes",
+     "explode": [
+      0,
+      -70,
+      -60
+     ]
+    },
+    {
+     "call": "rb_plastron();",
+     "mat": "raccordement_borne_coffret",
+     "label": "Plastron et vis",
+     "explode": [
+      0,
+      -260,
+      520
+     ]
+    },
+    {
+     "call": "rb_plastron_vis();",
+     "mat": "acier",
+     "label": "Plastron et vis",
+     "explode": [
+      0,
+      -260,
+      520
+     ]
+    },
+    {
+     "call": "rb_plastron_etiquette();",
+     "mat": "raccordement_borne_etiquette",
+     "label": "Plastron et vis",
+     "explode": [
+      0,
+      -260,
+      520
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mur",
+   "num": 13,
+   "libelle": "Mur (contexte)",
+   "vendable": false,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_mur();",
+     "mat": "raccordement_borne_mur"
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "num": 14,
+   "libelle": "Sol en coupe translucide (tranchée)",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "rb_sol();",
+     "mat": "raccordement_borne_sol"
+    }
+   ]
+  }
+ ]
+}

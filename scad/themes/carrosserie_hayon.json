@@ -1,0 +1,541 @@
+{
+ "id": "carrosserie_hayon",
+ "titre": "Coffre et hayon",
+ "scad": "carrosserie_ouvrants.scad",
+ "camera": [
+  1,
+  0.68,
+  0.3
+ ],
+ "materiaux": {
+  "carrosserie_ouvrants_peau": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.2,
+   "roughness": 0.3,
+   "opacity": 0.2
+  },
+  "carrosserie_ouvrants_doublure": {
+   "color": [
+    0.6,
+    0.64,
+    0.7
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.24
+  },
+  "carrosserie_ouvrants_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "carrosserie_ouvrants_noir": {
+   "color": [
+    0.2,
+    0.205,
+    0.225
+   ],
+   "metalness": 0.55,
+   "roughness": 0.4,
+   "clearcoat": 0.3
+  },
+  "carrosserie_ouvrants_joint": {
+   "color": [
+    0.12,
+    0.122,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "carrosserie_ouvrants_plastique": {
+   "color": [
+    0.1,
+    0.103,
+    0.115
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "carrosserie_ouvrants_feutre": {
+   "color": [
+    0.33,
+    0.335,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "carrosserie_ouvrants_jaune": {
+   "color": [
+    0.95,
+    0.62,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  }
+ },
+ "pieces": [
+  {
+   "id": "butee_capot",
+   "num": 1,
+   "libelle": "Butée réglable de coffre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Butée vissée réglable",
+    "Butée emboîtée (tampon)"
+   ],
+   "precision": "Tampon en caoutchouc sur tige filetée M8 avec contre-écrou, Ø 20 à 30 mm, course de réglage de 10 à 20 mm",
+   "qte": "2 à 4",
+   "position": "Sur le bord de la baie de coffre",
+   "conseil": "La butée règle l'affleurement et supprime les vibrations ; elle ne remplace pas le réglage de la serrure. Visser jusqu'au contact, capot ou coffre fermé, puis bloquer le contre-écrou.",
+   "associees": [
+    "serrure_hayon",
+    "joint_coffre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_butee_k();",
+     "mat": "caoutchouc",
+     "label": "Butée de coffre",
+     "explode": [
+      90,
+      0,
+      50
+     ]
+    },
+    {
+     "call": "ouv_butee_k_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Butée de coffre",
+     "explode": [
+      90,
+      0,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joint_coffre",
+   "num": 2,
+   "libelle": "Joint de coffre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Joint de couvercle de coffre",
+    "Joint de hayon",
+    "Joint au mètre"
+   ],
+   "precision": "Profil tubulaire creux sur pince armée qui serre le bord de tôle ; développé de 3 à 5 m, d'une seule pièce",
+   "qte": "1",
+   "position": "Sur tout le bord de la baie de coffre",
+   "conseil": "Eau dans le coffre : contrôler aussi les feux, les aérations et les passe-fils. Poser la jonction en bas au milieu, enfoncer au maillet caoutchouc sans étirer dans les angles.",
+   "associees": [
+    "butee_capot",
+    "charniere_hayon"
+   ],
+   "explode": [
+    80,
+    0,
+    -70
+   ],
+   "geo": [
+    {
+     "call": "ouv_joint();",
+     "mat": "carrosserie_ouvrants_joint"
+    }
+   ]
+  },
+  {
+   "id": "charniere_hayon",
+   "num": 3,
+   "libelle": "Charnière de hayon",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Charnière de hayon (gauche / droite)",
+    "Charnière de couvercle de coffre (berline)"
+   ],
+   "precision": "Modèle représenté : col de cygne pour couvercle de coffre, tôle de 3 mm en U, axe riveté, vis M8. Sur un hayon, la charnière est un nœud plus court fixé au pavillon",
+   "qte": "2 (gauche et droite)",
+   "position": "Couvercle de coffre : sous la tablette arrière. Hayon : en haut, sur la traverse de pavillon",
+   "conseil": "Couvercle ou hayon soutenu par un aide et vérins déposés avant de dévisser. Repérer la position des vis pour retrouver les jeux ; graisser l'axe. Col de cygne : ne rien ranger dans son passage, le bras descend dans le coffre.",
+   "associees": [
+    "verins_hayon",
+    "serrure_hayon",
+    "joint_coffre"
+   ],
+   "explode": [
+    90,
+    390,
+    -130
+   ],
+   "geo": [
+    {
+     "call": "ouv_charn_k_bras();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Bras côté couvercle"
+    },
+    {
+     "call": "ouv_charn_k_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Bras côté couvercle"
+    },
+    {
+     "call": "ouv_charn_k_platine();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Chape côté caisse et axe",
+     "explode": [
+      90,
+      390,
+      -200
+     ]
+    },
+    {
+     "call": "ouv_charn_k_axe();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Chape côté caisse et axe",
+     "explode": [
+      90,
+      390,
+      -200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verins_hayon",
+   "num": 4,
+   "libelle": "Vérin de hayon (ressort pneumatique)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, par paire) ou réseau constructeur",
+   "sous_familles": [
+    "Vérin de hayon",
+    "Vérin de capot",
+    "Vérin de lunette arrière",
+    "Vérin de couvercle de coffre"
+   ],
+   "precision": "Modèle représenté : couvercle de coffre, corps Ø 18, tige Ø 8, rotules Ø 10. Hayon : longueur déployée 400 à 600 mm, effort 300 à 700 N (ordres de grandeur)",
+   "qte": "2 (par paire)",
+   "position": "Entre la gouttière de la baie et le chant du hayon ou du couvercle de coffre, un de chaque côté",
+   "conseil": "Toujours remplacer par paire : un vérin neuf face à un usé vrille le hayon et ses charnières. Hayon ou couvercle calé ouvert ; soulever l'agrafe et dégager la rotule. Tige vers le bas, ouvrant fermé, pour lubrifier le joint. Ne jamais percer ni chauffer un vérin usagé.",
+   "associees": [
+    "charniere_hayon"
+   ],
+   "explode": [
+    0,
+    -140,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "ouv_verin_k_corps();",
+     "mat": "carrosserie_ouvrants_noir"
+    },
+    {
+     "call": "ouv_verin_k_tige();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "ouv_verin_k_embouts();",
+     "mat": "carrosserie_ouvrants_plastique"
+    },
+    {
+     "call": "ouv_verin_k_agrafes();",
+     "mat": "carrosserie_ouvrants_zingue"
+    }
+   ]
+  },
+  {
+   "id": "serrure_hayon",
+   "num": 5,
+   "libelle": "Serrure de hayon",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Serrure de hayon électrique",
+    "Serrure de hayon mécanique",
+    "Serrure de couvercle de coffre (berline)"
+   ],
+   "precision": "Modèle représenté : électrique, moteur de déverrouillage intégré, pêne fourche et cliquet ; 2 à 3 vis, prise 2 à 6 voies. Même principe pour un hayon et pour un couvercle de coffre",
+   "qte": "1",
+   "position": "Bas du hayon ou du couvercle de coffre, en face de la gâche du seuil",
+   "conseil": "Garniture déposée, débrancher la prise et dégrafer la commande de secours. Pas de bruit de moteur à l'ouverture : contrôler le fusible, le faisceau au passage de charnière et le contacteur avant la serrure. Après pose, régler la gâche et graisser la fourche.",
+   "associees": [
+    "gache_coffre",
+    "commande_coffre",
+    "charniere_hayon"
+   ],
+   "explode": [
+    240,
+    50,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "ouv_serrure_k_platine();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine, pêne fourche et cliquet",
+     "explode": [
+      260,
+      50,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_k_pene();",
+     "mat": "acier",
+     "label": "Platine, pêne fourche et cliquet",
+     "explode": [
+      260,
+      50,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_k_cliquet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Platine, pêne fourche et cliquet",
+     "explode": [
+      260,
+      50,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_k_ressorts();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine, pêne fourche et cliquet",
+     "explode": [
+      260,
+      50,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_k_vis();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Platine, pêne fourche et cliquet",
+     "explode": [
+      260,
+      50,
+      -30
+     ]
+    },
+    {
+     "call": "ouv_serrure_k_boitier();",
+     "mat": "carrosserie_ouvrants_plastique",
+     "label": "Boîtier avec moteur et prise"
+    },
+    {
+     "call": "ouv_serrure_k_broches();",
+     "mat": "bronze",
+     "label": "Boîtier avec moteur et prise"
+    },
+    {
+     "call": "ouv_detail_k_pene();",
+     "mat": "acier",
+     "label": "Détail agrandi : serrure verrouillée sur la gâche",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_k_platine();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Détail agrandi : serrure verrouillée sur la gâche",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_k_cliquet();",
+     "mat": "carrosserie_ouvrants_noir",
+     "label": "Détail agrandi : serrure verrouillée sur la gâche",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_k_ressorts();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Détail agrandi : serrure verrouillée sur la gâche",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    },
+    {
+     "call": "ouv_detail_k_gache();",
+     "mat": "carrosserie_ouvrants_zingue",
+     "label": "Détail agrandi : serrure verrouillée sur la gâche",
+     "explode": [
+      0,
+      0,
+      0.01
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "gache_coffre",
+   "num": 6,
+   "libelle": "Gâche de coffre",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Gâche de couvercle de coffre",
+    "Gâche de hayon",
+    "Cale de réglage"
+   ],
+   "precision": "Fil d'acier d'environ 8 mm soudé sur platine de 3 mm, 2 vis M8 dans des trous de réglage",
+   "qte": "1",
+   "position": "Sur le seuil de coffre, en face de la serrure",
+   "conseil": "Tracer sa position avant de desserrer. La régler pour que le couvercle se centre sans forcer et comprime le joint ; serrer au couple du constructeur.",
+   "associees": [
+    "serrure_hayon",
+    "joint_coffre"
+   ],
+   "explode": [
+    120,
+    0,
+    -30
+   ],
+   "geo": [
+    {
+     "call": "ouv_gache_k();",
+     "mat": "carrosserie_ouvrants_zingue"
+    },
+    {
+     "call": "ouv_gache_k_vis();",
+     "mat": "carrosserie_ouvrants_zingue"
+    }
+   ]
+  },
+  {
+   "id": "commande_coffre",
+   "num": 7,
+   "libelle": "Commande d'ouverture de coffre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Contacteur à touche souple",
+    "Poignée avec contacteur",
+    "Avec éclairage de plaque ou caméra",
+    "Barillet de coffre"
+   ],
+   "precision": "Modèle représenté : contacteur à touche souple, 12 V, prise 2 à 4 voies ; existe pour hayon et pour couvercle de coffre",
+   "qte": "1",
+   "position": "Au-dessus de la plaque d'immatriculation",
+   "conseil": "Touche craquelée ou collante : l'eau entre et le coffre s'ouvre seul ou plus du tout. Essayer d'abord l'ouverture par la télécommande : si elle fonctionne, la serrure est bonne.",
+   "associees": [
+    "serrure_hayon"
+   ],
+   "explode": [
+    50,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "ouv_commande();",
+     "mat": "carrosserie_ouvrants_plastique"
+    },
+    {
+     "call": "ouv_commande_touche();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "contexte_coffre",
+   "num": 103,
+   "libelle": "Couvercle de coffre",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_coffre();",
+     "mat": "carrosserie_ouvrants_peau"
+    },
+    {
+     "call": "ouv_coffre_int();",
+     "mat": "carrosserie_ouvrants_doublure"
+    }
+   ]
+  },
+  {
+   "id": "contexte_arriere",
+   "num": 104,
+   "libelle": "Caisse, partie arrière",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_baie();",
+     "mat": "carrosserie_ouvrants_doublure"
+    },
+    {
+     "call": "ouv_seuil();",
+     "mat": "carrosserie_ouvrants_doublure"
+    }
+   ]
+  },
+  {
+   "id": "contexte_rotules",
+   "num": 105,
+   "libelle": "Supports de rotule",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ouv_rotules_k();",
+     "mat": "carrosserie_ouvrants_zingue"
+    }
+   ]
+  }
+ ]
+}

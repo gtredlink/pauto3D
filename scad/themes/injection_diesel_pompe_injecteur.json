@@ -1,0 +1,469 @@
+{
+ "id": "injection_diesel_pompe_injecteur",
+ "titre": "Injection diesel à pompe-injecteur (génération précédente)",
+ "scad": "injection_diesel_pompe_injecteur.scad",
+ "camera": [
+  0.85,
+  -1.0,
+  0.42
+ ],
+ "materiaux": {
+  "injection_diesel_pompe_injecteur_culasse": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.35,
+   "roughness": 0.6
+  },
+  "injection_diesel_pompe_injecteur_verre": {
+   "color": [
+    0.62,
+    0.68,
+    0.76
+   ],
+   "metalness": 0.0,
+   "roughness": 0.25,
+   "opacity": 0.14
+  },
+  "injection_diesel_pompe_injecteur_carburant": {
+   "color": [
+    0.93,
+    0.62,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.35
+  },
+  "injection_diesel_pompe_injecteur_came": {
+   "color": [
+    0.16,
+    0.34,
+    0.62
+   ],
+   "metalness": 0.6,
+   "roughness": 0.35
+  }
+ },
+ "sources": [
+  {
+   "titre": "Audi, programme autodidactique 209 — moteur TDI 1,9 l à injecteur-pompe : p. 5 à 9, 17 à 20, 55 et 56, texte et figures lus",
+   "url": "https://www.vag-technique.fr/ext_files/ssp/audi/SSP_209_partie_1_Moteur_TDI_de_1,9_l_avec_système_d_injection_à_injecteur-pompe.pdf"
+  },
+  {
+   "titre": "Innovauto, le système injecteurs-pompes : bloc de serrage, vis, joints, version piézoélectrique",
+   "url": "https://www.innovauto.org/diesel/le-systeme-injecteurs-pompes"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "culbuteurs",
+   "libelle": "Culbuteur, injecteur-pompe",
+   "vendable": true,
+   "qte": "4 (1 par cylindre)",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Culbuteur à galet seul",
+    "Kit culbuteurs, axe et vis"
+   ],
+   "position": "Sur l'axe de culbuteurs : le galet sur la came d'injection, l'autre bout au-dessus de l'injecteur-pompe",
+   "precision": "Levier à galet. La came d'injection lève le galet, le culbuteur bascule et pousse le piston de pompe vers le bas par la vis à rotule. Il ne commande aucune soupape.",
+   "conseil": "Contrôler l'usure du galet et de la came d'injection. Après repose, refaire le réglage de la vis à rotule.",
+   "associees": [
+    "vis_reglage",
+    "axe_culbuteurs"
+   ],
+   "explode": [
+    -62,
+    0,
+    112
+   ],
+   "geo": [
+    {
+     "call": "pi_culbuteur();",
+     "mat": "acier_forge",
+     "label": "Culbuteur"
+    },
+    {
+     "call": "pi_galet();",
+     "mat": "acier_poli",
+     "label": "Galet"
+    }
+   ],
+   "num": 1
+  },
+  {
+   "id": "vis_reglage",
+   "libelle": "Vis de réglage, culbuteur",
+   "vendable": true,
+   "qte": "4 (1 par cylindre)",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Vis à rotule",
+    "Contre-écrou"
+   ],
+   "position": "Au bout du culbuteur, dans l'axe de l'injecteur-pompe ; la rotule s'appuie dans la coupelle du piston",
+   "precision": "Vis à rotule (« boulon à rotule ») bloquée par un contre-écrou. Elle règle l'écart minimum entre le piston de pompe en position basse et le fond de la chambre haute pression.",
+   "conseil": "Réglage obligatoire après repose de l'injecteur-pompe : il évite que le piston bute au fond de la chambre quand les pièces se dilatent. La marche à suivre est celle du manuel de réparation du moteur.",
+   "associees": [
+    "culbuteurs",
+    "pompes_injecteurs"
+   ],
+   "explode": [
+    -62,
+    0,
+    112
+   ],
+   "geo": [
+    {
+     "call": "pi_vis_rotule();",
+     "mat": "acier",
+     "label": "Vis à rotule",
+     "explode": [
+      -79.0,
+      0,
+      62.9
+     ]
+    },
+    {
+     "call": "pi_contre_ecrou();",
+     "mat": "acier_poli",
+     "label": "Contre-écrou",
+     "explode": [
+      -54.1,
+      0,
+      134.7
+     ]
+    }
+   ],
+   "num": 2
+  },
+  {
+   "id": "axe_culbuteurs",
+   "libelle": "Axe de culbuteurs",
+   "vendable": true,
+   "qte": "1",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Axe seul",
+    "Vis de fixation",
+    "Kit culbuteurs, axe et vis"
+   ],
+   "position": "Au-dessus de l'arbre à cames, vissé sur les paliers ; le tronçon d'un cylindre est représenté",
+   "precision": "Porte les quatre culbuteurs d'injection. Fixé par des vis entre les culbuteurs.",
+   "conseil": "Couple, angle et remplacement des vis : selon le constructeur.",
+   "associees": [
+    "culbuteurs"
+   ],
+   "explode": [
+    -62,
+    -100,
+    66
+   ],
+   "geo": [
+    {
+     "call": "pi_axe();",
+     "mat": "acier",
+     "label": "Axe"
+    },
+    {
+     "call": "pi_axe_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de fixation de l'axe",
+     "explode": [
+      -62,
+      -100,
+      112
+     ]
+    }
+   ],
+   "num": 3
+  },
+  {
+   "id": "pompes_injecteurs",
+   "libelle": "Injecteur-pompe",
+   "vendable": true,
+   "qte": "4 (1 par cylindre)",
+   "canal": "Rechange indépendante, en échange standard ou réparé ; ou réseau constructeur",
+   "sous_familles": [
+    "À électrovanne",
+    "Piézoélectrique",
+    "Neuf ou échange standard"
+   ],
+   "position": "Incliné dans la culasse (environ 19° sur la figure 209_86), un par cylindre, nez dans la chambre de combustion",
+   "precision": "Pompe haute pression, électrovanne et injecteur en un seul composant ; il n'y a donc aucune conduite haute pression. Le gros ressort en tête est le ressort de piston : il remonte le piston de pompe. Jusqu'à 2 050 bar, jusqu'à 2 200 bar en version piézoélectrique. Modèle représenté : à électrovanne.",
+   "conseil": "Extraire vers le haut, dans l'axe, avec l'extracteur prévu. À la repose : joints neufs, position de montage correcte avant de serrer, puis réglage de la vis à rotule. Mal positionné, il peut desserrer sa vis de fixation et abîmer la culasse.",
+   "associees": [
+    "joints",
+    "brides",
+    "vis_reglage"
+   ],
+   "explode": [
+    49.1,
+    0,
+    141.7
+   ],
+   "geo": [
+    {
+     "call": "pi_corps();",
+     "mat": "acier",
+     "label": "Corps de pompe et buse"
+    },
+    {
+     "call": "pi_electrovanne();",
+     "mat": "joint_metal",
+     "label": "Électrovanne"
+    },
+    {
+     "call": "pi_piston();",
+     "mat": "acier_poli",
+     "label": "Piston de pompe et coupelle"
+    },
+    {
+     "call": "pi_ressort();",
+     "mat": "acier_noir",
+     "label": "Ressort de piston"
+    }
+   ],
+   "num": 4
+  },
+  {
+   "id": "faisceau",
+   "libelle": "Faisceau de câbles, injecteur-pompe",
+   "vendable": true,
+   "qte": "1 pour les 4 injecteurs-pompes",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Faisceau complet",
+    "Connecteur d'injecteur-pompe"
+   ],
+   "position": "Sous le couvre-culasse, branché au bout de chaque électrovanne",
+   "precision": "Relie l'électrovanne de chaque injecteur-pompe au calculateur moteur. Un seul connecteur est représenté ; forme du connecteur et passage des fils à vérifier dans la documentation du constructeur.",
+   "conseil": "Baigne dans les projections d'huile sous le couvre-culasse : à contrôler en cas de défaut électrique d'un injecteur-pompe (pratique d'atelier, non sourcée).",
+   "associees": [
+    "pompes_injecteurs"
+   ],
+   "explode": [
+    92.6,
+    0,
+    126.7
+   ],
+   "geo": [
+    {
+     "call": "pi_connecteur();",
+     "mat": "plastique_noir",
+     "label": "Connecteur"
+    },
+    {
+     "call": "pi_fils();",
+     "mat": "caoutchouc",
+     "label": "Fils"
+    }
+   ],
+   "num": 5
+  },
+  {
+   "id": "brides",
+   "libelle": "Support, injecteur",
+   "vendable": true,
+   "qte": "4 (1 par cylindre)",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bloc de serrage",
+    "Vis de fixation"
+   ],
+   "position": "À côté de l'injecteur-pompe ; son talon entre dans l'encoche latérale du corps",
+   "precision": "Bloc de serrage en L, plaqué par une vis parallèle à l'axe de l'injecteur-pompe.",
+   "conseil": "Vis neuve. Serrage au couple puis à l'angle (exemple d'un 2,0 l : 12 N·m puis 270°) ; prendre la valeur du moteur concerné.",
+   "associees": [
+    "pompes_injecteurs"
+   ],
+   "explode": [
+    49.1,
+    -38,
+    141.7
+   ],
+   "geo": [
+    {
+     "call": "pi_bloc();",
+     "mat": "acier_forge",
+     "label": "Bloc de serrage"
+    },
+    {
+     "call": "pi_bloc_vis();",
+     "mat": "acier_poli",
+     "label": "Vis de fixation",
+     "explode": [
+      64.1,
+      -38,
+      185.2
+     ]
+    }
+   ],
+   "num": 6
+  },
+  {
+   "id": "joints",
+   "libelle": "Kit de joints, injecteur-pompe",
+   "vendable": true,
+   "qte": "4 kits (1 par injecteur-pompe)",
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Kit complet par injecteur-pompe",
+    "Joints toriques seuls"
+   ],
+   "position": "Deux joints toriques sur le haut du corps, un près de la buse, et le joint calorifuge sous l'écrou de buse",
+   "precision": "Les trois joints toriques séparent l'alimentation, le retour et la chambre de combustion ; le joint calorifuge (ou pare-feu) protège de la chaleur de la chambre.",
+   "conseil": "À remplacer à chaque dépose. Monter les joints toriques avec les douilles de montage prévues.",
+   "associees": [
+    "pompes_injecteurs"
+   ],
+   "explode": [
+    19.6,
+    0,
+    56.7
+   ],
+   "geo": [
+    {
+     "call": "pi_toriques_haut();",
+     "mat": "caoutchouc",
+     "label": "Joints toriques du haut (2)"
+    },
+    {
+     "call": "pi_torique_bas();",
+     "mat": "caoutchouc",
+     "label": "Joint torique du bas",
+     "explode": [
+      34.0,
+      0,
+      98.3
+     ]
+    },
+    {
+     "call": "pi_calorifuge();",
+     "mat": "bronze",
+     "label": "Joint calorifuge",
+     "explode": [
+      31.7,
+      0,
+      91.7
+     ]
+    }
+   ],
+   "num": 7
+  },
+  {
+   "id": "pompe_tandem",
+   "libelle": "Pompe tandem",
+   "vendable": true,
+   "qte": "1",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Pompe tandem carburant et vide",
+    "Pompe à vide seule (autres moteurs)"
+   ],
+   "position": "Au bout de la culasse, entraînée par l'arbre à cames ; rapprochée ici du cylindre représenté",
+   "precision": "Deux pompes sur le même entraînement : la pompe à vide, côté culasse, et la pompe à carburant derrière. Elle alimente les injecteurs-pompes par un canal de la culasse et reçoit le retour par un second canal ; alimentation limitée à 7,5 bar, retour à 1 bar.",
+   "conseil": "Pression d'alimentation à contrôler au raccord de manomètre de la pompe, selon le manuel de réparation.",
+   "associees": [
+    "pompes_injecteurs"
+   ],
+   "explode": [
+    0,
+    70,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pi_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Corps : pompe à vide et pompe à carburant"
+    },
+    {
+     "call": "pi_pompe_raccords();",
+     "mat": "acier",
+     "label": "Raccords d'alimentation et de retour"
+    },
+    {
+     "call": "pi_pompe_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      112,
+      0
+     ]
+    }
+   ],
+   "num": 8
+  },
+  {
+   "id": "came_injection",
+   "libelle": "Came d'injection (arbre à cames)",
+   "vendable": false,
+   "qte": "4 (1 par cylindre)",
+   "position": "Sur l'arbre à cames, entre les deux cames de soupapes du cylindre",
+   "precision": "Came supplémentaire qui n'entraîne que l'injecteur-pompe. Un flanc rapide crée vite la haute pression, un flanc doux laisse la chambre se remplir sans bulles. Fait partie de l'arbre à cames, non vendue seule.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pi_came_injection();",
+     "mat": "injection_diesel_pompe_injecteur_came"
+    }
+   ],
+   "num": 9
+  },
+  {
+   "id": "canaux",
+   "libelle": "Canaux de carburant dans la culasse",
+   "vendable": false,
+   "position": "Percés dans la culasse, le long des quatre injecteurs-pompes",
+   "precision": "Canal du bas : alimentation. Canal du haut : retour, qui débouche entre les deux joints toriques du haut. Représentés en plein pour être visibles.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pi_canaux();",
+     "mat": "injection_diesel_pompe_injecteur_carburant"
+    }
+   ],
+   "num": 10
+  },
+  {
+   "id": "moteur",
+   "libelle": "Culasse coupée et arbre à cames (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "position": "Un seul cylindre représenté ; un quart de la culasse est montré en transparence",
+   "precision": "De chaque côté de la came d'injection, les deux cames de soupapes. Soupapes, bougie de préchauffage et couvre-culasse non représentés.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pi_culasse();",
+     "mat": "injection_diesel_pompe_injecteur_culasse"
+    },
+    {
+     "call": "pi_arbre_cames();",
+     "mat": "acier_forge"
+    },
+    {
+     "call": "pi_culasse_verre();",
+     "mat": "injection_diesel_pompe_injecteur_verre"
+    }
+   ],
+   "num": 11
+  }
+ ]
+}

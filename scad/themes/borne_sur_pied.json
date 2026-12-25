@@ -1,0 +1,1130 @@
+{
+ "id": "borne_sur_pied",
+ "titre": "Borne sur pied à deux points de charge",
+ "scad": "borne_sur_pied.scad",
+ "camera": [
+  -0.8,
+  -0.85,
+  0.42
+ ],
+ "materiaux": {
+  "borne_sur_pied_acier_peint": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "borne_sur_pied_facade": {
+   "color": [
+    0.8,
+    0.82,
+    0.84
+   ],
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
+  "borne_sur_pied_fenetre": {
+   "color": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "opacity": 0.55
+  },
+  "borne_sur_pied_voyant": {
+   "color": [
+    0.15,
+    0.65,
+    1.0
+   ],
+   "metalness": 0.0,
+   "roughness": 0.2,
+   "opacity": 0.85
+  },
+  "borne_sur_pied_modulaire": {
+   "color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_manette": {
+   "color": [
+    0.15,
+    0.36,
+    0.75
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "borne_sur_pied_manette_rouge": {
+   "color": [
+    0.75,
+    0.12,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "borne_sur_pied_ecran": {
+   "color": [
+    0.3,
+    0.38,
+    0.32
+   ],
+   "metalness": 0.0,
+   "roughness": 0.12
+  },
+  "borne_sur_pied_carte": {
+   "color": [
+    0.05,
+    0.34,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_bornier": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_bleu": {
+   "color": [
+    0.12,
+    0.32,
+    0.78
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_sur_pied_vert_jaune": {
+   "color": [
+    0.55,
+    0.72,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_sur_pied_brun": {
+   "color": [
+    0.42,
+    0.24,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_gris": {
+   "color": [
+    0.55,
+    0.56,
+    0.57
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_noir": {
+   "color": [
+    0.08,
+    0.08,
+    0.09
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_cable": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.65
+  },
+  "borne_sur_pied_socle": {
+   "color": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_sur_pied_obturateur": {
+   "color": [
+    0.95,
+    0.45,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "borne_sur_pied_galva": {
+   "color": [
+    0.72,
+    0.74,
+    0.76
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "borne_sur_pied_beton": {
+   "color": [
+    0.66,
+    0.65,
+    0.62
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95,
+   "opacity": 0.4
+  },
+  "borne_sur_pied_tpc": {
+   "color": [
+    0.8,
+    0.12,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "borne_sur_pied_sol": {
+   "color": [
+    0.3,
+    0.3,
+    0.31
+   ],
+   "metalness": 0.0,
+   "roughness": 1.0,
+   "opacity": 0.35
+  },
+  "borne_sur_pied_jaune": {
+   "color": [
+    0.95,
+    0.75,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "borne_sur_pied_cuivre": {
+   "color": [
+    0.86,
+    0.55,
+    0.35
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "facade",
+   "num": 1,
+   "libelle": "Façade de borne sur pied (capot avant)",
+   "vendable": true,
+   "sous_familles": [
+    "Façade métal peinte (borne en coffret)",
+    "Capot plastique (borne compacte)",
+    "Façade avec fenêtre de lecteur de badge et voyants"
+   ],
+   "precision": "Façade acier peinte avec fenêtre du lecteur de badge et un voyant par point ; IP55 et IK10 sur de nombreux modèles. Modèle représenté : 4 vis ; fixation et joint réels : à vérifier dans la documentation du fabricant",
+   "qte": "1",
+   "position": "Face avant de la tête",
+   "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
+   "conseil": "Couper au tableau avant d'ouvrir, puis à l'interrupteur-sectionneur de tête. Une façade déformée par un choc fait perdre l'IP et l'IK annoncés : la remplacer et contrôler l'intérieur. La grille du Consuel contrôle un IP2X ou IPXXB quand la porte d'un coffret extérieur est ouverte.",
+   "associees": [
+    "rfid",
+    "tete"
+   ],
+   "explode": [
+    120,
+    -460,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_facade();",
+     "mat": "borne_sur_pied_facade",
+     "label": "Façade, fenêtre et voyants"
+    },
+    {
+     "call": "bsp_facade_fenetre();",
+     "mat": "borne_sur_pied_fenetre",
+     "label": "Façade, fenêtre et voyants"
+    },
+    {
+     "call": "bsp_facade_voyants();",
+     "mat": "borne_sur_pied_voyant",
+     "label": "Façade, fenêtre et voyants"
+    },
+    {
+     "call": "bsp_facade_vis();",
+     "mat": "acier",
+     "label": "Vis de façade (4)",
+     "explode": [
+      120,
+      -540,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "socles",
+   "num": 2,
+   "libelle": "Socle de prise Type 2 à obturateurs (T2S)",
+   "vendable": true,
+   "sous_familles": [
+    "Socle Type 2 à obturateurs avec couvercle",
+    "Socle Type 2 et prise domestique (borne mixte)",
+    "Câble attaché (autres bornes)"
+   ],
+   "precision": "Un socle par point, IEC 62196-2 Type 2 à obturateurs, couvercle à ressort ; jusqu'à 32 A par point (22 kW en triphasé). Modèle représenté : socles sur les faces latérales ; d'autres bornes doubles les ont en façade",
+   "qte": "2",
+   "position": "Faces latérales de la tête, vers 1 m du sol",
+   "canal": "Réseau du fabricant de la borne (pièce de rechange) ; pose par un installateur qualifié IRVE",
+   "conseil": "Le socle Type 2 doit avoir des obturateurs quand le point est rattaché au point de livraison d'un bâtiment (décret n° 2017-26) ; le Consuel les contrôle jusqu'à 22 kW. Une borne à socles oblige l'utilisateur à apporter un câble mode 3 Type 2 - Type 2.",
+   "associees": [
+    "contacteurs",
+    "carte"
+   ],
+   "explode": [
+    -270,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_socle(-1);",
+     "mat": "borne_sur_pied_socle",
+     "label": "Point de charge gauche",
+     "explode": [
+      -270,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "bsp_socle_obturateurs(-1);",
+     "mat": "borne_sur_pied_obturateur",
+     "label": "Point de charge gauche",
+     "explode": [
+      -270,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "bsp_socle(1);",
+     "mat": "borne_sur_pied_socle",
+     "label": "Point de charge droit",
+     "explode": [
+      260,
+      -650,
+      0
+     ]
+    },
+    {
+     "call": "bsp_socle_obturateurs(1);",
+     "mat": "borne_sur_pied_obturateur",
+     "label": "Point de charge droit",
+     "explode": [
+      260,
+      -650,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rfid",
+   "num": 3,
+   "libelle": "Lecteur de badge RFID et voyants d'état",
+   "vendable": true,
+   "sous_familles": [
+    "Lecteur 13,56 MHz ISO/IEC 14443",
+    "Voyants à LED (un par point)",
+    "Badges RFID (voir Câbles et accessoires)"
+   ],
+   "precision": "Identifie l'utilisateur avant d'autoriser la charge ; voyants vert, bleu ou rouge selon l'état. Modèle représenté : en haut de façade",
+   "qte": "1 lecteur, 1 voyant par point",
+   "position": "Derrière la fenêtre de la façade",
+   "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
+   "conseil": "Un lecteur de badge qui équipe une infrastructure doit être compatible au minimum CEN/TS 16794 (décret n° 2017-26). Vérifier le format des badges (13,56 MHz, ISO/IEC 14443) avant d'en commander.",
+   "associees": [
+    "facade",
+    "carte"
+   ],
+   "explode": [
+    0,
+    -370,
+    250
+   ],
+   "geo": [
+    {
+     "call": "bsp_rfid();",
+     "mat": "borne_sur_pied_carte"
+    },
+    {
+     "call": "bsp_rfid_entretoises();",
+     "mat": "borne_sur_pied_galva"
+    }
+   ]
+  },
+  {
+   "id": "carte",
+   "num": 4,
+   "libelle": "Carte de contrôle et modem de borne",
+   "vendable": true,
+   "sous_familles": [
+    "Carte de contrôle (pilote des deux points)",
+    "Modem 4G, Wi-Fi, Ethernet",
+    "Licence de gestion de charge"
+   ],
+   "precision": "Pilote IEC 61851-1 des deux points (CP, PP), interface de détection 6 mA DC, gestion de charge statique ou dynamique (jusqu'à 200 bornes en maître / esclave annoncées par un fabricant), supervision OCPP 1.6 (2.0.1 annoncé), 4G avec carte SIM, Wi-Fi, Ethernet. Découpage en cartes : à vérifier dans la documentation du fabricant",
+   "qte": "1",
+   "position": "Haut de la platine",
+   "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
+   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Un fabricant écrit que l'ISO 15118-20 s'appliquera aux points installés ou rénovés à partir du 1er janvier 2027 (règlement AFIR) : source unique, non recoupée. Supervision obligatoire pour un point ouvert au public, sauf station isolée ≤ 36 kVA.",
+   "associees": [
+    "rfid",
+    "contacteurs",
+    "compteurs"
+   ],
+   "explode": [
+    0,
+    -270,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_carte();",
+     "mat": "borne_sur_pied_carte"
+    },
+    {
+     "call": "bsp_carte_composants();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "contacteurs",
+   "num": 5,
+   "libelle": "Contacteur de borne (un par point)",
+   "vendable": true,
+   "sous_familles": [
+    "Contacteur modulaire tétrapolaire (triphasé)",
+    "Contacteur modulaire bipolaire (monophasé)"
+   ],
+   "precision": "Tétrapolaire sur rail DIN, un par point ; met le socle sous tension quand le véhicule est prêt. Modèle représenté : contacteur modulaire usuel",
+   "qte": "2",
+   "position": "Platine, rail du bas",
+   "canal": "Distribution de matériel électrique (contacteur modulaire)",
+   "conseil": "Remplacer à l'identique : calibre, nombre de pôles, tension de bobine. Point qui autorise la charge sans délivrer de courant : contrôler son contacteur après consignation.",
+   "associees": [
+    "carte",
+    "diff"
+   ],
+   "explode": [
+    0,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_contacteur(0);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge gauche",
+     "explode": [
+      -30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_contacteur_voyant(0);",
+     "mat": "plastique_noir",
+     "label": "Point de charge gauche",
+     "explode": [
+      -30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_contacteur(1);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge droit",
+     "explode": [
+      30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_contacteur_voyant(1);",
+     "mat": "plastique_noir",
+     "label": "Point de charge droit",
+     "explode": [
+      30,
+      -175,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "compteurs",
+   "num": 6,
+   "libelle": "Compteur d'énergie MID (un par point)",
+   "vendable": true,
+   "sous_familles": [
+    "Compteur modulaire MID triphasé",
+    "Compteur modulaire MID monophasé",
+    "Compteur externe relié en Modbus RTU (RS485)"
+   ],
+   "precision": "Modulaire sur rail DIN, certifié MID, un par point ; mesure l'énergie de chaque session",
+   "qte": "2",
+   "position": "Platine, rail du haut",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Indispensable pour refacturer la recharge (salariés, visiteurs, copropriétaires). Vérifier à la commande que la borne a bien des compteurs MID : sur certaines gammes, ils sont en option.",
+   "associees": [
+    "carte",
+    "contacteurs"
+   ],
+   "explode": [
+    0,
+    -175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_compteur(0);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge gauche",
+     "explode": [
+      -30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_compteur_ecran(0);",
+     "mat": "borne_sur_pied_ecran",
+     "label": "Point de charge gauche",
+     "explode": [
+      -30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_compteur(1);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge droit",
+     "explode": [
+      30,
+      -175,
+      0
+     ]
+    },
+    {
+     "call": "bsp_compteur_ecran(1);",
+     "mat": "borne_sur_pied_ecran",
+     "label": "Point de charge droit",
+     "explode": [
+      30,
+      -175,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diff",
+   "num": 7,
+   "libelle": "Disjoncteur différentiel 30 mA (un par point)",
+   "vendable": true,
+   "sous_familles": [
+    "Disjoncteur différentiel 30 mA type F",
+    "Disjoncteur différentiel 30 mA type A",
+    "Interrupteur différentiel 30 mA type B et disjoncteur"
+   ],
+   "precision": "Un par point, dans la version « complète » : 40 A, 30 mA, type A ou F quand la borne détecte le courant continu de fuite de 6 mA (IEC 62955), sinon type B. Certaines gammes associent un disjoncteur différentiel 40 A 30 mA type F par point",
+   "qte": "2",
+   "position": "Platine, rail du milieu",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "La grille du Consuel (NF C 15-100 section 722) contrôle un différentiel ≤ 30 mA individuel par point de recharge AC, sans réenclenchement automatique ; en mode 3 : type B ou équivalent (type A ou F avec détection DC selon IEC 62955). Lire la notice de la borne avant de choisir le type.",
+   "associees": [
+    "declencheurs",
+    "sectionneur",
+    "contacteurs"
+   ],
+   "explode": [
+    0,
+    -215,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_diff(0);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge gauche",
+     "explode": [
+      -40,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_diff_manette(0);",
+     "mat": "borne_sur_pied_manette",
+     "label": "Point de charge gauche",
+     "explode": [
+      -40,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_diff(1);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge droit",
+     "explode": [
+      40,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_diff_manette(1);",
+     "mat": "borne_sur_pied_manette",
+     "label": "Point de charge droit",
+     "explode": [
+      40,
+      -215,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sectionneur",
+   "num": 8,
+   "libelle": "Interrupteur-sectionneur de tête",
+   "vendable": true,
+   "sous_familles": [
+    "Interrupteur-sectionneur tétrapolaire modulaire",
+    "Interrupteur-sectionneur à poignée"
+   ],
+   "precision": "Tétrapolaire, 100 A sur certains modèles, pré-câblé en tête de ligne ; coupe et sectionne la borne entière pour la maintenance",
+   "qte": "1",
+   "position": "Platine, au centre du rail du milieu",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Il sert à la maintenance de la borne ; le Consuel contrôle aussi la coupure et le sectionnement omnipolaires à l'origine du circuit, au tableau.",
+   "associees": [
+    "diff",
+    "bornier"
+   ],
+   "explode": [
+    0,
+    -265,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_sectionneur();",
+     "mat": "borne_sur_pied_modulaire"
+    },
+    {
+     "call": "bsp_sectionneur_poignee();",
+     "mat": "borne_sur_pied_manette_rouge"
+    }
+   ]
+  },
+  {
+   "id": "declencheurs",
+   "num": 9,
+   "libelle": "Déclencheur à émission de tension (un par point)",
+   "vendable": true,
+   "sous_familles": [
+    "Déclencheur à émission de tension modulaire",
+    "Déclencheur à minimum de tension"
+   ],
+   "precision": "Module accolé au disjoncteur différentiel, qu'il fait déclencher sur ordre de la borne (signal de sécurité). Prévu par un fabricant ; la grille du Consuel ne le cite pas",
+   "qte": "2",
+   "position": "Platine, accolé à chaque différentiel",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Choisir le déclencheur compatible avec la gamme du différentiel (accouplement latéral) et la tension de commande de la borne.",
+   "associees": [
+    "diff"
+   ],
+   "explode": [
+    0,
+    -215,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_mx(0);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge gauche",
+     "explode": [
+      -15,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_mx_manette(0);",
+     "mat": "borne_sur_pied_manette_rouge",
+     "label": "Point de charge gauche",
+     "explode": [
+      -15,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_mx(1);",
+     "mat": "borne_sur_pied_modulaire",
+     "label": "Point de charge droit",
+     "explode": [
+      15,
+      -215,
+      0
+     ]
+    },
+    {
+     "call": "bsp_mx_manette(1);",
+     "mat": "borne_sur_pied_manette_rouge",
+     "label": "Point de charge droit",
+     "explode": [
+      15,
+      -215,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "platine",
+   "num": 10,
+   "libelle": "Platine ou châssis à rails DIN",
+   "vendable": true,
+   "sous_familles": [
+    "Platine à rails DIN",
+    "Châssis à rails DIN",
+    "Version « à équiper » (protections à fournir)"
+   ],
+   "precision": "Tôle sur entretoises et rails DIN symétriques de 35 mm ; dans une borne « à équiper », elle reçoit les protections achetées à part",
+   "qte": "1",
+   "position": "Fond de la tête",
+   "canal": "Distribution de matériel électrique ; pièce propre à une gamme",
+   "conseil": "Une borne « à équiper » oblige à vendre aussi les protections (différentiels, disjoncteurs, déclencheurs) : préparer la liste avec l'installateur.",
+   "associees": [
+    "diff",
+    "contacteurs",
+    "compteurs"
+   ],
+   "explode": [
+    0,
+    -110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_platine();",
+     "mat": "borne_sur_pied_galva"
+    },
+    {
+     "call": "bsp_rails();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "bornier",
+   "num": 11,
+   "libelle": "Bornier d'arrivée de borne (puissance)",
+   "vendable": true,
+   "sous_familles": [
+    "Bornes à vis sur rail DIN",
+    "Bornier de répartition"
+   ],
+   "precision": "L1, L2, L3, N, PE ; 10 à 50 mm² admis sur certaines bornes doubles ; une ligne commune ou une ligne par point selon la borne",
+   "qte": "1 jeu",
+   "position": "Bas de la platine, au-dessus du presse-étoupe d'alimentation",
+   "canal": "Distribution de matériel électrique (bornes sur rail)",
+   "conseil": "Serrer au couple de la notice et vérifier la section admise avant de choisir le câble. Conducteur de protection de section adaptée ; le Consuel contrôle sa continuité.",
+   "associees": [
+    "alim",
+    "presse_etoupes",
+    "sectionneur"
+   ],
+   "explode": [
+    0,
+    -135,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_bornier(0);",
+     "mat": "borne_sur_pied_bornier"
+    },
+    {
+     "call": "bsp_bornier(1);",
+     "mat": "borne_sur_pied_bornier"
+    },
+    {
+     "call": "bsp_bornier(2);",
+     "mat": "borne_sur_pied_bornier"
+    },
+    {
+     "call": "bsp_bornier(3);",
+     "mat": "borne_sur_pied_bleu"
+    },
+    {
+     "call": "bsp_bornier(4);",
+     "mat": "borne_sur_pied_vert_jaune"
+    }
+   ]
+  },
+  {
+   "id": "presse_etoupes",
+   "num": 12,
+   "libelle": "Presse-étoupe de passage de câble",
+   "vendable": true,
+   "sous_familles": [
+    "Presse-étoupe plastique M20 à M50",
+    "Passage direct par le conduit du pied"
+   ],
+   "precision": "Passage étanche du pied vers la tête : un pour l'alimentation, un pour la communication ; sur d'autres pieds, passage direct par un conduit d'environ 60 mm",
+   "qte": "2",
+   "position": "Fond de la tête",
+   "canal": "Distribution de matériel électrique",
+   "conseil": "Choisir le presse-étoupe selon le diamètre extérieur du câble ; un passage mal serré laisse entrer eau et insectes dans la tête.",
+   "associees": [
+    "bornier",
+    "alim"
+   ],
+   "explode": [
+    0,
+    -250,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_presse_etoupes();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "tete",
+   "num": 13,
+   "libelle": "Borne AC sur pied à deux points de charge",
+   "vendable": true,
+   "sous_familles": [
+    "Double 2 × 7,4 kW (monophasé)",
+    "Double 2 × 22 kW (triphasé)",
+    "Simple (un point)",
+    "Version complète (protections intégrées)",
+    "Version à équiper (protections à fournir)",
+    "Communicante (OCPP, badge, compteurs MID)"
+   ],
+   "precision": "2 × 7,4 kW en monophasé ou 2 × 22 kW en triphasé (32 A par point) ; IP55 et IK10 sur de nombreux modèles ; environ 1,3 à 1,4 m de haut. Modèle représenté : tête « version complète » sur un pied séparé ; sur d'autres gammes, enveloppe et pied forment une seule colonne",
+   "qte": "1",
+   "position": "Parking : entre deux places",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Installation par une entreprise qualifiée IRVE (décret n° 2017-26) ; un circuit et un différentiel ≤ 30 mA par point (NF C 15-100 section 722) ; socles Type 2 (IEC 62196), dialogue IEC 61851-1. Consuel obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou en cas de changement de puissance du point de livraison. Parkings non résidentiels existants de plus de 20 places : au moins un point par tranche de 20 places et un point accessible PMR depuis le 1er janvier 2025. Point ouvert au public : supervision, paiement à l'acte sans abonnement, inspection au moins annuelle. ADVENIR finance le résidentiel collectif, la voirie et les poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers.",
+   "associees": [
+    "pied",
+    "diff",
+    "socles",
+    "carte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_tete();",
+     "mat": "borne_sur_pied_acier_peint"
+    }
+   ]
+  },
+  {
+   "id": "pied",
+   "num": 14,
+   "libelle": "Pied de borne (support au sol)",
+   "vendable": true,
+   "sous_familles": [
+    "Pied pour une borne",
+    "Pied pour deux bornes",
+    "Pied acier peint ou inox"
+   ],
+   "precision": "Pied acier : platine de pose à 4 trous, goussets, trappe de visite, cadre d'appui de la tête, goujon de terre ; les câbles remontent à l'intérieur. Pied propre à une gamme de bornes",
+   "qte": "1",
+   "position": "Sous la tête, boulonné sur le massif",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pied propre à une gamme",
+   "conseil": "Vérifier la compatibilité du pied avec la borne. Poser sur un massif ou une dalle d'au moins 600 × 600 mm (guide de site d'un fabricant). Ordre de pose usuel, à adapter à la notice : massif et fourreaux, tiges au gabarit, pied, terre, câble, protections, mise en service, façade.",
+   "associees": [
+    "scellement",
+    "terre",
+    "tete"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_pied();",
+     "mat": "borne_sur_pied_acier_peint",
+     "label": "Pied"
+    },
+    {
+     "call": "bsp_terre_goujon();",
+     "mat": "acier",
+     "label": "Pied"
+    },
+    {
+     "call": "bsp_trappe();",
+     "mat": "borne_sur_pied_acier_peint",
+     "label": "Trappe de visite et serrure",
+     "explode": [
+      0,
+      -210,
+      0
+     ]
+    },
+    {
+     "call": "bsp_trappe_serrure();",
+     "mat": "acier_poli",
+     "label": "Trappe de visite et serrure",
+     "explode": [
+      0,
+      -210,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scellement",
+   "num": 15,
+   "libelle": "Kit de scellement et gabarit de pose",
+   "vendable": true,
+   "sous_familles": [
+    "Kit de scellement (tiges, rondelles, écrous)",
+    "Gabarit de perçage ou de pose",
+    "Massif béton préfabriqué"
+   ],
+   "precision": "4 tiges filetées à crochet noyées dans le massif, rondelles et écrous ; gabarit qui tient les tiges en place pendant le coulage",
+   "qte": "1 kit",
+   "position": "Massif béton, sous la platine du pied",
+   "canal": "Distribution de matériel électrique ou de travaux publics ; kit propre à une gamme de pieds",
+   "conseil": "Poser les tiges au gabarit dans le béton frais, fourreaux en place, puis attendre la prise du béton avant de boulonner le pied (pratique usuelle, à adapter à la notice).",
+   "associees": [
+    "pied",
+    "massif"
+   ],
+   "explode": [
+    0,
+    0,
+    -270
+   ],
+   "geo": [
+    {
+     "call": "bsp_tiges();",
+     "mat": "borne_sur_pied_galva",
+     "label": "Tiges filetées à crochet"
+    },
+    {
+     "call": "bsp_ecrous();",
+     "mat": "borne_sur_pied_galva",
+     "label": "Rondelles et écrous",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "bsp_gabarit();",
+     "mat": "acier",
+     "label": "Gabarit",
+     "explode": [
+      0,
+      0,
+      -125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terre",
+   "num": 16,
+   "libelle": "Kit de mise à la terre du pied",
+   "vendable": true,
+   "sous_familles": [
+    "Cosse et conducteur vert-jaune",
+    "Connecteur d'équipotentialité",
+    "Câblette cuivre et piquet de terre (voir Raccordement)"
+   ],
+   "precision": "Relie le pied métallique à la terre par une cosse serrée sur le goujon du pied ; conducteur vert-jaune de section adaptée vers la prise de terre",
+   "qte": "1 kit",
+   "position": "Intérieur du pied, sur la platine de pose",
+   "canal": "Distribution de matériel électrique ; kit propre à une gamme de pieds",
+   "conseil": "Le Consuel contrôle la continuité des conducteurs de protection et, en schéma TT, la valeur de la prise de terre quand la borne est raccordée directement.",
+   "associees": [
+    "pied",
+    "alim"
+   ],
+   "explode": [
+    0,
+    -208,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_terre_cosse();",
+     "mat": "borne_sur_pied_cuivre",
+     "label": "Cosse et écrous"
+    },
+    {
+     "call": "bsp_terre_ecrous();",
+     "mat": "acier",
+     "label": "Cosse et écrous"
+    },
+    {
+     "call": "bsp_terre_conducteur();",
+     "mat": "borne_sur_pied_vert_jaune",
+     "label": "Conducteur vert-jaune vers la prise de terre"
+    }
+   ]
+  },
+  {
+   "id": "alim",
+   "num": 17,
+   "libelle": "Câble d'alimentation de la borne (contexte)",
+   "vendable": false,
+   "precision": "5G, section selon la note de calcul (10 mm² cité pour 22 kW par point, jusqu'à 50 mm² admis au bornier) ; une ligne commune ou une par point ; remonte du fourreau par le pied",
+   "position": "Du tableau à la borne, en fourreau",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_alim_gaine();",
+     "mat": "borne_sur_pied_cable"
+    },
+    {
+     "call": "bsp_alim_conducteur(0);",
+     "mat": "borne_sur_pied_brun"
+    },
+    {
+     "call": "bsp_alim_conducteur(1);",
+     "mat": "borne_sur_pied_noir"
+    },
+    {
+     "call": "bsp_alim_conducteur(2);",
+     "mat": "borne_sur_pied_gris"
+    },
+    {
+     "call": "bsp_alim_conducteur(3);",
+     "mat": "borne_sur_pied_bleu"
+    },
+    {
+     "call": "bsp_alim_conducteur(4);",
+     "mat": "borne_sur_pied_vert_jaune"
+    }
+   ]
+  },
+  {
+   "id": "massif",
+   "num": 18,
+   "libelle": "Massif béton et fourreaux (contexte)",
+   "vendable": false,
+   "precision": "Massif coulé sur place ou préfabriqué (vendu par des distributeurs de travaux publics) ; fourreaux TPC rouges pour l'alimentation et la communication",
+   "position": "Sous le pied",
+   "explode": [
+    0,
+    0,
+    -650
+   ],
+   "geo": [
+    {
+     "call": "bsp_massif();",
+     "mat": "borne_sur_pied_beton"
+    },
+    {
+     "call": "bsp_fourreaux();",
+     "mat": "borne_sur_pied_tpc"
+    }
+   ]
+  },
+  {
+   "id": "potelets",
+   "num": 19,
+   "libelle": "Butées ou potelets anti-collision (contexte)",
+   "vendable": false,
+   "precision": "Proposés par un distributeur de travaux publics ; usage à vérifier dans la notice du pied",
+   "position": "Devant la borne, de part et d'autre",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_potelets();",
+     "mat": "borne_sur_pied_jaune"
+    },
+    {
+     "call": "bsp_potelets_bandes();",
+     "mat": "borne_sur_pied_noir"
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "num": 20,
+   "libelle": "Sol (coupe translucide)",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bsp_sol();",
+     "mat": "borne_sur_pied_sol"
+    }
+   ]
+  }
+ ]
+}

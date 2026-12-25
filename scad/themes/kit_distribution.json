@@ -1,0 +1,640 @@
+{
+ "id": "kit_distribution",
+ "titre": "Kit de distribution",
+ "scad": "kit_distribution.scad",
+ "camera": [
+  -0.72,
+  -0.8,
+  0.34
+ ],
+ "pieces": [
+  {
+   "id": "carter_distribution",
+   "num": 1,
+   "libelle": "Carter de distribution",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Carter supérieur",
+    "Carter inférieur",
+    "Carter arrière (tôle ou plastique)",
+    "Vis et joints mousse"
+   ],
+   "precision": "Plastique, en deux ou trois parties, avec vis ou agrafes. Modèle représenté : carters supérieur, inférieur et arrière, joint mousse, vis M6",
+   "qte": "1 jeu (supérieur, inférieur, arrière)",
+   "position": "Façade côté distribution",
+   "conseil": "Déposer la poulie de vilebrequin avant le carter inférieur. Contrôler les clips et les joints mousse : un carter mal fermé laisse entrer eau et poussière, qui usent la courroie.",
+   "associees": [
+    "courroie_distribution"
+   ],
+   "explode": [
+    -520,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_carter_sup();",
+     "mat": "kit_distribution_plastique",
+     "label": "Carter supérieur"
+    },
+    {
+     "call": "kt_vis_sup();",
+     "mat": "kit_distribution_zingue",
+     "explode": [
+      -555,
+      0,
+      0
+     ],
+     "label": "Carter supérieur"
+    },
+    {
+     "call": "kt_carter_inf();",
+     "mat": "kit_distribution_plastique",
+     "label": "Carter inférieur"
+    },
+    {
+     "call": "kt_vis_inf();",
+     "mat": "kit_distribution_zingue",
+     "explode": [
+      -555,
+      0,
+      0
+     ],
+     "label": "Carter inférieur"
+    },
+    {
+     "call": "kt_mousse();",
+     "mat": "kit_distribution_mousse",
+     "explode": [
+      -492,
+      0,
+      0
+     ],
+     "label": "Joint mousse"
+    },
+    {
+     "call": "kt_carter_ar();",
+     "mat": "kit_distribution_plastique",
+     "explode": [
+      -35,
+      0,
+      0
+     ],
+     "label": "Carter arrière"
+    },
+    {
+     "call": "kt_vis_ar();",
+     "mat": "kit_distribution_zingue",
+     "explode": [
+      -57,
+      0,
+      0
+     ],
+     "label": "Carter arrière"
+    },
+    {
+     "call": "kt_rep_carter();",
+     "mat": "kit_distribution_marquage",
+     "explode": [
+      -35,
+      0,
+      0
+     ],
+     "label": "Carter arrière"
+    }
+   ]
+  },
+  {
+   "id": "courroie_distribution",
+   "num": 2,
+   "libelle": "Courroie de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (courroie seule, kit ou kit avec pompe à eau)",
+   "sous_familles": [
+    "Courroie seule",
+    "Kit courroie et galets",
+    "Kit courroie, galets et pompe à eau",
+    "Courroie sèche",
+    "Courroie immergée dans l'huile (moteurs conçus pour)"
+   ],
+   "precision": "Nombre de dents, largeur et profil propres au moteur. Modèle représenté : 143 dents, pas 8 mm, largeur 23 mm, épaisseur 5,4 mm dents comprises, profil arrondi",
+   "qte": "1",
+   "position": "Entre vilebrequin, arbres à cames et pompe à eau",
+   "conseil": "Vendue seule ou en kit : courroie, galet tendeur, galet(s) enrouleur(s) et leurs vis ; le « kit + pompe à eau » ajoute la pompe et son joint. Se remplace toujours avec les galets, et avec la pompe quand elle est entraînée par la courroie. Respecter la périodicité du constructeur, en km ou en années. Caler moteur et arbres avec les piges avant la dépose et ne les retirer qu'une fois la tension réglée. Poser la courroie en partant du vilebrequin, brin tendu d'abord (côté galet enrouleur), flèches dans le sens de rotation. Ne jamais plier, réutiliser ni monter une courroie sèche tachée d'huile.",
+   "associees": [
+    "galet_tendeur",
+    "galet_enrouleur",
+    "pompe_eau",
+    "pignons_aac"
+   ],
+   "explode": [
+    -270,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_courroie();",
+     "mat": "kit_distribution_courroie"
+    },
+    {
+     "call": "kt_courroie_marques();",
+     "mat": "kit_distribution_marquage"
+    }
+   ]
+  },
+  {
+   "id": "galet_tendeur",
+   "num": 3,
+   "libelle": "Galet tendeur, courroie de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Tendeur automatique à excentrique",
+    "Tendeur manuel à excentrique",
+    "Tendeur hydraulique (vérin et galet)"
+   ],
+   "precision": "Automatique, manuel ou hydraulique, avec vis ou écrou. Modèle représenté : automatique à excentrique, Ø 60 × 26 mm, vis M8, réglage par six pans creux de 6 mm",
+   "qte": "1",
+   "position": "Brin mou, côté admission, entre pompe à eau et arbre à cames",
+   "conseil": "Toujours fourni dans le kit, avec sa vis. Régler l'index dans sa fenêtre moteur froid, faire deux tours de vilebrequin dans le sens de rotation, puis recontrôler l'index et le passage des piges. Vis neuve, serrage au couple constructeur.",
+   "associees": [
+    "courroie_distribution",
+    "galet_enrouleur"
+   ],
+   "explode": [
+    -130,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_tendeur_bague();",
+     "mat": "kit_distribution_galet"
+    },
+    {
+     "call": "kt_tendeur_roulement();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_tendeur_joint();",
+     "mat": "kit_distribution_joint"
+    },
+    {
+     "call": "kt_tendeur_moyeu();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_tendeur_platine();",
+     "mat": "kit_distribution_zingue"
+    },
+    {
+     "call": "kt_tendeur_index();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_tendeur_vis();",
+     "mat": "kit_distribution_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "galet_enrouleur",
+   "num": 4,
+   "libelle": "Galet enrouleur, courroie de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Galet lisse (appui sur le dos)",
+    "Galet cranté ou à collerette",
+    "Galet plastique ou acier"
+   ],
+   "precision": "Lisse ou cranté, un ou plusieurs selon le moteur. Modèle représenté : lisse à flasques, Ø 60 × 26 mm, avec vis M8",
+   "qte": "1",
+   "position": "Brin tendu, côté échappement",
+   "conseil": "Remplacer avec la courroie : un roulement qui grogne ou présente du jeu détruit la courroie neuve. Vis neuve au couple.",
+   "associees": [
+    "courroie_distribution",
+    "galet_tendeur"
+   ],
+   "explode": [
+    -72,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_enrouleur_bague();",
+     "mat": "kit_distribution_galet"
+    },
+    {
+     "call": "kt_enrouleur_roulement();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_enrouleur_joint();",
+     "mat": "kit_distribution_joint"
+    },
+    {
+     "call": "kt_enrouleur_moyeu();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_enrouleur_vis();",
+     "mat": "kit_distribution_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "vis_pignon_aac",
+   "num": 5,
+   "libelle": "Vis de pignon d'arbre à cames",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante, parfois dans le kit",
+   "sous_familles": [
+    "Vis à serrage au couple",
+    "Vis à serrage angulaire (usage unique)",
+    "Vis avec bouchon de déphaseur"
+   ],
+   "precision": "Propre au pignon ou au déphaseur. Modèle représenté : M10, tête H 16 à embase",
+   "qte": "2",
+   "position": "Centre des pignons d'arbres à cames",
+   "conseil": "Desserrer et serrer en tenant le pignon avec l'outil de maintien, jamais en appui sur la pige de calage. Vis à remplacer si elle est montée à angle.",
+   "associees": [
+    "pignons_aac"
+   ],
+   "explode": [
+    -228,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_vis_aac();",
+     "mat": "kit_distribution_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "pignons_aac",
+   "num": 6,
+   "libelle": "Pignon d'arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pignon fixe à clavette",
+    "Pignon à moyeu lisse (calage par pige)",
+    "Déphaseur avec pignon intégré"
+   ],
+   "precision": "Deux fois plus de dents que le pignon de vilebrequin. Modèle représenté : 44 dents, Ø 111 × 25 mm, acier fritté, claveté",
+   "qte": "2 (admission, échappement)",
+   "position": "Bout des arbres à cames, culasse",
+   "conseil": "Mettre les repères des pignons en face des index du carter arrière, puis piger les arbres et le vilebrequin avant la dépose. Sur un moyeu lisse sans clavette, le calage ne tient que par les piges. Contrôler l'usure des dents à chaque remplacement de kit.",
+   "associees": [
+    "vis_pignon_aac",
+    "courroie_distribution",
+    "joints_spi_aac"
+   ],
+   "explode": [
+    -180,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_pignon_jante(3);",
+     "mat": "kit_distribution_fritte",
+     "label": "Côté admission"
+    },
+    {
+     "call": "kt_pignon_voile(3);",
+     "mat": "kit_distribution_fritte",
+     "label": "Côté admission"
+    },
+    {
+     "call": "kt_pignon_repere(3);",
+     "mat": "kit_distribution_marquage",
+     "label": "Côté admission"
+    },
+    {
+     "call": "kt_pignon_jante(4);",
+     "mat": "kit_distribution_fritte",
+     "label": "Côté échappement"
+    },
+    {
+     "call": "kt_pignon_voile(4);",
+     "mat": "kit_distribution_fritte",
+     "label": "Côté échappement"
+    },
+    {
+     "call": "kt_pignon_repere(4);",
+     "mat": "kit_distribution_marquage",
+     "label": "Côté échappement"
+    }
+   ]
+  },
+  {
+   "id": "joints_spi_aac",
+   "num": 7,
+   "libelle": "Bague d'étanchéité, arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans certains kits)",
+   "sous_familles": [
+    "Lèvre élastomère à ressort",
+    "Lèvre PTFE (montage à sec)",
+    "Jeu avec la bague de vilebrequin"
+   ],
+   "precision": "Lèvre élastomère ou PTFE, dimensions gravées sur la bague. Modèle représenté : Ø 24 × 35 × 7 mm, lèvre FKM",
+   "qte": "2",
+   "position": "Façade de culasse, derrière les pignons",
+   "conseil": "Les fabricants de kits recommandent de remplacer les joints spi pendant le kit : une courroie touchée par l'huile doit être changée. Monter le joint à sec sur l'arbre, au tampon, avant le pignon.",
+   "associees": [
+    "pignons_aac",
+    "courroie_distribution"
+   ],
+   "explode": [
+    -85,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_bague_caoutchouc();",
+     "mat": "kit_distribution_fkm"
+    },
+    {
+     "call": "kt_bague_ressort();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "pompe_eau",
+   "num": 8,
+   "libelle": "Pompe à eau",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Entraînée par la courroie de distribution",
+    "Turbine plastique ou métallique",
+    "Avec joint plat, torique ou pâte"
+   ],
+   "precision": "Entraînée par la distribution ou par les accessoires selon le moteur. Modèle représenté : entraînée par la courroie de distribution, poulie 20 dents, turbine composite, 5 vis M6",
+   "qte": "1",
+   "position": "Façade du bloc, côté admission, sur le brin mou",
+   "conseil": "Se remplace avec le kit de distribution (kit + pompe à eau). Joint neuf monté à sec. Remplir et purger le circuit de refroidissement avec le liquide préconisé.",
+   "associees": [
+    "courroie_distribution",
+    "galet_tendeur",
+    "galet_enrouleur"
+   ],
+   "explode": [
+    -165,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_pompe_corps();",
+     "mat": "kit_distribution_alu",
+     "label": "Pompe (corps, poulie, turbine)"
+    },
+    {
+     "call": "kt_pompe_jante();",
+     "mat": "kit_distribution_fritte",
+     "label": "Pompe (corps, poulie, turbine)"
+    },
+    {
+     "call": "kt_pompe_voile();",
+     "mat": "kit_distribution_fritte",
+     "label": "Pompe (corps, poulie, turbine)"
+    },
+    {
+     "call": "kt_pompe_roulement();",
+     "mat": "acier",
+     "label": "Pompe (corps, poulie, turbine)"
+    },
+    {
+     "call": "kt_pompe_turbine();",
+     "mat": "kit_distribution_turbine",
+     "label": "Pompe (corps, poulie, turbine)"
+    },
+    {
+     "call": "kt_pompe_vis();",
+     "mat": "kit_distribution_zingue",
+     "label": "Vis de pompe"
+    },
+    {
+     "call": "kt_pompe_joint();",
+     "mat": "kit_distribution_joint",
+     "explode": [
+      -123,
+      0,
+      0
+     ],
+     "label": "Joint de pompe (fourni)"
+    }
+   ]
+  },
+  {
+   "id": "pignon_vilebrequin",
+   "num": 9,
+   "libelle": "Pignon de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pignon à clavette",
+    "Pignon à moyeu lisse ou denture frontale",
+    "Avec ou sans collerette"
+   ],
+   "precision": "À clavette ou à moyeu lisse. Modèle représenté : 22 dents, Ø 55 × 25 mm, avec collerette, claveté",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Contrôler les dents et la clavette ; le pignon est fourni dans certains kits. La vis de poulie de vilebrequin se remplace à chaque dépose.",
+   "associees": [
+    "courroie_distribution"
+   ],
+   "explode": [
+    -110,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_pignon_vilo();",
+     "mat": "kit_distribution_fritte"
+    },
+    {
+     "call": "kt_vilo_repere();",
+     "mat": "kit_distribution_marquage"
+    }
+   ]
+  },
+  {
+   "id": "facade_moteur",
+   "num": 10,
+   "libelle": "Bloc-cylindres et culasse, façade (contexte)",
+   "vendable": false,
+   "precision": "Pièces de contexte : face avant du bloc et de la culasse, bouts d'arbres et bague d'étanchéité de vilebrequin",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kt_facade_bloc();",
+     "mat": "kit_distribution_contexte"
+    },
+    {
+     "call": "kt_facade_culasse();",
+     "mat": "kit_distribution_contexte"
+    },
+    {
+     "call": "kt_facade_joint();",
+     "mat": "kit_distribution_contexte"
+    },
+    {
+     "call": "kt_bague_vilo();",
+     "mat": "kit_distribution_joint"
+    },
+    {
+     "call": "kt_nez_vilo();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "kt_clavette();",
+     "mat": "acier"
+    },
+    {
+     "call": "kt_nez_aac();",
+     "mat": "acier_poli"
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "materiaux": {
+  "kit_distribution_plastique": {
+   "color": [
+    0.085,
+    0.088,
+    0.096
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "matiere": "plastique"
+  },
+  "kit_distribution_courroie": {
+   "color": [
+    0.05,
+    0.05,
+    0.054
+   ],
+   "metalness": 0,
+   "roughness": 0.78
+  },
+  "kit_distribution_marquage": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "kit_distribution_fritte": {
+   "color": [
+    0.5,
+    0.49,
+    0.47
+   ],
+   "metalness": 0.9,
+   "roughness": 0.42
+  },
+  "kit_distribution_alu": {
+   "color": [
+    0.76,
+    0.77,
+    0.78
+   ],
+   "metalness": 0.9,
+   "roughness": 0.52
+  },
+  "kit_distribution_galet": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 1,
+   "roughness": 0.22
+  },
+  "kit_distribution_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "kit_distribution_phosphate": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "kit_distribution_joint": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "kit_distribution_fkm": {
+   "color": [
+    0.3,
+    0.13,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "kit_distribution_turbine": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "kit_distribution_mousse": {
+   "color": [
+    0.24,
+    0.25,
+    0.27
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "kit_distribution_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  }
+ }
+}

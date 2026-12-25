@@ -1,0 +1,553 @@
+{
+ "id": "gestion_thermique_ve",
+ "titre": "Gestion thermique du véhicule électrique",
+ "scad": "gestion_thermique_ve.scad",
+ "camera": [
+  0.75,
+  -0.85,
+  0.65
+ ],
+ "materiaux": {
+  "gestion_thermique_ve_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "gestion_thermique_ve_plastique_noir": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "gestion_thermique_ve_plastique_gris": {
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "gestion_thermique_ve_vase": {
+   "color": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "opacity": 0.6
+  },
+  "gestion_thermique_ve_bouchon": {
+   "color": [
+    0.08,
+    0.2,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "gestion_thermique_ve_durite": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "gestion_thermique_ve_raccord": {
+   "color": [
+    0.2,
+    0.45,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "gestion_thermique_ve_ht_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "gestion_thermique_ve_contexte": {
+   "color": [
+    0.25,
+    0.26,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "bouchon",
+   "num": 1,
+   "libelle": "Bouchon, réservoir de liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Bouchon à soupape",
+    "Bouchon sans soupape"
+   ],
+   "precision": "Bouchon à soupape de surpression, tarage typiquement 1,4 à 1,6 bar ; bouchon non taré sur certains circuits à basse pression",
+   "qte": "1",
+   "position": "Sur le vase d'expansion",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "N'ouvrir que circuit froid ; le tarage doit être celui d'origine.",
+   "associees": [
+    "vase"
+   ],
+   "explode": [
+    0,
+    -120,
+    330
+   ],
+   "geo": [
+    {
+     "call": "gtv_vase_bouchon();",
+     "mat": "gestion_thermique_ve_bouchon"
+    }
+   ]
+  },
+  {
+   "id": "vase",
+   "num": 2,
+   "libelle": "Vase d'expansion, liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Vase commun aux boucles",
+    "Vase de boucle batterie",
+    "Vase avec capteur de niveau"
+   ],
+   "precision": "Réservoir en plastique translucide avec repères MIN/MAX ; un vase commun ou un vase par boucle selon l'architecture",
+   "qte": "1 à 2",
+   "position": "Compartiment avant, côté droit (en hauteur, point haut du circuit)",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Liquide de refroidissement prescrit par le constructeur, souvent à faible conductivité électrique pour les circuits qui passent dans la batterie et l'électronique ; remplissage sous vide et purge pilotée au diagnostic (pompes et vannes actionnées).",
+   "associees": [
+    "bouchon",
+    "durites",
+    "pompes"
+   ],
+   "explode": [
+    0,
+    -120,
+    180
+   ],
+   "geo": [
+    {
+     "call": "gtv_vase();",
+     "mat": "gestion_thermique_ve_vase"
+    }
+   ]
+  },
+  {
+   "id": "durites",
+   "num": 3,
+   "libelle": "Durite, liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Durite moulée avec raccords rapides",
+    "Durite de vase / de dégazage",
+    "Raccord rapide seul"
+   ],
+   "precision": "Durites EPDM moulées Ø 16 à 25 mm intérieur, raccords rapides à verrou ; tracés propres à chaque boucle",
+   "qte": "1 jeu",
+   "position": "Entre radiateur, pompes, vanne, chiller, chauffage, électronique, moteur et batterie",
+   "canal": "Réseau constructeur (offre indépendante non vérifiée pour ces boucles)",
+   "conseil": "Pincer les durites avant de déposer un raccord ; raccord rapide : contrôler le clic de verrouillage et tirer pour vérifier. Toujours purger l'air après intervention.",
+   "associees": [
+    "vase",
+    "pompes",
+    "vanne",
+    "radiateur",
+    "chiller",
+    "chauffage_ptc",
+    "capteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_durites_1();",
+     "mat": "gestion_thermique_ve_durite",
+     "label": "Boucle électronique de puissance et moteur"
+    },
+    {
+     "call": "gtv_durites_2();",
+     "mat": "gestion_thermique_ve_durite",
+     "label": "Boucle batterie"
+    },
+    {
+     "call": "gtv_durite_vase();",
+     "mat": "gestion_thermique_ve_durite",
+     "label": "Durite de vase"
+    },
+    {
+     "call": "gtv_raccords();",
+     "mat": "gestion_thermique_ve_raccord",
+     "label": "Raccords rapides",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteurs",
+   "num": 4,
+   "libelle": "Sonde, température du liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Sonde en té sur durite",
+    "Sonde vissée (boîtier, pompe, vanne)"
+   ],
+   "precision": "Thermistance CTN en té sur la durite ou vissée dans un boîtier, connecteur 2 broches",
+   "qte": "3 à 6 selon architecture",
+   "position": "Sur les durites, aux entrées et sorties des organes",
+   "canal": "Rechange indépendante pour les sondes courantes, sinon réseau constructeur",
+   "conseil": "Valeur incohérente entre sondes au repos : comparer à la température ambiante avant de remplacer.",
+   "associees": [
+    "durites"
+   ],
+   "explode": [
+    0,
+    0,
+    110
+   ],
+   "geo": [
+    {
+     "call": "gtv_capteur_radiateur();",
+     "mat": "plastique_noir",
+     "label": "Sortie de radiateur"
+    },
+    {
+     "call": "gtv_capteur_batterie();",
+     "mat": "plastique_noir",
+     "label": "Entrée de batterie"
+    },
+    {
+     "call": "gtv_capteur_retour();",
+     "mat": "plastique_noir",
+     "label": "Sortie de batterie"
+    }
+   ]
+  },
+  {
+   "id": "motoventilateur",
+   "num": 5,
+   "libelle": "Ventilateur, refroidissement du moteur",
+   "vendable": true,
+   "sous_familles": [
+    "Motoventilateur complet avec buse",
+    "Moteur seul",
+    "Module de commande"
+   ],
+   "precision": "Motoventilateur électrique à vitesse variable (commande intégrée), Ø 300 à 400 mm, buse plastique. Modèle représenté : un seul ventilateur",
+   "qte": "1",
+   "position": "Derrière le radiateur basse température et le condenseur, en façade",
+   "canal": "Rechange indépendante",
+   "conseil": "Sert aussi au condenseur de climatisation et à la pompe à chaleur : contrôler son fonctionnement climatisation en marche.",
+   "associees": [
+    "radiateur"
+   ],
+   "explode": [
+    -30,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_buse();",
+     "mat": "gestion_thermique_ve_plastique_noir",
+     "label": "Buse"
+    },
+    {
+     "call": "gtv_helice();",
+     "mat": "gestion_thermique_ve_plastique_noir",
+     "label": "Hélice",
+     "explode": [
+      -90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "gtv_moteur_ventilateur();",
+     "mat": "acier_noir",
+     "label": "Moteur et module de commande",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radiateur",
+   "num": 6,
+   "libelle": "Radiateur, refroidissement du moteur",
+   "vendable": true,
+   "sous_familles": [
+    "Radiateur basse température (électronique et moteur)",
+    "Module radiateur + condenseur"
+   ],
+   "precision": "Radiateur basse température aluminium brasé, faisceau 600 à 700 × 350 à 450 mm, boîtes plastique ; souvent assemblé avec le condenseur. Modèle représenté : radiateur seul",
+   "qte": "1",
+   "position": "Façade avant, devant le motoventilateur",
+   "canal": "Rechange indépendante (équipementiers de la thermique) ou réseau constructeur",
+   "conseil": "Liquide de la boucle électronique maintenu sous environ 60 °C : un faisceau colmaté (insectes, feuilles) dégrade la puissance disponible.",
+   "associees": [
+    "motoventilateur",
+    "durites"
+   ],
+   "explode": [
+    220,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_radiateur();",
+     "mat": "gestion_thermique_ve_alu",
+     "label": "Radiateur"
+    },
+    {
+     "call": "gtv_radiateur_boites();",
+     "mat": "gestion_thermique_ve_plastique_noir",
+     "label": "Radiateur"
+    }
+   ]
+  },
+  {
+   "id": "pompes",
+   "num": 7,
+   "libelle": "Pompe à eau électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe de boucle moteur et électronique",
+    "Pompe de boucle batterie",
+    "Pompe de chauffage"
+   ],
+   "precision": "Pompe centrifuge 12 V à moteur sans balais et électronique intégrée, 20 à 150 W selon boucle, commande PWM ou LIN",
+   "qte": "2 à 3",
+   "position": "Compartiment avant, en partie basse (point bas des boucles)",
+   "canal": "Rechange indépendante (équipementiers de la thermique)",
+   "conseil": "Pompe neuve : purge pilotée au diagnostic obligatoire ; une pompe qui tourne à sec se détruit en quelques minutes.",
+   "associees": [
+    "durites",
+    "vanne",
+    "vase"
+   ],
+   "explode": [
+    0,
+    0,
+    -160
+   ],
+   "geo": [
+    {
+     "call": "gtv_pompe1();",
+     "mat": "plastique_noir",
+     "label": "Pompe de boucle électronique et moteur",
+     "explode": [
+      0,
+      -150,
+      -120
+     ]
+    },
+    {
+     "call": "gtv_support1();",
+     "mat": "caoutchouc",
+     "label": "Pompe de boucle électronique et moteur",
+     "explode": [
+      0,
+      -150,
+      -120
+     ]
+    },
+    {
+     "call": "gtv_pompe2();",
+     "mat": "plastique_noir",
+     "label": "Pompe de boucle batterie",
+     "explode": [
+      -60,
+      -200,
+      0
+     ]
+    },
+    {
+     "call": "gtv_support2();",
+     "mat": "caoutchouc",
+     "label": "Pompe de boucle batterie",
+     "explode": [
+      -60,
+      -200,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vanne",
+   "num": 8,
+   "libelle": "Vanne de commande, liquide de refroidissement",
+   "vendable": true,
+   "sous_familles": [
+    "Vanne multivoies avec actionneur",
+    "Vanne 3 voies / d'arrêt",
+    "Actionneur seul"
+   ],
+   "precision": "Vanne multivoies (3 à 8 voies) à moteur pas à pas, qui relie ou sépare les boucles. Modèle représenté : vanne 4 voies avec actionneur",
+   "qte": "1 à 2",
+   "position": "Compartiment avant, au carrefour des boucles",
+   "canal": "Réseau constructeur",
+   "conseil": "Après remplacement : apprentissage des butées au diagnostic, puis purge.",
+   "associees": [
+    "durites",
+    "pompes"
+   ],
+   "explode": [
+    0,
+    -170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_vanne();",
+     "mat": "gestion_thermique_ve_plastique_gris",
+     "label": "Corps de vanne"
+    },
+    {
+     "call": "gtv_vanne_actionneur();",
+     "mat": "gestion_thermique_ve_plastique_noir",
+     "label": "Actionneur",
+     "explode": [
+      0,
+      -170,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chiller",
+   "num": 9,
+   "libelle": "Refroidisseur de batterie (chiller)",
+   "vendable": true,
+   "sous_familles": [
+    "Chiller seul",
+    "Chiller avec détendeur électronique",
+    "Chiller avec détendeur thermostatique"
+   ],
+   "precision": "Échangeur à plaques brasées liquide / fluide frigorigène, avec détendeur électronique (ou thermostatique) vissé ; maintient la batterie vers 15 à 30 °C",
+   "qte": "1",
+   "position": "Compartiment avant, bas, près du tablier (relié aux circuits de liquide et de climatisation)",
+   "canal": "Rechange indépendante (équipementiers de la thermique), gamme en extension",
+   "conseil": "Récupérer le fluide frigorigène avant dépose, joints toriques neufs ; pincer et boucher les durites. Liquide oxydé ou chargé de débris = cause fréquente de remplacement.",
+   "associees": [
+    "durites",
+    "pompes"
+   ],
+   "explode": [
+    -150,
+    -120,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_chiller();",
+     "mat": "gestion_thermique_ve_alu",
+     "label": "Échangeur"
+    },
+    {
+     "call": "gtv_detendeur();",
+     "mat": "acier",
+     "label": "Détendeur électronique (selon montage, vendu avec l'échangeur)",
+     "explode": [
+      -150,
+      -120,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chauffage_ptc",
+   "num": 10,
+   "libelle": "Chauffage d'appoint électrique (PTC haute tension)",
+   "vendable": true,
+   "sous_familles": [
+    "Chauffage haute tension sur liquide",
+    "Chauffage haute tension sur air (bloc de climatisation)"
+   ],
+   "precision": "Résistances CTP alimentées en haute tension, 3 à 7 kW, sur la boucle de liquide (batterie et habitacle) ou dans le bloc de climatisation (sur l'air). Absent sur certains véhicules à pompe à chaleur. Modèle représenté : sur l'eau",
+   "qte": "0 à 1",
+   "position": "Compartiment avant, sur la boucle batterie / chauffage",
+   "canal": "Rechange indépendante pour une partie du parc, sinon réseau constructeur ; pose réservée aux ateliers habilités",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "associees": [
+    "durites"
+   ],
+   "explode": [
+    0,
+    160,
+    90
+   ],
+   "geo": [
+    {
+     "call": "gtv_ptc();",
+     "mat": "gestion_thermique_ve_alu",
+     "label": "Chauffage"
+    },
+    {
+     "call": "gtv_ptc_connecteur();",
+     "mat": "gestion_thermique_ve_ht_orange",
+     "label": "Chauffage"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 11,
+   "libelle": "Moteur, onduleur et batterie (contexte)",
+   "vendable": false,
+   "precision": "Groupe moto-réducteur avec onduleur, avant du pack de batterie et leurs embouts de liquide",
+   "position": "Compartiment avant ; batterie sous le plancher",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "gtv_contexte_moteur();",
+     "mat": "gestion_thermique_ve_contexte",
+     "label": "Moteur, réducteur et onduleur"
+    },
+    {
+     "call": "gtv_contexte_pack();",
+     "mat": "gestion_thermique_ve_contexte",
+     "label": "Batterie de traction (avant du pack)"
+    }
+   ]
+  }
+ ]
+}

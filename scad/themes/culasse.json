@@ -1,0 +1,1186 @@
+{
+ "id": "culasse",
+ "titre": "Culasse",
+ "scad": "culasse.scad",
+ "camera": [
+  -0.86,
+  -0.48,
+  0.35
+ ],
+ "materiaux": {
+  "culasse_alu": {
+   "color": [
+    0.74,
+    0.745,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.5
+  },
+  "culasse_couvre": {
+   "color": [
+    0.6,
+    0.615,
+    0.63
+   ],
+   "metalness": 0.8,
+   "roughness": 0.55
+  },
+  "culasse_fonte": {
+   "color": [
+    0.31,
+    0.3,
+    0.3
+   ],
+   "metalness": 0.75,
+   "roughness": 0.62
+  },
+  "culasse_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.38
+  },
+  "culasse_phosphate": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "culasse_ressort": {
+   "color": [
+    0.26,
+    0.29,
+    0.35
+   ],
+   "metalness": 0.85,
+   "roughness": 0.35
+  },
+  "culasse_joint_queue": {
+   "color": [
+    0.12,
+    0.33,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "culasse_fritte": {
+   "color": [
+    0.46,
+    0.42,
+    0.38
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "culasse_soupape": {
+   "color": [
+    0.7,
+    0.7,
+    0.72
+   ],
+   "metalness": 1,
+   "roughness": 0.25
+  },
+  "culasse_plastique": {
+   "color": [
+    0.075,
+    0.078,
+    0.085
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "culasse_bloc": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  }
+ },
+ "pieces": [
+  {
+   "id": "bouchon_remplissage",
+   "num": 1,
+   "libelle": "Bouchon de remplissage d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Quart de tour",
+    "À visser",
+    "Joint de bouchon seul"
+   ],
+   "precision": "Quart de tour ou vissé, avec joint. Modèle représenté : quart de tour",
+   "qte": "1",
+   "position": "Couvre-culasse",
+   "conseil": "Vérifier le joint : une fuite fausse la dépression du carter.",
+   "associees": [
+    "couvre_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    405
+   ],
+   "geo": [
+    {
+     "call": "bouchon_remplissage();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "couvre_culasse",
+   "num": 2,
+   "libelle": "Couvre-culasse",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Plastique, avec séparateur d'huile intégré",
+    "Aluminium",
+    "Livré avec joint et vis",
+    "Livré nu"
+   ],
+   "precision": "Plastique ou aluminium, souvent avec le dégazage (reniflard) intégré. Modèle représenté : aluminium, reniflard intégré",
+   "qte": "1",
+   "position": "Dessus moteur",
+   "conseil": "Remplacer le joint à chaque dépose ; serrage en spirale depuis le centre.",
+   "associees": [
+    "joint_couvre_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    338
+   ],
+   "geo": [
+    {
+     "call": "couvre_culasse();",
+     "mat": "culasse_couvre",
+     "label": "Couvre-culasse"
+    },
+    {
+     "call": "vis_couvre();",
+     "mat": "culasse_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      378
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joint_couvre_culasse",
+   "num": 3,
+   "libelle": "Joint de couvre-culasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en jeu) ou réseau constructeur",
+   "sous_familles": [
+    "Joint caoutchouc moulé",
+    "Joint liège ou composite (anciens moteurs)",
+    "Jeu avec joints de puits de bougie et rondelles de vis",
+    "Joint intégré au couvre-culasse"
+   ],
+   "precision": "Caoutchouc moulé dans la plupart des cas ; joints de puits de bougie selon moteur",
+   "qte": "1",
+   "position": "Sous le couvre-culasse",
+   "conseil": "Monter à sec, plan de joint propre et dégraissé.",
+   "associees": [
+    "couvre_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    310
+   ],
+   "geo": [
+    {
+     "call": "joint_couvre_culasse();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "bougies",
+   "num": 4,
+   "libelle": "Bougie d'allumage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), bougies d'origine au réseau constructeur",
+   "sous_familles": [
+    "Électrode nickel",
+    "Électrode platine",
+    "Électrode iridium",
+    "Siège plat à joint ou siège conique"
+   ],
+   "precision": "Filetage M14 × 1,25 ou M12 × 1,25 courant, indice thermique et longueur de filetage propres au moteur. Modèle représenté : M14, six-pans de 16 mm, filetage de 19 mm",
+   "qte": "4",
+   "position": "Puits de bougie",
+   "conseil": "Remplacer le jeu complet, moteur froid, puits soufflé. Visser à la main jusqu'au contact, puis serrer au couple du constructeur ou à l'angle indiqué sur l'emballage. Moteurs essence seulement.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    125
+   ],
+   "geo": [
+    {
+     "call": "bougies_metal();",
+     "mat": "acier"
+    },
+    {
+     "call": "bougies_ceramique();",
+     "mat": "ceramique"
+    }
+   ]
+  },
+  {
+   "id": "chapeaux_paliers",
+   "libelle": "Chapeaux de paliers d'arbres à cames",
+   "vendable": false,
+   "precision": "Usinés avec la culasse et appariés avec elle : ils ne se vendent pas seuls. Selon le moteur, chapeaux séparés ou cadre d'un seul tenant. Modèle représenté : 10 chapeaux, fixés par 20 vis",
+   "qte": "10",
+   "position": "Dessus de culasse",
+   "conseil": "Repérer la place et le sens de chaque chapeau. Desserrer et serrer par passes, pour que l'arbre descende sans se mettre de travers.",
+   "associees": [
+    "arbres_a_cames",
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    0,
+    253
+   ],
+   "geo": [
+    {
+     "call": "chapeaux();",
+     "mat": "culasse_alu",
+     "label": "Chapeaux"
+    },
+    {
+     "call": "vis_chapeaux();",
+     "mat": "culasse_phosphate",
+     "label": "Vis de chapeaux",
+     "explode": [
+      0,
+      0,
+      285
+     ]
+    }
+   ],
+   "num": 5
+  },
+  {
+   "id": "arbres_a_cames",
+   "num": 6,
+   "libelle": "Arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit) ou réseau constructeur",
+   "sous_familles": [
+    "Arbre d'admission",
+    "Arbre d'échappement",
+    "Kit avec poussoirs et culbuteurs",
+    "Arbre avec module de paliers ou couvre-culasse"
+   ],
+   "precision": "Fonte, acier ou arbre assemblé ; avec ou sans déphaseur. Modèle représenté : deux arbres (admission et échappement), 5 paliers, une came par soupape, levée de 7,5 mm. Montrés cylindre 1 en fin de compression",
+   "qte": "2",
+   "position": "Dessus de culasse",
+   "conseil": "Remplacer avec les poussoirs ; respecter le calage de distribution.",
+   "associees": [
+    "poussoirs",
+    "chapeaux_paliers"
+   ],
+   "explode": [
+    0,
+    0,
+    195
+   ],
+   "geo": [
+    {
+     "call": "arbre_cames(1);",
+     "mat": "acier_poli",
+     "label": "Arbre d'admission"
+    },
+    {
+     "call": "arbre_fut(1);",
+     "mat": "culasse_fonte",
+     "label": "Arbre d'admission"
+    },
+    {
+     "call": "arbre_cames(-1);",
+     "mat": "acier_poli",
+     "label": "Arbre d'échappement"
+    },
+    {
+     "call": "arbre_fut(-1);",
+     "mat": "culasse_fonte",
+     "label": "Arbre d'échappement"
+    }
+   ]
+  },
+  {
+   "id": "vis_culasse",
+   "num": 7,
+   "libelle": "Jeu de vis de culasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu complet, aussi avec la pochette) ou réseau constructeur",
+   "sous_familles": [
+    "Jeu de vis à serrage angulaire, usage unique",
+    "Jeu fourni avec la pochette de joints"
+   ],
+   "precision": "Jeu complet, usage unique dans la plupart des cas. Modèle représenté : 10 vis M10 à empreinte intérieure, placées entre les deux arbres à cames",
+   "qte": "10",
+   "position": "Culasse",
+   "conseil": "Remplacer à chaque dépose ; serrage du centre vers l'extérieur, au couple puis à l'angle. Ici, les arbres à cames se déposent d'abord.",
+   "associees": [
+    "joint_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    190
+   ],
+   "geo": [
+    {
+     "call": "vis_culasse();",
+     "mat": "culasse_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "poussoirs",
+   "num": 8,
+   "libelle": "Poussoir hydraulique",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu) ou réseau constructeur",
+   "sous_familles": [
+    "Poussoir hydraulique à godet",
+    "Butée hydraulique avec linguet à rouleau",
+    "Poussoir mécanique à pastille ou à fond calibré"
+   ],
+   "precision": "Rattrapage hydraulique du jeu, ou poussoir mécanique à réglage. Modèle représenté : poussoir hydraulique à godet, Ø 28 mm",
+   "qte": "16",
+   "position": "Sur chaque soupape",
+   "conseil": "Remonter chaque poussoir à sa place d'origine ; amorcer à l'huile.",
+   "associees": [
+    "arbres_a_cames"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "poussoirs(1);",
+     "mat": "acier_poli",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      93.8,
+      110
+     ]
+    },
+    {
+     "call": "poussoirs(-1);",
+     "mat": "acier_poli",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -93.8,
+      110
+     ]
+    },
+    {
+     "call": "poussoirs(0);",
+     "mat": "acier_poli",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "ancre": [
+    -145.0,
+    47.7,
+    96.1
+   ]
+  },
+  {
+   "id": "coupelles",
+   "num": 9,
+   "libelle": "Coupelle et clavettes de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur, souvent en petit conditionnement",
+   "sous_familles": [
+    "Demi-clavettes seules",
+    "Coupelle supérieure seule",
+    "Coupelle avec demi-clavettes"
+   ],
+   "precision": "Coupelle supérieure et demi-clavettes, propres au diamètre de tige",
+   "qte": "16",
+   "position": "Haut de soupape",
+   "conseil": "Utiliser un lève-soupape ; contrôler la portée des clavettes et leur prise dans les gorges de la queue.",
+   "associees": [
+    "ressorts"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "coupelles(1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      78.8,
+      64
+     ]
+    },
+    {
+     "call": "clavettes(1);",
+     "mat": "culasse_zingue",
+     "label": "Demi-clavettes, admission",
+     "explode": [
+      -230,
+      85.0,
+      83
+     ]
+    },
+    {
+     "call": "coupelles(-1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -78.8,
+      64
+     ]
+    },
+    {
+     "call": "clavettes(-1);",
+     "mat": "culasse_zingue",
+     "label": "Demi-clavettes, échappement",
+     "explode": [
+      -230,
+      -85.0,
+      83
+     ]
+    },
+    {
+     "call": "coupelles(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "clavettes(0);",
+     "mat": "culasse_zingue",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "ancre": [
+    -145.0,
+    46.5,
+    92.3
+   ]
+  },
+  {
+   "id": "ressorts",
+   "num": 10,
+   "libelle": "Ressort de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Ressort simple",
+    "Ressort double",
+    "Ressort conique",
+    "Jeu complet pour la culasse"
+   ],
+   "precision": "Hauteur et raideur propres au moteur. Modèle représenté : ressort simple, Ø 24 mm",
+   "qte": "16",
+   "position": "Autour des queues de soupape",
+   "conseil": "Remplacer en jeu ; vérifier la longueur libre.",
+   "associees": [
+    "coupelles",
+    "sieges_ressort"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ressorts_soupape(1);",
+     "mat": "culasse_ressort",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      73.3,
+      47
+     ]
+    },
+    {
+     "call": "ressorts_soupape(-1);",
+     "mat": "culasse_ressort",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -73.3,
+      47
+     ]
+    },
+    {
+     "call": "ressorts_soupape(0);",
+     "mat": "culasse_ressort",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "ancre": [
+    -145.0,
+    41.5,
+    77.0
+   ]
+  },
+  {
+   "id": "joints_queue",
+   "num": 11,
+   "libelle": "Joint de queue de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu par moteur, aussi dans la pochette de culasse)",
+   "sous_familles": [
+    "Jeu complet admission et échappement",
+    "Joint seul",
+    "Joint avec siège de ressort intégré"
+   ],
+   "precision": "Élastomère sur armature métallique, au diamètre de tige (5 à 7 mm courant). Modèle représenté : jeu de 16, tige de 6 mm",
+   "qte": "16",
+   "position": "Guides de soupape",
+   "conseil": "À remplacer en cas de consommation d'huile ou de fumée bleue au démarrage.",
+   "associees": [
+    "soupapes"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joints_queue_soupape(1);",
+     "mat": "culasse_joint_queue",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      63.9,
+      18
+     ]
+    },
+    {
+     "call": "joints_queue_ressort(1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      63.9,
+      18
+     ]
+    },
+    {
+     "call": "joints_queue_soupape(-1);",
+     "mat": "culasse_joint_queue",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -63.9,
+      18
+     ]
+    },
+    {
+     "call": "joints_queue_ressort(-1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -63.9,
+      18
+     ]
+    },
+    {
+     "call": "joints_queue_soupape(0);",
+     "mat": "culasse_joint_queue",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "joints_queue_ressort(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "ancre": [
+    -145.0,
+    39.4,
+    70.4
+   ]
+  },
+  {
+   "id": "sieges_ressort",
+   "libelle": "Siège de ressort de soupape",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Rondelle d'appui seule",
+    "Rondelle intégrée au joint de queue de soupape"
+   ],
+   "precision": "Rondelle d'appui qui protège l'aluminium de la culasse. Modèle représenté : Ø 26 mm, avec centrage du ressort",
+   "qte": "16",
+   "position": "Sous chaque ressort",
+   "conseil": "Contrôler l'empreinte du ressort ; remplacer en cas de marquage.",
+   "associees": [
+    "ressorts"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sieges_ressort(1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      60.0,
+      6
+     ]
+    },
+    {
+     "call": "sieges_ressort(-1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -60.0,
+      6
+     ]
+    },
+    {
+     "call": "sieges_ressort(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "num": 12,
+   "ancre": [
+    -145.0,
+    36.6,
+    61.8
+   ]
+  },
+  {
+   "id": "guides_soupape",
+   "libelle": "Guide de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièces de rectification)",
+   "sous_familles": [
+    "Cote standard",
+    "Cote réparation (diamètre extérieur majoré)",
+    "Bronze ou alliage de cuivre",
+    "Fonte ou acier fritté"
+   ],
+   "precision": "Bronze, fonte ou fritté, à emmancher serré. Modèle représenté : bronze, Ø intérieur 6 mm, Ø extérieur 11 mm",
+   "qte": "16",
+   "position": "Culasse",
+   "conseil": "Contrôler le jeu queue / guide ; remplacement à la presse puis alésage, avec rectification des sièges.",
+   "associees": [
+    "soupapes",
+    "joints_queue"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "guides_soupape(1);",
+     "mat": "bronze",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      51.8,
+      -19
+     ]
+    },
+    {
+     "call": "guides_soupape(-1);",
+     "mat": "bronze",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -51.8,
+      -19
+     ]
+    },
+    {
+     "call": "guides_soupape(0);",
+     "mat": "bronze",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "num": 13,
+   "ancre": [
+    -145.0,
+    33.5,
+    52.3
+   ]
+  },
+  {
+   "id": "culasse_nue",
+   "num": 14,
+   "libelle": "Culasse",
+   "vendable": true,
+   "canal": "Échange standard (culasse reconditionnée contre l'ancienne), ou neuve en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Culasse nue",
+    "Culasse équipée de ses soupapes",
+    "Culasse complète avec arbres à cames",
+    "Neuve ou en échange standard"
+   ],
+   "precision": "Aluminium, nue ou équipée. Modèle représenté : culasse nue, 16 soupapes",
+   "qte": "1",
+   "position": "Haut moteur",
+   "conseil": "Contrôler la planéité avant remontage ; défaut admissible et surfaçage possible selon le constructeur.",
+   "associees": [
+    "joint_culasse",
+    "vis_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "culasse();",
+     "mat": "culasse_alu"
+    }
+   ]
+  },
+  {
+   "id": "sieges_soupape",
+   "libelle": "Siège de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièces de rectification)",
+   "sous_familles": [
+    "Siège d'admission",
+    "Siège d'échappement",
+    "Cote réparation (diamètre extérieur majoré)",
+    "Ébauche à usiner"
+   ],
+   "precision": "Bague en acier fritté ou en fonte alliée, emmanchée serrée dans la chambre. Modèle représenté : portée à 45°, Ø extérieur 31 mm (admission) et 27 mm (échappement)",
+   "qte": "16 (8 + 8)",
+   "position": "Chambre de combustion",
+   "conseil": "Travail de rectifieur : logement réusiné, siège posé avec un fort écart de température, puis portée rectifiée dans l'axe du guide.",
+   "associees": [
+    "soupapes",
+    "guides_soupape"
+   ],
+   "geo": [
+    {
+     "call": "sieges_soupape(1);",
+     "mat": "culasse_fritte",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      53.8,
+      -13
+     ]
+    },
+    {
+     "call": "sieges_soupape(-1);",
+     "mat": "culasse_fritte",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -53.8,
+      -13
+     ]
+    },
+    {
+     "call": "sieges_soupape(0);",
+     "mat": "culasse_fritte",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "ancre": [
+    -145.0,
+    19.3,
+    8.6
+   ],
+   "num": 15
+  },
+  {
+   "id": "soupapes",
+   "num": 16,
+   "libelle": "Soupape d'admission / d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Soupape d'admission",
+    "Soupape d'échappement",
+    "Soupape d'échappement creuse refroidie au sodium",
+    "Cote réparation (tige majorée)"
+   ],
+   "precision": "Diamètres propres au moteur, tige de 5 à 7 mm courante. Modèle représenté : têtes de 27 mm (admission) et 23 mm (échappement), rangées en V, tige de 6 mm",
+   "qte": "16 (8 + 8)",
+   "position": "Culasse",
+   "conseil": "Roder les sièges et contrôler l'étanchéité après remplacement. Se pose et se dépose par le dessous, côté chambre ; à l'éclaté, le groupe complet du premier cylindre est présenté devant la culasse, dans l'ordre de montage.",
+   "associees": [
+    "sieges_soupape",
+    "guides_soupape",
+    "joints_queue",
+    "ressorts"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "soupapes(1);",
+     "mat": "culasse_soupape",
+     "label": "Groupe détaillé, soupape d'admission",
+     "explode": [
+      -230,
+      19.0,
+      -120
+     ]
+    },
+    {
+     "call": "soupapes(-1);",
+     "mat": "culasse_soupape",
+     "label": "Groupe détaillé, soupape d'échappement",
+     "explode": [
+      -230,
+      -19.0,
+      -120
+     ]
+    },
+    {
+     "call": "soupapes(0);",
+     "mat": "culasse_soupape",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "ancre": [
+    -145.0,
+    31.0,
+    44.7
+   ]
+  },
+  {
+   "id": "joint_culasse",
+   "num": 17,
+   "libelle": "Joint de culasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en pochette) ou réseau constructeur",
+   "sous_familles": [
+    "Multicouche acier (MLS)",
+    "Métal-élastomère",
+    "Composite (anciens moteurs)",
+    "Épaisseur réparation (après surfaçage)",
+    "Pochette haute (joint de culasse et joints associés)"
+   ],
+   "precision": "Multicouche acier sur les moteurs récents, épaisseur propre au moteur. Modèle représenté : trois tôles, 1,5 mm au total, nervures autour des cylindres et des passages",
+   "qte": "1",
+   "position": "Entre bloc et culasse",
+   "conseil": "Toujours avec des vis neuves, plans de joint propres et secs. Diesel : épaisseur choisie d'après le dépassement des pistons mesuré (repères par trous ou encoches). Essence : épaisseur d'origine, ou joint plus épais prévu par le fabricant si la culasse a été surfacée.",
+   "associees": [
+    "vis_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "joint_tole(0);",
+     "mat": "joint_metal",
+     "label": "Tôle supérieure, nervurée",
+     "explode": [
+      0,
+      0,
+      -45
+     ]
+    },
+    {
+     "call": "joint_tole(1);",
+     "mat": "acier",
+     "label": "Tôle intermédiaire",
+     "explode": [
+      0,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "joint_tole(2);",
+     "mat": "joint_metal",
+     "label": "Tôle inférieure, nervurée",
+     "explode": [
+      0,
+      0,
+      -75
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collecteur_admission",
+   "num": 18,
+   "libelle": "Collecteur d'admission",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Plastique, longueur fixe",
+    "Plastique à volets ou à longueur variable",
+    "Aluminium",
+    "Avec échangeur air / eau intégré (moteurs suralimentés)"
+   ],
+   "precision": "Plastique ou aluminium, avec ou sans volets. Modèle représenté : plastique, 4 conduits avec répartiteur et bride de papillon",
+   "qte": "1",
+   "position": "Face admission",
+   "conseil": "Remplacer les joints ; contrôler l'absence de prise d'air.",
+   "associees": [
+    "joint_admission"
+   ],
+   "explode": [
+    0,
+    330,
+    0
+   ],
+   "geo": [
+    {
+     "call": "collecteur_admission();",
+     "mat": "culasse_plastique",
+     "label": "Collecteur"
+    },
+    {
+     "call": "vis_admission();",
+     "mat": "culasse_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      400,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joint_admission",
+   "num": 19,
+   "libelle": "Joint de collecteur d'admission",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu) ou réseau constructeur",
+   "sous_familles": [
+    "Jeu de joints individuels en caoutchouc",
+    "Joint plat monobloc",
+    "Joint métal-élastomère"
+   ],
+   "precision": "Joints individuels ou joint plat monobloc. Modèle représenté : 4 joints caoutchouc",
+   "qte": "4",
+   "position": "Entre culasse et collecteur",
+   "conseil": "À remplacer à chaque dépose du collecteur.",
+   "associees": [
+    "collecteur_admission"
+   ],
+   "explode": [
+    0,
+    170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joint_admission();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "collecteur_echappement",
+   "num": 20,
+   "libelle": "Collecteur d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Fonte",
+    "Tubulaire ou tôle inox",
+    "Avec turbocompresseur intégré",
+    "Avec catalyseur intégré"
+   ],
+   "precision": "Fonte ou acier inoxydable ; absent quand le collecteur est intégré à la culasse (moteurs turbo récents). Modèle représenté : fonte, 4 en 1, bride de descente à 2 goujons",
+   "qte": "1",
+   "position": "Face échappement",
+   "conseil": "Goujons et écrous neufs recommandés ; contrôler les fissures.",
+   "associees": [
+    "joint_echappement"
+   ],
+   "explode": [
+    0,
+    -250,
+    0
+   ],
+   "geo": [
+    {
+     "call": "collecteur_echappement();",
+     "mat": "culasse_fonte"
+    }
+   ]
+  },
+  {
+   "id": "joint_echappement",
+   "num": 21,
+   "libelle": "Joint, collecteur d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec kit de montage)",
+   "sous_familles": [
+    "Joint monobloc multicouche acier",
+    "Joints individuels métalloplastiques",
+    "Kit avec goujons et écrous"
+   ],
+   "precision": "Joints individuels ou monobloc, multicouche acier ou métalloplastique. Modèle représenté : 4 joints individuels",
+   "qte": "4",
+   "position": "Entre culasse et collecteur",
+   "conseil": "Toujours neufs ; serrer à chaud est déconseillé.",
+   "associees": [
+    "collecteur_echappement"
+   ],
+   "explode": [
+    0,
+    -125,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joint_echappement();",
+     "mat": "joint_metal",
+     "label": "Joints"
+    },
+    {
+     "call": "goujons_echappement();",
+     "mat": "acier",
+     "label": "Goujons et écrous",
+     "explode": [
+      0,
+      -55,
+      0
+     ]
+    },
+    {
+     "call": "ecrous_echappement();",
+     "mat": "bronze",
+     "label": "Goujons et écrous",
+     "explode": [
+      0,
+      -264,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "libelle": "Bloc-cylindres (haut)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Montré pour situer le plan de joint et les taraudages des vis de culasse",
+   "qte": "1",
+   "position": "Sous la culasse",
+   "conseil": "Plan de joint propre et sec ; taraudages soufflés, sans huile ni eau au fond.",
+   "explode": [
+    0,
+    0,
+    -125
+   ],
+   "geo": [
+    {
+     "call": "ctx_bloc();",
+     "mat": "culasse_bloc"
+    }
+   ],
+   "num": 22
+  }
+ ]
+}

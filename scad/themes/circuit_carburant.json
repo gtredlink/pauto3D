@@ -1,0 +1,522 @@
+{
+ "id": "circuit_carburant",
+ "titre": "Réservoir et circuit de carburant",
+ "scad": "circuit_carburant.scad",
+ "camera": [
+  -0.45,
+  -0.8,
+  0.55
+ ],
+ "materiaux": {
+  "circuit_carburant_pehd": {
+   "color": [
+    0.18,
+    0.18,
+    0.19
+   ],
+   "metalness": 0.0,
+   "roughness": 0.75,
+   "opacity": 0.65
+  },
+  "circuit_carburant_metal": {
+   "color": [
+    0.62,
+    0.63,
+    0.64
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "circuit_carburant_pom": {
+   "color": [
+    0.8,
+    0.78,
+    0.7
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "circuit_carburant_crepine": {
+   "color": [
+    0.9,
+    0.89,
+    0.84
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "circuit_carburant_raccord": {
+   "color": [
+    0.84,
+    0.84,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "circuit_carburant_contexte": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.35
+  }
+ },
+ "pieces": [
+  {
+   "id": "bouchon",
+   "num": 1,
+   "libelle": "Bouchon, réservoir de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bouchon à clé",
+    "Bouchon sans clé avec cordon",
+    "Goulotte sans bouchon (clapet intégré)"
+   ],
+   "precision": "Bouchon quart de tour à soupape de dépression / surpression, cordon de retenue. Modèle représenté : sans clé avec cordon",
+   "qte": "1",
+   "position": "Trappe à carburant, aile arrière droite",
+   "conseil": "Un bouchon dont le joint est durci provoque un défaut d'étanchéité du système d'évaporation (voyant moteur) : contrôler le joint en premier.",
+   "associees": [
+    "goulotte"
+   ],
+   "explode": [
+    -60,
+    -120,
+    120
+   ],
+   "geo": [
+    {
+     "call": "crb_bouchon();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "goulotte",
+   "num": 2,
+   "libelle": "Tuyau de remplissage, réservoir de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Goulotte avec tube de mise à l'air",
+    "Goulotte sans bouchon (clapet intégré)",
+    "Manchon de raccordement"
+   ],
+   "precision": "Tube acier ou PEHD Ø 50 à 60 avec tube de mise à l'air, tête de remplissage ; manchon caoutchouc et colliers côté réservoir. Modèle représenté : goulotte avec mise à l'air",
+   "qte": "1",
+   "position": "Du réservoir à la trappe arrière droite, au-dessus de l'essieu arrière",
+   "conseil": "Remplacer le manchon et ses colliers en même temps ; une goulotte corrodée fuit au plein (odeur d'essence).",
+   "associees": [
+    "bouchon",
+    "reservoir"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_goulotte();",
+     "mat": "circuit_carburant_metal",
+     "explode": [
+      -60,
+      -90,
+      60
+     ],
+     "label": "Goulotte et tube de mise à l'air"
+    },
+    {
+     "call": "crb_manchon();",
+     "mat": "caoutchouc",
+     "explode": [
+      -30,
+      -40,
+      30
+     ],
+     "label": "Manchon de raccordement et colliers"
+    }
+   ]
+  },
+  {
+   "id": "module",
+   "num": 3,
+   "libelle": "Unité d'alimentation en carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
+   "sous_familles": [
+    "Module de jauge complet (essence, sans retour)",
+    "Module de jauge diesel (avec retour)",
+    "Pompe seule",
+    "Jauge seule"
+   ],
+   "precision": "Pompe électrique 3 à 6 bar, bol, jauge à flotteur et crépine ; filtre parfois intégré. Modèle représenté : module complet essence",
+   "qte": "1",
+   "position": "Lobe droit du réservoir, sous la banquette arrière",
+   "conseil": "Accès par la trappe sous la banquette sur beaucoup de modèles ; bague et joint neufs, réservoir au quart plein au plus, batterie débranchée, sans source d'ignition.",
+   "associees": [
+    "bague",
+    "joint_module",
+    "reservoir",
+    "conduites"
+   ],
+   "explode": [
+    0,
+    0,
+    340
+   ],
+   "geo": [
+    {
+     "call": "crb_module_platine();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "crb_module_bol();",
+     "mat": "circuit_carburant_pom"
+    },
+    {
+     "call": "crb_module_jauge();",
+     "mat": "acier"
+    },
+    {
+     "call": "crb_module_crepine();",
+     "mat": "circuit_carburant_crepine"
+    }
+   ]
+  },
+  {
+   "id": "bague",
+   "num": 4,
+   "libelle": "Bague de serrage, unité d'alimentation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc, parfois avec le module",
+   "sous_familles": [
+    "Bague crantée acier",
+    "Bague vissée plastique"
+   ],
+   "precision": "Bague à crans ou vissée, Ø 150 à 170 mm",
+   "qte": "1",
+   "position": "Col du réservoir, sur la platine du module",
+   "conseil": "À remplacer avec le module ou le joint ; serrer à l'outil adapté, jamais au marteau.",
+   "associees": [
+    "module",
+    "joint_module"
+   ],
+   "explode": [
+    0,
+    0,
+    105
+   ],
+   "geo": [
+    {
+     "call": "crb_bague();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "joint_module",
+   "num": 5,
+   "libelle": "Joint, unité d'alimentation en carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec le module) ou réseau constructeur",
+   "sous_familles": [
+    "Joint torique",
+    "Joint plat"
+   ],
+   "precision": "Joint torique fluorocarbone Ø 120 à 130 mm",
+   "qte": "1",
+   "position": "Entre col du réservoir et platine du module",
+   "conseil": "Toujours neuf à chaque ouverture : un joint écrasé fuit en vapeurs.",
+   "associees": [
+    "module",
+    "bague"
+   ],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "crb_joint_module();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "soupape_ventilation",
+   "num": 6,
+   "libelle": "Soupape de ventilation, réservoir de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur, parfois intégrée au réservoir ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Soupape anti-retournement",
+    "Soupape de limitation de remplissage"
+   ],
+   "precision": "Clapet à flotteur sur le dessus du réservoir, embout Ø 8 vers le canister",
+   "qte": "1",
+   "position": "Lobe gauche du réservoir",
+   "conseil": "Arrêts prématurés au remplissage ou odeur de carburant : contrôler cette soupape et la durite vers le canister.",
+   "associees": [
+    "canister",
+    "durites_vapeur"
+   ],
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "crb_soupape_ventilation();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "canister",
+   "num": 7,
+   "libelle": "Filtre à charbon actif, aération du réservoir",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Canister (essence)",
+    "Absent en diesel"
+   ],
+   "precision": "Boîtier plastique de charbon actif, 0,8 à 2 L, 3 embouts (réservoir, purge vers le moteur, atmosphère)",
+   "qte": "1",
+   "position": "À côté du réservoir ou dans le passage de roue arrière (variable)",
+   "conseil": "Ne pas trop remplir le réservoir (essence liquide dans le canister) ; vérifier les durites avant de remplacer.",
+   "associees": [
+    "electrovanne_purge",
+    "durites_vapeur",
+    "soupape_ventilation"
+   ],
+   "explode": [
+    0,
+    -160,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_canister();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "durites_vapeur",
+   "num": 8,
+   "libelle": "Durite, aération du réservoir",
+   "vendable": true,
+   "canal": "Réseau constructeur (durites formées) ; tuyau au mètre en rechange indépendante",
+   "sous_familles": [
+    "Réservoir → canister",
+    "Canister → atmosphère"
+   ],
+   "precision": "Tube PA ou caoutchouc Ø intérieur 8 à 10",
+   "qte": "2",
+   "position": "Dessus du réservoir, canister",
+   "conseil": "Une durite fendue suffit à allumer le voyant (fuite du circuit d'évaporation).",
+   "associees": [
+    "canister",
+    "soupape_ventilation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_durite_vapeur();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      -60,
+      60
+     ],
+     "label": "Durites de vapeur"
+    }
+   ]
+  },
+  {
+   "id": "conduites",
+   "num": 9,
+   "libelle": "Conduite de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
+   "sous_familles": [
+    "Conduite d'alimentation",
+    "Conduite de purge (canister → moteur)",
+    "Conduite de retour (diesel)"
+   ],
+   "precision": "Tubes PA12 Ø 8 à 10 à raccords encliquetables, clipsés le long du plancher",
+   "qte": "2",
+   "position": "Réservoir et canister → compartiment moteur, le long du plancher",
+   "conseil": "Raccords rapides : changer la bague de verrouillage si elle a servi ; dépressuriser avant ouverture.",
+   "associees": [
+    "module",
+    "canister",
+    "electrovanne_purge"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_conduites();",
+     "mat": "plastique_noir",
+     "label": "Conduites d'alimentation et de purge"
+    },
+    {
+     "call": "crb_raccords();",
+     "mat": "circuit_carburant_raccord",
+     "label": "Conduites d'alimentation et de purge"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_purge",
+   "num": 10,
+   "libelle": "Valve, filtre à charbon actif",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Électrovanne de purge (essence)"
+   ],
+   "precision": "Électrovanne 12 V à rapport cyclique, embouts Ø 8, connecteur 2 broches",
+   "qte": "1",
+   "position": "Compartiment moteur, près du collecteur d'admission",
+   "conseil": "Bloquée ouverte : ralenti instable et démarrage difficile après le plein. Respecter le sens (flèche).",
+   "associees": [
+    "canister",
+    "conduites"
+   ],
+   "explode": [
+    -110,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "crb_electrovanne_purge();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "sangles",
+   "num": 11,
+   "libelle": "Sangle de réservoir",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Sangle acier",
+    "Berceau de réservoir"
+   ],
+   "precision": "Feuillard acier galvanisé 30 à 40 mm, 2 vis par sangle",
+   "qte": "2 sangles + 4 vis",
+   "position": "Sous le réservoir, vissées au plancher",
+   "conseil": "Soutenir le réservoir au cric avant de déposer les sangles ; une sangle corrodée laisse le réservoir bouger et fatigue goulotte et conduites.",
+   "associees": [
+    "reservoir"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_sangles();",
+     "mat": "circuit_carburant_metal",
+     "explode": [
+      0,
+      0,
+      -190
+     ],
+     "label": "Sangles"
+    },
+    {
+     "call": "crb_sangles_vis();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      -120
+     ],
+     "label": "Vis de sangle"
+    }
+   ]
+  },
+  {
+   "id": "reservoir",
+   "num": 12,
+   "libelle": "Réservoir de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Réservoir PEHD à selle",
+    "Réservoir acier",
+    "Réservoir diesel (avec module et retour)"
+   ],
+   "precision": "PEHD multicouche, 40 à 55 L selon modèle, forme à selle au-dessus du tunnel. Modèle représenté : PEHD à selle",
+   "qte": "1",
+   "position": "Sous la banquette arrière, devant l'essieu arrière",
+   "conseil": "Vidanger avant dépose ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir.",
+   "associees": [
+    "sangles",
+    "module",
+    "goulotte",
+    "soupape_ventilation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_reservoir();",
+     "mat": "circuit_carburant_pehd"
+    },
+    {
+     "call": "crb_reservoir_details();",
+     "mat": "circuit_carburant_pehd"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 13,
+   "libelle": "Compartiment moteur et essieu arrière (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés, compartiment moteur rapproché",
+   "position": "Véhicule",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "crb_contexte_moteur();",
+     "mat": "circuit_carburant_contexte"
+    },
+    {
+     "call": "crb_contexte_essieu();",
+     "mat": "circuit_carburant_contexte"
+    }
+   ]
+  }
+ ]
+}

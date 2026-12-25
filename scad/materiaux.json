@@ -1,0 +1,138 @@
+{
+ "acier_forge": {
+  "color": [
+   0.4,
+   0.41,
+   0.43
+  ],
+  "metalness": 1.0,
+  "roughness": 0.48
+ },
+ "acier_poli": {
+  "color": [
+   0.86,
+   0.86,
+   0.88
+  ],
+  "metalness": 1.0,
+  "roughness": 0.12
+ },
+ "acier": {
+  "color": [
+   0.64,
+   0.64,
+   0.66
+  ],
+  "metalness": 1.0,
+  "roughness": 0.3
+ },
+ "acier_noir": {
+  "color": [
+   0.07,
+   0.07,
+   0.08
+  ],
+  "metalness": 0.6,
+  "roughness": 0.4
+ },
+ "alu_piston": {
+  "color": [
+   0.8,
+   0.8,
+   0.78
+  ],
+  "metalness": 1.0,
+  "roughness": 0.38
+ },
+ "coussinet": {
+  "color": [
+   0.82,
+   0.68,
+   0.46
+  ],
+  "metalness": 1.0,
+  "roughness": 0.25
+ },
+ "bronze": {
+  "color": [
+   0.7,
+   0.5,
+   0.3
+  ],
+  "metalness": 1.0,
+  "roughness": 0.35
+ },
+ "fonte": {
+  "color": [
+   0.28,
+   0.28,
+   0.29
+  ],
+  "metalness": 0.8,
+  "roughness": 0.62
+ },
+ "fonte_usinee": {
+  "color": [
+   0.72,
+   0.72,
+   0.74
+  ],
+  "metalness": 1.0,
+  "roughness": 0.22
+ },
+ "caoutchouc": {
+  "color": [
+   0.035,
+   0.035,
+   0.035
+  ],
+  "metalness": 0.0,
+  "roughness": 0.85
+ },
+ "alu_fonderie": {
+  "color": [
+   0.74,
+   0.74,
+   0.72
+  ],
+  "metalness": 1.0,
+  "roughness": 0.52
+ },
+ "plastique_noir": {
+  "color": [
+   0.03,
+   0.03,
+   0.032
+  ],
+  "metalness": 0.0,
+  "roughness": 0.55
+ },
+ "ceramique": {
+  "color": [
+   0.93,
+   0.93,
+   0.9
+  ],
+  "metalness": 0.0,
+  "roughness": 0.22,
+  "clearcoat": 0.5
+ },
+ "joint_metal": {
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "metalness": 1.0,
+  "roughness": 0.35
+ },
+ "graphite": {
+  "color": [
+   0.1,
+   0.1,
+   0.11
+  ],
+  "metalness": 0.2,
+  "roughness": 0.72
+ }
+}

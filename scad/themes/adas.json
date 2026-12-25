@@ -1,0 +1,1349 @@
+{
+ "id": "adas",
+ "titre": "Aides à la conduite : architecture et calibrage",
+ "scad": "adas.scad",
+ "camera": [
+  0.3,
+  -0.85,
+  0.6
+ ],
+ "materiaux": {
+  "adas_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.22
+  },
+  "adas_pneu": {
+   "color": [
+    0.1,
+    0.1,
+    0.105
+   ],
+   "metalness": 0,
+   "roughness": 0.9,
+   "opacity": 0.5
+  },
+  "adas_jante": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.8,
+   "roughness": 0.4,
+   "opacity": 0.5
+  },
+  "adas_vitre": {
+   "color": [
+    0.62,
+    0.74,
+    0.8
+   ],
+   "metalness": 0.1,
+   "roughness": 0.05,
+   "opacity": 0.28
+  },
+  "adas_carte": {
+   "color": [
+    0.04,
+    0.28,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "adas_composant": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "adas_embase": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "adas_fiche": {
+   "color": [
+    0.2,
+    0.42,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "adas_gaine": {
+   "color": [
+    0.95,
+    0.5,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "adas_gaine_b": {
+   "color": [
+    0.1,
+    0.45,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "adas_coque": {
+   "color": [
+    0.11,
+    0.11,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "adas_radome": {
+   "color": [
+    0.2,
+    0.22,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "adas_objectif": {
+   "color": [
+    0.02,
+    0.02,
+    0.03
+   ],
+   "metalness": 0.2,
+   "roughness": 0.08
+  },
+  "adas_noir_mat": {
+   "color": [
+    0.03,
+    0.03,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "adas_blanc": {
+   "color": [
+    0.95,
+    0.95,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "adas_cadre": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "adas_tapis": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  }
+ },
+ "sources": [
+  "https://www.fiev.fr/media/2023/11/ADAS-Bonnes_pratiques_EGEA-VF.pdf",
+  "https://a.storyblok.com/f/332646/x/ebb81abb2d/adas-raisons-de-calibrage.pdf",
+  "https://www.fiducial.fr/Automobile-Motocycle-et-Machinisme-Agricole/Logiciel-et-DMS-pour-garage-mecanique/Glossaire/Definition-qu-est-ce-que-la-calibration-ADAS",
+  "https://www.vroomly.com/blog/adas-pourquoi-le-calibrage-est-devenu-letape-incontournable-de-la-reparation-automobile/",
+  "https://rts.i-car.com/crn-461.html",
+  "https://rts.i-car.com/crn-474.html",
+  "https://rts.i-car.com/calv-2223.html",
+  "https://rts.i-car.com/calv-3533.html",
+  "https://www.snapon.com/EN/US/Diagnostics/News-Center/Blind-Spot-Radar-Calibration-Post-Collision",
+  "https://www.theimi.org.uk/industry-latest/motorpro/post-repair-adas-calibration-new-code-practice",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3B58243E-5655-4F56-9D8F-0CDAACAF9BA8.html",
+  "docs/pieces_electrique_et_electronique.md §3.3"
+ ],
+ "pieces": [
+  {
+   "id": "radar_avant",
+   "num": 1,
+   "libelle": "Capteur radar avant (aide à la conduite)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage avec outil de diagnostic",
+   "sous_familles": [
+    "Radar longue portée",
+    "Radar moyenne portée",
+    "Support de radar"
+   ],
+   "precision": "Mesure la distance et la vitesse de ce qui précède : régulateur adaptatif, freinage d'urgence ; modèle représenté : radar central sur support, trois vis de réglage",
+   "qte": "1",
+   "position": "Derrière le pare-chocs ou la calandre, dans l'axe",
+   "conseil": "CALIBRAGE : obligatoire en règle générale après remplacement du radar ; souvent demandé aussi après sa dépose, celle du support, du pare-chocs ou de la calandre, et après un choc ou une réparation de structure. Méthode : réglage statique en atelier face à un réflecteur, suivi sur beaucoup de véhicules d'un roulage. Pare-chocs : pas plus de 150 µm de peinture devant un module radar, ni mastic, ni réparation plastique à moins de 25 cm, aucun autocollant métallique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "radar_angle",
+    "calculateur_adas",
+    "materiel_calibrage"
+   ],
+   "explode": [
+    0,
+    0,
+    -260
+   ],
+   "geo": [
+    {
+     "call": "ad_radar_corps();",
+     "mat": "alu_fonderie",
+     "label": "Radar",
+     "explode": [
+      0,
+      0,
+      -260
+     ]
+    },
+    {
+     "call": "ad_radar_radome();",
+     "mat": "adas_radome",
+     "label": "Radar",
+     "explode": [
+      0,
+      0,
+      -260
+     ]
+    },
+    {
+     "call": "ad_radar_embase();",
+     "mat": "adas_embase",
+     "label": "Radar",
+     "explode": [
+      0,
+      0,
+      -260
+     ]
+    },
+    {
+     "call": "ad_radar_vis_reglage();",
+     "mat": "acier",
+     "label": "Vis de réglage de l'orientation",
+     "explode": [
+      60,
+      0,
+      -260
+     ]
+    },
+    {
+     "call": "ad_radar_support();",
+     "mat": "acier_noir",
+     "label": "Support et vis sur la poutre",
+     "explode": [
+      -40,
+      0,
+      -140
+     ]
+    },
+    {
+     "call": "ad_radar_support_vis();",
+     "mat": "acier",
+     "label": "Support et vis sur la poutre",
+     "explode": [
+      10,
+      0,
+      -140
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camera_pare_brise",
+   "num": 2,
+   "libelle": "Caméra de pare-brise (aide à la conduite)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage avec outil de diagnostic",
+   "sous_familles": [
+    "À un objectif",
+    "À deux objectifs (stéréoscopique)",
+    "À trois objectifs"
+   ],
+   "precision": "Lit marquages, panneaux, véhicules et piétons : maintien de voie, freinage d'urgence, feux de route automatiques ; modèle représenté : caméra à un objectif, montée sur tourillons",
+   "qte": "1",
+   "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
+   "conseil": "CALIBRAGE : après remplacement de la caméra ou du pare-brise, après sa dépose, et souvent après un réglage de géométrie ou un changement de hauteur de caisse. Statique (mire devant le véhicule), dynamique (roulage de 5 à 30 minutes sur route bien marquée, sans pluie ni neige) ou les deux : le constructeur impose la méthode, elles ne se remplacent pas. Conditions : pneus à la bonne pression, caisse à hauteur, direction droite, pare-brise propre. Compter de 15 minutes à plus d'une heure. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "pare_brise",
+    "calculateur_adas",
+    "materiel_calibrage"
+   ],
+   "explode": [
+    -110,
+    0,
+    -220
+   ],
+   "geo": [
+    {
+     "call": "ad_cam_corps();",
+     "mat": "alu_fonderie",
+     "label": "Caméra",
+     "explode": [
+      -110,
+      0,
+      -220
+     ]
+    },
+    {
+     "call": "ad_cam_objectif();",
+     "mat": "adas_objectif",
+     "label": "Caméra",
+     "explode": [
+      -110,
+      0,
+      -220
+     ]
+    },
+    {
+     "call": "ad_cam_embase();",
+     "mat": "adas_embase",
+     "label": "Caméra",
+     "explode": [
+      -110,
+      0,
+      -220
+     ]
+    },
+    {
+     "call": "ad_cam_pare_soleil();",
+     "mat": "adas_noir_mat",
+     "label": "Pare-soleil anti-reflet",
+     "explode": [
+      -30,
+      0,
+      -110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pare_brise",
+   "num": 3,
+   "libelle": "Pare-brise avec support de caméra",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur ; calibrage de la caméra après la pose",
+   "sous_familles": [
+    "Avec support de caméra",
+    "Avec capteur de pluie",
+    "Chauffant ou acoustique"
+   ],
+   "precision": "Vitrage feuilleté, support de caméra collé en usine ; modèle représenté : support à deux flasques",
+   "qte": "1",
+   "position": "Avant de l'habitacle",
+   "conseil": "Commander le vitrage prévu pour la caméra : la qualité optique devant l'objectif compte. Calibrer la caméra après la pose, une fois le temps minimal de séchage de la colle atteint. Prévenir le client par écrit que les aides ne sont pas fiables avant le calibrage ; remettre le certificat de calibrage et en garder une copie.",
+   "associees": [
+    "camera_pare_brise",
+    "materiel_calibrage"
+   ],
+   "explode": [
+    102.8,
+    0,
+    205.6
+   ],
+   "geo": [
+    {
+     "call": "cpv_pare_brise();",
+     "mat": "adas_vitre",
+     "label": "Vitrage",
+     "explode": [
+      102.8,
+      0,
+      205.6
+     ]
+    },
+    {
+     "call": "ad_cam_support();",
+     "mat": "acier_noir",
+     "label": "Support collé (livré avec le vitrage)",
+     "explode": [
+      76.0,
+      0,
+      152.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radar_angle",
+   "num": 4,
+   "libelle": "Capteur radar d'angle (angle mort, trafic transversal)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage ou contrôle avec outil de diagnostic",
+   "sous_familles": [
+    "Radar d'angle arrière",
+    "Radar d'angle avant",
+    "Support de radar d'angle"
+   ],
+   "precision": "Surveille les côtés et l'arrière : angle mort, changement de voie, sortie de stationnement ; modèle représenté : quatre radars, deux à l'avant et deux à l'arrière",
+   "qte": "2 (arrière) ou 4",
+   "position": "Derrière les angles des pare-chocs",
+   "conseil": "CALIBRAGE : variable. Certains constructeurs l'imposent après dépose ou remplacement ; d'autres demandent seulement un contrôle de fonctionnement. Méthode : cible placée d'après des repères de caisse reportés au sol, puis outil de diagnostic. Mêmes règles de peinture que le radar avant. Cas relevé : un autocollant métallique à l'intérieur du pare-chocs faisait échouer le calibrage. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "radar_avant",
+    "calculateur_adas",
+    "materiel_calibrage"
+   ],
+   "explode": [
+    130,
+    170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ad_cote(1) ad_pose_av() ad_angle_corps();",
+     "mat": "alu_fonderie",
+     "label": "Radar d'angle avant gauche",
+     "explode": [
+      130,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_av() ad_angle_corps();",
+     "mat": "alu_fonderie",
+     "label": "Radar d'angle avant droit",
+     "explode": [
+      130,
+      -170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_av() ad_angle_radome();",
+     "mat": "adas_radome",
+     "label": "Radar d'angle avant gauche",
+     "explode": [
+      130,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_av() ad_angle_radome();",
+     "mat": "adas_radome",
+     "label": "Radar d'angle avant droit",
+     "explode": [
+      130,
+      -170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_av() ad_angle_embase();",
+     "mat": "adas_embase",
+     "label": "Radar d'angle avant gauche",
+     "explode": [
+      130,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_av() ad_angle_embase();",
+     "mat": "adas_embase",
+     "label": "Radar d'angle avant droit",
+     "explode": [
+      130,
+      -170,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_av() ad_angle_vis();",
+     "mat": "acier",
+     "label": "Vis du radar d'angle avant gauche",
+     "explode": [
+      185,
+      225,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_av() ad_angle_vis();",
+     "mat": "acier",
+     "label": "Vis du radar d'angle avant droit",
+     "explode": [
+      185,
+      -225,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_angle_support_av();",
+     "mat": "acier_noir",
+     "label": "Support avant gauche",
+     "explode": [
+      0,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_angle_support_av();",
+     "mat": "acier_noir",
+     "label": "Support avant droit",
+     "explode": [
+      0,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_angle_support_av_vis();",
+     "mat": "acier",
+     "label": "Support avant gauche",
+     "explode": [
+      45,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_angle_support_av_vis();",
+     "mat": "acier",
+     "label": "Support avant droit",
+     "explode": [
+      45,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_ar() ad_angle_corps();",
+     "mat": "alu_fonderie",
+     "label": "Radar d'angle arrière gauche",
+     "explode": [
+      -150,
+      200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_ar() ad_angle_corps();",
+     "mat": "alu_fonderie",
+     "label": "Radar d'angle arrière droit",
+     "explode": [
+      -150,
+      -200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_ar() ad_angle_radome();",
+     "mat": "adas_radome",
+     "label": "Radar d'angle arrière gauche",
+     "explode": [
+      -150,
+      200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_ar() ad_angle_radome();",
+     "mat": "adas_radome",
+     "label": "Radar d'angle arrière droit",
+     "explode": [
+      -150,
+      -200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_ar() ad_angle_embase();",
+     "mat": "adas_embase",
+     "label": "Radar d'angle arrière gauche",
+     "explode": [
+      -150,
+      200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_ar() ad_angle_embase();",
+     "mat": "adas_embase",
+     "label": "Radar d'angle arrière droit",
+     "explode": [
+      -150,
+      -200,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_ar() ad_angle_vis();",
+     "mat": "acier",
+     "label": "Vis du radar d'angle arrière gauche",
+     "explode": [
+      -205,
+      255,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_ar() ad_angle_vis();",
+     "mat": "acier",
+     "label": "Vis du radar d'angle arrière droit",
+     "explode": [
+      -205,
+      -255,
+      0
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_angle_support_ar();",
+     "mat": "acier_noir",
+     "label": "Support arrière gauche",
+     "explode": [
+      30,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_angle_support_ar();",
+     "mat": "acier_noir",
+     "label": "Support arrière droit",
+     "explode": [
+      30,
+      0,
+      115
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_angle_support_ar_vis();",
+     "mat": "acier",
+     "label": "Support arrière gauche",
+     "explode": [
+      30,
+      0,
+      155
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_angle_support_ar_vis();",
+     "mat": "acier",
+     "label": "Support arrière droit",
+     "explode": [
+      30,
+      0,
+      155
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_ultrasons",
+   "num": 5,
+   "libelle": "Capteur à ultrasons (aide au stationnement)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Capteur droit",
+    "Capteur coudé",
+    "Support à coller"
+   ],
+   "precision": "Mesure les obstacles proches ; modèle représenté : quatre capteurs à l'avant, quatre à l'arrière. Détail du montage : vue Capteurs du véhicule",
+   "qte": "4 à 12",
+   "position": "Pare-chocs, parfois bas d'aile",
+   "conseil": "CALIBRAGE : le plus souvent inutile. La plupart des constructeurs demandent seulement un essai du système avec des objets placés devant les capteurs ; quelques-uns imposent un calibrage ou un apprentissage au diagnostic. À prévoir après dépose du pare-chocs, d'un capteur ou après un choc. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_adas",
+    "camera_peripherique"
+   ],
+   "explode": [
+    200,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpv_pdc(true);",
+     "mat": "adas_coque",
+     "label": "Capteurs avant",
+     "explode": [
+      200,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cpv_pdc(false);",
+     "mat": "adas_coque",
+     "label": "Capteurs arrière",
+     "explode": [
+      -200,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cpv_pdc_supports(true);",
+     "mat": "acier_noir",
+     "label": "Supports collés au pare-chocs avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "cpv_pdc_supports(false);",
+     "mat": "acier_noir",
+     "label": "Supports collés au pare-chocs arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camera_peripherique",
+   "num": 6,
+   "libelle": "Caméra de vision périphérique",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage avec outil de diagnostic",
+   "sous_familles": [
+    "Caméra de calandre",
+    "Caméra de rétroviseur",
+    "Caméra arrière"
+   ],
+   "precision": "Quatre images grand angle assemblées en une vue de dessus ; modèle représenté : calandre, deux rétroviseurs, arrière",
+   "qte": "4",
+   "position": "Calandre, sous les rétroviseurs extérieurs, hayon",
+   "conseil": "CALIBRAGE : nécessaire après remplacement d'une caméra, ou dépose de la pièce qui la porte (calandre, rétroviseur, porte, pare-chocs), et après remplacement du calculateur. Méthode : en général statique, grands tapis à motifs posés à plat autour du véhicule ; parfois roulage lent. Avant de commander un rétroviseur, vérifier s'il contient une caméra. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_adas",
+    "materiel_calibrage",
+    "capteur_ultrasons"
+   ],
+   "explode": [
+    230,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "ad_vue_av() ad_vue(4);",
+     "mat": "adas_coque",
+     "label": "Caméra avant",
+     "explode": [
+      230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_av() ad_vue_lentille(4);",
+     "mat": "adas_objectif",
+     "label": "Caméra avant",
+     "explode": [
+      230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_av() ad_vue_embase();",
+     "mat": "adas_embase",
+     "label": "Caméra avant",
+     "explode": [
+      230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_ar() ad_vue(4);",
+     "mat": "adas_coque",
+     "label": "Caméra arrière",
+     "explode": [
+      -230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_ar() ad_vue_lentille(4);",
+     "mat": "adas_objectif",
+     "label": "Caméra arrière",
+     "explode": [
+      -230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_ar() ad_vue_embase();",
+     "mat": "adas_embase",
+     "label": "Caméra arrière",
+     "explode": [
+      -230,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_vue_re() ad_vue(3);",
+     "mat": "adas_coque",
+     "label": "Caméra de rétroviseur gauche",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_vue_re() ad_vue(3);",
+     "mat": "adas_coque",
+     "label": "Caméra de rétroviseur droit",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_vue_re() ad_vue_lentille(3);",
+     "mat": "adas_objectif",
+     "label": "Caméra de rétroviseur gauche",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_vue_re() ad_vue_lentille(3);",
+     "mat": "adas_objectif",
+     "label": "Caméra de rétroviseur droit",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_vue_re() ad_vue_embase();",
+     "mat": "adas_embase",
+     "label": "Caméra de rétroviseur gauche",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_vue_re() ad_vue_embase();",
+     "mat": "adas_embase",
+     "label": "Caméra de rétroviseur droit",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calculateur_adas",
+   "num": 7,
+   "libelle": "Calculateur d'aide à la conduite",
+   "vendable": true,
+   "canal": "Réseau constructeur ; programmation puis calibrage",
+   "sous_familles": [
+    "Calculateur central",
+    "Calculateur de vision périphérique",
+    "Fonction intégrée à la caméra ou au radar"
+   ],
+   "precision": "Réunit les informations des radars, caméras et capteurs, puis agit sur freins, direction et affichage ; modèle représenté : calculateur central. Sur d'autres véhicules, la fonction est répartie dans la caméra et le radar",
+   "qte": "0 ou 1",
+   "position": "Variable : sous un siège, derrière la planche ou dans le coffre",
+   "conseil": "Échange : neuf du réseau, à programmer avec l'outil du constructeur. CALIBRAGE : un calibrage peut être nécessaire après remplacement ou mise à jour du calculateur. Les caméras de vision périphérique sont à recalibrer après son remplacement chez certains constructeurs. Échange standard et réparation : à vérifier dans la documentation du constructeur. Lire les défauts de tous les calculateurs avant et après l'intervention.",
+   "associees": [
+    "radar_avant",
+    "camera_pare_brise",
+    "camera_peripherique",
+    "connecteurs"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "ad_calc_boitier();",
+     "mat": "alu_fonderie",
+     "label": "Boîtier",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "ad_calc_carte();",
+     "mat": "adas_carte",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      215
+     ]
+    },
+    {
+     "call": "ad_calc_embases();",
+     "mat": "adas_embase",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      215
+     ]
+    },
+    {
+     "call": "ad_calc_composants();",
+     "mat": "adas_composant",
+     "label": "Carte électronique (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      215
+     ]
+    },
+    {
+     "call": "ad_calc_couvercle();",
+     "mat": "alu_fonderie",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      310
+     ]
+    },
+    {
+     "call": "ad_calc_vis_couvercle();",
+     "mat": "acier_noir",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      345
+     ]
+    },
+    {
+     "call": "ad_calc_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "connecteurs",
+   "num": 8,
+   "libelle": "Connecteur (kit de réparation de câble)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kits) ou réseau constructeur",
+   "sous_familles": [
+    "Fiche étanche de capteur",
+    "Fiche de caméra",
+    "Faisceau de pare-chocs"
+   ],
+   "precision": "Fiches étanches à languette dans les pare-chocs, fiches de données pour les caméras",
+   "qte": "1 par capteur",
+   "position": "Sur chaque capteur",
+   "conseil": "Réparation : raccord neuf, épissures à plus de 100 mm du connecteur, deux au plus sur un circuit de sécurité. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "associees": [
+    "faisceau"
+   ],
+   "explode": [
+    110,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "ad_calc_fiches();",
+     "mat": "adas_fiche",
+     "label": "Fiches du calculateur",
+     "explode": [
+      110,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "ad_radar_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche du radar avant",
+     "explode": [
+      0,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ad_cam_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche de la caméra de pare-brise",
+     "explode": [
+      -190,
+      0,
+      -180
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_av() ad_angle_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche du radar d'angle avant gauche",
+     "explode": [
+      130,
+      170,
+      -70
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_av() ad_angle_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche du radar d'angle avant droit",
+     "explode": [
+      130,
+      -170,
+      -70
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_pose_ar() ad_angle_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche du radar d'angle arrière gauche",
+     "explode": [
+      -150,
+      200,
+      -70
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_pose_ar() ad_angle_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche du radar d'angle arrière droit",
+     "explode": [
+      -150,
+      -200,
+      -70
+     ]
+    },
+    {
+     "call": "ad_pdc_fiches(true);",
+     "mat": "adas_fiche",
+     "label": "Fiches des capteurs avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ad_pdc_fiches(false);",
+     "mat": "adas_fiche",
+     "label": "Fiches des capteurs arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ad_vue_av() ad_vue_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche de la caméra avant",
+     "explode": [
+      150,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_vue_ar() ad_vue_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche de la caméra arrière",
+     "explode": [
+      -150,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "ad_cote(1) ad_vue_re() ad_vue_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche de caméra de rétroviseur gauche",
+     "explode": [
+      0,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "ad_cote(-1) ad_vue_re() ad_vue_fiche();",
+     "mat": "adas_fiche",
+     "label": "Fiche de caméra de rétroviseur droit",
+     "explode": [
+      0,
+      0,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau",
+   "num": 9,
+   "libelle": "Faisceau de câbles, aides à la conduite",
+   "vendable": true,
+   "canal": "Réseau constructeur ; faisceaux de pare-chocs et kits en rechange indépendante selon le véhicule",
+   "sous_familles": [
+    "Faisceau de pare-chocs avant",
+    "Faisceau de pare-chocs arrière",
+    "Câble de caméra"
+   ],
+   "precision": "Architecture en étoile autour du calculateur : une branche avant, une branche arrière, une branche habitacle ; modèle représenté : tracé simplifié",
+   "qte": "1 par zone",
+   "position": "Pare-chocs, plancher, montants, portes",
+   "conseil": "Lire les défauts avant et après l'intervention. Échange standard : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "connecteurs",
+    "calculateur_adas"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ad_faisceau_av();",
+     "mat": "adas_gaine",
+     "label": "Branche avant (radars, ultrasons, caméra avant)"
+    },
+    {
+     "call": "ad_derivations_av();",
+     "mat": "adas_gaine",
+     "label": "Branche avant (radars, ultrasons, caméra avant)"
+    },
+    {
+     "call": "ad_derivation_angle_av(1);",
+     "mat": "adas_gaine",
+     "label": "Branche avant (radars, ultrasons, caméra avant)"
+    },
+    {
+     "call": "ad_derivation_angle_av(-1);",
+     "mat": "adas_gaine",
+     "label": "Branche avant (radars, ultrasons, caméra avant)"
+    },
+    {
+     "call": "ad_faisceau_ar();",
+     "mat": "adas_gaine",
+     "label": "Branche arrière (radars, ultrasons, caméra arrière)"
+    },
+    {
+     "call": "ad_derivations_ar();",
+     "mat": "adas_gaine",
+     "label": "Branche arrière (radars, ultrasons, caméra arrière)"
+    },
+    {
+     "call": "ad_faisceau_hab();",
+     "mat": "adas_gaine_b",
+     "label": "Branche habitacle (caméra, rétroviseurs)"
+    },
+    {
+     "call": "ad_derivation_camera();",
+     "mat": "adas_gaine_b",
+     "label": "Branche habitacle (caméra, rétroviseurs)"
+    },
+    {
+     "call": "ad_derivation_retro(1);",
+     "mat": "adas_gaine_b",
+     "label": "Branche habitacle (caméra, rétroviseurs)"
+    },
+    {
+     "call": "ad_derivation_retro(-1);",
+     "mat": "adas_gaine_b",
+     "label": "Branche habitacle (caméra, rétroviseurs)"
+    }
+   ]
+  },
+  {
+   "id": "materiel_calibrage",
+   "num": 10,
+   "libelle": "Matériel de calibrage (équipement d'atelier)",
+   "vendable": false,
+   "sous_familles": [
+    "Mires de caméra",
+    "Réflecteur ou simulateur de radar",
+    "Tapis de vision périphérique",
+    "Portique réglable"
+   ],
+   "precision": "N'est pas sur le véhicule : montré à l'éclaté seulement. Mire de caméra, réflecteur de radar, tapis à motifs, avec outil de diagnostic et visée laser ; distances raccourcies sur la vue",
+   "qte": "1 jeu par atelier",
+   "position": "Autour du véhicule, en atelier",
+   "conseil": "Conditions d'un calibrage statique : sol plan, lumière sans éblouissement, pas d'objet métallique autour de la cible radar, portique aligné sur l'axe de poussée du véhicule (géométrie à contrôler avant). Dimensions, hauteur et distance des cibles : celles du constructeur. Opérateur formé ; imprimer le certificat de calibrage.",
+   "associees": [
+    "radar_avant",
+    "camera_pare_brise",
+    "camera_peripherique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ad_mire_cadre();",
+     "mat": "adas_cadre",
+     "label": "Mire de caméra sur portique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ad_mire_motif();",
+     "mat": "adas_noir_mat",
+     "label": "Mire de caméra sur portique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ad_reflecteur();",
+     "mat": "alu_fonderie",
+     "label": "Réflecteur pour le radar avant",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ad_tapis();",
+     "mat": "adas_tapis",
+     "label": "Tapis à motifs pour la vision périphérique (un côté)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ad_tapis_motif();",
+     "mat": "adas_noir_mat",
+     "label": "Tapis à motifs pour la vision périphérique (un côté)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 11,
+   "libelle": "Caisse, pare-chocs, rétroviseurs et roues (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés",
+   "qte": "1",
+   "position": "Véhicule",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ad_plancher();",
+     "mat": "adas_contexte",
+     "label": "Plancher, tablier et poutre avant"
+    },
+    {
+     "call": "ad_pare_chocs(true);",
+     "mat": "adas_contexte",
+     "label": "Pare-chocs avant et arrière"
+    },
+    {
+     "call": "ad_pare_chocs(false);",
+     "mat": "adas_contexte",
+     "label": "Pare-chocs avant et arrière"
+    },
+    {
+     "call": "ad_flancs();",
+     "mat": "adas_contexte",
+     "label": "Portes et rétroviseurs"
+    },
+    {
+     "call": "ad_cote(1) ad_retroviseur();",
+     "mat": "adas_contexte",
+     "label": "Portes et rétroviseurs"
+    },
+    {
+     "call": "ad_cote(-1) ad_retroviseur();",
+     "mat": "adas_contexte",
+     "label": "Portes et rétroviseurs"
+    },
+    {
+     "call": "ad_essieux();",
+     "mat": "adas_contexte",
+     "label": "Roues"
+    },
+    {
+     "call": "cpv_pneus();",
+     "mat": "adas_pneu",
+     "label": "Roues"
+    },
+    {
+     "call": "cpv_jantes();",
+     "mat": "adas_jante",
+     "label": "Roues"
+    }
+   ]
+  }
+ ]
+}

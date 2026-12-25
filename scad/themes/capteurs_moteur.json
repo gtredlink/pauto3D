@@ -1,0 +1,794 @@
+{
+ "id": "capteurs_moteur",
+ "titre": "Capteurs de gestion moteur (implantation)",
+ "scad": "capteurs_moteur.scad",
+ "camera": [
+  0.62,
+  -0.78,
+  0.5
+ ],
+ "materiaux": {
+  "capteurs_moteur_contexte": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "capteurs_moteur_metal_contexte": {
+   "color": [
+    0.55,
+    0.56,
+    0.58
+   ],
+   "metalness": 0.5,
+   "roughness": 0.45,
+   "opacity": 0.5
+  },
+  "capteurs_moteur_admission": {
+   "color": [
+    0.16,
+    0.17,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.7,
+   "opacity": 0.4
+  },
+  "capteurs_moteur_echappement": {
+   "color": [
+    0.45,
+    0.36,
+    0.3
+   ],
+   "metalness": 0.4,
+   "roughness": 0.6,
+   "opacity": 0.4
+  },
+  "capteurs_moteur_tablier": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.3,
+   "roughness": 0.6,
+   "opacity": 0.25
+  }
+ },
+ "sources": [
+  "https://www.hella.com/techworld/en/technical/sensors-and-actuators/crankshaft-sensor/",
+  "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/test-coolant-temperature-sensor",
+  "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/car-knock-sensor-function-and-troubleshooting/",
+  "https://www.ms-motorservice.com/en/technipedia/post/air-mass-sensors/",
+  "https://www.ms-motorservice.com/sg/en/technipedia/oil-level-and-oil-pressure-sensors",
+  "https://hella.com/techworld/us/ti/Ultrasonic-oil-level-sensor-9759",
+  "https://www.delphiautoparts.com/resource-center/article/making-sense-of-your-sensors-dpf-differential-pressure-sensor",
+  "https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-diagnose-a-faulty-knock-sensor",
+  "https://picoauto.com/library/automotive-guided-tests/zirconia-with-heater",
+  "https://www.kbb.com/obd-ii/p2138",
+  "docs/motorisations.md §2.2, §3.2, §4.2, §4.3"
+ ],
+ "pieces": [
+  {
+   "id": "debitmetre",
+   "num": 1,
+   "libelle": "Débitmètre de masse d'air",
+   "vendable": true,
+   "canal": "Rechange indépendante (complet ou élément enfichable) ou réseau constructeur",
+   "sous_familles": [
+    "À film chaud, sortie analogique (tension)",
+    "À film chaud, sortie numérique (fréquence)",
+    "À fil chaud (ancien)",
+    "Complet avec manchette",
+    "Élément de mesure enfichable seul"
+   ],
+   "precision": "Mesure la masse d'air aspirée, souvent avec une sonde de température d'air intégrée ; toujours présent en diesel (régulation de l'EGR), remplacé par le seul capteur de pression d'admission sur certains moteurs essence ; modèle représenté : film chaud enfichable sur manchette",
+   "qte": "1",
+   "position": "Conduit d'air filtré, entre le boîtier de filtre à air et le turbo",
+   "conseil": "Symptômes : manque de puissance, mode dégradé, fumée noire en diesel ; codes P0100 à P0104. Contrôle : valeur en g/s au diagnostic comparée à la valeur de consigne, signal à l'oscilloscope au ralenti, en accélération et en décélération. Avant de le condamner, chercher une prise d'air, un filtre colmaté ou des vapeurs d'huile ; ne jamais le nettoyer à l'air comprimé.",
+   "associees": [
+    "capteur_suralimentation",
+    "capteur_admission"
+   ],
+   "explode": [
+    0,
+    0,
+    85
+   ],
+   "geo": [
+    {
+     "call": "cpm_debitmetre();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "cpm_debitmetre_vis();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "capteur_suralimentation",
+   "num": 2,
+   "libelle": "Capteur, pression de suralimentation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pression seule",
+    "Pression et température (T-MAP)"
+   ],
+   "precision": "Capteur piézorésistif 3 ou 4 broches, alimenté en 5 V, sur la durite entre l'échangeur et le papillon ; moteurs suralimentés seulement (essence turbo et diesel) ; modèle représenté : pression et température à bride, 1 vis",
+   "qte": "1",
+   "position": "Durite de suralimentation, avant le boîtier papillon",
+   "conseil": "Symptômes : manque de puissance, mode dégradé ; codes P0235 à P0238 (circuit) ou code de pression de suralimentation trop basse. Contrôle : comparer la pression lue au diagnostic avec la pression atmosphérique moteur arrêté, puis la tension de signal en charge. Joint torique neuf ; vérifier l'étanchéité de la durite avant de remplacer le capteur.",
+   "associees": [
+    "capteur_admission",
+    "debitmetre"
+   ],
+   "explode": [
+    0,
+    0,
+    75
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_suralim();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_suralim_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_suralim_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      45
+     ],
+     "label": "Joint torique (fourni avec le capteur)"
+    }
+   ]
+  },
+  {
+   "id": "capteur_admission",
+   "num": 3,
+   "libelle": "Capteur, pression du tuyau d'admission",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pression seule (MAP)",
+    "Pression et température (T-MAP)"
+   ],
+   "precision": "Mesure la pression absolue dans le collecteur, après le papillon, souvent avec la température d'air ; 3 ou 4 broches, alimenté en 5 V ; modèle représenté : T-MAP à bride sur le plénum",
+   "qte": "1",
+   "position": "Collecteur d'admission (plénum)",
+   "conseil": "Symptômes : ralenti instable, à-coups, consommation élevée, voyant ; codes P0105 à P0108. Contrôle : moteur arrêté, la valeur lue doit égaler la pression atmosphérique ; tension de signal qui baisse quand la dépression augmente. Vérifier la tétine (encrassement par les vapeurs d'huile) et le joint torique.",
+   "associees": [
+    "capteur_suralimentation"
+   ],
+   "explode": [
+    0,
+    0,
+    75
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_map();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_map_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_map_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      45
+     ],
+     "label": "Joint torique (fourni avec le capteur)"
+    }
+   ]
+  },
+  {
+   "id": "capteur_papillon",
+   "num": 4,
+   "libelle": "Capteur, position du papillon",
+   "vendable": true,
+   "canal": "Rechange indépendante, le plus souvent avec le boîtier papillon complet ; apprentissage au diagnostic après remplacement",
+   "sous_familles": [
+    "Potentiomètre à piste, vendu seul (papillon à câble, ancien)",
+    "Sans contact, intégré au boîtier papillon motorisé",
+    "Boîtier papillon complet avec capteur"
+   ],
+   "precision": "Deux pistes de signal de sens opposé pour la sûreté de fonctionnement ; sur un papillon motorisé, le capteur est dans le couvercle du boîtier ; modèle représenté : capteur sans contact intégré, connecteur 6 broches (moteur et capteur)",
+   "qte": "1",
+   "position": "Boîtier papillon, extrémité de l'axe du volet",
+   "conseil": "Symptômes : mode dégradé (régime limité), ralenti instable, voyant ; codes P0120 à P0123, P2135 (incohérence des deux pistes). Contrôle : tensions des deux pistes au diagnostic ou à l'oscilloscope, volet manœuvré à la pédale. Sur un boîtier motorisé, le capteur se remplace avec le boîtier ; nettoyer le volet sans forcer l'ouverture à la main, puis faire l'apprentissage du papillon au diagnostic.",
+   "associees": [
+    "pedale_accelerateur"
+   ],
+   "explode": [
+    75,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_papillon();",
+     "mat": "plastique_noir"
+    }
+   ]
+  },
+  {
+   "id": "capteur_rampe",
+   "num": 5,
+   "libelle": "Capteur, pression de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le capteur se dévisse de la rampe ; sinon réseau constructeur avec la rampe",
+   "sous_familles": [
+    "Injection directe essence (jusqu'à 350 bar environ)",
+    "Rampe commune diesel (jusqu'à 2 500 bar environ)",
+    "Basse pression (circuit d'alimentation)"
+   ],
+   "precision": "Capteur à membrane métallique, 3 broches, vissé en bout de rampe haute pression ; modèle représenté : capteur à six pans en bout de rampe, côté distribution",
+   "qte": "1",
+   "position": "Extrémité de la rampe d'injection",
+   "conseil": "Symptômes : démarrage difficile ou impossible, manque de puissance, mode dégradé ; codes P0190 à P0193, ou code de pression de rampe hors plage. Contrôle : pression réelle comparée à la consigne au diagnostic, alimentation et signal du capteur selon les valeurs du constructeur. Circuit haute pression : dépressuriser, boucher aussitôt, serrer au couple ; sur certaines rampes le capteur n'est pas vendu seul.",
+   "associees": [],
+   "explode": [
+    0,
+    -75,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_rampe();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "capteur_cliquetis",
+   "num": 6,
+   "libelle": "Capteur de cliquetis",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Piézoélectrique à vis centrale",
+    "Piézoélectrique sur goujon"
+   ],
+   "precision": "Moteurs essence seulement : mesure les vibrations du bloc ; fixation par une vis, couple de l'ordre de 20 N·m ; modèle représenté : rondelle piézoélectrique à vis centrale, avec câble et fiche",
+   "qte": "1 (2 sur certains 4 cylindres)",
+   "position": "Face admission du bloc-cylindres, entre les cylindres 2 et 3",
+   "conseil": "Symptômes : manque de puissance, avance d'allumage réduite, voyant ; codes P0325 à P0328. Contrôle : à l'oscilloscope, moteur chaud, l'amplitude du signal augmente à l'accélération ou en tapotant le bloc près du capteur. Portée propre, sans rondelle, serrage au couple prescrit : un mauvais serrage fausse la mesure.",
+   "associees": [],
+   "explode": [
+    70,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_cliquetis();",
+     "mat": "plastique_noir",
+     "label": "Capteur avec câble et fiche"
+    },
+    {
+     "call": "cpm_capteur_cliquetis_vis();",
+     "mat": "acier",
+     "explode": [
+      120,
+      0,
+      0
+     ],
+     "label": "Vis de fixation"
+    }
+   ]
+  },
+  {
+   "id": "capteur_pression_huile",
+   "num": 7,
+   "libelle": "Capteur, pression d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Manocontact (interrupteur, 1 broche)",
+    "Capteur de pression proportionnel (3 broches, pompe à débit variable)"
+   ],
+   "precision": "Le manocontact est fermé moteur arrêté et s'ouvre quand la pression s'établit (témoin éteint) ; le capteur proportionnel donne la pression en continu ; modèle représenté : manocontact vissé avec six pans",
+   "qte": "1 (parfois 2 seuils)",
+   "position": "Galerie de graissage principale ou support de filtre à huile",
+   "conseil": "Symptômes : témoin de pression allumé ou clignotant, fuite d'huile au capteur. Contrôle : toujours mesurer la pression au manomètre avant d'incriminer le capteur ; continuité du manocontact moteur arrêté (fermé) et tournant (ouvert). Joint neuf et serrage au couple.",
+   "associees": [
+    "capteur_niveau_huile"
+   ],
+   "explode": [
+    65,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_huile();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "capteur_niveau_huile",
+   "num": 8,
+   "libelle": "Capteur, niveau d'huile moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Thermique (fil chauffé)",
+    "À ultrasons (niveau et température)",
+    "À flotteur (contact)"
+   ],
+   "precision": "Posé par dessous dans le carter d'huile ; la version à ultrasons mesure aussi la température d'huile ; modèle représenté : capteur à ultrasons à bride 3 vis",
+   "qte": "1",
+   "position": "Fond du carter d'huile",
+   "conseil": "Symptômes : niveau non affiché ou alerte de niveau erronée. Contrôle : vérifier d'abord le niveau à la jauge, puis le code défaut et la valeur lue au diagnostic. Vidanger avant dépose ; joint neuf, serrage léger des vis dans le carter.",
+   "associees": [
+    "capteur_pression_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    -85
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_niveau();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_niveau_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_niveau_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      -45
+     ],
+     "label": "Joint (fourni avec le capteur)"
+    }
+   ]
+  },
+  {
+   "id": "sonde_eau",
+   "num": 9,
+   "libelle": "Sonde, température du liquide de refroidissement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "CTN 2 broches (calculateur)",
+    "1 broche (indicateur de tableau de bord)",
+    "Double (calculateur et indicateur)",
+    "Fixation par agrafe",
+    "Vissée (filetage M12 à M14 courant)"
+   ],
+   "precision": "Thermistance CTN : résistance élevée à froid, faible à chaud ; modèle représenté : sonde 2 broches tenue par une agrafe, joint torique",
+   "qte": "1 (parfois 2)",
+   "position": "Boîtier de sortie d'eau de la culasse",
+   "conseil": "Symptômes : démarrage à froid difficile, consommation élevée, motoventilateur qui ne s'enclenche pas, mode dégradé ; codes P0115 à P0118. Contrôle : résistance à comparer à la courbe constructeur (ordre de grandeur 2 à 6 kΩ à 25 °C, environ 300 Ω à 80 °C) ou température lue au diagnostic comparée à un thermomètre. Vérifier niveau et purge du circuit avant de conclure ; refaire le niveau après remplacement.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "cpm_sonde_eau();",
+     "mat": "bronze",
+     "label": "Sonde (élément CTN et corps)"
+    },
+    {
+     "call": "cpm_sonde_eau_corps();",
+     "mat": "plastique_noir",
+     "label": "Sonde (élément CTN et corps)"
+    },
+    {
+     "call": "cpm_sonde_eau_agrafe();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -3,
+      35
+     ],
+     "label": "Agrafe de maintien"
+    },
+    {
+     "call": "cpm_sonde_eau_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      22
+     ],
+     "label": "Joint torique (fourni avec la sonde)"
+    }
+   ]
+  },
+  {
+   "id": "capteur_arbre_cames",
+   "num": 10,
+   "libelle": "Capteur de position d'arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur à effet Hall (3 broches)",
+    "Capteur inductif (2 broches)"
+   ],
+   "precision": "Lit une cible sur l'arbre à cames pour repérer le cylindre n° 1 ; un capteur par arbre à cames déphasé ; modèle représenté : capteur à effet Hall radial sur le couvre-culasse",
+   "qte": "1 à 2",
+   "position": "Couvre-culasse ou culasse, côté distribution, face à la cible de l'arbre",
+   "conseil": "Symptômes : démarrage long, ratés, mode dégradé du calage variable ; codes P0340 à P0344. Contrôle : signal carré à l'oscilloscope, en même temps que celui du vilebrequin pour vérifier le calage ; alimentation du capteur. Ne pas contrôler un capteur à effet Hall à l'ohmmètre. Joint torique neuf.",
+   "associees": [
+    "capteur_vilebrequin"
+   ],
+   "explode": [
+    0,
+    0,
+    80
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_cames();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_cames_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_cames_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      45
+     ],
+     "label": "Joint torique (fourni avec le capteur)"
+    }
+   ]
+  },
+  {
+   "id": "capteur_vilebrequin",
+   "num": 11,
+   "libelle": "Capteur de position de vilebrequin (PMH)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur inductif (2 broches, sans alimentation)",
+    "Capteur à effet Hall (3 broches, alimenté)",
+    "Lecture sur le volant moteur",
+    "Lecture sur une cible derrière la poulie ou sur le vilebrequin"
+   ],
+   "precision": "Lit une couronne cible à dent manquante (60-2 courante) ; entrefer de l'ordre de 0,5 à 1,5 mm, à la valeur du constructeur ; modèle représenté : capteur radial au-dessus de la couronne cible du volant, en variante sur une cible derrière la poulie",
+   "qte": "1",
+   "position": "Carter d'embrayage face au volant moteur, ou carter de distribution face à la cible de poulie",
+   "conseil": "Symptômes : moteur qui ne démarre pas sans voyant, calages, compte-tours immobile au démarreur ; codes P0335 à P0339. Contrôle : capteur inductif, résistance de l'ordre de 200 à 1 000 Ω et signal sinusoïdal à l'oscilloscope ; capteur à effet Hall, alimentation puis signal carré, jamais d'ohmmètre. Respecter l'entrefer et nettoyer la limaille de la tête.",
+   "associees": [
+    "capteur_arbre_cames"
+   ],
+   "explode": [
+    0,
+    0,
+    55
+   ],
+   "geo": [
+    {
+     "call": "cpm_pmh_volant();",
+     "mat": "plastique_noir",
+     "label": "Variante A — capteur lisant la couronne cible du volant (montée)"
+    },
+    {
+     "call": "cpm_pmh_volant_vis();",
+     "mat": "acier",
+     "label": "Variante A — capteur lisant la couronne cible du volant (montée)"
+    },
+    {
+     "call": "cpm_pmh_poulie();",
+     "mat": "plastique_noir",
+     "explode": [
+      60,
+      -110,
+      0
+     ],
+     "label": "Variante B — capteur et cible derrière la poulie, côté distribution",
+     "variante": true
+    },
+    {
+     "call": "cpm_pmh_poulie_cible();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -110,
+      0
+     ],
+     "label": "Variante B — capteur et cible derrière la poulie, côté distribution",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "sonde_lambda",
+   "num": 12,
+   "libelle": "Sonde lambda",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "À saut de tension, zircone chauffée (4 fils)",
+    "Large bande (5 fils)",
+    "Amont (régulation)",
+    "Aval (surveillance du catalyseur)"
+   ],
+   "precision": "Filetage M18 × 1,5 le plus courant ; essence : amont à saut ou large bande, aval à saut ; diesel : une sonde large bande ; modèle représenté : sonde amont sur le coude de sortie de turbine, sonde aval entre catalyseur et filtre",
+   "qte": "2 en essence (amont, aval), 1 en diesel",
+   "position": "Ligne d'échappement, avant et après le catalyseur",
+   "conseil": "Symptômes : consommation élevée, voyant ; codes P0130 à P0167 (sondes et chauffage), P0420 (efficacité du catalyseur, vue par la sonde aval). Contrôle : résistance du chauffage à froid, comparée à la valeur du fabricant, et isolement par rapport au corps ; signal à l'oscilloscope (sonde à saut : oscillation rapide en amont, signal stable en aval si le catalyseur est bon). Ne pas inverser amont et aval ; graisse haute température sur le filetage seulement.",
+   "associees": [
+    "capteur_temp_gaz"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_lambda_amont();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      85
+     ],
+     "label": "Sonde amont (avant catalyseur)"
+    },
+    {
+     "call": "cpm_lambda_aval();",
+     "mat": "acier",
+     "explode": [
+      0,
+      90,
+      0
+     ],
+     "label": "Sonde aval (après catalyseur)"
+    }
+   ]
+  },
+  {
+   "id": "capteur_temp_gaz",
+   "num": 13,
+   "libelle": "Capteur, température des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Thermistance (PTC / CTN)",
+    "Thermocouple",
+    "Avant turbine",
+    "Avant filtre à particules",
+    "Après filtre à particules"
+   ],
+   "precision": "Surtout diesel (pilotage de la régénération du filtre à particules et protection du turbo), aussi sur certains essence turbo ; 2 à 3 sondes selon la ligne ; modèle représenté : sondes avant turbine et avant filtre",
+   "qte": "1 à 3",
+   "position": "Collecteur avant turbine, entrée et sortie du filtre à particules",
+   "conseil": "Symptômes : régénération qui ne se fait plus, mode dégradé, voyant ; code défaut du circuit de sonde. Contrôle : résistance ou température lue au diagnostic, moteur froid, comparée aux autres sondes (elles doivent indiquer à peu près la même valeur). Dépose à chaud ou avec dégrippant, graisse haute température sur le filetage.",
+   "associees": [
+    "capteur_pression_diff",
+    "sonde_lambda"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_tgaz_turbine();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      85
+     ],
+     "label": "Sonde avant turbine"
+    },
+    {
+     "call": "cpm_tgaz_fap();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -80,
+      0
+     ],
+     "label": "Sonde avant filtre à particules"
+    }
+   ]
+  },
+  {
+   "id": "capteur_pression_diff",
+   "num": 14,
+   "libelle": "Capteur, pression des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pression différentielle (filtre à particules diesel ou essence)",
+    "Pression absolue (une prise)"
+   ],
+   "precision": "Mesure l'écart de pression entre l'entrée et la sortie du filtre à particules pour estimer son colmatage ; diesel et essence à filtre (GPF) ; modèle représenté : capteur différentiel fixé au tablier, deux embouts vers le bas",
+   "qte": "1",
+   "position": "Tablier ou moteur, relié au filtre par deux flexibles",
+   "conseil": "Symptômes : régénération qui ne se déclenche pas, filtre colmaté, mode dégradé ; codes P2452 à P2455. Contrôle : tension de signal qui varie avec le régime, comparée aux pressions relevées au manomètre sur les deux prises. Contrôler d'abord les flexibles (suie, fonte, condensation gelée) et ne pas inverser amont et aval.",
+   "associees": [
+    "capteur_temp_gaz"
+   ],
+   "explode": [
+    0,
+    0,
+    80
+   ],
+   "geo": [
+    {
+     "call": "cpm_capteur_dp();",
+     "mat": "plastique_noir",
+     "label": "Capteur et vis de fixation"
+    },
+    {
+     "call": "cpm_capteur_dp_vis();",
+     "mat": "acier",
+     "label": "Capteur et vis de fixation",
+     "explode": [
+      30,
+      0,
+      80
+     ]
+    },
+    {
+     "call": "cpm_capteur_dp_flexibles();",
+     "mat": "caoutchouc",
+     "explode": [
+      -18,
+      0,
+      0
+     ],
+     "label": "Flexibles de prise de pression (vendus à part)"
+    }
+   ]
+  },
+  {
+   "id": "pedale_accelerateur",
+   "num": 15,
+   "libelle": "Capteur, position de la pédale d'accélérateur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur, module complet",
+   "sous_familles": [
+    "Module de pédale avec capteur intégré (pédale suspendue)",
+    "Module de pédale au plancher (articulée en bas)",
+    "Capteur seul (ancien)"
+   ],
+   "precision": "Deux pistes indépendantes (sans contact à effet Hall ou inductif, potentiomètres sur les anciens) ; modèle représenté : module de pédale suspendue au tablier, capteur dans le carter d'articulation",
+   "qte": "1",
+   "position": "Habitacle, côté conducteur, fixé au tablier",
+   "conseil": "Symptômes : régime limité, pas de réponse à l'accélérateur, voyant ; codes de la famille P212x à P213x, dont P2138 (incohérence entre les deux pistes). Contrôle : tensions des deux pistes au diagnostic, pédale enfoncée progressivement, sans coupure. Faire l'apprentissage des positions au diagnostic si le constructeur le demande.",
+   "associees": [
+    "capteur_papillon"
+   ],
+   "explode": [
+    -110,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_pedale();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "cpm_pedale_vis();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 16,
+   "libelle": "Moteur, admission, échappement, tablier (contexte)",
+   "vendable": false,
+   "precision": "Moteur 4 cylindres suralimenté à injection directe, simplifié et semi-transparent ; un même moteur est soit essence, soit diesel : chaque fiche dit à quelle motorisation le capteur appartient",
+   "qte": "1",
+   "position": "Compartiment moteur",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cpm_bloc();",
+     "mat": "capteurs_moteur_contexte",
+     "label": "Bloc-cylindres et carter d'huile"
+    },
+    {
+     "call": "cpm_culasse();",
+     "mat": "capteurs_moteur_contexte",
+     "label": "Culasse, couvre-culasse et carter de distribution"
+    },
+    {
+     "call": "cpm_arbre_cames();",
+     "mat": "acier",
+     "label": "Arbre à cames et sa cible"
+    },
+    {
+     "call": "cpm_volant();",
+     "mat": "capteurs_moteur_metal_contexte",
+     "label": "Volant moteur avec couronne cible 60-2"
+    },
+    {
+     "call": "cpm_carter_embrayage();",
+     "mat": "capteurs_moteur_contexte",
+     "label": "Carter d'embrayage (partiel)"
+    },
+    {
+     "call": "cpm_poulie();",
+     "mat": "capteurs_moteur_metal_contexte",
+     "label": "Poulie de vilebrequin"
+    },
+    {
+     "call": "cpm_admission();",
+     "mat": "capteurs_moteur_admission",
+     "label": "Collecteur d'admission et boîtier papillon"
+    },
+    {
+     "call": "cpm_rampe();",
+     "mat": "capteurs_moteur_metal_contexte",
+     "label": "Rampe d'injection"
+    },
+    {
+     "call": "cpm_sortie_eau();",
+     "mat": "capteurs_moteur_admission",
+     "label": "Boîtier de sortie d'eau"
+    },
+    {
+     "call": "cpm_conduits_air();",
+     "mat": "capteurs_moteur_admission",
+     "label": "Conduits d'air et boîtier de filtre (échangeur non représenté)"
+    },
+    {
+     "call": "cpm_echappement();",
+     "mat": "capteurs_moteur_echappement",
+     "label": "Collecteur, turbo, catalyseur et filtre à particules"
+    },
+    {
+     "call": "cpm_tablier();",
+     "mat": "capteurs_moteur_tablier",
+     "label": "Tablier et plancher"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "eclairage_arriere",
+ "titre": "Feux arrière et éclairage de plaque",
+ "scad": "eclairage.scad",
+ "materiaux": {
+  "eclairage_plastique": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "eclairage_plastique_gris": {
+   "color": [
+    0.6,
+    0.6,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "eclairage_chrome": {
+   "color": [
+    0.93,
+    0.93,
+    0.95
+   ],
+   "metalness": 1,
+   "roughness": 0.06
+  },
+  "eclairage_verre": {
+   "color": [
+    0.88,
+    0.92,
+    0.96
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.3
+  },
+  "eclairage_verre_rouge": {
+   "color": [
+    0.72,
+    0.02,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "clearcoat": 1,
+   "opacity": 0.65
+  },
+  "eclairage_verre_ambre": {
+   "color": [
+    1.0,
+    0.47,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "clearcoat": 1,
+   "opacity": 0.7
+  },
+  "eclairage_culot": {
+   "color": [
+    0.8,
+    0.78,
+    0.72
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  }
+ },
+ "pieces": [
+  {
+   "id": "ampoule_py21w",
+   "num": 1,
+   "libelle": "Ampoule, feu clignotant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Verre orange",
+    "Verre argenté (lumière orange)",
+    "Longue durée"
+   ],
+   "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés à 150°)",
+   "qte": "2 à l'arrière (et 2 à l'avant)",
+   "position": "Clignotants arrière",
+   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement rapide signale une ampoule grillée.",
+   "associees": [
+    "feu_arriere"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_py21w_ar_metal();",
+     "mat": "eclairage_culot",
+     "explode": [
+      135,
+      0,
+      0
+     ],
+     "label": "Clignotant arrière"
+    },
+    {
+     "call": "ampoule_py21w_ar_verre();",
+     "mat": "eclairage_verre_ambre",
+     "explode": [
+      135,
+      0,
+      0
+     ],
+     "label": "Clignotant arrière"
+    }
+   ]
+  },
+  {
+   "id": "feu_arriere",
+   "num": 2,
+   "libelle": "Feu arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de l'éclairage) ou réseau constructeur",
+   "sous_familles": [
+    "À ampoules",
+    "À LED (complet)",
+    "Feu d'aile",
+    "Feu de hayon",
+    "Avec ou sans porte-lampe",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "À ampoules ou à LED. Modèle représenté : feu droit à ampoules, 3 cellules (stop et position, clignotant, recul), 3 goujons M5",
+   "qte": "1 par côté (gauche et droit distincts)",
+   "position": "Arrière droit, sur l'aile",
+   "conseil": "Porte-lampe parfois vendu séparément : vérifier. Contrôler joint et traces d'humidité. Écrous serrés modérément, en alternance, pour ne pas fêler le boîtier.",
+   "associees": [
+    "ampoule_p21_5w",
+    "ampoule_p21w",
+    "ampoule_py21w"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "feu_arriere_boitier();",
+     "mat": "eclairage_plastique",
+     "label": "Feu arrière (boîtier et glaces)"
+    },
+    {
+     "call": "feu_arriere_reflecteurs();",
+     "mat": "eclairage_chrome",
+     "label": "Feu arrière (boîtier et glaces)"
+    },
+    {
+     "call": "feu_arriere_glace_rouge();",
+     "mat": "eclairage_verre_rouge",
+     "label": "Feu arrière (boîtier et glaces)"
+    },
+    {
+     "call": "feu_arriere_glace_blanche();",
+     "mat": "eclairage_verre",
+     "label": "Feu arrière (boîtier et glaces)"
+    },
+    {
+     "call": "feu_arriere_porte_lampe();",
+     "mat": "eclairage_plastique_gris",
+     "explode": [
+      250,
+      0,
+      0
+     ],
+     "label": "Porte-lampe (souvent vendu seul)"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_p21_5w",
+   "num": 3,
+   "libelle": "Ampoule, feu stop / feu arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Standard",
+    "Longue durée"
+   ],
+   "precision": "P21/5W, 12 V, 21/5 W, culot BAY15d (2 plots, ergots décalés en hauteur)",
+   "qte": "2",
+   "position": "Feu arrière, cellule stop et position",
+   "conseil": "Remplacer par paire. Ergots décalés : un seul sens de montage ; forcée, l'ampoule inverse stop et position. Contrôler l'oxydation des plots du porte-lampe.",
+   "associees": [
+    "feu_arriere"
+   ],
+   "explode": [
+    135,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_p21_5w_metal();",
+     "mat": "eclairage_culot"
+    },
+    {
+     "call": "ampoule_p21_5w_verre();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_p21w",
+   "num": 4,
+   "libelle": "Ampoule, feu de recul",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Standard",
+    "Longue durée"
+   ],
+   "precision": "P21W, 12 V, 21 W, culot BA15s (ergots alignés, 1 plot), verre clair",
+   "qte": "1 à 2 selon le véhicule",
+   "position": "Feu arrière, cellule de recul",
+   "conseil": "Ne pas confondre avec la P21/5W (2 plots) ni avec la PY21W (ergots décalés). Le feu de recul est contrôlé au contrôle technique.",
+   "associees": [
+    "feu_arriere",
+    "ampoule_p21_5w"
+   ],
+   "explode": [
+    135,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_p21w_metal();",
+     "mat": "eclairage_culot"
+    },
+    {
+     "call": "ampoule_p21w_verre();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "feu_plaque",
+   "num": 5,
+   "libelle": "Éclairage de plaque d'immatriculation",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "À ampoule navette",
+    "À ampoule W5W",
+    "À LED (complet)"
+   ],
+   "precision": "Clipsé ou vissé. Modèle représenté : clipsé, glace striée, pour ampoule C5W de 36 mm",
+   "qte": "2",
+   "position": "Hayon, au-dessus de la plaque",
+   "conseil": "Remplacer si la glace est opaque ou si les lames de contact sont oxydées. Éclairage de plaque obligatoire au contrôle technique.",
+   "associees": [
+    "ampoule_c5w"
+   ],
+   "explode": [
+    0,
+    0,
+    -70
+   ],
+   "geo": [
+    {
+     "call": "feu_plaque_corps();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "feu_plaque_glace();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_c5w",
+   "num": 6,
+   "libelle": "Ampoule, éclairage de plaque d'immatriculation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "31 mm",
+    "36 mm",
+    "41 mm",
+    "LED de remplacement homologuée (véhicules listés par le fabricant)"
+   ],
+   "precision": "C5W, 12 V, 5 W, navette SV8.5-8. Modèle représenté : 36 mm",
+   "qte": "2",
+   "position": "Feu de plaque",
+   "conseil": "Vérifier la longueur (31, 36 ou 41 mm). Resserrer les lames de contact si l'ampoule a du jeu.",
+   "associees": [
+    "feu_plaque"
+   ],
+   "explode": [
+    0,
+    0,
+    -140
+   ],
+   "geo": [
+    {
+     "call": "ampoule_c5w_verre();",
+     "mat": "eclairage_verre"
+    },
+    {
+     "call": "ampoule_c5w_metal();",
+     "mat": "eclairage_culot"
+    }
+   ]
+  },
+  {
+   "id": "troisieme_stop",
+   "num": 7,
+   "libelle": "Troisième feu stop",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "À LED (complet)",
+    "À ampoules (ancien)",
+    "Sur hayon, lunette ou becquet"
+   ],
+   "precision": "À LED sur les véhicules récents. Modèle représenté : 12 V, 2 goujons de fixation",
+   "qte": "1",
+   "position": "Hayon, haut de lunette",
+   "conseil": "LED non remplaçables : se change complet. Avant remplacement, contrôler le faisceau dans le passe-fil de charnière de hayon (fils souvent coupés).",
+   "associees": [],
+   "explode": [
+    -70,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "troisieme_stop_corps();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "troisieme_stop_glace();",
+     "mat": "eclairage_verre_rouge"
+    }
+   ]
+  }
+ ],
+ "camera": [
+  -1,
+  -0.8,
+  0.5
+ ]
+}

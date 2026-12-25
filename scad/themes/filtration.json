@@ -1,0 +1,837 @@
+{
+ "id": "filtration",
+ "titre": "Filtration",
+ "scad": "filtration.scad",
+ "materiaux": {
+  "filtration_papier": {
+   "color": [
+    0.9,
+    0.8,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.92
+  },
+  "filtration_papier_huile": {
+   "color": [
+    0.8,
+    0.55,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.88
+  },
+  "filtration_colle": {
+   "color": [
+    0.95,
+    0.93,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "filtration_pu": {
+   "color": [
+    0.83,
+    0.33,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.72
+  },
+  "filtration_silicone": {
+   "color": [
+    0.8,
+    0.24,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "filtration_charbon": {
+   "color": [
+    0.075,
+    0.075,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.95,
+   "matiere": "moquette"
+  },
+  "filtration_non_tisse": {
+   "color": [
+    0.88,
+    0.89,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "filtration_voile": {
+   "color": [
+    0.62,
+    0.7,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "filtration_peinture_cartouche": {
+   "color": [
+    0.03,
+    0.1,
+    0.36
+   ],
+   "metalness": 0.3,
+   "roughness": 0.32,
+   "clearcoat": 0.8
+  },
+  "filtration_marquage": {
+   "color": [
+    0.08,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "filtration_fleche": {
+   "color": [
+    0.75,
+    0.08,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "filtration_raccord": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "filtration_verrou": {
+   "color": [
+    0.86,
+    0.87,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "filtration_boitier": {
+   "color": [
+    0.1,
+    0.104,
+    0.112
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "filtration_couvercle": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "filtration_flasque": {
+   "color": [
+    0.12,
+    0.34,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "filtration_zingue": {
+   "color": [
+    0.8,
+    0.78,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "filtration_tole": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "filtration_cuivre": {
+   "color": [
+    0.8,
+    0.45,
+    0.28
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "filtration_tube_pa": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  }
+ },
+ "pieces": [
+  {
+   "id": "durite_admission",
+   "num": 1,
+   "libelle": "Durite d'admission d'air",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Caoutchouc EPDM, Ø intérieur 50 à 80 mm selon moteur ; modèle représenté : manchon à soufflet avec 2 colliers",
+   "qte": "1",
+   "position": "Sortie d'air filtré, sur le couvercle du boîtier de filtre à air",
+   "conseil": "Contrôler fissures et colliers à chaque remplacement du filtre à air : une prise d'air fausse le débitmètre.",
+   "associees": [
+    "boitier_filtre_air",
+    "filtre_air"
+   ],
+   "explode": [
+    -55,
+    0,
+    185
+   ],
+   "geo": [
+    {
+     "call": "fil_durite();",
+     "mat": "caoutchouc",
+     "label": "Manchon caoutchouc"
+    },
+    {
+     "call": "fil_colliers();",
+     "mat": "filtration_tole",
+     "label": "Colliers de serrage (vendus séparément)"
+    }
+   ],
+   "sous_familles": [
+    "Manchon d'admission droit ou à soufflet",
+    "Durite d'admission moulée coudée",
+    "Durite de suralimentation (turbo)"
+   ]
+  },
+  {
+   "id": "boitier_filtre_air",
+   "num": 2,
+   "libelle": "Boîtier de filtre à air",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "precision": "Polypropylène, bac et couvercle agrafés ou vissés. L'air entre par le bac, traverse le filtre de bas en haut et sort par le couvercle. Modèle représenté : 4 agrafes, paroi ouverte pour montrer le filtre en place",
+   "qte": "1",
+   "position": "Compartiment moteur, avant gauche",
+   "conseil": "Couvercle et agrafes se vendent aussi au détail ; vérifier l'état des pions caoutchouc et des agrafes.",
+   "associees": [
+    "filtre_air",
+    "durite_admission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_bac();",
+     "mat": "filtration_boitier",
+     "label": "Bac inférieur, avec entrée d'air"
+    },
+    {
+     "call": "fil_plots();",
+     "mat": "caoutchouc",
+     "label": "Bac inférieur, avec entrée d'air"
+    },
+    {
+     "call": "fil_couv();",
+     "mat": "filtration_boitier",
+     "explode": [
+      0,
+      0,
+      185
+     ],
+     "label": "Couvercle, avec sortie d'air filtré"
+    },
+    {
+     "call": "fil_clips_av();",
+     "mat": "filtration_tole",
+     "explode": [
+      0,
+      -42,
+      0
+     ],
+     "label": "Agrafes de couvercle"
+    },
+    {
+     "call": "fil_clips_ar();",
+     "mat": "filtration_tole",
+     "explode": [
+      0,
+      42,
+      0
+     ],
+     "label": "Agrafes de couvercle"
+    }
+   ],
+   "sous_familles": [
+    "Boîtier complet",
+    "Couvercle de boîtier",
+    "Agrafe / clip de couvercle"
+   ]
+  },
+  {
+   "id": "filtre_air",
+   "num": 3,
+   "libelle": "Filtre à air",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "precision": "Papier ou non-tissé plissé, joint polyuréthane moulé sur le pourtour, pincé entre bac et couvercle. Dimensions selon boîtier. Modèle représenté : panneau plissé, face sale en dessous",
+   "qte": "1",
+   "position": "Dans le boîtier de filtre à air",
+   "conseil": "Remplacer selon le plan d'entretien (souvent 30 000 km ou 2 ans, plus tôt en milieu poussiéreux) ; ne jamais souffler l'élément, nettoyer le bac sans laisser tomber de poussière côté moteur.",
+   "associees": [
+    "boitier_filtre_air",
+    "filtre_habitacle"
+   ],
+   "explode": [
+    0,
+    0,
+    82
+   ],
+   "geo": [
+    {
+     "call": "fil_air_plis();",
+     "mat": "filtration_papier"
+    },
+    {
+     "call": "fil_air_colle();",
+     "mat": "filtration_colle"
+    },
+    {
+     "call": "fil_air_pu();",
+     "mat": "filtration_pu"
+    }
+   ],
+   "sous_familles": [
+    "Filtre à panneau plissé",
+    "Filtre rond / cylindrique",
+    "Filtre conique (cartouche)"
+   ]
+  },
+  {
+   "id": "filtre_habitacle",
+   "num": 4,
+   "libelle": "Filtre d'habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "precision": "Panneau plissé, environ 200 à 300 × 180 à 250 × 20 à 40 mm, flèche de sens d'air. Modèle représenté : charbon actif, un coin ouvert pour montrer les trois couches",
+   "qte": "1",
+   "position": "Sous la boîte à gants ou sous l'auvent",
+   "conseil": "Remplacer selon le plan d'entretien (souvent chaque année ou tous les 15 000 km) ; monter la flèche dans le sens du passage d'air (vers le pulseur) ; désinfecter le circuit de climatisation en cas d'odeur.",
+   "associees": [
+    "filtre_air"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_hab() fha_ec_pollen();",
+     "mat": "filtration_non_tisse",
+     "label": "Couche à particules (côté air extérieur)"
+    },
+    {
+     "call": "fil_hab() fha_ec_charbon();",
+     "mat": "filtration_charbon",
+     "label": "Couche de charbon actif"
+    },
+    {
+     "call": "fil_hab() fha_ec_support();",
+     "mat": "filtration_voile",
+     "label": "Voile support (côté pulseur)"
+    },
+    {
+     "call": "fil_hab() fha_ec_cadre();",
+     "mat": "filtration_non_tisse",
+     "label": "Cadre et languette"
+    },
+    {
+     "call": "fil_hab() fha_ec_languette();",
+     "mat": "filtration_non_tisse",
+     "label": "Cadre et languette"
+    },
+    {
+     "call": "fil_hab_marquage();",
+     "mat": "filtration_marquage",
+     "label": "Cadre et languette"
+    }
+   ],
+   "sous_familles": [
+    "Filtre à particules (pollen)",
+    "Filtre à charbon actif",
+    "Filtre biofonctionnel (anti-allergènes)"
+   ]
+  },
+  {
+   "id": "filtre_huile",
+   "num": 5,
+   "libelle": "Filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "precision": "À visser : filetage 3/4\"-16 UNF, M20 × 1,5 ou M18 × 1,5 selon moteur, clapet anti-retour et clapet de dérivation selon montage. À élément : livré avec joint(s) torique(s). Modèle représenté : les deux variantes, le filtre à visser ouvert en coupe",
+   "qte": "1",
+   "position": "Bloc-cylindres, côté échappement / sur le boîtier support",
+   "conseil": "À chaque vidange. Filtre à visser : huiler le joint à l'huile moteur (jamais de graisse), visser jusqu'au contact puis 3/4 à 1 tour à la main. Élément : remplacer le ou les joints toriques fournis et, s'il est livré dans le kit, le joint du bouchon de vidange.",
+   "associees": [
+    "couvercle_filtre_huile",
+    "boitier_filtre_huile",
+    "support_filtre_huile"
+   ],
+   "explode": [
+    62,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_os_corps();",
+     "mat": "filtration_peinture_cartouche",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Variante A — filtre à visser"
+    },
+    {
+     "call": "fil_os_plaque();",
+     "mat": "filtration_zingue",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Variante A — filtre à visser"
+    },
+    {
+     "call": "fil_os_media();",
+     "mat": "filtration_papier_huile",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Variante A — filtre à visser"
+    },
+    {
+     "call": "fil_os_flasques();",
+     "mat": "filtration_tole",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Variante A — filtre à visser"
+    },
+    {
+     "call": "fil_os_tube();",
+     "mat": "filtration_tole",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Tube central perforé (variante A)"
+    },
+    {
+     "call": "fil_os_clapet();",
+     "mat": "filtration_silicone",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Clapet anti-retour (variante A)"
+    },
+    {
+     "call": "fil_os_derivation();",
+     "mat": "filtration_zingue",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Clapet de dérivation (variante A)"
+    },
+    {
+     "call": "fil_os_ressort();",
+     "mat": "acier",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Variante A — filtre à visser"
+    },
+    {
+     "call": "fil_os_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      28,
+      0,
+      0
+     ],
+     "label": "Joint du filtre à visser (fourni)"
+    },
+    {
+     "call": "fil_oe_plis();",
+     "mat": "filtration_papier_huile",
+     "explode": [
+      0,
+      0,
+      122
+     ],
+     "label": "Variante B — élément filtrant (boîtier à couvercle)"
+    },
+    {
+     "call": "fil_oe_flasques();",
+     "mat": "filtration_flasque",
+     "explode": [
+      0,
+      0,
+      122
+     ],
+     "label": "Variante B — élément filtrant (boîtier à couvercle)"
+    },
+    {
+     "call": "fil_oe_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      148
+     ],
+     "label": "Joint torique du couvercle (fourni avec l'élément)"
+    },
+    {
+     "call": "fil_oe_joint_tube();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      34
+     ],
+     "label": "Joint torique du tube central (fourni selon le kit)"
+    },
+    {
+     "call": "fil_vidange_joint();",
+     "mat": "filtration_cuivre",
+     "explode": [
+      -14.5,
+      -3.9,
+      0
+     ],
+     "label": "Joint du bouchon de vidange (fourni selon le kit)"
+    }
+   ],
+   "sous_familles": [
+    "Cartouche vissée (spin-on)",
+    "Élément filtrant pour boîtier à couvercle"
+   ]
+  },
+  {
+   "id": "couvercle_filtre_huile",
+   "num": 6,
+   "libelle": "Couvercle de boîtier de filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Couvercle fileté à six pans ou empreinte de clé, avec gorge de joint torique ; modèle représenté : couvercle plastique à six pans",
+   "qte": "1",
+   "position": "Sur le boîtier de filtre à huile",
+   "conseil": "Dévisser avec la cloche adaptée. Serrer au couple indiqué, souvent marqué sur le couvercle, jamais au-delà : un couvercle fissuré se remplace avec son joint.",
+   "associees": [
+    "filtre_huile",
+    "boitier_filtre_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    188
+   ],
+   "geo": [
+    {
+     "call": "fil_oe_couvercle();",
+     "mat": "filtration_couvercle"
+    }
+   ],
+   "sous_familles": [
+    "Couvercle plastique (PA)",
+    "Couvercle aluminium"
+   ]
+  },
+  {
+   "id": "boitier_filtre_huile",
+   "num": 7,
+   "libelle": "Boîtier de filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Aluminium ou plastique, bouchon de vidange selon montage. Modèle représenté : aluminium, paroi ouverte pour montrer l'élément en place",
+   "qte": "1",
+   "position": "Bloc-cylindres",
+   "conseil": "Remplacer les joints d'embase à chaque dépose ; vérifier l'absence de fuite d'huile sur le support.",
+   "associees": [
+    "filtre_huile",
+    "couvercle_filtre_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_oe_boitier();",
+     "mat": "alu_fonderie",
+     "label": "Boîtier et tube central"
+    },
+    {
+     "call": "fil_oe_tube();",
+     "mat": "filtration_tole",
+     "label": "Boîtier et tube central"
+    },
+    {
+     "call": "fil_oe_vis();",
+     "mat": "filtration_zingue",
+     "label": "Boîtier et tube central"
+    },
+    {
+     "call": "fil_vidange();",
+     "mat": "filtration_zingue",
+     "explode": [
+      -32,
+      -8.6,
+      0
+     ],
+     "label": "Bouchon de vidange du boîtier"
+    }
+   ],
+   "sous_familles": [
+    "Boîtier de filtre simple",
+    "Module de filtration avec échangeur huile/eau"
+   ]
+  },
+  {
+   "id": "support_filtre_huile",
+   "num": 8,
+   "libelle": "Support de filtre à huile (contexte)",
+   "vendable": false,
+   "precision": "Embase vissée sur le bloc-cylindres, raccord fileté 3/4\"-16 UNF. L'huile arrive par la gorge et repart filtrée par le centre du raccord",
+   "qte": "1",
+   "position": "Bloc-cylindres",
+   "conseil": "Nettoyer la portée de joint avant de monter la cartouche neuve.",
+   "associees": [
+    "filtre_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_support();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "fil_raccord_filete();",
+     "mat": "filtration_zingue"
+    },
+    {
+     "call": "fil_support_vis();",
+     "mat": "acier_noir"
+    }
+   ]
+  },
+  {
+   "id": "filtre_carburant",
+   "num": 9,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "precision": "Essence en ligne : boîtier métallique ou plastique, embouts Ø 8 à 10 mm pour raccords rapides. Le carburant traverse le média de l'extérieur vers le tube central. Modèle représenté : filtre en ligne essence, ouvert en coupe",
+   "qte": "1",
+   "position": "Sous caisse, le long du réservoir",
+   "conseil": "Respecter la flèche de sens de passage ; dépressuriser le circuit avant dépose, ne jamais réutiliser un raccord abîmé.",
+   "associees": [
+    "raccords_carburant",
+    "conduites_carburant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_carb_corps();",
+     "mat": "filtration_tole"
+    },
+    {
+     "call": "fil_carb_embouts();",
+     "mat": "filtration_tole"
+    },
+    {
+     "call": "fil_carb_media();",
+     "mat": "filtration_papier"
+    },
+    {
+     "call": "fil_carb_flasques();",
+     "mat": "filtration_zingue"
+    },
+    {
+     "call": "fil_carb_tube();",
+     "mat": "filtration_tole"
+    },
+    {
+     "call": "fil_carb_fleche();",
+     "mat": "filtration_fleche"
+    }
+   ],
+   "sous_familles": [
+    "Filtre en ligne essence",
+    "Filtre diesel à cartouche / élément avec décanteur",
+    "Filtre intégré au module de pompe (réservoir)"
+   ]
+  },
+  {
+   "id": "raccords_carburant",
+   "num": 10,
+   "libelle": "Raccord rapide de conduite de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité, en coffret ou avec la conduite)",
+   "precision": "Embout Ø 8 à 10 mm courant, verrou à deux touches ou à poussoir. Modèle représenté : un droit et un coudé à 90°",
+   "qte": "2",
+   "position": "Entrée et sortie du filtre à carburant",
+   "conseil": "Déverrouiller par les touches, sans pince ; remplacer le raccord si le verrou est cassé.",
+   "associees": [
+    "filtre_carburant",
+    "conduites_carburant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_racc_e();",
+     "mat": "filtration_raccord",
+     "explode": [
+      -34,
+      0,
+      0
+     ],
+     "label": "Raccord droit, côté entrée"
+    },
+    {
+     "call": "fil_racc_e_verrou();",
+     "mat": "filtration_verrou",
+     "explode": [
+      -34,
+      0,
+      0
+     ],
+     "label": "Raccord droit, côté entrée"
+    },
+    {
+     "call": "fil_racc_s();",
+     "mat": "filtration_raccord",
+     "explode": [
+      34,
+      0,
+      0
+     ],
+     "label": "Raccord coudé, côté sortie"
+    },
+    {
+     "call": "fil_racc_s_verrou();",
+     "mat": "filtration_verrou",
+     "explode": [
+      34,
+      0,
+      0
+     ],
+     "label": "Raccord coudé, côté sortie"
+    }
+   ],
+   "sous_familles": [
+    "Raccord rapide droit",
+    "Raccord rapide coudé 90°"
+   ]
+  },
+  {
+   "id": "conduites_carburant",
+   "num": 11,
+   "libelle": "Conduites et collier de carburant (contexte)",
+   "vendable": false,
+   "precision": "Tube PA12 Ø 8 × 1 mm ; collier de maintien vissé sous la caisse",
+   "qte": "2",
+   "position": "Sous caisse",
+   "conseil": "Contrôler l'absence de frottement et de fissure.",
+   "associees": [
+    "filtre_carburant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fil_conduite_e();",
+     "mat": "filtration_tube_pa",
+     "explode": [
+      -62,
+      0,
+      0
+     ],
+     "label": "Conduite d'arrivée"
+    },
+    {
+     "call": "fil_conduite_s();",
+     "mat": "filtration_tube_pa",
+     "explode": [
+      62,
+      0,
+      0
+     ],
+     "label": "Conduite de départ vers le moteur"
+    },
+    {
+     "call": "fil_carb_collier();",
+     "mat": "filtration_zingue",
+     "label": "Collier de fixation sous caisse"
+    }
+   ]
+  }
+ ],
+ "camera": [
+  -0.4,
+  -0.85,
+  0.52
+ ]
+}

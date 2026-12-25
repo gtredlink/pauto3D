@@ -1,0 +1,443 @@
+{
+ "id": "eclairage_avant",
+ "titre": "Projecteurs et feux avant",
+ "scad": "eclairage.scad",
+ "materiaux": {
+  "eclairage_plastique": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "eclairage_plastique_gris": {
+   "color": [
+    0.6,
+    0.6,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "eclairage_chrome": {
+   "color": [
+    0.93,
+    0.93,
+    0.95
+   ],
+   "metalness": 1,
+   "roughness": 0.06
+  },
+  "eclairage_verre": {
+   "color": [
+    0.88,
+    0.92,
+    0.96
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.3
+  },
+  "eclairage_verre_rouge": {
+   "color": [
+    0.72,
+    0.02,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "clearcoat": 1,
+   "opacity": 0.65
+  },
+  "eclairage_verre_ambre": {
+   "color": [
+    1.0,
+    0.47,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "clearcoat": 1,
+   "opacity": 0.7
+  },
+  "eclairage_culot": {
+   "color": [
+    0.8,
+    0.78,
+    0.72
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  }
+ },
+ "pieces": [
+  {
+   "id": "projecteur",
+   "num": 1,
+   "libelle": "Projecteur principal",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Halogène",
+    "Xénon",
+    "LED",
+    "Matriciel ou adaptatif (calibrage au diagnostic)",
+    "Avec ou sans ampoules et moteur de correcteur",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Halogène, xénon ou LED ; jamais interchangeables sans modification. Modèle représenté : halogène H7 et H1, clignotant PY21W, feu de position W5W",
+   "qte": "1 par côté (gauche et droit distincts)",
+   "position": "Avant droit",
+   "conseil": "Vérifier côté, technologie (halogène, xénon, LED) et type de correcteur. Après pose, régler la portée au régloscope. Glace et capots arrière existent aussi seuls.",
+   "associees": [
+    "ampoule_h7",
+    "ampoule_h1",
+    "ampoule_w5w",
+    "ampoule_py21w",
+    "correcteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ecl_boitier();",
+     "mat": "eclairage_plastique",
+     "label": "Boîtier"
+    },
+    {
+     "call": "ecl_reflecteurs();",
+     "mat": "eclairage_chrome",
+     "label": "Réflecteurs et masque (bloc optique)"
+    },
+    {
+     "call": "ecl_glace_complete();",
+     "mat": "eclairage_verre",
+     "explode": [
+      230,
+      0,
+      0
+     ],
+     "label": "Glace polycarbonate (existe seule)"
+    },
+    {
+     "call": "ecl_capots_douilles();",
+     "mat": "caoutchouc",
+     "explode": [
+      -300,
+      0,
+      0
+     ],
+     "label": "Capots arrière et douilles"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_h7",
+   "num": 2,
+   "libelle": "Ampoule, projecteur principal",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Halogène standard",
+    "Halogène à flux renforcé",
+    "Halogène longue durée",
+    "LED de remplacement homologuée (véhicules listés par le fabricant)"
+   ],
+   "precision": "H7, 12 V, 55 W, culot PX26d",
+   "qte": "2 (1 par projecteur)",
+   "position": "Feu de croisement",
+   "conseil": "Remplacer par paire pour garder un éclairage homogène. Ne pas toucher le verre de quartz avec les doigts. Contrôler le réglage des projecteurs après remplacement. Une H7 à LED n'est admise sur route que si elle est homologuée et si le véhicule figure dans la liste du fabricant.",
+   "associees": [
+    "projecteur",
+    "ampoule_h1"
+   ],
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_h7_metal();",
+     "mat": "eclairage_culot"
+    },
+    {
+     "call": "ampoule_h7_plastique();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "ampoule_h7_verre();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_h1",
+   "num": 3,
+   "libelle": "Ampoule, projecteur longue portée",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Halogène standard",
+    "Halogène à flux renforcé",
+    "Halogène longue durée"
+   ],
+   "precision": "H1, 12 V, 55 W, culot P14.5s (plaquette et fil à cosse)",
+   "qte": "2 (1 par projecteur)",
+   "position": "Feu de route",
+   "conseil": "Remplacer par paire. Ne pas toucher le verre. Engager la plaquette dans son détrompeur avant de refermer le ressort de maintien.",
+   "associees": [
+    "projecteur",
+    "ampoule_h7"
+   ],
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_h1_metal();",
+     "mat": "eclairage_culot"
+    },
+    {
+     "call": "ampoule_h1_plastique();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "ampoule_h1_verre();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_w5w",
+   "num": 4,
+   "libelle": "Ampoule, feu de position",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Standard",
+    "Longue durée",
+    "LED de remplacement homologuée (véhicules listés par le fabricant)"
+   ],
+   "precision": "W5W, 12 V, 5 W, culot verre W2.1×9.5d",
+   "qte": "2 (avant)",
+   "position": "Feu de position, dans le réflecteur de croisement",
+   "conseil": "Remplacer par paire. Une W5W à LED doit être homologuée et compatible avec le contrôle d'ampoule du véhicule (sinon voyant de défaut).",
+   "associees": [
+    "projecteur"
+   ],
+   "explode": [
+    -150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_w5w_verre();",
+     "mat": "eclairage_verre"
+    },
+    {
+     "call": "ampoule_w5w_metal();",
+     "mat": "eclairage_culot"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_py21w",
+   "num": 5,
+   "libelle": "Ampoule, feu clignotant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Verre orange",
+    "Verre argenté (lumière orange)",
+    "Longue durée"
+   ],
+   "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés à 150°)",
+   "qte": "2 à l'avant (et 2 à l'arrière)",
+   "position": "Clignotants avant",
+   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement rapide signale une ampoule grillée.",
+   "associees": [
+    "projecteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_py21w_av_metal();",
+     "mat": "eclairage_culot",
+     "explode": [
+      -150,
+      0,
+      0
+     ],
+     "label": "Clignotant avant"
+    },
+    {
+     "call": "ampoule_py21w_av_verre();",
+     "mat": "eclairage_verre_ambre",
+     "explode": [
+      -150,
+      0,
+      0
+     ],
+     "label": "Clignotant avant"
+    }
+   ]
+  },
+  {
+   "id": "correcteur",
+   "num": 6,
+   "libelle": "Moteur de réglage, correcteur de portée",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Électrique à molette (halogène)",
+    "Automatique (xénon et LED, pilotage par calculateur)"
+   ],
+   "precision": "Moteur électrique 12 V propre au projecteur. Modèle représenté : fixation à baïonnette, rotule, prise 3 voies",
+   "qte": "1 par projecteur",
+   "position": "Arrière du projecteur, en bas",
+   "conseil": "Quart de tour puis dégager la rotule du support de réflecteur. Après pose, molette au tableau de bord sur 0 et régler la portée au régloscope.",
+   "associees": [
+    "projecteur"
+   ],
+   "explode": [
+    -110,
+    0,
+    -110
+   ],
+   "geo": [
+    {
+     "call": "correcteur_corps();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "correcteur_tige();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "antibrouillard",
+   "num": 7,
+   "libelle": "Projecteur antibrouillard",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Halogène H8, H11 ou H16",
+    "LED",
+    "Universel ou spécifique au véhicule",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Halogène ou LED. Modèle représenté : rond, Ø 90 mm, ampoule H11, fixation 3 points",
+   "qte": "2",
+   "position": "Bouclier avant droit",
+   "conseil": "Régler la hauteur par la vis de réglage après pose. Un antibrouillard embué ou à glace fêlée se remplace complet.",
+   "associees": [
+    "ampoule_h11"
+   ],
+   "explode": [
+    60,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "antibrouillard_boitier();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "antibrouillard_reflecteur();",
+     "mat": "eclairage_chrome"
+    },
+    {
+     "call": "antibrouillard_glace();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "ampoule_h11",
+   "num": 8,
+   "libelle": "Ampoule, projecteur antibrouillard",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou par deux)",
+   "sous_familles": [
+    "Halogène standard",
+    "Halogène à flux renforcé",
+    "Longue durée",
+    "LED de remplacement homologuée (véhicules listés par le fabricant)"
+   ],
+   "precision": "H11, 12 V, 55 W, culot coudé PGJ19-2",
+   "qte": "2",
+   "position": "Projecteur antibrouillard",
+   "conseil": "Remplacer par paire, sans toucher le verre. Quart de tour pour déposer ; vérifier le joint torique du culot.",
+   "associees": [
+    "antibrouillard"
+   ],
+   "explode": [
+    -110,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ampoule_h11_plastique();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "ampoule_h11_metal();",
+     "mat": "eclairage_culot"
+    },
+    {
+     "call": "ampoule_h11_verre();",
+     "mat": "eclairage_verre"
+    }
+   ]
+  },
+  {
+   "id": "repetiteur",
+   "num": 9,
+   "libelle": "Feu clignotant latéral (répétiteur)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "À ampoule, glace orange ou blanche",
+    "À LED",
+    "Intégré au rétroviseur (voir Carrosserie)"
+   ],
+   "precision": "Sur l'aile ou dans le rétroviseur selon le véhicule. Modèle représenté : glace orange, ampoule WY5W, clipsé dans l'aile",
+   "qte": "2",
+   "position": "Aile avant droite",
+   "conseil": "Pousser vers l'avant pour déclipser, en protégeant la peinture avec du ruban. Souvent livré sans ampoule.",
+   "associees": [],
+   "explode": [
+    0,
+    -100,
+    0
+   ],
+   "geo": [
+    {
+     "call": "repetiteur_corps();",
+     "mat": "eclairage_plastique"
+    },
+    {
+     "call": "repetiteur_glace();",
+     "mat": "eclairage_verre_ambre"
+    }
+   ]
+  }
+ ]
+}

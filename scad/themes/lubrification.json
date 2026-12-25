@@ -1,0 +1,1003 @@
+{
+ "id": "lubrification",
+ "titre": "Lubrification et carter d'huile",
+ "scad": "lubrification.scad",
+ "camera": [
+  -0.8,
+  0.85,
+  0.42
+ ],
+ "materiaux": {
+  "lubrification_orange": {
+   "color": [
+    0.95,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "lubrification_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.3
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "lubrification_filtre": {
+   "color": [
+    0.06,
+    0.2,
+    0.55
+   ],
+   "metalness": 0.3,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
+  "lubrification_tole": {
+   "color": [
+    0.27,
+    0.28,
+    0.3
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4,
+   "clearcoat": 0.25
+  },
+  "lubrification_alu": {
+   "color": [
+    0.77,
+    0.78,
+    0.79
+   ],
+   "metalness": 0.95,
+   "roughness": 0.46
+  },
+  "lubrification_fritte": {
+   "color": [
+    0.5,
+    0.5,
+    0.51
+   ],
+   "metalness": 0.95,
+   "roughness": 0.35
+  },
+  "lubrification_zingue": {
+   "color": [
+    0.78,
+    0.72,
+    0.5
+   ],
+   "metalness": 0.9,
+   "roughness": 0.38
+  },
+  "lubrification_huile": {
+   "color": [
+    0.95,
+    0.6,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "lubrification_polyamide": {
+   "color": [
+    0.42,
+    0.27,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "lubrification_bloc": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  },
+  "lubrification_vilebrequin": {
+   "color": [
+    0.62,
+    0.63,
+    0.66
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5,
+   "opacity": 0.35
+  },
+  "lubrification_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.056
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "jauge",
+   "num": 1,
+   "libelle": "Jauge de niveau d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Jauge manuelle à lame",
+    "Jauge avec poignée-bouchon",
+    "Jauge avec sonde de niveau intégrée"
+   ],
+   "precision": "Lame ou câble plat, longueur propre au moteur. Modèle représenté : lame acier à embout repéré mini et maxi, poignée orange",
+   "qte": "1",
+   "position": "Côté échappement, dans le tube de jauge",
+   "conseil": "Véhicule à plat, moteur froid, ou arrêté depuis 5 à 10 minutes pour laisser l'huile redescendre ; suivre la notice, certains moteurs se contrôlent à chaud. Le niveau doit rester entre les repères mini et maxi, jamais au-dessus du maxi.",
+   "associees": [
+    "tube_jauge"
+   ],
+   "explode": [
+    0,
+    -65.06,
+    122.89
+   ],
+   "geo": [
+    {
+     "call": "lub_jauge_lame();",
+     "mat": "acier"
+    },
+    {
+     "call": "lub_jauge_poignee();",
+     "mat": "lubrification_orange"
+    }
+   ]
+  },
+  {
+   "id": "tube_jauge",
+   "num": 2,
+   "libelle": "Tube de jauge de niveau d'huile",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Tube acier",
+    "Tube ou entonnoir plastique",
+    "Joint torique seul"
+   ],
+   "precision": "Acier ou plastique, joint torique à l'emmanchement. Modèle représenté : acier Ø 11 mm, entonnoir et patte de fixation",
+   "qte": "1",
+   "position": "Côté échappement, emmanché dans le carter supérieur",
+   "conseil": "Remplacer le joint torique à chaque dépose : une prise d'air à cet endroit fausse le dégazage du carter.",
+   "associees": [
+    "jauge"
+   ],
+   "explode": [
+    0,
+    -17.43,
+    9.49
+   ],
+   "geo": [
+    {
+     "call": "lub_tube_jauge();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "lub_tube_jauge_joint();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "lub_tube_jauge_vis();",
+     "mat": "lubrification_zingue"
+    }
+   ]
+  },
+  {
+   "id": "bouchon_vidange",
+   "num": 3,
+   "libelle": "Bouchon de vidange, carter d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (avec ou sans joint), bouchon d'origine au réseau constructeur",
+   "sous_familles": [
+    "À joint séparé",
+    "À joint intégré (rondelle imperdable ou joint caoutchouc)",
+    "Magnétique",
+    "Cote réparation (filetage majoré)"
+   ],
+   "precision": "Filetages M12 à M18 courants, six-pans, carré ou empreinte creuse. Modèle représenté : M14 × 1,5, six-pans de 17",
+   "qte": "1",
+   "position": "Point bas du carter d'huile",
+   "conseil": "Joint neuf à chaque vidange. Serrage au couple du constructeur : un bouchon trop serré arrache le filetage du carter, surtout en aluminium.",
+   "associees": [
+    "joint_vidange",
+    "carter_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    -282
+   ],
+   "geo": [
+    {
+     "call": "lub_bouchon_vidange();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "joint_vidange",
+   "num": 4,
+   "libelle": "Bague d'étanchéité, vis de vidange d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en boîte), consommable de vidange",
+   "sous_familles": [
+    "Cuivre",
+    "Aluminium",
+    "Métal-caoutchouc",
+    "Souvent fourni avec le filtre à huile"
+   ],
+   "precision": "Dimensions propres au bouchon. Modèle représenté : cuivre, Ø 14 × 21 × 1,6 mm",
+   "qte": "1",
+   "position": "Sous le carter, entre le bouchon et le carter",
+   "conseil": "À usage unique : remplacer à chaque vidange.",
+   "associees": [
+    "bouchon_vidange"
+   ],
+   "explode": [
+    0,
+    0,
+    -262
+   ],
+   "geo": [
+    {
+     "call": "lub_joint_vidange();",
+     "mat": "lubrification_cuivre"
+    }
+   ]
+  },
+  {
+   "id": "capteur_niveau",
+   "num": 5,
+   "libelle": "Capteur, niveau d'huile moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Thermique (fil chauffé)",
+    "À ultrasons (niveau et température)",
+    "À flotteur (contact)"
+   ],
+   "precision": "Niveau seul, ou niveau et température, joint fourni. Modèle représenté : sonde thermique, 3 vis, connecteur 3 voies",
+   "qte": "1",
+   "position": "Fond du carter d'huile",
+   "conseil": "Vidanger avant dépose. Joint neuf. Un témoin de niveau allumé malgré un niveau correct oriente vers le capteur ou son connecteur.",
+   "associees": [
+    "carter_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    -298
+   ],
+   "geo": [
+    {
+     "call": "lub_capteur_niveau();",
+     "mat": "lubrification_plastique"
+    },
+    {
+     "call": "lub_capteur_niveau_vis();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      -320
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carter_huile",
+   "num": 6,
+   "libelle": "Carter d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Aluminium coulé",
+    "Tôle d'acier",
+    "Plastique",
+    "Deux parties (carter supérieur et inférieur)",
+    "Avec ou sans logement de capteur de niveau"
+   ],
+   "precision": "Aluminium, tôle ou plastique, en une ou deux parties. Modèle représenté : carter supérieur en aluminium nervuré et carter inférieur en tôle, logement de capteur de niveau",
+   "qte": "1",
+   "position": "Sous le bloc-cylindres",
+   "conseil": "Nettoyer et dégraisser les plans de joint. Monter un joint neuf ou un cordon de pâte silicone selon le moteur, puis serrer en croix au couple. Contrôler la crépine à chaque dépose.",
+   "associees": [
+    "joint_carter",
+    "bouchon_vidange",
+    "capteur_niveau",
+    "crepine"
+   ],
+   "explode": [
+    0,
+    0,
+    -236
+   ],
+   "geo": [
+    {
+     "call": "lub_carter_sup();",
+     "mat": "lubrification_alu",
+     "explode": [
+      0,
+      0,
+      -32
+     ],
+     "label": "Carter supérieur (aluminium)"
+    },
+    {
+     "call": "lub_carter_sup_nervures();",
+     "mat": "lubrification_alu",
+     "explode": [
+      0,
+      0,
+      -32
+     ],
+     "label": "Carter supérieur (aluminium)"
+    },
+    {
+     "call": "lub_carter_sup_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      0,
+      -56
+     ],
+     "label": "Vis du carter supérieur (12)"
+    },
+    {
+     "call": "lub_tole_cuve();",
+     "mat": "lubrification_tole",
+     "explode": [
+      0,
+      0,
+      -236
+     ],
+     "label": "Carter inférieur (tôle emboutie)"
+    },
+    {
+     "call": "lub_tole_fond();",
+     "mat": "lubrification_tole",
+     "explode": [
+      0,
+      0,
+      -236
+     ],
+     "label": "Carter inférieur (tôle emboutie)"
+    },
+    {
+     "call": "lub_carter_vis();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      0,
+      0,
+      -256
+     ],
+     "label": "Vis du carter inférieur (21)"
+    }
+   ]
+  },
+  {
+   "id": "joint_carter",
+   "num": 7,
+   "libelle": "Joint de carter d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Joint caoutchouc à âme métallique",
+    "Joint liège ou composite",
+    "Pâte d'étanchéité (sans joint, selon moteur)"
+   ],
+   "precision": "Joint moulé, ou pâte seule selon le moteur. Modèle représenté : caoutchouc à âme métallique, 21 trous ; le carter supérieur se monte avec un cordon de pâte",
+   "qte": "1",
+   "position": "Entre le carter supérieur et le carter inférieur",
+   "conseil": "Ne jamais réutiliser le joint. Pas de pâte sur un joint caoutchouc, sauf aux jonctions bloc et pompe quand le constructeur le prescrit : l'excédent de pâte qui tombe dans le carter colmate la crépine. Serrer les vis en diagonale, au couple.",
+   "associees": [
+    "carter_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    -204
+   ],
+   "geo": [
+    {
+     "call": "lub_joint_carter();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "crepine",
+   "num": 8,
+   "libelle": "Crépine, pompe à huile",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Crépine avec tube d'aspiration",
+    "Crépine intégrée à la pompe",
+    "Joint de crépine seul"
+   ],
+   "precision": "Tube d'aspiration avec cloche et tamis, en acier ou en plastique. Modèle représenté : bride à deux vis, bouche à moins de 10 mm du fond, toujours sous le niveau mini",
+   "qte": "1",
+   "position": "Au fond du carter d'huile, bridée sur la pompe",
+   "conseil": "Joint ou joint torique de bride neuf, huilé au montage : une prise d'air à l'aspiration fait chuter la pression. Nettoyer ou remplacer la crépine en cas de boues, de pâte à joint ou de casse moteur.",
+   "associees": [
+    "pompe_huile",
+    "carter_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    -78
+   ],
+   "geo": [
+    {
+     "call": "lub_crepine();",
+     "mat": "acier",
+     "label": "Crépine et tube d'aspiration"
+    },
+    {
+     "call": "lub_crepine_joint();",
+     "mat": "lubrification_orange",
+     "explode": [
+      -34,
+      0,
+      -78
+     ],
+     "label": "Joint torique de bride"
+    },
+    {
+     "call": "lub_crepine_vis();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      32,
+      0,
+      -78
+     ],
+     "label": "Vis de bride (2)"
+    }
+   ]
+  },
+  {
+   "id": "pompe_huile",
+   "num": 9,
+   "libelle": "Pompe à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "À engrenages",
+    "À rotors",
+    "À palettes, cylindrée variable",
+    "Pompe tandem huile et dépression",
+    "Pompe seule ou avec son carter"
+   ],
+   "precision": "À engrenages, à rotors ou à cylindrée variable ; entraînée par le vilebrequin, un pignon ou une chaîne. Modèle représenté : à rotors trochoïdaux (6 lobes à l'intérieur, 7 à l'extérieur, axes décalés), entraînée par chaîne, limiteur de pression intégré",
+   "qte": "1",
+   "position": "Dans le carter d'huile, sous le vilebrequin, côté distribution",
+   "conseil": "Amorcer la pompe à l'huile au remontage et changer le filtre. Vérifier que le piston du limiteur coulisse librement : bloqué ouvert, il fait chuter la pression ; bloqué fermé, il la laisse monter. Contrôler la pression au manomètre si le témoin s'allume au ralenti à chaud.",
+   "associees": [
+    "crepine",
+    "chaine_pompe",
+    "manocontact",
+    "filtre_huile"
+   ],
+   "explode": [
+    -208,
+    0,
+    -78
+   ],
+   "geo": [
+    {
+     "call": "lub_pompe_corps();",
+     "mat": "lubrification_alu",
+     "explode": [
+      -208,
+      0,
+      -78
+     ],
+     "label": "Corps de pompe"
+    },
+    {
+     "call": "lub_pompe_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      -208,
+      0,
+      -106
+     ],
+     "label": "Vis de fixation (3)"
+    },
+    {
+     "call": "lub_arbre();",
+     "mat": "acier_poli",
+     "explode": [
+      -270,
+      0,
+      -78
+     ],
+     "label": "Arbre"
+    },
+    {
+     "call": "lub_rotor_ext();",
+     "mat": "lubrification_fritte",
+     "explode": [
+      -158,
+      0,
+      -78
+     ],
+     "label": "Rotor extérieur (7 lobes)"
+    },
+    {
+     "call": "lub_rotor_int();",
+     "mat": "lubrification_fritte",
+     "explode": [
+      -126,
+      0,
+      -78
+     ],
+     "label": "Rotor intérieur (6 lobes)"
+    },
+    {
+     "call": "lub_pompe_couvercle();",
+     "mat": "lubrification_alu",
+     "explode": [
+      -84,
+      0,
+      -78
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "lub_pompe_vis_couvercle();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      -52,
+      0,
+      -78
+     ],
+     "label": "Vis de couvercle (5)"
+    },
+    {
+     "call": "lub_clapet_piston();",
+     "mat": "acier_poli",
+     "explode": [
+      -168,
+      0,
+      -78
+     ],
+     "label": "Limiteur de pression : piston"
+    },
+    {
+     "call": "lub_clapet_ressort();",
+     "mat": "acier",
+     "explode": [
+      -142,
+      0,
+      -78
+     ],
+     "label": "Limiteur de pression : ressort"
+    },
+    {
+     "call": "lub_clapet_bouchon();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      -122,
+      0,
+      -78
+     ],
+     "label": "Limiteur de pression : bouchon"
+    }
+   ]
+  },
+  {
+   "id": "chaine_pompe",
+   "num": 10,
+   "libelle": "Chaîne, commande de pompe à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule, en kit de pompe ou dans le kit de distribution) ou réseau constructeur",
+   "sous_familles": [
+    "Chaîne seule",
+    "Kit chaîne, pignon et tendeur",
+    "Chaîne simple à rouleaux",
+    "Chaîne à maillons silencieux"
+   ],
+   "precision": "Simple à rouleaux ou à maillons silencieux, avec pignon de pompe et tendeur à lame selon moteur. Modèle représenté : pas 8 mm, 50 maillons, pignons de 20 et 24 dents",
+   "qte": "1",
+   "position": "Sous le pignon de vilebrequin, vers la pompe à huile",
+   "conseil": "À contrôler et remplacer avec la chaîne de distribution : sa rupture coupe la lubrification. Vérifier la lame tendeur et le serrage de l'écrou de pignon.",
+   "associees": [
+    "pompe_huile"
+   ],
+   "explode": [
+    -150,
+    0,
+    25
+   ],
+   "geo": [
+    {
+     "call": "lub_chaine(0);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_chaine(1);",
+     "mat": "acier_noir",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_chaine(2);",
+     "mat": "acier_noir",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_chaine(3);",
+     "mat": "acier_noir",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_chaine(4);",
+     "mat": "acier_noir",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_chaine(5);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "lub_pignon_pompe();",
+     "mat": "acier",
+     "explode": [
+      -310,
+      0,
+      -78
+     ],
+     "label": "Pignon de pompe et écrou"
+    },
+    {
+     "call": "lub_lame();",
+     "mat": "lubrification_polyamide",
+     "explode": [
+      -45,
+      0,
+      -10
+     ],
+     "label": "Tendeur à lame"
+    },
+    {
+     "call": "lub_lame_vis();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      -70,
+      0,
+      -10
+     ],
+     "label": "Vis et entretoise de tendeur"
+    }
+   ]
+  },
+  {
+   "id": "filtre_huile",
+   "num": 11,
+   "libelle": "Filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "Cartouche à visser",
+    "Élément filtrant pour boîtier à couvercle",
+    "Avec joint de bouchon de vidange fourni"
+   ],
+   "precision": "Cartouche à visser ou élément filtrant ; clapets anti-retour et de dérivation selon moteur. Modèle représenté : cartouche Ø 76 × 84 mm, l'huile entre par les trous du pourtour et ressort au centre",
+   "qte": "1",
+   "position": "Sous l'échangeur, côté admission",
+   "conseil": "À remplacer à chaque vidange. Nettoyer la portée, huiler le joint, visser à la main puis serrer de 3/4 à 1 tour après contact du joint. Vérifier l'absence de fuite moteur tournant.",
+   "associees": [
+    "radiateur_huile",
+    "support_filtre"
+   ],
+   "explode": [
+    0,
+    70,
+    -156
+   ],
+   "geo": [
+    {
+     "call": "lub_filtre();",
+     "mat": "lubrification_filtre",
+     "label": "Cartouche"
+    },
+    {
+     "call": "lub_filtre_culot();",
+     "mat": "lubrification_zingue",
+     "label": "Cartouche"
+    },
+    {
+     "call": "lub_filtre_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      70,
+      -128
+     ],
+     "label": "Joint de filtre (fourni)"
+    }
+   ]
+  },
+  {
+   "id": "radiateur_huile",
+   "num": 12,
+   "libelle": "Radiateur d'huile, huile moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Échangeur huile / eau à plaques",
+    "Radiateur huile / air en façade",
+    "Module avec support de filtre",
+    "Joints seuls"
+   ],
+   "precision": "Échangeur huile / eau le plus souvent. Modèle représenté : à plaques, Ø 85 × 30 mm, deux tubulures d'eau, tenu par une vis creuse où se visse le filtre",
+   "qte": "1",
+   "position": "Entre le support de filtre et le filtre",
+   "conseil": "Joints neufs. Huile dans le liquide de refroidissement ou liquide dans l'huile : contrôler l'échangeur avant le joint de culasse. Purger le circuit de refroidissement.",
+   "associees": [
+    "support_filtre",
+    "filtre_huile"
+   ],
+   "explode": [
+    0,
+    70,
+    -76
+   ],
+   "geo": [
+    {
+     "call": "lub_echangeur();",
+     "mat": "lubrification_alu",
+     "label": "Échangeur"
+    },
+    {
+     "call": "lub_echangeur_joint();",
+     "mat": "lubrification_orange",
+     "explode": [
+      0,
+      70,
+      -58
+     ],
+     "label": "Joint d'échangeur (fourni)"
+    },
+    {
+     "call": "lub_vis_creuse();",
+     "mat": "acier",
+     "explode": [
+      0,
+      70,
+      -106
+     ],
+     "label": "Vis creuse de fixation"
+    }
+   ]
+  },
+  {
+   "id": "support_filtre",
+   "num": 13,
+   "libelle": "Support de filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Support simple",
+    "Module avec échangeur huile / eau",
+    "Aluminium ou plastique",
+    "Joints de support seuls"
+   ],
+   "precision": "Aluminium ou plastique, avec ou sans échangeur. Modèle représenté : aluminium, fixation quatre vis, logement de manocontact",
+   "qte": "1",
+   "position": "Flanc du carter supérieur, côté admission",
+   "conseil": "Remplacer le joint de support s'il suinte : la fuite coule sur le carter et passe souvent pour une fuite de carter.",
+   "associees": [
+    "filtre_huile",
+    "radiateur_huile",
+    "manocontact"
+   ],
+   "explode": [
+    0,
+    70,
+    -32
+   ],
+   "geo": [
+    {
+     "call": "lub_support_filtre();",
+     "mat": "lubrification_alu",
+     "label": "Support"
+    },
+    {
+     "call": "lub_support_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      106,
+      -32
+     ],
+     "label": "Vis de fixation (4)"
+    }
+   ]
+  },
+  {
+   "id": "manocontact",
+   "num": 14,
+   "libelle": "Capteur, pression d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Manocontact (interrupteur, 1 broche)",
+    "Capteur de pression proportionnel (3 broches, pompe à débit variable)"
+   ],
+   "precision": "Interrupteur ou capteur proportionnel ; seuil de déclenchement propre au moteur. Modèle représenté : manocontact 1 broche, M12 × 1,5, 0,5 bar",
+   "qte": "1",
+   "position": "Sur le support de filtre",
+   "conseil": "Témoin allumé : contrôler d'abord le niveau, puis la pression au manomètre avant de remplacer le manocontact. Joint neuf, serrage modéré.",
+   "associees": [
+    "support_filtre",
+    "pompe_huile"
+   ],
+   "explode": [
+    0,
+    70,
+    4
+   ],
+   "geo": [
+    {
+     "call": "lub_manocontact();",
+     "mat": "acier"
+    },
+    {
+     "call": "lub_manocontact_connecteur();",
+     "mat": "lubrification_plastique"
+    }
+   ]
+  },
+  {
+   "id": "reniflard",
+   "num": 15,
+   "libelle": "Séparateur d'huile, dégazage du carter",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Séparateur à chicanes ou à cyclone",
+    "Avec membrane de régulation",
+    "Clapet de dégazage (PCV)",
+    "Durites de dégazage",
+    "Intégré au couvre-culasse"
+   ],
+   "precision": "Sépare l'huile des gaz de carter avant l'admission. Modèle représenté : décanteur à chicanes, sortie Ø 16 mm, retour au carter",
+   "qte": "1",
+   "position": "Flanc du bloc, côté admission",
+   "conseil": "Un séparateur colmaté fait monter la pression dans le carter : fuites aux joints spi, consommation d'huile. Contrôler aussi les durites de dégazage.",
+   "explode": [
+    0,
+    70,
+    0
+   ],
+   "geo": [
+    {
+     "call": "lub_reniflard();",
+     "mat": "lubrification_plastique"
+    },
+    {
+     "call": "lub_reniflard_vis();",
+     "mat": "lubrification_zingue",
+     "explode": [
+      0,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pastilles",
+   "num": 16,
+   "libelle": "Bouchon de dessablage",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Pastille acier à emmancher",
+    "Pastille inox ou laiton",
+    "Jeu complet pour le bloc"
+   ],
+   "precision": "Coupelle à emmancher, au diamètre du logement. Modèle représenté : acier, Ø 35 mm",
+   "qte": "5 (3 côté échappement, 2 côté admission)",
+   "position": "Flancs du bloc, chemises d'eau",
+   "conseil": "Remplacer une pastille corrodée ou qui suinte : enduire la portée de produit d'étanchéité et emmancher au mandrin, bien d'équerre.",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "lub_pastilles_echappement();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -45,
+      0
+     ],
+     "label": "Côté échappement (3)"
+    },
+    {
+     "call": "lub_pastilles_admission();",
+     "mat": "acier",
+     "explode": [
+      0,
+      45,
+      0
+     ],
+     "label": "Côté admission (2)"
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "num": 17,
+   "libelle": "Bloc-cylindres (contexte)",
+   "vendable": false,
+   "precision": "Simplifié et translucide ; en orange, l'huile sous pression : montée depuis le filtre, rampe principale et une descente par palier",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "lub_bloc();",
+     "mat": "lubrification_bloc",
+     "label": "Bloc-cylindres"
+    },
+    {
+     "call": "lub_chapeaux();",
+     "mat": "lubrification_bloc",
+     "label": "Bloc-cylindres"
+    },
+    {
+     "call": "lub_huile_bloc();",
+     "mat": "lubrification_huile",
+     "label": "Rampe principale et perçages d'huile"
+    }
+   ]
+  },
+  {
+   "id": "vilebrequin",
+   "num": 18,
+   "libelle": "Vilebrequin et son pignon (contexte)",
+   "vendable": false,
+   "precision": "Son pignon avant double entraîne la distribution et la pompe à huile",
+   "position": "Dans le bloc",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "lub_vilebrequin();",
+     "mat": "lubrification_vilebrequin"
+    },
+    {
+     "call": "lub_pignon_vilo();",
+     "mat": "acier"
+    }
+   ]
+  }
+ ]
+}

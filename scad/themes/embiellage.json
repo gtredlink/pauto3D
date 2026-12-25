@@ -1,0 +1,997 @@
+{
+ "id": "embiellage",
+ "titre": "Embiellage",
+ "scad": "embiellage.scad",
+ "camera": [
+  -0.62,
+  -0.82,
+  0.42
+ ],
+ "materiaux": {
+  "embiellage_bloc": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  },
+  "embiellage_vilebrequin": {
+   "color": [
+    0.33,
+    0.335,
+    0.35
+   ],
+   "metalness": 0.85,
+   "roughness": 0.55
+  },
+  "embiellage_bielle": {
+   "color": [
+    0.5,
+    0.5,
+    0.51
+   ],
+   "metalness": 0.95,
+   "roughness": 0.45
+  },
+  "embiellage_segment": {
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  },
+  "embiellage_phosphate": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "embiellage_gicleur": {
+   "color": [
+    0.76,
+    0.66,
+    0.42
+   ],
+   "metalness": 0.95,
+   "roughness": 0.32
+  }
+ },
+ "sources": [
+  {
+   "titre": "Volkswagen, Self-study programme 337, 2.0 FSI turbo : p. 7, vilebrequin, bloc et pistons, figures regardées",
+   "url": "https://www.volkspage.net/technik/ssp/ssp/SSP_337.pdf"
+  },
+  {
+   "titre": "Volkswagen, Self-study programme 209, TDI à injecteurs-pompes : p. 51, bielle et piston trapézoïdaux, figure regardée"
+  },
+  {
+   "titre": "Volkswagen, Self-study programme 316, 2.0 TDI : p. 13, axe de piston et piston dans le cylindre, figure regardée"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "vilebrequin",
+   "num": 1,
+   "libelle": "Vilebrequin",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou rechange indépendante pour les moteurs courants ; rectification possible chez un spécialiste",
+   "sous_familles": [
+    "Neuf, acier forgé",
+    "Neuf, fonte",
+    "Rectifié à une cote réparation, avec coussinets assortis"
+   ],
+   "precision": "Acier forgé ou fonte, 5 paliers sur un 4 cylindres ; diamètres propres au moteur. Modèle représenté : manetons 1-4 et 2-3 opposés à 180°, 8 contrepoids, tourillons Ø 48, manetons Ø 43, congés et trous de graissage",
+   "qte": "1",
+   "position": "Bas moteur",
+   "conseil": "Contrôler faux-rond et ovalisation ; rectifier ou remplacer, jamais remonter sur coussinets usagés.",
+   "associees": [
+    "coussinets_vilebrequin",
+    "cales_jeu_axial",
+    "vis_palier"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "vilebrequin_corps();",
+     "mat": "embiellage_vilebrequin",
+     "label": "Vilebrequin"
+    },
+    {
+     "call": "vilebrequin_portees();",
+     "mat": "acier_poli",
+     "label": "Vilebrequin"
+    },
+    {
+     "call": "clavette();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      40
+     ],
+     "label": "Clavette du pignon et de la poulie"
+    }
+   ]
+  },
+  {
+   "id": "coussinets_vilebrequin",
+   "num": 2,
+   "libelle": "Jeu de coussinets de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu complet, cote standard ou réparation), cote appairée au réseau constructeur",
+   "sous_familles": [
+    "Cote standard",
+    "Cote réparation (0,25 ou 0,50 mm le plus souvent)",
+    "Bimétal (aluminium sur acier)",
+    "Trimétal",
+    "Sputter (moteurs très chargés)",
+    "Avec ou sans coussinet de butée à flasques"
+   ],
+   "precision": "5 paliers, demi-coquilles supérieures rainurées, cote standard ou réparation",
+   "qte": "1 jeu",
+   "position": "Paliers de vilebrequin",
+   "conseil": "Choisir la cote après mesure des tourillons ; demi-coquilles rainurées côté bloc, ergots dans leurs encoches, dos sec.",
+   "associees": [
+    "vilebrequin",
+    "cales_jeu_axial"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "coussinets_palier_sup();",
+     "mat": "coussinet",
+     "explode": [
+      0,
+      0,
+      95
+     ],
+     "label": "Demi-coquilles supérieures, côté bloc (rainurées)"
+    },
+    {
+     "call": "coussinets_palier_inf();",
+     "mat": "coussinet",
+     "explode": [
+      0,
+      0,
+      -95
+     ],
+     "label": "Demi-coquilles inférieures, côté chapeaux de palier"
+    }
+   ]
+  },
+  {
+   "id": "cales_jeu_axial",
+   "num": 3,
+   "libelle": "Cales de jeu axial de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante, en jeu séparé ou avec les coussinets de vilebrequin",
+   "sous_familles": [
+    "Demi-lunes séparées (cote standard)",
+    "Demi-lunes en surépaisseur",
+    "Coussinet de butée à flasques (remplace les cales)"
+   ],
+   "precision": "Demi-lunes logées au palier de butée. Modèle représenté : palier n° 3",
+   "qte": "2",
+   "position": "Palier central",
+   "conseil": "Face rainurée côté vilebrequin ; contrôler le jeu axial au comparateur et le comparer à la tolérance du constructeur (quelques dixièmes de millimètre au plus).",
+   "associees": [
+    "vilebrequin"
+   ],
+   "explode": [
+    0,
+    0,
+    95
+   ],
+   "geo": [
+    {
+     "call": "cale_avant();",
+     "mat": "coussinet",
+     "explode": [
+      -18,
+      0,
+      95
+     ],
+     "label": "Demi-lune côté distribution"
+    },
+    {
+     "call": "cale_arriere();",
+     "mat": "coussinet",
+     "explode": [
+      18,
+      0,
+      95
+     ],
+     "label": "Demi-lune côté boîte"
+    }
+   ]
+  },
+  {
+   "id": "vis_palier",
+   "num": 4,
+   "libelle": "Vis de palier de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu de vis) ou réseau constructeur",
+   "sous_familles": [
+    "Vis à serrage angulaire, usage unique",
+    "Vis réutilisable après contrôle de longueur",
+    "Goujon et écrou"
+   ],
+   "precision": "2 vis par chapeau de palier le plus souvent. Modèle représenté : 10 vis M10 à embase",
+   "qte": "10",
+   "position": "Chapeaux de palier",
+   "conseil": "Serrer du palier central vers les extrémités, au couple puis à l'angle selon le constructeur ; vérifier que le vilebrequin tourne librement.",
+   "associees": [
+    "coussinets_vilebrequin",
+    "vilebrequin"
+   ],
+   "explode": [
+    0,
+    0,
+    -240
+   ],
+   "geo": [
+    {
+     "call": "vis_palier();",
+     "mat": "embiellage_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "bielles",
+   "num": 5,
+   "libelle": "Bielle",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Bielle à chapeau fracturé",
+    "Bielle à chapeau usiné (goupilles ou douilles de centrage)",
+    "Pied droit ou pied trapézoïdal",
+    "Axe flottant (pied bagué) ou axe serré"
+   ],
+   "precision": "Entraxe et classe de poids propres au moteur, chapeau fracturé ou usiné. Modèle représenté : entraxe 138,5 mm, fût en I, chapeau fracturé, pied trapézoïdal bagué",
+   "qte": "4",
+   "position": "Cylindres 1 à 4",
+   "conseil": "Le chapeau fracturé n'est pas interchangeable : le remonter sur sa bielle d'origine, dans le même sens. La bielle sort par le haut du cylindre, avec le piston.",
+   "associees": [
+    "coussinets_bielle",
+    "vis_bielle"
+   ],
+   "explode": [
+    0,
+    0,
+    165
+   ],
+   "geo": [
+    {
+     "call": "bielles_corps();",
+     "mat": "embiellage_bielle",
+     "label": "Corps de bielle"
+    },
+    {
+     "call": "bielles_bagues();",
+     "mat": "bronze",
+     "label": "Corps de bielle"
+    },
+    {
+     "call": "bielles_chapeaux();",
+     "mat": "embiellage_bielle",
+     "explode": [
+      0,
+      0,
+      -150
+     ],
+     "label": "Chapeau de bielle (appairé à son corps)"
+    }
+   ]
+  },
+  {
+   "id": "coussinets_bielle",
+   "num": 6,
+   "libelle": "Jeu de coussinets de bielle",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu complet, cote standard ou réparation), cote appairée au réseau constructeur",
+   "sous_familles": [
+    "Cote standard",
+    "Cote réparation (0,25 ou 0,50 mm le plus souvent)",
+    "Bimétal (aluminium sur acier)",
+    "Trimétal",
+    "Sputter (demi-coquille la plus chargée)"
+   ],
+   "precision": "Jeu pour 4 bielles, cote standard ou réparation",
+   "qte": "1 jeu",
+   "position": "Têtes de bielle",
+   "conseil": "Huiler les coussinets, jamais le dos ; contrôler le jeu au fil calibré.",
+   "associees": [
+    "bielles",
+    "vis_bielle"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "coussinets_bielle_sup();",
+     "mat": "coussinet",
+     "explode": [
+      0,
+      0,
+      125
+     ],
+     "label": "Demi-coquilles supérieures, côté bielle"
+    },
+    {
+     "call": "coussinets_bielle_inf();",
+     "mat": "coussinet",
+     "explode": [
+      0,
+      0,
+      -115
+     ],
+     "label": "Demi-coquilles inférieures, côté chapeau"
+    }
+   ]
+  },
+  {
+   "id": "vis_bielle",
+   "num": 7,
+   "libelle": "Vis de bielle",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur (à l'unité ou en jeu)",
+   "sous_familles": [
+    "Vis à serrage angulaire, usage unique",
+    "Boulon et écrou de bielle (anciens moteurs)"
+   ],
+   "precision": "Vis à embase, serrage couple puis angle, usage unique dans la plupart des cas. Modèle représenté : M8",
+   "qte": "8",
+   "position": "Chapeaux de bielle",
+   "conseil": "Toujours neuves ; serrage au couple puis à l'angle.",
+   "associees": [
+    "bielles"
+   ],
+   "explode": [
+    0,
+    0,
+    -200
+   ],
+   "geo": [
+    {
+     "call": "vis_bielle();",
+     "mat": "embiellage_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "pistons",
+   "num": 8,
+   "libelle": "Piston",
+   "vendable": true,
+   "canal": "Rechange indépendante (piston avec axe et segments), classes de cote au réseau constructeur",
+   "sous_familles": [
+    "Piston complet (segments, axe et circlips)",
+    "Cote standard",
+    "Cote réparation (après réalésage)",
+    "Essence (tête plate ou à bol)",
+    "Diesel (chambre dans la tête, galerie de refroidissement)"
+   ],
+   "precision": "Aluminium, jupe revêtue de graphite. Modèle représenté : Ø 78 mm, jupe courte, bol de combustion",
+   "qte": "4",
+   "position": "Cylindres 1 à 4",
+   "conseil": "Respecter le sens de montage (flèche côté distribution) ; contrôler le jeu piston-cylindre.",
+   "associees": [
+    "segments",
+    "axes"
+   ],
+   "explode": [
+    0,
+    0,
+    310
+   ],
+   "geo": [
+    {
+     "call": "pistons();",
+     "mat": "alu_piston"
+    },
+    {
+     "call": "pistons_graphite();",
+     "mat": "graphite"
+    }
+   ]
+  },
+  {
+   "id": "segments",
+   "num": 9,
+   "libelle": "Jeu de segments",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu par piston ou par moteur)",
+   "sous_familles": [
+    "Jeu pour un piston",
+    "Jeu complet pour le moteur",
+    "Cote standard",
+    "Cote réparation (après réalésage)"
+   ],
+   "precision": "Coup de feu, étanchéité et racleur ; hauteurs propres au piston. Modèle représenté : 1,2 / 1,2 / 2,0 mm, 4 pistons ; coupe élargie sur la vue pour être visible",
+   "qte": "1 jeu",
+   "position": "Gorges de piston",
+   "conseil": "Coupes décalées de 120° ; repère « TOP » vers le haut ; contrôler le jeu à la coupe dans l'alésage.",
+   "associees": [
+    "pistons"
+   ],
+   "explode": [
+    0,
+    0,
+    340
+   ],
+   "geo": [
+    {
+     "call": "segment(0);",
+     "mat": "embiellage_segment",
+     "explode": [
+      0,
+      0,
+      374
+     ],
+     "label": "Segment coup de feu"
+    },
+    {
+     "call": "segment(1);",
+     "mat": "embiellage_segment",
+     "explode": [
+      0,
+      0,
+      358
+     ],
+     "label": "Segment d'étanchéité"
+    },
+    {
+     "call": "segment(2);",
+     "mat": "embiellage_segment",
+     "explode": [
+      0,
+      0,
+      342
+     ],
+     "label": "Segment racleur"
+    }
+   ]
+  },
+  {
+   "id": "axes",
+   "num": 10,
+   "libelle": "Axe de piston",
+   "vendable": true,
+   "canal": "Rechange indépendante, le plus souvent livré avec le piston",
+   "sous_familles": [
+    "Axe flottant (avec circlips)",
+    "Axe serré dans la bielle",
+    "Circlips seuls"
+   ],
+   "precision": "Acier traité, flottant ou serré. Modèle représenté : flottant, Ø 20 × 61 mm, avec circlips",
+   "qte": "4",
+   "position": "Pied de bielle",
+   "conseil": "L'axe se chasse latéralement, un circlips ôté ; circlips neufs à chaque démontage, position de la coupe selon le constructeur.",
+   "associees": [
+    "pistons",
+    "bielles"
+   ],
+   "explode": [
+    0,
+    0,
+    310
+   ],
+   "geo": [
+    {
+     "call": "axe_piston(-1);",
+     "mat": "acier_poli",
+     "explode": [
+      -76,
+      0,
+      310
+     ],
+     "label": "Axes, sortis latéralement"
+    },
+    {
+     "call": "axe_piston(1);",
+     "mat": "acier_poli",
+     "explode": [
+      76,
+      0,
+      310
+     ],
+     "label": "Axes, sortis latéralement"
+    },
+    {
+     "call": "circlips(-1,true);",
+     "mat": "embiellage_phosphate",
+     "explode": [
+      -96,
+      0,
+      310
+     ],
+     "label": "Circlips à ôter pour sortir l'axe"
+    },
+    {
+     "call": "circlips(1,true);",
+     "mat": "embiellage_phosphate",
+     "explode": [
+      96,
+      0,
+      310
+     ],
+     "label": "Circlips à ôter pour sortir l'axe"
+    },
+    {
+     "call": "circlips(-1,false);",
+     "mat": "embiellage_phosphate",
+     "explode": [
+      0,
+      0,
+      310
+     ],
+     "label": "Circlips opposés, en place"
+    },
+    {
+     "call": "circlips(1,false);",
+     "mat": "embiellage_phosphate",
+     "explode": [
+      0,
+      0,
+      310
+     ],
+     "label": "Circlips opposés, en place"
+    }
+   ]
+  },
+  {
+   "id": "gicleurs",
+   "num": 11,
+   "libelle": "Gicleur de fond de piston",
+   "vendable": true,
+   "canal": "Réseau constructeur, ou rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Avec clapet taré et vis creuse",
+    "À emmancher, sans clapet",
+    "Jeu complet pour le moteur"
+   ],
+   "precision": "Refroidit le dessous du piston ; clapet taré intégré ou non. Modèle représenté : avec clapet et vis creuse",
+   "qte": "4",
+   "position": "Sous chaque cylindre, à côté du plan de bielle",
+   "conseil": "Se dépose par dessous. Vérifier l'orientation du jet vers le fond du piston après remontage et l'absence de contact avec la bielle et la jupe.",
+   "associees": [
+    "pistons"
+   ],
+   "explode": [
+    0,
+    0,
+    105
+   ],
+   "geo": [
+    {
+     "call": "gicleurs();",
+     "mat": "embiellage_gicleur"
+    }
+   ]
+  },
+  {
+   "id": "pignon_chaine",
+   "num": 12,
+   "libelle": "Pignon de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (souvent dans le kit de chaîne) ou réseau constructeur",
+   "sous_familles": [
+    "Pignon de chaîne simple",
+    "Pignon de chaîne double",
+    "Pignon à maillons silencieux",
+    "Pignon de courroie crantée"
+   ],
+   "precision": "Nombre de dents et pas propres à la chaîne. Modèle représenté : 19 dents, pas 9,525 mm",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Se remplace avec le kit de chaîne de distribution.",
+   "associees": [
+    "poulie_damper"
+   ],
+   "explode": [
+    -50,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pignon_chaine();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "joint_avant",
+   "num": 13,
+   "libelle": "Bague d'étanchéité de vilebrequin, côté distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bague à lèvre PTFE (montage à sec)",
+    "Bague à lèvre élastomère à ressort",
+    "Bague intégrée à son support"
+   ],
+   "precision": "Lèvre PTFE ou élastomère, dimensions gravées sur la bague. Modèle représenté : Ø 48 × 70 × 7 mm, lèvre PTFE portant sur le moyeu de poulie",
+   "qte": "1",
+   "position": "Carter de distribution",
+   "conseil": "Lèvre PTFE : monter à sec avec son fourreau de protection, sans huiler la lèvre. Autre type de lèvre : suivre la notice du fabricant.",
+   "associees": [
+    "poulie_damper"
+   ],
+   "explode": [
+    -135,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joint_avant();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "poulie_damper",
+   "num": 14,
+   "libelle": "Poulie de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Poulie avec amortisseur de torsion (jante découplée)",
+    "Poulie à double découplage",
+    "Poulie rigide sans amortisseur",
+    "Poulie avec vis fournies"
+   ],
+   "precision": "Poulie à nervures (profil PK), avec amortisseur de torsion. Modèle représenté : 6 nervures",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Contrôler le caoutchouc de l'amortisseur (fissures, décalage du repère) à chaque changement de courroie.",
+   "associees": [
+    "vis_poulie",
+    "joint_avant"
+   ],
+   "explode": [
+    -200,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "poulie_damper();",
+     "mat": "fonte",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "poulie_lisse();",
+     "mat": "fonte",
+     "motorisations": [
+      "hybride"
+     ]
+    },
+    {
+     "call": "poulie_caoutchouc();",
+     "mat": "caoutchouc"
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Amortisseur de vibrations de vilebrequin",
+     "sous_familles": [
+      "Amortisseur sans gorges (pas de courroie d'accessoires)",
+      "Poulie à nervures avec amortisseur (hybride léger 48 V à alterno-démarreur)"
+     ],
+     "precision": "Sans courroie d'accessoires, l'amortisseur de vibrations subsiste sans gorges ; un hybride léger à alterno-démarreur garde une poulie à nervures. Modèle représenté : amortisseur sans gorges",
+     "conseil": "Contrôler le caoutchouc (fissures, décalage du repère) lors de toute intervention sur la distribution."
+    }
+   }
+  },
+  {
+   "id": "vis_poulie",
+   "num": 15,
+   "libelle": "Vis de poulie de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou avec la poulie) ou réseau constructeur",
+   "sous_familles": [
+    "Vis seule",
+    "Jeu de vis (poulie à plusieurs vis)",
+    "Vis fournie avec la poulie ou le kit de distribution"
+   ],
+   "precision": "Serrage couple puis angle, usage unique dans la plupart des cas. Modèle représenté : M14 à rondelle",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Neuve à chaque démontage ; elle serre ensemble la poulie et le pignon : immobiliser le vilebrequin avec l'outil de calage.",
+   "associees": [
+    "poulie_damper"
+   ],
+   "explode": [
+    -275,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "vis_poulie();",
+     "mat": "embiellage_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "roue_cible",
+   "num": 16,
+   "libelle": "Roue cible de vilebrequin",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Cible dentée en tôle",
+    "Cible magnétique (codeur)",
+    "Cible intégrée à la bague d'étanchéité ou au volant"
+   ],
+   "precision": "60 − 2 dents sur la plupart des moteurs, face au capteur de régime. Modèle représenté : cible dentée en tôle",
+   "qte": "1",
+   "position": "Contre l'épaulement du plateau de volant",
+   "conseil": "Une dent déformée provoque des ratés : contrôler à chaque dépose du volant.",
+   "associees": [
+    "volant"
+   ],
+   "explode": [
+    40,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "roue_cible();",
+     "mat": "acier",
+     "label": "Roue cible"
+    },
+    {
+     "call": "vis_cible();",
+     "mat": "embiellage_phosphate",
+     "explode": [
+      60,
+      0,
+      0
+     ],
+     "label": "Vis de fixation de la cible"
+    }
+   ]
+  },
+  {
+   "id": "joint_arriere",
+   "num": 17,
+   "libelle": "Bague d'étanchéité de vilebrequin, côté boîte",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bague seule, lèvre PTFE",
+    "Bague seule, lèvre élastomère à ressort",
+    "Bague avec flasque porte-joint",
+    "Bague avec cible de capteur intégrée"
+   ],
+   "precision": "Bague seule ou montée dans son flasque. Modèle représenté : Ø 88 × 112 × 8 mm",
+   "qte": "1",
+   "position": "Côté volant moteur",
+   "conseil": "À remplacer systématiquement lors d'un changement d'embrayage.",
+   "associees": [
+    "volant"
+   ],
+   "explode": [
+    105,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joint_arriere();",
+     "mat": "caoutchouc"
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "conseil": "À remplacer dès que le transaxe ou la boîte est déposé."
+    }
+   }
+  },
+  {
+   "id": "volant",
+   "num": 18,
+   "libelle": "Volant moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec le kit d'embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Volant rigide (monomasse)",
+    "Volant bimasse (voir le thème Embrayage)",
+    "Plateau d'entraînement (boîte automatique)"
+   ],
+   "precision": "Rigide ou bimasse selon le moteur et la boîte ; les deux ne sont pas interchangeables. Modèle représenté : volant rigide Ø 268 mm",
+   "qte": "1",
+   "position": "Côté boîte",
+   "conseil": "Contrôler la face de friction (rayures, points chauds) à chaque remplacement d'embrayage.",
+   "associees": [
+    "couronne",
+    "vis_volant"
+   ],
+   "explode": [
+    150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "volant();",
+     "mat": "fonte"
+    },
+    {
+     "call": "volant_friction();",
+     "mat": "fonte_usinee",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "volant_pions();",
+     "mat": "acier",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    }
+   ],
+   "selon": {
+    "hybride": {
+     "sous_familles": [
+      "Volant avec amortisseur de torsion rapporté",
+      "Volant bimasse (hybride à boîte intégrée)",
+      "Volant de boîte manuelle (hybride léger 48 V)"
+     ],
+     "precision": "Entraîne l'arbre d'entrée du transaxe à travers un amortisseur de torsion à ressorts, vissé sur sa face arrière. Pas d'embrayage : pas de face de friction à surveiller. Un hybride léger 48 V garde le volant et l'embrayage, ou le convertisseur, de sa boîte. Modèle représenté : volant rigide Ø 268 mm, amortisseur non montré",
+     "conseil": "Claquements au démarrage ou à l'arrêt du moteur thermique : contrôler l'amortisseur de torsion.",
+     "canal": "Réseau constructeur le plus souvent ; rechange indépendante selon le modèle"
+    }
+   }
+  },
+  {
+   "id": "couronne",
+   "num": 19,
+   "libelle": "Couronne dentée de volant moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (volant rigide), sinon livrée avec le volant",
+   "sous_familles": [
+    "Couronne à fretter, volant rigide",
+    "Couronne de plateau de boîte automatique",
+    "Couronne intégrée au volant bimasse (non vendue seule)"
+   ],
+   "precision": "Nombre de dents propre au démarreur. Modèle représenté : 120 dents",
+   "qte": "1",
+   "position": "Sur volant moteur",
+   "conseil": "Pose à chaud, à la température indiquée par le fabricant ; chanfrein des dents côté démarreur.",
+   "associees": [
+    "volant"
+   ],
+   "explode": [
+    200,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "couronne();",
+     "mat": "acier"
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "vis_volant",
+   "num": 20,
+   "libelle": "Vis de volant moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu de vis, souvent livré avec le volant) ou réseau constructeur",
+   "sous_familles": [
+    "Jeu de vis pour volant rigide",
+    "Jeu de vis pour volant bimasse",
+    "Vis fournies avec le volant"
+   ],
+   "precision": "6 à 8 vis le plus souvent, usage unique, avec frein-filet. Modèle représenté : 8 vis M10",
+   "qte": "8",
+   "position": "Plateau de vilebrequin",
+   "conseil": "Neuves à chaque démontage ; serrage en croix au couple puis à l'angle.",
+   "associees": [
+    "volant"
+   ],
+   "explode": [
+    335,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "vis_volant();",
+     "mat": "embiellage_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "num": 21,
+   "libelle": "Bloc-cylindres en demi-coupe (contexte)",
+   "vendable": false,
+   "precision": "Simplifié, pour situer les pièces : seule la moitié arrière est montrée",
+   "position": "Autour des cylindres et des paliers",
+   "explode": [
+    0,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "ctx_bloc();",
+     "mat": "embiellage_bloc",
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "label": "Bloc-cylindres"
+    },
+    {
+     "call": "ctx_chapeaux();",
+     "mat": "embiellage_bloc",
+     "explode": [
+      0,
+      0,
+      -150
+     ],
+     "label": "Chapeaux de palier (appariés au bloc, repérés)"
+    },
+    {
+     "call": "ctx_porte_joint_avant();",
+     "mat": "embiellage_bloc",
+     "explode": [
+      -90,
+      0,
+      0
+     ],
+     "label": "Porte-joint côté distribution"
+    },
+    {
+     "call": "ctx_porte_joint_arriere();",
+     "mat": "embiellage_bloc",
+     "explode": [
+      75,
+      0,
+      0
+     ],
+     "label": "Porte-joint côté boîte"
+    }
+   ]
+  }
+ ]
+}

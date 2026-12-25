@@ -1,0 +1,868 @@
+{
+ "id": "calculateurs_groupe",
+ "titre": "Calculateurs moteur et boîte (ou de traction)",
+ "scad": "calculateurs_groupe.scad",
+ "camera": [
+  0.8,
+  -0.55,
+  0.75
+ ],
+ "materiaux": {
+  "calculateurs_groupe_contexte": {
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "calculateurs_groupe_carte": {
+   "color": [
+    0.04,
+    0.28,
+    0.12
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "calculateurs_groupe_composant": {
+   "color": [
+    0.06,
+    0.06,
+    0.065
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_embase": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_fiche": {
+   "color": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_gaine": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "calculateurs_groupe_bac": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "calculateurs_groupe_couvercle": {
+   "color": [
+    0.14,
+    0.14,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_fus_a": {
+   "color": [
+    0.75,
+    0.08,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.85
+  },
+  "calculateurs_groupe_fus_b": {
+   "color": [
+    0.08,
+    0.3,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.85
+  },
+  "calculateurs_groupe_fus_maxi": {
+   "color": [
+    0.95,
+    0.75,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.9
+  },
+  "calculateurs_groupe_relais": {
+   "color": [
+    0.22,
+    0.23,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_rouge": {
+   "color": [
+    0.65,
+    0.04,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "calculateurs_groupe_vcu": {
+   "color": [
+    0.2,
+    0.22,
+    0.26
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  "https://capcar.fr/blog/quest-ce-que-le-calculateur-moteur",
+  "https://wiki.ross-tech.com/wiki/index.php/Immobilizer_IV_ECU_Swapping",
+  "https://www.vroomly.com/amp/blog/calculateur-moteur-fonctionnement-entretien-et-prix/",
+  "https://saabwisonline.com/9-5-9650/2011/2-engine/engine-management-and-fuel-system-2-0-l-petrol/adjustment-replacement/engine-control-module-replacement",
+  "https://www.actronics.co.uk/",
+  "https://wiki.ross-tech.com/wiki/index.php/7-Speed_Direct_Shift_Gearbox_(DSG/0AM)",
+  "https://blog.piecesetpneus.com/?p=161303",
+  "https://circuitboardmedics.com/blog/how-to-fix-a-glow-plug-control-module-common-problems-fault-codes-repairs-and-more",
+  "https://www.dieselhub.com/maintenance/6.6-duramax-glow-plug-module.html",
+  "https://hpacademy.com/courses/ev-fundamentals/aux-devices-vehicle-control-unit",
+  "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020566-0001.pdf",
+  "https://www.honda.ca/Content/ownermanuals/htmlPublication/a7354496a48d4610286a7a2f261086de020a____/20180926/GUID-6C591D68-BD33-491E-844C-3BBF7C88CB12.html",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-3B58243E-5655-4F56-9D8F-0CDAACAF9BA8.html",
+  "https://en.wikipedia.org/wiki/Automotive_fuse",
+  "https://uk.rs-online.com/web/content/discovery/ideas-and-advice/car-fuses-guide",
+  "https://engineerfix.com/can-you-swap-relays-in-a-car/",
+  "docs/pieces_electrique_et_electronique.md §3"
+ ],
+ "pieces": [
+  {
+   "id": "calculateur_moteur",
+   "num": 1,
+   "libelle": "Calculateur, gestion moteur",
+   "vendable": true,
+   "canal": "Réseau constructeur (neuf à programmer), échange standard à coder, ou réparation de la pièce du client",
+   "sous_familles": [
+    "Calculateur essence",
+    "Calculateur diesel",
+    "Neuf à programmer",
+    "Reconditionné en échange standard, à coder",
+    "Réparation de la pièce du client"
+   ],
+   "precision": "Boîtier métallique étanche, carte électronique, deux connecteurs à levier ; modèle représenté : calculateur à deux connecteurs, vissé sur un support",
+   "qte": "1",
+   "position": "Compartiment moteur, près de la batterie ou du tablier selon le véhicule ; véhicules essence et diesel seulement",
+   "conseil": "Échange : neuf à programmer avec l'outil du constructeur ; en échange standard, à coder au véhicule ; ou réparation de la pièce du client. Sans codage, l'antidémarrage bloque le démarrage ; certaines procédures demandent le code confidentiel du véhicule, le report du codage et des adaptations de l'ancien boîtier, et une batterie à 12 V au moins. Avant de condamner la pièce : alimentations, masses, fusibles, faisceau, traces d'eau. Symptômes : mode dégradé, calages, démarrage impossible, voyant moteur. Dépose : borne négative débranchée, puis connecteurs, puis boîtier.",
+   "associees": [
+    "support_calculateur",
+    "connecteurs",
+    "faisceau",
+    "boite_fusibles_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_ecu_boitier();",
+     "mat": "alu_fonderie",
+     "label": "Boîtier"
+    },
+    {
+     "call": "cg_ecu_carte();",
+     "mat": "calculateurs_groupe_carte",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      62
+     ]
+    },
+    {
+     "call": "cg_ecu_embases();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      62
+     ]
+    },
+    {
+     "call": "cg_ecu_composants();",
+     "mat": "calculateurs_groupe_composant",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      62
+     ]
+    },
+    {
+     "call": "cg_ecu_argent();",
+     "mat": "acier",
+     "label": "Carte électronique et embases (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      62
+     ]
+    },
+    {
+     "call": "cg_ecu_couvercle();",
+     "mat": "alu_fonderie",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      135
+     ]
+    },
+    {
+     "call": "cg_ecu_vis_couvercle();",
+     "mat": "acier_noir",
+     "label": "Couvercle et vis",
+     "explode": [
+      0,
+      0,
+      165
+     ]
+    },
+    {
+     "call": "cg_ecu_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation sur le support",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ]
+  },
+  {
+   "id": "support_calculateur",
+   "num": 2,
+   "libelle": "Support, calculateur moteur",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Support en tôle vissé",
+    "Berceau plastique à agrafes (souvent sur le bac de batterie)"
+   ],
+   "precision": "Tôle pliée à écrous soudés ; modèle représenté : support à quatre pieds vissés",
+   "qte": "1",
+   "position": "Sous le calculateur moteur",
+   "conseil": "Disponibilité en pièce seule et contrôles : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "calculateur_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "cg_support_ecu();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "cg_support_vis();",
+     "mat": "acier"
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ]
+  },
+  {
+   "id": "calculateur_ve",
+   "num": 3,
+   "libelle": "Calculateur de gestion du véhicule électrique",
+   "vendable": true,
+   "canal": "Réseau constructeur, logiciel à charger avec l'outil du constructeur",
+   "sous_familles": [
+    "Calculateur séparé",
+    "Fonction intégrée à l'onduleur ou à un calculateur central"
+   ],
+   "precision": "Véhicule électrique seulement : remplace le calculateur moteur. Lit la pédale d'accélérateur et le contacteur de frein, dialogue avec la gestion de batterie, demande le couple à l'onduleur, pilote le refroidissement et limite la puissance en cas de défaut. Modèle représenté : calculateur séparé, basse tension",
+   "qte": "1",
+   "position": "Compartiment avant (emplacement variable) ; absent des véhicules essence et diesel",
+   "conseil": "Échange : pièce neuve du réseau constructeur ; échange standard et réparation à vérifier dans la documentation du constructeur. Logiciel à charger avec l'outil du constructeur : procédure exacte à vérifier dans la documentation du constructeur. Préparer l'opération avec l'assistance du constructeur : une unité neuve rechargée sans préparation peut être détruite.",
+   "associees": [
+    "connecteurs",
+    "faisceau"
+   ],
+   "explode": [
+    -235,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_vcu_boitier();",
+     "mat": "calculateurs_groupe_vcu",
+     "label": "Variante électrique — calculateur de gestion du véhicule",
+     "explode": [
+      -235,
+      0,
+      0
+     ],
+     "variante": true,
+     "selon": {
+      "electrique": {
+       "variante": false,
+       "label": "Calculateur de gestion du véhicule"
+      },
+      "hybride": {
+       "label": "Calculateur de gestion hybride"
+      }
+     }
+    },
+    {
+     "call": "cg_vcu_embases();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Variante électrique — calculateur de gestion du véhicule",
+     "explode": [
+      -235,
+      0,
+      0
+     ],
+     "variante": true,
+     "selon": {
+      "electrique": {
+       "variante": false,
+       "label": "Calculateur de gestion du véhicule"
+      },
+      "hybride": {
+       "label": "Calculateur de gestion hybride"
+      }
+     }
+    },
+    {
+     "call": "cg_vcu_dissipateur();",
+     "mat": "alu_fonderie",
+     "label": "Variante électrique — calculateur de gestion du véhicule",
+     "explode": [
+      -235,
+      0,
+      0
+     ],
+     "variante": true,
+     "selon": {
+      "electrique": {
+       "variante": false,
+       "label": "Calculateur de gestion du véhicule"
+      },
+      "hybride": {
+       "label": "Calculateur de gestion hybride"
+      }
+     }
+    }
+   ],
+   "motorisations": [
+    "electrique",
+    "hybride"
+   ],
+   "selon": {
+    "hybride": {
+     "libelle": "Calculateur de gestion hybride",
+     "precision": "S'ajoute au calculateur moteur. Répartit la demande du conducteur entre le moteur thermique et les machines électriques, commande la récupération au freinage et dialogue avec la gestion de batterie. Modèle représenté : boîtier séparé, montré à part dans l'éclaté ; il peut être intégré à l'électronique de puissance"
+    }
+   }
+  },
+  {
+   "id": "calculateur_boite",
+   "num": 4,
+   "libelle": "Calculateur, boîte automatique",
+   "vendable": true,
+   "canal": "Réseau constructeur, reconditionné, ou réparation de la pièce du client ; programmation et adaptation obligatoires",
+   "sous_familles": [
+    "Calculateur séparé",
+    "Mécatronique (calculateur et bloc hydraulique)",
+    "Pour boîte à convertisseur",
+    "Pour boîte à double embrayage"
+   ],
+   "precision": "Commande les passages et les embrayages ; modèle représenté : calculateur séparé à un connecteur. Sur beaucoup de boîtes, il est intégré au bloc hydraulique (mécatronique), dans la boîte",
+   "qte": "1 (boîte automatique seulement)",
+   "position": "Compartiment moteur ou dans la boîte ; véhicules à boîte automatique ou robotisée, absent des véhicules électriques à réducteur",
+   "conseil": "Échange : neuf, reconditionné (garantie de 12 à 24 mois le plus souvent) ou réparation de la pièce du client. La pièce arrive programmée au numéro de châssis ou vierge, donc à programmer. Après pose : reporter le codage, lancer les réglages de base, puis faire l'essai routier d'apprentissage des embrayages ; l'adaptation est obligatoire dans tous les cas. Si la mécatronique est déposée : huile préconisée par le constructeur et filtre neuf.",
+   "associees": [
+    "connecteurs",
+    "faisceau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_bva_boitier();",
+     "mat": "alu_fonderie",
+     "label": "Calculateur"
+    },
+    {
+     "call": "cg_bva_embase();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Calculateur"
+    },
+    {
+     "call": "cg_bva_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    }
+   ],
+   "motorisations": [
+    "essence",
+    "diesel"
+   ]
+  },
+  {
+   "id": "boitier_prechauffage",
+   "num": 5,
+   "libelle": "Relais, système de préchauffage (boîtier de préchauffage)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur ; programmation sur certains moteurs",
+   "sous_familles": [
+    "Boîtier électronique, une sortie par bougie",
+    "Relais simple ou temporisé"
+   ],
+   "precision": "Diesel seulement. Alimente les bougies de préchauffage sur ordre du calculateur moteur ; environ 60 A au démarrage pour 4 bougies. Modèle représenté : boîtier électronique à semelle aluminium, une sortie par bougie",
+   "qte": "1 (diesel)",
+   "position": "Compartiment moteur, près du tablier ou du moteur",
+   "conseil": "Contrôle : lire les défauts, puis mesurer la tension à chaque sortie. Sortie sans tension : boîtier en cause ; sortie correcte et bougie froide : bougie en cause. Aucune bougie ne chauffe : suspecter le boîtier. Codage : sur certains moteurs seulement, des données du calculateur moteur sont à recopier dans le boîtier neuf ; une pièce réparée évite cette étape. Dépose : borne négative débranchée, connecteurs déverrouillés, deux vis. Voir aussi la vue Préchauffage.",
+   "associees": [
+    "connecteurs",
+    "faisceau",
+    "calculateur_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_pre_boitier();",
+     "mat": "calculateurs_groupe_bac",
+     "label": "Boîtier et semelle de refroidissement"
+    },
+    {
+     "call": "cg_pre_semelle();",
+     "mat": "alu_fonderie",
+     "label": "Boîtier et semelle de refroidissement"
+    },
+    {
+     "call": "cg_pre_embase();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Boîtier et semelle de refroidissement"
+    },
+    {
+     "call": "cg_pre_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    }
+   ],
+   "motorisations": [
+    "diesel"
+   ]
+  },
+  {
+   "id": "boite_fusibles_moteur",
+   "num": 6,
+   "libelle": "Boîte à fusibles et relais, compartiment moteur",
+   "vendable": true,
+   "canal": "Réseau constructeur ; version avec électronique à programmer",
+   "sous_familles": [
+    "Boîte passive à fusibles et relais",
+    "Boîtier de servitude moteur (avec électronique)",
+    "Couvercle seul"
+   ],
+   "precision": "Distribue l'alimentation de la batterie vers les calculateurs et les organes, par fusibles et relais ; modèle représenté : boîte à platine fixe, deux connecteurs, borne d'alimentation à goujon",
+   "qte": "1 (parfois 2)",
+   "position": "Compartiment moteur, souvent près de la batterie ; toutes motorisations (sur un véhicule électrique, réseau 12 V seulement)",
+   "conseil": "Deux conceptions : boîte passive (fusibles et relais seulement) ou boîtier de servitude moteur avec électronique ; s'il faut remplacer ce dernier, une reprogrammation est nécessaire. Réparation de la pièce du client : à vérifier dans la documentation du constructeur. Contrôler les connecteurs entre la boîte et le calculateur, et l'absence d'eau.",
+   "associees": [
+    "fusibles_moteur",
+    "relais_moteur",
+    "cable_alimentation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_bf_bac();",
+     "mat": "calculateurs_groupe_bac",
+     "label": "Bac et borne d'alimentation"
+    },
+    {
+     "call": "cg_bf_embases();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Bac et borne d'alimentation"
+    },
+    {
+     "call": "cg_bf_borne();",
+     "mat": "acier",
+     "label": "Bac et borne d'alimentation"
+    },
+    {
+     "call": "cg_bf_platine();",
+     "mat": "calculateurs_groupe_relais",
+     "label": "Platine de distribution et vis",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "call": "cg_bf_platine_vis();",
+     "mat": "acier",
+     "label": "Platine de distribution et vis",
+     "explode": [
+      0,
+      0,
+      78
+     ]
+    },
+    {
+     "call": "cg_bf_couvercle();",
+     "mat": "calculateurs_groupe_couvercle",
+     "label": "Couvercle",
+     "explode": [
+      0,
+      0,
+      235
+     ]
+    },
+    {
+     "call": "cg_bf_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation du bac",
+     "explode": [
+      0,
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relais_moteur",
+   "num": 7,
+   "libelle": "Relais",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Relais à 4 ou 5 broches",
+    "Relais micro",
+    "Relais temporisé"
+   ],
+   "precision": "Interrupteurs commandés, pour les gros consommateurs ; modèle représenté : six relais enfichés",
+   "qte": "Selon la boîte",
+   "position": "Platine de la boîte à fusibles et relais",
+   "conseil": "Pour confirmer un relais en panne, l'échanger un moment avec un relais identique de la boîte, puis remettre celui-ci à sa place. Relais neuf : mêmes broches, même tension, même intensité.",
+   "associees": [
+    "boite_fusibles_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    122
+   ],
+   "geo": [
+    {
+     "call": "cg_bf_relais();",
+     "mat": "calculateurs_groupe_relais"
+    }
+   ]
+  },
+  {
+   "id": "fusibles_moteur",
+   "num": 8,
+   "libelle": "Fusible",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "À lames, format mini ou micro",
+    "À lames, format maxi",
+    "Fusible à cartouche de forte intensité",
+    "Fusible principal boulonné"
+   ],
+   "precision": "Fusibles à lames mini de 2 à 30 A, maxi de 20 à 120 A (plages courantes) ; le calibre est imprimé sur le dessus",
+   "qte": "Selon la boîte",
+   "position": "Platine de la boîte à fusibles et relais",
+   "conseil": "Remplacer à calibre identique après avoir trouvé la cause. Les fusibles principaux posés sur la borne de la batterie sont, chez certains constructeurs, à faire remplacer en atelier.",
+   "associees": [
+    "boite_fusibles_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    104
+   ],
+   "geo": [
+    {
+     "call": "cg_bf_mini(0);",
+     "mat": "calculateurs_groupe_fus_a",
+     "label": "Fusibles à lames (petits calibres)"
+    },
+    {
+     "call": "cg_bf_mini(1);",
+     "mat": "calculateurs_groupe_fus_b",
+     "label": "Fusibles à lames (petits calibres)"
+    },
+    {
+     "call": "cg_bf_maxi();",
+     "mat": "calculateurs_groupe_fus_maxi",
+     "label": "Fusibles de forte intensité",
+     "explode": [
+      0,
+      0,
+      122
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cable_alimentation",
+   "num": 9,
+   "libelle": "Câble de batterie (positif, vers la boîte à fusibles)",
+   "vendable": true,
+   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "sous_familles": [
+    "Câble complet",
+    "Câble avec fusible principal intégré",
+    "Cosse de batterie seule"
+   ],
+   "precision": "Cosse à collier côté batterie, cosse à œil côté boîte ; modèle représenté : câble unique",
+   "qte": "1",
+   "position": "Entre la borne positive de la batterie et la boîte à fusibles",
+   "conseil": "Débrancher d'abord la borne négative. Couple de serrage, échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "boite_fusibles_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    110
+   ],
+   "geo": [
+    {
+     "call": "cg_alim_cable();",
+     "mat": "calculateurs_groupe_rouge",
+     "label": "Câble avec cosses et écrou"
+    },
+    {
+     "call": "cg_alim_cosses();",
+     "mat": "acier",
+     "label": "Câble avec cosses et écrou"
+    }
+   ]
+  },
+  {
+   "id": "connecteurs",
+   "num": 10,
+   "libelle": "Connecteur (kit de réparation de câble)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kits par organe) ou réseau constructeur",
+   "sous_familles": [
+    "Boîtier de fiche seul",
+    "Fiche avec fils à épisser",
+    "Broches et joints de fil"
+   ],
+   "precision": "Boîtiers de fiche avec languette de verrouillage ou levier ; chaque fiche n'entre que dans son embase",
+   "qte": "Selon le véhicule",
+   "position": "Extrémités du faisceau",
+   "conseil": "Déverrouiller le levier ou la languette, ne jamais tirer sur les fils. Réparation : poser un raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles, deux réparations au plus sur un circuit de sécurité. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "associees": [
+    "faisceau"
+   ],
+   "explode": [
+    70,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_fiches_ecu();",
+     "mat": "calculateurs_groupe_fiche",
+     "label": "Fiches à levier du calculateur moteur",
+     "motorisations": [
+      "essence",
+      "diesel",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cg_fiche_bva();",
+     "mat": "calculateurs_groupe_fiche",
+     "label": "Fiche du calculateur de boîte",
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "cg_fiche_pre();",
+     "mat": "calculateurs_groupe_fiche",
+     "label": "Fiche du boîtier de préchauffage (diesel)",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cg_fiches_bf();",
+     "mat": "calculateurs_groupe_fiche",
+     "label": "Fiches de la boîte à fusibles"
+    },
+    {
+     "call": "cg_fiche_cloison();",
+     "mat": "calculateurs_groupe_fiche",
+     "label": "Fiche de traversée de cloison",
+     "explode": [
+      70,
+      60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau",
+   "num": 11,
+   "libelle": "Faisceau de câbles, compartiment moteur",
+   "vendable": true,
+   "canal": "Réseau constructeur (faisceau complet) ; réparation par kits en rechange indépendante",
+   "sous_familles": [
+    "Faisceau moteur complet",
+    "Faisceau par organe",
+    "Agrafes et gaines"
+   ],
+   "precision": "Gaine annelée, dérivations rubanées, agrafes à sapin ; modèle représenté : partie du faisceau qui relie les calculateurs à la cloison",
+   "qte": "1",
+   "position": "Le long des calculateurs, jusqu'à la traversée de cloison",
+   "conseil": "Contrôler le faisceau et les masses avant de condamner un calculateur. Si la réparation n'atteint pas la qualité d'origine, remplacer le faisceau. Ne pas réparer les câbles haute tension ni les connecteurs d'airbag. Travailler circuit hors tension.",
+   "associees": [
+    "connecteurs"
+   ],
+   "explode": [
+    150,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cg_gaine_principale();",
+     "mat": "calculateurs_groupe_gaine",
+     "label": "Gaine principale et dérivations"
+    },
+    {
+     "call": "cg_derivations();",
+     "mat": "calculateurs_groupe_gaine",
+     "label": "Gaine principale et dérivations"
+    },
+    {
+     "call": "cg_rubans();",
+     "mat": "caoutchouc",
+     "label": "Gaine principale et dérivations"
+    },
+    {
+     "call": "cg_agrafes();",
+     "mat": "calculateurs_groupe_embase",
+     "label": "Agrafes de fixation"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Tôle de support, cloison et batterie (contexte)",
+   "vendable": false,
+   "precision": "Simplifiées",
+   "qte": "1",
+   "position": "Compartiment moteur",
+   "conseil": "Pièces de contexte, non vendues ici.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    -125
+   ],
+   "geo": [
+    {
+     "call": "cg_tole();",
+     "mat": "calculateurs_groupe_contexte",
+     "label": "Tôle de support"
+    },
+    {
+     "call": "cg_cloison();",
+     "mat": "calculateurs_groupe_contexte",
+     "label": "Cloison et prise de traversée"
+    },
+    {
+     "call": "cg_prise_cloison();",
+     "mat": "calculateurs_groupe_contexte",
+     "label": "Cloison et prise de traversée"
+    },
+    {
+     "call": "cg_batterie();",
+     "mat": "calculateurs_groupe_contexte",
+     "label": "Batterie 12 V et son bac"
+    },
+    {
+     "call": "cg_batterie_bornes();",
+     "mat": "calculateurs_groupe_contexte",
+     "label": "Batterie 12 V et son bac"
+    }
+   ]
+  }
+ ]
+}

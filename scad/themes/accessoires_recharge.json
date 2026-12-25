@@ -1,0 +1,665 @@
+{
+ "id": "accessoires_recharge",
+ "titre": "Câbles et accessoires de recharge",
+ "scad": "accessoires_recharge.scad",
+ "camera": [
+  -0.4,
+  -1.0,
+  0.65
+ ],
+ "materiaux": {
+  "accessoires_recharge_cable": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0.0,
+   "roughness": 0.65
+  },
+  "accessoires_recharge_cable_orange": {
+   "color": [
+    0.95,
+    0.45,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "accessoires_recharge_fiche": {
+   "color": [
+    0.17,
+    0.17,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "accessoires_recharge_contact": {
+   "color": [
+    0.86,
+    0.86,
+    0.87
+   ],
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "accessoires_recharge_boitier": {
+   "color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "accessoires_recharge_ecran": {
+   "color": [
+    0.25,
+    0.32,
+    0.3
+   ],
+   "metalness": 0.0,
+   "roughness": 0.12
+  },
+  "accessoires_recharge_badge": {
+   "color": [
+    0.92,
+    0.92,
+    0.9
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "accessoires_recharge_badge_impression": {
+   "color": [
+    0.15,
+    0.36,
+    0.75
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "accessoires_recharge_porte_cles": {
+   "color": [
+    0.15,
+    0.36,
+    0.75
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "accessoires_recharge_support": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "accessoires_recharge_tambour": {
+   "color": [
+    0.85,
+    0.32,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "accessoires_recharge_sac": {
+   "color": [
+    0.12,
+    0.14,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "accessoires_recharge_fermeture": {
+   "color": [
+    0.6,
+    0.6,
+    0.62
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "accessoires_recharge_cee": {
+   "color": [
+    0.12,
+    0.35,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "accessoires_recharge_modulaire": {
+   "color": [
+    0.88,
+    0.88,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "accessoires_recharge_voyant": {
+   "color": [
+    0.2,
+    0.8,
+    0.3
+   ],
+   "metalness": 0.0,
+   "roughness": 0.2
+  },
+  "accessoires_recharge_borne_coque": {
+   "color": [
+    0.92,
+    0.92,
+    0.9
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45
+  },
+  "accessoires_recharge_borne_capot": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  },
+  "accessoires_recharge_borne_fenetre": {
+   "color": [
+    0.06,
+    0.07,
+    0.08
+   ],
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "opacity": 0.55
+  },
+  "accessoires_recharge_mur": {
+   "color": [
+    0.8,
+    0.78,
+    0.74
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "accessoires_recharge_sol": {
+   "color": [
+    0.55,
+    0.55,
+    0.56
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  }
+ },
+ "pieces": [
+  {
+   "id": "badges",
+   "num": 1,
+   "libelle": "Badge RFID et porte-clés",
+   "vendable": true,
+   "sous_familles": [
+    "Badge format carte, 13,56 MHz, ISO/IEC 14443",
+    "Porte-clés RFID",
+    "Lot de badges (flotte, copropriété)"
+   ],
+   "precision": "Format carte ou porte-clés, 13,56 MHz selon ISO/IEC 14443 (A ou A et B selon la borne) ; présenté devant le lecteur de la borne",
+   "qte": "1 par utilisateur",
+   "position": "Utilisateur, devant le lecteur de la borne",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Vérifier la technologie attendue par la borne ou par l'opérateur de supervision avant de commander. Un lecteur qui équipe une infrastructure doit être compatible au minimum CEN/TS 16794 (décret n° 2017-26).",
+   "associees": [
+    "capteur"
+   ],
+   "explode": [
+    0,
+    -200,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_badge();",
+     "mat": "accessoires_recharge_badge",
+     "label": "Badge format carte (présenté contre le lecteur)"
+    },
+    {
+     "call": "acr_badge_impression();",
+     "mat": "accessoires_recharge_badge_impression",
+     "label": "Badge format carte (présenté contre le lecteur)"
+    },
+    {
+     "call": "acr_porte_cles();",
+     "mat": "accessoires_recharge_porte_cles",
+     "label": "Porte-clés RFID (accroché au support de câble)",
+     "explode": [
+      130,
+      -220,
+      100
+     ]
+    },
+    {
+     "call": "acr_anneau();",
+     "mat": "acier",
+     "label": "Porte-clés RFID (accroché au support de câble)",
+     "explode": [
+      130,
+      -220,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mode3",
+   "num": 2,
+   "libelle": "Câble de recharge mode 3 Type 2 - Type 2",
+   "vendable": true,
+   "sous_familles": [
+    "Monophasé 16 A (3,7 kW)",
+    "Monophasé 32 A (7,4 kW)",
+    "Triphasé 16 A (11 kW)",
+    "Triphasé 32 A (22 kW)",
+    "Plusieurs longueurs, droit ou spiralé"
+   ],
+   "precision": "Fiche Type 2 à broches côté borne, connecteur Type 2 à alvéoles côté véhicule (IEC 62196-2) ; une résistance de proximité (PP) dans la fiche indique le courant admis par le câble, valeurs à lire sur le câble. Longueur au choix selon la place de stationnement",
+   "qte": "1 par véhicule",
+   "position": "Rangé sur le support mural ou dans le coffre",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Indispensable avec une borne à socle, inutile avec une borne à câble attaché. Choisir le courant selon la borne et le chargeur embarqué : le véhicule ne prend que ce que son chargeur accepte. Câble écrasé, gaine fendue ou fiche fissurée : remplacer le câble complet.",
+   "associees": [
+    "support",
+    "sac",
+    "adaptateurs"
+   ],
+   "explode": [
+    0,
+    -210,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_m3_cable();",
+     "mat": "accessoires_recharge_cable",
+     "label": "Câble lové"
+    },
+    {
+     "call": "acr_m3_fiche_vehicule();",
+     "mat": "accessoires_recharge_fiche",
+     "label": "Connecteur côté véhicule (alvéoles), rangé dans le support"
+    },
+    {
+     "call": "acr_m3_fiche_borne();",
+     "mat": "accessoires_recharge_fiche",
+     "label": "Fiche côté borne (broches)"
+    },
+    {
+     "call": "acr_m3_contacts();",
+     "mat": "accessoires_recharge_contact",
+     "label": "Fiche côté borne (broches)"
+    }
+   ]
+  },
+  {
+   "id": "mode2",
+   "num": 3,
+   "libelle": "Câble de recharge mode 2 avec boîtier de contrôle",
+   "vendable": true,
+   "sous_familles": [
+    "Sur prise domestique 2P+T (charge limitée à 8 A)",
+    "Sur prise renforcée (jusqu'à 3,7 kW)",
+    "À adaptateurs de fiche interchangeables"
+   ],
+   "precision": "Boîtier de contrôle et de protection sur le câble, qui dialogue avec le véhicule ; environ 2 kW sur une prise ordinaire, jusqu'à 3,7 kW sur une prise renforcée. Connecteur Type 2 côté véhicule",
+   "qte": "1 par véhicule",
+   "position": "Coffre du véhicule ; branché sur une prise du bâtiment",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; la prise renforcée ≤ 3,7 kW se pose sans qualification IRVE en habitation privée",
+   "conseil": "Sur une prise domestique ordinaire, le décret n° 2017-26 limite la charge à 8 A. Protection du circuit en mode 2 : différentiel 30 mA type A ou F en monophasé, type B en triphasé (grille du Consuel). Pour une recharge régulière, proposer une prise renforcée ou une borne.",
+   "associees": [
+    "adaptateurs",
+    "sac"
+   ],
+   "explode": [
+    0,
+    -140,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_m2_cable();",
+     "mat": "accessoires_recharge_cable_orange",
+     "label": "Câble lové et connecteur Type 2"
+    },
+    {
+     "call": "acr_m2_fiche_vehicule();",
+     "mat": "accessoires_recharge_fiche",
+     "label": "Câble lové et connecteur Type 2"
+    },
+    {
+     "call": "acr_m2_boitier();",
+     "mat": "accessoires_recharge_boitier",
+     "label": "Boîtier de contrôle et de protection"
+    },
+    {
+     "call": "acr_m2_ecran();",
+     "mat": "accessoires_recharge_ecran",
+     "label": "Boîtier de contrôle et de protection"
+    },
+    {
+     "call": "acr_m2_cordon();",
+     "mat": "accessoires_recharge_cable_orange",
+     "label": "Fiche domestique 2P+T et cordon"
+    },
+    {
+     "call": "acr_fiche_domestique();",
+     "mat": "accessoires_recharge_boitier",
+     "label": "Fiche domestique 2P+T et cordon"
+    },
+    {
+     "call": "acr_fiche_domestique_broches();",
+     "mat": "accessoires_recharge_contact",
+     "label": "Fiche domestique 2P+T et cordon"
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "num": 4,
+   "libelle": "Support de câble mural (range-fiche et crochet)",
+   "vendable": true,
+   "sous_familles": [
+    "Range-fiche Type 2",
+    "Crochet ou support d'enroulement",
+    "Support de câble pour pied (selon la gamme)"
+   ],
+   "precision": "Prise factice qui tient le connecteur à l'abri et crochet pour le câble lové, sur platine murale à 2 vis. Forme propre à chaque fabricant",
+   "qte": "1 par point",
+   "position": "Mur, à côté de la borne",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Un câble rangé au mur ne traîne pas au sol : moins d'écrasement par les roues et moins de saleté dans les alvéoles.",
+   "associees": [
+    "mode3",
+    "enrouleur"
+   ],
+   "explode": [
+    0,
+    -40,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_support();",
+     "mat": "accessoires_recharge_support",
+     "label": "Platine, range-fiche et crochet"
+    },
+    {
+     "call": "acr_support_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation (2)",
+     "explode": [
+      0,
+      -100,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "enrouleur",
+   "num": 5,
+   "libelle": "Enrouleur de câble mural",
+   "vendable": true,
+   "sous_familles": [
+    "Enrouleur à ressort de rappel",
+    "Enrouleur manuel",
+    "Pour câble attaché ou câble mode 3"
+   ],
+   "precision": "Tambour à flasques sur platine murale avec moyeu, guide-câble à rouleaux ; représenté à vide. Caractéristiques propres à chaque fabricant",
+   "qte": "1 par point",
+   "position": "Mur, à côté de la borne",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Vérifier le diamètre et la longueur de câble admis par le tambour, et la compatibilité avec une borne à câble attaché.",
+   "associees": [
+    "support",
+    "mode3"
+   ],
+   "explode": [
+    0,
+    -170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_enrouleur_tambour();",
+     "mat": "accessoires_recharge_tambour",
+     "label": "Tambour"
+    },
+    {
+     "call": "acr_enrouleur_platine();",
+     "mat": "accessoires_recharge_support",
+     "label": "Platine murale et moyeu",
+     "explode": [
+      -300,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "acr_enrouleur_guide();",
+     "mat": "accessoires_recharge_support",
+     "label": "Guide-câble à rouleaux",
+     "explode": [
+      0,
+      -230,
+      -40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sac",
+   "num": 6,
+   "libelle": "Sac de rangement de câble de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Sac souple",
+    "Housse à fond rigide"
+   ],
+   "precision": "Sac souple à fermeture et poignées, pour ranger un câble mode 2 ou mode 3 dans le coffre. Dimensions propres à chaque fabricant",
+   "qte": "1 par câble",
+   "position": "Coffre du véhicule",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Ranger le câble sec et sans nœud ; les capuchons des fiches évitent la poussière dans les alvéoles.",
+   "associees": [
+    "mode3",
+    "mode2"
+   ],
+   "explode": [
+    100,
+    -110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_sac();",
+     "mat": "accessoires_recharge_sac"
+    },
+    {
+     "call": "acr_sac_fermeture();",
+     "mat": "accessoires_recharge_fermeture"
+    },
+    {
+     "call": "acr_sac_poignees();",
+     "mat": "accessoires_recharge_sac"
+    }
+   ]
+  },
+  {
+   "id": "adaptateurs",
+   "num": 7,
+   "libelle": "Adaptateur de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Adaptateur Type 2 / Type 1",
+    "Adaptateur de fiche pour boîtier mode 2 (prise industrielle)"
+   ],
+   "precision": "Variante A : adaptateur de véhicule, entre un connecteur Type 2 et un véhicule à prise Type 1 ; variante B : cordon court à fiche industrielle pour boîtier mode 2 à fiches interchangeables (un cordon dont la fiche et la prise ne correspondent pas est appelé « cordon adaptateur » par la norme). Caractéristiques propres à chaque fabricant.",
+   "qte": "Selon le besoin",
+   "position": "Avec le câble",
+   "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
+   "conseil": "Mise en garde : d'après une association du secteur de la recharge, qui cite la norme IEC 61851-1 (édition 3), les adaptateurs ne doivent pas être utilisés ; seuls des adaptateurs à la prise de la borne sont admis, sous conditions (fixées par la norme). Elle ajoute qu'aucune norme ne couvre les adaptateurs entre systèmes de charge, et qu'en cas de mise sur le marché la responsabilité de la sécurité revient au fabricant de l'adaptateur. Risques cités : usure de la prise du véhicule sous le poids, calibre de courant inférieur à celui de la borne et du véhicule, échauffement. Un adaptateur ne lève aucune limite : sur une prise domestique ordinaire, la charge reste limitée à 8 A (décret n° 2017-26).",
+   "associees": [
+    "mode3",
+    "mode2"
+   ],
+   "explode": [
+    0,
+    -180,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_adaptateur_t2t1();",
+     "mat": "accessoires_recharge_fiche",
+     "label": "Variante A — adaptateur Type 2 / Type 1"
+    },
+    {
+     "call": "acr_adaptateur_t2t1_broches();",
+     "mat": "accessoires_recharge_contact",
+     "label": "Variante A — adaptateur Type 2 / Type 1"
+    },
+    {
+     "call": "acr_adaptateur_cee();",
+     "mat": "accessoires_recharge_cee",
+     "label": "Variante B — adaptateur de fiche industrielle pour boîtier mode 2"
+    },
+    {
+     "call": "acr_adaptateur_cee_broches();",
+     "mat": "accessoires_recharge_contact",
+     "label": "Variante B — adaptateur de fiche industrielle pour boîtier mode 2"
+    },
+    {
+     "call": "acr_adaptateur_cee_cordon();",
+     "mat": "accessoires_recharge_cable",
+     "label": "Variante B — adaptateur de fiche industrielle pour boîtier mode 2"
+    },
+    {
+     "call": "acr_adaptateur_cee_connecteur();",
+     "mat": "accessoires_recharge_fiche",
+     "label": "Variante B — adaptateur de fiche industrielle pour boîtier mode 2"
+    }
+   ]
+  },
+  {
+   "id": "capteur",
+   "num": 8,
+   "libelle": "Capteur de délestage (tore et module)",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur de courant à tore ouvrant",
+    "Module relié à la sortie TIC du compteur communicant",
+    "Compteur externe relié en Modbus RTU (RS485)"
+   ],
+   "precision": "Tore ouvrant à clipser sur l'arrivée du bâtiment et module pour rail DIN ; la borne baisse ou suspend la charge pour rester sous la puissance souscrite",
+   "qte": "1 par installation",
+   "position": "Tableau du bâtiment (voir la vue Raccordement)",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "conseil": "Un professionnel qui installe un point non ouvert au public doit proposer un système de mesure et de contrôle de la charge (décret n° 2017-26). Choisir un capteur compatible avec la borne (liaison, calibre du tore).",
+   "associees": [
+    "badges"
+   ],
+   "explode": [
+    0,
+    -180,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_tore();",
+     "mat": "plastique_noir",
+     "label": "Tore ouvrant et cordon"
+    },
+    {
+     "call": "acr_tore_cordon();",
+     "mat": "plastique_noir",
+     "label": "Tore ouvrant et cordon"
+    },
+    {
+     "call": "acr_tore_module();",
+     "mat": "accessoires_recharge_modulaire",
+     "label": "Module de délestage (rail DIN)"
+    },
+    {
+     "call": "acr_tore_module_voyants();",
+     "mat": "accessoires_recharge_voyant",
+     "label": "Module de délestage (rail DIN)"
+    }
+   ]
+  },
+  {
+   "id": "borne",
+   "num": 9,
+   "libelle": "Borne murale (contexte, voir Borne murale)",
+   "vendable": false,
+   "precision": "Borne murale AC à socle Type 2 à obturateurs, bas à 1 m du sol",
+   "position": "Mur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_borne(0);",
+     "mat": "accessoires_recharge_borne_coque"
+    },
+    {
+     "call": "acr_borne(1);",
+     "mat": "accessoires_recharge_borne_capot"
+    },
+    {
+     "call": "acr_borne(2);",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "acr_borne(3);",
+     "mat": "accessoires_recharge_borne_fenetre"
+    }
+   ]
+  },
+  {
+   "id": "mur_sol",
+   "num": 10,
+   "libelle": "Mur et sol (contexte)",
+   "vendable": false,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "acr_mur();",
+     "mat": "accessoires_recharge_mur"
+    },
+    {
+     "call": "acr_sol();",
+     "mat": "accessoires_recharge_sol"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "CharIN, position sur les adaptateurs du système de charge combiné (avril 2019, lu) : règle IEC 61851-1 citée, définitions de l'édition 3, risques techniques",
+   "url": "https://www.charin.global/media/pages/technology/knowledge-base/7936a8814b-1615552587/charins_view_on_adaptors_within_the_combined_charging_system_v08.pdf"
+  }
+ ]
+}

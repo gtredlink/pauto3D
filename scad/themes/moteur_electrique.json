@@ -1,0 +1,1078 @@
+{
+ "id": "moteur_electrique",
+ "titre": "Moteur électrique et réducteur",
+ "scad": "moteur_electrique.scad",
+ "camera": [
+  0.75,
+  -0.75,
+  0.55
+ ],
+ "materiaux": {
+  "moteur_electrique_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.42
+  },
+  "moteur_electrique_tole": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "moteur_electrique_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "moteur_electrique_aimant": {
+   "color": [
+    0.55,
+    0.56,
+    0.6
+   ],
+   "metalness": 1.0,
+   "roughness": 0.2
+  },
+  "moteur_electrique_alu_cage": {
+   "color": [
+    0.8,
+    0.8,
+    0.78
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "moteur_electrique_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "moteur_electrique_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.35
+  },
+  "moteur_electrique_isolant": {
+   "color": [
+    0.86,
+    0.82,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "moteur_electrique_orange": {
+   "color": [
+    0.95,
+    0.36,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "moteur_electrique_chemise": {
+   "color": [
+    0.6,
+    0.66,
+    0.74
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "moteur_electrique_joint": {
+   "color": [
+    0.08,
+    0.3,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "pieces": [
+  {
+   "id": "supports",
+   "num": 1,
+   "libelle": "Support, groupe motopropulseur",
+   "vendable": true,
+   "sous_familles": [
+    "Support droit",
+    "Support gauche",
+    "Biellette anti-couple",
+    "Silentbloc seul"
+   ],
+   "precision": "Supports hydro ou caoutchouc-métal du groupe moto-réducteur et biellette anti-couple ; sollicités par le couple instantané du moteur électrique",
+   "qte": "2 supports + 1 biellette",
+   "position": "Entre le groupe et la caisse (longerons) et le berceau",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Claquement au démarrage ou à l'inversion récupération / traction : contrôler supports et biellette ; serrer véhicule sur ses roues.",
+   "associees": [
+    "moteur",
+    "reducteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_support_droit();",
+     "mat": "acier_noir",
+     "label": "Support droit (côté moteur)",
+     "explode": [
+      0,
+      -920,
+      260
+     ]
+    },
+    {
+     "call": "mel_support_droit_bloc();",
+     "mat": "caoutchouc",
+     "label": "Support droit (côté moteur)",
+     "explode": [
+      0,
+      -920,
+      260
+     ]
+    },
+    {
+     "call": "mel_support_droit_vis();",
+     "mat": "acier",
+     "label": "Support droit (côté moteur)",
+     "explode": [
+      0,
+      -920,
+      260
+     ]
+    },
+    {
+     "call": "mel_support_gauche();",
+     "mat": "acier_noir",
+     "label": "Support gauche (côté réducteur)",
+     "explode": [
+      0,
+      700,
+      180
+     ]
+    },
+    {
+     "call": "mel_support_gauche_bloc();",
+     "mat": "caoutchouc",
+     "label": "Support gauche (côté réducteur)",
+     "explode": [
+      0,
+      700,
+      180
+     ]
+    },
+    {
+     "call": "mel_biellette();",
+     "mat": "acier_noir",
+     "label": "Biellette anti-couple",
+     "explode": [
+      -160,
+      180,
+      -120
+     ]
+    },
+    {
+     "call": "mel_biellette_silentblocs();",
+     "mat": "caoutchouc",
+     "label": "Biellette anti-couple",
+     "explode": [
+      -160,
+      180,
+      -120
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flasque",
+   "num": 2,
+   "libelle": "Flasque arrière et couvercle de résolveur (non vendus seuls)",
+   "vendable": false,
+   "precision": "Flasque aluminium : porte le roulement arrière, le résolveur et les deux embouts de liquide ; ses canaux alimentent la chemise du carter",
+   "qte": "1",
+   "position": "Extrémité droite du moteur",
+   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension. Au remontage : joints toriques des passages de liquide neufs.",
+   "associees": [
+    "resolveur",
+    "roulements"
+   ],
+   "explode": [
+    0,
+    -620,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_flasque();",
+     "mat": "moteur_electrique_alu",
+     "label": "Flasque arrière",
+     "explode": [
+      0,
+      -860,
+      0
+     ]
+    },
+    {
+     "call": "mel_flasque_vis();",
+     "mat": "acier",
+     "label": "Vis du flasque",
+     "explode": [
+      0,
+      -920,
+      0
+     ]
+    },
+    {
+     "call": "mel_couvercle_resolveur();",
+     "mat": "moteur_electrique_alu",
+     "label": "Couvercle de résolveur",
+     "explode": [
+      0,
+      -1050,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resolveur",
+   "num": 3,
+   "libelle": "Capteur de position du rotor (résolveur, non vendu seul)",
+   "vendable": false,
+   "precision": "Résolveur à réluctance variable : stator bobiné fixé au flasque, rotor festonné sur l'arbre (4 lobes pour 4 paires de pôles) ; donne la position exacte du rotor à l'onduleur",
+   "qte": "1",
+   "position": "Derrière le roulement arrière, sous le couvercle du flasque",
+   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension. Après toute dépose : apprentissage du décalage angulaire au diagnostic, sinon perte de couple et défaut moteur.",
+   "associees": [
+    "flasque",
+    "rotor"
+   ],
+   "explode": [
+    0,
+    -540,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_resolveur_stator();",
+     "mat": "moteur_electrique_tole",
+     "label": "Stator de résolveur",
+     "explode": [
+      0,
+      -980,
+      0
+     ]
+    },
+    {
+     "call": "mel_resolveur_bobines();",
+     "mat": "moteur_electrique_cuivre",
+     "label": "Stator de résolveur",
+     "explode": [
+      0,
+      -980,
+      0
+     ]
+    },
+    {
+     "call": "mel_resolveur_connecteur();",
+     "mat": "plastique_noir",
+     "label": "Stator de résolveur",
+     "explode": [
+      0,
+      -980,
+      0
+     ]
+    },
+    {
+     "call": "mel_resolveur_vis();",
+     "mat": "acier",
+     "label": "Stator de résolveur",
+     "explode": [
+      0,
+      -980,
+      0
+     ]
+    },
+    {
+     "call": "mel_resolveur_rotor();",
+     "mat": "moteur_electrique_tole",
+     "label": "Rotor de résolveur",
+     "explode": [
+      0,
+      -920,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roulements",
+   "num": 4,
+   "libelle": "Roulement, moteur électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Roulement de rotor",
+    "Roulement de réducteur",
+    "Dans un kit de réparation d'essieu électrique (selon modèle)"
+   ],
+   "precision": "Roulements à billes étanches de rotor ; certains moteurs ont des roulements isolés ou une bague de mise à la masse contre les courants de palier (selon conception)",
+   "qte": "2 (rotor) ; 6 autres dans le réducteur",
+   "position": "Aux deux extrémités du rotor",
+   "canal": "Réseau constructeur ; aussi en kit de réparation d'essieu électrique (rechange indépendante, selon modèle)",
+   "conseil": "Bruit de roulement qui suit la vitesse du véhicule : contrôler d'abord les roulements de roue. Remplacement après dépose du rotor, en atelier formé.",
+   "associees": [
+    "rotor",
+    "flasque"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_roulement_arriere();",
+     "mat": "acier_poli",
+     "label": "Roulement arrière (côté résolveur)",
+     "explode": [
+      0,
+      -800,
+      0
+     ]
+    },
+    {
+     "call": "mel_roulement_flasques(-392);",
+     "mat": "caoutchouc",
+     "label": "Roulement arrière (côté résolveur)",
+     "explode": [
+      0,
+      -800,
+      0
+     ]
+    },
+    {
+     "call": "mel_roulement_avant();",
+     "mat": "acier_poli",
+     "label": "Roulement avant (côté réducteur)",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "mel_roulement_flasques(-94);",
+     "mat": "caoutchouc",
+     "label": "Roulement avant (côté réducteur)",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rotor",
+   "num": 5,
+   "libelle": "Rotor (non vendu seul)",
+   "vendable": false,
+   "precision": "Paquet de tôles en 4 tronçons décalés, 8 pôles à aimants permanents en V, arbre creux à cannelures intérieures côté réducteur. Variante B : cage en aluminium coulé, barres inclinées et anneaux de court-circuit, sans aimant",
+   "qte": "1",
+   "position": "Dans le stator",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension. Aimants puissants : outillage de dépose dédié, jamais à la main.",
+   "associees": [
+    "stator",
+    "roulements",
+    "resolveur"
+   ],
+   "explode": [
+    0,
+    -360,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_rotor_aimants();",
+     "mat": "moteur_electrique_tole",
+     "label": "Variante A — rotor à aimants permanents (synchrone)",
+     "explode": [
+      0,
+      -730,
+      0
+     ]
+    },
+    {
+     "call": "mel_rotor_aimants_aimants();",
+     "mat": "moteur_electrique_aimant",
+     "label": "Variante A — rotor à aimants permanents (synchrone)",
+     "explode": [
+      0,
+      -730,
+      0
+     ]
+    },
+    {
+     "call": "mel_rotor_cage();",
+     "mat": "moteur_electrique_tole",
+     "label": "Variante B — rotor à cage (asynchrone)",
+     "explode": [
+      -330,
+      -730,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "mel_rotor_cage_alu();",
+     "mat": "moteur_electrique_alu_cage",
+     "label": "Variante B — rotor à cage (asynchrone)",
+     "explode": [
+      -330,
+      -730,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "stator",
+   "num": 6,
+   "libelle": "Stator (non vendu seul)",
+   "vendable": false,
+   "precision": "Paquet de tôles à 48 encoches, 4 conducteurs rectangulaires par encoche (96 épingles). Côté réducteur : têtes pliées ; côté flasque : extrémités vrillées puis soudées deux à deux, avec les départs de phase U, V, W",
+   "qte": "1",
+   "position": "Fretté dans la chemise du carter moteur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "associees": [
+    "moteur",
+    "rotor"
+   ],
+   "explode": [
+    0,
+    -500,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_stator_toles();",
+     "mat": "moteur_electrique_tole",
+     "label": "Paquet de tôles",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "mel_stator_isolants();",
+     "mat": "moteur_electrique_isolant",
+     "label": "Paquet de tôles",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "mel_stator_bobinage();",
+     "mat": "moteur_electrique_cuivre",
+     "label": "Bobinage en épingles",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "mel_stator_soudures();",
+     "mat": "moteur_electrique_isolant",
+     "label": "Bobinage en épingles",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "mel_stator_phases();",
+     "mat": "moteur_electrique_cuivre",
+     "label": "Bobinage en épingles",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "mel_barrettes();",
+     "mat": "moteur_electrique_cuivre",
+     "label": "Barrettes de phase (vers la boîte à bornes)",
+     "explode": [
+      92,
+      -60,
+      77
+     ]
+    },
+    {
+     "call": "mel_barrettes_vis();",
+     "mat": "acier",
+     "label": "Barrettes de phase (vers la boîte à bornes)",
+     "explode": [
+      92,
+      -60,
+      77
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 7,
+   "libelle": "Moteur électrique de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Synchrone à aimants permanents",
+    "Synchrone à rotor bobiné",
+    "Asynchrone (à cage)",
+    "Neuf ou reconditionné en échange standard",
+    "Kit de réparation d'essieu électrique (roulements, capteurs, joints, raccords de refroidissement, verrou de stationnement)"
+   ],
+   "precision": "Synchrone à aimants permanents (le plus courant), synchrone à rotor bobiné ou asynchrone ; ordre de grandeur : 90 à 160 kW pour une compacte, refroidi par liquide. Représenté : carter (non vendu seul), chemise à gorge hélicoïdale et boîte à bornes",
+   "qte": "1",
+   "position": "Essieu avant, transversal, entre les roues",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; kits de réparation en rechange indépendante pour certains essieux",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant de condamner un moteur, vérifier onduleur, résolveur et faisceau de phases. Dépose du groupe par le dessous, avec ou sans berceau.",
+   "associees": [
+    "stator",
+    "rotor",
+    "reducteur",
+    "supports"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_carter();",
+     "mat": "moteur_electrique_alu",
+     "label": "Carter (non vendu seul)",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mel_chemise();",
+     "mat": "moteur_electrique_chemise",
+     "label": "Chemise de refroidissement (gorge hélicoïdale)",
+     "explode": [
+      0,
+      -245,
+      0
+     ]
+    },
+    {
+     "call": "mel_chemise_spires();",
+     "mat": "moteur_electrique_chemise",
+     "label": "Chemise de refroidissement (gorge hélicoïdale)",
+     "explode": [
+      0,
+      -245,
+      0
+     ]
+    },
+    {
+     "call": "mel_chemise_toriques();",
+     "mat": "moteur_electrique_joint",
+     "label": "Joints toriques du circuit de liquide",
+     "explode": [
+      0,
+      -245,
+      0
+     ]
+    },
+    {
+     "call": "mel_boite_couvercle();",
+     "mat": "moteur_electrique_alu",
+     "label": "Couvercle de boîte à bornes",
+     "explode": [
+      150,
+      -60,
+      330
+     ]
+    },
+    {
+     "call": "mel_boite_bornier();",
+     "mat": "moteur_electrique_isolant",
+     "label": "Boîte à bornes : bornier et départs vers l'onduleur",
+     "explode": [
+      54,
+      0,
+      45
+     ]
+    },
+    {
+     "call": "mel_boite_cables();",
+     "mat": "moteur_electrique_orange",
+     "label": "Boîte à bornes : bornier et départs vers l'onduleur",
+     "explode": [
+      0,
+      100,
+      0
+     ]
+    },
+    {
+     "call": "mel_boite_presse();",
+     "mat": "plastique_noir",
+     "label": "Boîte à bornes : bornier et départs vers l'onduleur",
+     "explode": [
+      0,
+      100,
+      0
+     ]
+    },
+    {
+     "call": "mel_vis_reducteur();",
+     "mat": "acier",
+     "label": "Vis moteur / réducteur",
+     "explode": [
+      0,
+      -45,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 8,
+   "libelle": "Joint spi, réducteur",
+   "vendable": true,
+   "sous_familles": [
+    "Joint de sortie de différentiel",
+    "Joint d'arbre moteur",
+    "Dans un kit de réparation d'essieu électrique (selon modèle)"
+   ],
+   "precision": "Bagues d'étanchéité à lèvre : sorties de différentiel (gauche, droite) et arbre moteur",
+   "qte": "3",
+   "position": "Sorties de transmission et passage de l'arbre moteur",
+   "canal": "Rechange indépendante ou réseau constructeur ; aussi en kit de réparation",
+   "conseil": "Joint neuf à chaque dépose de transmission ; contrôler l'huile ou le liquide qui suinte entre moteur et réducteur.",
+   "associees": [
+    "reducteur",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_spi_moteur();",
+     "mat": "caoutchouc",
+     "label": "Joint d'arbre moteur",
+     "explode": [
+      0,
+      105,
+      0
+     ]
+    },
+    {
+     "call": "mel_spi_droit();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie droite",
+     "explode": [
+      0,
+      110,
+      0
+     ]
+    },
+    {
+     "call": "mel_spi_gauche();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie gauche",
+     "explode": [
+      0,
+      760,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verrou",
+   "num": 9,
+   "libelle": "Actionneur de verrou de stationnement",
+   "vendable": true,
+   "sous_familles": [
+    "Actionneur de verrou de stationnement",
+    "Dans un kit de réparation d'essieu électrique (selon modèle)"
+   ],
+   "precision": "Actionneur électrique dont le poussoir engage un cliquet dans la roue dentée de l'arbre intermédiaire (position P) ; sur d'autres réducteurs la roue de verrou est sur l'arbre primaire. Représenté dégagé",
+   "qte": "1",
+   "position": "Sur le couvercle du réducteur, au droit de l'arbre intermédiaire",
+   "canal": "Réseau constructeur ; aussi en kit de réparation d'essieu électrique",
+   "conseil": "Position P refusée ou véhicule qui roule en P : contrôler l'actionneur, puis apprentissage au diagnostic.",
+   "associees": [
+    "reducteur",
+    "pignons"
+   ],
+   "explode": [
+    200,
+    0,
+    100
+   ],
+   "geo": [
+    {
+     "call": "mel_verrou();",
+     "mat": "plastique_noir",
+     "label": "Actionneur et poussoir",
+     "explode": [
+      200,
+      680,
+      93
+     ]
+    },
+    {
+     "call": "mel_verrou_poussoir();",
+     "mat": "acier_poli",
+     "label": "Actionneur et poussoir",
+     "explode": [
+      200,
+      680,
+      93
+     ]
+    },
+    {
+     "call": "mel_verrou_cliquet();",
+     "mat": "acier_forge",
+     "label": "Cliquet et son axe (non vendus seuls)",
+     "explode": [
+      0,
+      560,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pignons",
+   "num": 10,
+   "libelle": "Pignons, arbre primaire et arbre intermédiaire (non vendus seuls)",
+   "vendable": false,
+   "precision": "Deux trains à denture hélicoïdale : 21/76 puis 22/57 dents, soit environ 9,4:1 (8 à 11:1 courant). L'arbre primaire, cannelé dans l'arbre du rotor, tourne dans ses propres roulements",
+   "qte": "1 jeu",
+   "position": "Dans le carter de réducteur",
+   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "associees": [
+    "reducteur",
+    "differentiel"
+   ],
+   "explode": [
+    0,
+    300,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_arbre_primaire();",
+     "mat": "acier_forge",
+     "label": "Arbre primaire et pignon d'attaque",
+     "explode": [
+      0,
+      420,
+      0
+     ]
+    },
+    {
+     "call": "mel_arbre_intermediaire();",
+     "mat": "acier_forge",
+     "label": "Arbre intermédiaire (roue d'entrée, pignon de sortie, roue de verrou)",
+     "explode": [
+      0,
+      420,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "differentiel",
+   "num": 11,
+   "libelle": "Différentiel (non vendu seul)",
+   "vendable": false,
+   "precision": "Boîtier de différentiel à fenêtres, couronne de 57 dents vissée, deux satellites et deux planétaires, roulements",
+   "qte": "1",
+   "position": "Bas arrière du réducteur, sorties vers les transmissions",
+   "conseil": "Non vendu seul d'après les sources consultées ; présent pour la compréhension.",
+   "associees": [
+    "reducteur",
+    "joints"
+   ],
+   "explode": [
+    0,
+    180,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_differentiel();",
+     "mat": "acier_forge",
+     "label": "Boîtier et couronne",
+     "explode": [
+      0,
+      420,
+      0
+     ]
+    },
+    {
+     "call": "mel_diff_pignons();",
+     "mat": "acier_poli",
+     "label": "Satellites et planétaires",
+     "explode": [
+      0,
+      420,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reducteur",
+   "num": 12,
+   "libelle": "Réducteur (avec différentiel)",
+   "vendable": true,
+   "sous_familles": [
+    "Réducteur neuf ou reconditionné",
+    "Kit de réparation de réducteur (roulements, joints)"
+   ],
+   "precision": "Réducteur à rapport fixe sans embrayage ni passage de rapports, carter aluminium en deux parties. Représenté : demi-carters (non vendus seuls)",
+   "qte": "1",
+   "position": "Côté gauche du moteur",
+   "canal": "Réseau constructeur, neuf ou en échange standard",
+   "conseil": "Bruit de denture ou de roulement : vidanger et contrôler les particules sur le bouchon magnétique avant dépose.",
+   "associees": [
+    "pignons",
+    "differentiel",
+    "joints",
+    "huile",
+    "verrou"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_carter_reducteur_a();",
+     "mat": "moteur_electrique_alu",
+     "label": "Demi-carter côté moteur",
+     "explode": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "call": "mel_carter_reducteur_b();",
+     "mat": "moteur_electrique_alu",
+     "label": "Couvercle de carter",
+     "explode": [
+      0,
+      680,
+      0
+     ]
+    },
+    {
+     "call": "mel_carter_vis();",
+     "mat": "acier",
+     "label": "Vis du couvercle de carter",
+     "explode": [
+      0,
+      740,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bouchons",
+   "num": 13,
+   "libelle": "Bouchon de vidange, réducteur",
+   "vendable": true,
+   "sous_familles": [
+    "Bouchon de vidange",
+    "Bouchon de remplissage",
+    "Joint de bouchon"
+   ],
+   "precision": "Bouchons de vidange (souvent magnétique) et de remplissage, avec joints",
+   "qte": "2 + 2 joints",
+   "position": "Carter de réducteur",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Joints neufs ; niveau au bord de l'orifice de remplissage, véhicule à plat, selon constructeur.",
+   "associees": [
+    "huile",
+    "reducteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_bouchon_vidange();",
+     "mat": "acier",
+     "label": "Bouchon de vidange",
+     "explode": [
+      0,
+      680,
+      -150
+     ]
+    },
+    {
+     "call": "mel_bouchon_remplissage();",
+     "mat": "acier",
+     "label": "Bouchon de remplissage",
+     "explode": [
+      150,
+      680,
+      0
+     ]
+    },
+    {
+     "call": "mel_rondelles([0]);",
+     "mat": "joint_metal",
+     "label": "Joints de bouchon (à remplacer)",
+     "explode": [
+      0,
+      680,
+      -80
+     ]
+    },
+    {
+     "call": "mel_rondelles([1]);",
+     "mat": "joint_metal",
+     "label": "Joints de bouchon (à remplacer)",
+     "explode": [
+      80,
+      680,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 14,
+   "libelle": "Huile de réducteur",
+   "vendable": true,
+   "sous_familles": [
+    "Huile de réducteur (spécification constructeur)",
+    "Fluide de transmission pour véhicule électrique"
+   ],
+   "precision": "Huile de transmission à faible viscosité selon la spécification du constructeur (parfois compatible avec le refroidissement du moteur), 0,8 à 2 L",
+   "qte": "Selon contenance",
+   "position": "Réducteur",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Uniquement l'huile de la spécification du constructeur : l'isolation électrique et la compatibilité avec les joints en dépendent.",
+   "associees": [
+    "reducteur",
+    "bouchons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_bidon();",
+     "mat": "moteur_electrique_bidon",
+     "label": "Bidon"
+    },
+    {
+     "call": "mel_bidon_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 15,
+   "libelle": "Arbres de transmission (contexte)",
+   "vendable": false,
+   "precision": "Départs des transmissions gauche et droite",
+   "position": "Sorties du différentiel",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "mel_arbre_droit();",
+     "mat": "moteur_electrique_contexte",
+     "explode": [
+      0,
+      -160,
+      0
+     ]
+    },
+    {
+     "call": "mel_arbre_gauche();",
+     "mat": "moteur_electrique_contexte",
+     "explode": [
+      0,
+      830,
+      0
+     ]
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Volkswagen, programme autodidactique 529, e-up! : p. 18, figures s529_005 et s529_007 regardées (réducteur, arbre primaire cannelé, frein de parking)",
+   "url": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_529_La_e-up!_Trains_roulants_et_transmission.pdf"
+  },
+  {
+   "titre": "Oak Ridge National Laboratory, revue DOE 2017 (EDT087) : p. 18 et 19, photos regardées (stator à épingles 48 encoches, rotor 8 pôles)",
+   "url": "https://www.energy.gov/sites/prod/files/2017/06/f34/edt087_burress_2017_o.pdf"
+  }
+ ]
+}

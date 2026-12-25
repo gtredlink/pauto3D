@@ -1,0 +1,1266 @@
+{
+ "id": "carrosserie",
+ "titre": "Carrosserie extérieure",
+ "scad": "carrosserie.scad",
+ "camera": [
+  1,
+  1.15,
+  0.72
+ ],
+ "materiaux": {
+  "pan_peinture": {
+   "color": [
+    0.035,
+    0.13,
+    0.4
+   ],
+   "metalness": 0.45,
+   "roughness": 0.24,
+   "clearcoat": 1
+  },
+  "pan_appret": {
+   "color": [
+    0.05,
+    0.13,
+    0.33
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45,
+   "clearcoat": 0.4
+  },
+  "pan_plastique": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "matiere": "plastique"
+  },
+  "pan_grain": {
+   "color": [
+    0.085,
+    0.088,
+    0.095
+   ],
+   "metalness": 0,
+   "roughness": 0.72,
+   "matiere": "plastique"
+  },
+  "pan_acier": {
+   "color": [
+    0.66,
+    0.68,
+    0.71
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "pan_mousse": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "pan_verre": {
+   "color": [
+    0.42,
+    0.56,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.34
+  },
+  "pan_serigraphie": {
+   "color": [
+    0.006,
+    0.006,
+    0.007
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "pan_fils": {
+   "color": [
+    0.55,
+    0.27,
+    0.13
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "pan_miroir": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 1,
+   "roughness": 0.02
+  },
+  "pan_clignotant": {
+   "color": [
+    1,
+    0.5,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1
+  },
+  "pan_brancard": {
+   "color": [
+    0.6,
+    0.66,
+    0.78
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5,
+   "opacity": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "parechocs_av",
+   "num": 1,
+   "libelle": "Pare-chocs avant",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Peau à peindre (apprêtée)",
+    "Peau noire grainée",
+    "Avec ou sans trous de capteurs de stationnement",
+    "Avec ou sans lave-projecteurs",
+    "Pare-chocs complet"
+   ],
+   "precision": "Peau en plastique de 3 mm environ, creuse, clipsée sur les ailes et vissée à la face avant",
+   "qte": "1",
+   "position": "Avant",
+   "conseil": "Relever les options avant commande : capteurs, antibrouillards, lave-projecteurs, radar. Livré apprêté : à peindre avant pose. Vérifier les supports latéraux, souvent cassés au même choc.",
+   "associees": [
+    "calandre",
+    "grille_basse",
+    "absorbeur",
+    "traverse_av"
+   ],
+   "explode": [
+    1000,
+    0,
+    -50
+   ],
+   "geo": [
+    {
+     "call": "pan_parechocs_av();",
+     "mat": "pan_peinture",
+     "label": "Peau de pare-chocs"
+    },
+    {
+     "call": "pan_plaque_av();",
+     "mat": "vehicule_plaque",
+     "label": "Plaque d'immatriculation"
+    }
+   ],
+   "ancre": [
+    640,
+    850,
+    560
+   ]
+  },
+  {
+   "id": "calandre",
+   "num": 2,
+   "libelle": "Calandre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Calandre noire",
+    "Calandre chromée ou à décor",
+    "Avec ou sans emplacement de radar ou de caméra"
+   ],
+   "precision": "Appelée aussi grille de radiateur ; clipsée ou vissée dans le pare-chocs",
+   "qte": "1",
+   "position": "Entre les projecteurs",
+   "conseil": "Pattes fragiles : les dégager une par une. Si un radar est placé derrière, prendre la version prévue pour lui.",
+   "associees": [
+    "parechocs_av",
+    "grille_basse"
+   ],
+   "explode": [
+    1210,
+    0,
+    30
+   ],
+   "geo": [
+    {
+     "call": "pan_calandre();",
+     "mat": "pan_plastique",
+     "label": "Cadre et grille"
+    },
+    {
+     "call": "pan_calandre_barres();",
+     "mat": "vehicule_chrome",
+     "label": "Barrettes chromées"
+    }
+   ],
+   "ancre": [
+    850,
+    -150,
+    690
+   ]
+  },
+  {
+   "id": "grille_basse",
+   "num": 3,
+   "libelle": "Grille de pare-chocs",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Grille centrale",
+    "Grille latérale gauche ou droite",
+    "Avec ou sans trou d'antibrouillard"
+   ],
+   "precision": "Grille d'entrée d'air basse, clipsée dans la peau",
+   "qte": "1 centrale, plus 2 latérales selon modèle",
+   "position": "Bas du pare-chocs avant",
+   "conseil": "Se remplace seule si la peau est intacte.",
+   "associees": [
+    "parechocs_av",
+    "calandre"
+   ],
+   "explode": [
+    1210,
+    0,
+    -130
+   ],
+   "geo": [
+    {
+     "call": "pan_grille_basse();",
+     "mat": "pan_plastique",
+     "label": "Cadre et grille"
+    },
+    {
+     "call": "pan_grille_basse_barres();",
+     "mat": "vehicule_chrome",
+     "label": "Barrettes"
+    }
+   ],
+   "ancre": [
+    865,
+    -150,
+    345
+   ]
+  },
+  {
+   "id": "absorbeur",
+   "num": 4,
+   "libelle": "Absorbeur de choc de pare-chocs",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Absorbeur avant en mousse",
+    "Absorbeur avant en plastique alvéolé",
+    "Absorbeur arrière"
+   ],
+   "precision": "Mousse à plots, posée entre la peau et la traverse",
+   "qte": "1",
+   "position": "Derrière la peau de pare-chocs avant",
+   "conseil": "À usage unique : le remplacer dès qu'il est écrasé ou fendu. Respecter le sens de pose.",
+   "associees": [
+    "parechocs_av",
+    "traverse_av"
+   ],
+   "explode": [
+    690,
+    0,
+    220
+   ],
+   "geo": [
+    {
+     "call": "pan_absorbeur_av();",
+     "mat": "pan_mousse"
+    }
+   ],
+   "ancre": [
+    840,
+    0,
+    505
+   ]
+  },
+  {
+   "id": "traverse_av",
+   "num": 5,
+   "libelle": "Traverse de pare-chocs avant",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Traverse en acier",
+    "Traverse en aluminium",
+    "Traverse avec ou sans boîtes d'absorption"
+   ],
+   "precision": "Poutre de choc vissée au bout des longerons",
+   "qte": "1",
+   "position": "Derrière l'absorbeur avant",
+   "conseil": "Pièce de sécurité : ne jamais la redresser. Contrôler les bouts de longerons avant de monter la neuve, puis serrer au couple du constructeur.",
+   "associees": [
+    "absorbeur",
+    "parechocs_av",
+    "face_avant"
+   ],
+   "explode": [
+    450,
+    0,
+    110
+   ],
+   "geo": [
+    {
+     "call": "pan_traverse_av();",
+     "mat": "pan_acier",
+     "label": "Traverse, boîtes d'absorption et platines"
+    }
+   ],
+   "ancre": [
+    815,
+    300,
+    505
+   ]
+  },
+  {
+   "id": "face_avant",
+   "num": 6,
+   "libelle": "Face avant",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Face avant complète",
+    "Traverse supérieure",
+    "Traverse inférieure",
+    "Support de projecteur"
+   ],
+   "precision": "Appelée aussi support de radiateur ; en plastique, en tôle ou mixte. Porte le radiateur, les projecteurs et la serrure de capot",
+   "qte": "1",
+   "position": "Entre les deux longerons avant",
+   "conseil": "Après remplacement, régler le capot et la portée des projecteurs. Vérifier l'étanchéité des circuits déposés.",
+   "associees": [
+    "traverse_av",
+    "capot"
+   ],
+   "explode": [
+    250,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "face_avant();",
+     "mat": "pan_plastique",
+     "label": "Cadre support"
+    },
+    {
+     "call": "face_avant_serrure();",
+     "mat": "pan_acier",
+     "label": "Serrure de capot"
+    }
+   ],
+   "ancre": [
+    626,
+    -541,
+    495
+   ]
+  },
+  {
+   "id": "capot",
+   "num": 7,
+   "libelle": "Capot moteur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Capot en acier",
+    "Capot en aluminium",
+    "Avec ou sans trous de gicleurs"
+   ],
+   "precision": "Peau d'environ 0,7 mm sertie sur une doublure nervurée (épaisseur grossie ici)",
+   "qte": "1",
+   "position": "Avant",
+   "conseil": "Livré apprêté : à peindre. À deux personnes. Régler les jeux avec les ailes avant de serrer les charnières ; remplacer un capot actif après déclenchement.",
+   "associees": [
+    "aile",
+    "face_avant",
+    "auvent"
+   ],
+   "explode": [
+    250,
+    0,
+    420
+   ],
+   "geo": [
+    {
+     "call": "pan_capot();",
+     "mat": "pan_peinture",
+     "label": "Peau extérieure"
+    },
+    {
+     "call": "pan_capot_doublure();",
+     "mat": "pan_appret",
+     "label": "Doublure nervurée"
+    }
+   ],
+   "ancre": [
+    250,
+    250,
+    900
+   ]
+  },
+  {
+   "id": "aile",
+   "num": 8,
+   "libelle": "Aile avant",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Aile en acier",
+    "Aile en aluminium",
+    "Aile en plastique",
+    "Avec ou sans trou de répétiteur",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Panneau vissé, à la différence de l'aile arrière qui est soudée",
+   "qte": "1 par côté (gauche et droite distinctes)",
+   "position": "Au-dessus des roues avant",
+   "conseil": "Vérifier la présence du trou de répétiteur. Protéger les vis et le bord de passage de roue contre la corrosion.",
+   "associees": [
+    "pareboue",
+    "capot",
+    "parechocs_av"
+   ],
+   "explode": [
+    0,
+    470,
+    110
+   ],
+   "geo": [
+    {
+     "call": "pan_aile_g();",
+     "mat": "pan_peinture",
+     "label": "Côté gauche"
+    },
+    {
+     "call": "pan_aile_d();",
+     "mat": "pan_peinture",
+     "explode": [
+      0,
+      -420,
+      120
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "ancre": [
+    -330,
+    898,
+    720
+   ]
+  },
+  {
+   "id": "pareboue",
+   "num": 9,
+   "libelle": "Pare-boue",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Pare-boue avant",
+    "Pare-boue arrière",
+    "En plastique ou en feutre",
+    "Partie avant / partie arrière",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Appelé aussi doublure de passage de roue ; coquille mince agrafée",
+   "qte": "1 par côté",
+   "position": "Passage de roue avant",
+   "conseil": "Roue déposée pour y accéder. Prévoir des agrafes neuves : elles cassent à la dépose. Un pare-boue absent laisse l'eau atteindre les faisceaux.",
+   "associees": [
+    "aile",
+    "parechocs_av"
+   ],
+   "explode": [
+    0,
+    860,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "pan_pareboue_g();",
+     "mat": "pan_grain",
+     "label": "Côté gauche"
+    },
+    {
+     "call": "pan_pareboue_d();",
+     "mat": "pan_grain",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "ancre": [
+    0,
+    842,
+    675
+   ]
+  },
+  {
+   "id": "retroviseur",
+   "num": 10,
+   "libelle": "Rétroviseur extérieur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur ; calibrage au diagnostic s'il porte une caméra",
+   "sous_familles": [
+    "Rétroviseur électrique",
+    "Rétroviseur électrique rabattable",
+    "Rétroviseur manuel (à câble ou à rotule)"
+   ],
+   "precision": "Modèle représenté : électrique, chauffant, avec clignotant ; 3 goujons, connecteur 5 à 12 voies selon options",
+   "qte": "1 par côté (gauche et droit distincts)",
+   "position": "Portes avant",
+   "conseil": "Vérifier les options (rabattable, chauffant, sonde, clignotant) et le nombre de broches. Coque et glace se vendent seules : un choc ne justifie pas toujours le rétroviseur complet.",
+   "associees": [
+    "vitre_porte"
+   ],
+   "explode": [
+    260,
+    820,
+    120
+   ],
+   "geo": [
+    {
+     "call": "pan_retro_coque_g();",
+     "mat": "pan_peinture",
+     "label": "Coque peinte"
+    },
+    {
+     "call": "pan_retro_bas_g();",
+     "mat": "pan_plastique",
+     "label": "Corps, pied et goujons"
+    },
+    {
+     "call": "pan_retro_glace_g();",
+     "mat": "pan_miroir",
+     "label": "Glace"
+    },
+    {
+     "call": "pan_retro_clig_g();",
+     "mat": "pan_clignotant",
+     "label": "Répétiteur"
+    },
+    {
+     "call": "pan_retro_coque_d();",
+     "mat": "pan_peinture",
+     "explode": [
+      260,
+      -820,
+      120
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "pan_retro_bas_d();",
+     "mat": "pan_plastique",
+     "explode": [
+      260,
+      -820,
+      120
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "pan_retro_glace_d();",
+     "mat": "pan_miroir",
+     "explode": [
+      260,
+      -820,
+      120
+     ],
+     "label": "Côté droit"
+    },
+    {
+     "call": "pan_retro_clig_d();",
+     "mat": "pan_clignotant",
+     "explode": [
+      260,
+      -820,
+      120
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "ancre": [
+    -760,
+    1080,
+    1070
+   ]
+  },
+  {
+   "id": "bas_caisse",
+   "num": 11,
+   "libelle": "Enjoliveur de bas de caisse",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Enjoliveur de bas de caisse",
+    "Baguette de protection de porte",
+    "Plaque de seuil",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Habillage plastique clipsé sous les portes ; le bas de caisse en tôle, soudé, se répare en carrosserie",
+   "qte": "1 par côté",
+   "position": "Sous les portes",
+   "conseil": "Agrafes neuves à prévoir. Ne pas lever la voiture sur l'enjoliveur.",
+   "associees": [
+    "aile"
+   ],
+   "explode": [
+    0,
+    900,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "pan_bas_caisse_g();",
+     "mat": "pan_grain",
+     "label": "Côté gauche"
+    },
+    {
+     "call": "pan_bas_caisse_d();",
+     "mat": "pan_grain",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit"
+    }
+   ],
+   "ancre": [
+    -1300,
+    893,
+    220
+   ]
+  },
+  {
+   "id": "auvent",
+   "num": 12,
+   "libelle": "Grille d'auvent",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Grille d'auvent d'une pièce",
+    "Grille d'auvent en deux parties",
+    "Joint de grille d'auvent"
+   ],
+   "precision": "Grille plastique d'entrée d'air au pied du pare-brise",
+   "qte": "1 ou 2 selon modèle",
+   "position": "Entre capot et pare-brise",
+   "conseil": "Déposer d'abord les bras d'essuie-glace. Nettoyer les évacuations d'eau : bouchées, elles inondent l'habitacle.",
+   "associees": [
+    "parebrise",
+    "capot"
+   ],
+   "explode": [
+    0,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "pan_auvent();",
+     "mat": "pan_grain"
+    }
+   ],
+   "ancre": [
+    -520,
+    300,
+    975
+   ]
+  },
+  {
+   "id": "parebrise",
+   "num": 13,
+   "libelle": "Pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Teinté",
+    "Athermique",
+    "Acoustique",
+    "Chauffant",
+    "Avec capteur de pluie et de luminosité",
+    "Avec support de caméra",
+    "Kit de collage"
+   ],
+   "precision": "Verre feuilleté collé ; la bande noire protège la colle des ultraviolets",
+   "qte": "1",
+   "position": "Avant",
+   "conseil": "Respecter le temps d'immobilisation indiqué par la colle. Si une caméra regarde à travers, la recalibrer après la pose.",
+   "associees": [
+    "auvent"
+   ],
+   "explode": [
+    40,
+    0,
+    400
+   ],
+   "geo": [
+    {
+     "call": "pan_parebrise();",
+     "mat": "pan_verre",
+     "label": "Verre feuilleté"
+    },
+    {
+     "call": "pan_parebrise_bande();",
+     "mat": "pan_serigraphie",
+     "label": "Bande sérigraphiée noire"
+    }
+   ],
+   "ancre": [
+    -950,
+    0,
+    1240
+   ]
+  },
+  {
+   "id": "vitre_porte",
+   "num": 14,
+   "libelle": "Vitre de porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Vitre de porte avant",
+    "Vitre de porte arrière",
+    "Vitre de custode",
+    "Verre trempé ou feuilleté",
+    "Teintée ou surteintée"
+   ],
+   "precision": "Verre trempé en général : il éclate en petits grains",
+   "qte": "1 par porte",
+   "position": "Portes",
+   "conseil": "Garniture de porte déposée. Aspirer tous les éclats dans la porte et contrôler le lève-vitre avant de remonter.",
+   "associees": [
+    "retroviseur"
+   ],
+   "explode": [
+    0,
+    640,
+    420
+   ],
+   "geo": [
+    {
+     "call": "pan_vitre_av_g();",
+     "mat": "pan_verre",
+     "label": "Porte avant gauche"
+    },
+    {
+     "call": "pan_vitre_ar_g();",
+     "mat": "pan_verre",
+     "label": "Porte arrière gauche",
+     "explode": [
+      -160,
+      640,
+      420
+     ]
+    },
+    {
+     "call": "pan_vitre_av_d();",
+     "mat": "pan_verre",
+     "explode": [
+      0,
+      -640,
+      420
+     ],
+     "label": "Porte avant droite"
+    },
+    {
+     "call": "pan_vitre_ar_d();",
+     "mat": "pan_verre",
+     "explode": [
+      -160,
+      -640,
+      420
+     ],
+     "label": "Porte arrière droite"
+    }
+   ],
+   "ancre": [
+    -1250,
+    735,
+    1180
+   ]
+  },
+  {
+   "id": "lunette",
+   "num": 15,
+   "libelle": "Lunette arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Chauffante",
+    "Avec ou sans antenne intégrée",
+    "Avec ou sans trou d'essuie-glace",
+    "Surteintée"
+   ],
+   "precision": "Verre trempé, chauffant, collé",
+   "qte": "1",
+   "position": "Arrière",
+   "conseil": "Vérifier dégivrage, antenne et teinte avant commande. Reconnecter puis tester le dégivrage.",
+   "associees": [
+    "parebrise"
+   ],
+   "explode": [
+    -60,
+    0,
+    430
+   ],
+   "geo": [
+    {
+     "call": "pan_lunette();",
+     "mat": "pan_verre",
+     "label": "Verre trempé"
+    },
+    {
+     "call": "pan_lunette_bande();",
+     "mat": "pan_serigraphie",
+     "label": "Bande sérigraphiée noire"
+    },
+    {
+     "call": "pan_lunette_fils();",
+     "mat": "pan_fils",
+     "label": "Fils de dégivrage"
+    }
+   ],
+   "ancre": [
+    -2720,
+    0,
+    1345
+   ]
+  },
+  {
+   "id": "parechocs_ar",
+   "num": 16,
+   "libelle": "Pare-chocs arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Peau à peindre (apprêtée)",
+    "Peau noire grainée",
+    "Avec ou sans trous de capteurs de stationnement",
+    "Pour échappement à une ou deux sorties",
+    "Jupe inférieure seule"
+   ],
+   "precision": "Peau en plastique de 3 mm environ",
+   "qte": "1",
+   "position": "Arrière",
+   "conseil": "Relever le nombre de capteurs et la découpe d'échappement. Un radar d'angle mort derrière la peau impose une épaisseur de peinture limitée.",
+   "associees": [
+    "traverse_ar"
+   ],
+   "explode": [
+    -500,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pan_parechocs_ar();",
+     "mat": "pan_peinture",
+     "label": "Peau de pare-chocs"
+    },
+    {
+     "call": "pan_diffuseur();",
+     "mat": "pan_grain",
+     "label": "Jupe inférieure"
+    }
+   ],
+   "ancre": [
+    -3400,
+    850,
+    640
+   ]
+  },
+  {
+   "id": "traverse_ar",
+   "num": 17,
+   "libelle": "Traverse de pare-chocs arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Traverse en acier",
+    "Traverse en aluminium",
+    "Compatible ou non avec un attelage"
+   ],
+   "precision": "Poutre de choc vissée au bout des longerons arrière",
+   "qte": "1",
+   "position": "Derrière la peau de pare-chocs arrière",
+   "conseil": "Remplacée par la poutre de l'attelage quand la voiture en reçoit un. Ne pas redresser.",
+   "associees": [
+    "parechocs_ar"
+   ],
+   "explode": [
+    -230,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pan_traverse_ar();",
+     "mat": "pan_acier",
+     "label": "Traverse, boîtes d'absorption et platines"
+    }
+   ],
+   "ancre": [
+    -3680,
+    300,
+    505
+   ]
+  },
+  {
+   "id": "porte",
+   "num": 18,
+   "libelle": "Porte",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Porte avant",
+    "Porte arrière",
+    "Panneau extérieur seul (à coller ou à sertir)",
+    "Porte en acier",
+    "Porte en aluminium",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Caisson en tôle emboutie et panneau extérieur serti, livrés nus et apprêtés, à peindre",
+   "qte": "4 (avant et arrière, gauche et droite distinctes)",
+   "position": "Sur les côtés, articulées sur les montants",
+   "conseil": "Livrée nue : récupérer serrure, lève-vitre, vitre, garniture et faisceau. Régler l'affleurement et les jeux par les charnières et la gâche avant peinture. Porte avec airbag latéral ou capteur de choc : batterie débranchée avant toute intervention. Mécanismes : voir les vues de la portière.",
+   "associees": [
+    "vitre_porte",
+    "retroviseur",
+    "bas_caisse"
+   ],
+   "explode": [
+    0,
+    640,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pan_porte_av_g();",
+     "mat": "pan_peinture",
+     "explode": [
+      0,
+      640,
+      0
+     ],
+     "label": "Porte avant gauche"
+    },
+    {
+     "call": "pan_porte_av_doublure_g();",
+     "mat": "pan_appret",
+     "explode": [
+      0,
+      640,
+      0
+     ],
+     "label": "Caisson intérieur, porte avant gauche"
+    },
+    {
+     "call": "pan_poignee_av_g();",
+     "mat": "vehicule_chrome",
+     "explode": [
+      0,
+      640,
+      0
+     ],
+     "label": "Poignée, porte avant gauche"
+    },
+    {
+     "call": "pan_porte_ar_g();",
+     "mat": "pan_peinture",
+     "explode": [
+      -160,
+      640,
+      0
+     ],
+     "label": "Porte arrière gauche"
+    },
+    {
+     "call": "pan_porte_ar_doublure_g();",
+     "mat": "pan_appret",
+     "explode": [
+      -160,
+      640,
+      0
+     ],
+     "label": "Caisson intérieur, porte arrière gauche"
+    },
+    {
+     "call": "pan_poignee_ar_g();",
+     "mat": "vehicule_chrome",
+     "explode": [
+      -160,
+      640,
+      0
+     ],
+     "label": "Poignée, porte arrière gauche"
+    },
+    {
+     "call": "pan_porte_av_d();",
+     "mat": "pan_peinture",
+     "explode": [
+      0,
+      -640,
+      0
+     ],
+     "label": "Porte avant droite"
+    },
+    {
+     "call": "pan_poignee_av_d();",
+     "mat": "vehicule_chrome",
+     "explode": [
+      0,
+      -640,
+      0
+     ],
+     "label": "Poignée, porte avant droite"
+    },
+    {
+     "call": "pan_porte_ar_d();",
+     "mat": "pan_peinture",
+     "explode": [
+      -160,
+      -640,
+      0
+     ],
+     "label": "Porte arrière droite"
+    },
+    {
+     "call": "pan_poignee_ar_d();",
+     "mat": "vehicule_chrome",
+     "explode": [
+      -160,
+      -640,
+      0
+     ],
+     "label": "Poignée, porte arrière droite"
+    },
+    {
+     "call": "pan_montant_av_g();",
+     "mat": "vehicule_noir",
+     "explode": [
+      0,
+      640,
+      0
+     ],
+     "label": "Montants de vitre, porte avant gauche"
+    },
+    {
+     "call": "pan_montant_ar_g();",
+     "mat": "vehicule_noir",
+     "explode": [
+      -160,
+      640,
+      0
+     ],
+     "label": "Montants de vitre, porte arrière gauche"
+    },
+    {
+     "call": "pan_montant_av_d();",
+     "mat": "vehicule_noir",
+     "explode": [
+      0,
+      -640,
+      0
+     ],
+     "label": "Montants de vitre, porte avant droite"
+    },
+    {
+     "call": "pan_montant_ar_d();",
+     "mat": "vehicule_noir",
+     "explode": [
+      -160,
+      -640,
+      0
+     ],
+     "label": "Montants de vitre, porte arrière droite"
+    }
+   ],
+   "ancre": [
+    -1200,
+    896,
+    600
+   ]
+  },
+  {
+   "id": "coffre",
+   "num": 19,
+   "libelle": "Couvercle de coffre",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Couvercle de coffre en acier",
+    "Couvercle de coffre en aluminium",
+    "Hayon (carrosserie à deux volumes)",
+    "Avec ou sans trou de caméra",
+    "Avec ou sans becquet"
+   ],
+   "precision": "Panneau extérieur et doublure sertis, livrés nus et apprêtés, à peindre",
+   "qte": "1",
+   "position": "À l'arrière, articulé sous la lunette",
+   "conseil": "Repérer la position des charnières avant dépose et soutenir le couvercle. Récupérer serrure, éclairage de plaque et faisceau. Régler les jeux avant peinture, puis contrôler la fermeture et l'étanchéité.",
+   "associees": [
+    "lunette",
+    "parechocs_ar"
+   ],
+   "explode": [
+    -330,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "pan_coffre();",
+     "mat": "pan_peinture",
+     "label": "Couvercle"
+    },
+    {
+     "call": "pan_plaque_ar();",
+     "mat": "vehicule_plaque",
+     "label": "Plaque d'immatriculation"
+    }
+   ],
+   "ancre": [
+    -3400,
+    300,
+    1080
+   ]
+  },
+  {
+   "id": "contexte_caisse",
+   "num": 107,
+   "libelle": "Caisse",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pan_reste();",
+     "mat": "vehicule_xray"
+    },
+    {
+     "call": "pan_silhouette();",
+     "mat": "vehicule_xray",
+     "variante": true
+    },
+    {
+     "call": "pan_joints();",
+     "mat": "vehicule_trait"
+    },
+    {
+     "call": "caisse_garniture();",
+     "mat": "vehicule_chrome"
+    },
+    {
+     "call": "longerons();",
+     "mat": "pan_brancard"
+    },
+    {
+     "call": "pan_silhouette_vitres();",
+     "mat": "vehicule_vitre",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte_eclairage",
+   "num": 108,
+   "libelle": "Éclairage",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "caisse_phares();",
+     "mat": "vehicule_optique"
+    },
+    {
+     "call": "caisse_feux();",
+     "mat": "vehicule_feu"
+    },
+    {
+     "call": "caisse_fond();",
+     "mat": "vehicule_fond_optique"
+    },
+    {
+     "call": "caisse_led();",
+     "mat": "vehicule_del"
+    },
+    {
+     "call": "caisse_feu_led();",
+     "mat": "vehicule_del_rouge"
+    }
+   ]
+  },
+  {
+   "id": "contexte_roues",
+   "num": 109,
+   "libelle": "Roues",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "roues_pneu();",
+     "mat": "vehicule_pneu"
+    },
+    {
+     "call": "roues_jante();",
+     "mat": "vehicule_jante"
+    }
+   ]
+  },
+  {
+   "id": "contexte_essuyage",
+   "num": 110,
+   "libelle": "Essuie-glace",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "caisse_essuie();",
+     "mat": "vehicule_noir"
+    }
+   ]
+  }
+ ]
+}

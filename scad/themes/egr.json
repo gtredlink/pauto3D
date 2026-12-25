@@ -1,0 +1,780 @@
+{
+ "id": "egr",
+ "titre": "Recirculation des gaz d'échappement (EGR)",
+ "scad": "egr.scad",
+ "camera": [
+  0.42,
+  0.85,
+  0.48
+ ],
+ "materiaux": {
+  "egr_inox": {
+   "color": [
+    0.72,
+    0.71,
+    0.68
+   ],
+   "metalness": 1.0,
+   "roughness": 0.33
+  },
+  "egr_inox_moule": {
+   "color": [
+    0.56,
+    0.55,
+    0.53
+   ],
+   "metalness": 0.95,
+   "roughness": 0.47
+  },
+  "egr_inox_soufflet": {
+   "color": [
+    0.42,
+    0.42,
+    0.41
+   ],
+   "metalness": 1.0,
+   "roughness": 0.46
+  },
+  "egr_joint": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "egr_tube_plat": {
+   "color": [
+    0.8,
+    0.72,
+    0.58
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "egr_alu": {
+   "color": [
+    0.66,
+    0.67,
+    0.68
+   ],
+   "metalness": 0.95,
+   "roughness": 0.46
+  },
+  "egr_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "egr_capteur": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "egr_roue": {
+   "color": [
+    0.84,
+    0.82,
+    0.74
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "egr_zingue": {
+   "color": [
+    0.75,
+    0.73,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "egr_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.18
+  },
+  "egr_collecteur_ech": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.3,
+   "roughness": 0.6,
+   "opacity": 0.45
+  },
+  "egr_collecteur_adm": {
+   "color": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.38
+  }
+ },
+ "pieces": [
+  {
+   "id": "capteur_position",
+   "num": 1,
+   "libelle": "Capteur, position de vanne EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante quand le capteur est rapporté ; sinon vanne complète",
+   "sous_familles": [
+    "Capteur intégré à la vanne (non vendu seul)",
+    "Capteur rapporté vissé"
+   ],
+   "precision": "Capteur sans contact (effet Hall), 3 à 5 broches ; mesure l'angle de la roue de sortie, donc l'ouverture du clapet. Modèle représenté : capteur rapporté sur le couvercle de la vanne",
+   "qte": "1",
+   "position": "Sur le couvercle de la vanne EGR, dans l'axe de la tige",
+   "conseil": "Sur beaucoup de vannes le capteur n'est pas vendu seul : remplacer la vanne. Apprentissage des butées à la valise après montage.",
+   "associees": [
+    "vanne"
+   ],
+   "explode": [
+    15,
+    0,
+    245
+   ],
+   "geo": [
+    {
+     "call": "egr_capteur_position();",
+     "mat": "egr_capteur",
+     "explode": [
+      15,
+      0,
+      245
+     ],
+     "label": "Capteur"
+    },
+    {
+     "call": "egr_capteur_position_vis();",
+     "mat": "egr_zingue",
+     "explode": [
+      15,
+      0,
+      270
+     ],
+     "label": "Vis du capteur"
+    }
+   ]
+  },
+  {
+   "id": "vanne",
+   "num": 2,
+   "libelle": "Vanne EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante (neuve, ou en échange standard selon la référence) ou réseau constructeur ; apprentissage au diagnostic",
+   "sous_familles": [
+    "Électrique (moteur à courant continu)",
+    "Pneumatique (à dépression)",
+    "Haute pression (diesel)",
+    "Basse pression (diesel, module après FAP)",
+    "Essence (non refroidie ou refroidie)"
+   ],
+   "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Modèle représenté : électrique haute pression diesel, à clapet, placée après le refroidisseur",
+   "qte": "1",
+   "position": "Sur le collecteur d'admission, après le boîtier papillon, côté boîte (bout de moteur)",
+   "conseil": "La calamine est un symptôme (EGR trop sollicitée, injection, huile) : nettoyer aussi le piquage et le tube. Joints neufs, apprentissage à la valise.",
+   "associees": [
+    "capteur_position",
+    "tubes",
+    "joints",
+    "refroidisseur"
+   ],
+   "explode": [
+    15,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "egr_vanne();",
+     "mat": "egr_alu",
+     "explode": [
+      15,
+      0,
+      150
+     ],
+     "label": "Corps en aluminium"
+    },
+    {
+     "call": "egr_vanne_clapet();",
+     "mat": "acier",
+     "explode": [
+      15,
+      0,
+      84
+     ],
+     "label": "Clapet et tige"
+    },
+    {
+     "call": "egr_vanne_siege();",
+     "mat": "egr_inox",
+     "explode": [
+      15,
+      0,
+      116
+     ],
+     "label": "Siège du clapet"
+    },
+    {
+     "call": "egr_vanne_ressort();",
+     "mat": "acier",
+     "explode": [
+      15,
+      0,
+      84
+     ],
+     "label": "Ressort de rappel"
+    },
+    {
+     "call": "egr_vanne_reducteur();",
+     "mat": "egr_roue",
+     "explode": [
+      15,
+      0,
+      173
+     ],
+     "label": "Réducteur"
+    },
+    {
+     "call": "egr_vanne_axe();",
+     "mat": "acier",
+     "explode": [
+      15,
+      0,
+      173
+     ],
+     "label": "Réducteur"
+    },
+    {
+     "call": "egr_vanne_pignon();",
+     "mat": "acier",
+     "explode": [
+      15,
+      0,
+      150
+     ],
+     "label": "Pignon du moteur électrique"
+    },
+    {
+     "call": "egr_vanne_actionneur();",
+     "mat": "egr_plastique",
+     "explode": [
+      15,
+      0,
+      210
+     ],
+     "label": "Couvercle et connecteur du moteur"
+    },
+    {
+     "call": "egr_vanne_vis_couvercle();",
+     "mat": "egr_zingue",
+     "explode": [
+      15,
+      0,
+      236
+     ],
+     "label": "Vis du couvercle"
+    },
+    {
+     "call": "egr_vanne_vis();",
+     "mat": "egr_zingue",
+     "explode": [
+      15,
+      0,
+      185
+     ],
+     "label": "Vis de fixation de la vanne"
+    }
+   ]
+  },
+  {
+   "id": "tubes",
+   "num": 3,
+   "libelle": "Tuyau, soupape EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Tube rigide",
+    "Tube avec soufflet (compensateur)",
+    "Tube flexible tressé"
+   ],
+   "precision": "Inox Ø 30 à 45 mm, paroi mince, brides 2 trous ; soufflet de dilatation côté échappement",
+   "qte": "2",
+   "position": "Collecteur d'échappement → refroidisseur ; refroidisseur → vanne",
+   "conseil": "Contrôler le soufflet (fissures, fuites noires) ; joints neufs aux deux brides, ne pas tordre le tube au montage.",
+   "associees": [
+    "joints",
+    "refroidisseur",
+    "vanne"
+   ],
+   "explode": [
+    -30,
+    80,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "egr_tube_1();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      -20
+     ],
+     "label": "Tube collecteur d'échappement → refroidisseur"
+    },
+    {
+     "call": "egr_tube_1_soufflet();",
+     "mat": "egr_inox_soufflet",
+     "explode": [
+      -30,
+      80,
+      -20
+     ],
+     "label": "Soufflet de dilatation"
+    },
+    {
+     "call": "egr_vis_tube_1();",
+     "mat": "egr_zingue",
+     "explode": [
+      -30,
+      112,
+      -20
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "egr_vis_tube_1_haut();",
+     "mat": "egr_zingue",
+     "explode": [
+      -30,
+      80,
+      -46
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "egr_tube_2();",
+     "mat": "egr_inox",
+     "explode": [
+      25,
+      80,
+      60
+     ],
+     "label": "Tube refroidisseur → vanne"
+    },
+    {
+     "call": "egr_vis_tube_2();",
+     "mat": "egr_zingue",
+     "explode": [
+      52,
+      80,
+      60
+     ],
+     "label": "Vis de bride"
+    },
+    {
+     "call": "egr_vis_tube_2_vanne();",
+     "mat": "egr_zingue",
+     "explode": [
+      25,
+      108,
+      60
+     ],
+     "label": "Vis de bride"
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 4,
+   "libelle": "Joint, soupape EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité, en kit ou avec la vanne)",
+   "sous_familles": [
+    "Joint métallique multicouche",
+    "Joint graphite",
+    "Kit de joints EGR"
+   ],
+   "precision": "Tôle d'acier emboutie, multicouche, ou graphite ; 2 ou 3 trous selon la bride",
+   "qte": "5",
+   "position": "Aux cinq brides du circuit EGR",
+   "conseil": "Toujours neufs, sans pâte ; plans de joint décalaminés.",
+   "associees": [
+    "tubes",
+    "vanne",
+    "refroidisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "egr_joint_collecteur_ech();",
+     "mat": "egr_joint",
+     "explode": [
+      -15,
+      42,
+      -10
+     ],
+     "label": "Joint collecteur d'échappement / tube"
+    },
+    {
+     "call": "egr_joint_refroid_entree();",
+     "mat": "egr_joint",
+     "explode": [
+      -30,
+      80,
+      22
+     ],
+     "label": "Joint tube / entrée du refroidisseur"
+    },
+    {
+     "call": "egr_joint_refroid_sortie();",
+     "mat": "egr_joint",
+     "explode": [
+      0,
+      80,
+      60
+     ],
+     "label": "Joint sortie du refroidisseur / tube"
+    },
+    {
+     "call": "egr_joint_vanne_entree();",
+     "mat": "egr_joint",
+     "explode": [
+      16,
+      16,
+      150
+     ],
+     "label": "Joint tube / entrée de vanne"
+    },
+    {
+     "call": "egr_joint_vanne_sortie();",
+     "mat": "egr_joint",
+     "explode": [
+      8,
+      0,
+      44
+     ],
+     "label": "Joint vanne / collecteur d'admission"
+    }
+   ]
+  },
+  {
+   "id": "actionneur_bypass",
+   "num": 5,
+   "libelle": "Actionneur, by-pass du refroidisseur EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon avec le refroidisseur",
+   "sous_familles": [
+    "Capsule à dépression (avec électrovanne de commande)",
+    "Actionneur électrique"
+   ],
+   "precision": "Capsule à dépression, tige et levier sur l'axe du volet de by-pass. Modèle représenté : pneumatique",
+   "qte": "1",
+   "position": "Sur le boîtier du volet, à l'entrée du refroidisseur EGR",
+   "conseil": "Volet bloqué = défaut de température de gaz EGR : contrôler la dépression et la liberté de l'axe avant de changer le refroidisseur.",
+   "associees": [
+    "refroidisseur"
+   ],
+   "explode": [
+    -50,
+    125,
+    85
+   ],
+   "geo": [
+    {
+     "call": "egr_actionneur_bypass();",
+     "mat": "egr_plastique",
+     "explode": [
+      -50,
+      125,
+      85
+     ],
+     "label": "Capsule à dépression"
+    },
+    {
+     "call": "egr_actionneur_tige();",
+     "mat": "egr_zingue",
+     "explode": [
+      -50,
+      125,
+      85
+     ],
+     "label": "Tige et levier du volet"
+    },
+    {
+     "call": "egr_actionneur_support();",
+     "mat": "egr_inox",
+     "explode": [
+      -50,
+      125,
+      85
+     ],
+     "label": "Support"
+    },
+    {
+     "call": "egr_actionneur_vis();",
+     "mat": "egr_zingue",
+     "explode": [
+      -50,
+      125,
+      108
+     ],
+     "label": "Vis du support"
+    }
+   ]
+  },
+  {
+   "id": "refroidisseur",
+   "num": 6,
+   "libelle": "Radiateur, réaspiration des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique et de l'EGR) ou réseau constructeur",
+   "sous_familles": [
+    "Refroidisseur avec by-pass intégré",
+    "Refroidisseur seul",
+    "Module refroidisseur + vanne (EGR basse pression)"
+   ],
+   "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : haute pression avec by-pass, ouvert par des coupes",
+   "qte": "1",
+   "position": "Bout de moteur côté boîte, entre collecteur d'échappement et vanne",
+   "conseil": "Perte de liquide sans fuite visible et fumée blanche : tester l'étanchéité du refroidisseur. Purger le circuit de refroidissement après remplacement.",
+   "associees": [
+    "actionneur_bypass",
+    "tubes",
+    "durites",
+    "joints"
+   ],
+   "explode": [
+    -30,
+    80,
+    60
+   ],
+   "geo": [
+    {
+     "call": "egr_refroidisseur();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Corps du refroidisseur"
+    },
+    {
+     "call": "egr_refroidisseur_boitier();",
+     "mat": "egr_inox_moule",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Boîtier du volet de by-pass"
+    },
+    {
+     "call": "egr_refroidisseur_volet();",
+     "mat": "acier",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Volet de by-pass et cloison"
+    },
+    {
+     "call": "egr_refroidisseur_faisceau();",
+     "mat": "egr_tube_plat",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Faisceau de tubes plats"
+    },
+    {
+     "call": "egr_refroidisseur_ailettes();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Ailettes ondulées des tubes"
+    },
+    {
+     "call": "egr_refroidisseur_canal();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Canal direct (by-pass)"
+    },
+    {
+     "call": "egr_refroidisseur_tubulures();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Tubulures d'eau"
+    },
+    {
+     "call": "egr_refroidisseur_pattes();",
+     "mat": "egr_inox",
+     "explode": [
+      -30,
+      80,
+      60
+     ],
+     "label": "Pattes de fixation"
+    },
+    {
+     "call": "egr_refroidisseur_vis();",
+     "mat": "egr_zingue",
+     "explode": [
+      -30,
+      112,
+      60
+     ],
+     "label": "Vis de fixation"
+    }
+   ]
+  },
+  {
+   "id": "durites",
+   "num": 7,
+   "libelle": "Durite de refroidissement, refroidisseur EGR",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Durite d'entrée",
+    "Durite de sortie"
+   ],
+   "precision": "EPDM, Ø intérieur 16 à 20 mm, colliers à bande élastique",
+   "qte": "2",
+   "position": "Tubulures d'eau du refroidisseur EGR",
+   "conseil": "Colliers élastiques neufs ; purge du circuit de refroidissement après intervention.",
+   "associees": [
+    "refroidisseur"
+   ],
+   "explode": [
+    -30,
+    80,
+    105
+   ],
+   "geo": [
+    {
+     "call": "egr_durite_a();",
+     "mat": "caoutchouc",
+     "explode": [
+      -30,
+      80,
+      105
+     ],
+     "label": "Durite de sortie d'eau"
+    },
+    {
+     "call": "egr_colliers_a();",
+     "mat": "egr_zingue",
+     "explode": [
+      -30,
+      80,
+      105
+     ],
+     "label": "Colliers élastiques"
+    },
+    {
+     "call": "egr_durite_b();",
+     "mat": "caoutchouc",
+     "explode": [
+      10,
+      80,
+      0
+     ],
+     "label": "Durite d'arrivée d'eau"
+    },
+    {
+     "call": "egr_colliers_b();",
+     "mat": "egr_zingue",
+     "explode": [
+      10,
+      80,
+      0
+     ],
+     "label": "Colliers élastiques"
+    }
+   ]
+  },
+  {
+   "id": "moteur",
+   "num": 8,
+   "libelle": "Moteur et collecteurs (contexte)",
+   "vendable": false,
+   "precision": "Culasse, haut du bloc, collecteurs d'échappement (côté tablier) et d'admission (avant), boîtier papillon et sorties d'eau, simplifiés",
+   "position": "Compartiment moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "egr_contexte_moteur();",
+     "mat": "egr_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "egr_contexte_eau();",
+     "mat": "egr_collecteur_ech",
+     "label": "Raccords d'eau de la culasse"
+    },
+    {
+     "call": "egr_contexte_echappement();",
+     "mat": "egr_collecteur_ech",
+     "label": "Collecteur d'échappement"
+    },
+    {
+     "call": "egr_contexte_admission();",
+     "mat": "egr_collecteur_adm",
+     "label": "Collecteur d'admission"
+    },
+    {
+     "call": "egr_contexte_piquage();",
+     "mat": "egr_collecteur_adm",
+     "label": "Piquage EGR du collecteur d'admission"
+    },
+    {
+     "call": "egr_contexte_papillon();",
+     "mat": "egr_collecteur_adm",
+     "label": "Boîtier papillon"
+    }
+   ]
+  }
+ ]
+}

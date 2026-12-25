@@ -1,0 +1,593 @@
+{
+ "id": "demarrage_charge",
+ "titre": "Démarrage et charge",
+ "scad": "demarrage_charge.scad",
+ "materiaux": {
+  "demarrage_charge_bac_batterie": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "demarrage_charge_bouchons": {
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "demarrage_charge_plomb": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.8,
+   "roughness": 0.45
+  },
+  "demarrage_charge_etiquette": {
+   "color": [
+    0.05,
+    0.22,
+    0.55
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "demarrage_charge_marquage": {
+   "color": [
+    0.93,
+    0.93,
+    0.93
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "demarrage_charge_gaine_rouge": {
+   "color": [
+    0.62,
+    0.05,
+    0.04
+   ],
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "demarrage_charge_cuivre": {
+   "color": [
+    0.8,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "demarrage_charge_carbone": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.2,
+   "roughness": 0.8
+  }
+ },
+ "pieces": [
+  {
+   "id": "capteur_batterie",
+   "num": 1,
+   "libelle": "Capteur de batterie (IBS)",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Capteur clipsé sur la borne -, shunt de mesure, goujon pour la cosse de masse, liaison LIN ; modèle représenté : capteur sur borne -",
+   "qte": "1",
+   "position": "Borne négative de la batterie",
+   "conseil": "Référence propre au véhicule (remplacement 1:1) ; débrancher en premier la borne négative ; après remplacement de la batterie, la déclarer au calculateur (Start & Stop).",
+   "associees": [
+    "batterie",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "dc_ibs_collier();",
+     "mat": "demarrage_charge_plomb"
+    },
+    {
+     "call": "dc_ibs_boitier();",
+     "mat": "plastique_noir"
+    }
+   ],
+   "sous_familles": [
+    "Capteur de batterie sur borne négative",
+    "Borne négative avec shunt intégré"
+   ]
+  },
+  {
+   "id": "cosse_batterie",
+   "num": 2,
+   "libelle": "Cosse de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par paire)",
+   "precision": "Borne + conique (Ø 19,5 mm en tête, la borne - Ø 17,9 mm), cosse à œillet sur goujon M6 à M8 ; modèle représenté : cosse + boulonnée avec cache",
+   "qte": "1",
+   "position": "Borne positive de la batterie",
+   "conseil": "Nettoyer bornes et cosses à la brosse, serrer sans excès (la borne en plomb se déforme), protéger à la graisse de vaseline.",
+   "associees": [
+    "batterie",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    110
+   ],
+   "geo": [
+    {
+     "call": "dc_cosse_positive();",
+     "mat": "demarrage_charge_plomb",
+     "label": "Cosse de borne + (collier, boulon, goujon)"
+    },
+    {
+     "call": "dc_cosse_capuchon();",
+     "mat": "demarrage_charge_gaine_rouge",
+     "explode": [
+      0,
+      0,
+      175
+     ],
+     "label": "Cache-borne rouge (vendu séparément)"
+    }
+   ],
+   "sous_familles": [
+    "Cosse à serrage par boulon",
+    "Cosse à serrage rapide",
+    "Cosse avec porte-fusible"
+   ]
+  },
+  {
+   "id": "cables_batterie",
+   "num": 3,
+   "libelle": "Câble de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Sections courantes 16 à 50 mm² selon cylindrée, cosses à œillet M6 à M10 ; modèle représenté : câble +, câble de charge et câble de masse",
+   "qte": "3 (1 de chaque)",
+   "position": "Batterie, démarreur, alternateur, masse caisse",
+   "conseil": "Contrôler la chute de tension au démarrage (< 0,5 V par câble) ; remplacer tout câble oxydé ou à gaine fendue.",
+   "associees": [
+    "cosse_batterie",
+    "capteur_batterie",
+    "demarreur",
+    "alternateur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dc_cable_positif();",
+     "mat": "demarrage_charge_gaine_rouge",
+     "label": "Câble + : batterie → démarreur (35 mm²)",
+     "explode": [
+      125,
+      -50,
+      0
+     ]
+    },
+    {
+     "call": "dc_cosses_positif();",
+     "mat": "demarrage_charge_cuivre",
+     "label": "Câble + : batterie → démarreur (35 mm²)",
+     "explode": [
+      125,
+      -50,
+      0
+     ]
+    },
+    {
+     "call": "dc_cable_alternateur();",
+     "mat": "demarrage_charge_gaine_rouge",
+     "label": "Câble de charge : alternateur → démarreur (16 mm²)",
+     "explode": [
+      -60,
+      -80,
+      -60
+     ]
+    },
+    {
+     "call": "dc_cosses_charge();",
+     "mat": "demarrage_charge_cuivre",
+     "label": "Câble de charge : alternateur → démarreur (16 mm²)",
+     "explode": [
+      -60,
+      -80,
+      -60
+     ]
+    },
+    {
+     "call": "dc_cable_negatif();",
+     "mat": "plastique_noir",
+     "label": "Câble de masse : capteur de batterie → caisse (35 mm²)",
+     "explode": [
+      -70,
+      -30,
+      0
+     ]
+    },
+    {
+     "call": "dc_cosses_masse();",
+     "mat": "demarrage_charge_cuivre",
+     "label": "Câble de masse : capteur de batterie → caisse (35 mm²)",
+     "explode": [
+      -70,
+      -30,
+      0
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Câble de batterie +",
+    "Câble ou tresse de masse",
+    "Câble de charge alternateur"
+   ]
+  },
+  {
+   "id": "bride_batterie",
+   "num": 4,
+   "libelle": "Fixation de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Fixation par le rebord bas du bac ou par le haut ; modèle représenté : bride de pied et vis M8",
+   "qte": "1 jeu",
+   "position": "Pied de la batterie, côté moteur",
+   "conseil": "Une batterie mal bridée se détériore par vibrations : toujours remonter la bride, serrer fermement sans déformer le bac.",
+   "associees": [
+    "batterie",
+    "support_batterie"
+   ],
+   "explode": [
+    0,
+    -75,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dc_bride();",
+     "mat": "acier_noir",
+     "label": "Bride de pied"
+    },
+    {
+     "call": "dc_bride_vis();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -75,
+      70
+     ],
+     "label": "Vis M8 et rondelle (fournies avec la bride)"
+    }
+   ],
+   "sous_familles": [
+    "Bride de pied (rebord du bac)",
+    "Barre supérieure à tiges filetées"
+   ]
+  },
+  {
+   "id": "batterie",
+   "num": 5,
+   "libelle": "Batterie de démarrage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers et distributeurs) ; reprise de l'ancienne batterie au recyclage ; déclaration au diagnostic selon le véhicule",
+   "precision": "12 V ; typiquement 40 à 95 Ah et 360 à 850 A (EN) en voiture particulière ; formats normalisés (L1 à L5, LB) ; polarité 0 la plus courante (bornes vers soi, + à droite) ; modèle représenté : AGM format L2 (242 × 175 × 190 mm), polarité 0",
+   "qte": "1",
+   "position": "Compartiment moteur, avant gauche",
+   "conseil": "Respecter technologie (AGM/EFB), capacité, format et polarité (0 = + à droite, bornes vers soi) ; sauvegarder la mémoire, débrancher le - en premier, rebrancher le + en premier.",
+   "associees": [
+    "support_batterie",
+    "bride_batterie",
+    "cosse_batterie",
+    "capteur_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dc_batterie_bac();",
+     "mat": "demarrage_charge_bac_batterie"
+    },
+    {
+     "call": "dc_batterie_couvercle();",
+     "mat": "demarrage_charge_bac_batterie"
+    },
+    {
+     "call": "dc_batterie_bouchons();",
+     "mat": "demarrage_charge_bouchons"
+    },
+    {
+     "call": "dc_batterie_poignee();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "dc_batterie_bornes();",
+     "mat": "demarrage_charge_plomb"
+    },
+    {
+     "call": "dc_batterie_etiquette();",
+     "mat": "demarrage_charge_etiquette"
+    },
+    {
+     "call": "dc_batterie_marquage();",
+     "mat": "demarrage_charge_marquage"
+    }
+   ],
+   "sous_familles": [
+    "Batterie conventionnelle (plomb-calcium)",
+    "Batterie EFB (Start & Stop)",
+    "Batterie AGM (Start & Stop, freinage récupératif)"
+   ]
+  },
+  {
+   "id": "support_batterie",
+   "num": 6,
+   "libelle": "Support de batterie",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "precision": "Bac moulé avec drains et pieds de fixation ; modèle représenté : bac polypropylène",
+   "qte": "1",
+   "position": "Sous la batterie",
+   "conseil": "Vérifier fissures et traces d'acide ; neutraliser au bicarbonate avant de reposer une batterie neuve.",
+   "associees": [
+    "batterie",
+    "bride_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "dc_support_batterie();",
+     "mat": "plastique_noir"
+    }
+   ],
+   "sous_familles": [
+    "Bac / support plastique",
+    "Console métallique"
+   ]
+  },
+  {
+   "id": "alternateur",
+   "num": 7,
+   "libelle": "Alternateur",
+   "vendable": true,
+   "canal": "Échange standard (reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur",
+   "precision": "14 V ; débit typiquement 90 à 180 A selon équipement (de 70 à plus de 200 A) ; modèle représenté : refroidi par air, 2 pattes, borne B+ et connecteur 2 voies",
+   "qte": "1",
+   "position": "Façade accessoires, côté distribution",
+   "conseil": "Tester la charge avant remplacement (13,8 à 14,8 V usuel) ; utiliser la poulie et le régulateur prévus pour la référence ; remplacer la courroie d'accessoires et vérifier son galet tendeur.",
+   "associees": [
+    "poulie_alternateur",
+    "regulateur_alternateur",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dc_alt_carter();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "dc_alt_stator();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "dc_alt_bplus();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Alternateur refroidi par air",
+    "Alternateur refroidi par eau",
+    "Alterno-démarreur (Start & Stop)"
+   ]
+  },
+  {
+   "id": "poulie_alternateur",
+   "num": 8,
+   "libelle": "Poulie roue libre, alternateur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans certains kits de courroie)",
+   "precision": "Poulie à 5 à 7 nervures (profil PK), Ø 50 à 60 mm courant ; modèle représenté : poulie roue libre 6 nervures avec cache",
+   "qte": "1",
+   "position": "Bout d'arbre de l'alternateur",
+   "conseil": "Contrôler la roue libre (blocage dans un sens) à chaque changement de courroie ; dépose et repose à l'outil cannelé, au couple du constructeur, cache neuf.",
+   "associees": [
+    "alternateur"
+   ],
+   "explode": [
+    0,
+    -110,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dc_poulie_alternateur();",
+     "mat": "acier",
+     "label": "Poulie roue libre"
+    },
+    {
+     "call": "dc_poulie_alternateur_cache();",
+     "mat": "plastique_noir",
+     "label": "Cache de protection (fourni avec la poulie)"
+    }
+   ],
+   "sous_familles": [
+    "Poulie fixe",
+    "Poulie roue libre (débrayable)",
+    "Poulie débrayable amortie (découpleur)"
+   ]
+  },
+  {
+   "id": "regulateur_alternateur",
+   "num": 9,
+   "libelle": "Régulateur d'alternateur",
+   "vendable": true,
+   "canal": "Rechange indépendante (régulateur ou porte-balais seul), ou alternateur complet",
+   "precision": "Régulateur 14 V monté à l'arrière, porte-balais et balais carbone ; modèle représenté : régulateur multifonction avec porte-balais",
+   "qte": "1",
+   "position": "Arrière de l'alternateur",
+   "conseil": "Contrôler la longueur des balais (souvent 5 mm au moins, selon le fabricant) et l'état des bagues ; vérifier la tension de charge après remplacement.",
+   "associees": [
+    "alternateur"
+   ],
+   "explode": [
+    0,
+    40,
+    190
+   ],
+   "geo": [
+    {
+     "call": "dc_regulateur();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "dc_regulateur_radiateur();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "dc_regulateur_balais();",
+     "mat": "demarrage_charge_carbone"
+    }
+   ],
+   "sous_familles": [
+    "Régulateur avec porte-balais intégré",
+    "Régulateur piloté par le calculateur (LIN)"
+   ]
+  },
+  {
+   "id": "demarreur",
+   "num": 10,
+   "libelle": "Démarreur",
+   "vendable": true,
+   "canal": "Échange standard (reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur",
+   "precision": "12 V ; typiquement 0,8 à 2,2 kW en voiture particulière ; fixation 2 ou 3 trous sur le carter d'embrayage ; modèle représenté : démarreur à prise directe, fixation 2 trous",
+   "qte": "1",
+   "position": "Carter d'embrayage, arrière moteur",
+   "conseil": "Contrôler batterie et câbles avant de condamner le démarreur ; vérifier la couronne de volant.",
+   "associees": [
+    "contacteur_demarreur",
+    "lanceur_demarreur",
+    "cables_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    -100
+   ],
+   "geo": [
+    {
+     "call": "dc_demarreur();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "dc_demarreur_nez();",
+     "mat": "alu_fonderie"
+    }
+   ],
+   "sous_familles": [
+    "Démarreur à prise directe",
+    "Démarreur à réducteur",
+    "Démarreur renforcé Start & Stop"
+   ]
+  },
+  {
+   "id": "contacteur_demarreur",
+   "num": 11,
+   "libelle": "Contacteur de démarreur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce de réparation), ou démarreur complet",
+   "precision": "Solénoïde 12 V, bornes 30 (batterie), 45 (moteur) et 50 (commande)",
+   "qte": "1",
+   "position": "Sur le démarreur",
+   "conseil": "Serrer les écrous de bornes au couple indiqué, sans tourner les goujons ; changer le contacteur si les contacts sont brûlés.",
+   "associees": [
+    "demarreur",
+    "lanceur_demarreur"
+   ],
+   "explode": [
+    0,
+    0,
+    -10
+   ],
+   "geo": [
+    {
+     "call": "dc_contacteur();",
+     "mat": "acier"
+    },
+    {
+     "call": "dc_contacteur_couvercle();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "dc_contacteur_tresse();",
+     "mat": "demarrage_charge_cuivre"
+    }
+   ],
+   "sous_familles": [
+    "Contacteur seul",
+    "Contacteur avec bobine de maintien"
+   ]
+  },
+  {
+   "id": "lanceur_demarreur",
+   "num": 12,
+   "libelle": "Lanceur de démarreur",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce de réparation), ou démarreur complet",
+   "precision": "Pignon de 8 à 13 dents selon couronne (9 à 11 le plus souvent) avec roue libre ; modèle représenté : 10 dents",
+   "qte": "1",
+   "position": "Nez du démarreur",
+   "conseil": "Remplacer si la roue libre patine ou si les dents sont matées ; contrôler alors la couronne de volant.",
+   "associees": [
+    "demarreur",
+    "contacteur_demarreur"
+   ],
+   "explode": [
+    0,
+    -140,
+    -100
+   ],
+   "geo": [
+    {
+     "call": "dc_lanceur();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Lanceur à roue libre à rouleaux",
+    "Lanceur pour démarreur à réducteur"
+   ]
+  }
+ ]
+}

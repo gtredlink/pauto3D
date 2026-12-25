@@ -1,0 +1,776 @@
+{
+ "id": "courroie_accessoires",
+ "titre": "Courroie d'accessoires",
+ "scad": "courroie_accessoires.scad",
+ "camera": [
+  -1,
+  -0.8,
+  0.42
+ ],
+ "materiaux": {
+  "courroie_accessoires_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "courroie_accessoires_cuivre": {
+   "color": [
+    0.8,
+    0.45,
+    0.24
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "courroie_accessoires_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.42,
+   "matiere": "plastique"
+  },
+  "courroie_accessoires_tole": {
+   "color": [
+    0.36,
+    0.37,
+    0.39
+   ],
+   "metalness": 1.0,
+   "roughness": 0.42
+  },
+  "courroie_accessoires_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.18
+  }
+ },
+ "pieces": [
+  {
+   "id": "courroie_poly_v",
+   "num": 1,
+   "libelle": "Courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante (courroie seule ou kit)",
+   "sous_familles": [
+    "Courroie seule, 3 à 8 nervures (profil PK)",
+    "Courroie élastique (sans tendeur)",
+    "Courroie double face",
+    "Kit courroie et galets",
+    "Kit courroie, galets et pompe à eau"
+   ],
+   "precision": "Désignation : nombre de nervures, profil PK, longueur en mm ; pas de 3,56 mm. Modèle représenté : 6PK1080 (6 nervures, 1 080 mm)",
+   "qte": "1",
+   "position": "Façade accessoires, côté distribution",
+   "conseil": "Courroie, galet tendeur et galet enrouleur s'usent ensemble : les remplacer ensemble (kit courroie d'accessoires, avec vis ; certains kits ajoutent la poulie roue libre d'alternateur). Relever le trajet et le sens de marche avant la dépose, détendre au carré du tendeur. Vérifier que les six nervures sont bien dans les gorges. Remplacer si la courroie est craquelée, si des nervures manquent ou si elle siffle.",
+   "associees": [
+    "galet_tendeur",
+    "galet_enrouleur",
+    "poulie_alternateur"
+   ],
+   "explode": [
+    -210,
+    215,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ca_courroie();",
+     "mat": "caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "galet_tendeur",
+   "num": 2,
+   "libelle": "Galet tendeur, courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Tendeur automatique à bras et ressort",
+    "Tendeur hydraulique",
+    "Tendeur manuel",
+    "Galet seul"
+   ],
+   "precision": "Automatique à ressort le plus souvent, avec vis. Modèle représenté : bras en aluminium, ressort de torsion, galet lisse en acier Ø 70 × 27 mm",
+   "qte": "1",
+   "position": "Sur le brin mou, entre vilebrequin et alternateur, appuyé sur le dos de la courroie",
+   "conseil": "L'index de tension doit rester dans la plage marquée. Remplacer avec la courroie si le galet grogne ou si le bras bat au ralenti. Détendre au carré de manœuvre, jamais en faisant levier sur le galet.",
+   "associees": [
+    "courroie_poly_v",
+    "amortisseur_tendeur",
+    "galet_enrouleur"
+   ],
+   "explode": [
+    -95,
+    0,
+    10
+   ],
+   "geo": [
+    {
+     "call": "ca_tendeur_piste();",
+     "mat": "acier",
+     "label": "Galet et roulement",
+     "explode": [
+      -150,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_roulement();",
+     "mat": "acier_poli",
+     "label": "Galet et roulement",
+     "explode": [
+      -150,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_joints();",
+     "mat": "caoutchouc",
+     "label": "Galet et roulement",
+     "explode": [
+      -150,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_cache();",
+     "mat": "courroie_accessoires_plastique",
+     "label": "Cache et vis du galet",
+     "explode": [
+      -205,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_vis();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Cache et vis du galet",
+     "explode": [
+      -180,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_bras();",
+     "mat": "alu_fonderie",
+     "label": "Bras",
+     "explode": [
+      -95,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_vis_pivot();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Vis de pivot",
+     "explode": [
+      -150,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_ressort();",
+     "mat": "acier_noir",
+     "label": "Ressort de torsion",
+     "explode": [
+      -60,
+      0,
+      10
+     ]
+    },
+    {
+     "call": "ca_tendeur_socle();",
+     "mat": "alu_fonderie",
+     "label": "Socle",
+     "explode": [
+      -30,
+      0,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amortisseur_tendeur",
+   "num": 3,
+   "libelle": "Amortisseur de vibrations, courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Vérin hydraulique seul",
+    "Tendeur complet avec vérin"
+   ],
+   "precision": "Monté sur certains moteurs seulement. Modèle représenté : entraxe 93 mm, vis M6",
+   "qte": "1",
+   "position": "Entre le bras du tendeur et le support d'accessoires",
+   "conseil": "Un amortisseur usé laisse battre le bras et la courroie, et peut provoquer de faux défauts de ratés d'allumage. Remplacer en cas de fuite d'huile ou de jeu dans les œils, en même temps que le galet tendeur. Respecter le sens de montage (corps vers le support).",
+   "associees": [
+    "galet_tendeur",
+    "courroie_poly_v"
+   ],
+   "explode": [
+    -105,
+    -42,
+    -28
+   ],
+   "geo": [
+    {
+     "call": "ca_amortisseur_corps();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "ca_amortisseur_tige();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "ca_amortisseur_oeil();",
+     "mat": "courroie_accessoires_zingue"
+    },
+    {
+     "call": "ca_amortisseur_soufflet();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ca_amortisseur_bagues();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ca_amortisseur_vis();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Vis et entretoises",
+     "explode": [
+      -140,
+      -42,
+      -28
+     ]
+    }
+   ]
+  },
+  {
+   "id": "galet_enrouleur",
+   "num": 4,
+   "libelle": "Poulie renvoi/transmission, courroie trapézoïdale à nervures",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Galet lisse (appui sur le dos)",
+    "Galet rainuré (appui côté nervures)",
+    "Plastique ou acier"
+   ],
+   "precision": "Lisse ou rainuré, avec vis et cache. Modèle représenté : lisse, en plastique, Ø 70 × 27 mm",
+   "qte": "1",
+   "position": "Entre alternateur et compresseur, appuyé sur le dos de la courroie",
+   "conseil": "Faire tourner à la main courroie déposée : point dur, bruit ou jeu imposent le remplacement. Vis neuve, cache remis en place.",
+   "associees": [
+    "courroie_poly_v",
+    "galet_tendeur"
+   ],
+   "explode": [
+    -70,
+    -60,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ca_enrouleur_piste();",
+     "mat": "courroie_accessoires_plastique",
+     "label": "Galet et roulement"
+    },
+    {
+     "call": "ca_enrouleur_roulement();",
+     "mat": "acier_poli",
+     "label": "Galet et roulement"
+    },
+    {
+     "call": "ca_enrouleur_joints();",
+     "mat": "caoutchouc",
+     "label": "Galet et roulement"
+    },
+    {
+     "call": "ca_enrouleur_cache();",
+     "mat": "courroie_accessoires_plastique",
+     "label": "Cache et vis",
+     "explode": [
+      -135,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "ca_enrouleur_vis();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Cache et vis",
+     "explode": [
+      -105,
+      -60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poulie_damper",
+   "num": 5,
+   "libelle": "Poulie de vilebrequin (damper)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Poulie avec amortisseur de torsion (jante découplée)",
+    "Poulie à double découplage",
+    "Poulie rigide",
+    "Poulie avec vis fournies"
+   ],
+   "precision": "Jante découplée du moyeu par un anneau de caoutchouc, profil PK. Modèle représenté : Ø 145 mm, 6 nervures",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Contrôler l'anneau de caoutchouc : craquelures, gonflement ou décalage de la jante sur le moyeu imposent le remplacement. Bloquer le vilebrequin avec l'outil de maintien pour le desserrage.",
+   "associees": [
+    "vis_poulie",
+    "courroie_poly_v"
+   ],
+   "explode": [
+    -80,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ca_damper_couronne();",
+     "mat": "courroie_accessoires_tole"
+    },
+    {
+     "call": "ca_damper_caoutchouc();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ca_damper_moyeu();",
+     "mat": "acier_forge"
+    }
+   ]
+  },
+  {
+   "id": "vis_poulie",
+   "num": 6,
+   "libelle": "Vis de poulie de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou avec la poulie) ou réseau constructeur",
+   "sous_familles": [
+    "Vis seule",
+    "Jeu de vis (poulie à plusieurs vis)",
+    "Vis fournie avec la poulie"
+   ],
+   "precision": "Vis centrale unique ou plusieurs vis. Modèle représenté : M14 × 1,5, tête H 24 à rondelle",
+   "qte": "1",
+   "position": "Centre de la poulie damper",
+   "conseil": "À remplacer à chaque dépose quand elle est serrée à l'angle ; couple et angle du constructeur. Ne pas immobiliser le moteur par la courroie de distribution pour la desserrer.",
+   "associees": [
+    "poulie_damper"
+   ],
+   "explode": [
+    -135,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ca_boulon_poulie();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "poulie_alternateur",
+   "num": 7,
+   "libelle": "Poulie roue libre, alternateur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans certains kits)",
+   "sous_familles": [
+    "Poulie roue libre (débrayable)",
+    "Poulie roue libre amortie (découpleur)",
+    "Poulie fixe"
+   ],
+   "precision": "Roue libre, découpleur ou poulie fixe, avec cache ; ces types ne sont pas interchangeables. Modèle représenté : roue libre à galets, Ø 55 mm, 6 nervures, moyeu à 33 cannelures",
+   "qte": "1",
+   "position": "Arbre d'alternateur",
+   "conseil": "Contrôle moteur arrêté, cache déposé, avec la douille cannelée : l'arbre doit tourner librement dans un sens et être entraîné dans l'autre. Moteur coupé, l'alternateur doit ralentir puis s'arrêter seul. Serrage au couple du constructeur, cache neuf. Remplacer la poulie en même temps qu'un alternateur neuf.",
+   "associees": [
+    "courroie_poly_v",
+    "alternateur"
+   ],
+   "explode": [
+    -120,
+    -60,
+    70
+   ],
+   "geo": [
+    {
+     "call": "ca_roue_libre_jante();",
+     "mat": "acier",
+     "label": "Jante à six nervures",
+     "explode": [
+      -140,
+      -60,
+      70
+     ]
+    },
+    {
+     "call": "ca_roue_libre_galets();",
+     "mat": "acier_poli",
+     "label": "Galets de roue libre et cage",
+     "explode": [
+      -90,
+      -60,
+      70
+     ]
+    },
+    {
+     "call": "ca_roue_libre_cage();",
+     "mat": "courroie_accessoires_plastique",
+     "label": "Galets de roue libre et cage",
+     "explode": [
+      -90,
+      -60,
+      70
+     ]
+    },
+    {
+     "call": "ca_roue_libre_moyeu();",
+     "mat": "acier",
+     "label": "Moyeu cannelé",
+     "explode": [
+      -45,
+      -60,
+      70
+     ]
+    },
+    {
+     "call": "ca_alternateur_cache();",
+     "mat": "courroie_accessoires_plastique",
+     "label": "Cache de poulie (fourni)",
+     "explode": [
+      -185,
+      -60,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embrayage_clim",
+   "num": 8,
+   "libelle": "Embrayage magnétique, compresseur de climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (complet ou en éléments) ; sinon compresseur complet",
+   "sous_familles": [
+    "Embrayage complet",
+    "Poulie avec roulement",
+    "Plateau d'entraînement",
+    "Bobine seule",
+    "Poulie sans embrayage, à limiteur de couple (compresseur à cylindrée variable piloté)"
+   ],
+   "precision": "Poulie, plateau et bobine 12 V ; absent sur les compresseurs pilotés sans embrayage. Modèle représenté : poulie Ø 113 mm, 6 nervures",
+   "qte": "1",
+   "position": "Nez du compresseur de climatisation",
+   "conseil": "Contrôler l'entrefer entre plateau et poulie (quelques dixièmes de millimètre, valeur du constructeur) et le bruit du roulement. Se remplace sans ouvrir le circuit de fluide frigorigène.",
+   "associees": [
+    "courroie_poly_v",
+    "compresseur"
+   ],
+   "explode": [
+    -110,
+    -60,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "ca_clim() cl_embrayage_bobine();",
+     "mat": "courroie_accessoires_tole",
+     "label": "Bobine électromagnétique et connecteur",
+     "explode": [
+      -50,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_bobine_fil();",
+     "mat": "courroie_accessoires_cuivre",
+     "label": "Bobine électromagnétique et connecteur",
+     "explode": [
+      -50,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_connecteur();",
+     "mat": "climatisation_connecteur",
+     "label": "Bobine électromagnétique et connecteur",
+     "explode": [
+      -50,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_poulie();",
+     "mat": "climatisation_bobine",
+     "label": "Poulie à roulement",
+     "explode": [
+      -105,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_piste();",
+     "mat": "climatisation_usine",
+     "label": "Poulie à roulement",
+     "explode": [
+      -105,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_roulement();",
+     "mat": "climatisation_inox",
+     "label": "Poulie à roulement",
+     "explode": [
+      -105,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_flasques();",
+     "mat": "caoutchouc",
+     "label": "Poulie à roulement",
+     "explode": [
+      -105,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_plateau();",
+     "mat": "acier",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      -155,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_moyeu();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      -155,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_tampons();",
+     "mat": "caoutchouc",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      -155,
+      -60,
+      -60
+     ]
+    },
+    {
+     "call": "ca_clim() cl_embrayage_ecrou();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Plateau d'entraînement et moyeu",
+     "explode": [
+      -190,
+      -60,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alternateur",
+   "num": 9,
+   "libelle": "Alternateur",
+   "vendable": false,
+   "precision": "Présenté en contexte, complet : paliers ajourés, stator, borne et connecteur ; voir la vue Démarrage et charge",
+   "position": "Face avant du moteur, en haut",
+   "associees": [
+    "poulie_alternateur"
+   ],
+   "explode": [
+    0,
+    -60,
+    70
+   ],
+   "geo": [
+    {
+     "call": "ca_al_palier_avant();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "ca_al_palier_arriere();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "ca_al_stator();",
+     "mat": "courroie_accessoires_tole"
+    },
+    {
+     "call": "ca_al_bobinage();",
+     "mat": "courroie_accessoires_cuivre"
+    },
+    {
+     "call": "ca_al_rotor();",
+     "mat": "acier_noir"
+    },
+    {
+     "call": "ca_al_capot();",
+     "mat": "courroie_accessoires_plastique"
+    },
+    {
+     "call": "ca_al_borne();",
+     "mat": "courroie_accessoires_zingue"
+    },
+    {
+     "call": "ca_al_arbre();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "ca_al_roulement();",
+     "mat": "acier"
+    },
+    {
+     "call": "ca_al_tirants();",
+     "mat": "courroie_accessoires_zingue"
+    }
+   ]
+  },
+  {
+   "id": "compresseur",
+   "num": 10,
+   "libelle": "Compresseur, climatisation",
+   "vendable": false,
+   "precision": "Présenté en contexte ; voir la vue Circuit de climatisation",
+   "position": "Face avant du moteur, en bas, sur son support",
+   "associees": [
+    "embrayage_clim"
+   ],
+   "explode": [
+    0,
+    -60,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "ca_clim() cl_compresseur_corps();",
+     "mat": "alu_fonderie"
+    },
+    {
+     "call": "ca_clim() cl_compresseur_raccords();",
+     "mat": "climatisation_usine"
+    },
+    {
+     "call": "ca_clim() cl_compresseur_vis();",
+     "mat": "climatisation_zingue"
+    }
+   ]
+  },
+  {
+   "id": "support_accessoires",
+   "num": 11,
+   "libelle": "Support d'accessoires et moteur",
+   "vendable": false,
+   "precision": "Pièces de contexte : support en aluminium coulé de l'alternateur, du compresseur, du tendeur et du galet, nez de vilebrequin, bloc-cylindres",
+   "position": "Face avant du moteur, côté distribution",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ca_support_bras();",
+     "mat": "alu_fonderie",
+     "label": "Support d'accessoires"
+    },
+    {
+     "call": "ca_support_semelle();",
+     "mat": "alu_fonderie",
+     "label": "Support d'accessoires"
+    },
+    {
+     "call": "ca_support_nervures();",
+     "mat": "alu_fonderie",
+     "label": "Support d'accessoires"
+    },
+    {
+     "call": "ca_support_vis();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Support d'accessoires"
+    },
+    {
+     "call": "ca_alternateur_vis();",
+     "mat": "courroie_accessoires_zingue",
+     "label": "Vis d'alternateur",
+     "explode": [
+      -45,
+      -60,
+      70
+     ]
+    },
+    {
+     "call": "ca_nez_vilebrequin();",
+     "mat": "acier_poli",
+     "label": "Nez de vilebrequin"
+    },
+    {
+     "call": "ca_clavette();",
+     "mat": "acier",
+     "label": "Nez de vilebrequin"
+    },
+    {
+     "call": "ca_ctx_bloc();",
+     "mat": "courroie_accessoires_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "ca_ctx_carter();",
+     "mat": "courroie_accessoires_contexte",
+     "label": "Moteur"
+    },
+    {
+     "call": "ca_ctx_joint();",
+     "mat": "caoutchouc",
+     "label": "Moteur"
+    }
+   ]
+  }
+ ]
+}

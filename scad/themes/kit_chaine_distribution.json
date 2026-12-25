@@ -1,0 +1,724 @@
+{
+ "id": "kit_chaine_distribution",
+ "titre": "Kit de chaîne de distribution",
+ "scad": "kit_chaine_distribution.scad",
+ "camera": [
+  -0.94,
+  -0.72,
+  0.33
+ ],
+ "materiaux": {
+  "kit_chaine_distribution_polyamide": {
+   "color": [
+    0.72,
+    0.55,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "kit_chaine_distribution_support": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "kit_chaine_distribution_alu": {
+   "color": [
+    0.76,
+    0.77,
+    0.78
+   ],
+   "metalness": 0.9,
+   "roughness": 0.52
+  },
+  "kit_chaine_distribution_plaque": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.95,
+   "roughness": 0.34
+  },
+  "kit_chaine_distribution_fritte": {
+   "color": [
+    0.5,
+    0.49,
+    0.47
+   ],
+   "metalness": 0.9,
+   "roughness": 0.42
+  },
+  "kit_chaine_distribution_phosphate": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "kit_chaine_distribution_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "kit_chaine_distribution_maillon": {
+   "color": [
+    0.95,
+    0.5,
+    0.08
+   ],
+   "metalness": 0.35,
+   "roughness": 0.4
+  },
+  "kit_chaine_distribution_marquage": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "kit_chaine_distribution_fkm": {
+   "color": [
+    0.3,
+    0.13,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "kit_chaine_distribution_joint": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "kit_chaine_distribution_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.2
+  }
+ },
+ "pieces": [
+  {
+   "id": "carter_chaine",
+   "num": 1,
+   "libelle": "Carter de distribution",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Carter aluminium complet",
+    "Couvercle ou trappe de visite",
+    "Carter avec pompe à huile intégrée"
+   ],
+   "precision": "Carter de chaîne en aluminium coulé, bride vissée sur le bloc et la culasse (14 à 20 vis selon moteur), logement de la bague d'étanchéité de vilebrequin. Modèle représenté : 15 vis, bossages du support moteur et ouverture pour l'électro-aimant du déphaseur",
+   "qte": "1",
+   "position": "Façade côté distribution",
+   "conseil": "Déposer la poulie de vilebrequin et les accessoires avant le carter. Nettoyer les plans de joint sans les rayer ; remonter avec un joint ou un cordon de pâte neuf selon le moteur et serrer les vis dans l'ordre prescrit.",
+   "associees": [
+    "joint_carter",
+    "spi_vilebrequin",
+    "tendeur"
+   ],
+   "explode": [
+    -715,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_carter();",
+     "mat": "kit_chaine_distribution_alu",
+     "label": "Carter"
+    },
+    {
+     "call": "kcd_carter_vis();",
+     "mat": "kit_chaine_distribution_zingue",
+     "label": "Vis de carter (15)",
+     "explode": [
+      -770,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spi_vilebrequin",
+   "num": 2,
+   "libelle": "Bague d'étanchéité, vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans certains kits) ou réseau constructeur",
+   "sous_familles": [
+    "Lèvre PTFE (montage à sec)",
+    "Lèvre élastomère à ressort",
+    "Bague avec support"
+   ],
+   "precision": "Côté distribution, Ø intérieur 35 à 50 mm selon moteur, lèvre FKM ou PTFE ; modèle représenté : Ø 38 × 60 × 8 mm",
+   "qte": "1",
+   "position": "Dans le carter de chaîne, sur le nez de vilebrequin",
+   "conseil": "À remplacer à chaque dépose du carter. Monter au tampon, bien d'équerre ; un joint à lèvre PTFE se monte à sec avec sa douille de protection.",
+   "associees": [
+    "carter_chaine"
+   ],
+   "explode": [
+    -805,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_spi_vilebrequin();",
+     "mat": "kit_chaine_distribution_fkm"
+    },
+    {
+     "call": "kcd_spi_ressort();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "joint_carter",
+   "num": 3,
+   "libelle": "Joint, carter de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Joint plat caoutchouc-métal ou cordon de pâte silicone selon le moteur ; modèle représenté : joint plat",
+   "sous_familles": [
+    "Joint plat (caoutchouc-métal ou papier)",
+    "Pâte d'étanchéité seule (selon moteur)"
+   ],
+   "qte": "1",
+   "position": "Entre le carter de chaîne et le bloc",
+   "conseil": "Ne jamais réutiliser. Avec une pâte : cordon continu et régulier, montage dans le temps indiqué par le fabricant ; l'excédent ne doit pas tomber dans le carter d'huile.",
+   "associees": [
+    "carter_chaine"
+   ],
+   "explode": [
+    -540,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_joint_carter();",
+     "mat": "joint_metal"
+    },
+    {
+     "call": "kcd_joint_cordon();",
+     "mat": "kit_chaine_distribution_joint"
+    }
+   ]
+  },
+  {
+   "id": "vis_pignon_aac",
+   "num": 4,
+   "libelle": "Vis de pignon d'arbre à cames",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante, souvent dans le kit",
+   "sous_familles": [
+    "Vis à embase",
+    "Vis creuse de commande du déphaseur",
+    "Vis à serrage angulaire (usage unique)"
+   ],
+   "precision": "M10 à M14 ; vis creuse de commande à l'admission (déphaseur), vis à embase à l'échappement",
+   "qte": "2",
+   "position": "Centre des pignons d'arbres à cames",
+   "conseil": "Vis souvent à usage unique (serrage couple + angle). Tenir l'arbre par son six-pans ou l'outil de maintien, jamais par la chaîne ni par la pige de calage.",
+   "associees": [
+    "pignons_aac"
+   ],
+   "explode": [
+    -275,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_vis_adm();",
+     "mat": "kit_chaine_distribution_phosphate",
+     "label": "Admission : vis creuse de commande du déphaseur"
+    },
+    {
+     "call": "kcd_vis_adm_tiroir();",
+     "mat": "acier_poli",
+     "label": "Admission : vis creuse de commande du déphaseur"
+    },
+    {
+     "call": "kcd_vis_ech();",
+     "mat": "kit_chaine_distribution_phosphate",
+     "label": "Échappement : vis à embase"
+    }
+   ]
+  },
+  {
+   "id": "tendeur",
+   "num": 5,
+   "libelle": "Tendeur, chaîne de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit) ou réseau constructeur",
+   "precision": "Hydraulique, alimenté par l'huile moteur, avec clapet anti-retour et cliquet ; course 10 à 20 mm. Modèle représenté : tendeur fixé au bloc par deux vis, piston Ø 14 mm à gorges retenu par un jonc",
+   "sous_familles": [
+    "Hydraulique (pression d'huile moteur)",
+    "Mécanique à ressort et cliquet"
+   ],
+   "qte": "1",
+   "position": "Vissé sur le bloc, piston en appui sur le patin tendeur (brin mou)",
+   "conseil": "Un bruit de chaîne de quelques secondes au démarrage à froid oriente vers le tendeur (clapet, fuite interne) ou une chaîne allongée. Remplacer avec la chaîne ; garder le piston rentré et verrouillé (jonc ou goupille) jusqu'à ce que la chaîne et les patins soient en place, puis le libérer. Un piston sorti de son corps impose de remplacer le tendeur.",
+   "associees": [
+    "patins_guides",
+    "chaine_distribution"
+   ],
+   "explode": [
+    -235,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_tendeur_corps();",
+     "mat": "kit_chaine_distribution_alu",
+     "label": "Corps"
+    },
+    {
+     "call": "kcd_tendeur_piston();",
+     "mat": "acier",
+     "label": "Piston à gorges de cliquet",
+     "explode": [
+      -235,
+      -62,
+      1.8
+     ]
+    },
+    {
+     "call": "kcd_tendeur_ressort();",
+     "mat": "acier_poli",
+     "label": "Ressort",
+     "explode": [
+      -235,
+      -31,
+      0.9
+     ]
+    },
+    {
+     "call": "kcd_tendeur_jonc();",
+     "mat": "kit_chaine_distribution_zingue",
+     "label": "Jonc de cliquet (retient le piston)",
+     "explode": [
+      -235,
+      -31,
+      16
+     ]
+    },
+    {
+     "call": "kcd_tendeur_vis();",
+     "mat": "kit_chaine_distribution_zingue",
+     "label": "Vis de fixation (2)",
+     "explode": [
+      -285,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patins_guides",
+   "num": 6,
+   "libelle": "Glissière, chaîne de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent dans le kit) ou réseau constructeur",
+   "sous_familles": [
+    "Patin tendeur",
+    "Guide fixe",
+    "Guide supérieur",
+    "Jeu complet avec vis et axes"
+   ],
+   "precision": "Semelle en polyamide sur support nervuré en polyamide renforcé ou en métal ; rayon de quelques centaines de millimètres. Modèle représenté : patin tendeur articulé, guide fixe à deux vis et guide supérieur",
+   "qte": "1 jeu (3 éléments) avec vis et axe de pivot",
+   "position": "Le long des brins de chaîne",
+   "conseil": "Remplacer avec la chaîne : une rainure profonde ou des morceaux de patin dans le carter d'huile signalent une chaîne détendue. Nettoyer la crépine si des débris sont tombés.",
+   "associees": [
+    "chaine_distribution",
+    "tendeur"
+   ],
+   "explode": [
+    -125,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_patin_support();",
+     "mat": "kit_chaine_distribution_support",
+     "label": "Patin tendeur (articulé en haut)"
+    },
+    {
+     "call": "kcd_patin_semelle();",
+     "mat": "kit_chaine_distribution_polyamide",
+     "label": "Patin tendeur (articulé en haut)"
+    },
+    {
+     "call": "kcd_guide_support();",
+     "mat": "kit_chaine_distribution_support",
+     "label": "Guide fixe (brin tendu)"
+    },
+    {
+     "call": "kcd_guide_semelle();",
+     "mat": "kit_chaine_distribution_polyamide",
+     "label": "Guide fixe (brin tendu)"
+    },
+    {
+     "call": "kcd_sup_support();",
+     "mat": "kit_chaine_distribution_support",
+     "label": "Guide supérieur (entre les arbres à cames)"
+    },
+    {
+     "call": "kcd_sup_semelle();",
+     "mat": "kit_chaine_distribution_polyamide",
+     "label": "Guide supérieur (entre les arbres à cames)"
+    },
+    {
+     "call": "kcd_patins_vis();",
+     "mat": "kit_chaine_distribution_zingue",
+     "label": "Vis et axe de pivot",
+     "explode": [
+      -180,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chaine_distribution",
+   "num": 7,
+   "libelle": "Chaîne de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (chaîne seule, kit, ou kit avec déphaseurs) ou réseau constructeur",
+   "precision": "Pas 8 ou 9,525 mm (3/8\") selon moteur, 120 à 180 maillons ; modèle représenté : chaîne simple à rouleaux, pas 8 mm, 132 maillons, dont trois maillons colorés à placer face aux repères des pignons",
+   "sous_familles": [
+    "Simple à rouleaux",
+    "Double à rouleaux",
+    "À maillons silencieux (dents inversées)"
+   ],
+   "qte": "1",
+   "position": "Entre vilebrequin et arbres à cames",
+   "conseil": "Se remplace en kit avec le tendeur, les patins et guides, et souvent les pignons (le déphaseur est généralement vendu à part). Une chaîne allongée décale le calage : défaut de corrélation arbre à cames / vilebrequin mémorisé par le calculateur, bruit à froid. Caler moteur et arbres avec les piges avant dépose. À la pose, aligner chaque maillon coloré avec le repère de son pignon ; après quelques tours de moteur, ces maillons ne sont plus en face, c'est normal. Vidanges régulières avec l'huile préconisée : la qualité d'huile conditionne l'usure de la chaîne.",
+   "associees": [
+    "tendeur",
+    "patins_guides",
+    "pignons_aac",
+    "pignon_vilebrequin"
+   ],
+   "explode": [
+    -395,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_chaine_distribution(0);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_distribution(1);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_distribution(2);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_distribution(3);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_distribution(4);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_distribution(5);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_maillon_calage(0);",
+     "mat": "kit_chaine_distribution_maillon",
+     "label": "Maillons de calage colorés (3)"
+    },
+    {
+     "call": "kcd_maillon_calage(1);",
+     "mat": "kit_chaine_distribution_maillon",
+     "label": "Maillons de calage colorés (3)"
+    },
+    {
+     "call": "kcd_maillon_calage(2);",
+     "mat": "kit_chaine_distribution_maillon",
+     "label": "Maillons de calage colorés (3)"
+    }
+   ]
+  },
+  {
+   "id": "pignons_aac",
+   "num": 8,
+   "libelle": "Pignon d'arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (pignon dans le kit, déphaseur souvent à part) ou réseau constructeur",
+   "precision": "36 à 44 dents selon moteur, rapport 2:1 avec le vilebrequin ; modèle représenté : 40 dents, Ø 107 mm",
+   "sous_familles": [
+    "Pignon fixe",
+    "Déphaseur / variateur de calage d'arbre à cames"
+   ],
+   "qte": "2 (admission, échappement)",
+   "position": "Bout des arbres à cames",
+   "conseil": "Contrôler l'usure des dents : une chaîne neuve sur des pignons usés s'allonge vite. Le déphaseur se contrôle au diagnostic (écart de calage) et se monte arbre pigé, vis neuve.",
+   "associees": [
+    "chaine_distribution",
+    "vis_pignon_aac"
+   ],
+   "explode": [
+    -190,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_deph_jante();",
+     "mat": "kit_chaine_distribution_fritte",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_deph_stator();",
+     "mat": "kit_chaine_distribution_fritte",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_deph_couvercle();",
+     "mat": "acier",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_deph_rotor();",
+     "mat": "kit_chaine_distribution_phosphate",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_deph_vis();",
+     "mat": "kit_chaine_distribution_phosphate",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_deph_repere();",
+     "mat": "kit_chaine_distribution_marquage",
+     "label": "Admission : déphaseur à palettes avec pignon"
+    },
+    {
+     "call": "kcd_ech_jante();",
+     "mat": "kit_chaine_distribution_fritte",
+     "label": "Échappement : pignon fixe"
+    },
+    {
+     "call": "kcd_ech_voile();",
+     "mat": "kit_chaine_distribution_fritte",
+     "label": "Échappement : pignon fixe"
+    },
+    {
+     "call": "kcd_ech_repere();",
+     "mat": "kit_chaine_distribution_marquage",
+     "label": "Échappement : pignon fixe"
+    }
+   ]
+  },
+  {
+   "id": "pignon_vilebrequin",
+   "num": 9,
+   "libelle": "Pignon de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent dans le kit) ou réseau constructeur",
+   "sous_familles": [
+    "Pignon simple (distribution)",
+    "Pignon double (distribution et pompe à huile)",
+    "À clavette ou à moyeu lisse"
+   ],
+   "precision": "Simple ou double, à clavette ou à moyeu lisse selon moteur. Modèle représenté : double, 20 dents pour la distribution et 20 dents pour la pompe à huile",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Souvent fourni dans le kit. Contrôler les dents et la clavette ; le pignon est parfois emmanché serré, prévoir un extracteur.",
+   "associees": [
+    "chaine_distribution",
+    "chaine_pompe"
+   ],
+   "explode": [
+    -215,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_pignon_vilebrequin();",
+     "mat": "kit_chaine_distribution_fritte"
+    },
+    {
+     "call": "kcd_vilo_repere();",
+     "mat": "kit_chaine_distribution_marquage"
+    }
+   ]
+  },
+  {
+   "id": "chaine_pompe",
+   "num": 10,
+   "libelle": "Chaîne, commande de pompe à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule, en kit de pompe ou dans le kit de distribution) ou réseau constructeur",
+   "sous_familles": [
+    "Chaîne seule",
+    "Kit chaîne, pignon et tendeur",
+    "Chaîne simple à rouleaux",
+    "Chaîne à maillons silencieux"
+   ],
+   "precision": "Simple à rouleaux ou à maillons silencieux, avec pignon de pompe et tendeur à lame selon moteur. Modèle représenté : pas 8 mm, 50 maillons",
+   "qte": "1",
+   "position": "Sous le pignon de vilebrequin, vers la pompe à huile",
+   "conseil": "À contrôler et remplacer avec la chaîne de distribution : sa rupture coupe la lubrification. Vérifier la lame tendeur et le serrage de l'écrou de pignon.",
+   "associees": [
+    "pignon_vilebrequin"
+   ],
+   "explode": [
+    -110,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_chaine_pompe_couche(0);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(1);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(2);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(3);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(4);",
+     "mat": "kit_chaine_distribution_plaque",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(5);",
+     "mat": "acier",
+     "label": "Chaîne"
+    },
+    {
+     "call": "kcd_pignon_pompe();",
+     "mat": "kit_chaine_distribution_fritte",
+     "label": "Pignon de pompe et écrou",
+     "explode": [
+      -215,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "kcd_lame_pompe();",
+     "mat": "kit_chaine_distribution_polyamide",
+     "label": "Tendeur à lame",
+     "explode": [
+      -35,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "kcd_lame_vis();",
+     "mat": "kit_chaine_distribution_zingue",
+     "label": "Tendeur à lame",
+     "explode": [
+      -65,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "facade_moteur",
+   "num": 11,
+   "libelle": "Bloc-cylindres, culasse et carter d'huile (façade)",
+   "vendable": false,
+   "precision": "Pièces de contexte : face avant du moteur, nez de vilebrequin, d'arbres à cames et de pompe",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_facade_bloc();",
+     "mat": "kit_chaine_distribution_contexte"
+    },
+    {
+     "call": "kcd_facade_culasse();",
+     "mat": "kit_chaine_distribution_contexte"
+    },
+    {
+     "call": "kcd_facade_support();",
+     "mat": "kit_chaine_distribution_contexte"
+    },
+    {
+     "call": "kcd_facade_joint();",
+     "mat": "kit_chaine_distribution_contexte"
+    },
+    {
+     "call": "kcd_nez_vilo();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "kcd_clavette();",
+     "mat": "acier"
+    },
+    {
+     "call": "kcd_nez_autres();",
+     "mat": "acier_poli"
+    }
+   ],
+   "contexte": true
+  }
+ ]
+}

@@ -1,0 +1,1456 @@
+{
+ "id": "echappement_diesel",
+ "titre": "Ligne d'échappement et post-traitement diesel (FAP, SCR, AdBlue)",
+ "scad": "echappement_diesel.scad",
+ "camera": [
+  -0.46,
+  0.84,
+  0.36
+ ],
+ "materiaux": {
+  "echappement_diesel_inox": {
+   "color": [
+    0.7,
+    0.685,
+    0.66
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "echappement_diesel_alu": {
+   "color": [
+    0.7,
+    0.7,
+    0.705
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "echappement_diesel_tresse": {
+   "color": [
+    0.8,
+    0.79,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "echappement_diesel_poli": {
+   "color": [
+    0.9,
+    0.9,
+    0.92
+   ],
+   "metalness": 1.0,
+   "roughness": 0.09
+  },
+  "echappement_diesel_zingue": {
+   "color": [
+    0.74,
+    0.74,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "echappement_diesel_cuivre": {
+   "color": [
+    0.78,
+    0.47,
+    0.3
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "echappement_diesel_graphite": {
+   "color": [
+    0.2,
+    0.2,
+    0.215
+   ],
+   "metalness": 0.3,
+   "roughness": 0.7
+  },
+  "echappement_diesel_ceramique": {
+   "color": [
+    0.78,
+    0.7,
+    0.58
+   ],
+   "metalness": 0.0,
+   "roughness": 0.85
+  },
+  "echappement_diesel_bouchon": {
+   "color": [
+    0.5,
+    0.43,
+    0.35
+   ],
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "echappement_diesel_nappe": {
+   "color": [
+    0.86,
+    0.85,
+    0.8
+   ],
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "echappement_diesel_pehd": {
+   "color": [
+    0.84,
+    0.87,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.42,
+   "opacity": 0.5
+  },
+  "echappement_diesel_goulotte": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "echappement_diesel_bleu": {
+   "color": [
+    0.03,
+    0.2,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "echappement_diesel_gaine": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "echappement_diesel_module": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "echappement_diesel_raccord": {
+   "color": [
+    0.62,
+    0.6,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "echappement_diesel_contexte": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6,
+   "opacity": 0.3
+  }
+ },
+ "pieces": [
+  {
+   "id": "capteurs_nox",
+   "num": 1,
+   "libelle": "Capteur NOx",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; apprentissage au diagnostic selon le véhicule",
+   "sous_familles": [
+    "Capteur NOx amont",
+    "Capteur NOx aval"
+   ],
+   "precision": "Sonde céramique et boîtier électronique réunis par un câble qui ne se sépare pas, filetage M20 × 1,5 courant ; amont avant l'injection d'AdBlue, aval après le SCR",
+   "qte": "2 (amont, aval)",
+   "position": "Sortie du filtre à particules (amont) et sortie du catalyseur SCR (aval)",
+   "conseil": "Ne pas inverser amont et aval (références et longueurs de câble différentes) ; graisse haute température sur le filetage seulement, calculateur fixé loin de la ligne.",
+   "associees": [
+    "scr",
+    "injecteur_adblue"
+   ],
+   "explode": [
+    0,
+    35,
+    -19
+   ],
+   "geo": [
+    {
+     "call": "ecd_nox_amont();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      0,
+      35,
+      -19
+     ],
+     "label": "Capteur NOx amont (avant injection d'AdBlue)"
+    },
+    {
+     "call": "ecd_nox_amont_boitier();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      35,
+      -19
+     ],
+     "label": "Capteur NOx amont (avant injection d'AdBlue)"
+    },
+    {
+     "call": "ecd_nox_aval();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -190,
+      27,
+      -32
+     ],
+     "label": "Capteur NOx aval (après SCR)"
+    },
+    {
+     "call": "ecd_nox_aval_boitier();",
+     "mat": "plastique_noir",
+     "explode": [
+      -190,
+      27,
+      -32
+     ],
+     "label": "Capteur NOx aval (après SCR)"
+    }
+   ]
+  },
+  {
+   "id": "silencieux",
+   "num": 2,
+   "libelle": "Silencieux arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Silencieux arrière transversal",
+    "Silencieux arrière longitudinal",
+    "Avec ou sans embout"
+   ],
+   "precision": "Acier aluminisé ou inox, volume 10 à 25 L, entrée à manchon Ø 50 à 65. Modèle représenté : transversal, une sortie",
+   "qte": "1",
+   "position": "Arrière, sous le bouclier",
+   "conseil": "Collier et suspentes neufs ; graisser le manchon à la pâte d'échappement et aligner avant serrage.",
+   "associees": [
+    "colliers",
+    "suspentes",
+    "scr"
+   ],
+   "explode": [
+    600,
+    0,
+    480
+   ],
+   "geo": [
+    {
+     "call": "ecd_silencieux_corps();",
+     "mat": "echappement_diesel_alu",
+     "explode": [
+      600,
+      0,
+      480
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_silencieux_fenetre();",
+     "mat": "echappement_diesel_alu",
+     "explode": [
+      390,
+      -20,
+      550
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_silencieux_tubes();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      600,
+      0,
+      480
+     ],
+     "label": "Corps, coupé pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_embout();",
+     "mat": "echappement_diesel_poli",
+     "explode": [
+      550,
+      0,
+      480
+     ],
+     "label": "Embout de sortie"
+    }
+   ]
+  },
+  {
+   "id": "suspentes",
+   "num": 3,
+   "libelle": "Silent-bloc, suspente d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit)",
+   "sous_familles": [
+    "Anneau 2 trous",
+    "Silent-bloc à tige"
+   ],
+   "precision": "Caoutchouc EPDM, 2 trous Ø 10 à 14",
+   "qte": "3",
+   "position": "Tube arrière et silencieux",
+   "conseil": "Les changer toutes à chaque remplacement de silencieux : une suspente étirée fait cogner la ligne.",
+   "associees": [
+    "silencieux"
+   ],
+   "explode": [
+    600,
+    30,
+    520
+   ],
+   "geo": [
+    {
+     "call": "ecd_suspente_1();",
+     "mat": "caoutchouc",
+     "explode": [
+      600,
+      30,
+      520
+     ],
+     "label": "Suspente du tube arrière"
+    },
+    {
+     "call": "ecd_suspente_2();",
+     "mat": "caoutchouc",
+     "explode": [
+      600,
+      30,
+      520
+     ],
+     "label": "Suspentes du silencieux (×2)"
+    },
+    {
+     "call": "ecd_suspente_3();",
+     "mat": "caoutchouc",
+     "explode": [
+      600,
+      -30,
+      520
+     ],
+     "label": "Suspentes du silencieux (×2)"
+    }
+   ]
+  },
+  {
+   "id": "colliers",
+   "num": 4,
+   "libelle": "Collier d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit de montage)",
+   "sous_familles": [
+    "Collier à manchon",
+    "Collier étrier en U",
+    "Collier à bride en V"
+   ],
+   "precision": "Ø 55 à 70 mm, 2 vis. Modèle représenté : à manchon",
+   "qte": "2",
+   "position": "Sortie tube de mélange / SCR et SCR / tube arrière",
+   "conseil": "Colliers neufs à chaque démontage, serrage alterné après alignement de la ligne.",
+   "associees": [
+    "scr",
+    "silencieux",
+    "tube_melange"
+   ],
+   "explode": [
+    -140,
+    0,
+    -80
+   ],
+   "geo": [
+    {
+     "call": "ecd_collier_1_bande();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -140,
+      0,
+      -80
+     ],
+     "label": "Collier tube de mélange / SCR"
+    },
+    {
+     "call": "ecd_collier_1_vis();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -140,
+      0,
+      -80
+     ],
+     "label": "Collier tube de mélange / SCR"
+    },
+    {
+     "call": "ecd_collier_2_bande();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      635,
+      0,
+      480
+     ],
+     "label": "Collier SCR / tube arrière"
+    },
+    {
+     "call": "ecd_collier_2_vis();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      635,
+      0,
+      480
+     ],
+     "label": "Collier SCR / tube arrière"
+    }
+   ]
+  },
+  {
+   "id": "scr",
+   "num": 5,
+   "libelle": "Catalyseur SCR",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Catalyseur SCR sous plancher",
+    "Filtre à particules à revêtement SCR (SCRF)",
+    "Avec catalyseur de blocage d'ammoniac (ASC) intégré"
+   ],
+   "precision": "Réduction des NOx par l'ammoniac issu de l'AdBlue, volume 2 à 4 L. Modèle représenté : SCR sous plancher, bloc d'arrêt d'ammoniac à part en sortie",
+   "qte": "1",
+   "position": "Sous le plancher, après le tube de mélange",
+   "conseil": "Un SCR inefficace vient souvent d'un dosage défaillant (injecteur cristallisé, AdBlue dégradé) : contrôler d'abord injecteur, pompe et qualité d'AdBlue.",
+   "associees": [
+    "injecteur_adblue",
+    "tube_melange",
+    "capteurs_nox",
+    "colliers"
+   ],
+   "explode": [
+    -190,
+    0,
+    -80
+   ],
+   "geo": [
+    {
+     "call": "ecd_scr_corps();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -190,
+      0,
+      -80
+     ],
+     "label": "Corps, monolithe SCR et bloc d'arrêt d'ammoniac, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_scr_fenetre();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -190,
+      40,
+      -205
+     ],
+     "label": "Corps, monolithe SCR et bloc d'arrêt d'ammoniac, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_scr_monolithe();",
+     "mat": "echappement_diesel_ceramique",
+     "explode": [
+      -190,
+      0,
+      -80
+     ],
+     "label": "Corps, monolithe SCR et bloc d'arrêt d'ammoniac, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_scr_asc();",
+     "mat": "echappement_diesel_ceramique",
+     "explode": [
+      -190,
+      0,
+      -80
+     ],
+     "label": "Corps, monolithe SCR et bloc d'arrêt d'ammoniac, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_scr_nappe();",
+     "mat": "echappement_diesel_nappe",
+     "explode": [
+      -190,
+      0,
+      -80
+     ],
+     "label": "Corps, monolithe SCR et bloc d'arrêt d'ammoniac, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "tube_melange",
+   "num": 6,
+   "libelle": "Mélangeur, injection d'AdBlue",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Tube de mélange avec mélangeur intégré",
+    "Mélangeur intégré au module DOC / SCRF (montage rapproché)"
+   ],
+   "precision": "Tube Ø 55 à 65 avec embase d'injecteur inclinée et mélangeur à deux couronnes d'ailettes soudé dans un pot. Modèle représenté : tube de mélange sous plancher",
+   "qte": "1",
+   "position": "Entre le tube flexible et le catalyseur SCR",
+   "conseil": "Dépôts d'urée dans le mélangeur = dosage trop froid ou injecteur qui goutte : nettoyer ou remplacer, ne pas percer.",
+   "associees": [
+    "injecteur_adblue",
+    "scr",
+    "flexible"
+   ],
+   "explode": [
+    -105,
+    0,
+    -80
+   ],
+   "geo": [
+    {
+     "call": "ecd_melange_corps();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -105,
+      0,
+      -80
+     ],
+     "label": "Corps, injection et mélangeur, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_melange_fenetre();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -105,
+      40,
+      -190
+     ],
+     "label": "Corps, injection et mélangeur, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_melangeur();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -105,
+      0,
+      -80
+     ],
+     "label": "Corps, injection et mélangeur, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "injecteur_adblue",
+   "num": 7,
+   "libelle": "Module de dosage pour AdBlue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Injecteur d'AdBlue refroidi par air",
+    "Injecteur refroidi par liquide"
+   ],
+   "precision": "Injecteur électromagnétique basse pression (quelques bars), connecteur 2 broches, bride et joint. Modèle représenté : refroidi par air (ailettes), bride 2 vis",
+   "qte": "1",
+   "position": "Sur le tube de mélange, en amont du mélangeur et du SCR",
+   "conseil": "Déposer moteur froid ; joint neuf ; un injecteur cristallisé se signale par un voyant AdBlue et des dépôts blancs autour de l'embase.",
+   "associees": [
+    "tube_melange",
+    "conduite_adblue",
+    "unite_adblue"
+   ],
+   "explode": [
+    -77,
+    25,
+    -39
+   ],
+   "geo": [
+    {
+     "call": "ecd_injecteur();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -77,
+      25,
+      -39
+     ],
+     "label": "Injecteur"
+    },
+    {
+     "call": "ecd_injecteur_tete();",
+     "mat": "plastique_noir",
+     "explode": [
+      -77,
+      25,
+      -39
+     ],
+     "label": "Injecteur"
+    },
+    {
+     "call": "ecd_injecteur_joint();",
+     "mat": "echappement_diesel_cuivre",
+     "explode": [
+      -96,
+      8,
+      -67
+     ],
+     "label": "Bride, vis et joint"
+    },
+    {
+     "call": "ecd_injecteur_bride();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -49,
+      51,
+      3
+     ],
+     "label": "Bride, vis et joint"
+    },
+    {
+     "call": "ecd_injecteur_vis();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -40,
+      59,
+      17
+     ],
+     "label": "Bride, vis et joint"
+    }
+   ]
+  },
+  {
+   "id": "conduite_adblue",
+   "num": 8,
+   "libelle": "Conduite, injection d'urée",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Conduite chauffée",
+    "Conduite non chauffée"
+   ],
+   "precision": "Tube PA chauffé électriquement sous gaine annelée, raccords encliquetables",
+   "qte": "1",
+   "position": "Du réservoir d'AdBlue à l'injecteur, le long du soubassement",
+   "conseil": "Chauffage de conduite défectueux = cristallisation l'hiver ; vérifier la résistance avant de changer pompe ou injecteur.",
+   "associees": [
+    "injecteur_adblue",
+    "unite_adblue"
+   ],
+   "explode": [
+    -90,
+    -60,
+    215
+   ],
+   "geo": [
+    {
+     "call": "ecd_conduite_gaine();",
+     "mat": "echappement_diesel_gaine",
+     "explode": [
+      -90,
+      -60,
+      215
+     ]
+    },
+    {
+     "call": "ecd_conduite_raccords();",
+     "mat": "echappement_diesel_raccord",
+     "explode": [
+      -90,
+      -60,
+      215
+     ]
+    },
+    {
+     "call": "ecd_conduite_agrafes();",
+     "mat": "echappement_diesel_module",
+     "explode": [
+      -90,
+      -60,
+      215
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unite_adblue",
+   "num": 9,
+   "libelle": "Commande, injection d'urée pour AdBlue",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante, neuf ou en échange standard selon la référence ; initialisation au diagnostic",
+   "sous_familles": [
+    "Module pompe + réchauffeur + jauge (dans le réservoir)",
+    "Pompe de dosage seule",
+    "Réservoir complet avec module"
+   ],
+   "precision": "Module vissé sous le réservoir : pompe, réchauffeur et capteur de niveau / température, connecteur, embout de départ. Modèle représenté : module dans le réservoir",
+   "qte": "1",
+   "position": "Fond du réservoir d'AdBlue",
+   "conseil": "Souvent vendu uniquement avec le réservoir ; vidanger et rincer à l'eau déminéralisée, jamais de gazole ni d'eau du robinet dans le circuit.",
+   "associees": [
+    "reservoir_adblue",
+    "conduite_adblue"
+   ],
+   "explode": [
+    -60,
+    0,
+    332
+   ],
+   "geo": [
+    {
+     "call": "ecd_module_interieur();",
+     "mat": "echappement_diesel_module",
+     "explode": [
+      -60,
+      0,
+      332
+     ],
+     "label": "Module pompe, jauge et chauffage"
+    },
+    {
+     "call": "ecd_module_semelle();",
+     "mat": "plastique_noir",
+     "explode": [
+      -60,
+      0,
+      332
+     ],
+     "label": "Module pompe, jauge et chauffage"
+    },
+    {
+     "call": "ecd_module_joint();",
+     "mat": "echappement_diesel_bleu",
+     "explode": [
+      -60,
+      0,
+      426
+     ],
+     "label": "Joint et vis de fixation"
+    },
+    {
+     "call": "ecd_module_vis();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -60,
+      0,
+      300
+     ],
+     "label": "Joint et vis de fixation"
+    }
+   ]
+  },
+  {
+   "id": "reservoir_adblue",
+   "num": 10,
+   "libelle": "Réservoir d'AdBlue",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Réservoir seul",
+    "Avec goulotte et bouchon",
+    "Réservoir complet avec module"
+   ],
+   "precision": "PEHD, 10 à 20 L selon modèle, goulotte vers une trappe proche du bouchon de gazole (ou sous le capot selon modèle), bouchon bleu",
+   "qte": "1",
+   "position": "Arrière du véhicule, près du réservoir de gazole",
+   "conseil": "AdBlue conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets.",
+   "associees": [
+    "unite_adblue",
+    "conduite_adblue"
+   ],
+   "explode": [
+    -60,
+    0,
+    440
+   ],
+   "geo": [
+    {
+     "call": "ecd_reservoir();",
+     "mat": "echappement_diesel_pehd",
+     "explode": [
+      -60,
+      0,
+      440
+     ],
+     "label": "Réservoir"
+    },
+    {
+     "call": "ecd_goulotte();",
+     "mat": "echappement_diesel_goulotte",
+     "explode": [
+      -60,
+      0,
+      470
+     ],
+     "label": "Goulotte de remplissage et mise à l'air"
+    },
+    {
+     "call": "ecd_goulotte_event();",
+     "mat": "echappement_diesel_goulotte",
+     "explode": [
+      -60,
+      0,
+      470
+     ],
+     "label": "Goulotte de remplissage et mise à l'air"
+    },
+    {
+     "call": "ecd_bouchon();",
+     "mat": "echappement_diesel_bleu",
+     "explode": [
+      -69,
+      18,
+      500
+     ],
+     "label": "Bouchon bleu"
+    }
+   ]
+  },
+  {
+   "id": "flexible",
+   "num": 11,
+   "libelle": "Tuyau flexible, échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (adaptable au diamètre et à la longueur), ou avec le tube au réseau constructeur",
+   "sous_familles": [
+    "Tresse avec brides",
+    "Tresse à souder / à collier"
+   ],
+   "precision": "Inox tressé, Ø 50 à 65 × 150 à 250 mm. Modèle représenté : à brides",
+   "qte": "1",
+   "position": "Entre sortie du module DOC + FAP et tube de mélange",
+   "conseil": "Ne jamais vriller ni plier ; une fuite en amont fausse capteurs NOx et sonde lambda.",
+   "associees": [
+    "fap",
+    "tube_melange",
+    "joints"
+   ],
+   "explode": [
+    -50,
+    0,
+    -80
+   ],
+   "geo": [
+    {
+     "call": "ecd_flexible_corps();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -50,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "ecd_flexible_soufflet();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -50,
+      0,
+      -80
+     ]
+    },
+    {
+     "call": "ecd_flexible_tresse();",
+     "mat": "echappement_diesel_tresse",
+     "explode": [
+      -50,
+      0,
+      -80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_pression",
+   "num": 12,
+   "libelle": "Capteur, pression des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur de pression différentielle (FAP)"
+   ],
+   "precision": "Mesure le colmatage du FAP, 3 broches ; flexibles amont / aval Ø 6 à 8 (souvent vendus à part)",
+   "qte": "1",
+   "position": "Sur le moteur ou le tablier, au-dessus du module DOC + FAP",
+   "conseil": "Avant de condamner le capteur : flexibles fendus, bouchés ou inversés, prises encrassées.",
+   "associees": [
+    "fap"
+   ],
+   "explode": [
+    70,
+    90,
+    40
+   ],
+   "geo": [
+    {
+     "call": "ecd_capteur();",
+     "mat": "plastique_noir",
+     "explode": [
+      70,
+      90,
+      40
+     ],
+     "label": "Capteur"
+    },
+    {
+     "call": "ecd_capteur_patte();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      70,
+      90,
+      40
+     ],
+     "label": "Capteur"
+    },
+    {
+     "call": "ecd_capteur_durites();",
+     "mat": "caoutchouc",
+     "explode": [
+      60,
+      70,
+      -40
+     ],
+     "label": "Flexibles de prise de pression"
+    },
+    {
+     "call": "ecd_capteur_colliers();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      60,
+      70,
+      -40
+     ],
+     "label": "Flexibles de prise de pression"
+    }
+   ]
+  },
+  {
+   "id": "sondes_temperature",
+   "num": 13,
+   "libelle": "Capteur, température des gaz d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Avant turbine",
+    "Avant catalyseur d'oxydation",
+    "Avant FAP",
+    "Après FAP"
+   ],
+   "precision": "Thermistance à câble, filetage M14 × 1,5 courant, 2 à 4 sondes par ligne. Modèle représenté : avant DOC, avant et après FAP",
+   "qte": "3",
+   "position": "Module DOC + FAP",
+   "conseil": "Repérer l'emplacement de chaque sonde (longueurs de câble différentes) ; dégrippant à chaud, graisse céramique au montage.",
+   "associees": [
+    "doc",
+    "fap"
+   ],
+   "explode": [
+    -53,
+    -13,
+    8
+   ],
+   "geo": [
+    {
+     "call": "ecd_sonde_temp_1();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -53,
+      -13,
+      8
+     ],
+     "label": "Sonde avant catalyseur d'oxydation"
+    },
+    {
+     "call": "ecd_sonde_temp_1_cable();",
+     "mat": "plastique_noir",
+     "explode": [
+      -53,
+      -13,
+      8
+     ],
+     "label": "Sonde avant catalyseur d'oxydation"
+    },
+    {
+     "call": "ecd_sonde_temp_2();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -49,
+      26,
+      -80
+     ],
+     "label": "Sonde avant filtre à particules"
+    },
+    {
+     "call": "ecd_sonde_temp_2_cable();",
+     "mat": "plastique_noir",
+     "explode": [
+      -49,
+      26,
+      -80
+     ],
+     "label": "Sonde avant filtre à particules"
+    },
+    {
+     "call": "ecd_sonde_temp_3();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -25,
+      49,
+      -80
+     ],
+     "label": "Sonde après filtre à particules"
+    },
+    {
+     "call": "ecd_sonde_temp_3_cable();",
+     "mat": "plastique_noir",
+     "explode": [
+      -25,
+      49,
+      -80
+     ],
+     "label": "Sonde après filtre à particules"
+    }
+   ]
+  },
+  {
+   "id": "sonde_lambda",
+   "num": 14,
+   "libelle": "Sonde lambda",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Sonde large bande (diesel)"
+   ],
+   "precision": "Large bande 5 ou 6 fils, filetage M18 × 1,5, en entrée du catalyseur d'oxydation",
+   "qte": "1",
+   "position": "Entrée du module DOC + FAP, après la turbine",
+   "conseil": "Graisse anti-grippage sur le filetage seulement ; contrôler l'étanchéité de la ligne en amont avant remplacement.",
+   "associees": [
+    "doc"
+   ],
+   "explode": [
+    -22,
+    54,
+    13
+   ],
+   "geo": [
+    {
+     "call": "ecd_sonde_lambda();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -22,
+      54,
+      13
+     ]
+    },
+    {
+     "call": "ecd_sonde_lambda_cable();",
+     "mat": "plastique_noir",
+     "explode": [
+      -22,
+      54,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fap",
+   "num": 15,
+   "libelle": "Filtre à particules / à suie, échappement",
+   "vendable": true,
+   "canal": "Échange standard, ou neuf en rechange indépendante et au réseau constructeur ; remise à zéro de la charge au diagnostic",
+   "sous_familles": [
+    "FAP carbure de silicium",
+    "FAP cordiérite / titanate d'aluminium",
+    "FAP additivé (avec réservoir d'additif)",
+    "Module DOC + FAP complet"
+   ],
+   "precision": "Monolithe à parois filtrantes Ø 140 à 170 mm, régénération passive 350 à 500 °C et active ≈ 600 °C. Modèle représenté : FAP séparable du DOC par collier en V",
+   "qte": "1",
+   "position": "Module rapproché sous le turbo, côté tablier",
+   "conseil": "Traiter la cause du colmatage (trajets courts, injecteurs, EGR, capteur) ; cendres d'huile non éliminables ; réinitialiser la charge à la valise après remplacement.",
+   "associees": [
+    "doc",
+    "capteur_pression",
+    "sondes_temperature",
+    "collier_v",
+    "flexible"
+   ],
+   "explode": [
+    0,
+    0,
+    -80
+   ],
+   "geo": [
+    {
+     "call": "ecd_fap_corps();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      0,
+      0,
+      -80
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_fap_fenetre();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -150,
+      -20,
+      -80
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_fap_monolithe();",
+     "mat": "echappement_diesel_ceramique",
+     "explode": [
+      0,
+      0,
+      -80
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_fap_nappe();",
+     "mat": "echappement_diesel_nappe",
+     "explode": [
+      0,
+      0,
+      -80
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_fap_bouchons();",
+     "mat": "echappement_diesel_bouchon",
+     "explode": [
+      0,
+      0,
+      -80
+     ],
+     "label": "Corps et filtre, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "collier_v",
+   "num": 16,
+   "libelle": "Collier de serrage, bride en V",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Collier à bride en V (DOC / FAP)",
+    "Collier de sortie de turbo"
+   ],
+   "precision": "Ø 150 à 170 mm, 1 vis",
+   "qte": "1",
+   "position": "Jonction catalyseur d'oxydation / FAP",
+   "conseil": "Collier neuf à chaque dépose ; graisse haute température sur la vis, serrage par paliers.",
+   "associees": [
+    "doc",
+    "fap"
+   ],
+   "explode": [
+    0,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ecd_collier_v_fap();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      0,
+      0,
+      -40
+     ]
+    },
+    {
+     "call": "ecd_collier_v_fap_vis();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      0,
+      0,
+      -40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doc",
+   "num": 17,
+   "libelle": "Catalyseur d'oxydation",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur, neuf ou en échange standard selon la référence",
+   "sous_familles": [
+    "Catalyseur d'oxydation (DOC) séparé",
+    "Module DOC + FAP",
+    "Piège à NOx (LNT) selon génération"
+   ],
+   "precision": "Monolithe métallique ou céramique (platine, palladium), Ø 140 à 170 mm, bride 3 goujons sur la turbine, fixé au bloc. Modèle représenté : DOC séparé, haut du module rapproché",
+   "qte": "1",
+   "position": "Sortie de turbine, face arrière du moteur (côté tablier)",
+   "conseil": "Joint et écrous neufs côté turbo ; un DOC colmaté de suie (huile, EGR) fait échouer les régénérations.",
+   "associees": [
+    "fap",
+    "collier_v",
+    "sonde_lambda",
+    "sondes_temperature",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ecd_doc_corps();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_doc_fenetre();",
+     "mat": "echappement_diesel_inox",
+     "explode": [
+      -150,
+      -20,
+      0
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_doc_monolithe();",
+     "mat": "echappement_diesel_ceramique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    },
+    {
+     "call": "ecd_doc_nappe();",
+     "mat": "echappement_diesel_nappe",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Corps et monolithe, coupés pour montrer l'intérieur"
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 18,
+   "libelle": "Joint d'étanchéité, tuyau d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en kit de montage)",
+   "sous_familles": [
+    "Joint de sortie de turbo",
+    "Joint de bride 2 trous"
+   ],
+   "precision": "Acier multicouche (sortie turbo) et graphite armé (brides)",
+   "qte": "3",
+   "position": "Sortie turbo, brides du flexible",
+   "conseil": "Toujours neufs, sans pâte ; plans de joint propres.",
+   "associees": [
+    "doc",
+    "flexible",
+    "kit_montage"
+   ],
+   "explode": [
+    0,
+    0,
+    25
+   ],
+   "geo": [
+    {
+     "call": "ecd_joint_turbo();",
+     "mat": "joint_metal",
+     "explode": [
+      0,
+      0,
+      25
+     ],
+     "label": "Joint sortie de turbo"
+    },
+    {
+     "call": "ecd_joint_flexible();",
+     "mat": "echappement_diesel_graphite",
+     "explode": [
+      -25,
+      0,
+      -80
+     ],
+     "label": "Joint bride FAP / flexible"
+    },
+    {
+     "call": "ecd_joint_melange();",
+     "mat": "echappement_diesel_graphite",
+     "explode": [
+      -78,
+      0,
+      -80
+     ],
+     "label": "Joint bride flexible / tube de mélange"
+    }
+   ]
+  },
+  {
+   "id": "kit_montage",
+   "num": 19,
+   "libelle": "Kit de montage, système d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit par pièce ou visserie seule)",
+   "sous_familles": [
+    "Kit de montage catalyseur / FAP",
+    "Vis et écrous seuls"
+   ],
+   "precision": "Écrous cuivrés M10 de sortie de turbo, vis M10 et écrous de brides, vis M8 de fixation du module au bloc",
+   "qte": "1 jeu",
+   "position": "Sortie turbo, brides du flexible et pattes du module DOC + FAP",
+   "conseil": "Visserie d'échappement à usage unique ; dégripper à chaud.",
+   "associees": [
+    "joints",
+    "doc",
+    "flexible"
+   ],
+   "explode": [
+    0,
+    0,
+    -15
+   ],
+   "geo": [
+    {
+     "call": "ecd_ecrous_turbo();",
+     "mat": "echappement_diesel_cuivre",
+     "explode": [
+      0,
+      0,
+      -15
+     ],
+     "label": "Écrous cuivrés M10, sortie de turbo (×3)"
+    },
+    {
+     "call": "ecd_vis_2();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -55,
+      0,
+      -185
+     ],
+     "label": "Vis et écrous, bride FAP / flexible (×2)"
+    },
+    {
+     "call": "ecd_ecrous_2();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      0,
+      0,
+      -185
+     ],
+     "label": "Vis et écrous, bride FAP / flexible (×2)"
+    },
+    {
+     "call": "ecd_vis_3();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -110,
+      0,
+      -185
+     ],
+     "label": "Vis et écrous, bride flexible / tube de mélange (×2)"
+    },
+    {
+     "call": "ecd_ecrous_3();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      -50,
+      0,
+      -185
+     ],
+     "label": "Vis et écrous, bride flexible / tube de mélange (×2)"
+    },
+    {
+     "call": "ecd_vis_doc();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      20,
+      175,
+      -10
+     ],
+     "label": "Vis M8 de fixation du module au bloc (×4)"
+    },
+    {
+     "call": "ecd_vis_fap();",
+     "mat": "echappement_diesel_zingue",
+     "explode": [
+      20,
+      175,
+      -90
+     ],
+     "label": "Vis M8 de fixation du module au bloc (×4)"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 20,
+   "libelle": "Turbo et moteur (contexte)",
+   "vendable": false,
+   "precision": "Carter de turbine et face arrière du moteur, simplifiés",
+   "position": "Compartiment moteur",
+   "explode": [
+    0,
+    0,
+    45
+   ],
+   "geo": [
+    {
+     "call": "ecd_turbine();",
+     "mat": "echappement_diesel_contexte",
+     "explode": [
+      0,
+      0,
+      45
+     ]
+    },
+    {
+     "call": "ecd_bloc();",
+     "mat": "echappement_diesel_contexte",
+     "explode": [
+      90,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
