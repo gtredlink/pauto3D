@@ -377,5 +377,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : capteur de batterie intelligent",
+   "url": "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/intelligent-battery-sensor-(ibs)-ndash-design-function-and-diagnostics/",
+   "confirme": "Le capteur de batterie est monté sur la borne négative et dialogue le plus souvent par bus LIN."
+  },
+  {
+   "titre": "Équipementier : chargeur embarqué et convertisseur DC/DC combinés",
+   "url": "https://bosch-mobility.com/en/solutions/power-electronics/charger-converter/",
+   "confirme": "Le convertisseur DC/DC alimente le réseau 12 V à partir de la batterie haute tension."
+  }
  ]
 }

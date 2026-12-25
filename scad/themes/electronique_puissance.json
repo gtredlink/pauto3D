@@ -460,5 +460,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : onduleur de 4e génération",
+   "url": "https://bosch-mobility.com/en/solutions/power-electronics/inverter-generation-4/",
+   "confirme": "Onduleur disponible en 400 V et en 800 V ; le carbure de silicium améliore le rendement."
+  },
+  {
+   "titre": "Équipementier : chargeur embarqué et convertisseur DC/DC combinés",
+   "url": "https://bosch-mobility.com/en/solutions/power-electronics/charger-converter/",
+   "confirme": "Convertisseur DC/DC haute tension vers 12 V, combiné au chargeur embarqué."
+  }
  ]
 }

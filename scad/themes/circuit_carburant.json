@@ -518,5 +518,12 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : contrôle d'une pompe à carburant haute pression",
+   "url": "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/checking-a-high-pressure-fuel-pump/",
+   "confirme": "Pompe électrique dans le réservoir, basse pression réglée jusqu'à 6 bar environ selon le système, qui alimente la pompe haute pression."
+  }
  ]
 }

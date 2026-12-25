@@ -667,5 +667,17 @@
     }
    }
   }
+ ],
+ "sources": [
+  {
+   "titre": "INRS ED 6313, véhicules électriques et hybrides : prévention du risque électrique",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6313.pdf",
+   "confirme": "Risque électrique au-dessus de 60 V en continu ; habilitations B1L, B2L, BCL, B2XL selon l'opération."
+  },
+  {
+   "titre": "Équipementier : gestion thermique des véhicules électriques et hybrides",
+   "url": "https://www.hella.com/techworld/uk/technical/car-air-conditioning/thermal-management-in-electric-and-hybrid-vehicles/",
+   "confirme": "Batterie refroidie par liquide et par un échangeur relié à la climatisation ; vieillissement accéléré au-dessus de 30 °C, dommage possible au-dessus de 40 °C."
+  }
  ]
 }

@@ -563,5 +563,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : chargeur embarqué et convertisseur DC/DC combinés",
+   "url": "https://bosch-mobility.com/en/solutions/power-electronics/charger-converter/",
+   "confirme": "Chargeur embarqué de 7,2 kW (une ou deux phases) ou 11 kW (une ou trois phases), associé au convertisseur DC/DC."
+  },
+  {
+   "titre": "IEC 62955:2018, extrait officiel (domaine d'application et introduction)",
+   "url": "https://cdn.standards.iteh.ai/samples/21993/46bad9a3ab3b4f81a0e456092bfe696b/IEC-62955-2018.pdf",
+   "confirme": "Détection du courant continu de fuite de 6 mA pour la charge en mode 3."
+  }
  ]
 }

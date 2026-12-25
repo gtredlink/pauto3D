@@ -1088,5 +1088,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : fonctionnement de la climatisation",
+   "url": "https://www.hella.com/techworld/uk/technical/car-air-conditioning/car-air-conditioning/",
+   "confirme": "Côté haute pression du compresseur au détendeur, côté basse pression du détendeur au compresseur ; le filtre déshydrateur retient l'humidité."
+  },
+  {
+   "titre": "Équipementier : remplacement du compresseur de climatisation",
+   "url": "https://www.hella.com/techworld/uk/technical/car-air-conditioning/change-air-conditioning-compressor/",
+   "confirme": "Compresseur sans embrayage entraîné en permanence ; précautions de remplacement."
+  }
  ]
 }

@@ -265,11 +265,11 @@
     "5G de 2,5 à 16 mm² (triphasé)",
     "Colliers et attaches de fixation"
    ],
-   "precision": "Section selon la note de calcul. Minimums cités : 2,5 mm² pour 3,7 kW ; 10 mm² pour 7,4 kW (6 mm² recommandés par un autre fabricant) ; 2,5 ou 6 mm² pour 11 kW selon la source ; 10 à 16 mm² pour 22 kW selon la longueur",
+   "precision": "Section selon la note de calcul. Minimums courants : 2,5 mm² pour 3,7 kW ; 6 à 10 mm² pour 7,4 kW ; 2,5 à 6 mm² pour 11 kW ; 10 à 16 mm² pour 22 kW selon la longueur",
    "qte": "1 par point de recharge",
    "position": "Du coffret à la borne : le long du mur, puis en fourreau enterré",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
-   "conseil": "Toutes les sources renvoient à la longueur (chute de tension) et au mode de pose : seule une note de calcul tranche. Un circuit spécialisé par point de recharge (décret n° 2017-26). Conducteur de protection de même section que les phases, sauf indication contraire de la notice de la borne.",
+   "conseil": "La section dépend de la longueur (chute de tension) et du mode de pose : seule une note de calcul tranche. Un circuit spécialisé par point de recharge (décret n° 2017-26). Conducteur de protection de même section que les phases, sauf indication contraire de la notice de la borne.",
    "associees": [
     "fourreaux",
     "disjoncteur",
@@ -357,7 +357,7 @@
     "4P 40 A (22 kW)",
     "Fusible (admis en NF C 17-200)"
    ],
-   "precision": "Un par point de connexion, sur un circuit dédié ; 20 A pour une borne de 16 A, 40 A pour 32 A (fabricants). Modèle représenté : 1P+N, 2 modules",
+   "precision": "Un par point de connexion, sur un circuit dédié ; 20 A pour une borne de 16 A, 40 A pour 32 A. Modèle représenté : 1P+N, 2 modules",
    "qte": "1 par point de recharge",
    "position": "Coffret de protection, départ borne",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
@@ -428,7 +428,7 @@
     "Type 2 triphasé (3P+N)",
     "Cartouches de remplacement"
    ],
-   "precision": "Protège la borne contre les surtensions ; recommandé par un fabricant de bornes (cahier des charges et catalogue), non cité par la grille du Consuel. Modèle représenté : 1P+N à cartouches débrochables et voyants",
+   "precision": "Protège la borne contre les surtensions ; recommandé par les fabricants de bornes ; il ne figure pas parmi les points contrôlés pour l'attestation de conformité. Modèle représenté : 1P+N à cartouches débrochables et voyants",
    "qte": "1",
    "position": "Coffret de protection, en tête",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
@@ -465,7 +465,7 @@
     "Déclencheur à émission de tension modulaire",
     "Déclencheur à minimum de tension"
    ],
-   "precision": "Accolé au différentiel du départ ; le fait déclencher sur le signal de sécurité de la borne, par une liaison 2 × 1,5 mm². Prévu par un fabricant, non cité par la grille du Consuel",
+   "precision": "Accolé au différentiel du départ ; le fait déclencher sur le signal de sécurité de la borne, par une liaison 2 × 1,5 mm². Prévu par certains fabricants de bornes ; il ne figure pas parmi les points contrôlés pour l'attestation de conformité",
    "qte": "1 par point de recharge",
    "position": "Coffret de protection, accolé au différentiel",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
@@ -830,6 +830,18 @@
      "mat": "raccordement_borne_sol"
     }
    ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Cahier des charges type d'un fabricant pour les infrastructures de recharge",
+   "url": "https://assets.legrand.com/pim/DOCUMENT/legrand-cctp-irve-3.0.pdf",
+   "confirme": "Câbles, disjoncteurs courbe C, différentiel type F ou B, déclencheur à émission de tension sur le signal de sécurité, parafoudre de type 2."
+  },
+  {
+   "titre": "Grille d'autocontrôle des infrastructures de recharge (organisme de visa des attestations de conformité, 2021)",
+   "url": "https://www.consuel.com/wp-content/uploads/2021/02/SC148B-1_rapport_autocontrole.pdf",
+   "confirme": "Coupure et sectionnement omnipolaires à l'origine du circuit, continuité des conducteurs de protection, valeur de la prise de terre en schéma TT ; ni parafoudre ni déclencheur à émission dans la grille."
   }
  ]
 }

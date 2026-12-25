@@ -589,5 +589,17 @@
     "Lanceur pour démarreur à réducteur"
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : contrôle du démarreur",
+   "url": "https://www.hella.com/techworld/uk/technical/car-electronics-and-electrics/starting-and-charging-system/checking-the-starter/",
+   "confirme": "Démarreur : contacteur à solénoïde, lanceur à pignon et roue libre, bornes 30 et 50 ; nettoyer bornes et cosses de batterie."
+  },
+  {
+   "titre": "Équipementier : capteur de batterie intelligent",
+   "url": "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/intelligent-battery-sensor-(ibs)-ndash-design-function-and-diagnostics/",
+   "confirme": "Capteur de batterie sur la borne négative, liaison LIN, déclaration de la batterie neuve."
+  }
  ]
 }

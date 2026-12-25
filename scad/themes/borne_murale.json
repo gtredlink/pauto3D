@@ -714,7 +714,7 @@
    ],
    "precision": "3,7 ou 7,4 kW en monophasé 230 V (16 ou 32 A) ; 11 ou 22 kW en triphasé 400 V (16 ou 32 A) ; le véhicule ne prend que ce que son chargeur embarqué accepte. IP54 à IP55, IK08 à IK10 selon les fiches. Modèle représenté : borne en coffret à protections intégrées (environ 260 × 400 × 135 mm) ; les bornes compactes à protections au tableau sont plus petites",
    "qte": "1 par point de recharge",
-   "position": "Mur ; prise entre 0,90 et 1,20 m du sol (CCTP d'un fabricant)",
+   "position": "Mur ; prise entre 0,90 et 1,20 m du sol, pour rester accessible",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Installation par une entreprise qualifiée IRVE (code de l'énergie, art. D. 353-2) ; seule exception : 3,7 kW au plus dans une habitation privée. Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100 section 722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou quand une augmentation de puissance fait dépasser 36 kW ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Toute infrastructure de recharge doit permettre de piloter la recharge (contacts secs, capteur ou compteur).",
    "associees": [
@@ -850,6 +850,23 @@
      "mat": "borne_murale_mur"
     }
    ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Cahier des charges type d'un fabricant pour les infrastructures de recharge",
+   "url": "https://assets.legrand.com/pim/DOCUMENT/legrand-cctp-irve-3.0.pdf",
+   "confirme": "Sections et protections par puissance (3,7 kW : 3 × 2,5 mm² et 20 A ; 7,4 kW : 3 × 10 mm² et 40 A ; 11 kW : 5 × 2,5 mm² et 20 A ; 22 kW : 5 × 10 mm² et 40 A), prises entre 0,90 et 1,20 m, IP et IK."
+  },
+  {
+   "titre": "Grille d'autocontrôle des infrastructures de recharge (organisme de visa des attestations de conformité, 2021)",
+   "url": "https://www.consuel.com/wp-content/uploads/2021/02/SC148B-1_rapport_autocontrole.pdf",
+   "confirme": "Un différentiel 30 mA par point sans réenclenchement automatique, type selon le mode de charge, socle à obturateurs, indices IP et IK minimaux, IP2X ou IPXXB porte ouverte."
+  },
+  {
+   "titre": "IEC 62955:2018, extrait officiel (domaine d'application et introduction)",
+   "url": "https://cdn.standards.iteh.ai/samples/21993/46bad9a3ab3b4f81a0e456092bfe696b/IEC-62955-2018.pdf",
+   "confirme": "Mode 3 : différentiel type B, ou type A associé à une coupure au-dessus de 6 mA de courant continu de fuite."
   }
  ]
 }

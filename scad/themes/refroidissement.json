@@ -1285,5 +1285,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : refroidissement du moteur",
+   "url": "https://www.hella.com/techworld/uk/technical/car-cooling-system/engine-cooling/",
+   "confirme": "Thermostat : circuit court tant que le moteur est froid, puis passage par le radiateur."
+  },
+  {
+   "titre": "Équipementier : pompe à eau défectueuse",
+   "url": "https://www.hella.com/techworld/uk/technical/car-cooling-system/defective-water-pump/",
+   "confirme": "Pompe à eau : étanchéité de l'axe, suintement normal à l'orifice de fuite, effet d'une courroie trop tendue."
+  }
  ]
 }

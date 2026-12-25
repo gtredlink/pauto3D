@@ -666,7 +666,7 @@
     "Déclencheur à émission de tension modulaire",
     "Déclencheur à minimum de tension"
    ],
-   "precision": "Module accolé au disjoncteur différentiel, qu'il fait déclencher sur ordre de la borne (signal de sécurité). Prévu par un fabricant ; la grille du Consuel ne le cite pas",
+   "precision": "Module accolé au disjoncteur différentiel, qu'il fait déclencher sur ordre de la borne (signal de sécurité). Prévu par certains fabricants de bornes ; il ne figure pas parmi les points contrôlés pour l'attestation de conformité",
    "qte": "2",
    "position": "Platine, accolé à chaque différentiel",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
@@ -1125,6 +1125,18 @@
      "mat": "borne_sur_pied_sol"
     }
    ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Grille d'autocontrôle des infrastructures de recharge (organisme de visa des attestations de conformité, 2021)",
+   "url": "https://www.consuel.com/wp-content/uploads/2021/02/SC148B-1_rapport_autocontrole.pdf",
+   "confirme": "Mêmes points de contrôle que pour une borne murale : différentiel individuel, coupure et sectionnement omnipolaires à l'origine du circuit, continuité des conducteurs de protection."
+  },
+  {
+   "titre": "Décret n° 2017-26 consolidé (base réglementaire de l'Ineris)",
+   "url": "https://aida.ineris.fr/reglementation/decret-ndeg-2017-26-120117-relatif-infrastructures-recharge-vehicules-electriques",
+   "confirme": "Les infrastructures de recharge permettent de piloter la recharge ; lecteur de badge, supervision et contrôle des points ouverts au public."
   }
  ]
 }

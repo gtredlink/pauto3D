@@ -338,7 +338,7 @@
     "Rampe forgée",
     "Rampe soudée"
    ],
-   "precision": "Acier forgé, 4 sorties injecteurs + 1 entrée pompe ; pression de service 1 600 à 2 500 bar selon génération",
+   "precision": "Acier forgé, 4 sorties injecteurs + 1 entrée pompe ; pression de service 1 600 à 2 700 bar selon génération",
    "qte": "1",
    "position": "Au-dessus de la face avant de la culasse",
    "conseil": "Bouchonner chaque orifice dès le démontage : la moindre impureté détruit pompe et injecteurs.",
@@ -428,7 +428,7 @@
     "Piézoélectrique",
     "Neuf ou échange standard (reconditionné)"
    ],
-   "precision": "Injecteur rampe commune multitrou, 1 600 à 2 500 bar selon génération. Modèle représenté : électromagnétique, entrée latérale",
+   "precision": "Injecteur rampe commune multitrou, 1 600 à 2 700 bar selon génération. Modèle représenté : électromagnétique, entrée latérale",
    "qte": "4",
    "position": "Verticaux dans la culasse, entre les arbres à cames",
    "conseil": "Codage (IMA / classes) à la valise après remplacement ; rondelle cuivre neuve, puits nettoyé ; débits de retour mesurés avant de condamner un injecteur.",
@@ -539,7 +539,7 @@
     "Radiale 3 pistons",
     "En ligne 1 à 2 pistons"
    ],
-   "precision": "1 600 à 2 500 bar selon génération, entraînée par la distribution. Modèle représenté : radiale à 3 pistons à 120°, une seule sortie haute pression, vanne de dosage à l’aspiration",
+   "precision": "1 600 à 2 700 bar selon génération, entraînée par la distribution. Modèle représenté : radiale à 3 pistons à 120°, une seule sortie haute pression, vanne de dosage à l’aspiration",
    "qte": "1",
    "position": "À l'avant du bloc, côté distribution",
    "conseil": "Limaille dans le filtre = rinçage complet du circuit (rampe, conduites, injecteurs) obligatoire ; calage et poulie selon méthode constructeur.",
@@ -911,6 +911,13 @@
      "label": "Réservoir (portion)"
     }
    ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : système à rampe commune à injecteurs piézoélectriques",
+   "url": "https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/diesel-common-rail-system-piezo/ps_summary_common-rail-system-with-piezo-injectors_en_16x9_20250818.pdf",
+   "confirme": "Rampe commune : pression maximale jusqu'à 2 700 bar avec injecteurs piézoélectriques."
   }
  ]
 }

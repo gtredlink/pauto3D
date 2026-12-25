@@ -315,5 +315,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Fabricant de bougies : pose et serrage",
+   "url": "https://ngksparkplugs.com/en/resources/spark-plug-installation",
+   "confirme": "Serrage d'une bougie neuve à joint plat : à la main, puis 1/2 à 2/3 de tour ; siège conique : 1/16 de tour ; tableau de couples par filetage et matière de culasse."
+  },
+  {
+   "titre": "Équipementier : contrôle d'une bobine d'allumage",
+   "url": "https://www.hella.com/techworld/uk/technical/car-electronics-and-electrics/check-ignition-coil/",
+   "confirme": "Constitution d'une bobine : noyau, enroulement primaire et secondaire, bornes 15, 1 et 4."
+  }
  ]
 }

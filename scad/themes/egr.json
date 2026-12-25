@@ -776,5 +776,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : recirculation des gaz d'échappement",
+   "url": "https://www.hella.com/techworld/uk/technical/car-electronics-and-electrics/exhaust-gas-recirculation/",
+   "confirme": "Une part des gaz d'échappement est renvoyée à l'admission pour baisser la température de combustion et les oxydes d'azote ; la vanne règle le débit."
+  },
+  {
+   "titre": "Équipementier : électrovannes pneumatiques en automobile",
+   "url": "https://www.ms-motorservice.com/sg/en/technipedia/electropneumatic-valves-in-motor-cars-1415",
+   "confirme": "Convertisseurs de pression pour la vanne EGR et le turbo à géométrie variable ; électrovannes pour le volet de by-pass du refroidisseur EGR."
+  }
  ]
 }

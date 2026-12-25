@@ -1452,5 +1452,17 @@
     }
    ]
   }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : post-traitement des gaz d'échappement",
+   "url": "https://www.hella.com/techworld/uk/technical/exhaust-technology/exhaust-gas-aftertreatment-design-diagnostics/",
+   "confirme": "Régénération passive entre 350 et 500 °C, active vers 600 à 650 °C ; les cendres restent dans le filtre ; le catalyseur d'oxydation prépare la régénération et aide le SCR."
+  },
+  {
+   "titre": "Équipementier : capteur NOx",
+   "url": "https://www.hella.com/techworld/uk/technical/car-electronics-and-electrics/nitrogen-oxide-sensor-nox-sensor/",
+   "confirme": "Un capteur NOx en amont et un en aval du catalyseur SCR ; l'aval surveille son efficacité."
+  }
  ]
 }

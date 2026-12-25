@@ -833,5 +833,17 @@
   -0.4,
   -0.85,
   0.52
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : filtres à huile",
+   "url": "https://www.mahle-aftermarket.com/na/en/products-and-services/filters/oil-filters/",
+   "confirme": "Filtre à huile : clapet de dérivation et clapet anti-retour ; des filtres d'aspect identique diffèrent par leurs clapets et leur filetage."
+  },
+  {
+   "titre": "Fabricant de filtres : filtre à huile",
+   "url": "https://mann-filter.com/en/parts/oil-filter.html",
+   "confirme": "Clapet anti-retour qui garde le filtre plein moteur arrêté, clapet de dérivation à froid."
+  }
  ]
 }
