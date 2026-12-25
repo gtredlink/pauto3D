@@ -539,6 +539,30 @@
    ],
    "metalness": 0,
    "roughness": 0.42
+  },
+  "vehicule_pont_voile": {
+   "color": [
+    0.6,
+    0.63,
+    0.68
+   ],
+   "xray": true,
+   "base": 0.045,
+   "rim": 0.72,
+   "power": 2.1,
+   "brillant": 0.75
+  },
+  "vehicule_pont_voile_bleu": {
+   "color": [
+    0.06,
+    0.3,
+    0.75
+   ],
+   "xray": true,
+   "base": 0.045,
+   "rim": 0.72,
+   "power": 2.1,
+   "brillant": 0.75
   }
  },
  "pieces": [
@@ -1434,9 +1458,9 @@
     }
    ],
    "ancre": [
-    -2460,
+    -2910,
     -2850,
-    790
+    1590
    ]
   },
   {
@@ -1542,9 +1566,9 @@
     }
    ],
    "ancre": [
-    -4900,
+    -5350,
     -3170,
-    960
+    1760
    ]
   },
   {
@@ -1677,23 +1701,31 @@
    ],
    "geo": [
     {
-     "call": "pont_plateaux();",
-     "mat": "vehicule_pont"
-    },
-    {
-     "call": "pont_bras();",
+     "call": "pont_colonne(-1);",
      "mat": "vehicule_pont_bras"
     },
     {
-     "call": "pont_hachures();",
-     "mat": "vehicule_pont_jaune"
+     "call": "pont_colonne(1);",
+     "mat": "vehicule_pont_voile"
     },
     {
-     "call": "pont_axes();",
+     "call": "pont_capot(-1);",
+     "mat": "vehicule_pont"
+    },
+    {
+     "call": "pont_capot(1);",
+     "mat": "vehicule_pont_voile_bleu"
+    },
+    {
+     "call": "pont_embase();",
+     "mat": "vehicule_pont_bras"
+    },
+    {
+     "call": "pont_vis();",
      "mat": "vehicule_outil"
     },
     {
-     "call": "pont_sombre();",
+     "call": "pont_bras();",
      "mat": "vehicule_etabli"
     },
     {
@@ -1701,15 +1733,11 @@
      "mat": "conso_noir"
     },
     {
-     "call": "pont_pupitre();",
-     "mat": "vehicule_pont_bras"
-    },
-    {
-     "call": "pont_boutons_noirs();",
+     "call": "pont_boitier();",
      "mat": "conso_noir"
     },
     {
-     "call": "pont_boutons_jaunes();",
+     "call": "pont_bouton_jaune();",
      "mat": "vehicule_pont_jaune"
     },
     {
@@ -1722,9 +1750,9 @@
     }
    ],
    "ancre": [
-    -1386,
-    1010,
-    60
+    -1236,
+    -1487,
+    1300
    ]
   }
  ]

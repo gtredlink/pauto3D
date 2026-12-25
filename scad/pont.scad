@@ -1,4 +1,4 @@
-// Pont élévateur à double ciseaux, 3,5 t : formes communes à la fiche « Pont élévateur » et à la voiture de l'accueil.
+// Pont élévateur à double ciseaux, 3,5 t : formes de la fiche « Pont élévateur à ciseaux ».
 // Repère du pont : X le long du véhicule, Y en travers, Z vers le haut, sol à z = 0, milieu du pont à l'origine. Unités : mm.
 // Cotes recoupées sur deux notices : plateau 1 420 + 2 rallonges de 265 = 1 950 × 610, écart 800, replié 100 à 105, levée 1 900 à 1 950,
 // pupitre 280 × 254 × 1 328. Cinématique calculée : à chaque hauteur H, les quatre bras gardent leur longueur.
@@ -146,20 +146,3 @@ module pt_fin_course() translate([PT_XL + 190, -PT_YC - 268, 12]) { translate([-
 module pt_traverse(H, x) { translate([x, 0, H + 26]) { difference() { rbox_v([70, 1500, 50], 6); translate([0, 0, 0]) cube([60, 1600, 40], center=true); }
     for (s=[-1, 1]) translate([0, s*560, 24]) { translate([-42, -60, 0]) cube([84, 120, 8]); translate([0, 0, 8]) cylinder(r=17, h=70, $fn=pf(32)); } } }
 module pt_traverse_tampons(H, x) for (s=[-1, 1]) translate([x, s*560, H + 128]) rcyl(46, 18, 4, 44);
-
-// ================================================================ accueil : même pont, sous la berline. Repère véhicule ; le sol de l'atelier est à z = -PONT_LEVE.
-PONT_LEVE = 950;                               // hauteur dont la voiture est levée
-PONT_HT = 126;                                 // dessus du plateau dans le repère de la voiture (bas de caisse 186, tampon 60)
-module pont_place($leger=true) translate([-1386, 0, -PONT_LEVE]) mirror([1, 0, 0]) children();
-PONT_H = PONT_LEVE + PONT_HT;
-module pont_plateaux() pont_place() pt_cotes() { pt_plateau(PONT_H); for (x=[-1, 1]) pt_rallonge(PONT_H, x); }
-module pont_bras() pont_place() pt_cotes() for (e=[0, 1]) pt_bras(PONT_H, e);
-module pont_hachures() pont_place() pt_cotes() pt_hachures(PONT_H);
-module pont_axes() pont_place() { pt_cotes() { pt_axes(PONT_H); pt_traverses(PONT_H); pt_verin_tige(PONT_H); } }
-module pont_sombre() pont_place() { pt_cotes() { pt_chassis(); pt_verin_corps(PONT_H); pt_verin_tete(PONT_H); } pt_goulotte(); pt_socle(); pt_facade(); }
-module pont_tampons() pont_place() for (s=[-1, 1]) translate([0, s*812, 0]) pt_tampons(PONT_H, 60, [-655, 655]);
-module pont_pupitre() pont_place() { pt_armoire(); pt_porte(); }
-module pont_boutons_noirs() pont_place() pt_boutons_noirs();
-module pont_boutons_jaunes() pont_place() { pt_bouton_jaune(); pt_bouton_vert(); }
-module pont_bouton_rouge() pont_place() pt_bouton_rouge();
-module pont_afficheur() pont_place() pt_afficheur();

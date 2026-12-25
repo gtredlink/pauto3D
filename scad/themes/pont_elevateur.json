@@ -1,6 +1,6 @@
 {
  "id": "pont_elevateur",
- "titre": "Pont élévateur",
+ "titre": "Pont élévateur à ciseaux",
  "scad": "pont_elevateur.scad",
  "camera": [
   -1,

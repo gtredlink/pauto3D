@@ -31,7 +31,7 @@ try {
   dit("voiture montée à l'ouverture", await js(`!document.querySelector("#controls").hidden && +document.querySelector("#explode").value === 0`));
   await js(`document.querySelector("#segEclate").click()`); dit("voiture éclatée", await attend(`+document.querySelector("#explode").value === 1`)); await photo("accueil_eclate");
   await js(`document.querySelector("#segMonte").click()`); dit("voiture remontée", await attend(`+document.querySelector("#explode").value === 0`));
-  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Outillage d'atelier").click()`); dit("l'établi ouvre l'outillage", await attend(`location.hash === "#/r/outillage" && document.querySelectorAll(".card").length === 12`)); await photo("outillage");
+  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Outillage d'atelier").click()`); dit("l'établi ouvre l'outillage", await attend(`location.hash === "#/r/outillage" && document.querySelectorAll(".card").length >= 12`)); await photo("outillage");
   await va("#/"); await dors(500); await attend(pret); await dors(1500);
   await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Pont élévateur").click()`); dit("le pont ouvre sa vue", await attend(`location.hash === "#/t/pont_elevateur"`)); await dors(500); await attend(pret);
   await va("#/"); await dors(500); await attend(pret); await dors(1500);

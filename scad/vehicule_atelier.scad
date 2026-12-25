@@ -1,8 +1,8 @@
 // Établi d'atelier derrière la voiture de l'accueil : zone cliquable de la rubrique « Outillage d'atelier ».
 // Même repère que vehicule.scad (X vers l'avant, Y vers la gauche, Z vers le haut, mm). Le poste regarde la voiture (+Y).
 // Profils dessinés à plat vus de face (x vers la droite de l'écran, y vers le haut), puis épaissis vers la voiture.
-include <pont.scad>                    // la berline est levée sur un pont à ciseaux : le sol de l'atelier est à z = -PONT_LEVE
-AT_X = -4410;  AT_Y = -3200;          // milieu du poste, centré derrière la voiture à l'écran ; plan du panneau mural
+include <pont2c.scad>                  // la berline est levée sur un pont à deux colonnes : le sol de l'atelier est à z = -PONT_LEVE
+AT_X = -4860;  AT_Y = -3200;          // milieu du poste, centré derrière la voiture à l'écran ; plan du panneau mural
 AT_L = 2600;   AT_P = 640;  AT_H = 900;   // plateau : longueur, profondeur, hauteur de travail
 AT_ECRAN = 14;                        // inclinaison de la tablette : positif = vers le plafond, jamais vers le sol
 assert(AT_ECRAN >= 0);

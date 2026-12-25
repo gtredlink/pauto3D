@@ -44,6 +44,11 @@ def site(d):
         if not os.path.exists(f"{W}/thumbs/{i}.webp"): sys.exit(f"vignette absente : {i}")
         shutil.copy(f"{W}/thumbs/{i}.webp", f"{d}/thumbs/")
     shutil.copy(f"{W}/thumbs/.empreintes.json", f"{d}/thumbs/"); shutil.copy(f"{W}/site.json", d); shutil.copy(f"{R}/LICENSE", d)
+    for t in m["themes"]:                                                   # sources (leurs adresses citent des marques) et appels OpenSCAD : inutiles au visiteur
+        t.pop("sources", None)
+        for p in t["pieces"]:
+            p.pop("sources", None)
+            for q in p["geo"]: q.pop("call", None)
     json.dump(m, open(f"{d}/themes.json", "w"), ensure_ascii=False, separators=(",", ":")); json.dump(g, open(f"{d}/empreintes.json", "w"), indent=0)
     for f in ("matieres.js", "style.css", "theme-init.js", "apercu.jpg"): shutil.copy(f"{W}/{f}", d)
     v = lambda f: sha(lire(f"{d}/{f}"))[:10]                                # une empreinte dans l'adresse : jamais un ancien script avec une page neuve

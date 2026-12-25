@@ -933,8 +933,13 @@
           "a_venir": true
         },
         {
+          "id": "pont_deux_colonnes",
+          "titre": "Pont élévateur à deux colonnes",
+          "a_venir": true
+        },
+        {
           "id": "pont_elevateur",
-          "titre": "Pont élévateur"
+          "titre": "Pont élévateur à ciseaux"
         },
         {
           "id": "outillage_levage",
