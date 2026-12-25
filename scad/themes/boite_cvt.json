@@ -1,0 +1,1584 @@
+{
+ "id": "boite_cvt",
+ "titre": "Boîte à variation continue (CVT)",
+ "scad": "boite_cvt.scad",
+ "camera": [
+  0.92,
+  -0.38,
+  0.25
+ ],
+ "materiaux": {
+  "boite_cvt_moteur": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "boite_cvt_mobile": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "boite_cvt_mobile_vitre": {
+   "color": [
+    0.24,
+    0.5,
+    0.85
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4,
+   "opacity": 0.3
+  },
+  "boite_cvt_fixe_vitre": {
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4,
+   "opacity": 0.32
+  },
+  "boite_cvt_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "boite_cvt_courroie": {
+   "color": [
+    0.83,
+    0.64,
+    0.3
+   ],
+   "metalness": 0.9,
+   "roughness": 0.34
+  },
+  "boite_cvt_anneaux": {
+   "color": [
+    0.9,
+    0.9,
+    0.92
+   ],
+   "metalness": 1,
+   "roughness": 0.2
+  },
+  "boite_cvt_tole": {
+   "color": [
+    0.5,
+    0.51,
+    0.54
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "boite_cvt_fonte": {
+   "color": [
+    0.36,
+    0.37,
+    0.39
+   ],
+   "metalness": 0.8,
+   "roughness": 0.45
+  },
+  "boite_cvt_garniture": {
+   "color": [
+    0.45,
+    0.29,
+    0.17
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "boite_cvt_ptfe": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_cvt_ressort": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "boite_cvt_aimant": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "boite_cvt_papier": {
+   "color": [
+    0.87,
+    0.79,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "boite_cvt_liege": {
+   "color": [
+    0.62,
+    0.45,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "boite_cvt_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.2
+  },
+  "boite_cvt_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_cvt_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "sources": [
+  {
+   "titre": "Coupe d'une boîte CVT à convertisseur (figure 1 regardée : ordre convertisseur, pompe, inverseur, poulies, réducteur, différentiel ; cylindres des flasques mobiles opposés) ; rapports 2,645 à 0,405, plage 6,54, entraxe 170 et 180 mm, masse 96 à 97 kg",
+   "url": "https://global.honda/en/technical-review/PDF/024-2/024-2_47e.pdf"
+  },
+  {
+   "titre": "Courroie métallique : angle de flasque 11 et 9 degrés, entraxes 156 et 170 mm, 12 anneaux",
+   "url": "https://global.honda/en/technical-review/PDF/022-1/22-1_158e.pdf"
+  },
+  {
+   "titre": "Courroie à neuf anneaux par côté, épaisseur d'anneau 0,184 mm",
+   "url": "https://global.honda/en/technical-review/PDF/020-1/20-1_14e.pdf"
+  },
+  {
+   "titre": "Fascicule d'autoformation d'une boîte CVT à chaîne : variateur 2,40 à 0,40, pression de pompe 60 bar au plus, 7,5 L au remplissage, 4,5 L à la vidange, embrayages humides, 88 kg",
+   "url": "https://www.vag-technique.fr/ext_files/ssp/audi/SSP_228_partie_1_Bo%C3%AEte_%C3%A0_variation_continue_multitronic_01J.pdf"
+  },
+  {
+   "titre": "Mesure de pressions sur une boîte CVT à courroie : 140 psi au ralenti, près de 900 psi au calage ; valve de débit, capteurs, manomètre de 1000 psi",
+   "url": "https://gearsmagazine.com/magazine/jatco-cvt-pressures-diagnostics/"
+  },
+  {
+   "titre": "Formation technique : poulies, segments, ressort, roulements, capteurs, filtre haute pression, chaîne",
+   "url": "https://atracom.blob.core.windows.net/webinars/import/nissan_cvt_internal.pdf"
+  },
+  {
+   "titre": "Notice de remplissage d'une boîte CVT : 3 à 4 L, vidange à 60 000 miles, contrôle à 30 000 miles",
+   "url": "https://cdn.transend.us/img/806-AAEB-Instructions.pdf"
+  },
+  {
+   "titre": "Remplacement de l'huile CVT : 40 000 à 60 000 km conseillés, 8,1 L au total, aucun remplacement demandé par le fabricant de la boîte",
+   "url": "https://www.mitsubishiman.ru/en/Lancer/9_p/main/service/zamena-rabochey-zhidkosti-v-variatore-ili-akpp"
+  },
+  {
+   "titre": "Extrait de recherche seulement : environ 400 éléments en acier (thèse)",
+   "url": "https://repository.tudelft.nl/record/uuid:bbe64340-c034-4a59-87ae-d9bf141c0e75"
+  },
+  {
+   "titre": "Extrait de recherche seulement : 6 à 12 anneaux par côté, 0,008 pouce",
+   "url": "https://gearsmagazine.com/magazine/handle-with-care-cvt-belts/"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "rapports",
+   "num": 1,
+   "libelle": "Variateur en deux états (repère de lecture)",
+   "vendable": false,
+   "precision": "RAPPORT COURT, au départ : 2,4 tours de la poulie menante pour 1 tour de la poulie menée. RAPPORT LONG, sur route : 0,4 tour pour 1 tour. Entre les deux, tous les rapports existent, sans palier : plage totale d'environ 6. La courroie garde la même longueur et l'entraxe ne change pas : quand une poulie se ferme, l'autre s'ouvre d'autant. Flasques avant dessinés translucides",
+   "qte": "2 états",
+   "position": "Repère de lecture, hors de la boîte",
+   "conseil": "Bleu = flasques mobiles, gris = flasques fixes, doré = courroie. Le flasque mobile est à l'opposé sur les deux poulies : la courroie se décale de quelques millimètres mais reste alignée. À ne pas confondre avec la transmission à train épicycloïdal des hybrides, souvent appelée e-CVT : elle n'a ni poulies ni courroie (voir la vue de la transmission hybride à train épicycloïdal).",
+   "associees": [
+    "poulies",
+    "courroie"
+   ],
+   "ancre": [
+    140,
+    -265,
+    -430
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_r_elements(0);",
+     "mat": "boite_cvt_courroie",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_anneaux(0);",
+     "mat": "boite_cvt_anneaux",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arriere_fixe(0);",
+     "mat": "acier",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arriere_mobile(0);",
+     "mat": "boite_cvt_mobile",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_avant_mobile(0);",
+     "mat": "boite_cvt_mobile_vitre",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_avant_fixe(0);",
+     "mat": "boite_cvt_fixe_vitre",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arbre_mene(0);",
+     "mat": "acier",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_plaque(0);",
+     "mat": "plastique_noir",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_texte(0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_legende(0, 0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_legende(0, 1);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport court : la courroie est près de l'axe côté moteur, loin de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_elements(1);",
+     "mat": "boite_cvt_courroie",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_anneaux(1);",
+     "mat": "boite_cvt_anneaux",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arriere_fixe(1);",
+     "mat": "acier",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arriere_mobile(1);",
+     "mat": "boite_cvt_mobile",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_avant_mobile(1);",
+     "mat": "boite_cvt_mobile_vitre",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_avant_fixe(1);",
+     "mat": "boite_cvt_fixe_vitre",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_arbre_mene(1);",
+     "mat": "acier",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_texte(1);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_legende(1, 0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_legende(1, 1);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Rapport long : la courroie est loin de l'axe côté moteur, près de l'axe côté roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_g_elements();",
+     "mat": "boite_cvt_courroie",
+     "label": "Courroie agrandie cinq fois : éléments enfilés sur les deux jeux d'anneaux",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_g_anneaux();",
+     "mat": "boite_cvt_anneaux",
+     "label": "Courroie agrandie cinq fois : éléments enfilés sur les deux jeux d'anneaux",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Courroie agrandie cinq fois : éléments enfilés sur les deux jeux d'anneaux",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_r_texte(2);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Courroie agrandie cinq fois : éléments enfilés sur les deux jeux d'anneaux",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "convertisseur",
+   "num": 2,
+   "libelle": "Convertisseur de couple",
+   "vendable": true,
+   "sous_familles": [
+    "Convertisseur neuf",
+    "Convertisseur en échange standard",
+    "Embrayage de départ humide (autre conception)"
+   ],
+   "precision": "Transmet le couple par l'huile au départ, puis se verrouille : l'embrayage de pontage supprime le glissement dès quelques dizaines de km/h. Diamètre 200 à 260 mm en ordre de grandeur. D'autres boîtes CVT n'en ont pas : un embrayage multidisque humide ou électromagnétique assure le départ. Représenté ouvert pour montrer l'intérieur ; la pièce vendue est soudée",
+   "qte": "1",
+   "position": "Dans la cloche, entre le moteur et la boîte",
+   "canal": "Échange standard (convertisseur reconditionné) ou réseau constructeur, neuf",
+   "conseil": "Broutement ou vibration à vitesse stabilisée : contrôler d'abord l'huile, puis l'embrayage de pontage. Après une casse interne, il garde de la limaille et ne se rince pas bien : le remplacer. À la pose, le remplir d'huile, l'engager jusqu'au fond des cannelures et de la pompe, contrôler la cote d'enfoncement : mal engagé, il détruit la pompe au serrage de la cloche.",
+   "associees": [
+    "pompe",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_cv_couvercle();",
+     "mat": "boite_cvt_moteur",
+     "label": "Couvercle avant du convertisseur, côté moteur",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_garniture();",
+     "mat": "graphite",
+     "label": "Garniture de pontage",
+     "explode": [
+      0,
+      -450,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_pontage();",
+     "mat": "acier",
+     "label": "Embrayage de pontage et ses ressorts",
+     "explode": [
+      0,
+      -440,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_turbine();",
+     "mat": "acier_poli",
+     "label": "Turbine, reliée à la boîte",
+     "explode": [
+      0,
+      -400,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_stator();",
+     "mat": "alu_fonderie",
+     "label": "Réacteur et sa roue libre",
+     "explode": [
+      0,
+      -355,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_pompe();",
+     "mat": "boite_cvt_moteur",
+     "label": "Impulseur, qui entraîne aussi la pompe à huile",
+     "explode": [
+      0,
+      -320,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inverseur",
+   "num": 3,
+   "libelle": "Inverseur de marche, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Kit de disques garnis et lisses",
+    "Pistons et joints de piston",
+    "Train épicycloïdal"
+   ],
+   "precision": "La poulie ne tourne que dans un sens : un petit train épicycloïdal fait la marche arrière. Marche avant : l'embrayage lie le soleil à la couronne, tout tourne d'un bloc. Marche arrière : le frein bloque le porte-satellites, la couronne tourne à l'envers. Point mort : les deux sont relâchés. Représentés : 3 disques garnis par organe, 4 satellites",
+   "qte": "1 embrayage, 1 frein, 1 train",
+   "position": "Entre le convertisseur et la poulie menante",
+   "canal": "Rechange indépendante (disques et joints, spécialistes de la boîte automatique) ; réseau constructeur pour le train",
+   "conseil": "Prise lente ou choc au passage en D ou en R : contrôler niveau, huile et pression avant d'ouvrir. Une seule marche absente oriente vers son embrayage ou son frein, les deux absentes vers la pompe ou la pression générale. Disques neufs à tremper dans l'huile de la boîte avant montage ; jeu du paquet à mettre à la cote du constructeur avec le disque de réglage ; joints de piston neufs.",
+   "associees": [
+    "poulies",
+    "bloc",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_iv_ar_tambour();",
+     "mat": "boite_cvt_tole",
+     "label": "Frein de marche arrière : tambour fixe",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_ar_piston();",
+     "mat": "alu_piston",
+     "label": "Frein de marche arrière : piston",
+     "explode": [
+      0,
+      -10,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_ar_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Frein de marche arrière : disques",
+     "explode": [
+      0,
+      25,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_ar_lisses();",
+     "mat": "acier",
+     "label": "Frein de marche arrière : disques",
+     "explode": [
+      0,
+      25,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_porte();",
+     "mat": "boite_cvt_tole",
+     "label": "Porte-satellites",
+     "explode": [
+      0,
+      80,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_satellites();",
+     "mat": "acier_poli",
+     "label": "Satellites, en prise avec le soleil",
+     "explode": [
+      0,
+      260,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_arbre();",
+     "mat": "boite_cvt_moteur",
+     "label": "Arbre d'entrée et soleil",
+     "explode": [
+      0,
+      260,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_av_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Embrayage de marche avant : disques",
+     "explode": [
+      0,
+      310,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_av_lisses();",
+     "mat": "acier",
+     "label": "Embrayage de marche avant : disques",
+     "explode": [
+      0,
+      310,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_av_piston();",
+     "mat": "alu_piston",
+     "label": "Embrayage de marche avant : piston",
+     "explode": [
+      0,
+      335,
+      0
+     ]
+    },
+    {
+     "call": "bcv_iv_cloche();",
+     "mat": "boite_cvt_tole",
+     "label": "Cloche et couronne, liées à la poulie menante",
+     "explode": [
+      0,
+      400,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 4,
+   "libelle": "Pompe à huile, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe complète",
+    "Jeu de pignons",
+    "Valve de débit",
+    "Joints de pompe"
+   ],
+   "precision": "Entraînée par le moteur, elle fournit la pression qui serre la courroie, commande les embrayages et graisse la boîte. Pression de ligne : environ 10 bar au ralenti, jusqu'à 60 bar environ en pleine charge, bien plus que sur une boîte automatique classique. Représentée : à engrenage intérieur, menée par le moyeu du convertisseur ; d'autres sont à palettes, déportées et menées par chaîne",
+   "qte": "1",
+   "position": "Derrière le convertisseur, sur la cloison de cloche",
+   "canal": "Réseau constructeur ; rechange indépendante chez les spécialistes de la boîte automatique",
+   "conseil": "Sifflement, prise lente à froid, patinage en charge : contrôler niveau et crépine, puis mesurer la pression avec un manomètre adapté (70 bar au moins). La valve de débit de la pompe peut se coincer et faire chuter la pression sans que les pignons soient usés. Moteur arrêté, la pompe ne graisse plus : remorquage roues motrices levées. Joint et bague neufs au remontage.",
+   "associees": [
+    "convertisseur",
+    "crepine",
+    "bloc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Corps de pompe",
+     "explode": [
+      0,
+      -245,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_anneau();",
+     "mat": "acier",
+     "label": "Pignons intérieur et extérieur",
+     "explode": [
+      0,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_rotor();",
+     "mat": "acier_poli",
+     "label": "Pignons intérieur et extérieur",
+     "explode": [
+      0,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_couvercle();",
+     "mat": "boite_cvt_fonte",
+     "label": "Couvercle et tube fixe du réacteur",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de pompe",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poulies",
+   "num": 5,
+   "libelle": "Poulies de variateur, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Jeu de poulies avec courroie",
+    "Poulie menante",
+    "Poulie menée",
+    "Roulements de poulie",
+    "Segments d'étanchéité"
+   ],
+   "precision": "Chaque poulie a un flasque fixe, taillé avec l'arbre, et un flasque mobile poussé par l'huile. Faces coniques à 11° en général, 9° sur des modèles récents. La poulie menante règle le rapport, la poulie menée serre la courroie ; son ressort garde un serrage minimal à l'arrêt. Course du flasque mobile : environ 17 mm sur le modèle représenté, pour un entraxe de 170 mm (156 à 180 mm sur les modèles relevés)",
+   "qte": "2",
+   "position": "Au cœur de la boîte, sur deux arbres parallèles",
+   "canal": "Réseau constructeur (souvent en jeu avec la courroie) ; échange standard chez les reconditionneurs spécialisés",
+   "conseil": "Faces à contrôler à la lumière rasante : une rayure circulaire, une trace bleue ou un creux imposent le remplacement avec la courroie, car les débris ont circulé partout. Ne jamais polir une face : sa rugosité fait partie de l'adhérence. Ronronnement qui suit la vitesse : roulements de poulie, une panne courante. Segments d'étanchéité neufs. Démontage à la presse ou à l'extracteur : le ressort est fortement comprimé.",
+   "associees": [
+    "courroie",
+    "bloc",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_pp_fixe();",
+     "mat": "acier_poli",
+     "label": "Poulie menante : arbre et flasque fixe",
+     "explode": [
+      0,
+      430,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pp_roulements();",
+     "mat": "acier",
+     "label": "Poulie menante : arbre et flasque fixe",
+     "explode": [
+      0,
+      430,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pp_mobile();",
+     "mat": "boite_cvt_mobile",
+     "label": "Poulie menante : flasque mobile",
+     "explode": [
+      0,
+      530,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pp_segment();",
+     "mat": "boite_cvt_ptfe",
+     "label": "Poulie menante : piston fixe, segment et écrou",
+     "explode": [
+      0,
+      568,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pp_piston();",
+     "mat": "acier",
+     "label": "Poulie menante : piston fixe, segment et écrou",
+     "explode": [
+      0,
+      580,
+      0
+     ]
+    },
+    {
+     "call": "bcv_ps_piston();",
+     "mat": "acier",
+     "label": "Poulie menée : piston fixe, segment et écrou",
+     "explode": [
+      0,
+      -60,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_segment();",
+     "mat": "boite_cvt_ptfe",
+     "label": "Poulie menée : piston fixe, segment et écrou",
+     "explode": [
+      0,
+      -48,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_ressort();",
+     "mat": "boite_cvt_ressort",
+     "label": "Poulie menée : ressort de serrage",
+     "explode": [
+      0,
+      -20,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_mobile();",
+     "mat": "boite_cvt_mobile",
+     "label": "Poulie menée : flasque mobile",
+     "explode": [
+      0,
+      60,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_fixe();",
+     "mat": "acier_poli",
+     "label": "Poulie menée : arbre et flasque fixe",
+     "explode": [
+      0,
+      270,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_roulements();",
+     "mat": "acier",
+     "label": "Poulie menée : arbre et flasque fixe",
+     "explode": [
+      0,
+      270,
+      132
+     ]
+    },
+    {
+     "call": "bcv_ps_parking();",
+     "mat": "boite_cvt_fonte",
+     "label": "Roue de verrouillage de stationnement",
+     "explode": [
+      0,
+      270,
+      132
+     ]
+    }
+   ]
+  },
+  {
+   "id": "courroie",
+   "num": 6,
+   "libelle": "Courroie métallique de variateur",
+   "vendable": true,
+   "sous_familles": [
+    "Courroie poussée à éléments et anneaux",
+    "Chaîne à maillons (autre conception)"
+   ],
+   "precision": "Environ 400 petits éléments d'acier, guidés par deux jeux d'anneaux très minces (6 à 12 anneaux de 0,2 mm par côté). Les éléments transmettent l'effort en se poussant l'un l'autre, les anneaux restent tendus. Elle travaille dans l'huile. D'autres boîtes utilisent une chaîne à maillons, pour des couples plus élevés. Longueur : environ 680 mm sur le modèle représenté ; éléments dessinés plus épais et moins nombreux",
+   "qte": "1",
+   "position": "Entre les deux poulies",
+   "canal": "Rechange indépendante (spécialistes de la boîte automatique) ou réseau constructeur",
+   "conseil": "Patinage, à-coups, limaille brillante dans le carter d'huile : ne plus rouler, une courroie qui glisse raye les poulies en peu de temps. Se remplace avec les poulies, ou après contrôle sévère de leurs faces. Sens de marche repéré par une flèche ou un marquage : le respecter. La tenir avec son lien de maintien : si elle se défait, les éléments s'éparpillent. Ne jamais la plier ni la nettoyer au solvant agressif.",
+   "associees": [
+    "poulies",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_courroie_elements();",
+     "mat": "boite_cvt_courroie",
+     "label": "Éléments en acier",
+     "explode": [
+      0,
+      470,
+      -380
+     ]
+    },
+    {
+     "call": "bcv_courroie_anneaux();",
+     "mat": "boite_cvt_anneaux",
+     "label": "Deux jeux d'anneaux",
+     "explode": [
+      0,
+      470,
+      -380
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "num": 7,
+   "libelle": "Bloc hydraulique et électrovannes, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Bloc hydraulique complet",
+    "Électrovanne",
+    "Capteur de pression",
+    "Moteur pas à pas de rapport (selon la boîte)"
+   ],
+   "precision": "Commande la pression de chaque poulie, l'embrayage, le frein et le pontage du convertisseur. Représenté : deux demi-blocs, tôle de séparation, 5 électrovannes, 2 capteurs de pression. Certaines boîtes règlent le rapport avec un moteur pas à pas, ou portent le calculateur sur le bloc",
+   "qte": "1",
+   "position": "Sous les poulies, dans le carter d'huile",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Lire les défauts et les pressions demandées et mesurées avant de déposer. Défaut fréquent : capteur de pression ou électrovanne encrassée par la limaille. Propreté absolue, repérer billes et ressorts, serrage au couple dans l'ordre du constructeur. Après remplacement : transférer les valeurs d'étalonnage et faire les apprentissages au diagnostic, sinon à-coups et patinage de la courroie.",
+   "associees": [
+    "poulies",
+    "crepine",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_bh_corps();",
+     "mat": "alu_fonderie",
+     "label": "Demi-blocs",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_tole();",
+     "mat": "boite_cvt_tole",
+     "label": "Tôle de séparation",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_vannes();",
+     "mat": "acier",
+     "label": "Électrovannes",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_prises();",
+     "mat": "plastique_noir",
+     "label": "Électrovannes",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_capteurs();",
+     "mat": "bronze",
+     "label": "Capteurs de pression",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crepine",
+   "num": 8,
+   "libelle": "Crépine et filtre, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Crépine",
+    "Filtre haute pression",
+    "Joint de crépine",
+    "Kit de vidange avec joint de carter"
+   ],
+   "precision": "La crépine retient les grosses particules avant la pompe ; un filtre fin en papier, sur le circuit du refroidisseur, protège le bloc hydraulique et les poulies. Les aimants du carter captent la limaille. Le second filtre n'existe pas sur toutes les boîtes",
+   "qte": "1 crépine, 1 filtre selon la boîte",
+   "position": "Crépine sous le bloc hydraulique ; filtre sur le carter ou près de l'échangeur",
+   "canal": "Rechange indépendante (kit de vidange) ou réseau constructeur",
+   "conseil": "À changer avec l'huile quand la boîte s'ouvre par le carter. Dépôt gris fin sur les aimants : usure normale ; copeaux ou paillettes : boîte à diagnostiquer. Un filtre fin colmaté fait chauffer la boîte et déclenche un défaut de température, même s'il a l'air propre : le remplacer. Joints toriques neufs et huilés.",
+   "associees": [
+    "huile",
+    "joints",
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_crepine_joint();",
+     "mat": "caoutchouc",
+     "label": "Crépine et son joint",
+     "explode": [
+      0,
+      -130,
+      -60
+     ]
+    },
+    {
+     "call": "bcv_crepine();",
+     "mat": "plastique_noir",
+     "label": "Crépine et son joint",
+     "explode": [
+      0,
+      -130,
+      -85
+     ]
+    },
+    {
+     "call": "bcv_crepine_toile();",
+     "mat": "acier_poli",
+     "label": "Toile de la crépine",
+     "explode": [
+      0,
+      -130,
+      -125
+     ]
+    },
+    {
+     "call": "bcv_pan_aimants();",
+     "mat": "boite_cvt_aimant",
+     "label": "Aimants du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -150
+     ]
+    },
+    {
+     "call": "bcv_filtre_papier();",
+     "mat": "boite_cvt_papier",
+     "label": "Filtre haute pression",
+     "explode": [
+      -60,
+      250,
+      -190
+     ]
+    },
+    {
+     "call": "bcv_filtre_embouts();",
+     "mat": "acier",
+     "label": "Filtre haute pression",
+     "explode": [
+      -60,
+      250,
+      -190
+     ]
+    },
+    {
+     "call": "bcv_filtre_joint();",
+     "mat": "caoutchouc",
+     "label": "Filtre haute pression : joint du couvercle",
+     "explode": [
+      20,
+      250,
+      -190
+     ]
+    },
+    {
+     "call": "bcv_filtre_couvercle();",
+     "mat": "alu_fonderie",
+     "label": "Filtre haute pression : couvercle",
+     "explode": [
+      80,
+      250,
+      -190
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reducteur",
+   "num": 9,
+   "libelle": "Réducteur et différentiel, boîte à variation continue (non vendus seuls)",
+   "vendable": false,
+   "precision": "La poulie menée tourne trop vite pour les roues : deux étages de pignons réduisent d'environ 5, et l'arbre intermédiaire remet la rotation dans le bon sens. Le différentiel répartit le couple entre les deux roues. Dents représentées : 32 et 49, puis 19 et 62",
+   "qte": "2 étages, 1 différentiel",
+   "position": "À l'arrière de la boîte, sous la poulie menée",
+   "conseil": "Bruit qui suit la vitesse de la voiture, au lever de pied surtout : roulements du différentiel ou de l'arbre intermédiaire. Le plus souvent graissé par l'huile de la boîte ; sur certaines, le différentiel a sa propre huile, à contrôler à part. Sorties à remplacer avec des joints neufs.",
+   "associees": [
+    "poulies",
+    "joints",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_rd_pignon();",
+     "mat": "boite_cvt_roues",
+     "label": "Pignon de la poulie menée",
+     "explode": [
+      0,
+      270,
+      132
+     ]
+    },
+    {
+     "call": "bcv_rd_inter();",
+     "mat": "boite_cvt_roues",
+     "label": "Arbre intermédiaire",
+     "explode": [
+      0,
+      -600,
+      193
+     ]
+    },
+    {
+     "call": "bcv_rd_inter_roulements();",
+     "mat": "acier_poli",
+     "label": "Arbre intermédiaire",
+     "explode": [
+      0,
+      -600,
+      193
+     ]
+    },
+    {
+     "call": "bcv_rd_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de couronne",
+     "explode": [
+      0,
+      -425,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_boitier();",
+     "mat": "boite_cvt_fonte",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_pignons();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_roulements();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_couronne();",
+     "mat": "boite_cvt_roues",
+     "label": "Couronne de différentiel",
+     "explode": [
+      0,
+      -235,
+      310
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 10,
+   "libelle": "Joints, boîte à variation continue",
+   "vendable": true,
+   "sous_familles": [
+    "Bague d'étanchéité de convertisseur",
+    "Bague de sortie de roue",
+    "Joint de carter d'huile",
+    "Pochette de joints"
+   ],
+   "precision": "Bague à lèvre du convertisseur, deux bagues de sortie de roue, joint du carter d'huile, joint du couvercle arrière (souvent remplacé par de la pâte d'étanchéité). Dimensions propres à la boîte",
+   "qte": "3 bagues, 2 joints de plan",
+   "position": "Convertisseur, sorties de roue, carter d'huile, couvercle arrière",
+   "canal": "Rechange indépendante (bagues, pochettes de joints) ou réseau constructeur",
+   "conseil": "Huile dans la cloche : bague du convertisseur, à changer boîte déposée, en contrôlant la portée du moyeu. Joint de sortie neuf à chaque dépose d'arbre. Joint de carter neuf à chaque ouverture, portées propres et sèches, vis serrées en croix au couple. Contrôler le reniflard : bouché, il fait sortir l'huile par les lèvres. Toute fuite se traite vite, un manque d'huile use la courroie.",
+   "associees": [
+    "boite",
+    "huile",
+    "convertisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_joint_convertisseur();",
+     "mat": "caoutchouc",
+     "label": "Bague du convertisseur",
+     "explode": [
+      0,
+      -265,
+      0
+     ]
+    },
+    {
+     "call": "bcv_joint_droit();",
+     "mat": "caoutchouc",
+     "label": "Bague de sortie de roue droite",
+     "explode": [
+      0,
+      -440,
+      310
+     ]
+    },
+    {
+     "call": "bcv_joint_gauche();",
+     "mat": "caoutchouc",
+     "label": "Bague de sortie de roue gauche",
+     "explode": [
+      0,
+      -215,
+      310
+     ]
+    },
+    {
+     "call": "bcv_joint_couvercle();",
+     "mat": "joint_metal",
+     "label": "Joint du couvercle arrière",
+     "explode": [
+      0,
+      -440,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_joint_pan();",
+     "mat": "boite_cvt_liege",
+     "label": "Joint du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -175
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 11,
+   "libelle": "Huile de boîte à variation continue (CVT)",
+   "vendable": true,
+   "sous_familles": [
+    "Fluide CVT à la référence du constructeur",
+    "Bouchon de vidange",
+    "Rondelle de bouchon (à remplacer)"
+   ],
+   "precision": "Fluide propre aux CVT : il doit graisser et, en même temps, faire adhérer la courroie sur l'acier des poulies. Une huile de boîte automatique ordinaire (ATF) ne convient pas, sauf si le constructeur la prescrit. Vidange simple : 3 à 4,5 L ; contenance totale : environ 7 à 8 L sur des boîtes courantes. Quantité exacte à vérifier dans la documentation du constructeur",
+   "qte": "4 à 5 bidons de 1 L pour une vidange simple",
+   "position": "Dans la boîte ; vidange par le carter d'huile",
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "conseil": "Vidange vers 60 000 km en usage courant, plus tôt en usage sévère (ville, montagne, remorque, chaleur) ; certains constructeurs annoncent beaucoup plus ou aucun remplacement : le plan d'entretien du véhicule fait foi. Référence exacte du constructeur, jamais de mélange. Niveau à faire moteur tournant, à la température prescrite, lue au diagnostic. Remettre à zéro le compteur de vieillissement d'huile s'il existe. Odeur de brûlé ou huile noire : diagnostiquer avant de vidanger.",
+   "associees": [
+    "crepine",
+    "joints",
+    "courroie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_huile();",
+     "mat": "boite_cvt_bidon",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_huile_etiquette();",
+     "mat": "boite_cvt_etiquette",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bcv_pan_bouchon();",
+     "mat": "acier",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      -130,
+      -250
+     ]
+    },
+    {
+     "call": "bcv_pan_rondelle();",
+     "mat": "bronze",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      -130,
+      -235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 12,
+   "libelle": "Boîte à variation continue complète",
+   "vendable": true,
+   "sous_familles": [
+    "Boîte en échange standard",
+    "Boîte neuve",
+    "Boîte d'occasion contrôlée",
+    "Carter d'huile"
+   ],
+   "precision": "Boîte entière, avec ou sans convertisseur selon l'offre. Carters représentés translucides : cloche, carter principal, couvercle arrière, carter d'huile. Masse : environ 90 à 100 kg avec l'huile sur des modèles courants, à déposer avec un vérin de boîte",
+   "qte": "1",
+   "position": "Sous le capot, accolée au moteur, en général transversale",
+   "canal": "Échange standard (boîte reconditionnée contre l'ancienne) ou réseau constructeur, neuve",
+   "conseil": "Avant d'échanger : défauts, niveau et aspect de l'huile, pressions, faisceau et masses. L'échange standard est souvent plus sûr que l'ouverture quand la courroie a patiné. Rincer ou remplacer le refroidisseur d'huile et son filtre, sinon la limaille détruit la boîte neuve. Référence à relever sur la plaque de la boîte. Après la pose : huile au niveau, étalonnage des pressions et apprentissages au diagnostic, essai progressif.",
+   "associees": [
+    "convertisseur",
+    "huile",
+    "joints",
+    "bloc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_cloche();",
+     "mat": "boite_cvt_carter",
+     "label": "Cloche du convertisseur",
+     "explode": [
+      0,
+      -500,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_carter();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      -460,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_carter_palier();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      -460,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_couvercle();",
+     "mat": "boite_cvt_carter",
+     "label": "Couvercle arrière",
+     "explode": [
+      0,
+      -420,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_couvercle_vis();",
+     "mat": "acier",
+     "label": "Vis du couvercle arrière",
+     "explode": [
+      0,
+      -350,
+      -360
+     ]
+    },
+    {
+     "call": "bcv_pan();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -215
+     ]
+    },
+    {
+     "call": "bcv_pan_vis();",
+     "mat": "acier",
+     "label": "Vis du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -255
+     ]
+    }
+   ]
+  }
+ ]
+}
