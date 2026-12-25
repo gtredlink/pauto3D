@@ -739,8 +739,7 @@
           "titre": "Hybride série à prise directe et boîte à crabots sans embrayage",
           "motorisations": [
             "hybride"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "hybride_essieu_arriere",
@@ -950,8 +949,7 @@
         },
         {
           "id": "outillage_trains",
-          "titre": "Freinage, trains roulants et extracteurs",
-          "a_venir": true
+          "titre": "Freinage, trains roulants et extracteurs"
         },
         {
           "id": "outillage_pneu",

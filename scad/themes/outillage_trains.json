@@ -1,0 +1,2121 @@
+{
+ "id": "outillage_trains",
+ "titre": "Freinage, trains roulants et extracteurs",
+ "scad": "outillage_trains.scad",
+ "camera": [
+  0.8,
+  -0.12,
+  0.6
+ ],
+ "materiaux": {
+  "outillage_trains_effort": {
+   "color": [
+    0.9,
+    0.27,
+    0.01
+   ],
+   "metalness": 0.15,
+   "roughness": 0.42
+  },
+  "outillage_trains_appui": {
+   "color": [
+    0.05,
+    0.2,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.42
+  },
+  "outillage_trains_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "outillage_trains_chrome": {
+   "color": [
+    0.82,
+    0.83,
+    0.85
+   ],
+   "metalness": 0.95,
+   "roughness": 0.16
+  },
+  "outillage_trains_noir": {
+   "color": [
+    0.07,
+    0.075,
+    0.085
+   ],
+   "metalness": 0.35,
+   "roughness": 0.45
+  },
+  "outillage_trains_etrier": {
+   "color": [
+    0.55,
+    0.04,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "clearcoat": 0.6,
+   "opacity": 0.5
+  },
+  "outillage_trains_vehicule": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.32
+  },
+  "outillage_trains_vehicule_acier": {
+   "color": [
+    0.6,
+    0.62,
+    0.66
+   ],
+   "metalness": 0.6,
+   "roughness": 0.35,
+   "opacity": 0.62
+  },
+  "outillage_trains_vehicule_sombre": {
+   "color": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "opacity": 0.5
+  },
+  "outillage_trains_roulement": {
+   "color": [
+    0.55,
+    0.6,
+    0.68
+   ],
+   "metalness": 0.7,
+   "roughness": 0.25,
+   "opacity": 0.75
+  },
+  "outillage_trains_piste": {
+   "color": [
+    0.82,
+    0.82,
+    0.83
+   ],
+   "metalness": 0.8,
+   "roughness": 0.25,
+   "opacity": 0.55
+  },
+  "outillage_trains_ressort": {
+   "color": [
+    0.06,
+    0.065,
+    0.075
+   ],
+   "metalness": 0.3,
+   "roughness": 0.36,
+   "clearcoat": 0.5,
+   "opacity": 0.72
+  },
+  "outillage_trains_caoutchouc": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.78
+  },
+  "outillage_trains_flacon": {
+   "color": [
+    0.93,
+    0.93,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.28,
+   "opacity": 0.34
+  },
+  "outillage_trains_liquide": {
+   "color": [
+    0.8,
+    0.48,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_trains_tuyau": {
+   "color": [
+    0.9,
+    0.88,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.25,
+   "opacity": 0.5
+  },
+  "outillage_trains_tuyau_liquide": {
+   "color": [
+    0.8,
+    0.5,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.8
+  },
+  "outillage_trains_laiton": {
+   "color": [
+    0.8,
+    0.6,
+    0.26
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_trains_blanc": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_trains_encre": {
+   "color": [
+    0.04,
+    0.045,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "outillage_trains_vert": {
+   "color": [
+    0.08,
+    0.5,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "outillage_trains_interdit": {
+   "color": [
+    0.75,
+    0.02,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_trains_poignee": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_trains_coupe": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.35,
+   "roughness": 0.5
+  },
+  "outillage_trains_coupe_corps": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0.35,
+   "roughness": 0.5
+  },
+  "outillage_trains_etabli": {
+   "color": [
+    0.45,
+    0.4,
+    0.34
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "outillage_trains_plan": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  }
+ },
+ "sources": [
+  "Repousse-piston à rotation, outils de rappel à droite ou à gauche : https://www.hella.com/techworld/fr/ti/consigne-de-maintenance-etrier-de-frein-repousser-le-piston-de-frein",
+  "Sens de rotation du piston, inverse d'un côté sur certains véhicules : https://www.hella.com/techworld/us/bi/ford-all-models-with-rear-axle/",
+  "Repousse-piston, emploi et risques : https://www.ad.fr/guides/guide-conseil/freinage/repousse-piston-frein",
+  "Frein de stationnement électrique, mode maintenance avant de repousser les pistons : https://www.hella.com/techworld/ae/bi/mazda-cx5-with-electromechanical-parking-brake-activate-and-deactivate-maintenance-mode/",
+  "Frein électrique, commande de service obligatoire : https://static.nhtsa.gov/odi/tsbs/2016/MC-10127337-9999.pdf ; rappel de l'actionneur : https://www.manualslib.com/manual/1029699/Jeep-Cherokee.html?page=454",
+  "Purgeur électrique, réglage 1,6 à 2,0 bar, 3,0 bar au plus : https://www.clas.com/media/pdf/NOTICES/HU%201121_MANUAL.pdf",
+  "Purge sous pression, 140 à 172 kPa : https://www.manualslib.com/manual/837048/Daewoo-Nubira.html?page=171",
+  "Ordre de purge et ABS : https://www.brakeandfrontend.com/abs-bleeding-service-pointers-help-complete-the-job-right-the-first-time/ ; https://knowhow.napaonline.com/brake-bleeding-basics/",
+  "Compresseur de ressort à griffes, deux outils opposés, serrage alterné : https://images.carid.com/performance-tool/items/pdf/w80555-owners-manual.pdf",
+  "Compresseur de ressort, 2 000 lb, pas de clé à chocs, même nombre de spires : https://manuals.harborfreight.com/manuals/59000-59999/59467-193175471758.pdf",
+  "Compresseur de ressort professionnel, 17 500 N : https://audi.snapon.com/FileServerRoot/CatManFiles/FilesPublished/EQS/VWTools/Brochures/VAS751005~4_User_Manual.pdf",
+  "Extracteur de rotule à levier : https://www.lasertools.co.uk/items/PDF/Products/0282_Instructions.pdf",
+  "Coffret de roulement, vues A et B, diamètres des mandrins et cloches : https://www.matcotools.com/productassets/web-documents/WBI904_InstructionManual_01.pdf",
+  "Roulement avant sans dépose de la fusée : https://images.carid.com/powerbuilt/items/pdf/648741-manual.pdf",
+  "Extracteur de moyeu et de cardan, vis ou masse à inertie de 4,3 kg : https://www.lasertools.co.uk/items/pdf/products/5648_Instructions.pdf",
+  "Arrache-joint homocinétique, montage : https://www.sitebox.ltd.uk/docs/sealey/pdf/instructions/vs710.pdf",
+  "Voile de disque, 0,07 mm, touche à 10 à 15 mm du bord : https://www.hella.com/techworld/en/ti/checking-the-lateral-runout-of-the-brake-disc/",
+  "Voile de disque selon le constructeur : https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-AA86B9EC-8DFE-46DD-BAB1-4F4156C8668C.html ; https://www.manualslib.com/manual/804994/Honda-Ep3.html?page=642"
+ ],
+ "pieces": [
+  {
+   "id": "repousse_piston_vis",
+   "libelle": "Repousse-piston à vis",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Modèle à vis et deux plateaux",
+    "Modèle à cliquet, d'une seule main",
+    "Modèle à double piston",
+    "Pince repousse-piston"
+   ],
+   "precision": "Fait rentrer le piston dans l'étrier avant pour loger des plaquettes neuves, plus épaisses. La vis écarte deux plateaux : le premier pousse le piston par l'intermédiaire de l'ancienne plaquette, le second prend appui sur les doigts de l'étrier. L'effort reste dans l'axe du piston, donc le joint ne souffre pas. Réservé aux pistons qui rentrent tout droit : étriers avant, et arrière sans mécanisme de frein de stationnement dans le piston",
+   "qte": "1 par poste",
+   "position": "Dans l'étrier déposé du disque, entre le piston et les doigts",
+   "conseil": "Avant de repousser : nettoyer autour du piston et contrôler le soufflet. Surveiller le bocal de liquide de frein, qui remonte et peut déborder. Ouvrir la vis de purge vers un bocal évite de renvoyer du liquide usagé vers le bloc ABS ; la refermer avant de relâcher l'outil. Piston dur ou de travers : réviser l'étrier, ne pas forcer. Ensuite, pomper à la pédale avant de rouler.",
+   "associees": [
+    "repousse_piston_rotation",
+    "recuperation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "otr_etrier_poussee();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      -46.0,
+      110.0
+     ],
+     "label": "Plateau de poussée, côté piston"
+    },
+    {
+     "call": "otr_etrier_vis();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      0.0,
+      110.0
+     ],
+     "label": "Vis de poussée"
+    },
+    {
+     "call": "otr_etrier_moyeu();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      110.0
+     ],
+     "label": "Vis de poussée"
+    },
+    {
+     "call": "otr_etrier_contre();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      46.0,
+      110.0
+     ],
+     "label": "Plateau d'appui, sur les doigts de l'étrier"
+    },
+    {
+     "call": "otr_etrier_broche();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      165.0
+     ],
+     "label": "Broche de manœuvre"
+    }
+   ]
+  },
+  {
+   "id": "repousse_piston_rotation",
+   "libelle": "Repousse-piston à rotation",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Coffret avec broche à droite et broche à gauche",
+    "Cube à ergots pour cliquet",
+    "Coffret pneumatique",
+    "Embouts au détail"
+   ],
+   "precision": "Pour l'étrier arrière dont le piston contient le mécanisme du frein de stationnement : le piston se visse, il faut le tourner tout en le poussant. Les ergots entrent dans les encoches du piston ; la broche avance dans la platine, appuyée sur les doigts de l'étrier. Sens de rotation : horaire sur la plupart des étriers, mais inverse sur certains, parfois d'un seul côté du véhicule, d'où les deux broches. Les coupes montrent le frein électrique : tant que l'écrou n'a pas reculé, le piston bute dessus",
+   "qte": "1 coffret par atelier",
+   "position": "Étrier arrière, face au piston",
+   "conseil": "Sens de rotation : à vérifier dans la documentation du constructeur ; dans le mauvais sens, le piston sort et le mécanisme s'abîme. Frein de stationnement desserré, câble détendu. Frein électrique : passer d'abord en mode maintenance (outil de diagnostic ou procédure au tableau de bord), pour que les moteurs reculent l'écrou ; forcer avant peut casser le réducteur ou la broche. Le piston se repousse alors le plus souvent tout droit. En fin de travail, pomper à la pédale puis quitter ce mode. Aligner l'encoche du piston sur l'ergot de la plaquette.",
+   "associees": [
+    "repousse_piston_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "otr_rotation_embout();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      28.0,
+      130.0
+     ],
+     "label": "Embout à ergots, entraîne le piston"
+    },
+    {
+     "call": "otr_rotation_broche();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      92.0,
+      130.0
+     ],
+     "label": "Broche filetée : pousse et tourne en même temps"
+    },
+    {
+     "call": "otr_rotation_poignee();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      92.0,
+      130.0
+     ],
+     "label": "Poignée en T"
+    },
+    {
+     "call": "otr_rotation_appui();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      60.0,
+      130.0
+     ],
+     "label": "Platine d'appui taraudée, sur les doigts de l'étrier"
+    },
+    {
+     "call": "otr_rotation_coffret();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coffret d'embouts"
+    },
+    {
+     "call": "otr_rotation_embouts();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Embouts à 2, 3 ou 4 ergots, selon le piston"
+    },
+    {
+     "call": "otr_rotation_broche_g();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Broche à filet inverse"
+    },
+    {
+     "call": "otr_rotation_bague_g();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Broche à filet inverse"
+    },
+    {
+     "call": "otr_electrique_c0_corps();",
+     "mat": "outillage_trains_coupe_corps",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : étrier",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c0_piston();",
+     "mat": "outillage_trains_coupe",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : piston",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c0_ecrou();",
+     "mat": "outillage_trains_interdit",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou avancé : ne pas pousser",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c0_broche();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : broche",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c0_moteur();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : moteur et réducteur",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c0_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_corps();",
+     "mat": "outillage_trains_coupe_corps",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : étrier",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_piston();",
+     "mat": "outillage_trains_coupe",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : piston",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_ecrou();",
+     "mat": "outillage_trains_vert",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou reculé au diagnostic : piston libre",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_broche();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : broche",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_moteur();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe : moteur et réducteur",
+     "variante": true
+    },
+    {
+     "call": "otr_electrique_c1_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "purgeur",
+   "libelle": "Purgeur de frein sous pression",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Purgeur à pompe manuelle",
+    "Purgeur électrique",
+    "Purgeur pneumatique par aspiration",
+    "Bouchons adaptateurs de bocal"
+   ],
+   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,4 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
+   "qte": "1 par atelier",
+   "position": "Sur le bocal de liquide de frein",
+   "conseil": "Ordre des roues : celui du constructeur. Sans indication, l'usage est de commencer par la roue la plus éloignée du maître-cylindre. Air entré dans le bloc ABS : purge pilotée à l'outil de diagnostic. Liquide neuf, de la norme inscrite sur le bouchon (DOT 4, DOT 5.1…). Faire tomber la pression à zéro avant de dévisser l'adaptateur. Le liquide attaque la peinture : rincer à l'eau.",
+   "associees": [
+    "recuperation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "otr_purge_adaptateur();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Bouchon adaptateur, vissé sur le bocal"
+    },
+    {
+     "call": "otr_purge_raccord();",
+     "mat": "outillage_trains_laiton",
+     "explode": [
+      -0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Raccord rapide"
+    },
+    {
+     "call": "otr_purge_cuve();",
+     "mat": "outillage_trains_flacon",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cuve de liquide neuf"
+    },
+    {
+     "call": "otr_purge_liquide();",
+     "mat": "outillage_trains_liquide",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Liquide de frein neuf"
+    },
+    {
+     "call": "otr_purge_tete();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      0.0,
+      66.0
+     ],
+     "label": "Tête : pompe, manomètre et soupape"
+    },
+    {
+     "call": "otr_purge_pompe();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Poignée de la pompe à main"
+    },
+    {
+     "call": "otr_purge_mano();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      24.0,
+      0.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "otr_purge_mano_cadran();",
+     "mat": "outillage_trains_blanc",
+     "explode": [
+      24.0,
+      0.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "otr_purge_mano_chiffres();",
+     "mat": "outillage_trains_encre",
+     "explode": [
+      24.0,
+      0.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "otr_purge_mano_aiguille();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      24.0,
+      0.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "otr_purge_mano_zone();",
+     "mat": "outillage_trains_vert",
+     "explode": [
+      24.0,
+      0.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "otr_purge_flexible();",
+     "mat": "outillage_trains_tuyau_liquide",
+     "explode": [
+      -0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Flexible sous pression"
+    },
+    {
+     "call": "otr_purge_manchons();",
+     "mat": "outillage_trains_laiton",
+     "explode": [
+      -0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Flexible sous pression"
+    }
+   ]
+  },
+  {
+   "id": "recuperation",
+   "libelle": "Bocal de récupération et clé de purge",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Bocal avec tuyau transparent",
+    "Clé de purge 6 pans, 7 à 11 mm",
+    "Embouts de caoutchouc",
+    "Tuyau avec clapet anti-retour"
+   ],
+   "precision": "Recueille le liquide usagé à la vis de purge. Le tuyau transparent montre les bulles et la couleur : on arrête quand le liquide sort clair et sans bulle. Son extrémité trempe dans le liquide, pour que l'air ne remonte pas. La clé de purge prend les six pans de la vis et reste en place pendant l'opération",
+   "qte": "1 par poste",
+   "position": "Sur la vis de purge de l'étrier ou du cylindre de roue",
+   "conseil": "Clé à six pans de la bonne taille : une vis de purge arrondie ou cassée condamne souvent l'étrier. Sur le véhicule, la vis de purge se trouve en haut de l'étrier ; en bas, l'air reste piégé (étriers gauche et droit inversés). Resserrer au couple du constructeur et remettre le capuchon. Liquide usagé : déchet dangereux, jamais réutilisé.",
+   "associees": [
+    "purgeur",
+    "repousse_piston_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "otr_recup_flacon();",
+     "mat": "outillage_trains_flacon",
+     "explode": [
+      -0.0,
+      -30.0,
+      0.0
+     ],
+     "label": "Bocal de récupération gradué"
+    },
+    {
+     "call": "otr_recup_liquide();",
+     "mat": "outillage_trains_liquide",
+     "explode": [
+      -0.0,
+      -30.0,
+      0.0
+     ],
+     "label": "Liquide de frein usagé"
+    },
+    {
+     "call": "otr_recup_bouchon();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -0.0,
+      -30.0,
+      60.0
+     ],
+     "label": "Bouchon percé"
+    },
+    {
+     "call": "otr_recup_graduations();",
+     "mat": "outillage_trains_encre",
+     "explode": [
+      -0.0,
+      -30.0,
+      0.0
+     ],
+     "label": "Bocal de récupération gradué"
+    },
+    {
+     "call": "otr_recup_tuyau();",
+     "mat": "outillage_trains_tuyau",
+     "explode": [
+      46.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tuyau transparent : on y voit les bulles"
+    },
+    {
+     "call": "otr_recup_manchon();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      46.0,
+      0.0,
+      0.0
+     ],
+     "label": "Embout de caoutchouc sur la vis de purge"
+    },
+    {
+     "call": "otr_recup_cle();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      24.0,
+      0.0,
+      0.0
+     ],
+     "label": "Clé de purge"
+    }
+   ]
+  },
+  {
+   "id": "compresseur_ressort",
+   "libelle": "Compresseur de ressort de suspension",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Jeu de deux compresseurs à griffes",
+    "Compresseur à coupelles interchangeables",
+    "Compresseur mural ou sur pied",
+    "Compresseur hydraulique"
+   ],
+   "precision": "Comprime le ressort pour libérer la coupelle avant d'ôter l'écrou de tige. Deux compresseurs face à face, à 180°, prennent le même nombre de spires, les plus écartées possible. Tourner la vis rapproche les griffes ; la tête appuie sur la rondelle de butée. Le ressort est assez comprimé quand il a du jeu dans sa coupelle, avant que les spires se touchent. Charge admise : celle de l'outil, 900 kg environ pour un modèle courant, 17 500 N pour un modèle professionnel",
+   "qte": "1 jeu de 2",
+   "position": "Sur le ressort, jambe de force déposée",
+   "conseil": "Danger mortel : un ressort comprimé qui s'échappe part comme un projectile. Jamais de clé à chocs. Griffes bien assises et goupilles en place ; serrer par quelques tours, un côté puis l'autre. Rester hors de l'axe du ressort, lunettes portées. Ne pas dévisser l'écrou de tige tant que le ressort pousse encore. Filetage graissé, outil fêlé ou tordu au rebut. Détendre aussi lentement qu'on a comprimé.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "otr_ressort_av_bas();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      95.0,
+      -40.0,
+      55.0
+     ],
+     "label": "Griffe taraudée"
+    },
+    {
+     "call": "otr_ressort_av_haut();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      95.0,
+      40.0,
+      55.0
+     ],
+     "label": "Griffe lisse"
+    },
+    {
+     "call": "otr_ressort_av_goupilles();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      118.8,
+      0.0,
+      68.8
+     ],
+     "label": "Goupilles de sécurité, ferment la griffe sur la spire"
+    },
+    {
+     "call": "otr_ressort_av_vis();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      95.0,
+      130.0,
+      55.0
+     ],
+     "label": "Vis de compression : clé à main, jamais de clé à chocs"
+    },
+    {
+     "call": "otr_ressort_av_butee();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      95.0,
+      90.0,
+      55.0
+     ],
+     "label": "Rondelle de butée graissée"
+    },
+    {
+     "call": "otr_ressort_av_ecrou();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      95.0,
+      -70.0,
+      55.0
+     ],
+     "label": "Écrou de sûreté"
+    },
+    {
+     "call": "otr_ressort_ar_bas();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -40.0,
+      -40.0,
+      150.0
+     ],
+     "label": "Griffe taraudée"
+    },
+    {
+     "call": "otr_ressort_ar_haut();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -40.0,
+      40.0,
+      150.0
+     ],
+     "label": "Griffe lisse"
+    },
+    {
+     "call": "otr_ressort_ar_goupilles();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -50.0,
+      0.0,
+      187.5
+     ],
+     "label": "Goupilles de sécurité, ferment la griffe sur la spire"
+    },
+    {
+     "call": "otr_ressort_ar_vis();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -40.0,
+      130.0,
+      150.0
+     ],
+     "label": "Vis de compression : clé à main, jamais de clé à chocs"
+    },
+    {
+     "call": "otr_ressort_ar_butee();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -40.0,
+      90.0,
+      150.0
+     ],
+     "label": "Rondelle de butée graissée"
+    },
+    {
+     "call": "otr_ressort_ar_ecrou();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -40.0,
+      -70.0,
+      150.0
+     ],
+     "label": "Écrou de sûreté"
+    }
+   ]
+  },
+  {
+   "id": "extracteur_rotule",
+   "libelle": "Extracteur de rotule",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Extracteur à levier et vis",
+    "Extracteur à cloche",
+    "Arrache-rotule à fourche, à frapper",
+    "Extracteur hydraulique"
+   ],
+   "precision": "Décolle le cône de la rotule, coincé dans le levier de direction ou le bras. La vis arrière écarte les deux branches ; elles basculent autour des biellettes et le bec descend sur la queue, pendant que la fourche retient le levier par-dessous. Ouvertures courantes : 18 à 30 mm",
+   "qte": "1 petit et 1 grand",
+   "position": "Rotules de direction et de suspension à queue conique",
+   "conseil": "Laisser l'écrou en place, dévissé de quelques tours : il protège le filetage et retient les pièces quand le cône lâche d'un coup. Graisser la vis. Une fois l'outil en tension, un choc sur le côté du levier aide à décoller ; ne jamais frapper l'outil. La fourche à frapper déchire le soufflet : seulement si la rotule est remplacée. Au remontage : cônes propres et secs, écrou neuf si le constructeur le demande.",
+   "associees": [
+    "pousse_cardan"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "otr_rotule_fourche();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      -85.0,
+      0.0
+     ],
+     "label": "Fourche, glissée sous le levier"
+    },
+    {
+     "call": "otr_rotule_bec();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      -85.0,
+      62.0
+     ],
+     "label": "Bec : pousse la queue de rotule hors du cône"
+    },
+    {
+     "call": "otr_rotule_flasques();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      60.0,
+      -85.0,
+      30.0
+     ],
+     "label": "Biellettes : point d'appui du levier"
+    },
+    {
+     "call": "otr_rotule_axes();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      105.0,
+      -85.0,
+      30.0
+     ],
+     "label": "Biellettes : point d'appui du levier"
+    },
+    {
+     "call": "otr_rotule_vis();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      -85.0,
+      122.0
+     ],
+     "label": "Vis de poussée graissée"
+    },
+    {
+     "call": "otr_rotule_tete();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      -85.0,
+      122.0
+     ],
+     "label": "Vis de poussée graissée"
+    }
+   ]
+  },
+  {
+   "id": "extracteur_roulement",
+   "libelle": "Extracteur de roulement de roue",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Coffret de cloches et mandrins",
+    "Coffret pour roulement à moyeu intégré",
+    "Coffret hydraulique",
+    "Tige filetée et butée de rechange"
+   ],
+   "precision": "Sort le roulement sans déposer la fusée ni passer à la presse. La cloche s'appuie sur la fusée, autour du roulement ; de l'autre côté, le mandrin passe dans l'alésage. L'écrou serré sur la tige rapproche les deux, et le roulement glisse dans la cloche. Cloche : diamètre intérieur juste au-dessus du roulement. Mandrin : juste en dessous. Diamètres courants : 50 à 90 mm",
+   "qte": "1 coffret par atelier",
+   "position": "Fusée d'essieu, moyeu et circlip déposés",
+   "conseil": "Retirer d'abord le circlip : l'oublier casse la fusée ou l'outil. Pour la pose, pousser seulement sur la bague extérieure ; pousser par la bague intérieure marque les billes. Repérer la face magnétique du roulement (capteur ABS) et la placer du côté du capteur. Tige et butée graissées. Un roulement sorti ne se remonte pas.",
+   "associees": [
+    "masse_inertie",
+    "pousse_cardan"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "otr_roulement_cloche();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      -75.0,
+      0.0
+     ],
+     "label": "Cloche : appui sur le pivot, autour du roulement"
+    },
+    {
+     "call": "otr_roulement_couvercle();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      -100.0,
+      0.0
+     ],
+     "label": "Couvercle de cloche"
+    },
+    {
+     "call": "otr_roulement_butee();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      -125.0,
+      0.0
+     ],
+     "label": "Butée à billes"
+    },
+    {
+     "call": "otr_roulement_mandrin();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Mandrin : pousse le roulement dans la cloche"
+    },
+    {
+     "call": "otr_roulement_tige();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      -165.0,
+      0.0
+     ],
+     "label": "Tige filetée"
+    },
+    {
+     "call": "otr_roulement_ecrou();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      85.0,
+      0.0
+     ],
+     "label": "Écrou long : on visse, le roulement sort"
+    }
+   ]
+  },
+  {
+   "id": "masse_inertie",
+   "libelle": "Extracteur de moyeu à masse à inertie",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Masse de 2 à 5 kg avec tige",
+    "Plateau universel, 4 ou 5 trous",
+    "Adaptateurs pour injecteurs et goupilles",
+    "Crochets et griffes"
+   ],
+   "precision": "Sort le moyeu serré dans son roulement. Le plateau se fixe sur les goujons du moyeu ; on lance la masse vers l'extérieur et son choc sur la butée tire le moyeu dans l'axe. La fusée doit être bridée : sur le véhicule, la jambe et le bras la retiennent",
+   "qte": "1 par atelier",
+   "position": "Sur le moyeu, roue et disque déposés",
+   "conseil": "Écrou de transmission retiré. Garder les mains loin de la butée, lunettes portées. Contrôler le serrage du plateau après quelques coups. La bague intérieure du roulement reste souvent sur le moyeu : la tirer avec un décolleur, sans marquer la portée. Après une extraction par chocs, le roulement est toujours remplacé.",
+   "associees": [
+    "extracteur_roulement",
+    "pousse_cardan"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "otr_masse_plateau();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Plateau à rainures, 4 ou 5 fixations"
+    },
+    {
+     "call": "otr_masse_colonnettes();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      24.8,
+      0.0
+     ],
+     "label": "Colonnettes vissées sur les goujons du moyeu"
+    },
+    {
+     "call": "otr_masse_ecrous();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      75.0,
+      0.0
+     ],
+     "label": "Écrous du plateau"
+    },
+    {
+     "call": "otr_masse_tige();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      100.0,
+      0.0
+     ],
+     "label": "Tige de guidage"
+    },
+    {
+     "call": "otr_masse_masse();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      100.0,
+      0.0
+     ],
+     "label": "Masse coulissante : on la lance vers la butée"
+    },
+    {
+     "call": "otr_masse_butee();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      100.0,
+      0.0
+     ],
+     "label": "Butée : reçoit le choc"
+    },
+    {
+     "call": "otr_masse_poignee();",
+     "mat": "outillage_trains_poignee",
+     "explode": [
+      -0.0,
+      100.0,
+      0.0
+     ],
+     "label": "Poignée"
+    }
+   ]
+  },
+  {
+   "id": "pousse_cardan",
+   "libelle": "Extracteur de cardan, à vis de poussée",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Plateau avec vis de poussée",
+    "Extracteur hydraulique",
+    "Colonnettes M12 et M14",
+    "Fourche pour joint côté boîte, sur masse à inertie"
+   ],
+   "precision": "Chasse l'embout cannelé du cardan hors du moyeu. Le plateau prend appui sur les goujons ; la vis pousse au centre de l'embout. L'effort passe de la vis aux goujons, sans charger la boîte ni les triangles. Côté boîte, le joint se décroche au levier ou à la fourche, sur masse à inertie",
+   "qte": "1 par atelier",
+   "position": "Moyeu de roue avant, écrou de transmission retiré",
+   "conseil": "Ne pas frapper au marteau sur l'embout : filetage écrasé et billes marquées. Graisser la vis et poser une pastille dans le centre. Pas de clé à chocs si la notice de l'outil l'interdit. Soutenir l'arbre : s'il pend, le joint et le soufflet s'abîment. Écrou de transmission neuf au remontage, serré au couple du constructeur, roue au sol si celui-ci le demande.",
+   "associees": [
+    "arrache_joint",
+    "masse_inertie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "otr_cardan_plateau();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Plateau à rainures : appui sur les goujons du moyeu"
+    },
+    {
+     "call": "otr_cardan_colonnettes();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      24.8,
+      0.0
+     ],
+     "label": "Colonnettes vissées sur les goujons du moyeu"
+    },
+    {
+     "call": "otr_cardan_ecrous();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -0.0,
+      75.0,
+      0.0
+     ],
+     "label": "Écrous du plateau"
+    },
+    {
+     "call": "otr_cardan_vis();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      105.0,
+      0.0
+     ],
+     "label": "Vis de poussée : chasse l'embout cannelé hors du moyeu"
+    },
+    {
+     "call": "otr_cardan_tete();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      105.0,
+      0.0
+     ],
+     "label": "Vis de poussée : chasse l'embout cannelé hors du moyeu"
+    }
+   ]
+  },
+  {
+   "id": "arrache_joint",
+   "libelle": "Arrache-joint homocinétique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Étrier à mors réglables",
+    "Modèle pour joint à circlip",
+    "Marteau à inertie avec bague filetée",
+    "Pince à colliers de soufflet"
+   ],
+   "precision": "Sépare le joint homocinétique de l'arbre, pour changer un soufflet. Les mors serrent la gorge de l'arbre ; l'écrou de transmission, vissé sur l'embout fileté du joint, s'appuie sur l'anneau et tire le joint. Le jonc d'arrêt se referme dans les cannelures et le joint sort",
+   "qte": "1 par atelier",
+   "position": "Sur l'arbre de transmission, soufflet reculé",
+   "conseil": "Au moins 5 mm de filetage doivent dépasser de l'anneau avant de serrer. Si le joint est tenu par un circlip à œillets, l'ouvrir à la pince pendant l'extraction. Vérifier que le joint n'est pas d'un type qui se démonte autrement. Jonc d'arrêt, colliers et graisse neufs au remontage ; enfoncer le joint jusqu'au déclic, puis tirer dessus pour contrôler.",
+   "associees": [
+    "pousse_cardan"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "otr_joint_etrier();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      80.0,
+      0.0
+     ],
+     "label": "Étrier : tire sur l'arbre par la bride"
+    },
+    {
+     "call": "otr_joint_mors_ar();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -60.0,
+      -50.0,
+      60.0
+     ],
+     "label": "Mors, serré dans la gorge de l'arbre"
+    },
+    {
+     "call": "otr_joint_mors_av();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      60.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Mors, serré dans la gorge de l'arbre"
+    },
+    {
+     "call": "otr_joint_vis();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      120.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Vis des mors"
+    },
+    {
+     "call": "otr_joint_goupille_haut();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -60.0,
+      -50.0,
+      105.0
+     ],
+     "label": "Broches d'arrêt des mors"
+    },
+    {
+     "call": "otr_joint_goupille_bas();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      60.0,
+      -50.0,
+      -5.0
+     ],
+     "label": "Broches d'arrêt des mors"
+    },
+    {
+     "call": "otr_joint_ecrou();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      125.0,
+      0.0
+     ],
+     "label": "Écrou de transmission : on le serre, le joint sort"
+    }
+   ]
+  },
+  {
+   "id": "comparateur",
+   "libelle": "Comparateur à cadran et pied magnétique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Comparateur 0 à 10 mm, au 0,01 mm",
+    "Comparateur numérique",
+    "Pied magnétique à bras articulé",
+    "Pince-support pour jambe de force"
+   ],
+   "precision": "Mesure le voile du disque de frein. Le pied magnétique tient sur une partie qui ne tourne pas ; la touche porte sur la piste, d'équerre, à 10 à 15 mm du bord. On tourne le disque : l'écart entre les deux extrêmes de l'aiguille est le voile. Repère courant : 0,07 mm au plus ; de 0,05 à 0,10 mm selon le véhicule. La valeur du constructeur prime. Zone verte du cadran : jusqu'à 0,07 mm",
+   "qte": "1 par atelier",
+   "position": "Pied sur la jambe de force ou la fusée, touche sur la piste",
+   "conseil": "Fixer le disque avec toutes les vis de roue et des rondelles, sinon la mesure est fausse. Enfoncer la touche d'un tour environ avant de régler le zéro. Voile trop fort : nettoyer la portée du moyeu, décaler le disque d'un trou, puis mesurer le moyeu et le jeu du roulement avant d'accuser le disque. Un voile excessif crée des écarts d'épaisseur, donc des vibrations au freinage.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "otr_comparateur_touche();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Touche, d'équerre avec la piste"
+    },
+    {
+     "call": "otr_comparateur_canon();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Canon Ø 8 mm"
+    },
+    {
+     "call": "otr_comparateur_boitier();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Boîtier"
+    },
+    {
+     "call": "otr_comparateur_lunette();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Lunette tournante, remise à zéro"
+    },
+    {
+     "call": "otr_comparateur_cadran();",
+     "mat": "outillage_trains_blanc",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Cadran : une division = 0,01 mm"
+    },
+    {
+     "call": "otr_comparateur_chiffres();",
+     "mat": "outillage_trains_encre",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Cadran : une division = 0,01 mm"
+    },
+    {
+     "call": "otr_comparateur_aiguille();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Cadran : une division = 0,01 mm"
+    },
+    {
+     "call": "otr_comparateur_zone();",
+     "mat": "outillage_trains_vert",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Cadran : une division = 0,01 mm"
+    },
+    {
+     "call": "otr_comparateur_lug();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      65.7,
+      29.7,
+      0.0
+     ],
+     "label": "Patte de fixation"
+    },
+    {
+     "call": "otr_comparateur_bras();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      5.3,
+      55.7,
+      55.0
+     ],
+     "label": "Bras orientable"
+    },
+    {
+     "call": "otr_comparateur_noix();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      5.3,
+      55.7,
+      55.0
+     ],
+     "label": "Noix de serrage"
+    },
+    {
+     "call": "otr_comparateur_colonne();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      5.3,
+      55.7,
+      55.0
+     ],
+     "label": "Colonne"
+    },
+    {
+     "call": "otr_comparateur_aimant();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      5.3,
+      55.7,
+      0.0
+     ],
+     "label": "Pied magnétique : appui sur une partie fixe en acier"
+    },
+    {
+     "call": "otr_comparateur_laiton();",
+     "mat": "outillage_trains_laiton",
+     "explode": [
+      5.3,
+      55.7,
+      0.0
+     ],
+     "label": "Pied magnétique : appui sur une partie fixe en acier"
+    },
+    {
+     "call": "otr_comparateur_bouton();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      26.5,
+      42.4,
+      0.0
+     ],
+     "label": "Bouton : aimant en prise ou libéré"
+    }
+   ]
+  },
+  {
+   "id": "vehicule",
+   "libelle": "Pièces du véhicule et établi (contexte)",
+   "vendable": false,
+   "precision": "Pièces sur lesquelles on travaille : étriers, ressort et jambe de force, rotule, fusée d'essieu, moyeu, joint homocinétique, disque. Orange : ce qui pousse ou tire. Bleu : ce qui prend appui",
+   "position": "Établi d'atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "otr_etrier_corps();",
+     "mat": "outillage_trains_etrier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Étrier de frein"
+    },
+    {
+     "call": "otr_etrier_piston();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piston d'étrier / kit de réparation"
+    },
+    {
+     "call": "otr_etrier_soufflet();",
+     "mat": "outillage_trains_caoutchouc",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piston d'étrier / kit de réparation"
+    },
+    {
+     "call": "otr_etrier_purge();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis de purge"
+    },
+    {
+     "call": "otr_etrier_plaquette();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Ancienne plaquette, glissée entre l'outil et le piston"
+    },
+    {
+     "call": "otr_purge_bocal();",
+     "mat": "outillage_trains_flacon",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vase d'expansion, liquide de frein"
+    },
+    {
+     "call": "otr_purge_maitre();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Maître-cylindre de frein"
+    },
+    {
+     "call": "otr_purge_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_rotation_corps();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Étrier de frein"
+    },
+    {
+     "call": "otr_rotation_piston();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piston d'étrier / kit de réparation"
+    },
+    {
+     "call": "otr_rotation_levier();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Levier du frein de stationnement"
+    },
+    {
+     "call": "otr_ressort_amortisseur();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "otr_ressort_tige();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "otr_ressort_coupelle();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupelle de ressort"
+    },
+    {
+     "call": "otr_ressort_platine();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupelle d'amortisseur"
+    },
+    {
+     "call": "otr_ressort_butee_haute();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulement de coupelle d'amortisseur"
+    },
+    {
+     "call": "otr_ressort_caoutchouc();",
+     "mat": "outillage_trains_caoutchouc",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupelle d'amortisseur"
+    },
+    {
+     "call": "otr_ressort_ecrou();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou de coupelle d'amortisseur : à ne desserrer que ressort comprimé"
+    },
+    {
+     "call": "otr_ressort_ressort();",
+     "mat": "outillage_trains_ressort",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ressort de suspension"
+    },
+    {
+     "call": "otr_ressort_cales();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_rotule_bras();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Levier de direction du pivot"
+    },
+    {
+     "call": "otr_rotule_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_rotule_boitier();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rotule de direction"
+    },
+    {
+     "call": "otr_rotule_queue();",
+     "mat": "outillage_trains_vehicule_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rotule de direction : queue conique"
+    },
+    {
+     "call": "otr_rotule_soufflet();",
+     "mat": "outillage_trains_caoutchouc",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rotule de direction : soufflet"
+    },
+    {
+     "call": "otr_rotule_ecrou();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou de rotule, dévissé de quelques tours et laissé en place"
+    },
+    {
+     "call": "otr_roulement_pivot();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusée d'essieu"
+    },
+    {
+     "call": "otr_roulement_roulement();",
+     "mat": "outillage_trains_roulement",
+     "explode": [
+      -0.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Kit de roulement de roue"
+    },
+    {
+     "call": "otr_roulement_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_masse_moyeu();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moyeu de roue"
+    },
+    {
+     "call": "otr_masse_bague();",
+     "mat": "outillage_trains_roulement",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Kit de roulement de roue"
+    },
+    {
+     "call": "otr_masse_bridage();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bridage du porte-fusée"
+    },
+    {
+     "call": "otr_cardan_moyeu();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moyeu de roue"
+    },
+    {
+     "call": "otr_cardan_bol();",
+     "mat": "outillage_trains_vehicule_sombre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joint homocinétique côté roue"
+    },
+    {
+     "call": "otr_cardan_arbre();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Arbre de transmission"
+    },
+    {
+     "call": "otr_cardan_pieds();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_joint_bol();",
+     "mat": "outillage_trains_vehicule_sombre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joint homocinétique côté roue"
+    },
+    {
+     "call": "otr_joint_arbre();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Arbre de transmission"
+    },
+    {
+     "call": "otr_joint_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "otr_comparateur_disque();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disque de frein"
+    },
+    {
+     "call": "otr_comparateur_pistes();",
+     "mat": "outillage_trains_piste",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disque de frein"
+    },
+    {
+     "call": "otr_comparateur_moyeu();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moyeu de roue"
+    },
+    {
+     "call": "otr_comparateur_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-moyeu"
+    },
+    {
+     "call": "otr_comparateur_vis();",
+     "mat": "outillage_trains_acier",
+     "explode": [
+      31.8,
+      50.9,
+      0.0
+     ],
+     "label": "Vis de roue et rondelles : disque plaqué comme avec la roue"
+    },
+    {
+     "call": "otr_sol_plan();",
+     "mat": "outillage_trains_plan",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "otr_sol_titres();",
+     "mat": "outillage_trains_encre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "otr_sol_leg_o();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Orange : pousse ou tire"
+    },
+    {
+     "call": "otr_sol_leg_b();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bleu : prend appui"
+    }
+   ]
+  }
+ ]
+}

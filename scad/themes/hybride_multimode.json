@@ -1,0 +1,1621 @@
+{
+ "id": "hybride_multimode",
+ "titre": "Hybride série à prise directe et boîte à crabots sans embrayage",
+ "scad": "hybride_multimode.scad",
+ "camera": [
+  0.93,
+  -0.3,
+  0.27
+ ],
+ "materiaux": {
+  "hybride_multimode_thermique": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "hybride_multimode_machine": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "hybride_multimode_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "hybride_multimode_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.24
+  },
+  "hybride_multimode_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "hybride_multimode_tole": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "hybride_multimode_aimant": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "hybride_multimode_orange": {
+   "color": [
+    0.95,
+    0.36,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_multimode_ctx": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.35
+  },
+  "hybride_multimode_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_multimode_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_multimode_garniture": {
+   "color": [
+    0.24,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.1,
+   "roughness": 0.85
+  },
+  "hybride_multimode_arret": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "hybride_multimode_rouge": {
+   "color": [
+    0.75,
+    0.08,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  {
+   "titre": "Brevet US 8430190 : figures 1 à 3 regardées (arbres, engrènements, embrayage, machines coaxiales, pompe)",
+   "url": "https://patents.google.com/patent/US8430190B2/en"
+  },
+  {
+   "titre": "Honda R&D Technical Review, octobre 2013 : figures 1 à 4 et tableau 1 (trois modes, embrayage, puissances)",
+   "url": "https://global.honda/en/technical-review/PDF/025-2/025-2_32e.pdf"
+  },
+  {
+   "titre": "Dossier de presse constructeur 2017 : rapports 2,454, 0,805 et 3,421 ; relance du moteur par la génératrice",
+   "url": "https://hondanews.com/en-US/releases/2017-honda-accord-hybrid-press-kit-powertrain"
+  },
+  {
+   "titre": "Constructeur : hybride série à prise directe, trois modes, 650 V",
+   "url": "https://global.honda/en/tech/two_motor_hybrid_system_honda_eHEV/"
+  },
+  {
+   "titre": "Constructeur : machines parallèles ou coaxiales, deux rapports de prise directe",
+   "url": "https://global.honda/en/tech/Honda_eHEV_next_generation/"
+  },
+  {
+   "titre": "Brevet US 10479188 : boîte à crabots, figures 1 à 4 regardées",
+   "url": "https://patents.google.com/patent/US10479188B2/en"
+  },
+  {
+   "titre": "Constructeur : boîte à crabots sans embrayage ni synchroniseur, rôle de l'alterno-démarreur haute tension",
+   "url": "https://www.renaultgroup.com/en/magazine/our-group-news/the-dogbox-a-key-choice-for-renault-e-tech-full-hybrid-powertrains/"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "flux",
+   "num": 1,
+   "libelle": "Chemin de l'énergie (repère de lecture)",
+   "vendable": false,
+   "ancre": [
+    64,
+    -322,
+    -240
+   ],
+   "precision": "Trois modes, le même schéma. G = génératrice, M = machine de traction, entre les deux la batterie et son onduleur. ÉLECTRIQUE : moteur thermique arrêté, embrayage ouvert, la batterie alimente M. SÉRIE : embrayage ouvert, le moteur thermique fait tourner G, le courant alimente M ; aucun lien mécanique avec les roues. PRISE DIRECTE : embrayage fermé, le moteur thermique entraîne les roues par un seul rapport. En gris : ce qui ne transmet pas d'énergie",
+   "qte": "3 modes",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Démarrage et ville : électrique ou série. Vitesse stabilisée sur route : prise directe ; la machine de traction peut alors aider ou recharger. Freinage : M recharge la batterie. Régime du moteur thermique sans rapport avec la vitesse de la voiture : normal en mode série.",
+   "associees": [
+    "embrayage_prise_directe",
+    "generatrice",
+    "traction"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_s_gris(1);",
+     "mat": "hybride_multimode_arret",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_bleu(1);",
+     "mat": "hybride_multimode_machine",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_vert(1);",
+     "mat": "hybride_multimode_roues",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_pneu(1);",
+     "mat": "caoutchouc",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_lettres(1);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_texte(1);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_croix();",
+     "mat": "hybride_multimode_rouge",
+     "label": "Mode électrique : la batterie alimente la machine de traction",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_orange(2);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_bleu(2);",
+     "mat": "hybride_multimode_machine",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_vert(2);",
+     "mat": "hybride_multimode_roues",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_pneu(2);",
+     "mat": "caoutchouc",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_lettres(2);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_texte(2);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode série : le moteur thermique entraîne la génératrice",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_orange(3);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_gris(3);",
+     "mat": "hybride_multimode_arret",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_vert(3);",
+     "mat": "hybride_multimode_roues",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_pneu(3);",
+     "mat": "caoutchouc",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_lettres(3);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_plaque(3);",
+     "mat": "plastique_noir",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_s_texte(3);",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Mode prise directe : l'embrayage lie le moteur thermique aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "amortisseur",
+   "num": 2,
+   "libelle": "Amortisseur de torsion, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Amortisseur complet avec limiteur de couple",
+    "Disque amortisseur seul",
+    "Vis de fixation"
+   ],
+   "precision": "Ressemble à un disque d'embrayage, mais ne débraye pas : ses ressorts filtrent les à-coups du moteur thermique, et le limiteur glisse si le couple dépasse le tarage. Diamètre et cannelures propres au véhicule",
+   "qte": "1",
+   "position": "Vissé sur le volant moteur, dans la cloche de la transmission",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "conseil": "Cliquetis métallique ou secousse au démarrage et à l'arrêt du moteur thermique : contrôler d'abord les ratés d'allumage, qui détruisent les ressorts, puis l'amortisseur. Transmission à déposer. Au remplacement : garnitures sans graisse ni huile, centrage sur les cannelures, vis au couple du constructeur.",
+   "associees": [
+    "embrayage_prise_directe",
+    "joints",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_amortisseur();",
+     "mat": "acier",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -345,
+      0
+     ]
+    },
+    {
+     "call": "hmm_amortisseur_moyeu();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -345,
+      0
+     ]
+    },
+    {
+     "call": "hmm_amortisseur_ressorts();",
+     "mat": "acier_noir",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -345,
+      0
+     ]
+    },
+    {
+     "call": "hmm_garniture();",
+     "mat": "hybride_multimode_garniture",
+     "label": "Garnitures du limiteur de couple",
+     "explode": [
+      0,
+      -395,
+      0
+     ]
+    },
+    {
+     "call": "hmm_limiteur();",
+     "mat": "acier",
+     "label": "Limiteur de couple",
+     "explode": [
+      0,
+      -395,
+      0
+     ]
+    },
+    {
+     "call": "hmm_limiteur_vis();",
+     "mat": "acier_noir",
+     "label": "Limiteur de couple",
+     "explode": [
+      0,
+      -395,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embrayage_prise_directe",
+   "num": 3,
+   "libelle": "Embrayage de prise directe (multidisque)",
+   "vendable": true,
+   "sous_familles": [
+    "Jeu de disques garnis et lisses",
+    "Piston, joints et ressorts de rappel",
+    "Embrayage complet avec roue de prise directe"
+   ],
+   "precision": "Le seul lien mécanique entre le moteur thermique et les roues. OUVERT : modes électrique et série. FERMÉ : prise directe, à vitesse stabilisée sur route. L'huile sous pression pousse le piston et serre les disques. Un seul rapport, long comme une dernière vitesse : 0,80 représenté, multiplié par le pont 3,42 ; des versions récentes ont deux rapports de prise directe. Représenté : quatre disques garnis ; le nombre varie",
+   "qte": "1 (4 disques garnis et 4 lisses représentés)",
+   "position": "Sur l'arbre d'entrée, entre l'amortisseur de torsion et les machines électriques",
+   "canal": "Réseau constructeur ; souvent livré avec la transmission complète",
+   "conseil": "Pas de pédale : le calculateur ferme l'embrayage quand la génératrice a mis les deux côtés au même régime. À-coup ou patinage au passage en prise directe : lire les défauts, contrôler niveau et état de l'huile, puis pression et électrovanne. Après réparation : jeu du paquet à la cote du constructeur, disques neufs trempés dans l'huile neuve, apprentissage à l'outil de diagnostic.",
+   "associees": [
+    "generatrice",
+    "pignons",
+    "pompe",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_entree();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Arbre d'entrée et roue de 64 dents : liés au moteur thermique",
+     "explode": [
+      0,
+      -165,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_cylindre();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Cylindre et piston de commande",
+     "explode": [
+      0,
+      -80,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_piston();",
+     "mat": "acier_poli",
+     "label": "Cylindre et piston de commande",
+     "explode": [
+      0,
+      -35,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_ressorts();",
+     "mat": "acier_noir",
+     "label": "Ressorts de rappel : ils ouvrent l'embrayage",
+     "explode": [
+      0,
+      -20,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_moyeu();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Moyeu cannelé : lié au moteur thermique",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_lisse(0);",
+     "mat": "hybride_multimode_roues",
+     "label": "Disques lisses : liés aux roues (4)",
+     "explode": [
+      0,
+      44,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_ame(0);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      52,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_garniture(0);",
+     "mat": "hybride_multimode_garniture",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      52,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_lisse(1);",
+     "mat": "hybride_multimode_roues",
+     "label": "Disques lisses : liés aux roues (4)",
+     "explode": [
+      0,
+      61,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_ame(1);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      69,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_garniture(1);",
+     "mat": "hybride_multimode_garniture",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      69,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_lisse(2);",
+     "mat": "hybride_multimode_roues",
+     "label": "Disques lisses : liés aux roues (4)",
+     "explode": [
+      0,
+      78,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_ame(2);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      86,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_garniture(2);",
+     "mat": "hybride_multimode_garniture",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      86,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_lisse(3);",
+     "mat": "hybride_multimode_roues",
+     "label": "Disques lisses : liés aux roues (4)",
+     "explode": [
+      0,
+      95,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_ame(3);",
+     "mat": "hybride_multimode_thermique",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      103,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_garniture(3);",
+     "mat": "hybride_multimode_garniture",
+     "label": "Disques garnis : liés au moteur thermique (4)",
+     "explode": [
+      0,
+      103,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_butee();",
+     "mat": "acier",
+     "label": "Disque de butée et jonc",
+     "explode": [
+      0,
+      118,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_cloche();",
+     "mat": "hybride_multimode_roues",
+     "label": "Cloche et roue de prise directe, 51 dents : liées aux roues",
+     "explode": [
+      0,
+      168,
+      0
+     ]
+    },
+    {
+     "call": "hmm_emb_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements de la cloche",
+     "explode": [
+      0,
+      208,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generatrice",
+   "num": 4,
+   "libelle": "Génératrice, hybride série (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Toujours engrenée avec le moteur thermique : elle produit le courant, règle le régime du moteur et le lance. Son arbre plein passe dans l'arbre creux de la machine de traction. Ordre de grandeur : une centaine de kW sur une berline. Représentée : une bobine par dent, multiplication 2 entre moteur et génératrice ; sur d'autres modèles, les deux machines sont sur des axes séparés",
+   "qte": "1",
+   "position": "En bout de transmission, sur le même axe que la machine de traction",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne se lance plus : lire les défauts, contrôler la batterie de traction, le capteur de position et l'isolement des trois phases avant de condamner la transmission. Présence d'un démarreur 12 V séparé : à vérifier dans la documentation du constructeur. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "associees": [
+    "traction",
+    "cables",
+    "embrayage_prise_directe",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_gen_arbre();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Arbre plein et pignon de 32 dents : liés au moteur thermique",
+     "explode": [
+      0,
+      -430,
+      125
+     ]
+    },
+    {
+     "call": "hmm_gen_roulements();",
+     "mat": "acier_poli",
+     "label": "Arbre plein et pignon de 32 dents : liés au moteur thermique",
+     "explode": [
+      0,
+      -430,
+      125
+     ]
+    },
+    {
+     "call": "hmm_gen_rotor();",
+     "mat": "hybride_multimode_machine",
+     "label": "Rotor de la génératrice",
+     "explode": [
+      0,
+      85,
+      125
+     ]
+    },
+    {
+     "call": "hmm_gen_aimants();",
+     "mat": "hybride_multimode_aimant",
+     "label": "Rotor de la génératrice",
+     "explode": [
+      0,
+      85,
+      125
+     ]
+    },
+    {
+     "call": "hmm_gen_toles();",
+     "mat": "hybride_multimode_tole",
+     "label": "Stator de la génératrice",
+     "explode": [
+      0,
+      160,
+      125
+     ]
+    },
+    {
+     "call": "hmm_gen_bobines();",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Stator de la génératrice",
+     "explode": [
+      0,
+      160,
+      125
+     ]
+    },
+    {
+     "call": "hmm_phases(HMM_YG, 95);",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Stator de la génératrice",
+     "explode": [
+      0,
+      160,
+      125
+     ]
+    },
+    {
+     "call": "hmm_resolveur(526.2);",
+     "mat": "acier",
+     "label": "Capteur de position (résolveur) de la génératrice",
+     "explode": [
+      0,
+      172,
+      125
+     ]
+    },
+    {
+     "call": "hmm_resolveur_bobines(526.2);",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Capteur de position (résolveur) de la génératrice",
+     "explode": [
+      0,
+      172,
+      125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "traction",
+   "num": 5,
+   "libelle": "Machine de traction, hybride série (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Toujours engrenée avec les roues : elle entraîne la voiture dans presque tous les cas et freine en rechargeant la batterie. Marche arrière : elle tourne à l'envers, sans pignon inverseur. Ordre de grandeur sur une berline : 124 à 135 kW et 307 à 315 Nm, jusqu'à 12 500 tr/min environ. Démultiplication représentée : 2,45, puis 3,42 au pont. Stator à 48 encoches et bobinage en épingles, rotor à 8 pôles",
+   "qte": "1",
+   "position": "Entre les pignons et la génératrice, sur un arbre creux",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Le plus souvent, c'est la transmission qui est échangée.",
+   "associees": [
+    "generatrice",
+    "pignons",
+    "cables",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_tra_arbre();",
+     "mat": "hybride_multimode_roues",
+     "label": "Arbre creux et pignon de 22 dents : liés aux roues",
+     "explode": [
+      0,
+      -153,
+      125
+     ]
+    },
+    {
+     "call": "hmm_tra_roulements();",
+     "mat": "acier_poli",
+     "label": "Arbre creux et pignon de 22 dents : liés aux roues",
+     "explode": [
+      0,
+      -153,
+      125
+     ]
+    },
+    {
+     "call": "hmm_resolveur(319);",
+     "mat": "acier",
+     "label": "Capteur de position (résolveur) de la machine de traction",
+     "explode": [
+      0,
+      -153,
+      125
+     ]
+    },
+    {
+     "call": "hmm_resolveur_bobines(319);",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Capteur de position (résolveur) de la machine de traction",
+     "explode": [
+      0,
+      -153,
+      125
+     ]
+    },
+    {
+     "call": "hmm_tra_rotor();",
+     "mat": "hybride_multimode_machine",
+     "label": "Rotor de la machine de traction",
+     "explode": [
+      0,
+      -28,
+      125
+     ]
+    },
+    {
+     "call": "hmm_tra_aimants();",
+     "mat": "hybride_multimode_aimant",
+     "label": "Rotor de la machine de traction",
+     "explode": [
+      0,
+      -28,
+      125
+     ]
+    },
+    {
+     "call": "hmm_tra_toles();",
+     "mat": "hybride_multimode_tole",
+     "label": "Stator de la machine de traction",
+     "explode": [
+      0,
+      85,
+      125
+     ]
+    },
+    {
+     "call": "hmm_tra_bobines();",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Stator de la machine de traction",
+     "explode": [
+      0,
+      85,
+      125
+     ]
+    },
+    {
+     "call": "hmm_phases(HMM_YT, 98);",
+     "mat": "hybride_multimode_cuivre",
+     "label": "Stator de la machine de traction",
+     "explode": [
+      0,
+      85,
+      125
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pignons",
+   "num": 6,
+   "libelle": "Pignons, arbre intermédiaire et différentiel (non vendus seuls)",
+   "vendable": false,
+   "precision": "L'arbre intermédiaire réunit les deux chemins vers les roues : la machine de traction par la roue de 54 dents, la prise directe par la roue de 41. Démultiplication totale représentée : 8,40 depuis la machine, 2,75 en prise directe. Aucun rapport à passer",
+   "qte": "1 jeu",
+   "position": "Sous les machines, vers les arbres de transmission",
+   "conseil": "Présents pour la compréhension. Ronflement qui suit la vitesse de la voiture : contrôler d'abord les roulements de roue et les pneus, puis l'aspect de l'huile. Particules métalliques dans l'huile : diagnostic de la transmission avant tout échange.",
+   "associees": [
+    "traction",
+    "embrayage_prise_directe",
+    "transmission",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_inter();",
+     "mat": "hybride_multimode_roues",
+     "label": "Arbre intermédiaire : roue de 54 dents (machine), roue de 41 (prise directe), pignon de 19 (pont)",
+     "explode": [
+      0,
+      355,
+      10
+     ]
+    },
+    {
+     "call": "hmm_inter_roulements();",
+     "mat": "acier_poli",
+     "label": "Arbre intermédiaire : roue de 54 dents (machine), roue de 41 (prise directe), pignon de 19 (pont)",
+     "explode": [
+      0,
+      355,
+      10
+     ]
+    },
+    {
+     "call": "hmm_diff_couronne();",
+     "mat": "hybride_multimode_roues",
+     "label": "Couronne de différentiel, 65 dents",
+     "explode": [
+      0,
+      355,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_diff_vis();",
+     "mat": "acier_noir",
+     "label": "Couronne de différentiel, 65 dents",
+     "explode": [
+      0,
+      330,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_diff_boitier();",
+     "mat": "fonte_usinee",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      395,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_diff_pignons();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      395,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_diff_roulements();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      395,
+      -15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transmission",
+   "num": 7,
+   "libelle": "Transmission hybride complète",
+   "vendable": true,
+   "sous_familles": [
+    "Transmission neuve",
+    "Transmission reconditionnée en échange standard",
+    "Transmission d'occasion contrôlée"
+   ],
+   "precision": "Ensemble échangé en bloc : carters, deux machines, embrayage de prise directe, pignons et différentiel. Ni boîte à rapports, ni convertisseur de couple, ni train épicycloïdal. Carters représentés translucides (non vendus seuls)",
+   "qte": "1",
+   "position": "Compartiment moteur, côté gauche du moteur thermique",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage de l'embrayage et des capteurs de position au diagnostic si le constructeur le demande.",
+   "associees": [
+    "generatrice",
+    "traction",
+    "embrayage_prise_directe",
+    "pignons",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_cloche();",
+     "mat": "hybride_multimode_carter",
+     "label": "Carter côté moteur thermique",
+     "explode": [
+      0,
+      -240,
+      0
+     ]
+    },
+    {
+     "call": "hmm_carter_ouvert();",
+     "mat": "hybride_multimode_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      585,
+      40
+     ]
+    },
+    {
+     "call": "hmm_vis_carters();",
+     "mat": "acier",
+     "label": "Vis de carters",
+     "explode": [
+      0,
+      610,
+      40
+     ]
+    },
+    {
+     "call": "hmm_fond();",
+     "mat": "hybride_multimode_carter",
+     "label": "Couvercle d'extrémité",
+     "explode": [
+      0,
+      620,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crabots",
+   "num": 8,
+   "libelle": "Boîte à crabots sans embrayage (autre conception)",
+   "vendable": false,
+   "precision": "Autre famille d'hybrides, jamais montée avec la précédente : une vraie boîte à rapports, sans embrayage ni synchroniseur. Représentés : les deux rapports électriques. Les pignons bleus tournent avec la machine de traction ; le baladeur vert, lié aux roues, entre ses six crabots dans l'un ou l'autre. D'autres baladeurs font de même pour les rapports du moteur thermique. La voiture démarre toujours en électrique",
+   "qte": "2 états du même baladeur",
+   "position": "Détail agrandi, hors de l'ensemble",
+   "conseil": "Des dents droites et du jeu ne pardonnent pas un écart de régime : c'est l'alterno-démarreur haute tension, une seconde machine d'une quinzaine de kW, qui accorde les régimes avant l'engagement ; il lance aussi le moteur thermique et recharge la batterie. Rapport refusé, claquement ou à-coup : lire les défauts, contrôler l'actionneur de passage et cet alterno-démarreur avant de condamner la boîte. Après remplacement : apprentissage des positions à l'outil de diagnostic.",
+   "associees": [
+    "flux",
+    "embrayage_prise_directe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_k_moteur(0);",
+     "mat": "hybride_multimode_machine",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_fous(0);",
+     "mat": "hybride_multimode_machine",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_arbre(0);",
+     "mat": "hybride_multimode_roues",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_baladeur(0);",
+     "mat": "hybride_multimode_roues",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_fourchette(0);",
+     "mat": "bronze",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_axe(0);",
+     "mat": "acier",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_moteur(1);",
+     "mat": "hybride_multimode_machine",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_fous(1);",
+     "mat": "hybride_multimode_machine",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_arbre(1);",
+     "mat": "hybride_multimode_roues",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_baladeur(1);",
+     "mat": "hybride_multimode_roues",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_fourchette(1);",
+     "mat": "bronze",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_axe(1);",
+     "mat": "acier",
+     "label": "Rapport engagé : le baladeur est entré dans le pignon de gauche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_plaque();",
+     "mat": "plastique_noir",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_k_texte();",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Point mort : le baladeur ne touche aucun pignon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 9,
+   "libelle": "Pompe à huile, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe mécanique (rotors, couvercle)",
+    "Pompe électrique auxiliaire (selon version)"
+   ],
+   "precision": "Serre l'embrayage de prise directe, graisse les pignons et envoie l'huile qui refroidit les bobinages. Représentée : pompe à rotors, menée par la roue du moteur thermique ; moteur thermique arrêté, elle ne tourne pas. Pompe électrique en plus ou à la place selon la version",
+   "qte": "1",
+   "position": "À côté de l'arbre d'entrée",
+   "canal": "Réseau constructeur",
+   "conseil": "Prise directe qui patine ou machine qui chauffe : contrôler le niveau et l'état de l'huile, puis la pression, avant de condamner l'embrayage. Joints neufs et rotors huilés au remontage.",
+   "associees": [
+    "embrayage_prise_directe",
+    "huile",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_pompe_pignon();",
+     "mat": "hybride_multimode_thermique",
+     "label": "Pignon et arbre de commande",
+     "explode": [
+      0,
+      -90,
+      -190
+     ]
+    },
+    {
+     "call": "hmm_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Corps de pompe",
+     "explode": [
+      0,
+      -45,
+      -190
+     ]
+    },
+    {
+     "call": "hmm_pompe_int();",
+     "mat": "acier_poli",
+     "label": "Rotors de pompe",
+     "explode": [
+      0,
+      -15,
+      -190
+     ]
+    },
+    {
+     "call": "hmm_pompe_ext();",
+     "mat": "acier",
+     "label": "Rotors de pompe",
+     "explode": [
+      0,
+      3,
+      -190
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 10,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Onduleur → génératrice",
+    "Onduleur → machine de traction"
+   ],
+   "precision": "Trois phases par machine, câbles orange vers l'onduleur double. Tension élevée jusqu'à 650 ou 700 V selon le modèle. Sur d'autres véhicules, l'onduleur est posé sur la transmission et relié par barres",
+   "qte": "2 jeux de 3 phases",
+   "position": "Du dessus de la transmission à l'onduleur",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "associees": [
+    "generatrice",
+    "traction"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_connecteur(HMM_YT);",
+     "mat": "plastique_noir",
+     "label": "Câbles de phases de la machine de traction",
+     "explode": [
+      0,
+      85,
+      147
+     ]
+    },
+    {
+     "call": "hmm_cables(HMM_YT, 50);",
+     "mat": "hybride_multimode_orange",
+     "label": "Câbles de phases de la machine de traction",
+     "explode": [
+      0,
+      85,
+      147
+     ]
+    },
+    {
+     "call": "hmm_connecteur(HMM_YG);",
+     "mat": "plastique_noir",
+     "label": "Câbles de phases de la génératrice",
+     "explode": [
+      0,
+      160,
+      147
+     ]
+    },
+    {
+     "call": "hmm_cables(HMM_YG, 50);",
+     "mat": "hybride_multimode_orange",
+     "label": "Câbles de phases de la génératrice",
+     "explode": [
+      0,
+      160,
+      147
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 11,
+   "libelle": "Joint spi, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Joint d'arbre d'entrée",
+    "Joint de sortie droite",
+    "Joint de sortie gauche",
+    "Joint de couvercle ou pâte d'étanchéité"
+   ],
+   "precision": "Bagues à lèvre de l'arbre d'entrée et des deux sorties de différentiel ; plan de joint à la pâte ou à joint selon le constructeur. Dimensions propres à la transmission",
+   "qte": "3 bagues + 1 plan de joint",
+   "position": "Arbre d'entrée, sorties vers les arbres de transmission, plans de carter",
+   "canal": "Réseau constructeur ; rechange indépendante pour les joints de sortie",
+   "conseil": "Joint de sortie neuf à chaque dépose d'arbre de transmission. Fuite à l'arbre d'entrée : l'huile gagne les garnitures du limiteur, à remplacer aussi. Lèvre graissée, bague posée à l'outil, sans marquer la portée.",
+   "associees": [
+    "amortisseur",
+    "huile",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_joint_entree();",
+     "mat": "caoutchouc",
+     "label": "Joint d'arbre d'entrée",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hmm_joint_droit();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie droite",
+     "explode": [
+      0,
+      345,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_joint_gauche();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie gauche",
+     "explode": [
+      0,
+      425,
+      -15
+     ]
+    },
+    {
+     "call": "hmm_joint_plan();",
+     "mat": "joint_metal",
+     "label": "Joint de couvercle d'extrémité",
+     "explode": [
+      0,
+      602,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 12,
+   "libelle": "Huile de transaxe hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Huile de transmission automatique à la référence du constructeur",
+    "Rondelles de bouchons (à remplacer)"
+   ],
+   "precision": "Lubrifie les pignons, commande l'embrayage de prise directe et refroidit les deux machines électriques ; à la référence exacte du constructeur, car elle est au contact des bobinages. Capacité : de l'ordre de 3 à 4 L, à vérifier dans la documentation du constructeur",
+   "qte": "3 à 4 bidons de 1 L",
+   "position": "Dans la transmission ; circuit séparé de l'huile moteur",
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "conseil": "Jamais une huile de boîte générique. Vidange par le bas, remplissage jusqu'au débordement de l'orifice, véhicule à plat, puis contrôle après un court essai. Huile noire ou odeur de brûlé : contrôler l'embrayage et l'isolement des machines.",
+   "associees": [
+    "pompe",
+    "transmission",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_huile();",
+     "mat": "hybride_multimode_bidon",
+     "label": "Bidon de 1 L",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon de 1 L",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hmm_huile_etiquette();",
+     "mat": "hybride_multimode_etiquette",
+     "label": "Bidon de 1 L",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 13,
+   "libelle": "Volant et arbres de transmission (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Volant représenté sans couronne de démarreur : la génératrice relance le moteur thermique en roulant ; certains modèles gardent un démarreur 12 V",
+   "position": "De part et d'autre de la transmission",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hmm_volant();",
+     "mat": "hybride_multimode_ctx",
+     "label": "Volant et vilebrequin du moteur thermique",
+     "explode": [
+      0,
+      -440,
+      0
+     ]
+    },
+    {
+     "call": "hmm_cardans();",
+     "mat": "hybride_multimode_ctx",
+     "label": "Départs des arbres de transmission",
+     "explode": [
+      0,
+      395,
+      -15
+     ]
+    }
+   ]
+  }
+ ]
+}
