@@ -51,20 +51,21 @@
       <header id="heroText">
         <p class="eyebrow" id="eyebrow">Après-vente automobile</p>
         <h1 id="title">Explorez le véhicule.</h1>
-        <p class="lead" id="lead">Sélectionnez une zone pour découvrir chaque pièce, en vue éclatée.</p>
+        <p class="lead" id="lead">Touchez une zone pour découvrir chaque pièce.</p>
       </header>
 
       <div id="strip" role="list"></div>
 
       <div id="controls">
-        <label class="slider" title="Éclatement progressif"><input id="explode" type="range" min="0" max="1" step="0.001" value="0" aria-label="Éclatement progressif"></label>
         <div class="segmented" role="group" aria-label="Affichage">
-          <button id="segMonte" aria-pressed="false">Monté</button>
-          <button id="segEclate" aria-pressed="true">Éclaté</button>
+          <button id="segMonte" aria-pressed="true">Monté</button>
+          <button id="segEclate" aria-pressed="false">Éclaté</button>
           <span class="thumb"></span>
         </div>
-        <button class="icon" id="recenter" title="Recentrer la vue" aria-label="Recentrer la vue"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-        <button class="icon" id="tagsBtn" title="Afficher ou masquer les repères" aria-label="Repères" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <label class="slider" title="Écarter les pièces peu à peu"><input id="explode" type="range" min="0" max="1" step="0.001" value="0" aria-label="Écarter les pièces peu à peu"></label>
+        <button class="icon" id="recenter" title="Recentrer la vue" aria-label="Recentrer la vue"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Recentrer</span></button>
+        <button class="icon" id="tagsBtn" title="Afficher ou masquer les repères" aria-label="Repères" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Repères</span></button>
+        <p class="gestes"><span class="souris">Glisser : tourner &nbsp;·&nbsp; Molette : zoomer &nbsp;·&nbsp; Clic droit : déplacer</span><span class="doigts">Un doigt : tourner &nbsp;·&nbsp; Deux doigts : zoomer et déplacer</span></p>
       </div>
 
       <aside id="panel">

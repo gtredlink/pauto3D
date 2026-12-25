@@ -46,11 +46,18 @@ try {
   let a, b; for (const f = Date.now() + 45000; Date.now() < f;) { a = await js("__img"); await dors(1500); b = await js("__img"); if (a === b) break; } dit("aucun calcul au repos", a === b, `${b - a} dessins`);
   await js(`document.querySelector('#motor [data-m="essence"]').click()`);
   await va("#/t/culasse"); dit("vue culasse chargée", await attend(pret)); await dors(3000); await photo("vue");
+  dit("vue montée à l'ouverture", await js(`+document.querySelector("#explode").value === 0 && document.querySelector("#segMonte").getAttribute("aria-pressed") === "true"`));
+  await touche("e"); dit("E : éclaté", await attend(`+document.querySelector("#explode").value === 1`)); await dors(600); await photo("vue_eclatee");
   await touche("ArrowRight"); const p1 = await js("location.hash"); await touche("ArrowRight"); const p2 = await js("location.hash"); await touche("ArrowLeft"); const p3 = await js("location.hash");
   dit("flèches : pièce suivante et précédente", p1 !== p2 && p1 === p3 && p1.split("/").length === 4, p1); await photo("fiche");
   await js(`document.querySelector("[data-act=cadrer]").click()`); await dors(1500); await photo("cadrage"); dit("cadrage d'une pièce", true);
   await touche("Escape"); dit("Échap ferme la fiche", await attend(`location.hash==="#/t/culasse"`));
   await touche("e"); dit("E : monté", await attend(`+document.querySelector("#explode").value<0.01`)); await touche("r"); await dors(1200);
+  // une pièce visible se consulte sans rien ouvrir ; une pièce cachée ouvre l'ensemble
+  const choisit = (nom) => js(`[...document.querySelectorAll("#legend li")].find((e) => e.textContent.includes(${JSON.stringify(nom)})).click()`);
+  await choisit("Couvre-culasse"); await dors(1800); dit("pièce visible : la vue reste montée", await js(`+document.querySelector("#explode").value === 0`)); await photo("piece_visible");
+  await choisit("Poussoir hydraulique"); dit("pièce cachée : la vue s'éclate", await attend(`+document.querySelector("#explode").value === 1`, 8000)); await dors(600); await photo("piece_cachee");
+  await touche("Escape"); await touche("e"); await attend(`+document.querySelector("#explode").value === 0`);
   dit("autres vues proposées", await attend(`document.querySelectorAll("#detail .chips a").length>0`)); await photo("vide");
   await touche("/"); dit("/ ouvre la recherche", await js(`document.activeElement.id==="search"`));
   await cdp("Input.insertText", { text: "bougie de prechauffage" }); await dors(300); dit("pièce d'une autre motorisation trouvée et signalée", await js(`!!document.querySelector("#results small i")`)); await photo("recherche");

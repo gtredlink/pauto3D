@@ -335,3 +335,27 @@ body.sans3d #labels, body.sans3d #leaders, body.sans3d #controls, body.sans3d #s
   body.fiche #detail .fiche-nav button { background: color-mix(in srgb, var(--ink) 14%, var(--canvas)); }
   body.fiche #controls { display: none; }
 }
+
+/* commandes de la vue : au centre de la scène, sur un fond franc, l'état choisi en bleu */
+#controls { left: 0; right: 0; bottom: 44px; width: fit-content; margin: 0 auto; padding: 6px; border-radius: 980px; background: var(--card);
+            border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent); box-shadow: 0 10px 34px rgba(0,0,0,.28); }
+#controls { right: 370px; }
+#controls .segmented, #controls .slider, #controls .icon { backdrop-filter: none; -webkit-backdrop-filter: none; }
+#controls .segmented button { height: 40px; padding: 0 22px; font-size: 15px; font-weight: 600; }
+#controls .segmented button[aria-pressed="true"] { color: #fff; }
+#controls .segmented .thumb { background: #2f5fe0; }
+#controls .slider { height: 46px; background: transparent; }
+#controls .slider input::-webkit-slider-thumb { width: 22px; height: 22px; background: #fff; }
+#controls .icon { width: auto; height: 46px; padding: 0 16px; border-radius: 980px; display: flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 500; }
+#controls.fixe .segmented, #controls.fixe .slider { display: none; }
+#controls .gestes { position: absolute; left: 50%; top: calc(100% + 9px); transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: 12px; color: var(--ink-2); pointer-events: none; }
+#controls .doigts { display: none; }
+@media (pointer: coarse) { #controls .souris { display: none; } #controls .doigts { display: inline; } }
+#controls.invite #segEclate[aria-pressed="false"] { color: var(--ink); animation: appel 2s ease-out .8s 4; border-radius: 980px; }
+@keyframes appel { 0% { box-shadow: 0 0 0 0 rgba(77,124,255,.75); } 70%, 100% { box-shadow: 0 0 0 14px rgba(77,124,255,0); } }
+@media (max-width: 1240px) { #controls .icon { width: 46px; padding: 0; justify-content: center; } #controls .icon span { display: none; } }
+@media (max-width: 960px) { #controls { right: 0; bottom: calc(42% + 34px); } #controls .gestes { display: none; } }
+@media (max-width: 640px) {
+  #controls { left: 10px; right: 10px; width: auto; gap: 4px; padding: 5px; }
+  #controls .segmented button { padding: 0 14px; font-size: 14px; } #controls .icon { width: 40px; height: 40px; flex: none; }
+}

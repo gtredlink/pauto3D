@@ -311,11 +311,11 @@ async function openScene(theme, { home = false, selectId = null } = {}) {
     return;
   }
   $("#controls").hidden = home && !state.hasExplode; $("#strip").hidden = true;
-  setExplode(0);
-  frame(true, theme.camera, home ? [0] : [0, 1]);
+  tween = null; eclateVers = 0; setExplode(0);
+  $("#controls").classList.toggle("fixe", !state.hasExplode);
+  frame(true, theme.camera, [0]);                            // toute vue s'ouvre montée : on reconnaît l'ensemble avant de l'écarter
   if (VIGNETTE) { ground.visible = false; setExplode(1); return; }
-  if (state.hasExplode && !home) animateExplode(1, 1800, 350);        // la voiture de l'accueil reste montée
-  if (selectId) pendingSelect = setTimeout(() => { pendingSelect = null; select(selectId); }, state.hasExplode ? 2200 : 0);
+  if (selectId) pendingSelect = setTimeout(() => { pendingSelect = null; select(selectId); }, state.hasExplode ? 600 : 0);
   else select(null);
 }
 function clearScene() {
@@ -340,7 +340,9 @@ function setExplode(t) {
     if (m.userData.variante) m.visible = t > 0.35;      // variante de conception : absente du véhicule monté, montrée à l'éclaté
   }
 }
+let eclateVers = 0;      // état demandé, même pendant le mouvement
 function animateExplode(to, ms = 1200, delay = 0) {
+  eclateVers = to;
   if (CALME) { tween = null; setExplode(to); return; }
   const from = explodeT, start = performance.now() + delay;
   tween = (now) => {
@@ -367,7 +369,8 @@ function fitView(target, dir, dist, etats) {
   if (VIGNETTE) return ajuste(target, dir, dist, W, H, 12, W - 12, 12, H - 12, etats);
   const c = $("#controls").getBoundingClientRect(), p = $("#panel").getBoundingClientRect(), t = $("#heroText").getBoundingClientRect();
   const etroit = W <= 960, m = etroit ? 22 : 44;
-  const x0 = m, x1 = (etroit ? W : p.left - R.left) - m, y0 = t.bottom - R.top + (etroit ? 14 : 22), y1 = c.top - R.top - m * 0.6;
+  const bas = c.height ? c.top : etroit ? p.top : R.bottom;      // fiche ouverte au téléphone : les commandes sont masquées
+  const x0 = m, x1 = (etroit ? W : p.left - R.left) - m, y0 = t.bottom - R.top + (etroit ? 14 : 22), y1 = bas - R.top - m * 0.6;
   if (x1 - x0 < 80 || y1 - y0 < 80) return dist;
   return ajuste(target, dir, dist, W, H, x0, x1, y0, y1, etats);
 }
@@ -392,7 +395,7 @@ function ajuste(target, dir, dist, W, H, x0, x1, y0, y1, etats) {
   return dist;
 }
 // états à faire tenir à l'écran : monté seul, ou monté et éclaté
-const etatsVus = (t = explodeT) => (t > 0.5 ? [0, 1] : [0]);
+const etatsVus = (t = eclateVers) => (t > 0 ? [0, 1] : [0]);
 function frame(reset, camDir, etats = etatsVus()) {
   if (!state) return;
   const box = new THREE.Box3(), prev = explodeT;
@@ -415,8 +418,8 @@ function frame(reset, camDir, etats = etatsVus()) {
   const sc = key.shadow.camera, r = sphere.radius * 1.3;
   Object.assign(sc, { left: -r, right: r, top: r, bottom: -r, near: 0.01, far: sphere.radius * 6 }); sc.updateProjectionMatrix();
   if (reset) {
-    cameraBougee = false;
-    const dir = camDir ? scadDir(camDir) : scadDir([-0.62, -0.82, 0.5]);
+    if (!camDir?.isVector3) cameraBougee = false;          // un vecteur : l'angle choisi par l'utilisateur, gardé tel quel
+    const dir = camDir?.isVector3 ? camDir.clone() : scadDir(camDir ?? [-0.62, -0.82, 0.5]);
     // cadrage sur le plus petit des deux angles de champ (écran en portrait sur téléphone)
     const vfov = THREE.MathUtils.degToRad(camera.fov), hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
     let dist = sphere.radius / Math.tan(Math.min(vfov, hfov) / 2) * (state.home ? (etats.length > 1 ? 0.88 : 1.0) : 0.95);
@@ -659,7 +662,7 @@ function voisine(pas) {
 function hover(id) { hovered = id; paint(); stage.style.cursor = id ? "pointer" : ""; }
 
 let pendingSelect = null;   // sélection différée d'un lien direct, annulée dès que l'utilisateur sélectionne lui-même
-function select(id, sub = null) {
+function select(id, sub = null, touchee = false) {
   if (!state || state.home) return;
   if (pendingSelect) { clearTimeout(pendingSelect); pendingSelect = null; }
   selected = id && state.parts.has(id) ? id : null;
@@ -677,6 +680,7 @@ function select(id, sub = null) {
     return;
   }
   const p = state.parts.get(selected);
+  if (!touchee && state.hasExplode && !eclateVers && cachee(p)) bascule(1);      // pièce cachée par l'ensemble monté : on l'ouvre pour la montrer
   history.replaceState(null, "", `#/t/${state.theme.id}/${p.id}`);
   p.li?.scrollIntoView({ block: "nearest", behavior: "smooth" });
   const row = (k, v) => (v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : "");
@@ -746,7 +750,7 @@ renderer.domElement.addEventListener("pointerup", (e) => {
   const id = pick(e);
   if (state?.home) { if (id) openRubrique(id); return; }
   const sub = id ? pickedMesh?.userData.code : null;
-  select(id === selected && sub === selectedSub ? null : id, state.parts.get(id)?.subs?.length > 1 ? sub : null);
+  select(id === selected && sub === selectedSub ? null : id, state.parts.get(id)?.subs?.length > 1 ? sub : null, true);
 });
 renderer.domElement.addEventListener("pointermove", (e) => {
   const id = pick(e);
@@ -767,7 +771,7 @@ addEventListener("keydown", (e) => {
   if (!state || $("#view3d").hidden) return;
   if (e.key === "Escape") select(null);
   else if (!state.home && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { e.preventDefault(); voisine(e.key === "ArrowRight" ? 1 : -1); }
-  else if (e.key === "e" || e.key === "E") bascule(explodeT > 0.5 ? 0 : 1);
+  else if (e.key === "e" || e.key === "E") bascule(eclateVers > 0.5 ? 0 : 1);
   else if (e.key === "r" || e.key === "R") frame("fly", state.theme.camera);
 });
 renderer.domElement.addEventListener("dblclick", (e) => {
@@ -787,12 +791,37 @@ function cadrer(id) {
   else cible.addScaledVector(new THREE.Vector3(0, 1, 0).addScaledVector(dir, -dir.y).normalize(), -0.21 * h);
   flyTo(cible, cible.clone().addScaledVector(dir, dist), 700);
 }
-$("#explode").addEventListener("input", (e) => { tween = null; setExplode(+e.target.value); });
-// monté ou éclaté : la caméra se rapproche ou s'éloigne avec les pièces, sauf si l'utilisateur a déjà choisi son point de vue
+// monté ou éclaté : la caméra se rapproche ou s'éloigne avec les pièces ; l'angle choisi par l'utilisateur est gardé
+const angle = () => (cameraBougee ? camera.position.clone().sub(controls.target).normalize() : state.theme.camera);
 function bascule(to) {
   if (!state?.hasExplode) return;
-  animateExplode(to);
-  if (!cameraBougee && !selected) frame("fly", state.theme.camera, etatsVus(to));
+  if (to) dejaEclate();
+  animateExplode(to); frame("fly", angle(), etatsVus());
+}
+$("#explode").addEventListener("input", (e) => {
+  const v = +e.target.value, avant = eclateVers; tween = null; eclateVers = v; setExplode(v);
+  if (v && !avant) { dejaEclate(); frame("fly", angle(), [0, 1]); }      // premier écart : la caméra recule assez pour l'éclaté complet
+});
+$("#explode").addEventListener("change", (e) => { if (+e.target.value < 0.02) bascule(0); });
+// le bouton « Éclaté » attire l'œil tant que le visiteur ne s'en est jamais servi
+function dejaEclate() { $("#controls").classList.remove("invite"); try { localStorage.setItem("eclate_vu", "1"); } catch { /* stockage refusé */ } }
+try { $("#controls").classList.toggle("invite", !localStorage.getItem("eclate_vu")); } catch { /* stockage refusé */ }
+// Une pièce est-elle cachée par l'ensemble monté ? Petite image en deux couleurs : la pièce en blanc, seule puis derrière tout ce qui est opaque.
+const essaiVue = new THREE.WebGLRenderTarget(400, 240), blanc = new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }), noir = new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.DoubleSide });
+function cachee(p) {
+  const avant = state.meshes.map((m) => [m, m.material, m.visible]), fond = renderer.getClearColor(new THREE.Color()), alpha = renderer.getClearAlpha(), px = new Uint8Array(400 * 240 * 4);
+  const compte = (seule) => {
+    for (const [m, mat, vis] of avant) {
+      const sienne = m.userData.partId === p.id;
+      m.material = sienne ? blanc : noir; m.visible = vis && (sienne || (!seule && !mat.userData.xray && mat.userData.baseOpacity >= 0.6));
+    }
+    renderer.setRenderTarget(essaiVue); renderer.clear(); renderer.render(root, camera);
+    renderer.readRenderTargetPixels(essaiVue, 0, 0, 400, 240, px);
+    let n = 0; for (let i = 0; i < px.length; i += 4) if (px[i] > 127) n++; return n;
+  };
+  renderer.setClearColor(0x000000, 0);
+  try { const seule = compte(true); return !seule || compte(false) / seule < 0.2; }
+  finally { for (const [m, mat, vis] of avant) { m.material = mat; m.visible = vis; } renderer.setRenderTarget(null); renderer.setClearColor(fond, alpha); reveille(); }
 }
 $("#segMonte").onclick = () => bascule(0);
 $("#segEclate").onclick = () => bascule(1);
@@ -880,7 +909,7 @@ function show3d(on) { $("#view3d").hidden = !on; $("#viewRubrique").hidden = on;
 function pageHome() {
   show3d(true);
   crumbs([]);
-  heroText("Après-vente automobile", "Explorez le véhicule.", "Touchez une zone pour découvrir chaque pièce, en vue éclatée.");
+  heroText("Après-vente automobile", "Explorez le véhicule.", "Touchez une zone pour découvrir chaque pièce.");
   pageTitle(null);
   const v = motorDef().vehicule;
   if (state?.theme.id !== v) openScene(themeById.get(v) ?? themeById.get("vehicule"), { home: true });
@@ -904,7 +933,7 @@ function pageRubrique(rid) {
       <div class="body"><h3>${esc(t.titre)}</h3>
         <div class="meta">${th ? `${pieces.length} famille${pieces.length > 1 ? "s" : ""} de pièces` : "Bientôt disponible"}</div>
         <div class="preview">${preview}</div>
-        ${th ? `<div class="open">Explorer la vue éclatée</div>` : ""}</div></a>`;
+        ${th ? `<div class="open">Explorer la vue</div>` : ""}</div></a>`;
   }).join("");
   // pas de style ni de gestionnaire inline (politique de sécurité du contenu stricte)
   $("#cards").querySelectorAll(".card").forEach((c, i) => (c.style.animationDelay = `${i * 60}ms`));
