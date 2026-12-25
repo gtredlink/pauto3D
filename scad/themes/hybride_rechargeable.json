@@ -1,0 +1,1555 @@
+{
+ "id": "hybride_rechargeable",
+ "titre": "Hybride rechargeable : batterie, chargeur embarqué et prise",
+ "scad": "hybride_rechargeable.scad",
+ "camera": [
+  0.26,
+  -0.88,
+  0.42
+ ],
+ "materiaux": {
+  "hybride_rechargeable_orange": {
+   "color": [
+    0.96,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "hybride_rechargeable_machine": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "hybride_rechargeable_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "hybride_rechargeable_arret": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "hybride_rechargeable_pneu": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "hybride_rechargeable_bac": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "hybride_rechargeable_couvercle": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "hybride_rechargeable_module": {
+   "color": [
+    0.42,
+    0.5,
+    0.6
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "hybride_rechargeable_cellule": {
+   "color": [
+    0.1,
+    0.22,
+    0.42
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "hybride_rechargeable_cuivre": {
+   "color": [
+    0.85,
+    0.5,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "hybride_rechargeable_carte": {
+   "color": [
+    0.08,
+    0.36,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_rechargeable_plastique": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "hybride_rechargeable_plastique_clair": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "hybride_rechargeable_contact": {
+   "color": [
+    0.86,
+    0.86,
+    0.87
+   ],
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "hybride_rechargeable_alu": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "hybride_rechargeable_composant": {
+   "color": [
+    0.2,
+    0.21,
+    0.25
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "hybride_rechargeable_ferrite": {
+   "color": [
+    0.3,
+    0.3,
+    0.32
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6
+  },
+  "hybride_rechargeable_etiquette": {
+   "color": [
+    0.95,
+    0.78,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_rechargeable_clair": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_rechargeable_rouge": {
+   "color": [
+    0.7,
+    0.06,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_rechargeable_peinture": {
+   "color": [
+    0.6,
+    0.035,
+    0.045
+   ],
+   "metalness": 0.45,
+   "roughness": 0.26,
+   "clearcoat": 1.0
+  },
+  "hybride_rechargeable_cable": {
+   "color": [
+    0.16,
+    0.17,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "hybride_rechargeable_ctx": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.3
+  }
+ },
+ "sources": [
+  {
+   "titre": "Guide constructeur pour les secours, hybride rechargeable (figures regardées p. 4 et 5 : batterie sous le plancher, calculateur, relais) ; chargeur embarqué 110-220 V, prise à l'arrière droit, attente de plus de 3 minutes",
+   "url": "https://dmassets.hyundai.com/is/content/hyundaiautoever/SANTA+Fe+TM+PHEV+Emergency+Response+Guide_ENGpdf"
+  },
+  {
+   "titre": "Bulletin constructeur batterie d'hybride rechargeable (figure regardée p. 6 : 6 modules de 16 cellules, 349 V) ; remplacement par module",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10231944-9999.pdf"
+  },
+  {
+   "titre": "Fiche technique constructeur : 18,1 kWh, 355,2 V, chargeur 6,6 kW",
+   "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241127-RAV4-PHEV-Tech-Specs.pdf"
+  },
+  {
+   "titre": "Dossier technique constructeur : 25,7 kWh bruts, 19,7 utiles, 96 cellules en 4 modules, recharge en continu jusqu'à 50 kW",
+   "url": "https://www.audi-technology-portal.de/en/download?file=5724"
+  },
+  {
+   "titre": "Association de consommateurs : hybride simple 1 à 2 kWh, rechargeable 10 à 15 kWh le plus souvent, 3 à 4 h à 3,7 kW",
+   "url": "https://www.test-achats.be/mobilite/autos/dossier/tout-sur-les-voitures-hybrides-rechargeables-plug-in"
+  },
+  {
+   "titre": "Constructeur, temps de recharge : 8 h 35 à 2,3 kW, 5 h 24 à 3,7 kW, 2 h 45 à 7,4 kW ; pas de courant continu",
+   "url": "https://www.renault.fr/faq-hybride/comment-recharger-voiture-hybride.html"
+  },
+  {
+   "titre": "Presse spécialisée : environ 10 à plus de 20 kWh, chargeurs 7,4 et 11 kW, continu jusqu'à 50 kW sur un modèle, 9 h 05 sur prise domestique",
+   "url": "https://www.bevolt.com/fr-fr/automobile/guides-et-conseils/recharge-voiture-electrique/95792-comment-se-recharge-une-voiture-hybride/"
+  },
+  {
+   "titre": "INRS ED 6423 : habilitation, seuils et distances",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6423.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "flux",
+   "num": 1,
+   "libelle": "Trajet de l'énergie (repère de lecture)",
+   "vendable": false,
+   "ancre": [
+    -560,
+    -712,
+    -262
+   ],
+   "precision": "Trois situations, la même voiture vue de dessus, avant à droite. ~/= : chargeur embarqué, + – : batterie de traction, M : machine électrique. RECHARGE À LA PRISE : le courant alternatif entre par la prise, le chargeur le transforme en courant continu pour la batterie. ROULAGE ÉLECTRIQUE : la batterie alimente M, qui entraîne les roues. FREINAGE RÉCUPÉRATIF : les roues entraînent M, qui recharge un peu la batterie. Batterie basse, la voiture roule comme un hybride simple",
+   "qte": "3 situations",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Orange = haute tension, bleu = machine électrique, vert = vers les roues, gris = ne transmet rien. Un hybride simple n'a ni prise ni chargeur : il se recharge seulement en roulant. Les câbles du chargeur et de la batterie sont sous tension pendant la charge, moteur et tableau de bord éteints : débrancher la voiture avant toute intervention. Machine et transmission : voir les autres vues hybrides.",
+   "associees": [
+    "batterie",
+    "obc",
+    "prise"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_s_orange(1);",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_gris(1);",
+     "mat": "hybride_rechargeable_arret",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_pneu(1);",
+     "mat": "hybride_rechargeable_pneu",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_lettres(1);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_caisse(1);",
+     "mat": "hybride_rechargeable_ctx",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_plaque(1);",
+     "mat": "hybride_rechargeable_couvercle",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_texte(1);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Recharge à la prise : le chargeur remplit la batterie, voiture arrêtée",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_orange(2);",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_bleu(2);",
+     "mat": "hybride_rechargeable_machine",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_vert(2);",
+     "mat": "hybride_rechargeable_roues",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_gris(2);",
+     "mat": "hybride_rechargeable_arret",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_pneu(2);",
+     "mat": "hybride_rechargeable_pneu",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_lettres(2);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_caisse(2);",
+     "mat": "hybride_rechargeable_ctx",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_plaque(2);",
+     "mat": "hybride_rechargeable_couvercle",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_texte(2);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Roulage électrique : la batterie alimente la machine, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_orange(3);",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_bleu(3);",
+     "mat": "hybride_rechargeable_machine",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_vert(3);",
+     "mat": "hybride_rechargeable_roues",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_gris(3);",
+     "mat": "hybride_rechargeable_arret",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_pneu(3);",
+     "mat": "hybride_rechargeable_pneu",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_lettres(3);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_caisse(3);",
+     "mat": "hybride_rechargeable_ctx",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_plaque(3);",
+     "mat": "hybride_rechargeable_couvercle",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_s_texte(3);",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Freinage récupératif : les roues entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batterie",
+   "num": 2,
+   "libelle": "Batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Pack neuf",
+    "Pack reconditionné en échange standard"
+   ],
+   "precision": "C'est la grande différence avec un hybride simple : 10 à 20 kWh le plus souvent, jusqu'à 26 kWh environ sur les plus récents, contre 1 à 2 kWh sur un hybride simple. Une partie reste en réserve : la capacité utilisable est plus faible que la capacité annoncée. Tension : 300 à 360 V. Refroidie par liquide, par fluide de climatisation ou par air selon le modèle. Représentée ouverte : 6 modules, 96 cellules en série, environ 350 V et 18 kWh, sur une plaque de refroidissement à liquide",
+   "qte": "1",
+   "position": "Sous le plancher ou sous la banquette arrière",
+   "canal": "Réseau constructeur, neuf ou en échange standard",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Autonomie électrique en baisse : relever l'état de santé et l'écart entre cellules au diagnostic avant toute décision ; le froid seul la réduit déjà. Pièce lourde : table élévatrice, vis de fixation et joint neufs si le constructeur le demande. Après la pose : contrôle d'étanchéité, d'isolement et du circuit de refroidissement. Pack choqué ou noyé : stockage isolé à l'extérieur, risque d'incendie différé.",
+   "associees": [
+    "modules",
+    "bms",
+    "boite_jonction",
+    "sectionneur",
+    "cables_ht"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_bac();",
+     "mat": "hybride_rechargeable_bac",
+     "label": "Bac inférieur et pattes de fixation",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_plaque();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Plaque de refroidissement, canaux et raccords (non vendue seule)",
+     "explode": [
+      0,
+      0,
+      160
+     ]
+    },
+    {
+     "call": "hrc_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de couvercle",
+     "explode": [
+      0,
+      0,
+      650
+     ]
+    },
+    {
+     "call": "hrc_couvercle();",
+     "mat": "hybride_rechargeable_couvercle",
+     "label": "Couvercle",
+     "explode": [
+      0,
+      0,
+      710
+     ]
+    },
+    {
+     "call": "hrc_etiquette();",
+     "mat": "hybride_rechargeable_etiquette",
+     "label": "Étiquette de danger haute tension",
+     "explode": [
+      0,
+      0,
+      710
+     ]
+    },
+    {
+     "call": "hrc_vis_couvercle();",
+     "mat": "acier",
+     "label": "Vis de couvercle",
+     "explode": [
+      0,
+      0,
+      770
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modules",
+   "num": 3,
+   "libelle": "Module de batterie",
+   "vendable": true,
+   "sous_familles": [
+    "Module neuf",
+    "Module reconditionné (selon constructeur)"
+   ],
+   "precision": "Des cellules lithium-ion serrées entre deux plaques et reliées en série. Représentés : 6 modules de 16 cellules, soit environ 58 V par module et 350 V au total ; un module est montré sans capot. D'autres packs ont 4 modules de 24 cellules, pour le même total de 96. Certains packs ne se réparent pas par module",
+   "qte": "6",
+   "position": "Sur la plaque de refroidissement, en deux rangées",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Un module isolé reste sous tension : le coupe-circuit ne le décharge pas. Une seule cellule faible limite tout le pack : comparer les tensions au diagnostic. Remplacement en atelier spécialisé, module équilibré à la tension des autres avant remontage, pâte thermique et vis neuves selon le constructeur.",
+   "associees": [
+    "batterie",
+    "bms",
+    "boite_jonction"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_modules_cadres();",
+     "mat": "hybride_rechargeable_module",
+     "label": "Plaques d'extrémité et sangles",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_modules_cellules();",
+     "mat": "hybride_rechargeable_cellule",
+     "label": "Cellules, modules fermés",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_modules_capots();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Capots de module",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_modules_poles();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Bornes de module",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_ouvert_cadre();",
+     "mat": "hybride_rechargeable_module",
+     "label": "Module ouvert : plaques d'extrémité et sangles",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_ouvert_cellules();",
+     "mat": "hybride_rechargeable_cellule",
+     "label": "Module ouvert : 16 cellules prismatiques",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_ouvert_bornes();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Module ouvert : bornes des cellules",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_ouvert_barrettes();",
+     "mat": "hybride_rechargeable_cuivre",
+     "label": "Module ouvert : barrettes de liaison en série",
+     "explode": [
+      0,
+      0,
+      385
+     ]
+    },
+    {
+     "call": "hrc_barres();",
+     "mat": "hybride_rechargeable_cuivre",
+     "label": "Barres de liaison entre modules",
+     "explode": [
+      0,
+      0,
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bms",
+   "num": 4,
+   "libelle": "Calculateur de gestion de batterie (BMS)",
+   "vendable": true,
+   "sous_familles": [
+    "Calculateur maître",
+    "Carte de surveillance des cellules"
+   ],
+   "precision": "Il surveille la tension des cellules, les températures, le courant et l'isolement, équilibre les cellules et commande les relais. Il fixe aussi la puissance de charge acceptée. Un calculateur principal et une carte de surveillance par module ; tout est réuni sur une seule carte dans certains packs",
+   "qte": "1 calculateur et ses cartes",
+   "position": "Dans la batterie, à l'avant ; cartes sur les modules",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; programmation au diagnostic du constructeur",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Charge refusée ou arrêtée trop tôt : lire ses défauts avant de condamner le chargeur ou la prise. Contrôler d'abord la batterie 12 V et les connecteurs, un 12 V faible suffit à le mettre en défaut. Après remplacement : programmation et apprentissage au diagnostic du constructeur.",
+   "associees": [
+    "modules",
+    "boite_jonction",
+    "obc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_bms();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Calculateur principal",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_bms_nervures();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Calculateur principal",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_cartes();",
+     "mat": "hybride_rechargeable_carte",
+     "label": "Cartes de surveillance des cellules",
+     "explode": [
+      0,
+      0,
+      470
+     ]
+    },
+    {
+     "call": "hrc_faisceau();",
+     "mat": "hybride_rechargeable_cable",
+     "label": "Faisceau de mesure",
+     "explode": [
+      0,
+      0,
+      470
+     ]
+    },
+    {
+     "call": "hrc_faisceau_bms();",
+     "mat": "hybride_rechargeable_cable",
+     "label": "Faisceau du calculateur",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_connecteur_bt();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Connecteur 12 V et dialogue avec la voiture",
+     "explode": [
+      70,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boite_jonction",
+   "num": 5,
+   "libelle": "Boîte de jonction, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Boîte de jonction complète",
+    "Contacteur",
+    "Résistance de précharge",
+    "Fusible haute tension",
+    "Capteur de courant"
+   ],
+   "precision": "Elle relie la batterie au reste de la voiture, ou l'isole. Deux relais principaux, + et –, s'ouvrent dès que la voiture est arrêtée et débranchée. Un petit relais et sa résistance de précharge évitent l'arc à la fermeture. Fusible principal et capteur de courant complètent l'ensemble. Certains modèles ajoutent des relais réservés à la charge",
+   "qte": "1",
+   "position": "Dans la batterie, à l'avant",
+   "canal": "Réseau constructeur, neuf ou en échange standard",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Relais collé ou défaut de précharge : la voiture ne passe plus au voyant « prêt » ou ne charge plus. Chercher la cause avant d'échanger : court-circuit d'un organe haute tension, défaut d'isolement, choc avec déclenchement d'airbags. Un relais collé laisse la tension en aval : la vérification d'absence de tension n'est jamais facultative.",
+   "associees": [
+    "batterie",
+    "bms",
+    "sectionneur",
+    "cables_ht"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_boite_socle();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Socle",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_relais();",
+     "mat": "hybride_rechargeable_plastique_clair",
+     "label": "Relais principaux + et –",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_bornes();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Bornes des relais",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_precharge();",
+     "mat": "hybride_rechargeable_plastique_clair",
+     "label": "Relais de précharge",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_resistance();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Résistance de précharge",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_fusible();",
+     "mat": "hybride_rechargeable_clair",
+     "label": "Fusible haute tension",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_fusible_bouts();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Fusible haute tension",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_capteur();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Capteur de courant",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    },
+    {
+     "call": "hrc_boite_barres();",
+     "mat": "hybride_rechargeable_cuivre",
+     "label": "Barres internes",
+     "explode": [
+      0,
+      0,
+      340
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sectionneur",
+   "num": 6,
+   "libelle": "Sectionneur de service, batterie de traction",
+   "vendable": true,
+   "sous_familles": [
+    "Sectionneur sur le pack (sous la banquette)",
+    "Prise de service sous le capot",
+    "Fusible-interrupteur en boîte à fusibles"
+   ],
+   "precision": "Coupe-circuit manuel : retirer la poignée ouvre la chaîne des modules en son milieu. Représenté sur la batterie ; ailleurs, connecteur basse tension de coupure sous le capot, qui ouvre les relais",
+   "qte": "1",
+   "position": "Sur la batterie, accessible par l'habitacle ou le coffre selon le modèle",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ordre habituel : contact coupé, câble de recharge débranché, 12 V débranchée, sectionneur retiré et gardé sur soi, attente de 3 à 10 minutes selon le constructeur, puis vérification d'absence de tension. Suivre la procédure du modèle. L'intérieur de la batterie reste sous tension. Contacts brunis ou verrou cassé : remplacer.",
+   "associees": [
+    "batterie",
+    "boite_jonction"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_coupe_embase();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Embase sur la batterie",
+     "explode": [
+      0,
+      0,
+      430
+     ]
+    },
+    {
+     "call": "hrc_coupe_lames();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Lames de contact",
+     "explode": [
+      0,
+      0,
+      430
+     ]
+    },
+    {
+     "call": "hrc_coupe_poignee();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Poignée à retirer",
+     "explode": [
+      0,
+      0,
+      850
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables_ht",
+   "num": 7,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Chargeur → batterie",
+    "Batterie → onduleur",
+    "Batterie → convertisseur DC/DC",
+    "Batterie → compresseur / chauffage"
+   ],
+   "precision": "Câbles orange blindés, connecteurs verrouillés. Une boucle de détection coupe la haute tension si un connecteur s'ouvre. Représentés : chargeur → batterie, batterie → onduleur, batterie → convertisseur 12 V, et liaisons internes de la batterie. La liaison chargeur → batterie n'existe pas sur un hybride simple",
+   "qte": "3 liaisons",
+   "position": "Sous le plancher, entre les organes haute tension",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. À chaque passage sur pont : regarder gaine, agrafes et connecteurs, et ne jamais placer un patin de levage dessus. Le câble du chargeur est sous tension pendant la charge. Gaine blessée ou connecteur chauffé : remplacer le câble, ne pas le réparer. Verrou de connecteur engagé à fond, sinon la voiture reste immobilisée.",
+   "associees": [
+    "batterie",
+    "obc",
+    "dcdc",
+    "boite_jonction"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_embases();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Embases sur la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_fiche_ond();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Batterie → onduleur : connecteur",
+     "explode": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_cables_ond();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Batterie → onduleur",
+     "explode": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_fiche_dcdc();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Batterie → convertisseur 12 V : connecteurs",
+     "explode": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_cable_dcdc();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Batterie → convertisseur 12 V",
+     "explode": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_fiche_charge();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Chargeur → batterie : connecteurs",
+     "explode": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "call": "hrc_cable_charge();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Chargeur → batterie",
+     "explode": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "call": "hrc_cables_internes();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Liaisons internes, modules → boîte de jonction",
+     "explode": [
+      0,
+      0,
+      460
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obc",
+   "num": 8,
+   "libelle": "Chargeur embarqué",
+   "vendable": true,
+   "sous_familles": [
+    "Chargeur embarqué seul",
+    "Chargeur et convertisseur DC/DC réunis dans un boîtier",
+    "Monophasé 3,7 ou 7,4 kW / triphasé 11 kW"
+   ],
+   "precision": "Il transforme le courant alternatif de la prise en courant continu à la tension de la batterie. C'est lui qui limite la puissance, pas la borne : 3,7 à 7,4 kW en monophasé le plus souvent, 11 kW en triphasé sur certains modèles. Représenté ouvert, refroidi par liquide : filtre et condensateurs, transistors, deux transformateurs, sortie continue. Quelques modèles acceptent aussi la recharge rapide en courant continu, jusqu'à 50 kW environ : ce courant ne passe pas par le chargeur",
+   "qte": "1",
+   "position": "À l'arrière sous le coffre, ou dans le compartiment avant",
+   "canal": "Réseau constructeur, neuf ; rechange indépendante encore rare, pour quelques modèles ; ou réparation de la pièce du client",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. La voiture ne charge plus : essayer une autre prise et un autre câble, puis contrôler la prise, son verrou et la 12 V avant de condamner le chargeur. Charge lente : comparer avec la puissance du chargeur, une borne plus puissante n'y change rien. Au remplacement : purge du circuit de refroidissement, mise à jour et apprentissage au diagnostic.",
+   "associees": [
+    "prise",
+    "cables_ht",
+    "cable_mode3",
+    "batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_chargeur_boitier();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Boîtier et raccords de liquide",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_chargeur_embases();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Embases : arrivée de la prise, dialogue, sortie vers la batterie",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_chargeur_entretoises();",
+     "mat": "acier",
+     "label": "Entretoises",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_chargeur_carte();",
+     "mat": "hybride_rechargeable_carte",
+     "label": "Carte de puissance",
+     "explode": [
+      -140,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hrc_chargeur_noirs();",
+     "mat": "hybride_rechargeable_composant",
+     "label": "Condensateurs, transistors et relais",
+     "explode": [
+      -140,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hrc_chargeur_ferrites();",
+     "mat": "hybride_rechargeable_ferrite",
+     "label": "Noyaux des transformateurs",
+     "explode": [
+      -140,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hrc_chargeur_cuivre();",
+     "mat": "hybride_rechargeable_cuivre",
+     "label": "Bobinages",
+     "explode": [
+      -140,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "hrc_chargeur_couvercle();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Couvercle",
+     "explode": [
+      -140,
+      0,
+      290
+     ]
+    },
+    {
+     "call": "hrc_chargeur_vis();",
+     "mat": "acier",
+     "label": "Vis de couvercle",
+     "explode": [
+      -140,
+      0,
+      330
+     ]
+    },
+    {
+     "call": "hrc_chargeur_etiquette();",
+     "mat": "hybride_rechargeable_etiquette",
+     "label": "Étiquette de danger haute tension",
+     "explode": [
+      -140,
+      0,
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prise",
+   "num": 9,
+   "libelle": "Prise de charge, hybride rechargeable",
+   "vendable": true,
+   "sous_familles": [
+    "Prise Type 2 seule (AC)",
+    "Prise avec faisceau intégré",
+    "Actionneur de verrouillage",
+    "Capuchon de protection"
+   ],
+   "precision": "Prise Type 2 à 7 broches : trois phases, neutre, terre, et deux petites broches de dialogue. En monophasé, deux phases restent inutilisées. Un doigt de verrouillage électrique retient la fiche pendant la charge ; une tirette de secours le libère. Une sonde surveille l'échauffement. Les rares modèles à recharge rapide ont une prise plus haute, avec deux grosses broches en dessous",
+   "qte": "1",
+   "position": "Derrière la trappe, vissée sur la caisse",
+   "canal": "Réseau constructeur ; pose réservée aux ateliers habilités",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Broches brunies, plastique fondu ou fiche dure à entrer : remplacer la prise et contrôler le câble de recharge. Fiche bloquée : déverrouiller la voiture, puis tirer la commande de secours, jamais la fiche en force. Charge refusée sans défaut de chargeur : contrôler le verrou et les deux petites broches. Joint neuf et évacuation d'eau dégagée au remontage.",
+   "associees": [
+    "trappe",
+    "obc",
+    "cable_mode3"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_prise();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Corps de prise Type 2",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_prise_broches();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Broches",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_prise_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de prise",
+     "explode": [
+      -140,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "hrc_prise_vis();",
+     "mat": "acier",
+     "label": "Vis de fixation",
+     "explode": [
+      -140,
+      90,
+      0
+     ]
+    },
+    {
+     "call": "hrc_verrou();",
+     "mat": "hybride_rechargeable_plastique_clair",
+     "label": "Verrou électrique de la fiche",
+     "explode": [
+      -140,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "hrc_verrou_secours();",
+     "mat": "hybride_rechargeable_rouge",
+     "label": "Déverrouillage de secours",
+     "explode": [
+      -140,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "hrc_cable_prise();",
+     "mat": "hybride_rechargeable_orange",
+     "label": "Faisceau prise → chargeur",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_faisceau_prise();",
+     "mat": "hybride_rechargeable_cable",
+     "label": "Faisceau de dialogue",
+     "explode": [
+      -140,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trappe",
+   "num": 10,
+   "libelle": "Trappe de prise de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Trappe complète (godet, volet, charnière)",
+    "Volet seul (à peindre)",
+    "Poussoir / verrou de trappe"
+   ],
+   "precision": "Volet, charnière et godet étanche autour de la prise. Elle s'ajoute à la trappe à carburant, souvent de l'autre côté de la voiture : un hybride rechargeable a les deux. Ouverture par pression ou au bouton ; verrouillée avec les portes sur la plupart des modèles. Aile en gris clair : contexte",
+   "qte": "1",
+   "position": "Aile arrière droite ici ; aile avant ou aile arrière gauche selon le modèle",
+   "canal": "Réseau constructeur",
+   "conseil": "Volet souvent livré en apprêt, à peindre. Vérifier l'évacuation du godet : l'eau qui gèle bloque le volet et la fiche. Volet qui ne tient plus fermé : contrôler le poussoir ou le verrou avant de changer l'ensemble. Capuchon de prise présent et propre.",
+   "associees": [
+    "prise"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_godet();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Godet",
+     "explode": [
+      -140,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "hrc_volet();",
+     "mat": "hybride_rechargeable_peinture",
+     "label": "Volet, ouvert",
+     "explode": [
+      -140,
+      -210,
+      0
+     ]
+    },
+    {
+     "call": "hrc_charniere();",
+     "mat": "acier",
+     "label": "Charnière",
+     "explode": [
+      -140,
+      -210,
+      0
+     ]
+    },
+    {
+     "call": "hrc_capuchon();",
+     "mat": "caoutchouc",
+     "label": "Capuchon, rangé sur le volet",
+     "explode": [
+      -140,
+      -210,
+      0
+     ]
+    },
+    {
+     "call": "hrc_aile();",
+     "mat": "hybride_rechargeable_ctx",
+     "label": "Aile (contexte)",
+     "explode": [
+      -140,
+      -210,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cable_mode3",
+   "num": 11,
+   "libelle": "Câble de recharge",
+   "vendable": true,
+   "sous_familles": [
+    "Mode 3 Type 2 → Type 2, monophasé",
+    "Mode 3 Type 2 → Type 2, triphasé",
+    "Mode 2 (prise domestique, boîtier de contrôle)",
+    "Câble spiralé / avec sac de rangement"
+   ],
+   "precision": "Représenté : câble de borne (mode 3), Type 2 aux deux bouts, branché sur la voiture. Le câble pour prise domestique (mode 2) porte un boîtier de contrôle : environ 2 kW. Temps pour une charge complète, selon la batterie : 6 à 9 heures sur une prise domestique, 3 à 5 heures et demie à 3,7 kW, environ 3 heures à 7,4 kW si le chargeur embarqué l'accepte",
+   "qte": "1",
+   "position": "Dans le coffre ; branché pendant la charge",
+   "canal": "Rechange indépendante (catalogues de pièces et d'accessoires de recharge)",
+   "conseil": "Choisir selon le chargeur embarqué : 32 A monophasé pour 7,4 kW, triphasé 16 A pour 11 kW. Un câble plus puissant que le chargeur convient, sans charger plus vite. Broches noircies, gaine coupée ou fiche fendue : remplacer. Dérouler entièrement le câble pendant la charge, jamais de rallonge domestique ordinaire. Câble de borne et câble domestique sont deux produits différents : demander l'usage au client.",
+   "associees": [
+    "prise",
+    "obc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_fiche_vehicule();",
+     "mat": "hybride_rechargeable_plastique_clair",
+     "label": "Fiche côté voiture",
+     "explode": [
+      -140,
+      -360,
+      0
+     ]
+    },
+    {
+     "call": "hrc_cable_recharge();",
+     "mat": "hybride_rechargeable_cable",
+     "label": "Câble",
+     "explode": [
+      -140,
+      -360,
+      0
+     ]
+    },
+    {
+     "call": "hrc_fiche_borne();",
+     "mat": "hybride_rechargeable_plastique_clair",
+     "label": "Fiche côté borne",
+     "explode": [
+      -140,
+      -360,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dcdc",
+   "num": 12,
+   "libelle": "Convertisseur continu-continu (DC/DC)",
+   "vendable": true,
+   "sous_familles": [
+    "Convertisseur DC/DC séparé",
+    "Chargeur et DC/DC réunis",
+    "Intégré à l'onduleur"
+   ],
+   "precision": "Il remplace l'alternateur : il abaisse la haute tension à 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V. Il travaille aussi pendant la recharge. Puissance de l'ordre de 2 à 3 kW, à vérifier dans la documentation du constructeur. Représenté séparé ; souvent réuni au chargeur ou à l'onduleur",
+   "qte": "1",
+   "position": "Compartiment avant ou sous le plancher",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se vide : mesurer 13,5 à 14,5 V à ses bornes, voyant « prêt » allumé, avant de la condamner. Une 12 V à plat empêche la voiture de démarrer et de charger, même batterie de traction pleine. Contrôler aussi le serrage du câble de sortie et son fusible, traversés par un fort courant.",
+   "associees": [
+    "cables_ht",
+    "batterie",
+    "obc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hrc_dcdc();",
+     "mat": "hybride_rechargeable_alu",
+     "label": "Boîtier et raccords de liquide",
+     "explode": [
+      190,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_dcdc_embases();",
+     "mat": "hybride_rechargeable_plastique",
+     "label": "Embase haute tension",
+     "explode": [
+      190,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_dcdc_borne();",
+     "mat": "hybride_rechargeable_contact",
+     "label": "Borne de sortie 12 V",
+     "explode": [
+      190,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hrc_dcdc_cable();",
+     "mat": "hybride_rechargeable_rouge",
+     "label": "Câble 12 V vers la batterie de service",
+     "explode": [
+      250,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
