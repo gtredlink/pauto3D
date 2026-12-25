@@ -2,10 +2,18 @@
 import { spawn } from "node:child_process"; import { mkdtempSync, rmSync, writeFileSync } from "node:fs"; import { tmpdir } from "node:os"; import { join } from "node:path";
 const URL0 = process.argv[2] ?? "http://localhost:8799/", OUT = process.argv[3], PORT = process.argv[4] ?? "9333", prof = mkdtempSync(join(tmpdir(), "essai-"));
 const dors = (ms) => new Promise((r) => setTimeout(r, ms));
-const ch = spawn("chrt", ["--idle", "0", "nice", "-n", "19", "taskset", "-c", process.env.COEURS ?? "0,1", "google-chrome", "--headless=new", "--no-first-run", ...(process.env.CHROME_LOGICIEL ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : ["--ignore-gpu-blocklist", "--use-angle=vulkan"]), `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, "--window-size=1400,850", "about:blank"], { stdio: "ignore" });
+const lance = () => spawn("chrt", ["--idle", "0", "nice", "-n", "19", "taskset", "-c", process.env.COEURS ?? "0,1", "google-chrome", "--headless=new", "--no-first-run", ...(process.env.CHROME_LOGICIEL ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : ["--ignore-gpu-blocklist", "--use-angle=vulkan"]), `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, "--window-size=1400,850", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+let ch, sortie = "";
+const demarre = () => { sortie = ""; ch = lance(); ch.stderr.on("data", (d) => { sortie = (sortie + d).slice(-1500); }); };
 let ko = 0; const dit = (nom, ok, d = "") => { if (!ok) ko++; console.log(`${ok ? "ok" : process.env.GITHUB_ACTIONS ? "::error::ÉCHEC" : "ÉCHEC"}  ${nom} ${d}`); };
 try {
-  let t; for (let i = 0; i < 40 && !t; i++) { await dors(250); t = await fetch(`http://127.0.0.1:${PORT}/json`).then((r) => r.json()).then((l) => l.find((x) => x.type === "page")).catch(() => null); }
+  // Chrome peut tarder ou rater son départ sur une machine partagée : 45 s, puis une seconde tentative
+  let t; for (let k = 0; k < 2 && !t; k++) {
+    if (k) { console.log("Chrome n'a pas répondu, seconde tentative. Sa sortie : " + sortie); ch.kill(); await dors(1500); }
+    demarre();
+    for (const f = Date.now() + 45000; Date.now() < f && !t && ch.exitCode === null;) { await dors(250); t = await fetch(`http://127.0.0.1:${PORT}/json`).then((r) => r.json()).then((l) => l.find((x) => x.type === "page")).catch(() => null); }
+  }
+  if (!t) { dit("Chrome démarre", false, sortie.replace(/\s+/g, " ")); throw new Error("Chrome n'a pas démarré"); }
   const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   let n = 0; const att = new Map(), err = [];
   ws.onmessage = (m) => { const d = JSON.parse(m.data); if (d.id) { att.get(d.id)?.(d.result ?? d.error); att.delete(d.id); }
@@ -55,5 +63,5 @@ try {
   await cdp("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true }); await va("#/t/culasse"); await dors(500); await attend(pret); await dors(3000); await touche("ArrowRight"); await dors(500); await photo("telephone");
   dit("pas de débordement horizontal au téléphone", await js("document.documentElement.scrollWidth<=innerWidth"));
   ws.close();
-} finally { ch.kill(); await dors(600); rmSync(prof, { recursive: true, force: true, maxRetries: 5 }); }
+} finally { ch?.kill(); await dors(600); rmSync(prof, { recursive: true, force: true, maxRetries: 5 }); }
 console.log(ko ? `${ko} échec(s)` : "parcours complet réussi"); process.exit(ko ? 1 : 0);
