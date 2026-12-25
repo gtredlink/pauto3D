@@ -746,8 +746,7 @@
           "titre": "Essieu arrière électrique (quatre roues motrices sans arbre)",
           "motorisations": [
             "hybride"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "hybride_rechargeable",
@@ -944,8 +943,7 @@
         },
         {
           "id": "outillage_moteur",
-          "titre": "Contrôle et calage moteur",
-          "a_venir": true
+          "titre": "Contrôle et calage moteur"
         },
         {
           "id": "outillage_trains",

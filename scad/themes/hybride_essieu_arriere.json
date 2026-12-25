@@ -1,0 +1,1573 @@
+{
+ "id": "hybride_essieu_arriere",
+ "titre": "Essieu arrière électrique (quatre roues motrices sans arbre)",
+ "scad": "hybride_essieu_arriere.scad",
+ "camera": [
+  0.93,
+  -0.3,
+  0.27
+ ],
+ "materiaux": {
+  "hybride_essieu_arriere_thermique": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "hybride_essieu_arriere_machine": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "hybride_essieu_arriere_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "hybride_essieu_arriere_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.24
+  },
+  "hybride_essieu_arriere_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "hybride_essieu_arriere_tole": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "hybride_essieu_arriere_aimant": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "hybride_essieu_arriere_orange": {
+   "color": [
+    0.95,
+    0.36,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_essieu_arriere_ctx": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.3
+  },
+  "hybride_essieu_arriere_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_essieu_arriere_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_essieu_arriere_arret": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "hybride_essieu_arriere_rouge": {
+   "color": [
+    0.75,
+    0.08,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  {
+   "titre": "Coupes de quatre essieux arrière électriques (figures regardées : coupe à trois axes, carter en trois parties, circuit d'huile) ; dents 15/41 et 18/71, puissances, quantités d'huile",
+   "url": "https://toyota-club.net/files/faq/19-10-10_faq_e-four_4wd_eng.htm"
+  },
+  {
+   "titre": "Fiche technique constructeur : machine arrière 40 kW et 121 Nm, rapport arrière 10,781",
+   "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241127-RAV4-PHEV-Tech-Specs.pdf"
+  },
+  {
+   "titre": "Notice constructeur : huile du différentiel arrière électrique, 1,7 L",
+   "url": "https://manual.toyota.jp/rav4/3108/phev/ja_JP/contents/vhch09se010401.php"
+  },
+  {
+   "titre": "Méthode constructeur : vidange de l'essieu arrière électrique, 1,4 L, clé six pans de 10 mm, joints neufs",
+   "url": "https://attachments.priuschat.com/attachment-files/2025/10/278794_5th_Gen_-_Transaxle_Fluid_Change.pdf"
+  },
+  {
+   "titre": "Fiche technique constructeur : machine arrière 40 ou 76 kW selon version",
+   "url": "https://media.lexus.co.uk/wp-content/uploads/sites/3/pdf/241009-RX-Tech-Specs.pdf"
+  },
+  {
+   "titre": "Fiche technique : machine arrière de 5 kW",
+   "url": "https://guideautoweb.com/en/makes/toyota/prius/2020/specifications/awd-e/"
+  },
+  {
+   "titre": "Constructeur : seconde machine à l'arrière, pas d'arbre central, répartition selon l'adhérence",
+   "url": "https://mag.toyota.co.uk/rav4-hybrid-e-four-all-wheel-drive/"
+  },
+  {
+   "titre": "Constructeur : essieux avant et arrière commandés séparément",
+   "url": "https://global.honda/en/tech/DualPower-eAWD/"
+  },
+  {
+   "titre": "Plan d'entretien constructeur : huile de différentiel arrière, contrôle de fuite, usage sévère",
+   "url": "https://www.toyota.co.nz/globalassets/owners/servicing-your-toyota/toyota-petrol-hybrid-service-requirements.pdf"
+  },
+  {
+   "titre": "Notice constructeur : quatre roues décollées au remorquage, courant produit par la machine qui tourne",
+   "url": "https://www.mazdausa.com/static/manuals/2026/cx-50/contents/68210100.html"
+  },
+  {
+   "titre": "Notice constructeur : quatre roues motrices, banc à quatre rouleaux",
+   "url": "https://ownersmanual.kia.com/full_webhelp/CV1/2024/en_US/topics/t00423.html"
+  },
+  {
+   "titre": "Brevet US 12011995 : figures 1 à 5 regardées (réducteur à deux étages, désaccouplement par crabots au différentiel)",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12011995"
+  },
+  {
+   "titre": "Mémoire universitaire : désaccouplement d'une machine en position P4, protection contre le surrégime",
+   "url": "https://lup.lub.lu.se/student-papers/search/publication/9021692"
+  },
+  {
+   "titre": "Équipementier : actionneur de désaccouplement pour essieu P4",
+   "url": "https://www.valeo.com/en/catalogue/pts/disconnect-electric-actuator"
+  },
+  {
+   "titre": "Équipementier : désaccouplement en moins de 100 ms",
+   "url": "https://www.magna.com/products/powertrain/edecoupling"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "flux",
+   "num": 1,
+   "libelle": "Chemin de l'énergie (repère de lecture)",
+   "vendable": false,
+   "ancre": [
+    64,
+    -672,
+    -150
+   ],
+   "precision": "Quatre modes, la même voiture vue de dessus, avant à gauche. M = machine arrière, + – = batterie de traction. TRACTION AVANT : l'arrière tourne à vide. ÉLECTRIQUE ARRIÈRE : la batterie alimente M, moteur thermique arrêté ; sur beaucoup de modèles, une machine avant participe aussi. QUATRE ROUES MOTRICES : chaque essieu a son propre moteur. FREINAGE RÉCUPÉRATIF : les roues entraînent M, qui recharge la batterie. Aucun arbre ne relie l'avant à l'arrière : ni boîte de transfert, ni arbre de transmission central, seulement des câbles",
+   "qte": "4 modes",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Orange = moteur thermique, bleu = machine électrique, vert = vers les roues, gris = ne transmet rien. Le calculateur répartit l'effort entre les essieux : départ, côte, chaussée glissante. Le mode change seul en roulant, sans levier. Banc à rouleaux ou de freinage : l'essieu arrière peut se mettre en action ; suivre la procédure du constructeur, avec un banc à quatre roues si elle le demande.",
+   "associees": [
+    "machine",
+    "pignons",
+    "cables"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_s_orange(1);",
+     "mat": "hybride_essieu_arriere_thermique",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_gris(1);",
+     "mat": "hybride_essieu_arriere_arret",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_vert(1);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_pneu(1);",
+     "mat": "caoutchouc",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_lettres(1);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_caisse(1);",
+     "mat": "hybride_essieu_arriere_ctx",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_texte(1);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Traction avant seule : la machine arrière ne fournit pas de couple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_gris(2);",
+     "mat": "hybride_essieu_arriere_arret",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_bleu(2);",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_vert(2);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_pneu(2);",
+     "mat": "caoutchouc",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_lettres(2);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_caisse(2);",
+     "mat": "hybride_essieu_arriere_ctx",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_texte(2);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_orange(3);",
+     "mat": "hybride_essieu_arriere_thermique",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_bleu(3);",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_vert(3);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_lettres(3);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_caisse(3);",
+     "mat": "hybride_essieu_arriere_ctx",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_plaque(3);",
+     "mat": "plastique_noir",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_texte(3);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Quatre roues motrices : moteur thermique à l'avant, machine électrique à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_gris(4);",
+     "mat": "hybride_essieu_arriere_arret",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_bleu(4);",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_vert(4);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_pneu(4);",
+     "mat": "caoutchouc",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_lettres(4);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_caisse(4);",
+     "mat": "hybride_essieu_arriere_ctx",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_plaque(4);",
+     "mat": "plastique_noir",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_texte(4);",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Freinage récupératif : les roues arrière entraînent la machine, qui recharge la batterie",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_s_croix();",
+     "mat": "hybride_essieu_arriere_rouge",
+     "label": "Électrique arrière : la batterie alimente la machine arrière, moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "num": 2,
+   "libelle": "Machine électrique arrière (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Synchrone à aimants permanents le plus souvent, asynchrone sur certains petits modèles. Elle entraîne les roues arrière et freine en rechargeant la batterie. Puissance selon le modèle : environ 5 kW pour une simple aide au démarrage, 40 à 50 kW sur un SUV courant (40 kW et 121 Nm : modèle représenté), jusqu'à près de 80 kW sur un grand SUV. Tension jusqu'à 650 V. Représentée : stator à 48 encoches, bobinage en épingles, rotor à 8 pôles",
+   "qte": "1",
+   "position": "Sur l'essieu arrière, au-dessus et à côté des arbres de roue",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues arrière tournent, contact coupé compris, et peut produire du courant : remorquage sur plateau, les quatre roues décollées du sol. Plus d'aide de l'arrière : lire les défauts, contrôler la batterie de traction, les câbles et le capteur de position, puis l'isolement des trois phases à la masse. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "associees": [
+    "position",
+    "pignons",
+    "cables",
+    "essieu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_rotor_arbre();",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Arbre du rotor, creux et cannelé",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hea_rotor_toles();",
+     "mat": "hybride_essieu_arriere_tole",
+     "label": "Rotor à aimants",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hea_rotor_aimants();",
+     "mat": "hybride_essieu_arriere_aimant",
+     "label": "Rotor à aimants",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hea_rotor_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements du rotor",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hea_stator_toles();",
+     "mat": "hybride_essieu_arriere_tole",
+     "label": "Stator",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "hea_stator_bobinage();",
+     "mat": "hybride_essieu_arriere_cuivre",
+     "label": "Bobinage du stator",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    },
+    {
+     "call": "hea_phases();",
+     "mat": "hybride_essieu_arriere_cuivre",
+     "label": "Départs des trois phases",
+     "explode": [
+      0,
+      -150,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "position",
+   "num": 3,
+   "libelle": "Capteur de position du rotor (résolveur, non vendu seul)",
+   "vendable": false,
+   "precision": "Indique à l'onduleur la position exacte du rotor. Sans ce signal, la machine ne peut ni entraîner ni freiner. Rotor festonné à 4 lobes, pour 4 paires de pôles, et couronne de bobines fixe",
+   "qte": "1",
+   "position": "En bout de rotor, sous le fond de carter",
+   "conseil": "À-coups, perte des quatre roues motrices ou défaut de position : contrôler d'abord le connecteur et le faisceau, puis la résistance des bobines à la valeur du constructeur. Après dépose ou échange : apprentissage du décalage au diagnostic si le constructeur le demande, sinon perte de couple et défaut moteur.",
+   "associees": [
+    "machine",
+    "essieu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_resolveur_rotor();",
+     "mat": "acier_poli",
+     "label": "Rotor du capteur, sur l'arbre",
+     "explode": [
+      0,
+      -300,
+      0
+     ]
+    },
+    {
+     "call": "hea_resolveur_stator();",
+     "mat": "hybride_essieu_arriere_tole",
+     "label": "Couronne fixe du capteur",
+     "explode": [
+      0,
+      -335,
+      0
+     ]
+    },
+    {
+     "call": "hea_resolveur_bobines();",
+     "mat": "hybride_essieu_arriere_cuivre",
+     "label": "Bobines du capteur",
+     "explode": [
+      0,
+      -335,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pignons",
+   "num": 4,
+   "libelle": "Pignons, arbre intermédiaire et différentiel (non vendus seuls)",
+   "vendable": false,
+   "precision": "Réducteur à deux étages, un seul rapport : 15 dents sur 41, puis 18 sur 71, soit 10,78 tours de machine pour un tour de roue. Le rapport varie selon le modèle. Le différentiel laisse les deux roues arrière tourner à des vitesses différentes en virage ; sur certains, des rondelles coniques le freinent un peu pour aider sur sol glissant. Marche arrière : la machine tourne à l'envers, sans pignon inverseur",
+   "qte": "1 jeu",
+   "position": "Côté gauche de l'essieu, entre la machine et les arbres de roue",
+   "conseil": "Présents pour la compréhension. Ronflement qui suit la vitesse de la voiture : contrôler d'abord les roulements de roue et les pneus, puis l'aspect de l'huile. Particules métalliques dans l'huile : diagnostic de l'essieu avant tout échange. Pneus arrière de même dimension et d'usure proche.",
+   "associees": [
+    "machine",
+    "desaccouplement",
+    "huile",
+    "arbres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_primaire();",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Arbre primaire, 15 dents",
+     "explode": [
+      0,
+      150,
+      30
+     ]
+    },
+    {
+     "call": "hea_primaire_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements de l'arbre primaire",
+     "explode": [
+      0,
+      150,
+      30
+     ]
+    },
+    {
+     "call": "hea_inter();",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Arbre intermédiaire, 41 et 18 dents",
+     "explode": [
+      0,
+      110,
+      10
+     ]
+    },
+    {
+     "call": "hea_inter_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements de l'arbre intermédiaire",
+     "explode": [
+      0,
+      110,
+      10
+     ]
+    },
+    {
+     "call": "hea_diff_couronne();",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Couronne de différentiel, 71 dents",
+     "explode": [
+      0,
+      185,
+      -15
+     ]
+    },
+    {
+     "call": "hea_diff_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de couronne",
+     "explode": [
+      0,
+      80,
+      -15
+     ]
+    },
+    {
+     "call": "hea_diff_boitier();",
+     "mat": "acier",
+     "label": "Boîtier de différentiel",
+     "explode": [
+      0,
+      105,
+      -15
+     ]
+    },
+    {
+     "call": "hea_diff_pignons();",
+     "mat": "acier_poli",
+     "label": "Satellites et planétaires",
+     "explode": [
+      0,
+      105,
+      -15
+     ]
+    },
+    {
+     "call": "hea_diff_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements de différentiel",
+     "explode": [
+      0,
+      105,
+      -15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essieu",
+   "num": 5,
+   "libelle": "Essieu arrière électrique complet",
+   "vendable": true,
+   "sous_familles": [
+    "Essieu électrique neuf",
+    "Essieu électrique d'occasion contrôlé",
+    "Vis de carter"
+   ],
+   "precision": "Machine, réducteur et différentiel dans un même carter, échangé en bloc ; pièce lourde, à déposer avec un vérin. Carter en trois parties, représenté translucide (non vendu seul). Représenté : refroidi par son huile et par l'air, avec des ailettes ; d'autres modèles ont un circuit de liquide",
+   "qte": "1",
+   "position": "Sous le plancher de coffre, porté par le berceau arrière",
+   "canal": "Réseau constructeur ; occasion contrôlée",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles, le capteur de position et l'onduleur, qui est souvent placé à l'avant. Référence à relever au numéro de châssis. Voiture calée et essieu soutenu au vérin de fosse. Après la pose : huile neuve au niveau, contrôle d'isolement, effacement des défauts et apprentissages au diagnostic.",
+   "associees": [
+    "machine",
+    "pignons",
+    "supports",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_carter_complet();",
+     "mat": "hybride_essieu_arriere_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hea_couvercle();",
+     "mat": "hybride_essieu_arriere_carter",
+     "label": "Couvercle de pignons",
+     "explode": [
+      0,
+      285,
+      0
+     ]
+    },
+    {
+     "call": "hea_vis_couvercle();",
+     "mat": "acier",
+     "label": "Vis du couvercle",
+     "explode": [
+      0,
+      315,
+      0
+     ]
+    },
+    {
+     "call": "hea_fond();",
+     "mat": "hybride_essieu_arriere_carter",
+     "label": "Fond de machine à ailettes",
+     "explode": [
+      0,
+      -350,
+      0
+     ]
+    },
+    {
+     "call": "hea_vis_fond();",
+     "mat": "acier",
+     "label": "Vis du fond",
+     "explode": [
+      0,
+      -380,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "desaccouplement",
+   "num": 6,
+   "libelle": "Désaccouplement par crabots (autre conception, non vendu seul)",
+   "vendable": false,
+   "ancre": [
+    40,
+    450,
+    712
+   ],
+   "precision": "Présent sur une partie des modèles seulement. À gauche, le manchon vert est écarté : la roue bleue tourne folle sur son arbre, la machine s'arrête et ne freine plus la voiture. À droite, les six crabots sont engagés : la machine entraîne les roues. Représenté sur l'arbre intermédiaire ; il se trouve aussi dans le différentiel ou près d'une sortie de roue",
+   "qte": "2 états du même manchon",
+   "position": "Détail agrandi, hors de l'ensemble",
+   "conseil": "Sert à supprimer les pertes de la machine entraînée pour rien, et à la protéger du surrégime à grande vitesse. Le calculateur met les deux côtés au même régime avant d'engager : l'accouplement prend une fraction de seconde. Claquement ou perte de l'arrière : lire les défauts, contrôler l'actionneur, son alimentation 12 V et son connecteur. Après remplacement : apprentissage des positions au diagnostic.",
+   "associees": [
+    "flux",
+    "pignons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_k_machine(0);",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_arbre(0);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_manchon(0);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_fourchette(0);",
+     "mat": "alu_fonderie",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_axe(0);",
+     "mat": "acier_poli",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_actionneur(0);",
+     "mat": "plastique_noir",
+     "label": "Désaccouplé : le manchon est écarté, la machine ne tourne plus avec les roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_machine(1);",
+     "mat": "hybride_essieu_arriere_machine",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_arbre(1);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_manchon(1);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_fourchette(1);",
+     "mat": "alu_fonderie",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_axe(1);",
+     "mat": "acier_poli",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_actionneur(1);",
+     "mat": "plastique_noir",
+     "label": "Accouplé : les crabots lient la machine aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_plaque();",
+     "mat": "plastique_noir",
+     "label": "Désaccouplement de l'essieu arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_k_texte();",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Désaccouplement de l'essieu arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 7,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Onduleur → machine arrière"
+   ],
+   "precision": "Trois phases, câbles orange blindés. Ils remplacent l'arbre de transmission central : la puissance passe par le cuivre. L'onduleur est à l'avant avec celui des autres machines, ou posé sur l'essieu. Dans le premier cas, les câbles courent sous le plancher sur toute la longueur de la voiture. Tension jusqu'à 650 V",
+   "qte": "1 jeu de 3 phases",
+   "position": "De la machine arrière à l'onduleur",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». À chaque passage sur pont : regarder la gaine, les agrafes et les connecteurs sous le plancher (choc, corrosion, frottement), et ne jamais placer un patin de levage dessus. Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "associees": [
+    "machine",
+    "flux"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_connecteur();",
+     "mat": "hybride_essieu_arriere_orange",
+     "label": "Connecteur des trois phases",
+     "explode": [
+      0,
+      -150,
+      70
+     ]
+    },
+    {
+     "call": "hea_cables();",
+     "mat": "hybride_essieu_arriere_orange",
+     "label": "Câbles de phases vers l'onduleur",
+     "explode": [
+      0,
+      -150,
+      70
+     ]
+    },
+    {
+     "call": "hea_cables_manchons();",
+     "mat": "plastique_noir",
+     "label": "Manchons d'étanchéité",
+     "explode": [
+      0,
+      -150,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "id": "supports",
+   "num": 8,
+   "libelle": "Support élastique, essieu arrière électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Support avant",
+    "Support arrière",
+    "Silentbloc seul (selon modèle)",
+    "Vis de support"
+   ],
+   "precision": "Bras en aluminium et silentbloc en caoutchouc collé : ils tiennent l'essieu au berceau, filtrent le sifflement des pignons et reprennent le couple. Trois points représentés ; nombre et forme propres au modèle",
+   "qte": "3",
+   "position": "Entre le carter de l'essieu et le berceau arrière",
+   "canal": "Réseau constructeur ; rechange indépendante selon le modèle",
+   "conseil": "Claquement au démarrage ou au passage de l'accélération au freinage récupératif, sifflement nouveau dans l'habitacle : contrôler caoutchouc fendu ou décollé, traces de contact entre carter et berceau, serrage des vis. Au remplacement : vis neuves si le constructeur le demande, tous les supports approchés à la main, puis serrage au couple sans contrainte dans le caoutchouc.",
+   "associees": [
+    "essieu",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_sup_bras(0);",
+     "mat": "alu_fonderie",
+     "label": "Support avant gauche : bras",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_caout(0);",
+     "mat": "caoutchouc",
+     "label": "Support avant gauche : silentbloc",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_axe(0);",
+     "mat": "acier",
+     "label": "Support avant gauche : entretoise et vis",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_vis(0);",
+     "mat": "acier",
+     "label": "Support avant gauche : vis de platine",
+     "explode": [
+      110,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_bras(1);",
+     "mat": "alu_fonderie",
+     "label": "Support avant droit : bras",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_caout(1);",
+     "mat": "caoutchouc",
+     "label": "Support avant droit : silentbloc",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_axe(1);",
+     "mat": "acier",
+     "label": "Support avant droit : entretoise et vis",
+     "explode": [
+      75,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_vis(1);",
+     "mat": "acier",
+     "label": "Support avant droit : vis de platine",
+     "explode": [
+      110,
+      0,
+      -60
+     ]
+    },
+    {
+     "call": "hea_sup_bras(2);",
+     "mat": "alu_fonderie",
+     "label": "Support arrière : bras",
+     "explode": [
+      0,
+      0,
+      290
+     ]
+    },
+    {
+     "call": "hea_sup_caout(2);",
+     "mat": "caoutchouc",
+     "label": "Support arrière : silentbloc",
+     "explode": [
+      0,
+      0,
+      290
+     ]
+    },
+    {
+     "call": "hea_sup_axe(2);",
+     "mat": "acier",
+     "label": "Support arrière : entretoise et vis",
+     "explode": [
+      0,
+      0,
+      290
+     ]
+    },
+    {
+     "call": "hea_sup_vis(2);",
+     "mat": "acier",
+     "label": "Support arrière : vis de platine",
+     "explode": [
+      -35,
+      0,
+      290
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 9,
+   "libelle": "Joint spi, essieu arrière électrique",
+   "vendable": true,
+   "sous_familles": [
+    "Joint de sortie droite",
+    "Joint de sortie gauche",
+    "Joint de carter ou pâte d'étanchéité"
+   ],
+   "precision": "Une bague à lèvre par sortie de roue ; plans de carter à la pâte ou à joint selon le constructeur. Dimensions propres à l'essieu",
+   "qte": "2 bagues + 1 plan de joint",
+   "position": "Sorties vers les arbres de roue, plans de carter",
+   "canal": "Réseau constructeur ; rechange indépendante pour les joints de sortie",
+   "conseil": "Joint de sortie neuf à chaque dépose d'arbre. Trace grasse sous l'essieu ou sur la face intérieure d'une roue arrière : chercher la fuite tout de suite, la réserve d'huile est petite. Lèvre huilée, bague posée à l'outil, sans marquer la portée ; reniflard propre, sinon la pression chasse l'huile.",
+   "associees": [
+    "arbres",
+    "huile",
+    "essieu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_joint_droit();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie droite",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    },
+    {
+     "call": "hea_joint_gauche();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie gauche",
+     "explode": [
+      0,
+      315,
+      0
+     ]
+    },
+    {
+     "call": "hea_joint_fond();",
+     "mat": "joint_metal",
+     "label": "Joint du fond de machine",
+     "explode": [
+      0,
+      -338,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 10,
+   "libelle": "Huile, essieu arrière électrique",
+   "vendable": true,
+   "ancre": [
+    60,
+    735,
+    -60
+   ],
+   "sous_familles": [
+    "Huile de transmission automatique à la référence du constructeur",
+    "Huile pour essieu électrique à la référence du constructeur",
+    "Bouchons",
+    "Rondelles de bouchons (à remplacer)"
+   ],
+   "precision": "Réserve propre à l'essieu, séparée de la transmission avant. La couronne la projette vers le haut : elle graisse les pignons et refroidit la machine. Quantité : 1,7 L sur un essieu de 40 kW ; ordre de grandeur de 1 à 2 L, davantage sur les plus puissants, à vérifier dans la documentation du constructeur. Bouchons représentés simplifiés",
+   "qte": "2 bidons de 1 L",
+   "position": "Dans l'essieu ; vidange dessous, remplissage sur le côté",
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "conseil": "Souvent oubliée : l'essieu arrière a sa propre huile, à compter en plus de la transmission avant. Ce n'est pas une huile de pont : elle touche les bobinages, seule la référence exacte du constructeur convient. Ouvrir le remplissage avant de vidanger, remplir jusqu'au débordement, voiture à plat, rondelles neuves. Fuite à contrôler à chaque révision ; vidange plus fréquente en usage sévère, selon le plan d'entretien. Huile laiteuse après un passage dans l'eau : vidanger sans attendre.",
+   "associees": [
+    "essieu",
+    "joints",
+    "pignons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_huile();",
+     "mat": "hybride_essieu_arriere_bidon",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_huile_etiquette();",
+     "mat": "hybride_essieu_arriere_etiquette",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hea_bouchon_vidange();",
+     "mat": "acier",
+     "label": "Bouchon de vidange",
+     "explode": [
+      0,
+      0,
+      -70
+     ]
+    },
+    {
+     "call": "hea_rondelle_vidange();",
+     "mat": "bronze",
+     "label": "Rondelle de vidange",
+     "explode": [
+      0,
+      0,
+      -40
+     ]
+    },
+    {
+     "call": "hea_bouchon_remplissage();",
+     "mat": "acier",
+     "label": "Bouchon de remplissage et de niveau",
+     "explode": [
+      80,
+      0,
+      -45
+     ]
+    },
+    {
+     "call": "hea_rondelle_remplissage();",
+     "mat": "bronze",
+     "label": "Rondelle de remplissage",
+     "explode": [
+      50,
+      0,
+      -45
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbres",
+   "num": 11,
+   "libelle": "Arbre de transmission",
+   "vendable": true,
+   "sous_familles": [
+    "Arbre arrière gauche",
+    "Arbre arrière droit",
+    "Arbre de transmission en échange standard",
+    "Kit de soufflet"
+   ],
+   "precision": "Un arbre par roue arrière, avec un joint homocinétique à chaque bout. C'est le seul lien tournant de l'essieu arrière : aucun arbre ne vient de l'avant. Longueur réduite sur la vue ; longueurs gauche et droite souvent différentes",
+   "qte": "2",
+   "position": "De chaque sortie du différentiel à la roue arrière",
+   "canal": "Rechange indépendante (neuf ou en échange standard selon la référence) ou réseau constructeur",
+   "conseil": "Soufflet fendu ou graisse projetée : remplacer le soufflet sans attendre, sinon le joint est perdu. Vibration à l'accélération : contrôler le jeu du joint côté différentiel. À la dépose : ne pas laisser pendre l'arbre, joint spi et écrou neufs, contrôle du niveau d'huile de l'essieu ensuite.",
+   "associees": [
+    "joints",
+    "pignons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_arbre_acier(0);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Arbre arrière droit",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "hea_arbre_soufflets(0);",
+     "mat": "caoutchouc",
+     "label": "Soufflets, arbre arrière droit",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "hea_arbre_colliers(0);",
+     "mat": "acier_poli",
+     "label": "Colliers, arbre arrière droit",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "hea_arbre_acier(1);",
+     "mat": "hybride_essieu_arriere_roues",
+     "label": "Arbre arrière gauche",
+     "explode": [
+      0,
+      345,
+      0
+     ]
+    },
+    {
+     "call": "hea_arbre_soufflets(1);",
+     "mat": "caoutchouc",
+     "label": "Soufflets, arbre arrière gauche",
+     "explode": [
+      0,
+      345,
+      0
+     ]
+    },
+    {
+     "call": "hea_arbre_colliers(1);",
+     "mat": "acier_poli",
+     "label": "Colliers, arbre arrière gauche",
+     "explode": [
+      0,
+      345,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Traverses du berceau arrière (contexte)",
+   "vendable": false,
+   "precision": "Le berceau porte aussi les bras de suspension ; seules deux traverses simplifiées sont représentées",
+   "position": "Sous l'essieu arrière",
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hea_traverses();",
+     "mat": "hybride_essieu_arriere_ctx",
+     "label": "Traverses du berceau arrière",
+     "explode": [
+      75,
+      0,
+      -120
+     ]
+    }
+   ]
+  }
+ ]
+}

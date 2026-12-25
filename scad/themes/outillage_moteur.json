@@ -1,0 +1,3018 @@
+{
+ "id": "outillage_moteur",
+ "titre": "Contrôle et calage moteur",
+ "scad": "outillage_moteur.scad",
+ "camera": [
+  0.62,
+  0.02,
+  0.78
+ ],
+ "materiaux": {
+  "outillage_moteur_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_moteur_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_moteur_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_moteur_acier_use": {
+   "color": [
+    0.42,
+    0.36,
+    0.3
+   ],
+   "metalness": 0.7,
+   "roughness": 0.5
+  },
+  "outillage_moteur_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_moteur_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_moteur_cuivre": {
+   "color": [
+    0.72,
+    0.34,
+    0.13
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_moteur_cuivre_gaine": {
+   "color": [
+    0.65,
+    0.28,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "outillage_moteur_masse": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0.85,
+   "roughness": 0.38
+  },
+  "outillage_moteur_tole_mag": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "outillage_moteur_aimant": {
+   "color": [
+    0.2,
+    0.21,
+    0.24
+   ],
+   "metalness": 0.8,
+   "roughness": 0.25
+  },
+  "outillage_moteur_phosphate": {
+   "color": [
+    0.075,
+    0.078,
+    0.085
+   ],
+   "metalness": 0.55,
+   "roughness": 0.48
+  },
+  "outillage_moteur_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_moteur_grip": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "outillage_moteur_coque": {
+   "color": [
+    0.03,
+    0.2,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.34
+  },
+  "outillage_moteur_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_moteur_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_moteur_jaune": {
+   "color": [
+    0.84,
+    0.5,
+    0.008
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_moteur_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_moteur_vert_encre": {
+   "color": [
+    0.02,
+    0.36,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_orange": {
+   "color": [
+    0.8,
+    0.2,
+    0.01
+   ],
+   "metalness": 0.1,
+   "roughness": 0.36
+  },
+  "outillage_moteur_palette": {
+   "color": [
+    0.36,
+    0.2,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_moteur_carte": {
+   "color": [
+    0.02,
+    0.22,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_cadran": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_moteur_tube_coupe": {
+   "color": [
+    0.55,
+    0.62,
+    0.72
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  },
+  "outillage_moteur_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_moteur_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_voyant": {
+   "color": [
+    0.1,
+    0.85,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_moteur_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_moteur_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_moteur_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_moteur_tole": {
+   "color": [
+    0.62,
+    0.66,
+    0.7
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4
+  },
+  "outillage_moteur_tole_bleue": {
+   "color": [
+    0.16,
+    0.24,
+    0.38
+   ],
+   "metalness": 0.8,
+   "roughness": 0.3
+  },
+  "outillage_moteur_fonte": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0.4,
+   "roughness": 0.5
+  },
+  "outillage_moteur_eau": {
+   "color": [
+    0.1,
+    0.5,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_moteur_air": {
+   "color": [
+    0.12,
+    0.52,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  }
+ },
+ "sources": [
+  "Test de fuites : détendeur, manomètre, étrangleur, manomètre, flexible (figures 2 et 3) : https://patents.google.com/patent/US5569841A/en",
+  "Seuil de 20 %, étrangleur, lecture à un ou deux manomètres : https://en.wikipedia.org/wiki/Leak-down_tester",
+  "Lève-soupapes à arc en C, vis et bague (figures 1 à 4) : https://patents.google.com/patent/US4976280A/en",
+  "Raccord de compressiomètre : https://patents.google.com/patent/US20120079877A1/en",
+  "Compressiomètre essence et diesel, 0 à 40 bar, purge, interprétation des mesures : https://www.clas.com/media/pdf/manuals/AC%202018BL_NO_D.pdf",
+  "Compressiomètre essence, cadran de 0 à 25 bar : https://docs.rs-online.com/b4c9/A700000016164746.pdf",
+  "Adaptateurs diesel M8, M9 et M10 : https://docs.rs-online.com/5a9c/A700000016164754.pdf",
+  "Compression essence, 10 à 14 bar, limite 9 bar, écart 3 bar : https://workshop-manuals.com/audi/a6_quattro_sedan/v6-3.0l_(avk)/engine_cooling_and_exhaust/engine/compression_check/system_information/specifications/",
+  "Compression essence, 10 à 14 bar, limite 7 bar, écart 3 bar : https://workshop-manuals.com/volkswagen/new_beetle/l4-1.8l_turbo_(awp)/maintenance/tune-up_and_engine_performance_checks/compression_check/system_information/specifications/",
+  "Écart de 3 bar entre cylindres (diesel) : https://www.forum-mercedes.com/img/members/5245/Controle-de-la-pression-de-compression.pdf",
+  "Écart maximal de 5 bar et mesure des fuites (diesel) : https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/10078/10078-7-tp-etat-mecanique-moteur.docx",
+  "Seuils et lieux de fuite : https://www.vehicleservicepros.com/service-repair/diagnostics-and-drivability/article/10329740/cylinder-leakage-tests-reveal-clues-about-compression-loss",
+  "Pose des segments, coupes à 120°, repère TOP, pince : https://www.techtips.ie/MAHLE/instructions-for-fitting-piston-rings.pdf",
+  "Montage et démontage des segments : https://www.ms-motorservice.com/en/technipedia/post/mounting-and-disassembling-piston-rings/",
+  "Fréquencemètre de courroie, plages et formule : https://www.gates.com/content/dam/documents-library/operating-manuals/550c-sonic-tension-meter-manual.pdf",
+  "Courroie de distribution, moteur froid, outils, couple et tension : https://www.techtips.ie/INA/timing-belt-servicing-4t-best-practice.pdf",
+  "Piges à ne pas utiliser pour contre-tenir, deux tours à la main : https://www.manualslib.de/manual/389993/Hazet-3488-17.html?page=26",
+  "Deux tours de vilebrequin après la pose : https://www.techtips.ie/Dayco/timing-belt-installation-vw-20-tdi.pdf",
+  "Outils de calage : https://automotive.skf.com/eur/en/blog/engine-timing-tools",
+  "Pose d'un filtre à huile vissé, 3/4 de tour : https://www.wixfilters.com/content/dam/website/wix/technical-bulletins/WIX_HD-oilInstructions.pdf",
+  "Clé à filtre réservée à la dépose : https://autocare.org/docs/default-source/communities-files/fmc/bulletins/93-3-installation-instruction-for-spin-on-engine-oil-filters",
+  "Jauges d'épaisseur, 13 et 20 lames, 0,05 à 1 mm : https://uk.rs-online.com/web/p/feeler-gauges/1977643",
+  "Jeu aux soupapes, 0,15 à 0,25 et 0,25 à 0,35 mm : https://workshop-manuals.com/toyota/yaris/l4-1.5l_(1nz-fe)/maintenance/tune-up_and_engine_performance_checks/valve_clearance/system_information/specifications/",
+  "Jeu aux soupapes, 0,15 à 0,19 et 0,17 à 0,21 mm : https://workshop-manuals.com/honda/prelude/l4-2157cc_2.2l_dohc_(vtec)_mfi/maintenance/tune-up_and_engine_performance_checks/valve_clearance/system_information/specifications/page_1092",
+  "Comparateur 0,01 mm, course 10 mm, 1 mm par tour : https://www.hoffmann-group.com/GB/en/houk/p/431980-10@2F58",
+  "Comparateur et mesure du jeu axial : https://tpub.com/engine2/en2-28.htm"
+ ],
+ "pieces": [
+  {
+   "id": "compressiometre_essence",
+   "libelle": "Compressiomètre pour moteur essence",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À flexible et adaptateurs vissés M10, M12, M14 et M18",
+    "À embout conique en caoutchouc, tenu à la main",
+    "À enregistreur sur carte (compressiographe)",
+    "Électronique, à capteur de pression"
+   ],
+   "precision": "Mesure la pression maximale atteinte dans chaque cylindre quand le démarreur entraîne le moteur. Cadran de 20 à 25 bar. Un clapet de retenue, logé au bout du flexible côté cylindre, laisse entrer la pression et l'empêche de ressortir : l'aiguille reste sur le maximum jusqu'à l'appui sur le bouton de purge. Exemples de deux constructeurs : 10 à 14 bar à neuf, 7 à 9 bar en limite d'usure, 3 bar d'écart au plus entre cylindres ; la valeur du moteur contrôlé fait foi",
+   "qte": "1 par atelier",
+   "position": "À la place de la bougie d'allumage",
+   "conseil": "Moteur chaud, batterie bien chargée, allumage et injection neutralisés, toutes les bougies déposées, accélérateur à fond. Noter la première compression puis le maximum. Pression basse qui monte coup après coup : segments ; basse dès le départ et qui reste basse : soupape ou joint de culasse ; deux cylindres voisins faibles : joint de culasse entre les deux. Refaire l'essai avec un peu d'huile dans le cylindre : si la pression remonte, segments ou cylindre usés. L'aiguille redescend seule : clapet ou joint à remplacer. Ne pas monter une valve de pneu à la place du clapet d'origine : son ressort fausse la mesure.",
+   "associees": [
+    "compressiometre_diesel",
+    "testeur_fuites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "ancre": [
+    -90,
+    -460,
+    36
+   ],
+   "geo": [
+    {
+     "call": "om_essence_m_boitier();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -75.0,
+      -40.0,
+      36.0
+     ],
+     "label": "Boîtier du manomètre"
+    },
+    {
+     "call": "om_essence_m_bourdon();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -75.0,
+      -40.0,
+      68.0
+     ],
+     "label": "Tube de Bourdon"
+    },
+    {
+     "call": "om_essence_m_cadran();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      -75.0,
+      -40.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_essence_m_encre();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -75.0,
+      -40.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_essence_m_aiguille();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -75.0,
+      -40.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_essence_m_lunette();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -75.0,
+      -40.0,
+      122.0
+     ],
+     "label": "Lunette"
+    },
+    {
+     "call": "om_essence_m_gaine();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Gaine de protection"
+    },
+    {
+     "call": "om_essence_bloc();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Bloc et bouton de purge"
+    },
+    {
+     "call": "om_essence_purge();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -75.0,
+      -62.0,
+      0.0
+     ],
+     "label": "Bloc et bouton de purge"
+    },
+    {
+     "call": "om_essence_sertissage();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Flexible"
+    },
+    {
+     "call": "om_essence_flexible();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Flexible"
+    },
+    {
+     "call": "om_essence_bague();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Flexible"
+    },
+    {
+     "call": "om_essence_v_corps();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Raccord M14 × 1,25 et clapet de retenue"
+    },
+    {
+     "call": "om_essence_v_ressort();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      -103.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Raccord M14 × 1,25 et clapet de retenue"
+    },
+    {
+     "call": "om_essence_v_obturateur();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -115.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Raccord M14 × 1,25 et clapet de retenue"
+    },
+    {
+     "call": "om_essence_v_siege();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -127.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Raccord M14 × 1,25 et clapet de retenue"
+    },
+    {
+     "call": "om_essence_ad18();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_essence_jt18();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_essence_ad12();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_essence_jt12();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_essence_ad10();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_essence_jt10();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -75.0,
+      -40.0,
+      0.0
+     ],
+     "label": "Adaptateurs M18, M12 et M10"
+    },
+    {
+     "call": "om_panneau_clapet_g_c_fond();",
+     "mat": "outillage_moteur_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_corps0();",
+     "mat": "outillage_moteur_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_flex0();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_siege0();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_clapet0();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_joint0();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_ressort0();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_air();",
+     "mat": "outillage_moteur_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_corps1();",
+     "mat": "outillage_moteur_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_flex1();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_siege1();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_clapet1();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_joint1();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_ressort1();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_garde();",
+     "mat": "outillage_moteur_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_clapet_g_c_texte();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : clapet de retenue",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "compressiometre_diesel",
+   "libelle": "Compressiomètre pour moteur diesel",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À fausses bougies de préchauffage M8, M9 et M10",
+    "À faux injecteurs et brides",
+    "Coffret mixte essence et diesel",
+    "À enregistreur sur carte (compressiographe)"
+   ],
+   "precision": "Même principe que l'appareil pour essence, avec un cadran de 0 à 40 bar au moins, un flexible haute pression et des raccords longs qui remplacent la bougie de préchauffage ou l'injecteur. La pression attendue est deux à trois fois plus haute que sur un moteur essence. L'écart admis entre cylindres va de 3 à 5 bar selon le constructeur ; pression et limite d'usure sont à vérifier dans la documentation du constructeur",
+   "qte": "1 par atelier",
+   "position": "À la place d'une bougie de préchauffage ou d'un injecteur",
+   "conseil": "Ne jamais utiliser un appareil pour essence sur un diesel : la pression dépasse son cadran et la tenue de ses raccords. Couper l'injection avant d'actionner le démarreur. Choisir le raccord de même filetage, de même longueur et de même portée que la bougie d'origine : trop long, il touche le piston ou la chambre. Purger avant de débrancher. Remplacer la rondelle de cuivre sous le faux injecteur, puis celle de l'injecteur au remontage.",
+   "associees": [
+    "compressiometre_essence",
+    "testeur_fuites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "ancre": [
+    -90,
+    290,
+    36
+   ],
+   "geo": [
+    {
+     "call": "om_diesel_m_boitier();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -95.0,
+      65.0,
+      36.0
+     ],
+     "label": "Boîtier du manomètre"
+    },
+    {
+     "call": "om_diesel_m_bourdon();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -95.0,
+      65.0,
+      68.0
+     ],
+     "label": "Tube de Bourdon"
+    },
+    {
+     "call": "om_diesel_m_cadran();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      -95.0,
+      65.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_diesel_m_encre();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -95.0,
+      65.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_diesel_m_aiguille();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -95.0,
+      65.0,
+      100.0
+     ],
+     "label": "Cadran et aiguille"
+    },
+    {
+     "call": "om_diesel_m_lunette();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -95.0,
+      65.0,
+      122.0
+     ],
+     "label": "Lunette"
+    },
+    {
+     "call": "om_diesel_m_gaine();",
+     "mat": "outillage_moteur_bleu",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Gaine de protection"
+    },
+    {
+     "call": "om_diesel_bloc();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Bloc et bouton de purge"
+    },
+    {
+     "call": "om_diesel_purge();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -95.0,
+      87.0,
+      0.0
+     ],
+     "label": "Bloc et bouton de purge"
+    },
+    {
+     "call": "om_diesel_sertissage();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Flexible haute pression"
+    },
+    {
+     "call": "om_diesel_flexible();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Flexible haute pression"
+    },
+    {
+     "call": "om_diesel_coupleur();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Raccord rapide"
+    },
+    {
+     "call": "om_diesel_b0();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Fausses bougies de préchauffage M10 et M8"
+    },
+    {
+     "call": "om_diesel_b1();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Fausses bougies de préchauffage M10 et M8"
+    },
+    {
+     "call": "om_diesel_b2();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Fausses bougies de préchauffage M10 et M8"
+    },
+    {
+     "call": "om_diesel_injecteur();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Faux injecteur et bride"
+    },
+    {
+     "call": "om_diesel_bride();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Faux injecteur et bride"
+    },
+    {
+     "call": "om_diesel_rondelle();",
+     "mat": "outillage_moteur_cuivre",
+     "explode": [
+      -95.0,
+      65.0,
+      0.0
+     ],
+     "label": "Faux injecteur et bride"
+    }
+   ]
+  },
+  {
+   "id": "testeur_fuites",
+   "libelle": "Testeur de fuites cylindre à deux manomètres",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À deux manomètres, lecture en pourcentage",
+    "À un seul manomètre gradué en fuite",
+    "Coffret avec sifflet de recherche du point mort haut",
+    "Adaptateurs M10, M12, M14, M18 et diesel"
+   ],
+   "precision": "Envoie de l'air comprimé dans le cylindre arrêté au point mort haut, soupapes fermées. Le premier manomètre montre la pression réglée, le second celle que le cylindre retient après l'étrangleur : l'écart est la fuite. Exemple représenté : 100 % puis 80 %, soit 20 % de fuite. Repère courant : moins de 20 % sur un moteur en bon état. Comparer surtout les cylindres entre eux",
+   "qte": "1 par atelier",
+   "position": "Entre le réseau d'air et le puits de bougie",
+   "conseil": "Moteur chaud, piston exactement au point mort haut en fin de compression, vilebrequin tenu : l'air peut le faire tourner, garder les mains loin des courroies. Écouter ensuite : échappement, soupape d'échappement ; admission, soupape d'admission ; bouchon ou jauge d'huile, segments ou cylindre ; bulles dans le vase d'expansion, joint de culasse ou fissure. Un léger souffle au carter est normal. L'adaptateur ne doit pas contenir de clapet : prendre ceux du testeur, pas ceux du compressiomètre.",
+   "associees": [
+    "regulateur_etrangleur",
+    "compressiometre_essence"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "ancre": [
+    -35,
+    -128,
+    68
+   ],
+   "geo": [
+    {
+     "call": "om_fuites_corps();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      -105.0,
+      30.0,
+      0.0
+     ],
+     "label": "Corps à deux manomètres"
+    },
+    {
+     "call": "om_fuites_m0_boitier();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m0_cadran();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m0_encre();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m0_aiguille();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m0_lunette();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m0_pied();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 1 : pression réglée (100 %)"
+    },
+    {
+     "call": "om_fuites_m1_boitier();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_cadran();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_encre();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_zone();",
+     "mat": "outillage_moteur_vert",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_aiguille();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_lunette();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_m1_pied();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -105.0,
+      30.0,
+      62.0
+     ],
+     "label": "Manomètre 2 : pression retenue par le cylindre"
+    },
+    {
+     "call": "om_fuites_sortie();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -105.0,
+      102.0,
+      0.0
+     ],
+     "label": "Raccord de sortie et flexible"
+    },
+    {
+     "call": "om_fuites_flexible();",
+     "mat": "outillage_moteur_bleu",
+     "explode": [
+      -105.0,
+      102.0,
+      0.0
+     ],
+     "label": "Raccord de sortie et flexible"
+    },
+    {
+     "call": "om_fuites_rapide();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -105.0,
+      102.0,
+      0.0
+     ],
+     "label": "Raccord de sortie et flexible"
+    },
+    {
+     "call": "om_fuites_adapt();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -105.0,
+      30.0,
+      0.0
+     ],
+     "label": "Adaptateur de puits de bougie, sans clapet"
+    },
+    {
+     "call": "om_fuites_entree();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -129.0,
+      30.0,
+      0.0
+     ],
+     "label": "Entrée d'air comprimé"
+    },
+    {
+     "call": "om_panneau_fuites_g_f_fond();",
+     "mat": "outillage_moteur_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_bloc();",
+     "mat": "outillage_moteur_fonte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_eau();",
+     "mat": "outillage_moteur_eau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_joint();",
+     "mat": "outillage_moteur_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_culasse();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_soupapes();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_ressorts();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_piston();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_segments();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_bielle();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_air();",
+     "mat": "outillage_moteur_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_tube();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_detendeur();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_m0();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_c0();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_a0();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_v0();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_m1();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_c1();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_a1();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_v1();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_fleches();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_pastilles();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_numeros();",
+     "mat": "outillage_moteur_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_fuites_g_f_texte();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : où s'échappe l'air selon le défaut",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "regulateur_etrangleur",
+   "libelle": "Détendeur et étrangleur de testeur de fuites",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Détendeur à membrane",
+    "Étrangleur calibré vissé (gicleur)",
+    "Kit de réparation : membrane, clapet et ressorts"
+   ],
+   "precision": "Le détendeur ramène l'air du réseau à une pression stable : le bouton comprime le ressort, qui pousse la membrane et ouvre le clapet ; quand la pression réglée est atteinte, la membrane recule et le clapet se ferme. L'étrangleur est un trou calibré placé entre les deux manomètres : plus le cylindre fuit, plus l'air y circule vite et plus la pression chute après lui. Son diamètre n'est pas normalisé en automobile : chaque appareil a le sien",
+   "qte": "1 de chaque par testeur",
+   "position": "Dans le corps du testeur",
+   "conseil": "Bouton desserré avant de brancher l'air, puis régler le zéro de fuite (100 %) raccord fermé. Contrôle simple : raccord de sortie bouché, les deux manomètres doivent être égaux. Un étrangleur encrassé ou repercé change tous les pourcentages : le souffler, ne jamais l'aléser. Ne comparer que des mesures faites avec le même appareil. Utiliser un air sec et filtré. Aiguille qui monte toute seule : clapet ou membrane du détendeur à remplacer.",
+   "associees": [
+    "testeur_fuites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "ancre": [
+    -35,
+    -218,
+    30
+   ],
+   "geo": [
+    {
+     "call": "om_fuites_bouton();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -105.0,
+      -116.2,
+      0.0
+     ],
+     "label": "Bouton de réglage et vis"
+    },
+    {
+     "call": "om_fuites_cloche();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      -105.0,
+      -85.1,
+      0.0
+     ],
+     "label": "Cloche du ressort"
+    },
+    {
+     "call": "om_fuites_ressort();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      -105.0,
+      -64.5,
+      0.0
+     ],
+     "label": "Ressort de réglage"
+    },
+    {
+     "call": "om_fuites_membrane();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -105.0,
+      -53.7,
+      0.0
+     ],
+     "label": "Membrane et poussoir"
+    },
+    {
+     "call": "om_fuites_siege();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -105.0,
+      -38.0,
+      0.0
+     ],
+     "label": "Siège du clapet"
+    },
+    {
+     "call": "om_fuites_clapet();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -105.0,
+      -27.9,
+      0.0
+     ],
+     "label": "Clapet du détendeur"
+    },
+    {
+     "call": "om_fuites_petit();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      -105.0,
+      -14.0,
+      0.0
+     ],
+     "label": "Ressort de clapet"
+    },
+    {
+     "call": "om_fuites_etrangleur();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -105.0,
+      104.0,
+      0.0
+     ],
+     "label": "Étrangleur calibré (gicleur)"
+    }
+   ]
+  },
+  {
+   "id": "calage_distribution",
+   "libelle": "Piges et kit de calage de distribution",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pige de vilebrequin ou de volant moteur",
+    "Piges d'arbres à cames et de pompe d'injection",
+    "Réglette de calage en bout d'arbres à cames",
+    "Bloqueur de pignons à double denture",
+    "Peigne de blocage du volant moteur",
+    "Coffret propre à une famille de moteurs"
+   ],
+   "precision": "Maintient le vilebrequin et les arbres à cames dans leur position de référence pendant le remplacement de la courroie ou de la chaîne. La pige traverse le trou du pignon et entre dans celui de la culasse ou du carter ; la réglette s'emboîte dans les fentes des arbres. Diamètre, longueur et position changent d'un moteur à l'autre : le coffret se choisit par code moteur",
+   "qte": "1 coffret par famille de moteurs",
+   "position": "Pignons, bouts d'arbres à cames, carter et volant moteur",
+   "conseil": "Moteur froid. Une pige repère, elle ne retient pas : tenir la poulie ou le volant avec l'outil prévu pour desserrer ou serrer une vis, sinon la pige plie ou casse le carter. Poser la courroie, régler la tension, retirer TOUTES les piges, faire deux tours de vilebrequin à la main dans le sens de marche, puis vérifier que les piges rentrent librement. Une pige marquée, tordue ou remplacée par un foret donne un calage faux. Serrer au couple et à l'angle du constructeur, avec des vis neuves si elles sont à usage unique.",
+   "associees": [
+    "jauge_tension"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "ancre": [
+    -335,
+    -400,
+    50
+   ],
+   "geo": [
+    {
+     "call": "om_calage_tole();",
+     "mat": "outillage_moteur_tole",
+     "explode": [
+      -60.0,
+      -25.0,
+      0.0
+     ],
+     "label": "Pignons d'arbres à cames (exemple)"
+    },
+    {
+     "call": "om_calage_pignons();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -60.0,
+      -25.0,
+      0.0
+     ],
+     "label": "Pignons d'arbres à cames (exemple)"
+    },
+    {
+     "call": "om_calage_piges();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -60.0,
+      -25.0,
+      66.0
+     ],
+     "label": "Piges d'arbres à cames"
+    },
+    {
+     "call": "om_calage_bloqueur();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -60.0,
+      -25.0,
+      78.0
+     ],
+     "label": "Bloqueur de pignons"
+    },
+    {
+     "call": "om_calage_pige_vil();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -60.0,
+      -25.0,
+      0.0
+     ],
+     "label": "Pige de vilebrequin ou de volant moteur"
+    },
+    {
+     "call": "om_calage_reglette();",
+     "mat": "outillage_moteur_bleu",
+     "explode": [
+      -60.0,
+      -25.0,
+      0.0
+     ],
+     "label": "Réglette de calage en bout d'arbres à cames"
+    },
+    {
+     "call": "om_calage_peigne();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -60.0,
+      -25.0,
+      0.0
+     ],
+     "label": "Peigne de blocage du volant moteur"
+    }
+   ]
+  },
+  {
+   "id": "leve_soupapes",
+   "libelle": "Lève-soupapes",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À arc en C et vis",
+    "À arc en C et levier à genouillère",
+    "À levier, culasse en place",
+    "À fourche pour poussoirs en puits profond",
+    "Pneumatique"
+   ],
+   "precision": "Comprime le ressort de soupape pour libérer les deux demi-lunes qui bloquent la coupelle sur la tige. Un bras retient la tête de soupape, l'autre pousse la coupelle par une cloche à fenêtres : on sort les demi-lunes par l'ouverture. Cloches interchangeables, à choisir au diamètre de la coupelle",
+   "qte": "1 coffret par atelier",
+   "position": "Culasse déposée, arc à cheval sur la culasse",
+   "conseil": "Lunettes obligatoires : une demi-lune mal prise part avec la force du ressort. Donner un petit coup de maillet sur la coupelle avant de comprimer, pour décoller le cône. La cloche appuie sur la coupelle, jamais sur le bord du puits de poussoir, qui se raye. Sortir les demi-lunes avec un aimant ; au remontage, les coller à la graisse dans la gorge, relâcher lentement, puis taper légèrement la tige pour les asseoir. Garder chaque soupape avec son ressort et sa place. Vis à graisser ; arc ouvert ou touche fendue : à remplacer.",
+   "associees": [
+    "jauge_epaisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "ancre": [
+    192,
+    -38,
+    24
+   ],
+   "geo": [
+    {
+     "call": "om_leve_arc();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -170.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Arc en C"
+    },
+    {
+     "call": "om_leve_touche();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -170.0,
+      7.0,
+      0.0
+     ],
+     "label": "Touche côté tête de soupape"
+    },
+    {
+     "call": "om_leve_vis();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -170.0,
+      15.0,
+      0.0
+     ],
+     "label": "Vis de commande"
+    },
+    {
+     "call": "om_leve_poignee();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -170.0,
+      15.0,
+      0.0
+     ],
+     "label": "Vis de commande"
+    },
+    {
+     "call": "om_leve_cloche();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -170.0,
+      -35.0,
+      0.0
+     ],
+     "label": "Cloche à fenêtres, côté demi-lunes"
+    },
+    {
+     "call": "om_leve_cl0();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -170.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Cloches interchangeables"
+    },
+    {
+     "call": "om_leve_cl1();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -170.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Cloches interchangeables"
+    },
+    {
+     "call": "om_leve_cl2();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -170.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Cloches interchangeables"
+    },
+    {
+     "call": "om_panneau_soupape_g_s_fond();",
+     "mat": "outillage_moteur_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_culasse0();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_guide0();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_tige0();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_ressort0();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_coupelle0();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_demi0();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_culasse1();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_guide1();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_tige1();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_ressort1();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_coupelle1();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_demi1();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_cloche();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_poussee();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    },
+    {
+     "call": "om_panneau_soupape_g_s_texte();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sortir les demi-lunes",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "collier_segments",
+   "libelle": "Collier à segments",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À bande et cliquet, petite ou grande capacité",
+    "À pince et bandes interchangeables par diamètre",
+    "Bague conique d'un seul diamètre"
+   ],
+   "precision": "Serre les segments au fond de leurs gorges pour faire entrer le piston dans le cylindre par le haut. La bande en acier à ressort s'enroule autour du piston et se serre avec une clé à carré. L'exemple montre un piston de 80 mm environ, avec ses trois segments",
+   "qte": "1 petit et 1 grand par atelier",
+   "position": "Autour du piston, en appui sur le plan de joint du bloc",
+   "conseil": "Huiler piston, segments, cylindre et intérieur du collier. Décaler les coupes des segments de 120° environ. Serrer, puis poser le collier bien à plat sur le bloc : s'il se soulève, un segment sort et casse. Pousser le piston avec le manche en bois d'un marteau, sans frapper fort ; à la moindre résistance, arrêter et recommencer. Respecter le repère de sens du piston, guider la bielle pour ne pas rayer le vilebrequin. Bande bosselée ou à bord marqué : à remplacer.",
+   "associees": [
+    "pince_segments"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "ancre": [
+    -335,
+    -125,
+    86
+   ],
+   "geo": [
+    {
+     "call": "om_collier_piston();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      -60.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piston et segments (exemple)"
+    },
+    {
+     "call": "om_collier_axe();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -60.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piston et segments (exemple)"
+    },
+    {
+     "call": "om_collier_seg0();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -60.0,
+      0.0,
+      64.0
+     ],
+     "label": "Segment coup de feu"
+    },
+    {
+     "call": "om_collier_seg1();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -60.0,
+      0.0,
+      48.0
+     ],
+     "label": "Segment d'étanchéité"
+    },
+    {
+     "call": "om_collier_seg2();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -60.0,
+      0.0,
+      32.0
+     ],
+     "label": "Segment racleur"
+    },
+    {
+     "call": "om_collier_bande();",
+     "mat": "outillage_moteur_tole_bleue",
+     "explode": [
+      -60.0,
+      0.0,
+      150.0
+     ],
+     "label": "Bande en acier à ressort"
+    },
+    {
+     "call": "om_collier_sangle0();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -60.0,
+      0.0,
+      150.0
+     ],
+     "label": "Sangles et tambour à cliquet"
+    },
+    {
+     "call": "om_collier_sangle1();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -60.0,
+      0.0,
+      150.0
+     ],
+     "label": "Sangles et tambour à cliquet"
+    },
+    {
+     "call": "om_collier_tambour();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -60.0,
+      0.0,
+      150.0
+     ],
+     "label": "Sangles et tambour à cliquet"
+    },
+    {
+     "call": "om_collier_cle();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -60.0,
+      0.0,
+      186.0
+     ],
+     "label": "Clé de serrage à carré"
+    }
+   ]
+  },
+  {
+   "id": "pince_segments",
+   "libelle": "Pince à segments",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À berceau, choisie selon le diamètre du piston",
+    "À becs simples, sans berceau",
+    "Pour gros pistons de poids lourds"
+   ],
+   "precision": "Écarte le segment juste assez pour le passer par-dessus la tête du piston, sans le tordre ni rayer le piston. En serrant les poignées, les becs s'ouvrent dans la coupe ; le berceau soutient le segment et le garde rond",
+   "qte": "1 par atelier",
+   "position": "Coupe du segment, pour la pose et la dépose",
+   "conseil": "Commencer par le segment racleur, puis le segment d'étanchéité, enfin le segment coup de feu. Repère « TOP » vers la tête du piston. N'ouvrir que du strict nécessaire : un segment trop écarté reste déformé. Avant la pose, contrôler le jeu à la coupe avec le segment seul dans le cylindre et une jauge d'épaisseur. Après la pose, chaque segment doit tourner librement ; décaler les coupes de 120° environ. Ne pas utiliser de fil ni de tournevis.",
+   "associees": [
+    "collier_segments",
+    "jauge_epaisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "ancre": [
+    300,
+    -450,
+    10
+   ],
+   "geo": [
+    {
+     "call": "om_pince_levier_d();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Leviers à becs et berceau"
+    },
+    {
+     "call": "om_pince_gaine_d();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Poignées gainées"
+    },
+    {
+     "call": "om_pince_levier_g();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Leviers à becs et berceau"
+    },
+    {
+     "call": "om_pince_gaine_g();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Poignées gainées"
+    },
+    {
+     "call": "om_pince_axe();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -205.0,
+      -55.0,
+      24.0
+     ],
+     "label": "Axe"
+    },
+    {
+     "call": "om_pince_ressort();",
+     "mat": "outillage_moteur_ressort",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Ressort de rappel"
+    },
+    {
+     "call": "om_pince_bec();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -205.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Leviers à becs et berceau"
+    },
+    {
+     "call": "om_pince_segment();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -205.0,
+      -55.0,
+      40.0
+     ],
+     "label": "Segment à monter (exemple)"
+    }
+   ]
+  },
+  {
+   "id": "jauge_tension",
+   "libelle": "Jauge de tension de courroie",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Fréquencemètre acoustique (microphone)",
+    "Fréquencemètre optique",
+    "Jauge mécanique à flexion du brin",
+    "Application de téléphone, pour un premier contrôle"
+   ],
+   "precision": "Mesure la tension de pose d'une courroie sans la toucher. On pince le brin comme une corde, le capteur lit sa fréquence en hertz ; plus la courroie est tendue, plus la fréquence monte. L'appareil peut calculer la force à partir de la longueur libre et de la masse de la courroie : force = 4 × masse au mètre × longueur² × fréquence². Plage courante : de 10 Hz à plusieurs centaines de hertz",
+   "qte": "1 par atelier",
+   "position": "Capteur à 1 cm environ du milieu du brin, sans contact",
+   "conseil": "Moteur froid et arrêté. Faire deux tours de vilebrequin à la main, puis mesurer plusieurs fois au brin indiqué par le constructeur, dans un endroit calme. Une valeur en hertz ne vaut que pour ce brin, cette courroie et cette longueur. Avec un galet tendeur automatique, on contrôle le repère du galet, pas la fréquence. Trop tendue : roulements et pompe à eau souffrent, courroie qui siffle ; trop lâche : saut de dent. Ne pas plier le col près du capteur ; changer la pile dès l'alerte.",
+   "associees": [
+    "calage_distribution"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "ancre": [
+    284,
+    300,
+    23
+   ],
+   "geo": [
+    {
+     "call": "om_tension_dos();",
+     "mat": "outillage_moteur_coque",
+     "explode": [
+      -180.0,
+      10.0,
+      0.0
+     ],
+     "label": "Boîtier"
+    },
+    {
+     "call": "om_tension_face();",
+     "mat": "outillage_moteur_orange",
+     "explode": [
+      -180.0,
+      10.0,
+      64.0
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "om_tension_carte();",
+     "mat": "outillage_moteur_carte",
+     "explode": [
+      -180.0,
+      10.0,
+      30.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_tension_puces();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -180.0,
+      10.0,
+      30.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_tension_ecran();",
+     "mat": "outillage_moteur_ecran",
+     "explode": [
+      -180.0,
+      10.0,
+      64.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_tension_valeurs();",
+     "mat": "outillage_moteur_affiche",
+     "explode": [
+      -180.0,
+      10.0,
+      64.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_tension_touches();",
+     "mat": "outillage_moteur_grip",
+     "explode": [
+      -180.0,
+      10.0,
+      64.0
+     ],
+     "label": "Façade"
+    },
+    {
+     "call": "om_tension_col();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -180.0,
+      10.0,
+      0.0
+     ],
+     "label": "Capteur sur col flexible"
+    },
+    {
+     "call": "om_tension_capteur();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -180.0,
+      10.0,
+      0.0
+     ],
+     "label": "Capteur sur col flexible"
+    },
+    {
+     "call": "om_tension_courroie();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -180.0,
+      10.0,
+      0.0
+     ],
+     "label": "Brin de courroie (exemple)"
+    }
+   ]
+  },
+  {
+   "id": "cles_filtre_huile",
+   "libelle": "Clés et cloches à filtre à huile",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cloche au nombre de pans et au diamètre du filtre",
+    "Clé à trois griffes autoserrante",
+    "Clé à sangle ou à chaîne",
+    "Pince à filtre",
+    "Cloche pour couvercle de cartouche"
+   ],
+   "precision": "Débloque un filtre à huile vissé ou le couvercle d'une cartouche. La cloche épouse les pans du filtre et ne l'écrase pas : c'est le meilleur choix quand la place manque. Les griffes et la sangle s'adaptent à plusieurs diamètres. L'exemple montre une cloche de 74 mm à 14 pans, entraînée par un carré 3/8 pouce",
+   "qte": "1 jeu de cloches et 1 clé universelle par atelier",
+   "position": "En bout ou autour du filtre à huile",
+   "conseil": "Mesurer le filtre sur plats et compter les pans avant de choisir la cloche. La clé sert au desserrage : un filtre vissé se pose à la main, joint huilé, puis environ 3/4 de tour après le contact, ou selon l'indication imprimée sur le filtre. Vérifier que l'ancien joint n'est pas resté collé sur le support. Couvercle de cartouche : serrer au couple du constructeur, souvent gravé dessus. Une cloche ouverte ou aux pans arrondis glisse et abîme le couvercle en plastique.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "ancre": [
+    -335,
+    8,
+    110
+   ],
+   "geo": [
+    {
+     "call": "om_cloches_filtre();",
+     "mat": "outillage_moteur_bleu",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Filtre à huile (exemple)"
+    },
+    {
+     "call": "om_cloches_f_texte();",
+     "mat": "outillage_moteur_encre_claire",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Filtre à huile (exemple)"
+    },
+    {
+     "call": "om_cloches_cloche();",
+     "mat": "outillage_moteur_alu",
+     "explode": [
+      -50.0,
+      35.0,
+      62.0
+     ],
+     "label": "Cloche à 14 pans, carré 3/8"
+    },
+    {
+     "call": "om_cloches_sangle();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Clé à sangle"
+    },
+    {
+     "call": "om_cloches_manche();",
+     "mat": "outillage_moteur_grip",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Clé à sangle"
+    },
+    {
+     "call": "om_cloches_griffes();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Clé à trois griffes, carré 3/8"
+    }
+   ]
+  },
+  {
+   "id": "jauge_epaisseur",
+   "libelle": "Jauge d'épaisseur",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "13 ou 20 lames, 0,05 à 1,00 mm",
+    "Lames droites ou coudées",
+    "Lames en laiton, non magnétiques",
+    "Lames longues pour jeu aux soupapes"
+   ],
+   "precision": "Jeu de lames calibrées pour mesurer un petit écart : jeu aux soupapes, jeu à la coupe et jeu en hauteur des segments, planéité avec une règle. Le jeu est égal à la lame qui passe avec un léger frottement. Jeu aux soupapes, exemples de deux constructeurs, moteurs essence : 0,15 à 0,25 mm à l'admission, 0,17 à 0,35 mm à l'échappement ; les moteurs à poussoirs hydrauliques n'ont pas de réglage",
+   "qte": "1 par mécanicien",
+   "position": "Entre came et poussoir, ou entre culbuteur et soupape",
+   "conseil": "Moteur froid, came opposée au poussoir. Vérifier que la lame inférieure passe et que la supérieure ne passe pas. On peut superposer des lames, mais l'erreur s'ajoute à chaque lame : en prendre le moins possible. Ne pas forcer ni tourner le moteur lame en place. Jeu trop faible à l'échappement : la soupape chauffe et brûle ; trop grand : claquement. Essuyer et huiler les lames ; une lame pliée, piquée ou au bord roulé est à remplacer.",
+   "associees": [
+    "leve_soupapes",
+    "pince_segments"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "ancre": [
+    235,
+    -262,
+    10
+   ],
+   "geo": [
+    {
+     "call": "om_lames_lames();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -165.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Lames graduées de 0,05 à 1,00 mm"
+    },
+    {
+     "call": "om_lames_valeurs();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -165.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Lames graduées de 0,05 à 1,00 mm"
+    },
+    {
+     "call": "om_lames_j1();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -165.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Monture"
+    },
+    {
+     "call": "om_lames_j2();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -165.0,
+      -50.0,
+      30.0
+     ],
+     "label": "Monture"
+    },
+    {
+     "call": "om_lames_vis();",
+     "mat": "outillage_moteur_laiton",
+     "explode": [
+      -165.0,
+      -50.0,
+      56.0
+     ],
+     "label": "Vis de serrage"
+    }
+   ]
+  },
+  {
+   "id": "comparateur",
+   "libelle": "Comparateur et socle magnétique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À cadran, 0,01 mm par division, course 10 mm",
+    "À levier (pupitast), pour endroits étroits",
+    "Électronique, à affichage",
+    "Support magnétique ou à visser",
+    "Kit de recherche du point mort haut par le puits de bougie"
+   ],
+   "precision": "Mesure un déplacement ou un défaut de forme au centième de millimètre : jeu axial du vilebrequin ou de l'arbre à cames, voile d'un volant, levée de came, dépassement de piston sur un diesel, point mort haut. Le cadran compte les centièmes, un tour vaut 1 mm. Le socle se fixe et se libère avec son levier",
+   "qte": "1 par atelier",
+   "position": "Socle sur une surface en acier propre, touche perpendiculaire à la pièce",
+   "conseil": "Donner une légère précharge, tourner la lunette pour mettre le zéro sous l'aiguille, puis mesurer deux fois. Touche bien perpendiculaire : de biais, la lecture est trop grande. Bras aussi court que possible et toutes les vis serrées. Bloc en aluminium : l'aimant ne tient pas, visser une plaque d'acier. Ne pas huiler la tige, qui colle. Aiguille qui ne revient pas au même point : appareil à réviser. Tolérances : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "jauge_epaisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "ancre": [
+    -354,
+    422,
+    110
+   ],
+   "geo": [
+    {
+     "call": "om_comparateur_socle();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Socle magnétique"
+    },
+    {
+     "call": "om_comparateur_levier();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -44.0,
+      45.0,
+      0.0
+     ],
+     "label": "Levier d'aimantation"
+    },
+    {
+     "call": "om_comparateur_colonne();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Colonne et bras articulé"
+    },
+    {
+     "call": "om_comparateur_noix();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Colonne et bras articulé"
+    },
+    {
+     "call": "om_comparateur_bras();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Colonne et bras articulé"
+    },
+    {
+     "call": "om_comparateur_serre();",
+     "mat": "outillage_moteur_grip",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Colonne et bras articulé"
+    },
+    {
+     "call": "om_comparateur_boitier();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Comparateur à cadran, 0,01 mm"
+    },
+    {
+     "call": "om_comparateur_cadran();",
+     "mat": "outillage_moteur_cadran",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Comparateur à cadran, 0,01 mm"
+    },
+    {
+     "call": "om_comparateur_encre();",
+     "mat": "outillage_moteur_encre",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Comparateur à cadran, 0,01 mm"
+    },
+    {
+     "call": "om_comparateur_aiguille();",
+     "mat": "outillage_moteur_rouge",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Comparateur à cadran, 0,01 mm"
+    },
+    {
+     "call": "om_comparateur_lunette();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Lunette tournante de mise à zéro"
+    },
+    {
+     "call": "om_comparateur_touche();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Touche"
+    },
+    {
+     "call": "om_comparateur_capuchon();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -12.0,
+      45.0,
+      0.0
+     ],
+     "label": "Comparateur à cadran, 0,01 mm"
+    },
+    {
+     "call": "om_comparateur_oreille();",
+     "mat": "outillage_moteur_acier_noir",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Colonne et bras articulé"
+    },
+    {
+     "call": "om_comparateur_piece();",
+     "mat": "outillage_moteur_acier",
+     "explode": [
+      -70.0,
+      45.0,
+      0.0
+     ],
+     "label": "Pièce contrôlée (exemple)"
+    }
+   ]
+  },
+  {
+   "id": "endoscope",
+   "libelle": "Endoscope d'inspection",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Appareil autonome à écran",
+    "Sonde pour tablette ou téléphone (USB, Wi-Fi)",
+    "Sonde à double caméra (avant et côté)",
+    "Sonde à tête orientable"
+   ],
+   "precision": "Caméra au bout d'une sonde semi-rigide, éclairée par des DEL réglables. Diamètre de tête courant de 4 à 9 mm : 8,5 mm pour l'usage général, 5,5 mm environ pour les passages étroits comme certains puits d'injecteur. L'écran représenté montre une calotte de piston vue par le puits de bougie, avec ses quatre dégagements de soupapes. Miroir, crochet et aimant (non représentés) se fixent sur la tête",
+   "qte": "1 par atelier",
+   "position": "Puits de bougie ou d'injecteur, admission, corps creux de carrosserie",
+   "conseil": "Moteur froid et arrêté, clé retirée : ne jamais faire tourner le moteur avec la sonde dans un cylindre. Vérifier que la tête et l'accessoire passent avant d'insérer, ne pas forcer ni plier court la sonde. Seule la sonde résiste aux liquides, pas l'appareil.",
+   "associees": [
+    "testeur_fuites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "ancre": [
+    250,
+    490,
+    36
+   ],
+   "geo": [
+    {
+     "call": "om_endoscope_gaine();",
+     "mat": "outillage_diagnostic_gaine_ardoise",
+     "explode": [
+      -192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine surmoulée"
+    },
+    {
+     "call": "om_endoscope_dos();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -192.0,
+      0.0,
+      36.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "om_endoscope_accu();",
+     "mat": "outillage_diagnostic_accu",
+     "explode": [
+      -192.0,
+      0.0,
+      44.0
+     ],
+     "label": "Accumulateur"
+    },
+    {
+     "call": "om_endoscope_circuit();",
+     "mat": "outillage_diagnostic_circuit",
+     "explode": [
+      -192.0,
+      0.0,
+      58.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_endoscope_puces();",
+     "mat": "outillage_diagnostic_puce",
+     "explode": [
+      -192.0,
+      0.0,
+      58.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_endoscope_metal();",
+     "mat": "outillage_diagnostic_etain",
+     "explode": [
+      -192.0,
+      0.0,
+      58.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_endoscope_pistes();",
+     "mat": "outillage_diagnostic_piste",
+     "explode": [
+      -192.0,
+      0.0,
+      58.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "om_endoscope_dalle();",
+     "mat": "outillage_diagnostic_ecran",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_t_cylindre();",
+     "mat": "outillage_diagnostic_e_cylindre",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_t_piston();",
+     "mat": "outillage_diagnostic_e_piston",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_t_suie();",
+     "mat": "outillage_diagnostic_e_suie",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_t_blanc();",
+     "mat": "outillage_diagnostic_e_blanc",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_t_vert();",
+     "mat": "outillage_diagnostic_e_vert",
+     "explode": [
+      -192.0,
+      0.0,
+      70.0
+     ],
+     "label": "Écran"
+    },
+    {
+     "call": "om_endoscope_face();",
+     "mat": "outillage_diagnostic_coque",
+     "explode": [
+      -192.0,
+      0.0,
+      84.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "om_endoscope_touches();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -192.0,
+      0.0,
+      84.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "om_endoscope_molette();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -192.0,
+      0.0,
+      84.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "om_endoscope_ecrou();",
+     "mat": "outillage_diagnostic_bouton",
+     "explode": [
+      -192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide"
+    },
+    {
+     "call": "om_endoscope_sonde();",
+     "mat": "outillage_moteur_caoutchouc",
+     "explode": [
+      -192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide et tête de caméra"
+    },
+    {
+     "call": "om_endoscope_tete();",
+     "mat": "outillage_moteur_chrome",
+     "explode": [
+      -192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide et tête de caméra"
+    },
+    {
+     "call": "om_endoscope_del();",
+     "mat": "outillage_moteur_encre_claire",
+     "explode": [
+      -192.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sonde semi-rigide et tête de caméra"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 14,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "om_etabli_plan();",
+     "mat": "outillage_moteur_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}
