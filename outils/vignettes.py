@@ -10,7 +10,6 @@ import hashlib, json, os, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); W = os.path.join(R, "web"); PORT = 8797
-DOUX = ["chrt", "--idle", "0", "nice", "-n", "19", "ionice", "-c3", "taskset", "-c", os.environ.get("COEURS", "0,1")]
 args = [a for a in sys.argv[1:] if a[0] != "-"]
 site = json.load(open(f"{W}/site.json")); M = json.load(open(f"{W}/themes.json")); T = {t["id"]: t for t in M["themes"]}; prets = {i for i, t in T.items() if t.get("glb")}
 ids = [t["id"] for r in site["rubriques"] for t in r["themes"] if t["id"] in prets]
@@ -28,21 +27,17 @@ vieux = lambda i: not os.path.exists(out(i)) or vu.get(i) != empreinte(i)
 faire = args or (ids if "--tout" in sys.argv else [i for i in ids if vieux(i)])
 
 def photo(i):
+    cause = ""
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
-        carte, logiciel = ["--ignore-gpu-blocklist", "--use-angle=vulkan"], ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
-        essais = [(logiciel, 9000), (logiciel, 40000), (logiciel, 120000)] if os.environ.get("CHROME_LOGICIEL") else [(carte, 9000), (carte, 40000), (logiciel, 40000)]
-        for gpu, budget in essais:                              # une vue lourde demande plus de temps avant d'apparaître
-            p = f"{d}/v.png"
-            try:
-                subprocess.run(DOUX + ["google-chrome", "--headless=new", "--no-first-run", *gpu, f"--user-data-dir={d}/c", "--window-size=1200,900",
-                                "--default-background-color=00000000", f"--virtual-time-budget={budget}", f"--screenshot={p}",
-                                f"http://localhost:{PORT}/?vignette#/t/{i}"], capture_output=True, timeout=240)
-            except subprocess.TimeoutExpired: continue
-            if not os.path.exists(p): continue
+        for essai in range(2):
+            p = f"{d}/v{essai}.png"
+            r = subprocess.run(["node", f"{R}/outils/vignette.mjs", f"http://localhost:{PORT}/?vignette#/t/{i}", p, "9391"], capture_output=True, text=True)
+            if not os.path.exists(p): cause = r.stderr.strip(); continue
             im = Image.open(p).convert("RGBA"); box = im.getchannel("A").point(lambda a: 255 if a > 8 else 0).getbbox()
-            if not box or (box[2] - box[0]) * (box[3] - box[1]) < 40000: continue      # image vide : on essaie l'autre mode
+            if not box or (box[2] - box[0]) * (box[3] - box[1]) < 40000: cause = f"image vide {box}"; continue
             im = im.crop(box); im.thumbnail((640, 480), Image.LANCZOS); im.save(out(i), quality=80, alpha_quality=70, method=6)
             return i, os.path.getsize(out(i))
+    print(f"{'::error::' if os.environ.get('GITHUB_ACTIONS') else ''}vignette {i} : {cause}")
     return i, 0
 
 if faire:
