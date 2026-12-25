@@ -628,6 +628,7 @@ function paint() {
     if (p.contexte) continue;
     const isSel = p.id === selected, isHot = p.id === hovered, dim = focus && p.id !== focus;
     for (const m of p.meshes) {
+      if (m.material.userData.xray) continue;           // matière radiographique : ni émission ni opacité réglables
       const base = m.material.userData.baseOpacity;
       const subFocus = isSel && selectedSub && p.subs?.length > 1;
       const strong = isSel && (!subFocus || m.userData.code === selectedSub);
