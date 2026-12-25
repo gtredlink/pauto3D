@@ -1,0 +1,1739 @@
+{
+ "id": "pare_brise",
+ "titre": "Pare-brise : feuilleté, collage, capteurs",
+ "scad": "pare_brise.scad",
+ "camera": [
+  1,
+  0.75,
+  0.55
+ ],
+ "materiaux": {
+  "pare_brise_verre": {
+   "color": [
+    0.1,
+    0.26,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.075
+  },
+  "pare_brise_verre_int": {
+   "color": [
+    0.08,
+    0.24,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.03,
+   "clearcoat": 1,
+   "opacity": 0.07
+  },
+  "pare_brise_chant": {
+   "color": [
+    0.1,
+    0.55,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "clearcoat": 1,
+   "opacity": 0.9
+  },
+  "pare_brise_pvb": {
+   "color": [
+    0.5,
+    0.46,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.09
+  },
+  "pare_brise_pvb_chant": {
+   "color": [
+    0.95,
+    0.88,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.9
+  },
+  "pare_brise_teinte_a": {
+   "color": [
+    0.05,
+    0.24,
+    0.4
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.35
+  },
+  "pare_brise_teinte_b": {
+   "color": [
+    0.04,
+    0.19,
+    0.34
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.55
+  },
+  "pare_brise_teinte_c": {
+   "color": [
+    0.03,
+    0.14,
+    0.28
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.75
+  },
+  "pare_brise_noir": {
+   "color": [
+    0.022,
+    0.022,
+    0.025
+   ],
+   "metalness": 0.36,
+   "roughness": 0.8
+  },
+  "pare_brise_coupe_verre": {
+   "color": [
+    0.3,
+    0.66,
+    0.56
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "clearcoat": 1,
+   "opacity": 0.62
+  },
+  "pare_brise_coupe_pvb": {
+   "color": [
+    0.96,
+    0.86,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.45,
+   "opacity": 0.95
+  },
+  "pare_brise_coeur": {
+   "color": [
+    0.85,
+    0.42,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "pare_brise_colle": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "pare_brise_primaire": {
+   "color": [
+    0.34,
+    0.2,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "pare_brise_gomme": {
+   "color": [
+    0.1,
+    0.1,
+    0.108
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "pare_brise_cale": {
+   "color": [
+    0.8,
+    0.4,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "pare_brise_baie": {
+   "color": [
+    0.66,
+    0.71,
+    0.8
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45,
+   "opacity": 0.42
+  },
+  "pare_brise_baie_int": {
+   "color": [
+    0.6,
+    0.65,
+    0.74
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5,
+   "opacity": 0.26
+  },
+  "pare_brise_baie_coupe": {
+   "color": [
+    0.6,
+    0.66,
+    0.76
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "pare_brise_gel": {
+   "color": [
+    0.62,
+    0.86,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1,
+   "opacity": 0.6
+  },
+  "pare_brise_capteur": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "pare_brise_optique": {
+   "color": [
+    0.45,
+    0.06,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "clearcoat": 1
+  },
+  "pare_brise_camera": {
+   "color": [
+    0.6,
+    0.61,
+    0.62
+   ],
+   "metalness": 0.85,
+   "roughness": 0.45
+  },
+  "pare_brise_objectif": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0.2,
+   "roughness": 0.3
+  },
+  "pare_brise_lentille": {
+   "color": [
+    0.1,
+    0.09,
+    0.28
+   ],
+   "metalness": 0.3,
+   "roughness": 0.03,
+   "clearcoat": 1
+  },
+  "pare_brise_cache": {
+   "color": [
+    0.2,
+    0.205,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.68,
+   "matiere": "plastique"
+  },
+  "pare_brise_pare_soleil": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "pare_brise_coque": {
+   "color": [
+    0.11,
+    0.112,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.55,
+   "matiere": "plastique"
+  },
+  "pare_brise_glace": {
+   "color": [
+    0.88,
+    0.91,
+    0.95
+   ],
+   "metalness": 1,
+   "roughness": 0.04
+  },
+  "pare_brise_resine": {
+   "color": [
+    0.98,
+    0.66,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "clearcoat": 1,
+   "opacity": 0.88
+  },
+  "pare_brise_fissure": {
+   "color": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "pare_brise_ventouse": {
+   "color": [
+    0.62,
+    0.1,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "pare_brise_lampe": {
+   "color": [
+    0.18,
+    0.19,
+    0.22
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "pare_brise_uv": {
+   "color": [
+    0.5,
+    0.28,
+    1.0
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "lueur": [
+    0.22,
+    0.08,
+    0.6
+   ]
+  },
+  "pare_brise_film": {
+   "color": [
+    0.75,
+    0.88,
+    1.0
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.5
+  },
+  "pare_brise_cartouche": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.7,
+   "roughness": 0.35
+  },
+  "pare_brise_canule": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "pare_brise_flacon": {
+   "color": [
+    0.88,
+    0.89,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "pare_brise_flacon_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "pare_brise_et_colle": {
+   "color": [
+    0.8,
+    0.16,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "pare_brise_et_net": {
+   "color": [
+    0.1,
+    0.4,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "pare_brise_et_prim": {
+   "color": [
+    0.34,
+    0.2,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "pare_brise_et_res": {
+   "color": [
+    0.85,
+    0.5,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "pare_brise_blanc": {
+   "color": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "pare_brise_laine": {
+   "color": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  }
+ },
+ "pieces": [
+  {
+   "id": "parebrise",
+   "num": 1,
+   "libelle": "Pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante (verriers) ou réseau constructeur ; pose par un atelier équipé",
+   "sous_familles": [
+    "Teinté, avec ou sans bande supérieure",
+    "Athermique (réfléchit les infrarouges)",
+    "Acoustique (film à cœur amortissant)",
+    "Chauffant : toute la surface, ou zone de repos des balais",
+    "Pour affichage tête haute (film PVB en coin)",
+    "Avec support de caméra et fenêtre de capteur de pluie"
+   ],
+   "precision": "Deux verres bombés collés par un film PVB : le verre se fend, les éclats restent tenus. Ordre de grandeur : 2,1 mm dehors, film de 0,76 mm, 1,6 à 2,1 mm dedans, soit 4,5 à 5 mm. La sérigraphie noire protège la colle des ultraviolets ; ses points dégradés adoucissent la transition. Modèle représenté : avec bande teintée, support de caméra et capteur de pluie.",
+   "qte": "1",
+   "position": "Avant de l'habitacle, collé sur la baie",
+   "conseil": "RÉPARER OU REMPLACER. Réparable en général : impact plus petit qu'une pièce de 2 € (environ 25 mm), verre extérieur seul touché, hors du champ de vision du conducteur et de celui de la caméra, à plus de 5 cm du bord, moins de trois impacts. Sinon, remplacer. CONTRÔLE TECHNIQUE, zone balayée par les essuie-glaces : impact de 30 à 50 mm ou fissure débordant d'un cercle de 300 mm, défaillance majeure (contre-visite) ; impact de plus de 50 mm, plusieurs impacts de 30 à 50 mm, ou plusieurs fissures débordant de ce cercle, défaillance critique. Hors de cette zone : défaillance mineure. COMMANDE : relever les options visibles (caméra, capteur, bande teintée, chauffage, tête haute, acoustique). Un vitrage sans film en coin dédouble l'image tête haute. MARQUAGE d'homologation : E suivi du numéro du pays (2 pour la France), 43R, et II pour un feuilleté ordinaire. Vitrage athermique : coller le badge de télépéage dans la zone prévue.",
+   "associees": [
+    "colle",
+    "joint_parebrise",
+    "camera_pare_brise",
+    "pluie_luminosite",
+    "kit_reparation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pbf_ext();",
+     "mat": "pare_brise_verre",
+     "label": "Verre extérieur (2,1 mm)",
+     "explode": [
+      684.0,
+      0.0,
+      228.2
+     ]
+    },
+    {
+     "call": "pbf_ext_chant();",
+     "mat": "pare_brise_chant",
+     "label": "Verre extérieur (2,1 mm)",
+     "explode": [
+      684.0,
+      0.0,
+      228.2
+     ]
+    },
+    {
+     "call": "pbf_pvb();",
+     "mat": "pare_brise_pvb",
+     "label": "Film PVB et bande teintée",
+     "explode": [
+      503.5,
+      0.0,
+      168.0
+     ]
+    },
+    {
+     "call": "pbf_pvb_chant();",
+     "mat": "pare_brise_pvb_chant",
+     "label": "Film PVB et bande teintée",
+     "explode": [
+      503.5,
+      0.0,
+      168.0
+     ]
+    },
+    {
+     "call": "pbf_teinte_0();",
+     "mat": "pare_brise_teinte_a",
+     "label": "Film PVB et bande teintée",
+     "explode": [
+      503.5,
+      0.0,
+      168.0
+     ]
+    },
+    {
+     "call": "pbf_teinte_1();",
+     "mat": "pare_brise_teinte_b",
+     "label": "Film PVB et bande teintée",
+     "explode": [
+      503.5,
+      0.0,
+      168.0
+     ]
+    },
+    {
+     "call": "pbf_teinte_2();",
+     "mat": "pare_brise_teinte_c",
+     "label": "Film PVB et bande teintée",
+     "explode": [
+      503.5,
+      0.0,
+      168.0
+     ]
+    },
+    {
+     "call": "pbf_int();",
+     "mat": "pare_brise_verre_int",
+     "label": "Verre intérieur et sérigraphie noire",
+     "explode": [
+      323.0,
+      0.0,
+      107.8
+     ]
+    },
+    {
+     "call": "pbf_int_chant();",
+     "mat": "pare_brise_chant",
+     "label": "Verre intérieur et sérigraphie noire",
+     "explode": [
+      323.0,
+      0.0,
+      107.8
+     ]
+    },
+    {
+     "call": "pbf_noir();",
+     "mat": "pare_brise_noir",
+     "label": "Verre intérieur et sérigraphie noire",
+     "explode": [
+      323.0,
+      0.0,
+      107.8
+     ]
+    },
+    {
+     "call": "pbf_points();",
+     "mat": "pare_brise_noir",
+     "label": "Verre intérieur et sérigraphie noire",
+     "explode": [
+      323.0,
+      0.0,
+      107.8
+     ]
+    },
+    {
+     "call": "pb_support();",
+     "mat": "pare_brise_coque",
+     "label": "Support de caméra et de capteur, collé en usine",
+     "explode": [
+      323.0,
+      0.0,
+      107.8
+     ]
+    },
+    {
+     "call": "pb_a_verre_bas();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Film acoustique : échantillon agrandi (cœur souple entre deux films)",
+     "explode": [
+      916.7,
+      -900.0,
+      -439.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_a_pvb();",
+     "mat": "pare_brise_coupe_pvb",
+     "label": "Film acoustique : échantillon agrandi (cœur souple entre deux films)",
+     "explode": [
+      916.7,
+      -900.0,
+      -439.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_a_coeur();",
+     "mat": "pare_brise_coeur",
+     "label": "Film acoustique : échantillon agrandi (cœur souple entre deux films)",
+     "explode": [
+      916.7,
+      -900.0,
+      -439.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_a_verre();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Film acoustique : échantillon agrandi (cœur souple entre deux films)",
+     "explode": [
+      916.7,
+      -900.0,
+      -439.4
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_m_verre();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Marquage d'homologation, agrandi (numéro fictif)",
+     "explode": [
+      -584.4,
+      705.4,
+      100.7
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_m_texte();",
+     "mat": "pare_brise_noir",
+     "label": "Marquage d'homologation, agrandi (numéro fictif)",
+     "explode": [
+      -584.4,
+      705.4,
+      100.7
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "joint_parebrise",
+   "num": 2,
+   "libelle": "Joint ou enjoliveur de pare-brise",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (verriers), souvent livré avec le vitrage",
+   "sous_familles": [
+    "Profilé clipsé ou collé sur le bord du verre",
+    "Joint surmoulé avec le vitrage",
+    "Enjoliveur de montant, clipsé sur la caisse",
+    "Joint porteur en caoutchouc (véhicules anciens, vitrage non collé)"
+   ],
+   "precision": "Ferme l'espace entre verre et carrosserie, guide l'eau et réduit les sifflements ; il ne tient pas le pare-brise, c'est la colle qui le fait. Modèle représenté : profilé souple en haut et sur les montants.",
+   "qte": "1 profilé, ou 3 bandes (haut, gauche, droite)",
+   "position": "Bord du pare-brise ; le bas est couvert par la grille d'auvent",
+   "conseil": "Signes d'usure : profilé durci, rétracté dans les angles, décollé, sifflement à grande vitesse. Souvent abîmé à la dépose : prévoir un neuf avec le vitrage. Une entrée d'eau vient rarement du joint seul : contrôler le cordon de colle et les évacuations de la baie d'auvent.",
+   "associees": [
+    "parebrise",
+    "colle"
+   ],
+   "explode": [
+    874.0,
+    0.0,
+    291.6
+   ],
+   "geo": [
+    {
+     "call": "pbf_enjoliveur();",
+     "mat": "pare_brise_gomme",
+     "label": "Profilé, haut et montants",
+     "explode": [
+      874.0,
+      0.0,
+      291.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colle",
+   "num": 3,
+   "libelle": "Colle à pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante, en cartouche, en poche ou en kit de collage",
+   "sous_familles": [
+    "Polyuréthane monocomposant, à froid",
+    "Polyuréthane préchauffé (à chaud)",
+    "À prise rapide (deux composants ou accélérateur)",
+    "Non conductrice et haut module (antennes, caisses en aluminium)",
+    "Kit de collage complet"
+   ],
+   "precision": "Cordon continu de section triangulaire, environ 8 mm de large et 13 mm de haut, déposé avec une canule entaillée en V ; le verre l'écrase à peu près de moitié. Une fois prise, la colle fait travailler le vitrage avec la caisse et retient l'airbag passager.",
+   "qte": "1 à 2 cartouches de 300 ml (à vérifier selon le périmètre)",
+   "position": "Entre la sérigraphie du verre et la feuillure de la baie",
+   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Ordre de grandeur : 30 minutes à 2 heures pour les colles d'atelier usuelles ; lire la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter.",
+   "associees": [
+    "primaire",
+    "cales",
+    "parebrise"
+   ],
+   "explode": [
+    142.5,
+    0.0,
+    47.5
+   ],
+   "geo": [
+    {
+     "call": "pbf_cordon();",
+     "mat": "pare_brise_colle",
+     "label": "Cordon après la pose, écrasé",
+     "explode": [
+      142.5,
+      0.0,
+      47.5
+     ]
+    },
+    {
+     "call": "pb_p_colle();",
+     "mat": "pare_brise_cartouche",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      819.5,
+      -579.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_canule();",
+     "mat": "pare_brise_canule",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      819.5,
+      -579.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(0);",
+     "mat": "pare_brise_et_colle",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      819.5,
+      -579.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(1);",
+     "mat": "pare_brise_blanc",
+     "label": "Cartouche et canule entaillée en V",
+     "explode": [
+      819.5,
+      -579.1,
+      -700.2
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "primaire",
+   "num": 4,
+   "libelle": "Primaire et nettoyant pour collage de vitrage",
+   "vendable": true,
+   "canal": "Rechange indépendante, du même fabricant que la colle",
+   "sous_familles": [
+    "Nettoyant ou activateur pour verre",
+    "Primaire noir pour verre et peinture",
+    "Primaire anticorrosion pour rayures de feuillure",
+    "Tampons applicateurs à usage unique"
+   ],
+   "precision": "Le nettoyant dégraisse et active la sérigraphie ; le primaire noir fait adhérer la colle, protège des ultraviolets et couvre les rayures de la feuillure. Certaines colles se passent de primaire noir.",
+   "qte": "1 flacon de chaque, plus les tampons",
+   "position": "Sérigraphie du verre et feuillure de la baie",
+   "conseil": "Suivre un seul système, de la même marque et dans l'ordre indiqué : mélanger les produits fait perdre l'adhérence garantie. Une seule passe, dans un seul sens, tampon neuf. Respecter le temps de séchage, souvent 2 à 10 minutes, et le délai maximal avant collage. Métal à nu : traiter la corrosion avant de coller, sinon la rouille passe sous le cordon. Ne pas toucher la zone préparée avec les doigts.",
+   "associees": [
+    "colle",
+    "parebrise"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pbf_primaire();",
+     "mat": "pare_brise_primaire",
+     "label": "Primaire sur la feuillure",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pb_p_nettoyant();",
+     "mat": "pare_brise_flacon",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      759.5,
+      -499.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_nettoyant_b();",
+     "mat": "pare_brise_et_net",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      759.5,
+      -499.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(2);",
+     "mat": "pare_brise_et_net",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      759.5,
+      -499.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(3);",
+     "mat": "pare_brise_blanc",
+     "label": "Nettoyant pour vitrage",
+     "explode": [
+      759.5,
+      -499.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_primaire();",
+     "mat": "pare_brise_flacon_alu",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_primaire_b();",
+     "mat": "plastique_noir",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(4);",
+     "mat": "pare_brise_et_prim",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_etiquette(5);",
+     "mat": "pare_brise_blanc",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_tampon();",
+     "mat": "pare_brise_canule",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_p_tampon_laine();",
+     "mat": "pare_brise_laine",
+     "label": "Primaire noir et tampon",
+     "explode": [
+      708.5,
+      -431.1,
+      -700.2
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cales",
+   "num": 5,
+   "libelle": "Cales et centreurs de pare-brise",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (fournitures de collage)",
+   "sous_familles": [
+    "Cales d'appui du bord inférieur",
+    "Plots d'écartement adhésifs",
+    "Ergots de centrage collés au verre"
+   ],
+   "precision": "Les cales portent le poids du verre tant que la colle est fraîche ; les plots fixent l'épaisseur du cordon, environ 5 à 7 mm ; les ergots donnent la position. Couleur orange choisie pour les repérer.",
+   "qte": "2 cales d'appui, 4 à 8 plots, 2 ergots selon le véhicule",
+   "position": "Sous le bord bas du verre et autour du cordon",
+   "conseil": "Un pare-brise qui descend laisse un jour en haut et décale la caméra. Présenter le verre à blanc, repérer sa position au ruban, puis coller. Plot plus dur que la colle ou mal placé : point de contrainte, risque de fissure. Remplacer les ergots cassés au lieu de poser sans repère.",
+   "associees": [
+    "colle",
+    "parebrise"
+   ],
+   "explode": [
+    250.6,
+    16.9,
+    12.0
+   ],
+   "geo": [
+    {
+     "call": "pb_cales();",
+     "mat": "pare_brise_cale",
+     "label": "Cales d'appui",
+     "explode": [
+      250.6,
+      16.9,
+      12.0
+     ]
+    },
+    {
+     "call": "pb_plots();",
+     "mat": "pare_brise_cale",
+     "label": "Plots d'écartement",
+     "explode": [
+      250.6,
+      16.9,
+      12.0
+     ]
+    },
+    {
+     "call": "pb_ergots();",
+     "mat": "pare_brise_cale",
+     "label": "Ergots de centrage",
+     "explode": [
+      250.6,
+      16.9,
+      12.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "retroviseur_int",
+   "num": 6,
+   "libelle": "Rétroviseur intérieur",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Jour et nuit manuel",
+    "Électrochrome",
+    "Embase et colle"
+   ],
+   "precision": "Glace prismatique à basculement manuel, ou électrochrome alimenté ; tenu au pare-brise par une embase collée. Modèle représenté : jour et nuit, à levier.",
+   "qte": "1",
+   "position": "En haut du pare-brise, au centre",
+   "conseil": "Embase décollée : utiliser une colle spéciale verre et métal, sur surface dégraissée, et respecter le temps de prise. Forcer la rotation peut fendre le pare-brise. Pare-brise neuf : vérifier qu'il est livré avec la bonne embase, il en existe plusieurs formes. Caméra ou capteur de pluie à proximité : contrôler son calibrage si elle a été déposée.",
+   "associees": [
+    "parebrise",
+    "cache_capteurs"
+   ],
+   "explode": [
+    -370.3,
+    272.3,
+    302.1
+   ],
+   "geo": [
+    {
+     "call": "pb_embase();",
+     "mat": "acier",
+     "label": "Embase collée au verre",
+     "explode": [
+      -341.3,
+      294.0,
+      219.7
+     ]
+    },
+    {
+     "call": "pb_pied();",
+     "mat": "pare_brise_coque",
+     "label": "Pied, rotule et coque",
+     "explode": [
+      -370.3,
+      272.3,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_retro_coque();",
+     "mat": "pare_brise_coque",
+     "label": "Pied, rotule et coque",
+     "explode": [
+      -370.3,
+      272.3,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_retro_levier();",
+     "mat": "pare_brise_coque",
+     "label": "Pied, rotule et coque",
+     "explode": [
+      -370.3,
+      272.3,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_retro_glace();",
+     "mat": "pare_brise_glace",
+     "label": "Pied, rotule et coque",
+     "explode": [
+      -370.3,
+      272.3,
+      302.1
+     ]
+    },
+    {
+     "call": "rotate([0,0,217]) translate(-PB_ROT) pb_retro_coque();",
+     "mat": "pare_brise_coque",
+     "label": "Côté glace",
+     "explode": [
+      -615.8,
+      525.7,
+      402.7
+     ],
+     "variante": true
+    },
+    {
+     "call": "rotate([0,0,217]) translate(-PB_ROT) pb_retro_glace();",
+     "mat": "pare_brise_glace",
+     "label": "Côté glace",
+     "explode": [
+      -615.8,
+      525.7,
+      402.7
+     ],
+     "variante": true
+    },
+    {
+     "call": "rotate([0,0,217]) translate(-PB_ROT) pb_retro_levier();",
+     "mat": "pare_brise_coque",
+     "label": "Côté glace",
+     "explode": [
+      -615.8,
+      525.7,
+      402.7
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "pluie_luminosite",
+   "num": 7,
+   "libelle": "Capteur de pluie et de luminosité",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante ; coussinet de gel et support vendus avec le pare-brise ou en kit",
+   "sous_familles": [
+    "Pluie seul",
+    "Pluie et luminosité",
+    "Pluie, luminosité et humidité / buée (capteur combiné)"
+   ],
+   "precision": "Des diodes infrarouges éclairent le verre à environ 45 degrés : sec, il renvoie presque toute la lumière ; mouillé, il en laisse sortir, et le capteur commande l'essuyage. Le gel transparent chasse l'air entre capteur et verre.",
+   "qte": "1",
+   "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
+   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; chercher des bulles ou un décollement du gel à travers le verre. Au remplacement du pare-brise : coussinet de gel neuf posé sans bulle sur verre propre et sec, puis adaptation au diagnostic si le constructeur la demande.",
+   "associees": [
+    "parebrise",
+    "cache_capteurs"
+   ],
+   "explode": [
+    -184.3,
+    24.3,
+    302.1
+   ],
+   "geo": [
+    {
+     "call": "pb_gel();",
+     "mat": "pare_brise_gel",
+     "label": "Coussinet de gel optique (à remplacer à chaque dépose)",
+     "explode": [
+      -158.5,
+      43.6,
+      228.8
+     ]
+    },
+    {
+     "call": "pb_capteur();",
+     "mat": "pare_brise_capteur",
+     "label": "Capteur",
+     "explode": [
+      -181.1,
+      26.7,
+      292.9
+     ]
+    },
+    {
+     "call": "pb_capteur_optique();",
+     "mat": "pare_brise_optique",
+     "label": "Capteur",
+     "explode": [
+      -181.1,
+      26.7,
+      292.9
+     ]
+    },
+    {
+     "call": "pb_capteur_clip();",
+     "mat": "acier",
+     "label": "Ressort de maintien",
+     "explode": [
+      -203.7,
+      9.8,
+      357.0
+     ]
+    },
+    {
+     "call": "pb_gel($pb_x=5);",
+     "mat": "pare_brise_gel",
+     "label": "Capteur, gel au-dessus, agrandis 5 fois",
+     "explode": [
+      51.8,
+      -498.7,
+      585.8
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_capteur($pb_x=5);",
+     "mat": "pare_brise_capteur",
+     "label": "Capteur, gel au-dessus, agrandis 5 fois",
+     "explode": [
+      95.3,
+      -466.0,
+      462.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_capteur_optique($pb_x=5);",
+     "mat": "pare_brise_optique",
+     "label": "Capteur, gel au-dessus, agrandis 5 fois",
+     "explode": [
+      95.3,
+      -466.0,
+      462.2
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_capteur_clip($pb_x=5);",
+     "mat": "acier",
+     "label": "Capteur, gel au-dessus, agrandis 5 fois",
+     "explode": [
+      95.3,
+      -466.0,
+      462.2
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "camera_pare_brise",
+   "num": 8,
+   "libelle": "Caméra de pare-brise (aide à la conduite)",
+   "vendable": true,
+   "canal": "Réservé : réseau constructeur, calibrage avec outil de diagnostic",
+   "sous_familles": [
+    "À un objectif",
+    "À deux objectifs (stéréoscopique)",
+    "À trois objectifs"
+   ],
+   "precision": "Lit marquages, panneaux, véhicules et piétons à travers une fenêtre claire de la sérigraphie : maintien de voie, freinage d'urgence, feux de route automatiques. Modèle représenté : caméra à un objectif, sur tourillons.",
+   "qte": "1",
+   "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
+   "conseil": "CALIBRAGE après tout remplacement du pare-brise ou dépose de la caméra, une fois la colle prise. Statique : mire placée devant le véhicule, sol plan, en atelier. Dynamique : roulage avec l'outil de diagnostic, sur route bien marquée. Le constructeur impose la méthode, parfois les deux ; elles ne se remplacent pas. Avant de commencer : pression des pneus, hauteur de caisse et géométrie correctes, pare-brise propre devant l'objectif. Ne jamais réparer un impact dans le champ de la caméra : remplacer le vitrage. Remettre le compte rendu de calibrage au client.",
+   "associees": [
+    "parebrise",
+    "cache_capteurs"
+   ],
+   "explode": [
+    -52.3,
+    -151.7,
+    302.1
+   ],
+   "geo": [
+    {
+     "call": "pb_pare_soleil();",
+     "mat": "pare_brise_pare_soleil",
+     "label": "Pare-soleil anti-reflet",
+     "explode": [
+      -0.5,
+      -150.4,
+      205.9
+     ]
+    },
+    {
+     "call": "pb_camera_corps();",
+     "mat": "pare_brise_camera",
+     "label": "Caméra",
+     "explode": [
+      -52.3,
+      -151.7,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_camera_objectif();",
+     "mat": "pare_brise_objectif",
+     "label": "Caméra",
+     "explode": [
+      -52.3,
+      -151.7,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_camera_lentille();",
+     "mat": "pare_brise_lentille",
+     "label": "Caméra",
+     "explode": [
+      -52.3,
+      -151.7,
+      302.1
+     ]
+    },
+    {
+     "call": "pb_camera_embase();",
+     "mat": "pare_brise_capteur",
+     "label": "Caméra",
+     "explode": [
+      -52.3,
+      -151.7,
+      302.1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cache_capteurs",
+   "num": 9,
+   "libelle": "Cache de caméra et de capteurs de pare-brise",
+   "vendable": true,
+   "canal": "Réseau constructeur, parfois rechange indépendante",
+   "sous_familles": [
+    "D'une seule pièce",
+    "En deux coquilles autour du pied de rétroviseur",
+    "Avec ouïes de ventilation"
+   ],
+   "precision": "Habille la caméra, le capteur de pluie et leur faisceau, et empêche les reflets de l'habitacle sur le verre. Les ouïes laissent sortir la chaleur de la caméra.",
+   "qte": "1",
+   "position": "Haut du pare-brise, côté habitacle",
+   "conseil": "Déclipser sans forcer, à température ambiante : les pattes cassent à froid. Un cache mal remis vibre, gêne la caméra ou laisse passer un reflet pris pour un défaut de calibrage. Vérifier que le faisceau n'est pas pincé.",
+   "associees": [
+    "camera_pare_brise",
+    "pluie_luminosite",
+    "retroviseur_int"
+   ],
+   "explode": [
+    -193.4,
+    -101.3,
+    489.7
+   ],
+   "geo": [
+    {
+     "call": "pb_cache();",
+     "mat": "pare_brise_cache",
+     "label": "Cache",
+     "explode": [
+      -193.4,
+      -101.3,
+      489.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kit_reparation",
+   "num": 10,
+   "libelle": "Kit de réparation d'impact de pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante, outillage et consommables d'atelier",
+   "sous_familles": [
+    "Kit à usage unique",
+    "Mallette d'atelier à pont et injecteur",
+    "Résine d'injection et résine de finition",
+    "Lampe à ultraviolets"
+   ],
+   "precision": "Le vide chasse l'air de l'impact, puis la résine est poussée dans les fêlures et durcit sous ultraviolets. Elle arrête la fissure et rend de la transparence ; une trace légère reste visible.",
+   "qte": "1 mallette ; quelques gouttes de résine par impact",
+   "position": "Sur la face extérieure du pare-brise",
+   "conseil": "Réparable : verre extérieur seul touché, impact plus petit qu'une pièce de 2 €, récent, propre et sec, loin du bord, hors du champ de vision du conducteur et de la caméra. Couvrir l'impact d'un adhésif transparent en attendant. Verre froid ou brûlant : ramener à température d'atelier avant d'injecter. Durcir sous film avec la lampe, puis araser à la lame et polir. Fissure longue ou film PVB atteint : remplacer le pare-brise.",
+   "associees": [
+    "parebrise"
+   ],
+   "explode": [
+    -72.0,
+    596.0,
+    -681.9
+   ],
+   "geo": [
+    {
+     "call": "pb_i_ext();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Impact rempli de résine : coupe agrandie 7 fois",
+     "explode": [
+      -318.5,
+      773.7,
+      -476.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_i_pvb();",
+     "mat": "pare_brise_coupe_pvb",
+     "label": "Impact rempli de résine : coupe agrandie 7 fois",
+     "explode": [
+      -318.5,
+      773.7,
+      -476.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_i_int();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Impact rempli de résine : coupe agrandie 7 fois",
+     "explode": [
+      -318.5,
+      773.7,
+      -476.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_i_resine();",
+     "mat": "pare_brise_resine",
+     "label": "Impact rempli de résine : coupe agrandie 7 fois",
+     "explode": [
+      -318.5,
+      773.7,
+      -476.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_i_etoile();",
+     "mat": "pare_brise_fissure",
+     "label": "Impact rempli de résine : coupe agrandie 7 fois",
+     "explode": [
+      -318.5,
+      773.7,
+      -476.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_pont();",
+     "mat": "pare_brise_ventouse",
+     "label": "Pont à ventouse et injecteur (agrandi 2 fois)",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_bras();",
+     "mat": "alu_fonderie",
+     "label": "Pont à ventouse et injecteur (agrandi 2 fois)",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_injecteur();",
+     "mat": "acier",
+     "label": "Pont à ventouse et injecteur (agrandi 2 fois)",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_joint();",
+     "mat": "caoutchouc",
+     "label": "Pont à ventouse et injecteur (agrandi 2 fois)",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_flacon();",
+     "mat": "pare_brise_noir",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_bouchon();",
+     "mat": "pare_brise_canule",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_etiquette(0);",
+     "mat": "pare_brise_et_res",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_etiquette(1);",
+     "mat": "pare_brise_blanc",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_lampe();",
+     "mat": "pare_brise_lampe",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_del();",
+     "mat": "pare_brise_uv",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_k_films();",
+     "mat": "pare_brise_film",
+     "label": "Résine, films et lampe à ultraviolets",
+     "explode": [
+      -72.0,
+      596.0,
+      -681.9
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "baie",
+   "num": 11,
+   "libelle": "Baie de pare-brise (contexte)",
+   "vendable": false,
+   "precision": "Montants, traverse de pavillon et traverse d'auvent ; la feuillure reçoit le cordon de colle",
+   "position": "Caisse",
+   "associees": [
+    "parebrise"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pb_baie();",
+     "mat": "pare_brise_baie",
+     "label": "Feuillure et panneaux extérieurs",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pb_caisson();",
+     "mat": "pare_brise_baie_int",
+     "label": "Feuillure et panneaux extérieurs",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coupe",
+   "num": 12,
+   "libelle": "Coupe du bord collé, agrandie 7 fois",
+   "vendable": false,
+   "precision": "Juste avant l'appui : le verre descend sur la pointe du cordon triangulaire, l'écrase et s'arrête sur les plots d'écartement. La sérigraphie noire couvre la colle vue de dehors.",
+   "position": "Bord du pare-brise",
+   "associees": [
+    "parebrise",
+    "colle",
+    "primaire",
+    "cales",
+    "joint_parebrise"
+   ],
+   "explode": [
+    -439.8,
+    713.9,
+    -173.9
+   ],
+   "geo": [
+    {
+     "call": "pb_c_ext();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Verre feuilleté : deux verres et film",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_pvb();",
+     "mat": "pare_brise_coupe_pvb",
+     "label": "Verre feuilleté : deux verres et film",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_int();",
+     "mat": "pare_brise_coupe_verre",
+     "label": "Verre feuilleté : deux verres et film",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_noir();",
+     "mat": "pare_brise_noir",
+     "label": "Verre feuilleté : deux verres et film",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_joint();",
+     "mat": "pare_brise_gomme",
+     "label": "Enjoliveur",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_cordon();",
+     "mat": "pare_brise_colle",
+     "label": "Cordon frais, triangulaire",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_primaire();",
+     "mat": "pare_brise_primaire",
+     "label": "Primaire sur la feuillure",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_plot();",
+     "mat": "pare_brise_cale",
+     "label": "Plot d'écartement",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    },
+    {
+     "call": "pb_c_baie();",
+     "mat": "pare_brise_baie_coupe",
+     "label": "Feuillure de la baie",
+     "explode": [
+      -439.8,
+      713.9,
+      -173.9
+     ],
+     "variante": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Contrôle technique, instruction IT VL F3, visibilité, défauts 3.2.1",
+   "url": "https://fna.fr/wp-content/uploads/2023/05/IT-VL-F3E-VISIBILITE-051119.pdf"
+  },
+  {
+   "titre": "Règlement ONU n° 43, vitrages de sécurité : marquage I à VI",
+   "url": "https://www.mlit.go.jp/jidosha/un/UN_R043.pdf"
+  },
+  {
+   "titre": "Colle à pare-brise, fiche technique : section du cordon et remise en service en 30 minutes",
+   "url": "https://can.sika.com/dam/dms/ca01/5/SikaTack%20Mach-30%20PDS%20FR.pdf"
+  },
+  {
+   "titre": "Colle à pare-brise, fiche technique : remise en service en 60 minutes, formation de peau",
+   "url": "https://can.sika.com/dam/dms/ca01/p/sikatack-drive-60min.pdf"
+  },
+  {
+   "titre": "Collage de vitrages, catalogue : remise en service de 30 minutes à 2 heures",
+   "url": "https://fra.sika.com/dam/dms/fr01/o/fr-catalogue-ind-aftermarket.pdf"
+  },
+  {
+   "titre": "Colles de vitrage, directives générales : cordon triangulaire, plots d'écartement",
+   "url": "https://che.sika.com/dms/getdocument.get/68d3a973-43ec-4e8d-8f08-7848deef31fa/allg_richtlinien_Sikaflex_SikaTack_frCH.pdf"
+  },
+  {
+   "titre": "Remplacement de pare-brise, manuel de réparation : cordon de 8 x 13 mm, primaire",
+   "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-78AD1D9E-1522-4A95-BAEC-5397A3B4CCA6.html"
+  },
+  {
+   "titre": "Réparer ou remplacer, manuel de réparation : zones, champ de la caméra",
+   "url": "https://service.tesla.com/docs/ModelS/ServiceManual/fr-ca/GUID-8BA14DB8-F254-4DBD-B8D3-2117D36765D5.html"
+  },
+  {
+   "titre": "Critères d'un impact réparable",
+   "url": "https://www.autosphere.fr/atelier-autosphere/fiche/forfait-reparation-pare-brise-1er-impact"
+  },
+  {
+   "titre": "Calibrage statique et dynamique",
+   "url": "https://a.storyblok.com/f/332646/x/a8eb328cca/adas-calibrage-statique-et-dynamique.pdf"
+  },
+  {
+   "titre": "Épaisseurs des verres de pare-brise : 2,1 + 2,1 mm et 2,1 + 1,6 mm",
+   "url": "https://www.corning.com/microsites/csm/gorillaglass/PI_Sheets/SAE_Automotive_windshields.pdf"
+  }
+ ]
+}

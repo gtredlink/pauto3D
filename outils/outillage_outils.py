@@ -183,3 +183,44 @@ def prise_obd():
         t = arrondi2(rr2(a, b + 25, 25, 5, 2), np.abs(c - 9) - 1.3, .5); t = np.maximum(t, 3.2 - np.hypot(np.abs(a) - 20.5, b + 25)); s = arrondi2(rr2(a, c, 16.4, 8, 3), np.abs(b + 25) - 7.3, .8)
         return uni(1, uni(.6, d, t), s)
     return mouler(f, (-25, -33, -9), (25, 0, 11), .8, .006, 30)
+
+# ================================================================ pièces simples par OpenSCAD, modules de mousse (vue outillage_main)
+def cad(txt, fn=40):
+    """maillage d'un texte OpenSCAD, gardé en cache d'après son contenu"""
+    import hashlib
+    R = os.path.expanduser("~/.cache/outillage_cad"); os.makedirs(R, exist_ok=True); s = f"$fn={fn};\n{txt}"; f = os.path.join(R, hashlib.sha1(s.encode()).hexdigest() + ".pkl")
+    if os.path.exists(f): return pickle.load(open(f, "rb"))
+    with tempfile.TemporaryDirectory() as d:
+        open(d + "/t.scad", "w").write(s); r = subprocess.run(CALME + ["openscad", "-o", d + "/t.stl", d + "/t.scad"], capture_output=True, text=True, timeout=300)
+        if r.returncode: raise RuntimeError(r.stderr[-800:] + s[:600])
+        V = np.array([[float(x) for x in l.split()[1:]] for l in open(d + "/t.stl") if l.strip().startswith("vertex")])
+    u, i = np.unique(np.round(V, 3), axis=0, return_inverse=True); m = compact(u, i.reshape(-1, 3)); pickle.dump(m, open(f, "wb")); return m
+def silhouettes(M, jeu=1.2, px=.4, tol=.45, prises=()):
+    """contours pleins, vus de dessus, d'une liste de maillages agrandis de jeu mm ; prises : (a, b, rayon) des encoches de doigts"""
+    from PIL import Image, ImageDraw, ImageFilter
+    P = np.vstack([m[0][:, :2] for m in M] + [[[a - r, b - r], [a + r, b + r]] for a, b, r in prises]); lo = P.min(0) - jeu - 4 * px; n = np.ceil((P.max(0) + jeu + 4 * px - lo) / px).astype(int) + 1
+    im = Image.new("L", tuple(int(x) for x in n), 0); d = ImageDraw.Draw(im); k = max(1, round(jeu / px))
+    for p, t in M:
+        for q in ((p[:, :2] - lo) / px)[t]: d.polygon([tuple(x) for x in q], fill=255, outline=255)
+    im = im.filter(ImageFilter.MaxFilter(2 * k + 1)); d = ImageDraw.Draw(im)
+    for a, b, r in prises: d.ellipse([(a - r - lo[0]) / px, (b - r - lo[1]) / px, (a + r - lo[0]) / px, (b + r - lo[1]) / px], fill=255)
+    ImageDraw.floodfill(im, (0, 0), 128); A = np.array(im).T != 128; A = np.pad(A, 1); S = {}
+    for (di, dj, e) in ((0, -1, lambda i, j: ((i, j), (i + 1, j))), (1, 0, lambda i, j: ((i + 1, j), (i + 1, j + 1))), (0, 1, lambda i, j: ((i + 1, j + 1), (i, j + 1))), (-1, 0, lambda i, j: ((i, j + 1), (i, j)))):
+        for i, j in np.argwhere(A & ~np.roll(A, (-di, -dj), (0, 1))): a, b = e(int(i), int(j)); S.setdefault(a, []).append(b)
+    def dp(C):
+        if len(C) < 3: return C
+        a, b = C[0], C[-1]; e = b - a; w = np.abs(e[0] * (C[:, 1] - a[1]) - e[1] * (C[:, 0] - a[0])) / max(np.hypot(*e), 1e-9); i = int(w.argmax()); return C[[0, -1]] if w[i] < tol else np.vstack([dp(C[:i + 1])[:-1], dp(C[i:])])
+    B = []
+    while S:
+        a = next(iter(S)); L = [a]
+        while S.get(L[-1]):
+            b = S[L[-1]].pop()
+            if not S[L[-1]]: del S[L[-1]]
+            L.append(b)
+        C = (np.array(L, float) - 1) * px + lo; h = len(C) // 2
+        if len(C) > 12: B.append(np.vstack([dp(C[:h + 1])[:-1], dp(C[h:])[:-1]]))
+    return B
+def mousse(W, L, M, fond=10., h=20., jeu=1.2, prises=(), r=4.):
+    """module de mousse à deux couleurs : (fond coloré, dessus découpé à la forme des outils)"""
+    p = "".join("polygon([%s]);" % ",".join("[%.2f,%.2f]" % tuple(x) for x in B) for B in silhouettes(M, jeu, prises=prises)); re = f"offset({r})square([{W - 2 * r},{L - 2 * r}],center=true);"
+    return cad(f"linear_extrude({fond}){re}"), cad(f"translate([0,0,{fond + .05}])linear_extrude({h - .05})difference(){{{re}{p}}}")

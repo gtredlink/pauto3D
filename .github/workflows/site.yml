@@ -1,0 +1,100 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# À chaque envoi sur main : contrôle des fiches, fabrication des seules vues modifiées, essai du site dans Chrome, publication.
+name: Site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      tout:
+        description: Refabriquer toutes les vues (long)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    name: Contrôle et plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      vues: ${{ steps.plan.outputs.vues }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: gh-pages, path: publie }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y python3-numpy
+      - name: Cohérence des fiches
+        run: python3 outils/controle_fiches.py
+      - name: Vues à fabriquer
+        id: plan
+        run: |
+          v=$(python3 outils/ci.py plan publie ${{ inputs.tout && '--tout' || '' }})
+          echo "vues=$v" >> "$GITHUB_OUTPUT"; echo "À fabriquer : $v" >> "$GITHUB_STEP_SUMMARY"
+
+  vue:
+    name: ${{ matrix.vue }}
+    needs: plan
+    if: needs.plan.outputs.vues != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        vue: ${{ fromJSON(needs.plan.outputs.vues) }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y --no-install-recommends openscad python3-numpy
+      - name: Fabrication
+        env: { COEURS: 0-3, BUILD_WORKERS: 4, QT_QPA_PLATFORM: offscreen, VUE: "${{ matrix.vue }}" }
+        run: python3 build.py "$VUE"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: vue-${{ matrix.vue }}
+          path: web/models/${{ matrix.vue }}.glb.gz
+          if-no-files-found: error
+          retention-days: 3
+
+  site:
+    name: Essai et publication
+    needs: [plan, vue]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.vue.result == 'success' || needs.vue.result == 'skipped') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: gh-pages, path: publie }
+      - uses: actions/download-artifact@v8
+        if: needs.vue.result == 'success'
+        with: { pattern: vue-*, path: neufs, merge-multiple: true }
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y python3-numpy python3-pil
+      - name: Assemblage et vignettes
+        env: { COEURS: 0-3 }
+        run: |
+          mkdir -p neufs; python3 outils/ci.py monter publie neufs
+          python3 outils/vignettes.py | tee vignettes.txt; ! grep -q échecs vignettes.txt
+          python3 outils/ci.py site "$RUNNER_TEMP/essai/pauto3D"
+      - name: Parcours d'essai dans Chrome
+        env: { COEURS: 0-3, CHROME_LOGICIEL: 1 }
+        run: |
+          python3 -m http.server 8810 --bind 127.0.0.1 --directory "$RUNNER_TEMP/essai" > /dev/null 2>&1 &
+          sleep 1; mkdir -p captures; node outils/essai_site.mjs http://localhost:8810/pauto3D/ captures 9333
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: captures, path: captures, retention-days: 7 }
+      - name: Publication
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/essai/pauto3D"; git init -q -b gh-pages; git add -A
+          git -c user.name=gtredlink -c user.email=44167135+gtredlink@users.noreply.github.com commit -qm "Site du $(date +%F), sources ${GITHUB_SHA::7}"
+          git -c "http.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY.git" gh-pages

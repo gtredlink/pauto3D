@@ -1,0 +1,1320 @@
+{
+ "id": "hybride_epicycloidal",
+ "titre": "Hybride à train épicycloïdal : deux machines, sans embrayage ni démarreur",
+ "scad": "hybride_epicycloidal.scad",
+ "camera": [
+  0.86,
+  -0.66,
+  0.36
+ ],
+ "materiaux": {
+  "hybride_epicycloidal_thermique": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "hybride_epicycloidal_soleil": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "hybride_epicycloidal_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "hybride_epicycloidal_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.24
+  },
+  "hybride_epicycloidal_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "hybride_epicycloidal_tole": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "hybride_epicycloidal_aimant": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "hybride_epicycloidal_orange": {
+   "color": [
+    0.95,
+    0.36,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_epicycloidal_ctx": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.35
+  },
+  "hybride_epicycloidal_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_epicycloidal_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_epicycloidal_garniture": {
+   "color": [
+    0.24,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.1,
+   "roughness": 0.85
+  }
+ },
+ "sources": [
+  {
+   "titre": "Laboratoire national d'Oak Ridge, évaluation de véhicules 2017 : transmission à deux axes parallèles, stator 48 encoches, rotor 8 pôles (p. 17 à 19, figures regardées)",
+   "url": "https://www.energy.gov/sites/prod/files/2017/06/f34/edt087_burress_2017_o.pdf"
+  },
+  {
+   "titre": "Gears Magazine : liaisons du train épicycloïdal, lancement du moteur",
+   "url": "https://gearsmagazine.com/magazine/hybrid-gear-train-interaction-with-ice/"
+  },
+  {
+   "titre": "Motor Magazine, avril 2011 : liaisons du train",
+   "url": "https://www.motor.com/magazine/pdfs/042011_05.pdf"
+  },
+  {
+   "titre": "FenderBender : transmissions hybrides à axes parallèles, roue libre",
+   "url": "https://www.fenderbender.com/running-a-shop/operations/article/33029123/a-technical-look-at-parallel-axis-hybrid-transaxles"
+  },
+  {
+   "titre": "Forum technique : nombres de dents 78 / 23 / 30 et 53 / 65, rapports 2,834 et 10,838",
+   "url": "https://priuschat.com/goto/post?id=3542243"
+  },
+  {
+   "titre": "Procédure constructeur de vidange de transmission hybride (3,6 L)",
+   "url": "https://attachments.priuschat.com/attachment-files/2019/08/172241_Transaxle_Fluid.pdf"
+  },
+  {
+   "titre": "Procédure constructeur, bouchon de transmission hybride (50 Nm)",
+   "url": "https://attachments.priuschat.com/attachment-files/2016/11/116723_P510_HYBRID_TRANSMISSION_HYBRID_TRANSAXLE_FLUID__ADJUSTMENT_2013_MY_Prius_C_12_2012_-_.pdf"
+  },
+  {
+   "titre": "Notice de remorquage d'un véhicule hybride",
+   "url": "https://www.mazdausa.com/static/manuals/2026/cx-50/contents/68210100.html"
+  },
+  {
+   "titre": "Atelier spécialisé : remplacement de la machine 2",
+   "url": "https://artsautomotive.com/services/hybrid-transmission-repair/"
+  },
+  {
+   "titre": "Guide constructeur pour les secours : tensions, durée de décharge",
+   "url": "https://www.toyota.co.nz/globalassets/owners/vehicle-documents/emergency-response-guides/emergency_response_guide_er27z0e_1_web.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "train",
+   "num": 1,
+   "libelle": "Train épicycloïdal (non vendu seul)",
+   "vendable": false,
+   "precision": "Répartit la puissance du moteur thermique. Teintes de repérage : orange = moteur thermique et porte-satellites ; bleu = machine 1 et soleil ; vert = couronne, machine 2 et roues. Dentures représentées : soleil 30, satellites 23, couronne 78, courantes sur cette famille. Le couple du moteur se partage toujours ainsi : 28 % vers le soleil, 72 % vers la couronne. Régimes : soleil = 3,6 × porte-satellites − 2,6 × couronne",
+   "qte": "1 train : 1 soleil, 4 satellites, 1 couronne",
+   "position": "Dans l'axe du vilebrequin, entre l'amortisseur de torsion et la machine 1",
+   "conseil": "Aucun embrayage ni rapport à passer : c'est le régime de la machine 1 qui fait varier la démultiplication. Voiture arrêtée, la couronne est bloquée : pour lancer le moteur à 1 000 tr/min, la machine 1 tourne à 3 600 tr/min. En électrique, le porte-satellites est arrêté et la machine 1 tourne à vide, en sens inverse. Marche arrière : la machine 2 tourne à l'envers, il n'y a pas de pignon inverseur. Denture ou roulement bruyant : contrôler l'huile, puis échange de la transmission.",
+   "associees": [
+    "machine1",
+    "machine2",
+    "amortisseur",
+    "transmission",
+    "pignons"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_soleil();",
+     "mat": "hybride_epicycloidal_soleil",
+     "label": "Soleil, 30 dents : relié à la machine 1",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_porte();",
+     "mat": "hybride_epicycloidal_thermique",
+     "label": "Porte-satellites et arbre d'entrée : reliés au moteur thermique",
+     "explode": [
+      0,
+      -200,
+      0
+     ]
+    },
+    {
+     "call": "hep_flasque();",
+     "mat": "hybride_epicycloidal_thermique",
+     "label": "Flasque du porte-satellites",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_satellites();",
+     "mat": "acier_poli",
+     "label": "Satellites, 23 dents (4)",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_aiguilles();",
+     "mat": "acier",
+     "label": "Satellites, 23 dents (4)",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_couronne();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Couronne, 78 dents intérieures : reliée aux roues",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_butees();",
+     "mat": "coussinet",
+     "label": "Butées axiales",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_loupe_soleil();",
+     "mat": "hybride_epicycloidal_soleil",
+     "label": "Détail agrandi deux fois : soleil (machine 1)",
+     "explode": [
+      -60,
+      -390,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_loupe_porte();",
+     "mat": "hybride_epicycloidal_thermique",
+     "label": "Détail agrandi deux fois : porte-satellites (moteur thermique)",
+     "explode": [
+      -60,
+      -390,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_loupe_satellites();",
+     "mat": "acier_poli",
+     "label": "Détail agrandi deux fois : satellites",
+     "explode": [
+      -60,
+      -390,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_loupe_couronne();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Détail agrandi deux fois : couronne (roues et machine 2)",
+     "explode": [
+      -60,
+      -390,
+      60
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_loupe_sortie();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Détail agrandi deux fois : couronne (roues et machine 2)",
+     "explode": [
+      -60,
+      -390,
+      60
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "amortisseur",
+   "num": 2,
+   "libelle": "Amortisseur de torsion, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Amortisseur complet avec limiteur de couple",
+    "Disque amortisseur seul",
+    "Vis de fixation"
+   ],
+   "precision": "Ressemble à un disque d'embrayage, mais ne débraye pas : ses ressorts filtrent les à-coups du moteur thermique, et le limiteur glisse si le couple dépasse le tarage. Diamètre et cannelures propres au véhicule. Variante montrée : roue libre qui empêche le vilebrequin de tourner à l'envers, pour que les deux machines tractent ensemble (certains rechargeables)",
+   "qte": "1",
+   "position": "Vissé sur le volant moteur, dans la cloche de la transmission",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "conseil": "Cliquetis métallique ou secousse au démarrage et à l'arrêt du moteur thermique : contrôler d'abord les ratés d'allumage, qui détruisent les ressorts, puis l'amortisseur. Transmission à déposer. Au remplacement : garnitures sans graisse ni huile, centrage sur les cannelures, vis au couple du constructeur.",
+   "associees": [
+    "train",
+    "joints",
+    "volant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_amortisseur();",
+     "mat": "acier",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -370,
+      0
+     ]
+    },
+    {
+     "call": "hep_amortisseur_moyeu();",
+     "mat": "hybride_epicycloidal_thermique",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -370,
+      0
+     ]
+    },
+    {
+     "call": "hep_amortisseur_ressorts();",
+     "mat": "acier_noir",
+     "label": "Disque amortisseur",
+     "explode": [
+      0,
+      -370,
+      0
+     ]
+    },
+    {
+     "call": "hep_garniture();",
+     "mat": "hybride_epicycloidal_garniture",
+     "label": "Garnitures du limiteur de couple",
+     "explode": [
+      0,
+      -470,
+      0
+     ]
+    },
+    {
+     "call": "hep_limiteur();",
+     "mat": "acier",
+     "label": "Limiteur de couple",
+     "explode": [
+      0,
+      -470,
+      0
+     ]
+    },
+    {
+     "call": "hep_limiteur_vis();",
+     "mat": "acier_noir",
+     "label": "Limiteur de couple",
+     "explode": [
+      0,
+      -470,
+      0
+     ]
+    },
+    {
+     "call": "hep_roue_libre();",
+     "mat": "acier_poli",
+     "label": "Roue libre, selon version",
+     "explode": [
+      0,
+      -290,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "machine1",
+   "num": 3,
+   "libelle": "Machine électrique 1 : génératrice et démarreur (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Synchrone à aimants permanents, triphasée. Elle lance le moteur thermique, produit le courant pour la batterie et la machine 2, et règle le régime du moteur. Elle remplace le démarreur et l'alternateur. Représentée : bobinage concentré, une bobine par dent ; le nombre de dents varie selon le modèle",
+   "qte": "1",
+   "position": "Dans l'axe du vilebrequin, du côté opposé au moteur thermique ; rotor cannelé sur le soleil",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne démarre pas : lire les défauts, contrôler la batterie de traction, le résolveur et l'isolement des trois phases avant de condamner la transmission. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "associees": [
+    "train",
+    "cables",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_m1_arbre();",
+     "mat": "hybride_epicycloidal_soleil",
+     "label": "Rotor de la machine 1",
+     "explode": [
+      0,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "hep_m1_rotor();",
+     "mat": "hybride_epicycloidal_tole",
+     "label": "Rotor de la machine 1",
+     "explode": [
+      0,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "hep_m1_aimants();",
+     "mat": "hybride_epicycloidal_aimant",
+     "label": "Rotor de la machine 1",
+     "explode": [
+      0,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "hep_m_roulements(HEP_V);",
+     "mat": "acier_poli",
+     "label": "Rotor de la machine 1",
+     "explode": [
+      0,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "hep_resolveur(HEP_V);",
+     "mat": "acier",
+     "label": "Capteur de position (résolveur) de la machine 1",
+     "explode": [
+      0,
+      245,
+      0
+     ]
+    },
+    {
+     "call": "hep_resolveur_bobines(HEP_V);",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Capteur de position (résolveur) de la machine 1",
+     "explode": [
+      0,
+      245,
+      0
+     ]
+    },
+    {
+     "call": "hep_m1_toles();",
+     "mat": "hybride_epicycloidal_tole",
+     "label": "Stator de la machine 1",
+     "explode": [
+      0,
+      320,
+      0
+     ]
+    },
+    {
+     "call": "hep_m1_bobines();",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Stator de la machine 1",
+     "explode": [
+      0,
+      320,
+      0
+     ]
+    },
+    {
+     "call": "hep_phases(HEP_B1, 72);",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Stator de la machine 1",
+     "explode": [
+      0,
+      320,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machine2",
+   "num": 4,
+   "libelle": "Machine électrique 2 : traction et récupération (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Synchrone à aimants permanents : entraîne les roues, seule ou avec le moteur thermique, et freine la voiture en rechargeant la batterie. Ordre de grandeur : 50 à 60 kW et 160 à 210 Nm sur une compacte, jusqu'à 17 000 tr/min. Représentée : stator à 48 encoches et bobinage en épingles, rotor à 8 pôles de 3 aimants",
+   "qte": "1",
+   "position": "Sur un axe parallèle, au-dessus et en arrière du train épicycloïdal",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Quelques ateliers spécialisés remplacent la machine seule ; le plus souvent, c'est la transmission qui est échangée.",
+   "associees": [
+    "pignons",
+    "cables",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_m2_arbre();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Rotor de la machine 2",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "hep_m2_rotor();",
+     "mat": "hybride_epicycloidal_tole",
+     "label": "Rotor de la machine 2",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "hep_m2_aimants();",
+     "mat": "hybride_epicycloidal_aimant",
+     "label": "Rotor de la machine 2",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "hep_m_roulements(HEP_2);",
+     "mat": "acier_poli",
+     "label": "Rotor de la machine 2",
+     "explode": [
+      0,
+      150,
+      0
+     ]
+    },
+    {
+     "call": "hep_resolveur(HEP_2);",
+     "mat": "acier",
+     "label": "Capteur de position (résolveur) de la machine 2",
+     "explode": [
+      0,
+      225,
+      0
+     ]
+    },
+    {
+     "call": "hep_resolveur_bobines(HEP_2);",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Capteur de position (résolveur) de la machine 2",
+     "explode": [
+      0,
+      225,
+      0
+     ]
+    },
+    {
+     "call": "hep_m2_toles();",
+     "mat": "hybride_epicycloidal_tole",
+     "label": "Stator de la machine 2",
+     "explode": [
+      0,
+      300,
+      0
+     ]
+    },
+    {
+     "call": "hep_m2_bobines();",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Stator de la machine 2",
+     "explode": [
+      0,
+      300,
+      0
+     ]
+    },
+    {
+     "call": "hep_phases(HEP_B2, 96);",
+     "mat": "hybride_epicycloidal_cuivre",
+     "label": "Stator de la machine 2",
+     "explode": [
+      0,
+      300,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pignons",
+   "num": 5,
+   "libelle": "Pignons, arbre intermédiaire et différentiel (non vendus seuls)",
+   "vendable": false,
+   "precision": "Réunissent les deux chemins vers les roues sur une seule roue de 53 dents. Démultiplication représentée jusqu'aux roues : 2,83 depuis la couronne du train, 10,84 depuis la machine 2. Sur des générations plus anciennes : chaîne, ou second train épicycloïdal pour réduire la machine 2",
+   "qte": "1 jeu",
+   "position": "Entre le train épicycloïdal et les arbres de transmission",
+   "conseil": "Présents pour la compréhension. Ronflement qui suit la vitesse de la voiture : contrôler d'abord les roulements de roue et les pneus, puis l'aspect de l'huile. Particules métalliques dans l'huile : diagnostic de la transmission avant tout échange.",
+   "associees": [
+    "train",
+    "machine2",
+    "transmission",
+    "huile",
+    "verrou"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_sortie();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Roue de sortie, 65 dents, solidaire de la couronne",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_sortie_moyeu();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Roue de sortie, 65 dents, solidaire de la couronne",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_roulement_couronne();",
+     "mat": "acier_poli",
+     "label": "Roulement de la roue de sortie",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "hep_inter_roue();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Arbre intermédiaire : roue de 53 dents, pignon de 21",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_inter_arbre();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Arbre intermédiaire : roue de 53 dents, pignon de 21",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_attaque();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Arbre intermédiaire : roue de 53 dents, pignon de 21",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_pignon2();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Pignon de la machine 2, 17 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_pignon2_arbre();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Pignon de la machine 2, 17 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_roulements();",
+     "mat": "acier_poli",
+     "label": "Roulements d'arbres",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_diff_couronne();",
+     "mat": "hybride_epicycloidal_roues",
+     "label": "Différentiel, couronne de 73 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_diff_boitier();",
+     "mat": "fonte_usinee",
+     "label": "Différentiel, couronne de 73 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_diff_vis();",
+     "mat": "acier_noir",
+     "label": "Différentiel, couronne de 73 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_diff_pignons();",
+     "mat": "acier",
+     "label": "Différentiel, couronne de 73 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "hep_diff_roulements();",
+     "mat": "acier_poli",
+     "label": "Différentiel, couronne de 73 dents",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transmission",
+   "num": 6,
+   "libelle": "Transmission hybride complète",
+   "vendable": true,
+   "sous_familles": [
+    "Transmission neuve",
+    "Transmission reconditionnée en échange standard",
+    "Transmission d'occasion contrôlée"
+   ],
+   "precision": "Ensemble échangé en bloc : carters, train épicycloïdal, deux machines, pignons et différentiel. Environ 80 kg pour une compacte. Ni embrayage, ni convertisseur de couple, ni démarreur, ni alternateur. Carters représentés translucides (non vendus seuls)",
+   "qte": "1",
+   "position": "Compartiment moteur, côté gauche du moteur thermique",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis : l'onduleur et le calculateur sont appairés. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage des résolveurs au diagnostic si le constructeur le demande.",
+   "associees": [
+    "train",
+    "machine1",
+    "machine2",
+    "pignons",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_cloche();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Carter côté moteur thermique",
+     "explode": [
+      0,
+      30,
+      -420
+     ]
+    },
+    {
+     "call": "hep_carter();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      290,
+      -420
+     ]
+    },
+    {
+     "call": "hep_bossages();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      290,
+      -420
+     ]
+    },
+    {
+     "call": "hep_verrou_bossage();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      290,
+      -420
+     ]
+    },
+    {
+     "call": "hep_bossage_bornes();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      290,
+      -420
+     ]
+    },
+    {
+     "call": "hep_fond();",
+     "mat": "hybride_epicycloidal_carter",
+     "label": "Couvercle d'extrémité",
+     "explode": [
+      0,
+      480,
+      -420
+     ]
+    },
+    {
+     "call": "hep_vis_carters();",
+     "mat": "acier",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      290,
+      -420
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 7,
+   "libelle": "Pompe à huile, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe mécanique (rotors, couvercle)",
+    "Pompe électrique auxiliaire (selon version)"
+   ],
+   "precision": "Envoie l'huile aux pignons, aux roulements et aux deux machines qu'elle refroidit. Représentée : pompe à rotors trochoïdaux, menée par l'arbre d'entrée à travers le soleil creux et le rotor de la machine 1. En roulage électrique, moteur thermique arrêté, elle ne tourne pas : graissage par barbotage, avec une pompe électrique auxiliaire sur certaines versions",
+   "qte": "1",
+   "position": "Sur le couvercle d'extrémité, en bout de la machine 1",
+   "canal": "Réseau constructeur",
+   "conseil": "Surchauffe d'une machine au diagnostic : contrôler le niveau et l'état de l'huile, puis la pompe et l'échangeur. Joints neufs et rotors huilés au remontage.",
+   "associees": [
+    "huile",
+    "machine1",
+    "machine2"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_pompe_int();",
+     "mat": "acier_poli",
+     "label": "Rotors de pompe",
+     "explode": [
+      0,
+      560,
+      -420
+     ]
+    },
+    {
+     "call": "hep_pompe_ext();",
+     "mat": "acier",
+     "label": "Rotors de pompe",
+     "explode": [
+      0,
+      560,
+      -420
+     ]
+    },
+    {
+     "call": "hep_pompe_couvercle();",
+     "mat": "alu_fonderie",
+     "label": "Couvercle de pompe",
+     "explode": [
+      0,
+      620,
+      -420
+     ]
+    },
+    {
+     "call": "hep_pompe_vis();",
+     "mat": "acier",
+     "label": "Couvercle de pompe",
+     "explode": [
+      0,
+      620,
+      -420
+     ]
+    },
+    {
+     "call": "hep_pompe_arbre();",
+     "mat": "hybride_epicycloidal_thermique",
+     "label": "Arbre de commande de pompe",
+     "explode": [
+      0,
+      560,
+      -420
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 8,
+   "libelle": "Joint spi, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Joint d'arbre d'entrée",
+    "Joint de sortie droite",
+    "Joint de sortie gauche",
+    "Joint de couvercle ou pâte d'étanchéité"
+   ],
+   "precision": "Bagues à lèvre de l'arbre d'entrée et des deux sorties de différentiel ; plan de joint à la pâte ou à joint selon le constructeur. Dimensions propres à la transmission",
+   "qte": "3 bagues + 1 plan de joint",
+   "position": "Arbre d'entrée, sorties vers les arbres de transmission, plans de carter",
+   "canal": "Réseau constructeur ; rechange indépendante pour les joints de sortie",
+   "conseil": "Joint de sortie neuf à chaque dépose d'arbre de transmission. Fuite à l'arbre d'entrée : l'huile gagne les garnitures du limiteur, à remplacer aussi. Lèvre graissée, bague posée à l'outil, sans marquer la portée.",
+   "associees": [
+    "amortisseur",
+    "huile",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_joint_entree();",
+     "mat": "caoutchouc",
+     "label": "Joint d'arbre d'entrée",
+     "explode": [
+      0,
+      -60,
+      -420
+     ]
+    },
+    {
+     "call": "hep_joint_droit();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie droite",
+     "explode": [
+      0,
+      -40,
+      -420
+     ]
+    },
+    {
+     "call": "hep_joint_gauche();",
+     "mat": "caoutchouc",
+     "label": "Joint de sortie gauche",
+     "explode": [
+      0,
+      400,
+      -420
+     ]
+    },
+    {
+     "call": "hep_joints_plan();",
+     "mat": "moteur_electrique_joint",
+     "label": "Joint de couvercle d'extrémité",
+     "explode": [
+      0,
+      390,
+      -420
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verrou",
+   "num": 9,
+   "libelle": "Actionneur de verrou de stationnement",
+   "vendable": true,
+   "sous_familles": [
+    "Actionneur électrique avec capteur de position",
+    "Commande par câble (selon version)"
+   ],
+   "precision": "Bloque la roue dentée solidaire de la couronne du train, donc les roues motrices, en position P. Représenté dégagé, commande simplifiée",
+   "qte": "1",
+   "position": "Sur le carter principal, au droit de la roue de sortie",
+   "canal": "Réseau constructeur",
+   "conseil": "Position P refusée ou message de verrou : contrôler d'abord la tension de la batterie 12 V, le relais et les connecteurs, puis l'actionneur. Véhicule calé avant dépose : les roues avant deviennent libres. Apprentissage au diagnostic.",
+   "associees": [
+    "pignons",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_verrou();",
+     "mat": "plastique_noir",
+     "label": "Actionneur",
+     "explode": [
+      190,
+      290,
+      -360
+     ]
+    },
+    {
+     "call": "hep_verrou_poussoir();",
+     "mat": "acier",
+     "label": "Poussoir de verrou",
+     "explode": [
+      90,
+      290,
+      -390
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 10,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Onduleur → machine 1",
+    "Onduleur → machine 2"
+   ],
+   "precision": "Trois phases par machine, câbles orange vers l'onduleur double. Tension élevée jusqu'à 600 ou 650 V selon le modèle. Modèle représenté : onduleur séparé ; sur d'autres véhicules, il est posé sur la transmission et relié par barres",
+   "qte": "2 jeux de 3 phases",
+   "position": "Du dessus de la transmission à l'onduleur",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "associees": [
+    "machine1",
+    "machine2"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_connecteur(HEP_B1);",
+     "mat": "plastique_noir",
+     "label": "Câbles de phases de la machine 1",
+     "explode": [
+      0,
+      320,
+      60
+     ]
+    },
+    {
+     "call": "hep_cables(HEP_B1, 70);",
+     "mat": "hybride_epicycloidal_orange",
+     "label": "Câbles de phases de la machine 1",
+     "explode": [
+      0,
+      320,
+      60
+     ]
+    },
+    {
+     "call": "hep_connecteur(HEP_B2);",
+     "mat": "plastique_noir",
+     "label": "Câbles de phases de la machine 2",
+     "explode": [
+      0,
+      300,
+      60
+     ]
+    },
+    {
+     "call": "hep_cables(HEP_B2, 60);",
+     "mat": "hybride_epicycloidal_orange",
+     "label": "Câbles de phases de la machine 2",
+     "explode": [
+      0,
+      300,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 11,
+   "libelle": "Huile de transaxe hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Huile de transmission automatique à la référence du constructeur",
+    "Rondelles de bouchons (à remplacer)"
+   ],
+   "precision": "Lubrifie le train épicycloïdal et refroidit les deux machines électriques ; à la référence exacte du constructeur, car elle est au contact des bobinages. Ordre de grandeur : 3,5 à 4 L pour une compacte",
+   "qte": "3 à 4 bidons de 1 L",
+   "position": "Dans la transmission ; circuit séparé de l'huile moteur",
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "conseil": "Jamais une huile de boîte générique. Vidange par le bas, remplissage jusqu'au débordement de l'orifice, véhicule à plat, puis contrôle après un court essai. Huile noire ou odeur de brûlé : contrôler l'isolement des machines.",
+   "associees": [
+    "bouchons",
+    "pompe",
+    "transmission"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_huile();",
+     "mat": "hybride_epicycloidal_bidon",
+     "label": "Bidon de 1 L",
+     "explode": [
+      80,
+      660,
+      -400
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon de 1 L",
+     "explode": [
+      80,
+      660,
+      -400
+     ],
+     "variante": true
+    },
+    {
+     "call": "hep_huile_etiquette();",
+     "mat": "hybride_epicycloidal_etiquette",
+     "label": "Bidon de 1 L",
+     "explode": [
+      80,
+      660,
+      -400
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "bouchons",
+   "num": 12,
+   "libelle": "Bouchon de vidange, transmission hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Bouchon de vidange",
+    "Bouchon de remplissage et de niveau",
+    "Rondelle d'étanchéité"
+   ],
+   "precision": "Bouchons à six-pans creux de 10 mm le plus souvent, avec rondelle à usage unique. Représentés : vidange sous le différentiel, remplissage sur la face arrière",
+   "qte": "2 + 2 rondelles",
+   "position": "Carter principal",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Ouvrir le bouchon de remplissage avant de vidanger : s'il est grippé, la transmission ne reste pas vide. Rondelles neuves. Ordre de grandeur du serrage : 40 à 50 Nm, à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "huile",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_bouchons();",
+     "mat": "acier",
+     "label": "Bouchons de vidange et de remplissage",
+     "explode": [
+      0,
+      290,
+      -480
+     ]
+    },
+    {
+     "call": "hep_bouchons_joints();",
+     "mat": "joint_metal",
+     "label": "Rondelles d'étanchéité",
+     "explode": [
+      0,
+      290,
+      -450
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volant",
+   "num": 13,
+   "libelle": "Volant et vilebrequin du moteur thermique (contexte)",
+   "vendable": false,
+   "precision": "Volant sans couronne de démarreur : la machine 1 lance le moteur",
+   "position": "Bout de vilebrequin, côté transmission",
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_volant();",
+     "mat": "hybride_epicycloidal_ctx",
+     "label": "Volant et vilebrequin du moteur thermique",
+     "explode": [
+      0,
+      -560,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cardans",
+   "num": 14,
+   "libelle": "Arbres de transmission (contexte)",
+   "vendable": false,
+   "precision": "Départs des arbres gauche et droit vers les roues avant",
+   "position": "Sorties du différentiel",
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hep_cardans();",
+     "mat": "hybride_epicycloidal_ctx",
+     "label": "Départs des arbres de transmission",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

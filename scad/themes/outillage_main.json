@@ -1,0 +1,2187 @@
+{
+ "id": "outillage_main",
+ "titre": "Outils à main et servante",
+ "scad": "outillage_main.scad",
+ "camera": [
+  0.74,
+  0.1,
+  0.62
+ ],
+ "materiaux": {
+  "outillage_main_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_main_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_main_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_main_forge": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.8,
+   "roughness": 0.4
+  },
+  "outillage_main_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.34
+  },
+  "outillage_main_rochet": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_main_grip": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_main_mousse_noire": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0.0,
+   "roughness": 0.85
+  },
+  "outillage_main_mousse_rouge": {
+   "color": [
+    0.5,
+    0.015,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "outillage_main_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_main_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "outillage_main_manche_rouge": {
+   "color": [
+    0.5,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32
+  },
+  "outillage_main_manche_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.38
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32
+  },
+  "outillage_main_manche_jaune": {
+   "color": [
+    0.84,
+    0.5,
+    0.008
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32
+  },
+  "outillage_main_manche_vert": {
+   "color": [
+    0.02,
+    0.3,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32
+  },
+  "outillage_main_gaine_bleue": {
+   "color": [
+    0.012,
+    0.11,
+    0.38
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "outillage_main_gaine_verte": {
+   "color": [
+    0.02,
+    0.3,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "outillage_main_bois": {
+   "color": [
+    0.62,
+    0.38,
+    0.18
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "outillage_main_embout_mou": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "outillage_main_embout_dur": {
+   "color": [
+    0.88,
+    0.83,
+    0.68
+   ],
+   "metalness": 0.0,
+   "roughness": 0.4
+  },
+  "outillage_main_tole_bleue": {
+   "color": [
+    0.012,
+    0.1,
+    0.33
+   ],
+   "metalness": 0.1,
+   "roughness": 0.34
+  },
+  "outillage_main_tole_grise": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0.5,
+   "roughness": 0.4
+  },
+  "outillage_main_roue": {
+   "color": [
+    0.09,
+    0.092,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "outillage_main_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  }
+ },
+ "pieces": [
+  {
+   "id": "servante",
+   "libelle": "Servante d'atelier",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Servante de 5 à 8 tiroirs, vide",
+    "Servante équipée d'une composition d'outils",
+    "Coffre à tiroirs à poser",
+    "Desserte à plateaux"
+   ],
+   "precision": "Meuble roulant à tiroirs qui suit le mécanicien autour du véhicule. Représentée à l'échelle 1/3 : 7 tiroirs, environ 680 × 450 × 1 000 mm, roulettes de 125 mm, deux fixes et deux pivotantes à frein. Charge admise selon le modèle : de 15 à 45 kg par tiroir. Beaucoup de servantes ne laissent ouvrir qu'un tiroir à la fois, pour ne pas basculer ; ils sont dessinés tous ouverts pour montrer le rangement",
+   "qte": "1 par mécanicien",
+   "position": "À côté du véhicule, sur un sol plat",
+   "conseil": "Outils lourds dans les tiroirs du bas. Fermer les tiroirs et la serrure avant de déplacer la servante, freiner les roulettes pendant le travail. À contrôler : glissières qui accrochent, roulettes usées ou bloquées, serrure et système d'antibasculement.",
+   "associees": [
+    "mousses",
+    "cles_mixtes",
+    "cliquet"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "ancre": [
+    -235,
+    0,
+    250
+   ],
+   "geo": [
+    {
+     "call": "oma_servante_caisson();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      -58.0,
+      0.0,
+      0.0
+     ],
+     "label": "Caisson en tôle d'acier"
+    },
+    {
+     "call": "oma_servante_plateau();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      -58.0,
+      0.0,
+      52.0
+     ],
+     "label": "Plateau à rebord"
+    },
+    {
+     "call": "oma_servante_facade0();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_prise0();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_bac0();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere0();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -43.0,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_fond0();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_mousse0();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_outils0();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 1 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_facade1();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_prise1();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_bac1();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere1();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -38.8,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_fond1();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_mousse1();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_outils1();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -19.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 2 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_facade2();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_prise2();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_bac2();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere2();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -34.5,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_fond2();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_mousse2();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_outils2();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 3 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_facade3();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      -2.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 4 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_prise3();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -2.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 4 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_bac3();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      -2.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 4 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere3();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -30.2,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_facade4();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 5 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_prise4();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 5 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_bac4();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      6.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 5 (petit outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere4();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -26.0,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_facade5();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      14.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 6 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_prise5();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      14.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 6 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_bac5();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      14.5,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 6 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere5();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -21.8,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_facade6();",
+     "mat": "outillage_main_tole_bleue",
+     "explode": [
+      23.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 7 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_prise6();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      23.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 7 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_bac6();",
+     "mat": "outillage_main_tole_grise",
+     "explode": [
+      23.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiroir 7 (gros outillage)"
+    },
+    {
+     "call": "oma_servante_glissiere6();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -17.5,
+      0.0,
+      0.0
+     ],
+     "label": "Glissières à billes"
+    },
+    {
+     "call": "oma_servante_serrure();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -58.0,
+      0.0,
+      0.0
+     ],
+     "label": "Caisson en tôle d'acier"
+    },
+    {
+     "call": "oma_servante_poignee();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      -58.0,
+      26.0,
+      0.0
+     ],
+     "label": "Poignée de poussée"
+    },
+    {
+     "call": "oma_servante_roues();",
+     "mat": "outillage_main_roue",
+     "explode": [
+      -58.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulettes de 125 mm"
+    },
+    {
+     "call": "oma_servante_chapes();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      -58.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulettes de 125 mm"
+    }
+   ]
+  },
+  {
+   "id": "mousses",
+   "libelle": "Modules de mousse à deux couleurs",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Module d'un tiers de tiroir",
+    "Module de deux tiers de tiroir",
+    "Module de tiroir complet",
+    "Mousse à découper soi-même"
+   ],
+   "precision": "Chaque outil a son logement découpé dans la mousse noire. Le fond rouge apparaît dès qu'un outil manque : un coup d'œil suffit pour l'inventaire en fin d'intervention. Les encoches rondes laissent passer les doigts",
+   "qte": "Selon la composition de la servante",
+   "position": "Tiroirs de la servante",
+   "conseil": "Un logement vide avant de rendre le véhicule : chercher l'outil, il est peut-être resté dans le compartiment moteur. Choisir le module à la cote du tiroir, les formats changent d'un fabricant à l'autre. Une mousse gonflée ou déchirée par l'huile et les solvants se remplace.",
+   "associees": [
+    "servante"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "ancre": [
+    262,
+    384,
+    30
+   ],
+   "geo": [
+    {
+     "call": "oma_cles_fond();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de mousse : clés mixtes"
+    },
+    {
+     "call": "oma_cles_dessus();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : clés mixtes"
+    },
+    {
+     "call": "oma_cles_cotes();",
+     "mat": "outillage_main_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : clés mixtes"
+    },
+    {
+     "call": "oma_cliquets_fond();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de mousse : cliquets et douilles"
+    },
+    {
+     "call": "oma_cliquets_dessus();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : cliquets et douilles"
+    },
+    {
+     "call": "oma_cliquets_cotes();",
+     "mat": "outillage_main_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : cliquets et douilles"
+    },
+    {
+     "call": "oma_tournevis_fond();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de mousse : tournevis et embouts"
+    },
+    {
+     "call": "oma_tournevis_dessus();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : tournevis et embouts"
+    },
+    {
+     "call": "oma_tournevis_cotes();",
+     "mat": "outillage_main_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : tournevis et embouts"
+    },
+    {
+     "call": "oma_pinces_fond();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de mousse : pinces"
+    },
+    {
+     "call": "oma_pinces_dessus();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : pinces"
+    },
+    {
+     "call": "oma_frappe_fond();",
+     "mat": "outillage_main_mousse_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de mousse : frappe et chasse-goupilles"
+    },
+    {
+     "call": "oma_frappe_dessus();",
+     "mat": "outillage_main_mousse_noire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : frappe et chasse-goupilles"
+    },
+    {
+     "call": "oma_frappe_cotes();",
+     "mat": "outillage_main_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Module de mousse : frappe et chasse-goupilles"
+    }
+   ]
+  },
+  {
+   "id": "cles_mixtes",
+   "libelle": "Clés mixtes",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Clé mixte à œil coudé de 15°",
+    "Clé mixte à cliquet",
+    "Clé mixte longue ou courte",
+    "Clé à œil contrecoudée",
+    "Clé plate double",
+    "Clé à tuyauter (raccords de frein)"
+   ],
+   "precision": "Une fourche et un œil de même cote. L'œil à 12 pans entoure l'écrou et transmet l'effort ; la fourche sert à approcher ou à passer par le côté. La fourche est inclinée de 15° : retourner la clé donne une nouvelle prise quand la place manque. Cotes représentées : 8, 10, 13, 15, 17 et 19 mm ; une clé de 13 mm mesure en général de 160 à 180 mm. L'ouverture est un peu plus grande que la cote : de 17,05 à 17,30 mm pour une clé de 17 (ISO 691)",
+   "qte": "1 jeu par mécanicien, de 8 à 19 mm au minimum",
+   "position": "Module « clés mixtes » de la servante",
+   "conseil": "Débloquer et serrer avec l'œil, jamais avec la fourche seule sur un écrou dur. Tirer la clé vers soi plutôt que la pousser. Ne pas la rallonger avec un tube. À remplacer : fourche ouverte ou becs marqués, œil arrondi. Un raccord de tuyau de frein demande une clé à tuyauter, qui prend plus de pans.",
+   "associees": [
+    "cliquet",
+    "douilles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "ancre": [
+    150,
+    -423,
+    24
+   ],
+   "geo": [
+    {
+     "call": "oma_cles_cle8();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Clé mixte de 8 mm"
+    },
+    {
+     "call": "oma_cles_cle10();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      83.0
+     ],
+     "label": "Clé mixte de 10 mm"
+    },
+    {
+     "call": "oma_cles_cle13();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Clé mixte de 13 mm"
+    },
+    {
+     "call": "oma_cles_cle15();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      101.0
+     ],
+     "label": "Clé mixte de 15 mm"
+    },
+    {
+     "call": "oma_cles_cle17();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      110.0
+     ],
+     "label": "Clé mixte de 17 mm"
+    },
+    {
+     "call": "oma_cles_cle19();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      119.0
+     ],
+     "label": "Clé mixte de 19 mm"
+    }
+   ]
+  },
+  {
+   "id": "cliquet",
+   "libelle": "Cliquets réversibles",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cliquet 1/4 pouce",
+    "Cliquet 3/8 pouce",
+    "Cliquet 1/2 pouce",
+    "Cliquet à tête articulée",
+    "Cliquet à manche télescopique",
+    "Kit de réparation (roue, rochet, ressorts)"
+   ],
+   "precision": "Fait tourner la douille dans un sens et revient à vide dans l'autre. À l'intérieur, un rochet denté poussé par un ressort engrène sur une roue de 72 dents : une dent tous les 5°, le débattement minimal dans un endroit étroit. Le levier fait basculer le rochet pour changer de sens. Une bille à ressort retient la douille sur le carré. Trois carrés courants : 1/4, 3/8 et 1/2 pouce, notés 6,3, 10 et 12,5 mm dans la norme ISO 1174",
+   "qte": "1 de chaque carré",
+   "position": "Module « cliquets et douilles » de la servante",
+   "conseil": "Le cliquet sert à dévisser et à approcher : le serrage final se fait à la clé dynamométrique, présentée dans la vue « Serrage ». Pour un blocage dur, prendre une barre articulée et non un tube sur le manche. Dents qui sautent, jeu ou inverseur dur : nettoyer, graisser légèrement ou poser le kit de réparation. Un rochet qui lâche en plein effort blesse la main.",
+   "associees": [
+    "douilles",
+    "rallonges"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "ancre": [
+    -70,
+    -336,
+    45
+   ],
+   "geo": [
+    {
+     "call": "oma_cliquets_c2_acier();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Cliquet carré 1/2 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c2_plaque();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Cliquet carré 1/2 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c2_manche();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Cliquet carré 1/2 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c8_acier();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Cliquet carré 3/8 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c8_plaque();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Cliquet carré 3/8 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c8_manche();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Cliquet carré 3/8 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c4_acier();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Cliquet carré 1/4 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c4_plaque();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Cliquet carré 1/4 pouce (72 dents)"
+    },
+    {
+     "call": "oma_cliquets_c4_manche();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Cliquet carré 1/4 pouce (72 dents)"
+    },
+    {
+     "call": "oma_agrandi_g_inverseur();",
+     "mat": "outillage_main_rochet",
+     "explode": [
+      0.0,
+      0.0,
+      22.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : levier inverseur",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_corps();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : tête",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_ressort();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : ressort",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_rochet();",
+     "mat": "outillage_main_rochet",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : rochet denté",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_roue();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      210.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : roue de 72 dents et carré",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_plaque();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      300.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : plaque de fermeture",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_anneau();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      328.0
+     ],
+     "label": "Mécanisme du cliquet (agrandi 3 fois) : anneau d'arrêt",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "douilles",
+   "libelle": "Douilles à main",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Douille 6 pans",
+    "Douille 12 pans",
+    "Douille longue",
+    "Douille Torx femelle (E)",
+    "Douille à embout (six pans, Torx, XZN)",
+    "Douille à bougie"
+   ],
+   "precision": "Coiffent la tête de vis ou l'écrou ; le carré reçoit le cliquet. La douille 6 pans appuie largement sur les flancs et abîme moins les têtes serrées ; la 12 pans s'engage tous les 30°. Rangées représentées, ouverture vers le haut : carré 1/2 de 13 à 24 mm, carré 3/8 de 10 à 17 mm, carré 1/4 de 5 à 12 mm. Encombrement : environ 19 mm de diamètre pour une douille de 13, 27 mm pour une douille de 19",
+   "qte": "1 coffret par carré",
+   "position": "Module « cliquets et douilles » de la servante",
+   "conseil": "Choisir la cote exacte : un pouce pris pour un millimètre arrondit la tête. Jamais de douille chromée sur une clé à chocs : elle peut éclater, il faut une douille à chocs. À remplacer : pans arrondis, fissure, chrome qui s'écaille.",
+   "associees": [
+    "cliquet",
+    "rallonges"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "ancre": [
+    209,
+    -264,
+    45
+   ],
+   "geo": [
+    {
+     "call": "oma_cliquets_d2();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      58.0
+     ],
+     "label": "Douilles 6 pans, carré 1/2 pouce"
+    },
+    {
+     "call": "oma_cliquets_d8();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      66.0
+     ],
+     "label": "Douilles 6 pans, carré 3/8 pouce"
+    },
+    {
+     "call": "oma_cliquets_d4();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Douilles 6 pans, carré 1/4 pouce"
+    }
+   ]
+  },
+  {
+   "id": "rallonges",
+   "libelle": "Rallonge et cardan",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Rallonge de 50 à 250 mm",
+    "Rallonge à carré incliné",
+    "Cardan",
+    "Adaptateur de carré (3/8 vers 1/2, 1/2 vers 3/8)",
+    "Poignée coulissante"
+   ],
+   "precision": "La rallonge éloigne le cliquet de la vis ; le cardan permet de travailler de biais quand l'axe est masqué. Représentés en carré 1/2 pouce : rallonge de 125 mm et cardan",
+   "qte": "1 jeu par carré",
+   "position": "Module « cliquets et douilles » de la servante",
+   "conseil": "Un cardan perd en régularité et peut lâcher la vis quand l'angle augmente : garder l'ensemble le plus droit possible et ne pas faire un serrage contrôlé à travers lui. Avec un adaptateur vers un petit carré, l'effort admis est celui du plus petit. À remplacer : carré tordu, bille qui ne retient plus, axe de cardan qui a du jeu.",
+   "associees": [
+    "cliquet",
+    "douilles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "ancre": [
+    -30,
+    -190,
+    32
+   ],
+   "geo": [
+    {
+     "call": "oma_cliquets_rallonge();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Rallonge 1/2 pouce de 125 mm"
+    },
+    {
+     "call": "oma_cliquets_cardan();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Cardan 1/2 pouce"
+    },
+    {
+     "call": "oma_cliquets_croix();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Cardan 1/2 pouce"
+    }
+   ]
+  },
+  {
+   "id": "tournevis",
+   "libelle": "Tournevis",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Tournevis fente",
+    "Tournevis Phillips (PH)",
+    "Tournevis Pozidriv (PZ)",
+    "Tournevis Torx (T)",
+    "Tournevis à frapper",
+    "Tournevis court",
+    "Tournevis isolé 1 000 V (véhicules électriques)"
+   ],
+   "precision": "L'extrémité doit remplir l'empreinte. Phillips (PH) : croix simple, à flancs inclinés. Pozidriv (PZ) : même croix, plus quatre petites nervures à 45°, visibles sur la vis par quatre traits fins. Torx : six lobes, sans tendance à ressortir ; T25 mesure 4,50 mm de pointe à pointe, T30 5,60 mm. Représentés : fente 0,6 × 3,5 et 1 × 5,5, PH1, PH2, PZ2 et T25. Codes de couleur propres à chaque fabricant",
+   "qte": "1 jeu par mécanicien",
+   "position": "Module « tournevis et embouts » de la servante",
+   "conseil": "Ne pas mélanger PH et PZ : l'outil ressort et abîme la vis. Pousser dans l'axe en tournant. Un tournevis n'est ni un levier ni un burin, sauf modèle à frapper. Un tournevis ordinaire n'est pas isolé, même avec un manche en plastique : voir la vue « Haute tension » pour les outils 1 000 V. À remplacer : pointe arrondie, vrillée ou ébréchée.",
+   "associees": [
+    "embouts"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "ancre": [
+    -120,
+    -90,
+    32
+   ],
+   "geo": [
+    {
+     "call": "oma_tournevis_t0_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis fente 0,6 x 3,5"
+    },
+    {
+     "call": "oma_tournevis_t0_manche();",
+     "mat": "outillage_main_manche_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis fente 0,6 x 3,5"
+    },
+    {
+     "call": "oma_tournevis_t0_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis fente 0,6 x 3,5"
+    },
+    {
+     "call": "oma_tournevis_t1_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis fente 1 x 5,5"
+    },
+    {
+     "call": "oma_tournevis_t1_manche();",
+     "mat": "outillage_main_manche_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis fente 1 x 5,5"
+    },
+    {
+     "call": "oma_tournevis_t1_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis fente 1 x 5,5"
+    },
+    {
+     "call": "oma_tournevis_t2_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PH1"
+    },
+    {
+     "call": "oma_tournevis_t2_manche();",
+     "mat": "outillage_main_manche_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PH1"
+    },
+    {
+     "call": "oma_tournevis_t2_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PH1"
+    },
+    {
+     "call": "oma_tournevis_t3_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis PH2"
+    },
+    {
+     "call": "oma_tournevis_t3_manche();",
+     "mat": "outillage_main_manche_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis PH2"
+    },
+    {
+     "call": "oma_tournevis_t3_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis PH2"
+    },
+    {
+     "call": "oma_tournevis_t4_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PZ2"
+    },
+    {
+     "call": "oma_tournevis_t4_manche();",
+     "mat": "outillage_main_manche_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PZ2"
+    },
+    {
+     "call": "oma_tournevis_t4_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      80.0
+     ],
+     "label": "Tournevis PZ2"
+    },
+    {
+     "call": "oma_tournevis_t5_lame();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis T25"
+    },
+    {
+     "call": "oma_tournevis_t5_manche();",
+     "mat": "outillage_main_manche_vert",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis T25"
+    },
+    {
+     "call": "oma_tournevis_t5_souple();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      94.0
+     ],
+     "label": "Tournevis T25"
+    }
+   ]
+  },
+  {
+   "id": "embouts",
+   "libelle": "Embouts et porte-embouts",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Embout PH, PZ ou fente",
+    "Embout Torx (T) ou Torx percé (TR)",
+    "Embout six pans (H)",
+    "Embout à créneaux (XZN)",
+    "Porte-embouts magnétique",
+    "Clés mâles coudées six pans et Torx"
+   ],
+   "precision": "Embouts de 25 mm à six pans de 1/4 pouce, à monter sur le manche porte-embouts, un petit cliquet ou une visseuse. Barrette représentée : PH1 à PH3, PZ1, PZ2, T15 à T40, six pans de 4 à 6 mm. Agrandies à l'éclaté, cinq empreintes à comparer : fente, PH2, PZ2, T25 et six pans de 5 mm",
+   "qte": "1 coffret par mécanicien",
+   "position": "Module « tournevis et embouts » de la servante",
+   "conseil": "Nettoyer l'empreinte de la vis avant d'engager l'embout, et l'enfoncer à fond. Un T25 entre dans une vis T27 ou T30 mais la détruit : essayer la plus grande taille qui entre. Ne pas forcer un embout ordinaire dans un Torx percé. L'embout est une pièce d'usure : le remplacer dès que les arêtes s'arrondissent.",
+   "associees": [
+    "tournevis",
+    "cliquet"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "ancre": [
+    161,
+    -68,
+    34
+   ],
+   "geo": [
+    {
+     "call": "oma_tournevis_barrette();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      56.0
+     ],
+     "label": "Barrette d'embouts 1/4 pouce"
+    },
+    {
+     "call": "oma_tournevis_embouts();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Embouts de 25 mm (six pans 1/4 pouce)"
+    },
+    {
+     "call": "oma_tournevis_porte_c();",
+     "mat": "outillage_main_manche_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      62.0
+     ],
+     "label": "Manche porte-embouts magnétique"
+    },
+    {
+     "call": "oma_tournevis_porte_g();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      62.0
+     ],
+     "label": "Manche porte-embouts magnétique"
+    },
+    {
+     "call": "oma_tournevis_porte_t();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      62.0
+     ],
+     "label": "Manche porte-embouts magnétique"
+    },
+    {
+     "call": "oma_agrandi_g_socle();",
+     "mat": "outillage_main_encre_claire",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_fente();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_ph2();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_pz2();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_t25();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_h5();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    },
+    {
+     "call": "oma_agrandi_g_textes();",
+     "mat": "outillage_main_encre",
+     "explode": [
+      -40.0,
+      0.0,
+      75.0
+     ],
+     "label": "Empreintes (agrandies 5 fois)",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "pinces",
+   "libelle": "Pinces : universelle, coupante, multiprise",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pince universelle",
+    "Pince coupante diagonale",
+    "Pince multiprise",
+    "Pince à bec long, droite ou coudée",
+    "Pince-étau",
+    "Pince à colliers",
+    "Pince isolée 1 000 V (véhicules électriques)"
+   ],
+   "precision": "Universelle de 180 mm : mors plats, zone creuse pour les pièces rondes, tranchants pour le fil. Coupante diagonale de 160 mm : coupe les fils et les colliers en plastique au ras. Multiprise de 240 mm : l'écartement se règle cran par cran, les mâchoires dentées tiennent les formes rondes. Tranchants durcis, de l'ordre de 60 HRC",
+   "qte": "1 de chaque par mécanicien",
+   "position": "Module « pinces » de la servante",
+   "conseil": "Ne pas serrer un écrou à la pince : elle arrondit les pans. La pince coupante ordinaire s'ébrèche sur la corde à piano et les tiges trempées. Tenir l'extrémité coupée, elle peut partir vers les yeux. Une goutte d'huile sur l'axe. À remplacer : tranchants marqués, mors qui ne ferment plus, gaine fendue.",
+   "associees": [
+    "pince_circlips"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "ancre": [
+    80,
+    226,
+    45
+   ],
+   "geo": [
+    {
+     "call": "oma_pinces_universelle_acier();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      78.0
+     ],
+     "label": "Pince universelle de 180 mm"
+    },
+    {
+     "call": "oma_pinces_universelle_axe();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      78.0
+     ],
+     "label": "Pince universelle de 180 mm"
+    },
+    {
+     "call": "oma_pinces_universelle_gaine();",
+     "mat": "outillage_main_gaine_bleue",
+     "explode": [
+      0.0,
+      0.0,
+      78.0
+     ],
+     "label": "Pince universelle de 180 mm"
+    },
+    {
+     "call": "oma_pinces_coupante_acier();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Pince coupante diagonale de 160 mm"
+    },
+    {
+     "call": "oma_pinces_coupante_axe();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Pince coupante diagonale de 160 mm"
+    },
+    {
+     "call": "oma_pinces_coupante_gaine();",
+     "mat": "outillage_main_gaine_bleue",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Pince coupante diagonale de 160 mm"
+    },
+    {
+     "call": "oma_pinces_multiprise_acier();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Pince multiprise de 240 mm"
+    },
+    {
+     "call": "oma_pinces_multiprise_axe();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Pince multiprise de 240 mm"
+    },
+    {
+     "call": "oma_pinces_multiprise_gaine();",
+     "mat": "outillage_main_gaine_bleue",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Pince multiprise de 240 mm"
+    }
+   ]
+  },
+  {
+   "id": "pince_circlips",
+   "libelle": "Pince à circlips",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pour circlips extérieurs (arbre), droite ou coudée",
+    "Pour circlips intérieurs (alésage), droite ou coudée",
+    "Coffret à embouts interchangeables"
+   ],
+   "precision": "Ses deux pointes entrent dans les trous de l'anneau d'arrêt. Modèle représenté : pour circlips extérieurs, serrer les branches écarte les pointes et ouvre l'anneau posé sur un arbre. La pince pour circlips intérieurs fait l'inverse et referme l'anneau logé dans un alésage. À côté : un circlips de chaque type. Normes d'outil : DIN 5254 (extérieurs) et DIN 5256 (intérieurs) ; pointes de 0,9, 1,3 ou 1,8 mm environ selon la taille de l'anneau",
+   "qte": "1 extérieure et 1 intérieure",
+   "position": "Module « pinces » de la servante",
+   "conseil": "Porter des lunettes : l'anneau peut sauter. N'ouvrir que de ce qu'il faut pour passer ; un circlips ouvert de trop reste déformé, on le remplace. Remonter l'anneau à fond de gorge et vérifier qu'il tourne. À remplacer : pointes tordues ou cassées.",
+   "associees": [
+    "pinces"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "ancre": [
+    -60,
+    182,
+    40
+   ],
+   "geo": [
+    {
+     "call": "oma_pinces_circlips_acier();",
+     "mat": "outillage_main_acier",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Pince à circlips extérieurs de 180 mm"
+    },
+    {
+     "call": "oma_pinces_circlips_axe();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Pince à circlips extérieurs de 180 mm"
+    },
+    {
+     "call": "oma_pinces_circlips_gaine();",
+     "mat": "outillage_main_gaine_verte",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Pince à circlips extérieurs de 180 mm"
+    },
+    {
+     "call": "oma_pinces_circlips_bec();",
+     "mat": "outillage_main_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      106.0
+     ],
+     "label": "Pince à circlips extérieurs de 180 mm"
+    },
+    {
+     "call": "oma_pinces_circlip_e();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Circlips extérieur (arbre de 30 mm)"
+    },
+    {
+     "call": "oma_pinces_circlip_i();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Circlips intérieur (alésage)"
+    }
+   ]
+  },
+  {
+   "id": "marteaux",
+   "libelle": "Marteau rivoir et maillet",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Marteau rivoir (200 à 1 000 g)",
+    "Marteau à boule",
+    "Maillet à embouts interchangeables",
+    "Maillet sans rebond",
+    "Maillet en caoutchouc",
+    "Massette"
+   ],
+   "precision": "Marteau rivoir de 500 g, tête en acier forgé, manche en bois de 320 mm (DIN 1041) : la face plate pour chasser, la panne étroite pour les endroits serrés. Maillet à embouts de 40 mm, environ 320 mm de long : l'embout souple noir pour décoller une pièce sans la marquer, l'embout dur clair pour frapper plus sec",
+   "qte": "1 marteau et 1 maillet",
+   "position": "Module « frappe et chasse-goupilles » de la servante",
+   "conseil": "Jamais un marteau d'acier directement sur une pièce usinée, un roulement ou un filetage : prendre le maillet, ou un jet de laiton. Lunettes obligatoires. À contrôler avant usage : tête qui bouge sur le manche, manche fendu, bavures sur la face, embout écrasé.",
+   "associees": [
+    "chasse_goupilles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "ancre": [
+    -77,
+    344,
+    48
+   ],
+   "geo": [
+    {
+     "call": "oma_frappe_rivoir_tete();",
+     "mat": "outillage_main_forge",
+     "explode": [
+      0.0,
+      0.0,
+      82.0
+     ],
+     "label": "Marteau rivoir de 500 g"
+    },
+    {
+     "call": "oma_frappe_rivoir_manche();",
+     "mat": "outillage_main_bois",
+     "explode": [
+      0.0,
+      0.0,
+      82.0
+     ],
+     "label": "Marteau rivoir de 500 g"
+    },
+    {
+     "call": "oma_frappe_maillet_corps();",
+     "mat": "outillage_main_alu",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Maillet à embouts de 40 mm"
+    },
+    {
+     "call": "oma_frappe_maillet_mou();",
+     "mat": "outillage_main_embout_mou",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Maillet à embouts de 40 mm"
+    },
+    {
+     "call": "oma_frappe_maillet_dur();",
+     "mat": "outillage_main_embout_dur",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Maillet à embouts de 40 mm"
+    },
+    {
+     "call": "oma_frappe_maillet_manche();",
+     "mat": "outillage_main_grip",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Maillet à embouts de 40 mm"
+    }
+   ]
+  },
+  {
+   "id": "chasse_goupilles",
+   "libelle": "Chasse-goupilles, pointeau et burin",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "electrique"
+   ],
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Chasse-goupille cylindrique",
+    "Chasse-clou ou chasse-pointe conique",
+    "Pointeau",
+    "Burin plat",
+    "Bédane",
+    "Jet de laiton ou de bronze"
+   ],
+   "precision": "Le chasse-goupille pousse une goupille hors de son trou : 3, 4, 5, 6 et 8 mm représentés, longueur 150 mm (DIN 6450). Le pointeau marque le centre d'un trou avant perçage. Le burin coupe une tête de vis ou un écrou grippé",
+   "qte": "1 jeu de 3 à 8 mm",
+   "position": "Module « frappe et chasse-goupilles » de la servante",
+   "conseil": "Prendre un diamètre juste inférieur à celui de la goupille ; commencer avec un outil court et rigide, finir avec le chasse-goupille long. Chercher le sens de sortie : une goupille conique ne sort que d'un côté. Lunettes obligatoires. Meuler la tête dès qu'elle s'écrase en champignon : les éclats partent à la frappe.",
+   "associees": [
+    "marteaux"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "ancre": [
+    75,
+    403,
+    24
+   ],
+   "geo": [
+    {
+     "call": "oma_frappe_cg3();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Chasse-goupille de 3 mm"
+    },
+    {
+     "call": "oma_frappe_cg4();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      67.0
+     ],
+     "label": "Chasse-goupille de 4 mm"
+    },
+    {
+     "call": "oma_frappe_cg5();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Chasse-goupille de 5 mm"
+    },
+    {
+     "call": "oma_frappe_cg6();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      81.0
+     ],
+     "label": "Chasse-goupille de 6 mm"
+    },
+    {
+     "call": "oma_frappe_cg8();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      88.0
+     ],
+     "label": "Chasse-goupille de 8 mm"
+    },
+    {
+     "call": "oma_frappe_burin();",
+     "mat": "outillage_main_forge",
+     "explode": [
+      0.0,
+      0.0,
+      72.0
+     ],
+     "label": "Burin plat de 200 mm"
+    },
+    {
+     "call": "oma_frappe_pointeau();",
+     "mat": "outillage_main_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Pointeau de 120 mm"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier, 1 200 × 700 mm",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "oma_etabli_plan();",
+     "mat": "outillage_main_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Cliquet de 1/2 pouce à 72 dents, figure de démontage (rochet, ressort, roue, plaque, anneau) : https://www.matcotools.com/productassets/web-documents/TRC300K_InstallationGuide_01.pdf",
+  "Cliquet 72 dents, reprise de 5°, double rochet : https://www.williams-industrial.com/us_en/1-2-drive-ratcheting-repair-kit-s-52a--s-53-jhws-52ark.html",
+  "ISO 1174-1, carrés conducteurs des outils à main : https://standards.iteh.ai/catalog/standards/iso/d0b02e6e-13b9-4e65-8553-c311b9f2a8bd/iso-1174-1-2011",
+  "ISO 691, tolérances d'ouverture des clés et douilles : https://cdn.standards.iteh.ai/samples/37555/9a5edb30557b4a18b913c31686624e1e/ISO-691-2005.pdf",
+  "ISO 7738, longueurs des clés mixtes : https://standards.iteh.ai/catalog/standards/iso/c6a29dbf-23cc-4618-9928-35ec1f12882e/iso-7738-2015",
+  "Clés mixtes de 13 mm, longueurs de 160 à 178 mm : https://fr.rs-online.com/web/p/cles/7370053 ; https://fr.rs-online.com/web/p/cles/1982130",
+  "Douilles 6 pans, comparaison avec les 12 pans : https://us.misumi-ec.com/blog/6-point-vs-12-point-socket/",
+  "Torx, dimensions de pointe à pointe : https://en.wikipedia.org/wiki/Torx",
+  "ISO 8764-1, extrémités PH et PZ : https://cdn.standards.iteh.ai/samples/37562/ab61cf7e83d24e908b1be2f2134b3834/ISO-8764-1-2004.pdf",
+  "Servante à 7 tiroirs, 720 × 450 × 1 005 mm, 15 kg par tiroir : https://www.hoffmann-group.com/FR/fr/hof/p/914710",
+  "Servante à 7 tiroirs, 680 × 460 × 1 020 mm, 45 kg par tiroir, roues de 125 mm : https://kstools.fr/productpage/download/pdf/id/94664",
+  "Pince universelle de 180 mm, tranchants à 64 HRC environ : https://www.hoffmann-group.com/FR/fr/hof/p/700440-180",
+  "Pinces à circlips DIN 5254 et DIN 5256, pointes de 0,9 à 1,8 mm : https://www.hoffmann-group.com/FR/fr/hof/p/700170-",
+  "Marteau rivoir de 500 g, manche de 320 mm : https://eshop.hoffmann-group.com/FR/fr/hof/p/750530-500",
+  "Maillet à embouts de 40 mm, longueur 320 mm : https://www.hoffmann-group.com/FR/fr/hof/p/44598-",
+  "DIN 6450, chasse-goupilles : https://www.dinmedia.de/en/standard/din-6450/148173209"
+ ]
+}

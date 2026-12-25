@@ -15,6 +15,10 @@ Il faut Python 3 avec numpy et OpenSCAD 2021.01. Les modèles compactés ne sont
 
 Le site déjà fabriqué est dans la branche `gh-pages`.
 
+## Publication automatique
+
+Chaque envoi sur `main` lance `.github/workflows/site.yml` : contrôle des fiches, fabrication des seules vues dont la géométrie a changé, vignettes, parcours d'essai dans Chrome, puis publication. Une étape en échec bloque la publication ; le site en ligne reste celui d'avant. Une demande de fusion passe les mêmes contrôles, sans publier.
+
 ## Organisation
 
 - `scad/<vue>.scad` : géométrie. `scad/themes/<vue>.json` : pièces, fiches, matières, éclaté, sources.
@@ -27,6 +31,8 @@ Le site déjà fabriqué est dans la branche `gh-pages`.
 
 Les cotes et les valeurs des fiches sont des ordres de grandeur. Pour une intervention, la documentation du constructeur fait foi.
 
-## Composants tiers
+## Licence
 
-three.js (licence MIT) est inclus dans `web/vendor/three`.
+GPLv3 (`GPL-3.0-only`). three.js, inclus dans `web/vendor/three`, reste sous licence MIT. Détail dans `LICENSING.md`.
+
+Modèles et fiches produits avec l'aide de Claude (Anthropic), contrôlés par des mesures de collision et recoupés sur les sources citées.

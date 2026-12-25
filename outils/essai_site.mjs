@@ -2,7 +2,7 @@
 import { spawn } from "node:child_process"; import { mkdtempSync, rmSync, writeFileSync } from "node:fs"; import { tmpdir } from "node:os"; import { join } from "node:path";
 const URL0 = process.argv[2] ?? "http://localhost:8799/", OUT = process.argv[3], PORT = process.argv[4] ?? "9333", prof = mkdtempSync(join(tmpdir(), "essai-"));
 const dors = (ms) => new Promise((r) => setTimeout(r, ms));
-const ch = spawn("chrt", ["--idle", "0", "nice", "-n", "19", "taskset", "-c", process.env.COEURS ?? "0,1", "google-chrome", "--headless=new", "--no-first-run", "--ignore-gpu-blocklist", "--use-angle=vulkan", `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, "--window-size=1400,850", "about:blank"], { stdio: "ignore" });
+const ch = spawn("chrt", ["--idle", "0", "nice", "-n", "19", "taskset", "-c", process.env.COEURS ?? "0,1", "google-chrome", "--headless=new", "--no-first-run", ...(process.env.CHROME_LOGICIEL ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : ["--ignore-gpu-blocklist", "--use-angle=vulkan"]), `--remote-debugging-port=${PORT}`, `--user-data-dir=${prof}`, "--window-size=1400,850", "about:blank"], { stdio: "ignore" });
 let ko = 0; const dit = (nom, ok, d = "") => { if (!ok) ko++; console.log(`${ok ? "ok" : "ÉCHEC"}  ${nom} ${d}`); };
 try {
   let t; for (let i = 0; i < 40 && !t; i++) { await dors(250); t = await fetch(`http://127.0.0.1:${PORT}/json`).then((r) => r.json()).then((l) => l.find((x) => x.type === "page")).catch(() => null); }

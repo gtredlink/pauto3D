@@ -684,8 +684,7 @@
       "themes": [
         {
           "id": "pare_brise",
-          "titre": "Pare-brise : feuilleté, collage, capteurs",
-          "a_venir": true
+          "titre": "Pare-brise : feuilleté, collage, capteurs"
         },
         {
           "id": "vitres_laterales",
@@ -723,8 +722,7 @@
           "titre": "Hybride à train épicycloïdal : deux machines, sans embrayage ni démarreur",
           "motorisations": [
             "hybride"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "hybride_boite_integree",
@@ -925,8 +923,7 @@
         },
         {
           "id": "outillage_main",
-          "titre": "Outils à main et servante",
-          "a_venir": true
+          "titre": "Outils à main et servante"
         },
         {
           "id": "outillage_serrage",
