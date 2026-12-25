@@ -953,8 +953,7 @@
         },
         {
           "id": "outillage_fluides",
-          "titre": "Vidange, fluides et climatisation",
-          "a_venir": true
+          "titre": "Vidange, fluides et climatisation"
         },
         {
           "id": "outillage_haute_tension",

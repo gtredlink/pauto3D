@@ -1,0 +1,3039 @@
+{
+ "id": "outillage_fluides",
+ "titre": "Vidange, fluides et climatisation",
+ "scad": "outillage_fluides.scad",
+ "camera": [
+  0.62,
+  0.02,
+  0.78
+ ],
+ "materiaux": {
+  "outillage_fluides_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_fluides_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_fluides_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_fluides_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_fluides_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_fluides_cuivre": {
+   "color": [
+    0.72,
+    0.34,
+    0.13
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_fluides_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_fluides_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_fluides_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_fluides_jaune": {
+   "color": [
+    0.84,
+    0.5,
+    0.008
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_fluides_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_fluides_orange": {
+   "color": [
+    0.8,
+    0.2,
+    0.01
+   ],
+   "metalness": 0.1,
+   "roughness": 0.36
+  },
+  "outillage_fluides_cadran": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_fluides_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_fluides_tube_coupe": {
+   "color": [
+    0.55,
+    0.62,
+    0.72
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  },
+  "outillage_fluides_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_fluides_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_fluides_voyant": {
+   "color": [
+    0.1,
+    0.85,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_fluides_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_fluides_console": {
+   "color": [
+    0.07,
+    0.075,
+    0.085
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_fluides_coque": {
+   "color": [
+    0.03,
+    0.2,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_gris": {
+   "color": [
+    0.5,
+    0.52,
+    0.55
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "outillage_fluides_plastique": {
+   "color": [
+    0.09,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_fluides_huile_usee": {
+   "color": [
+    0.09,
+    0.05,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.12
+  },
+  "outillage_fluides_huile_claire": {
+   "color": [
+    0.78,
+    0.42,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_fluides_liquide": {
+   "color": [
+    0.8,
+    0.48,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_air": {
+   "color": [
+    0.45,
+    0.72,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_blanc": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_fluides_coque_trans": {
+   "color": [
+    0.85,
+    0.89,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.4
+  },
+  "outillage_fluides_tuyau": {
+   "color": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.25,
+   "opacity": 0.6
+  },
+  "outillage_fluides_tuyau_huile": {
+   "color": [
+    0.75,
+    0.45,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.3,
+   "opacity": 0.85
+  },
+  "outillage_fluides_verre": {
+   "color": [
+    0.6,
+    0.78,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.55
+  },
+  "outillage_fluides_volet": {
+   "color": [
+    0.75,
+    0.86,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.5
+  },
+  "outillage_fluides_uv": {
+   "color": [
+    0.35,
+    0.1,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_fluides_violet": {
+   "color": [
+    0.3,
+    0.06,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_jaune_verre": {
+   "color": [
+    0.95,
+    0.62,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.75
+  },
+  "outillage_fluides_traceur": {
+   "color": [
+    0.55,
+    0.95,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.2
+  },
+  "outillage_fluides_contexte": {
+   "color": [
+    0.7,
+    0.73,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "outillage_fluides_bleu_gaz": {
+   "color": [
+    0.1,
+    0.36,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_rouge_gaz": {
+   "color": [
+    0.8,
+    0.1,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_fluides_bleu_champ": {
+   "color": [
+    0.03,
+    0.12,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  }
+ },
+ "sources": [
+  "Règlement (UE) 2024/573 et règlement d'exécution (UE) 2025/1893, attestations de formation pour la climatisation des véhicules (remplace le 307/2008) : https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202501893",
+  "Arrêté du 21 novembre 2025, attestation de capacité (article R. 543-99) : https://aida.ineris.fr/reglementation/arrete-211125-relatif-a-delivrance-attestations-capacite-operateurs-prevues-a",
+  "Annexe I du même arrêté, catégorie V, climatisation des véhicules : https://aida.ineris.fr/sites/default/files/2025-12/Annexe%20I_20251121_1.pdf",
+  "Attestation de capacité (société), attestation d'aptitude (intervenant), dégazage sanctionné, recharge d'un circuit qui fuit : https://www.occitanie.developpement-durable.gouv.fr/IMG/pdf/20250319-presentationfff-da-pluscomplete.pdf",
+  "Raccords R1234yf, 17 et 14 mm : https://www.epa.gov/mvac/unique-fittings-and-label-colors",
+  "Station R1234yf, fluide inflammable, vide et contrôle de tenue : https://sbsprograms.snapon.com/EqsExtranet/ProgramMarketing/TechMate%20User%20Guides/Files/NI-52405_R-1234yf_AC_Machine_User_Guide.pdf",
+  "Durée de vide, 15 minutes au moins et 5 minutes de contrôle : https://www.repairerdrivennews.com/2023/08/17/scrs-presentation-lays-out-how-1234yf-is-more-time-consuming-to-recover-recharge/",
+  "Durée de vide, 30 à 45 minutes : https://www.manualslib.de/manual/818045/Ath-Heinl-Ac1234Yf.html?page=65",
+  "Circuit d'une station : vannes, séparateur d'huile, compresseur, pompe à vide, filtre, bouteille (figures 1 à 4) : https://patents.google.com/patent/AU2013277465A1/en",
+  "Purge sous pression par le bocal, adaptateur (figures 1 et 2) : https://patents.google.com/patent/US20030037837A1/en",
+  "Pression de purge, 1,5 à 2 bar : https://www.manualslib.de/manual/768373/Facom-Expert-E200912.html?page=8",
+  "Pression de purge, 1,4 bar au plus : https://manuals.online/clarke/service-equipment/cht857/user-manual/1gfhf",
+  "Azote hydrogéné, 95/5, 2 bar au départ, paliers : https://workshop-heroes.mahle.com/en/article/forming-gas",
+  "Méthodes de recherche de fuite : https://www.hella.com/techworld/ae/technical/car-air-conditioning/car-air-conditioning-leak-detection/",
+  "Liquide de frein, remplacer sous 180 °C : https://aftermarket.zf.com/us/aftermarket-portal/for-workshops/useful-tips/brakes/measure-boiling-point-of-brake-fluid-with-ywb214",
+  "Liquide de frein, points d'ébullition : https://www.law.cornell.edu/cfr/text/49/571.116",
+  "Conductivité et ébullition comparées : https://penriteoil.com.au/assets/tech_pdfs/Brake%20Fluid%20Testers%20-%20June%202017.pdf",
+  "Réfractomètre, échelles et étalonnage : https://manuals.bigdug.co.uk/1645780951VS0052_V2.pdf",
+  "Solution d'urée à 32,5 % : https://ktc.jp/files/pdf/dl_man_en/AG602.pdf",
+  "Essai du circuit de refroidissement, environ 1 bar, une minute : https://manuals.bigdug.co.uk/1645609497VS0011.pdf",
+  "Essai du circuit, ne pas dépasser la pression prescrite : https://images.carid.com/fjc/items/pdf/43664-manual.pdf",
+  "Aspiration par la jauge, huile tiédie 5 minutes : https://manuals.harborfreight.com/manuals/70000-70999/70795-193175514318.pdf",
+  "Aspiration par la jauge, moteur arrêté : https://www.sitebox.ltd.uk/docs/sealey/pdf/instructions/tp6905.v2,%20tp6906.v2%20%20instructions%2020200825%20outlined%20(5)_dfc1512148.pdf",
+  "Clés de vidange, dimensions : https://www.lasertools.co.uk/pis\\1580_PIS_FR.pdf",
+  "Huiles usagées, déchet dangereux, bon d'enlèvement : https://www.ecologie.gouv.fr/politiques-publiques/huiles-minerales-synthetiques",
+  "Huiles usagées, collecte séparée : https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/pdf/decret_rep_huiles_trep2117034d.pdf"
+ ],
+ "pieces": [
+  {
+   "id": "recuperateur_huile",
+   "libelle": "Récupérateur et bac de vidange d'huile",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Récupérateur par gravité, à entonnoir réglable en hauteur",
+    "Récupérateur mixte, gravité et aspiration",
+    "Bac de vidange bas, pour travailler au sol ou sur chandelles",
+    "Bac roulant pour pont ou fosse"
+   ],
+   "precision": "Recueille l'huile sous le véhicule. L'entonnoir monte au plus près du bouchon ; sa grille retient le bouchon et laisse égoutter le filtre. L'huile descend par la colonne dans la cuve, dont le niveau se lit sur le tube extérieur. La cuve se vide ensuite, souvent à l'air comprimé, dans le fût d'huile usagée. Représentés à l'échelle 1/3",
+   "qte": "1 par poste de vidange",
+   "position": "Sous le bouchon de vidange",
+   "conseil": "Vérifier le niveau de la cuve avant de vidanger. Huile tiède plutôt que brûlante, gants et lunettes. L'huile usagée est un déchet dangereux : stockage à part, à l'abri, sur rétention, puis remise à un collecteur contre un bon d'enlèvement à conserver. Ne jamais mélanger l'huile usagée avec du liquide de frein, du liquide de refroidissement, du carburant ou un solvant : le mélange empêche sa régénération. À remplacer ou réparer : roulette bloquée, joint de colonne qui suinte, tube de niveau opaque, soupape de la cuve qui fuit.",
+   "associees": [
+    "cles_vidange",
+    "aspirateur_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "ancre": [
+    -280,
+    -440,
+    150
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Recueille l'huile du réducteur sous le véhicule, quand le plan d'entretien prévoit de la remplacer. L'entonnoir monte au plus près du bouchon ; sa grille retient le bouchon. L'huile descend par la colonne dans la cuve, dont le niveau se lit sur le tube extérieur. Représentés à l'échelle 1/3",
+     "associees": [
+      "cles_vidange",
+      "pompe_remplissage"
+     ]
+    }
+   },
+   "geo": [
+    {
+     "call": "ofl_recup_galets();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis à roulettes"
+    },
+    {
+     "call": "ofl_recup_chapes();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis à roulettes"
+    },
+    {
+     "call": "ofl_recup_chassis();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis à roulettes"
+    },
+    {
+     "call": "ofl_recup_cuve();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cuve et niveau"
+    },
+    {
+     "call": "ofl_recup_niveau();",
+     "mat": "outillage_fluides_huile_claire",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cuve et niveau"
+    },
+    {
+     "call": "ofl_recup_cercles();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cuve et niveau"
+    },
+    {
+     "call": "ofl_recup_pression();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mise sous pression pour vidanger la cuve"
+    },
+    {
+     "call": "ofl_recup_gaine();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colonne réglable"
+    },
+    {
+     "call": "ofl_recup_serrage();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      18.0,
+      0.0
+     ],
+     "label": "Colonne réglable"
+    },
+    {
+     "call": "ofl_recup_colonne();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      0.0,
+      42.0
+     ],
+     "label": "Colonne réglable"
+    },
+    {
+     "call": "ofl_recup_vanne();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -25.0,
+      0.0,
+      42.0
+     ],
+     "label": "Entonnoir à grille"
+    },
+    {
+     "call": "ofl_recup_bol();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      0.0,
+      42.0
+     ],
+     "label": "Entonnoir à grille"
+    },
+    {
+     "call": "ofl_recup_grille();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      0.0,
+      78.0
+     ],
+     "label": "Grille : retient le bouchon et le filtre"
+    },
+    {
+     "call": "ofl_recup_tuyau();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tuyau de vidange de la cuve"
+    },
+    {
+     "call": "ofl_bac_corps();",
+     "mat": "outillage_fluides_plastique",
+     "explode": [
+      -25.0,
+      6.0,
+      0.0
+     ],
+     "label": "Bac de vidange, pour travailler au sol"
+    },
+    {
+     "call": "ofl_bac_huile();",
+     "mat": "outillage_fluides_huile_usee",
+     "explode": [
+      -25.0,
+      6.0,
+      0.0
+     ],
+     "label": "Huile usagée"
+    }
+   ]
+  },
+  {
+   "id": "cles_vidange",
+   "libelle": "Clés et empreintes de bouchon de vidange",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Embouts mâles six pans de 8 à 17 mm",
+    "Embouts et clés à carré de 8 et 10 mm",
+    "Clé multiple à empreintes escamotables",
+    "Embouts propres à une marque (triangle, empreintes creuses spéciales)"
+   ],
+   "precision": "Entraînent le bouchon par son empreinte creuse, en remplissant toute la profondeur. Modèle représenté : embouts six pans de 8, 10, 12, 14 et 17 mm et carrés de 8 et 10 mm, à carré conducteur de 3/8\", avec poignée coulissante et clé coudée à deux carrés. Un bouchon à tête six pans extérieure se dévisse à la douille",
+   "qte": "1 jeu par atelier",
+   "position": "Bouchons de vidange, de niveau et de remplissage : moteur, boîte, pont, réducteur",
+   "conseil": "Nettoyer l'empreinte, enfoncer l'embout à fond et bien dans l'axe avant de forcer. Sur une boîte, un pont ou un réducteur, débloquer d'abord le bouchon de remplissage : sans lui, impossible de refaire le niveau. Joint neuf, serrage à la clé dynamométrique au couple du constructeur. Embout aux arêtes arrondies ou vrillé : à remplacer, il abîme le bouchon.",
+   "associees": [
+    "recuperateur_huile",
+    "pompe_remplissage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "ancre": [
+    153,
+    -480,
+    38
+   ],
+   "geo": [
+    {
+     "call": "ofl_cles_rail();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -140.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Embouts à carré conducteur de 3/8\""
+    },
+    {
+     "call": "ofl_cles_embouts();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -140.0,
+      -10.0,
+      30.0
+     ],
+     "label": "Embouts à carré conducteur de 3/8\""
+    },
+    {
+     "call": "ofl_cles_cotes();",
+     "mat": "outillage_fluides_encre_claire",
+     "explode": [
+      -140.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Embouts à carré conducteur de 3/8\""
+    },
+    {
+     "call": "ofl_cles_coudee();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -140.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Clé coudée à deux carrés, 8 et 10 mm"
+    },
+    {
+     "call": "ofl_cles_tbar();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -140.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Poignée coulissante"
+    }
+   ]
+  },
+  {
+   "id": "aspirateur_huile",
+   "libelle": "Aspirateur d'huile par la jauge",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À pompe manuelle",
+    "Pneumatique, à effet venturi",
+    "Électrique 12 V",
+    "Jeux de sondes de plusieurs diamètres"
+   ],
+   "precision": "Vide l'huile moteur par le haut : la pompe crée une dépression dans le réservoir et l'huile remonte par une sonde fine passée dans le puits de jauge jusqu'au fond du carter. Utile quand le carter est caché par un carénage, si le constructeur admet cette méthode. Représenté à l'échelle 1/3",
+   "qte": "1 par atelier",
+   "position": "Puits de jauge d'huile",
+   "conseil": "Faire tourner le moteur environ 5 minutes pour fluidifier l'huile, puis l'arrêter avant d'aspirer. Prendre la plus grosse sonde qui passe et la descendre jusqu'au contact du fond, sans forcer. Comparer le volume aspiré à la capacité indiquée : un écart signale une sonde mal placée. Les dépôts et les particules du fond restent en partie dans le carter. Ne jamais aspirer d'essence. Aspiration faible : joint de couvercle ou flexible à remplacer.",
+   "associees": [
+    "recuperateur_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "ancre": [
+    -340,
+    -110,
+    190
+   ],
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ],
+   "geo": [
+    {
+     "call": "ofl_aspirateur_cuve();",
+     "mat": "outillage_fluides_coque_trans",
+     "explode": [
+      -25.0,
+      10.0,
+      0.0
+     ],
+     "label": "Réservoir et niveau"
+    },
+    {
+     "call": "ofl_aspirateur_bande();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      10.0,
+      0.0
+     ],
+     "label": "Réservoir et niveau"
+    },
+    {
+     "call": "ofl_aspirateur_tete();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -25.0,
+      10.0,
+      46.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_aspirateur_poignee();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      10.0,
+      66.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_aspirateur_flexible();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -25.0,
+      10.0,
+      46.0
+     ],
+     "label": "Flexible d'aspiration"
+    },
+    {
+     "call": "ofl_aspirateur_sondes();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -25.0,
+      10.0,
+      0.0
+     ],
+     "label": "Sondes fines, passées dans le puits de jauge"
+    }
+   ]
+  },
+  {
+   "id": "entonnoirs",
+   "libelle": "Entonnoirs et jeu de remplissage",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Entonnoir à bec souple",
+    "Entonnoir étanche à adaptateurs, pour circuit de refroidissement",
+    "Entonnoir à filtre",
+    "Pichet verseur gradué"
+   ],
+   "precision": "L'entonnoir à bec souple atteint un orifice encombré. L'entonnoir étanche se visse sur le vase d'expansion ou le radiateur par un adaptateur : il forme une réserve au point haut, d'où les bulles s'échappent pendant que le moteur chauffe. La tige d'obturation ferme le fond pour retirer l'entonnoir sans rien renverser",
+   "qte": "1 jeu par fluide",
+   "position": "Orifices de remplissage",
+   "conseil": "Un entonnoir par famille de fluide, repéré par sa couleur : quelques gouttes d'huile minérale dans un circuit de frein font gonfler les joints. Rincer et ranger à l'abri de la poussière. Ouvrir le circuit de refroidissement à froid seulement. Bec fendu ou filet d'adaptateur abîmé : à remplacer.",
+   "associees": [
+    "testeur_refroidissement",
+    "refractometre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "ancre": [
+    190,
+    -277,
+    88
+   ],
+   "geo": [
+    {
+     "call": "ofl_entonnoirs_grand();",
+     "mat": "outillage_fluides_orange",
+     "explode": [
+      -150.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Entonnoir à bec souple"
+    },
+    {
+     "call": "ofl_entonnoirs_bec();",
+     "mat": "outillage_fluides_plastique",
+     "explode": [
+      -150.0,
+      -10.0,
+      40.0
+     ],
+     "label": "Entonnoir à bec souple"
+    },
+    {
+     "call": "ofl_entonnoirs_adaptateur();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -150.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Entonnoir étanche pour circuit de refroidissement"
+    },
+    {
+     "call": "ofl_entonnoirs_cuve();",
+     "mat": "outillage_fluides_coque_trans",
+     "explode": [
+      -150.0,
+      -10.0,
+      34.0
+     ],
+     "label": "Entonnoir étanche pour circuit de refroidissement"
+    },
+    {
+     "call": "ofl_entonnoirs_tige();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -150.0,
+      -10.0,
+      74.0
+     ],
+     "label": "Tige d'obturation"
+    },
+    {
+     "call": "ofl_entonnoirs_ad0();",
+     "mat": "outillage_fluides_vert",
+     "explode": [
+      -150.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Adaptateurs de goulot"
+    },
+    {
+     "call": "ofl_entonnoirs_ad1();",
+     "mat": "outillage_fluides_jaune",
+     "explode": [
+      -150.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Adaptateurs de goulot"
+    }
+   ]
+  },
+  {
+   "id": "pompe_remplissage",
+   "libelle": "Pompe de remplissage pour boîte et pont",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Seringue de 200 à 1 000 ml environ",
+    "Pompe à main pour bidon ou tonnelet",
+    "Réservoir à pression avec jeu d'adaptateurs pour boîte automatique",
+    "Pompe pneumatique ou électrique"
+   ],
+   "precision": "Injecte l'huile dans un carter dont l'orifice de remplissage est sur le côté, sans place pour verser. Modèle représenté : seringue transparente graduée, flexible et canule coudée. Sur une boîte automatique sans jauge, le remplissage se fait souvent par le bas avec un adaptateur propre à la boîte",
+   "qte": "1 par famille d'huile",
+   "position": "Boîte de vitesses, pont, réducteur",
+   "conseil": "Une pompe par type d'huile, ou un rinçage complet entre deux : les huiles de boîte, de pont et de réducteur ne se mélangent pas. Remplir jusqu'au niveau prévu, véhicule horizontal ; sur une boîte automatique, le niveau se règle à une température d'huile précise, à vérifier dans la documentation du constructeur. Piston qui laisse passer l'huile : joint à remplacer.",
+   "associees": [
+    "cles_vidange",
+    "recuperateur_huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "ancre": [
+    216,
+    70,
+    58
+   ],
+   "geo": [
+    {
+     "call": "ofl_seringue_corps();",
+     "mat": "outillage_fluides_coque_trans",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps transparent gradué"
+    },
+    {
+     "call": "ofl_seringue_fonds();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps transparent gradué"
+    },
+    {
+     "call": "ofl_seringue_huile();",
+     "mat": "outillage_fluides_huile_claire",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Huile de boîte ou de pont"
+    },
+    {
+     "call": "ofl_seringue_piston();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Piston, tige et poignée"
+    },
+    {
+     "call": "ofl_seringue_tige();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Piston, tige et poignée"
+    },
+    {
+     "call": "ofl_seringue_poignee();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Piston, tige et poignée"
+    },
+    {
+     "call": "ofl_seringue_grad();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps transparent gradué"
+    },
+    {
+     "call": "ofl_seringue_flexible();",
+     "mat": "outillage_fluides_tuyau_huile",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Flexible et canule coudée"
+    },
+    {
+     "call": "ofl_seringue_canule();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -155.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Flexible et canule coudée"
+    }
+   ]
+  },
+  {
+   "id": "purgeur",
+   "libelle": "Purgeur de frein sous pression",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Purgeur à pompe manuelle",
+    "Purgeur électrique",
+    "Purgeur pneumatique par aspiration",
+    "Bouchons adaptateurs de bocal"
+   ],
+   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,4 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
+   "qte": "1 par atelier",
+   "position": "Sur le bocal de liquide de frein",
+   "conseil": "Ordre des roues : celui du constructeur. Sans indication, l'usage est de commencer par la roue la plus éloignée du maître-cylindre. Air entré dans le bloc ABS : purge pilotée à l'outil de diagnostic. Liquide neuf, de la norme inscrite sur le bouchon (DOT 4, DOT 5.1…). Faire tomber la pression à zéro avant de dévisser l'adaptateur. Le liquide attaque la peinture : rincer à l'eau. Le liquide récupéré est un déchet dangereux, à stocker à part de l'huile.",
+   "associees": [
+    "testeur_liquide_frein"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "ancre": [
+    -105,
+    -510,
+    245
+   ],
+   "geo": [
+    {
+     "call": "ofl_purge_adaptateur();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -45.0,
+      -10.0,
+      70.0
+     ],
+     "label": "Bouchon adaptateur, vissé sur le bocal"
+    },
+    {
+     "call": "ofl_purge_raccord();",
+     "mat": "outillage_trains_laiton",
+     "explode": [
+      -45.0,
+      -10.0,
+      70.0
+     ],
+     "label": "Raccord rapide"
+    },
+    {
+     "call": "ofl_purge_cuve();",
+     "mat": "outillage_trains_flacon",
+     "explode": [
+      -45.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Cuve de liquide neuf"
+    },
+    {
+     "call": "ofl_purge_liquide();",
+     "mat": "outillage_trains_liquide",
+     "explode": [
+      -45.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Liquide de frein neuf"
+    },
+    {
+     "call": "ofl_purge_tete();",
+     "mat": "outillage_trains_appui",
+     "explode": [
+      -45.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Tête : pompe, manomètre et soupape"
+    },
+    {
+     "call": "ofl_purge_pompe();",
+     "mat": "outillage_trains_chrome",
+     "explode": [
+      -45.0,
+      -10.0,
+      120.0
+     ],
+     "label": "Poignée de la pompe à main"
+    },
+    {
+     "call": "ofl_purge_mano();",
+     "mat": "outillage_trains_noir",
+     "explode": [
+      -21.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_purge_mano_cadran();",
+     "mat": "outillage_trains_blanc",
+     "explode": [
+      -21.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_purge_mano_chiffres();",
+     "mat": "outillage_trains_encre",
+     "explode": [
+      -21.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_purge_mano_aiguille();",
+     "mat": "outillage_trains_effort",
+     "explode": [
+      -21.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_purge_mano_zone();",
+     "mat": "outillage_trains_vert",
+     "explode": [
+      -21.0,
+      -10.0,
+      66.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_purge_flexible();",
+     "mat": "outillage_trains_tuyau_liquide",
+     "explode": [
+      -45.0,
+      -10.0,
+      70.0
+     ],
+     "label": "Flexible sous pression"
+    },
+    {
+     "call": "ofl_purge_manchons();",
+     "mat": "outillage_trains_laiton",
+     "explode": [
+      -45.0,
+      -10.0,
+      70.0
+     ],
+     "label": "Flexible sous pression"
+    },
+    {
+     "call": "ofl_panneau_purge_g_fond();",
+     "mat": "outillage_fluides_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_air();",
+     "mat": "outillage_fluides_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_neuf();",
+     "mat": "outillage_fluides_liquide",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_use();",
+     "mat": "outillage_fluides_huile_usee",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_parois();",
+     "mat": "outillage_fluides_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_plongeur();",
+     "mat": "outillage_fluides_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_flacon();",
+     "mat": "outillage_fluides_verre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_pompe();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_bouchon();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_piston();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_vis();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_bulles();",
+     "mat": "outillage_fluides_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_fleches();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_pastilles();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_numeros();",
+     "mat": "outillage_fluides_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_purge_g_texte();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : la purge sous pression",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "testeur_liquide_frein",
+   "libelle": "Testeur de liquide de frein",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Testeur à ébullition, qui chauffe un échantillon",
+    "Crayon à conductivité, qui estime la teneur en eau",
+    "Réfractomètre pour liquide de frein"
+   ],
+   "precision": "Le liquide de frein absorbe l'humidité, ce qui abaisse son point d'ébullition : à chaud, la vapeur se comprime et la pédale s'enfonce. Le testeur à ébullition chauffe le liquide et affiche sa température d'ébullition réelle. Le crayon mesure la conductivité et estime l'eau contenue : vert, orange, rouge. Repères courants : remplacer sous 180 °C ou à partir de 3 % d'eau environ. Minimum de la norme pour un DOT 4 chargé d'humidité : 155 °C",
+   "qte": "1 par atelier",
+   "position": "Dans le bocal de liquide de frein",
+   "conseil": "Choisir la norme du liquide (DOT 3, DOT 4, DOT 5.1) avant la mesure. Le crayon donne une indication ; le testeur à ébullition tranche. Le bocal est loin des roues, où le liquide chauffe et vieillit le plus : une bonne mesure ne dispense pas de l'intervalle de remplacement du constructeur. Essuyer la sonde après chaque essai, ne jamais y laisser d'huile. Pointes oxydées ou étalonnage impossible : à remplacer.",
+   "associees": [
+    "purgeur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "ancre": [
+    172,
+    363,
+    18
+   ],
+   "geo": [
+    {
+     "call": "ofl_frein_boitier();",
+     "mat": "outillage_fluides_coque",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_gaine();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_ecran();",
+     "mat": "outillage_fluides_ecran",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_affiche();",
+     "mat": "outillage_fluides_affiche",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_touches();",
+     "mat": "outillage_fluides_vert",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_touche2();",
+     "mat": "outillage_fluides_gris",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Testeur à ébullition"
+    },
+    {
+     "call": "ofl_frein_cable();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Sonde chauffante, plongée dans le bocal"
+    },
+    {
+     "call": "ofl_frein_sonde();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Sonde chauffante, plongée dans le bocal"
+    },
+    {
+     "call": "ofl_frein_crayon();",
+     "mat": "outillage_fluides_jaune",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Crayon testeur de teneur en eau"
+    },
+    {
+     "call": "ofl_frein_pointes();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Crayon testeur de teneur en eau"
+    },
+    {
+     "call": "ofl_frein_led_v();",
+     "mat": "outillage_fluides_voyant",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Crayon testeur de teneur en eau"
+    },
+    {
+     "call": "ofl_frein_led_j();",
+     "mat": "outillage_fluides_orange",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Crayon testeur de teneur en eau"
+    },
+    {
+     "call": "ofl_frein_led_r();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -140.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Crayon testeur de teneur en eau"
+    }
+   ]
+  },
+  {
+   "id": "refractometre",
+   "libelle": "Réfractomètre d'atelier",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Optique, à trois échelles : antigel, batterie, solution d'urée",
+    "Optique, pour liquide de refroidissement seul",
+    "Numérique"
+   ],
+   "precision": "Une goutte sur le prisme dévie la lumière selon sa concentration : la limite entre zone bleue et zone claire se lit sur l'échelle du produit. Antigel : température de protection, avec une échelle pour l'éthylène glycol et une pour le propylène glycol. Batterie ouverte au plomb : densité de l'électrolyte. Solution d'urée AUS 32 des diesels : 32,5 % attendus, soit 31,8 à 33,2 % en tolérance",
+   "qte": "1 par atelier",
+   "position": "Goutte prélevée à la pipette",
+   "conseil": "Étalonner à l'eau distillée, à 20 °C environ : la limite doit tomber sur la ligne d'eau, sinon tourner la vis d'étalonnage. Appareil et liquide à la même température. Essuyer le prisme au chiffon doux entre deux produits. L'électrolyte est de l'acide sulfurique : gants et lunettes. Ne convient pas à une batterie étanche. Prisme rayé ou image floue après réglage : appareil à remplacer.",
+   "associees": [
+    "entonnoirs",
+    "testeur_refroidissement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "ancre": [
+    214,
+    438,
+    30
+   ],
+   "selon": {
+    "essence": {
+     "precision": "Une goutte sur le prisme dévie la lumière selon sa concentration : la limite entre zone bleue et zone claire se lit sur l'échelle du produit. Antigel : température de protection, avec une échelle pour l'éthylène glycol et une pour le propylène glycol. Batterie ouverte au plomb : densité de l'électrolyte"
+    },
+    "hybride": {
+     "precision": "Une goutte sur le prisme dévie la lumière selon sa concentration : la limite entre zone bleue et zone claire se lit sur l'échelle du produit. Antigel : température de protection, avec une échelle pour l'éthylène glycol et une pour le propylène glycol. Batterie ouverte au plomb : densité de l'électrolyte"
+    },
+    "electrique": {
+     "precision": "Une goutte sur le prisme dévie la lumière selon sa concentration : la limite entre zone bleue et zone claire se lit sur l'échelle du produit. Antigel : température de protection, avec une échelle pour l'éthylène glycol et une pour le propylène glycol. Il ne mesure pas la conductivité d'un liquide de refroidissement de batterie : sa conformité se vérifie avec le moyen prévu par le constructeur"
+    }
+   },
+   "geo": [
+    {
+     "call": "ofl_refracto_prisme();",
+     "mat": "outillage_fluides_alu",
+     "explode": [
+      -183.0,
+      -44.0,
+      0.0
+     ],
+     "label": "Corps et prisme"
+    },
+    {
+     "call": "ofl_refracto_verre();",
+     "mat": "outillage_fluides_verre",
+     "explode": [
+      -183.0,
+      -44.0,
+      0.0
+     ],
+     "label": "Corps et prisme"
+    },
+    {
+     "call": "ofl_refracto_volet();",
+     "mat": "outillage_fluides_volet",
+     "explode": [
+      -183.0,
+      -44.0,
+      26.0
+     ],
+     "label": "Volet transparent"
+    },
+    {
+     "call": "ofl_refracto_tube();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -183.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tube optique et poignée"
+    },
+    {
+     "call": "ofl_refracto_poignee();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -183.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tube optique et poignée"
+    },
+    {
+     "call": "ofl_refracto_vis();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -183.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Vis d'étalonnage"
+    },
+    {
+     "call": "ofl_refracto_lentille();",
+     "mat": "outillage_fluides_verre",
+     "explode": [
+      -183.0,
+      20.0,
+      0.0
+     ],
+     "label": "Réticule gradué et lentilles"
+    },
+    {
+     "call": "ofl_refracto_oculaire();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -183.0,
+      52.0,
+      0.0
+     ],
+     "label": "Oculaire réglable"
+    },
+    {
+     "call": "ofl_refracto_pipette();",
+     "mat": "outillage_fluides_tuyau",
+     "explode": [
+      -183.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Pipette"
+    },
+    {
+     "call": "ofl_refracto_poire();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -183.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Pipette"
+    },
+    {
+     "call": "ofl_panneau_refracto_g_fond();",
+     "mat": "outillage_fluides_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_bleu();",
+     "mat": "outillage_fluides_bleu_champ",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_clair();",
+     "mat": "outillage_fluides_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_tour();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_grad_n();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_grad_b();",
+     "mat": "outillage_fluides_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_ligne();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_refracto_g_texte();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : ce que l'on voit dans l'oculaire",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "testeur_refroidissement",
+   "libelle": "Testeur de pression du circuit de refroidissement",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pompe à main et jeu d'adaptateurs",
+    "Contrôle du bouchon de vase ou de radiateur",
+    "Remplissage sous vide, à l'air comprimé"
+   ],
+   "precision": "Met le circuit froid sous pression, moteur arrêté, pour faire apparaître une fuite. Le bouchon adaptateur remplace celui du vase d'expansion. On monte à la pression gravée sur le bouchon d'origine, 1 à 1,5 bar le plus souvent, sans la dépasser. Aiguille stable au moins une minute : circuit étanche. Un adaptateur permet aussi de vérifier l'ouverture du bouchon lui-même",
+   "qte": "1 par atelier",
+   "position": "Vase d'expansion ou radiateur",
+   "conseil": "Ne jamais ouvrir un circuit chaud : liquide brûlant sous pression. L'aiguille descend et rien ne coule dehors : chercher dans l'habitacle (radiateur de chauffage) ou vers le joint de culasse. Laisser tomber la pression par le bouton de décharge avant de démonter. Le liquide récupéré est un déchet dangereux, à stocker à part. Joints des adaptateurs coupés ou durcis : à remplacer, ils faussent l'essai.",
+   "associees": [
+    "entonnoirs",
+    "refractometre"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "ancre": [
+    -162,
+    -95,
+    36
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Ne jamais ouvrir un circuit chaud. L'aiguille descend et rien ne coule dehors : chercher vers le radiateur de chauffage, la plaque de refroidissement de la batterie ou l'échangeur du fluide frigorigène. Une fuite dans la batterie de traction impose la procédure haute tension du constructeur. Laisser tomber la pression par le bouton de décharge avant de démonter. Le liquide récupéré est un déchet dangereux, à stocker à part. Joints des adaptateurs coupés ou durcis : à remplacer, ils faussent l'essai."
+    }
+   },
+   "geo": [
+    {
+     "call": "ofl_pression_m_gaine();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_boitier();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_bourdon();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_cadran();",
+     "mat": "outillage_fluides_cadran",
+     "explode": [
+      -35.0,
+      -27.0,
+      34.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_encre();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -35.0,
+      -27.0,
+      34.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_aiguille();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -35.0,
+      -27.0,
+      34.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_m_lunette();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -35.0,
+      -27.0,
+      52.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "ofl_pression_bloc();",
+     "mat": "outillage_fluides_alu",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_pression_corps();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_pression_tige();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -1.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_pression_poignee();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -1.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "ofl_pression_purge();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Bouton de décharge"
+    },
+    {
+     "call": "ofl_pression_flexible();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Bouchon adaptateur et flexible"
+    },
+    {
+     "call": "ofl_pression_bouchon();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Bouchon adaptateur et flexible"
+    },
+    {
+     "call": "ofl_pression_raccord();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Bouchon adaptateur et flexible"
+    },
+    {
+     "call": "ofl_pression_ad0();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Adaptateurs de vase d'expansion et de radiateur"
+    },
+    {
+     "call": "ofl_pression_ad1();",
+     "mat": "outillage_fluides_vert",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Adaptateurs de vase d'expansion et de radiateur"
+    },
+    {
+     "call": "ofl_pression_ad2();",
+     "mat": "outillage_fluides_jaune",
+     "explode": [
+      -35.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Adaptateurs de vase d'expansion et de radiateur"
+    }
+   ]
+  },
+  {
+   "id": "station_climatisation",
+   "libelle": "Station de climatisation",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; utilisation réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Pour R1234yf",
+    "Pour R134a",
+    "Double fluide, à circuits séparés",
+    "Avec analyseur de fluide intégré"
+   ],
+   "precision": "Récupère le fluide frigorigène, le filtre, fait le vide, contrôle la tenue du vide, puis charge la masse exacte de l'étiquette sous capot. Le vide évacue l'air et l'humidité : au moins 15 à 30 minutes, davantage si le circuit est resté ouvert. R134a et R1234yf ont chacun leurs raccords et leur station, sauf station double conçue pour les deux ; le R1234yf est légèrement inflammable et demande une station prévue pour lui. Représentée à l'échelle 1/3",
+   "qte": "1 par fluide",
+   "position": "Valves de service haute et basse pression du véhicule",
+   "conseil": "Entreprise titulaire de l'attestation de capacité (catégorie V pour les véhicules) et intervenant titulaire de l'attestation d'aptitude : les deux sont obligatoires. Dégazage à l'air libre interdit : tout le fluide se récupère. Identifier le fluide avant de brancher. Local ventilé, sans flamme ni étincelle, gants et lunettes. Ne jamais recharger un circuit qui fuit. Remettre la quantité d'huile récupérée, de l'huile prescrite. Entretien : huile de pompe à vide, filtre déshydrateur, étalonnage de la balance.",
+   "associees": [
+    "raccords_climatisation",
+    "detecteur_fuite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "ancre": [
+    -279,
+    195,
+    115
+   ],
+   "selon": {
+    "hybride": {
+     "conseil": "Entreprise titulaire de l'attestation de capacité (catégorie V pour les véhicules) et intervenant titulaire de l'attestation d'aptitude : les deux sont obligatoires. Dégazage à l'air libre interdit : tout le fluide se récupère. Compresseur haute tension : seulement l'huile isolante prescrite, propre au compresseur ; 1 % d'huile PAG ordinaire suffit à dégrader son isolement. Station et flexibles dédiés ou rincés avant de brancher, aucun traceur non prévu par le constructeur. Intervention sur le compresseur ou ses câbles : personnel habilité, circuit haute tension consigné. Identifier le fluide avant de brancher. Local ventilé, sans flamme ni étincelle. Ne jamais recharger un circuit qui fuit."
+    },
+    "electrique": {
+     "conseil": "Entreprise titulaire de l'attestation de capacité (catégorie V pour les véhicules) et intervenant titulaire de l'attestation d'aptitude : les deux sont obligatoires. Dégazage à l'air libre interdit : tout le fluide se récupère. Compresseur haute tension : seulement l'huile isolante prescrite, propre au compresseur ; 1 % d'huile PAG ordinaire suffit à dégrader son isolement. Station et flexibles dédiés ou rincés avant de brancher, aucun traceur non prévu par le constructeur. Intervention sur le compresseur ou ses câbles : personnel habilité, circuit haute tension consigné. Identifier le fluide avant de brancher. Local ventilé, sans flamme ni étincelle. Ne jamais recharger un circuit qui fuit."
+    }
+   },
+   "geo": [
+    {
+     "call": "ofl_station_roues();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Base, roues et poignée"
+    },
+    {
+     "call": "ofl_station_essieu();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Base, roues et poignée"
+    },
+    {
+     "call": "ofl_station_base();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Base, roues et poignée"
+    },
+    {
+     "call": "ofl_station_balance();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Balance et bouteille interne"
+    },
+    {
+     "call": "ofl_station_bouteille();",
+     "mat": "outillage_fluides_alu",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Balance et bouteille interne"
+    },
+    {
+     "call": "ofl_station_robinet();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Balance et bouteille interne"
+    },
+    {
+     "call": "ofl_station_compresseur();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Compresseur de récupération"
+    },
+    {
+     "call": "ofl_station_pompe();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Pompe à vide"
+    },
+    {
+     "call": "ofl_station_filtre();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Filtre déshydrateur et séparateur d'huile"
+    },
+    {
+     "call": "ofl_station_carrosserie();",
+     "mat": "outillage_fluides_coque",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Carrosserie et console"
+    },
+    {
+     "call": "ofl_station_console();",
+     "mat": "outillage_fluides_console",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Carrosserie et console"
+    },
+    {
+     "call": "ofl_station_ecran();",
+     "mat": "outillage_fluides_ecran",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Écran : récupération, vide, charge au gramme"
+    },
+    {
+     "call": "ofl_station_affiche();",
+     "mat": "outillage_fluides_affiche",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Écran : récupération, vide, charge au gramme"
+    },
+    {
+     "call": "ofl_station_touches();",
+     "mat": "outillage_fluides_gris",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Écran : récupération, vide, charge au gramme"
+    },
+    {
+     "call": "ofl_station_lunBP();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_cadBP();",
+     "mat": "outillage_fluides_cadran",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_aigBP();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_flexBP();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Flexible basse pression (bleu)"
+    },
+    {
+     "call": "ofl_station_boutBP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Flexible basse pression (bleu)"
+    },
+    {
+     "call": "ofl_station_lunHP();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_cadHP();",
+     "mat": "outillage_fluides_cadran",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_aigHP();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Manomètres haute et basse pression"
+    },
+    {
+     "call": "ofl_station_flexHP();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Flexible haute pression (rouge)"
+    },
+    {
+     "call": "ofl_station_boutHP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      5.0,
+      0.0
+     ],
+     "label": "Flexible haute pression (rouge)"
+    },
+    {
+     "call": "ofl_station_poignee();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -25.0,
+      5.0,
+      190.0
+     ],
+     "label": "Carrosserie et console"
+    },
+    {
+     "call": "ofl_panneau_station_g_fond();",
+     "mat": "outillage_fluides_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_fluide_bp();",
+     "mat": "outillage_fluides_bleu_gaz",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_fluide_vide();",
+     "mat": "outillage_fluides_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_fluide_liq();",
+     "mat": "outillage_fluides_rouge_gaz",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_parois();",
+     "mat": "outillage_fluides_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_filtre();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_machines();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_bouteilles();",
+     "mat": "outillage_fluides_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_balance();",
+     "mat": "outillage_fluides_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_sigles();",
+     "mat": "outillage_fluides_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_kg();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_fleches();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_cloisons();",
+     "mat": "outillage_fluides_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    },
+    {
+     "call": "ofl_panneau_station_g_texte();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Schéma : récupérer, faire le vide, charger",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "raccords_climatisation",
+   "libelle": "Raccords de station de climatisation, haute et basse pression",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; utilisation réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Raccords R1234yf",
+    "Raccords R134a",
+    "Joints et poussoirs de rechange",
+    "Flexibles de station"
+   ],
+   "precision": "Raccords rapides à verrouillage : bleu pour la basse pression, rouge pour la haute pression. Les diamètres diffèrent entre les deux côtés et entre les fluides, pour empêcher toute erreur de branchement. Modèle représenté : R1234yf, valve de service de 17 mm en haute pression et de 14 mm en basse pression. La molette pousse la tige qui ouvre la valve",
+   "qte": "1 paire par station",
+   "position": "Sur les valves de service du véhicule",
+   "conseil": "Molette dévissée à fond avant de brancher : verrouiller le raccord d'abord, ouvrir ensuite. Fermer la molette avant de débrancher. Ne jamais monter d'adaptateur pour passer d'un fluide à l'autre. Joint gonflé, coupé ou sec : à remplacer, c'est une fuite. Reposer les capuchons des valves, qui participent à l'étanchéité.",
+   "associees": [
+    "station_climatisation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "ancre": [
+    -85,
+    143,
+    84
+   ],
+   "geo": [
+    {
+     "call": "ofl_raccords_jointBP();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -45.0,
+      0.0,
+      14.0
+     ],
+     "label": "Basse pression : joint d'étanchéité"
+    },
+    {
+     "call": "ofl_raccords_corpsBP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Basse pression : corps du raccord rapide"
+    },
+    {
+     "call": "ofl_raccords_bagueBP();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -45.0,
+      0.0,
+      38.0
+     ],
+     "label": "Basse pression : bague de verrouillage"
+    },
+    {
+     "call": "ofl_raccords_tigeBP();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -45.0,
+      0.0,
+      104.0
+     ],
+     "label": "Basse pression : poussoir et molette d'ouverture"
+    },
+    {
+     "call": "ofl_raccords_moletteBP();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -45.0,
+      0.0,
+      104.0
+     ],
+     "label": "Basse pression : poussoir et molette d'ouverture"
+    },
+    {
+     "call": "ofl_raccords_flexBP();",
+     "mat": "outillage_fluides_bleu",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Basse pression : corps du raccord rapide"
+    },
+    {
+     "call": "ofl_raccords_sertisBP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Basse pression : corps du raccord rapide"
+    },
+    {
+     "call": "ofl_raccords_jointHP();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -45.0,
+      0.0,
+      14.0
+     ],
+     "label": "Haute pression : joint d'étanchéité"
+    },
+    {
+     "call": "ofl_raccords_corpsHP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Haute pression : corps du raccord rapide"
+    },
+    {
+     "call": "ofl_raccords_bagueHP();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -45.0,
+      0.0,
+      38.0
+     ],
+     "label": "Haute pression : bague de verrouillage"
+    },
+    {
+     "call": "ofl_raccords_tigeHP();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -45.0,
+      0.0,
+      104.0
+     ],
+     "label": "Haute pression : poussoir et molette d'ouverture"
+    },
+    {
+     "call": "ofl_raccords_moletteHP();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -45.0,
+      0.0,
+      104.0
+     ],
+     "label": "Haute pression : poussoir et molette d'ouverture"
+    },
+    {
+     "call": "ofl_raccords_flexHP();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Haute pression : corps du raccord rapide"
+    },
+    {
+     "call": "ofl_raccords_sertisHP();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -45.0,
+      0.0,
+      74.0
+     ],
+     "label": "Haute pression : corps du raccord rapide"
+    }
+   ]
+  },
+  {
+   "id": "detecteur_fuite",
+   "libelle": "Détecteurs de fuite de climatisation",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; utilisation réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Lampe à ultraviolets, lunettes et traceur fluorescent",
+    "Détecteur électronique de fluide frigorigène",
+    "Kit azote hydrogéné : bouteille, détendeur et détecteur d'hydrogène",
+    "Mousse de détection"
+   ],
+   "precision": "Trois méthodes. Le traceur mêlé à l'huile sort avec la fuite et brille sous la lampe à ultraviolets. Le détecteur électronique signale le fluide par un son et des voyants, même à un endroit caché comme l'évaporateur. Circuit vidé de son fluide, un mélange de 95 % d'azote et 5 % d'hydrogène s'échappe par la fuite et se repère au détecteur d'hydrogène. Bouteille représentée à l'échelle 1/3",
+   "qte": "1 de chaque par atelier",
+   "position": "Raccords, condenseur, compresseur, évaporateur",
+   "conseil": "Azote hydrogéné : récupérer d'abord le fluide, toujours passer par un détendeur, commencer à 2 bar au plus, puis monter par paliers sans dépasser le maximum du constructeur. Jamais d'air comprimé ni d'oxygène dans le circuit. L'hydrogène monte : passer la sonde au-dessus du raccord. Fluide frigorigène : passer la sonde dessous, il est plus lourd que l'air. Traceur : compatible avec le fluide et l'huile, en dose prévue. Essuyer les traces après réparation. Lunettes obligatoires avec la lampe.",
+   "associees": [
+    "station_climatisation"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "ancre": [
+    -55,
+    515,
+    30
+   ],
+   "geo": [
+    {
+     "call": "ofl_gaz_bouteille();",
+     "mat": "outillage_fluides_gris",
+     "explode": [
+      -25.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_robinet();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -25.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_detendeur();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_boite0();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_cadran0();",
+     "mat": "outillage_fluides_cadran",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_aig0();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_boite2();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_cadran2();",
+     "mat": "outillage_fluides_cadran",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_aig2();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_gaz_tuyau();",
+     "mat": "outillage_fluides_jaune",
+     "explode": [
+      5.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille d'azote hydrogéné et détendeur"
+    },
+    {
+     "call": "ofl_fuite_lampe();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Lampe à ultraviolets"
+    },
+    {
+     "call": "ofl_fuite_led();",
+     "mat": "outillage_fluides_uv",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Lampe à ultraviolets"
+    },
+    {
+     "call": "ofl_fuite_bouton();",
+     "mat": "outillage_fluides_violet",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Lampe à ultraviolets"
+    },
+    {
+     "call": "ofl_fuite_verres();",
+     "mat": "outillage_fluides_jaune_verre",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Lunettes de contraste"
+    },
+    {
+     "call": "ofl_fuite_monture();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Lunettes de contraste"
+    },
+    {
+     "call": "ofl_fuite_cart();",
+     "mat": "outillage_fluides_traceur",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Traceur fluorescent en cartouche"
+    },
+    {
+     "call": "ofl_fuite_piston();",
+     "mat": "outillage_fluides_acier_noir",
+     "explode": [
+      -35.0,
+      -9.0,
+      0.0
+     ],
+     "label": "Traceur fluorescent en cartouche"
+    },
+    {
+     "call": "ofl_fuite_boitier();",
+     "mat": "outillage_fluides_coque",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_face();",
+     "mat": "outillage_fluides_gris",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_barre();",
+     "mat": "outillage_fluides_voyant",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_barre2();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_touches();",
+     "mat": "outillage_fluides_caoutchouc",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_col();",
+     "mat": "outillage_fluides_chrome",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    },
+    {
+     "call": "ofl_fuite_nez();",
+     "mat": "outillage_fluides_rouge",
+     "explode": [
+      -35.0,
+      5.0,
+      0.0
+     ],
+     "label": "Détecteur électronique à col souple"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Établi, socle à l'échelle 1/3 et pièces du véhicule (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail, socle des appareils représentés à l'échelle 1/3, bocal et maître-cylindre, valves de service, bouchon de vidange et sa bague",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "ofl_socle_socle();",
+     "mat": "outillage_fluides_etabli",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_socle_texte();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -25.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_purge_bocal();",
+     "mat": "outillage_trains_flacon",
+     "explode": [
+      -45.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Vase d'expansion, liquide de frein"
+    },
+    {
+     "call": "ofl_purge_maitre();",
+     "mat": "outillage_trains_vehicule",
+     "explode": [
+      -45.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Maître-cylindre de frein"
+    },
+    {
+     "call": "ofl_purge_pied();",
+     "mat": "outillage_trains_etabli",
+     "explode": [
+      -45.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Cales de l'établi"
+    },
+    {
+     "call": "ofl_raccords_caleBP();",
+     "mat": "outillage_fluides_contexte",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_raccords_coteBP();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_raccords_portBP();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ],
+     "label": "Valve de service du véhicule"
+    },
+    {
+     "call": "ofl_raccords_caleHP();",
+     "mat": "outillage_fluides_contexte",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_raccords_coteHP();",
+     "mat": "outillage_fluides_encre",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ofl_raccords_portHP();",
+     "mat": "outillage_fluides_laiton",
+     "explode": [
+      -45.0,
+      0.0,
+      0.0
+     ],
+     "label": "Valve de service du véhicule"
+    },
+    {
+     "call": "ofl_cles_bouchon();",
+     "mat": "outillage_fluides_acier",
+     "explode": [
+      -140.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Bouchon de vidange, carter d'huile",
+     "motorisations": [
+      "essence",
+      "diesel",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ofl_cles_bague();",
+     "mat": "outillage_fluides_cuivre",
+     "explode": [
+      -140.0,
+      -10.0,
+      22.0
+     ],
+     "label": "Bague d'étanchéité, vis de vidange d'huile",
+     "motorisations": [
+      "essence",
+      "diesel",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ofl_etabli_plan();",
+     "mat": "outillage_fluides_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}
