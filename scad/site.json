@@ -949,8 +949,7 @@
         },
         {
           "id": "outillage_pneu",
-          "titre": "Pneumatiques et géométrie",
-          "a_venir": true
+          "titre": "Pneumatiques et géométrie"
         },
         {
           "id": "outillage_fluides",

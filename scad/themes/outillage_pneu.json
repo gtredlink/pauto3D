@@ -1,0 +1,2384 @@
+{
+ "id": "outillage_pneu",
+ "titre": "Pneumatiques et géométrie",
+ "scad": "outillage_pneu.scad",
+ "camera": [
+  0.72,
+  0.02,
+  0.62
+ ],
+ "materiaux": {
+  "outillage_pneu_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_pneu_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_pneu_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_pneu_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_pneu_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_pneu_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "outillage_pneu_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_pneu_grip": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "outillage_pneu_coque": {
+   "color": [
+    0.03,
+    0.2,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.34
+  },
+  "outillage_pneu_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_pneu_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_pneu_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_pneu_orange": {
+   "color": [
+    0.8,
+    0.2,
+    0.01
+   ],
+   "metalness": 0.1,
+   "roughness": 0.36
+  },
+  "outillage_pneu_cadran": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_pneu_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_pneu_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_pneu_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_pneu_voyant": {
+   "color": [
+    0.1,
+    0.85,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_pneu_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_pneu_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_pneu_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_pneu_air": {
+   "color": [
+    0.12,
+    0.52,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_pneu_gris": {
+   "color": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "outillage_pneu_gris_clair": {
+   "color": [
+    0.78,
+    0.8,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_pneu_pneu_ctx": {
+   "color": [
+    0.3,
+    0.33,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.3
+  },
+  "outillage_pneu_jante_ctx": {
+   "color": [
+    0.72,
+    0.76,
+    0.8
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4,
+   "opacity": 0.42
+  },
+  "outillage_pneu_zinc": {
+   "color": [
+    0.58,
+    0.61,
+    0.65
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "outillage_pneu_ruban": {
+   "color": [
+    0.75,
+    0.1,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_pneu_meche": {
+   "color": [
+    0.2,
+    0.09,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_pneu_bois": {
+   "color": [
+    0.55,
+    0.33,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_pneu_verre": {
+   "color": [
+    0.06,
+    0.12,
+    0.25
+   ],
+   "metalness": 0.2,
+   "roughness": 0.1
+  }
+ },
+ "sources": [
+  "Démonte-pneu : plateau, mors, tête, colonne, détalonneur, pédales (figures 1 à 5) : https://patents.google.com/patent/US7882882",
+  "Mise en place du talon, 40 psi au plus, cage : https://www.ustires.org/system/files/2025-02/TISB_46_4%20FINAL%202021.pdf",
+  "Claquement du talon 3,3 bar, mise en place 4 bar au plus, se tenir à l'écart : https://www.continental-tires.com/products/b2c/car/technical-services/tire-mounting-safety-instruction/",
+  "Flexible de 3 m, ne pas rester face au pneu, cage (gros pneus) : https://metro.michelin.com/fr/conseils/un-gonflage-en-securite",
+  "Réparation : bande de roulement, 6 mm, tige et pièce : https://www.ustires.org/tire-care-safety/tire-repair-basics",
+  "Réparation interdite à partir de 6 mm et au flanc, limite légale 1,6 mm : https://www.continental-tires.com/fr/fr/tire-knowledge/tire-repair/",
+  "Équilibreuse : cônes, écrou, cloche, programmes statique et dynamique (notice) : https://vsgdover.bynder.com/m/414a1b1bf85f3267/original/R155-Operation-Maintenance-Manual-1297-M052-02-RWB355S-R155-EN-pdf.pdf",
+  "Équilibreuse : liste des pièces et montage des cônes (notice) : https://vsgdover.bynder.com/m/854cecbc106285d/original/R540-Instruction-Manual-pdf.pdf",
+  "Balourd résiduel de 5 g ou moins : https://conseils.hellopro.fr/comment-fonctionne-une-equilibreuse-de-roue-4708.html",
+  "Affichage résiduel de 4 g au plus (notice) : https://www.manualslib.com/manual/1631347/Talyn-Plus-2.html?page=13",
+  "Carrossage de -0,5 à -1,5 degré, chasse de 2 à 5 degrés : https://blog.piecesetpneus.com/?p=173022",
+  "Démontage d'un pneu avec capteur de pression : https://www.vehicleservicepros.com/service-repair/diagnostics-and-drivability/article/12093136/the-process-to-remove-a-tire-with-a-tpms-sensor"
+ ],
+ "pieces": [
+  {
+   "id": "demonte_pneu",
+   "libelle": "Démonte-pneu à plateau",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À bras pivotant (déport latéral)",
+    "À colonne basculante",
+    "Avec un ou deux bras d'assistance (pneus à flanc bas ou à roulage à plat)",
+    "Sans levier (tête à crochet)",
+    "À prise centrale (sans mors sur la jante)"
+   ],
+   "precision": "Sépare le pneu de la jante, puis remonte le pneu neuf. La palette du détalonneur décolle le talon de son siège ; les quatre mors tiennent la jante sur le plateau ; la tête, réglée tout près du rebord, fait passer le talon pendant que le plateau tourne. Trois pédales : mors, rotation, colonne ou bras selon la machine. Modèle représenté au quart de sa taille, à colonne basculante",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "AVANT : dégonfler entièrement et retirer l'obus ; ôter les masses. CAPTEUR DE PRESSION : ne jamais appuyer la palette près de la valve, décoller le talon à l'opposé ou au moins à un quart de tour ; au montage comme au démontage, garder le capteur loin de la tête. PASSAGE DU TALON : lubrifier les deux talons à la pâte de montage et maintenir le côté opposé à la tête dans le creux de la jante ; si l'effort monte, arrêter, sinon la tringle casse. Régler un petit jeu entre la tête et la jante, selon la notice. USURE : protections de tête et de mors fendues, palette tordue, mors qui glissent, fuite d'air aux vérins. Mains hors du plateau en rotation.",
+   "associees": [
+    "leviers_protections",
+    "pistolet_gonflage",
+    "outil_valve"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "op_demonte_pneu_bati();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -40.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Bâti et plateau tournant"
+    },
+    {
+     "call": "op_demonte_pneu_pieds();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -40.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Bâti et plateau tournant"
+    },
+    {
+     "call": "op_demonte_pneu_plinthe();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -40.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Bâti et plateau tournant"
+    },
+    {
+     "call": "op_demonte_pneu_pedales();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -14.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Pédales de commande"
+    },
+    {
+     "call": "op_demonte_pneu_pivot();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -40.0,
+      -15.0,
+      6.0
+     ],
+     "label": "Bâti et plateau tournant"
+    },
+    {
+     "call": "op_demonte_pneu_plateau();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -40.0,
+      -15.0,
+      14.0
+     ],
+     "label": "Bâti et plateau tournant"
+    },
+    {
+     "call": "op_demonte_pneu_mors();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -40.0,
+      -15.0,
+      32.0
+     ],
+     "label": "Mors de serrage"
+    },
+    {
+     "call": "op_demonte_pneu_mors_plast();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -40.0,
+      -15.0,
+      40.0
+     ],
+     "label": "Mors de serrage"
+    },
+    {
+     "call": "op_demonte_pneu_colonne();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -74.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Colonne et bras"
+    },
+    {
+     "call": "op_demonte_pneu_bras();",
+     "mat": "outillage_pneu_gris",
+     "explode": [
+      -74.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Colonne et bras"
+    },
+    {
+     "call": "op_demonte_pneu_tige();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -74.0,
+      -15.0,
+      22.0
+     ],
+     "label": "Colonne et bras"
+    },
+    {
+     "call": "op_demonte_pneu_levier();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -74.0,
+      1.0,
+      0.0
+     ],
+     "label": "Colonne et bras"
+    },
+    {
+     "call": "op_demonte_pneu_tete();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -74.0,
+      -15.0,
+      22.0
+     ],
+     "label": "Tête de montage"
+    },
+    {
+     "call": "op_demonte_pneu_galet();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -74.0,
+      -15.0,
+      22.0
+     ],
+     "label": "Tête de montage"
+    },
+    {
+     "call": "op_demonte_pneu_det_bras();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -40.0,
+      29.0,
+      0.0
+     ],
+     "label": "Détalonneur (palette et appui)"
+    },
+    {
+     "call": "op_demonte_pneu_det_poignee();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -40.0,
+      29.0,
+      0.0
+     ],
+     "label": "Détalonneur (palette et appui)"
+    },
+    {
+     "call": "op_demonte_pneu_det_palette();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -40.0,
+      29.0,
+      0.0
+     ],
+     "label": "Détalonneur (palette et appui)"
+    },
+    {
+     "call": "op_demonte_pneu_det_appui();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -40.0,
+      1.0,
+      0.0
+     ],
+     "label": "Détalonneur (palette et appui)"
+    }
+   ]
+  },
+  {
+   "id": "leviers_protections",
+   "libelle": "Leviers démonte-pneu et protections de jante",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Levier à bout cintré, avec ou sans gaine",
+    "Protège-jante à clipser sur le rebord",
+    "Semelles en plastique pour la tête",
+    "Coiffes de mors et de palette"
+   ],
+   "precision": "Le levier soulève le talon par-dessus la tête du démonte-pneu. Les protections en plastique séparent l'acier de la jante : protège-jante sur le rebord, semelles sous la tête, coiffes sur les mors. Leviers courants de 300 à 600 mm ; représentés à 60 % environ de leur taille",
+   "qte": "2 leviers et 1 jeu de protections",
+   "position": "Poste pneumatique",
+   "conseil": "Une jante en alliage se raye et se corrode ensuite sous le vernis : toujours protéger. Ne pas enfoncer le levier plus loin que le talon, il blesserait la gomme intérieure ou le capteur de pression. À remplacer : semelle amincie ou fendue, coiffe percée, levier ébréché ou tordu. Vérifier que semelles et coiffes correspondent à la tête et aux mors de la machine.",
+   "associees": [
+    "demonte_pneu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "op_leviers_levier0();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Leviers démonte-pneu"
+    },
+    {
+     "call": "op_leviers_gaine0();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Leviers démonte-pneu"
+    },
+    {
+     "call": "op_leviers_levier1();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Leviers démonte-pneu"
+    },
+    {
+     "call": "op_leviers_gaine1();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Leviers démonte-pneu"
+    },
+    {
+     "call": "op_leviers_protege0();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protège-jante"
+    },
+    {
+     "call": "op_leviers_protege1();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protège-jante"
+    },
+    {
+     "call": "op_leviers_semelle0();",
+     "mat": "outillage_pneu_gris_clair",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protections de tête et de mors"
+    },
+    {
+     "call": "op_leviers_semelle1();",
+     "mat": "outillage_pneu_gris_clair",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protections de tête et de mors"
+    },
+    {
+     "call": "op_leviers_coiffe0();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protections de tête et de mors"
+    },
+    {
+     "call": "op_leviers_coiffe1();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protections de tête et de mors"
+    }
+   ],
+   "ancre": [
+    -60,
+    340,
+    12
+   ]
+  },
+  {
+   "id": "outil_valve",
+   "libelle": "Démonte-obus et tire-valve",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Démonte-obus à manche",
+    "Démonte-obus à couple prédéfini",
+    "Outil à quatre fonctions (démonter, tarauder, fileter)",
+    "Tire-valve à levier pour valve caoutchouc"
+   ],
+   "precision": "Le démonte-obus visse et dévisse l'obus, la petite soupape logée dans la valve. L'outil à quatre fonctions répare aussi les filets. Le tire-valve se visse sur une valve caoutchouc neuve et la fait passer dans le trou de la jante. Outils représentés 1,5 fois plus grands que nature",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "DÉGONFLER en se tenant de côté : l'obus peut partir comme un projectile. Obus à serrer sans forcer, de préférence avec l'outil à couple prédéfini : trop serré, il fuit et se casse. Sur un capteur de pression à tige en aluminium, obus nickelé seulement. Valve caoutchouc neuve à chaque pneu neuf, mouillée à la pâte de montage avant de la tirer. Finir par un contrôle de fuite à l'eau savonneuse, puis remettre le bouchon.",
+   "associees": [
+    "outil_tpms",
+    "pistolet_gonflage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "op_valve_manche();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Démonte-obus à manche"
+    },
+    {
+     "call": "op_valve_tige_o();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Démonte-obus à manche"
+    },
+    {
+     "call": "op_valve_obus();",
+     "mat": "outillage_pneu_laiton",
+     "explode": [
+      -95.0,
+      8.0,
+      0.0
+     ],
+     "label": "Obus de valve"
+    },
+    {
+     "call": "op_valve_croix();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Outil à quatre fonctions"
+    },
+    {
+     "call": "op_valve_croix_filets();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Outil à quatre fonctions"
+    },
+    {
+     "call": "op_valve_levier_v();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tire-valve"
+    },
+    {
+     "call": "op_valve_poignee_v();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -95.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tire-valve"
+    },
+    {
+     "call": "op_valve_valve_c();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -99.0,
+      2.0,
+      0.0
+     ],
+     "label": "Valve de roue en caoutchouc"
+    }
+   ]
+  },
+  {
+   "id": "pistolet_gonflage",
+   "libelle": "Pistolet de gonflage à manomètre",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À manomètre à aiguille",
+    "À affichage numérique",
+    "Embout à agrafe (tient seul sur la valve)",
+    "Embout double pour roues jumelées",
+    "Gonfleur automatique à pression programmée"
+   ],
+   "precision": "Gonfle, mesure et dégonfle avec la même gâchette : à fond pour gonfler, à mi-course pour purger, relâchée pour lire. L'embout à agrafe tient seul sur la valve et permet de rester à distance. Représenté à 80 % de sa taille, avec un flexible raccourci",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "MISE EN PLACE DU TALON, étape dangereuse : pneu bien fixé, embout à agrafe et flexible long (3 m pour les gros pneus), jamais la tête ni les mains au-dessus de la roue, jamais face au flanc ; rester hors de la trajectoire d'un éclatement. PRESSION MAXIMALE : 2,8 bar (40 psi) selon la profession nord-américaine ; un grand manufacturier donne 3,3 bar pour le claquement du talon et 4 bar au plus pour finir de l'asseoir. Suivre la plus basse des limites écrites sur le pneu, la jante et la machine. Le talon ne se place pas : dégonfler, relubrifier, recommencer, ne jamais monter plus haut. Pneu de camionnette, gros pneu ou pneu qui a roulé à plat : cage de gonflage. Ensuite, remettre l'obus et régler à froid la pression du véhicule. Faire contrôler le manomètre régulièrement.",
+   "associees": [
+    "outil_valve",
+    "demonte_pneu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "op_pistolet_corps();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Corps, gâchette et entrée d'air"
+    },
+    {
+     "call": "op_pistolet_gachette();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -88.6,
+      -11.2,
+      0.0
+     ],
+     "label": "Corps, gâchette et entrée d'air"
+    },
+    {
+     "call": "op_pistolet_entree();",
+     "mat": "outillage_pneu_laiton",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Corps, gâchette et entrée d'air"
+    },
+    {
+     "call": "op_pistolet_raccord();",
+     "mat": "outillage_pneu_laiton",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flexible et embout à agrafe"
+    },
+    {
+     "call": "op_pistolet_flexible();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flexible et embout à agrafe"
+    },
+    {
+     "call": "op_pistolet_embout();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flexible et embout à agrafe"
+    },
+    {
+     "call": "op_pistolet_agrafe();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -101.4,
+      0.0,
+      0.0
+     ],
+     "label": "Flexible et embout à agrafe"
+    },
+    {
+     "call": "op_pistolet_m_boitier();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -95.0,
+      0.0,
+      20.8
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_bourdon();",
+     "mat": "outillage_pneu_laiton",
+     "explode": [
+      -95.0,
+      0.0,
+      38.4
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_cadran();",
+     "mat": "outillage_pneu_cadran",
+     "explode": [
+      -95.0,
+      0.0,
+      56.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_encre();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -95.0,
+      0.0,
+      56.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_zone();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      -95.0,
+      0.0,
+      56.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_aiguille();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -95.0,
+      0.0,
+      56.0
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_lunette();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -95.0,
+      0.0,
+      70.4
+     ],
+     "label": "Manomètre"
+    },
+    {
+     "call": "op_pistolet_m_gaine();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -95.0,
+      0.0,
+      0.0
+     ],
+     "label": "Manomètre"
+    }
+   ]
+  },
+  {
+   "id": "outil_tpms",
+   "libelle": "Outil de programmation de capteur de pression de pneu",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Lecture et réveil des capteurs",
+    "Lecture et programmation de capteurs universels",
+    "Avec liaison à la prise de diagnostic (apprentissage)"
+   ],
+   "precision": "Réveille le capteur sans démonter le pneu, puis lit son identifiant, sa pression, sa température et l'état de sa pile. Les modèles complets programment un capteur universel et l'inscrivent au véhicule. Fréquence de 433 MHz en Europe. À droite, un capteur à valve métallique avec son joint et son écrou",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "Lire les quatre capteurs AVANT de démonter : un capteur déjà muet se signale au client. Tenir l'outil contre le flanc, près de la valve. Pendant le démontage, éloigner le capteur de la palette et de la tête. Au remontage : joint, écrou, obus et bouchon neufs, écrou serré à la clé dynamométrique au couple du fabricant du capteur. Apprentissage au véhicule après remplacement ou permutation, selon la procédure du constructeur. Mettre à jour la base de l'outil.",
+   "associees": [
+    "outil_valve"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "op_tpms_coque();",
+     "mat": "outillage_pneu_grip",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_face();",
+     "mat": "outillage_pneu_coque",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_antenne();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_ecran();",
+     "mat": "outillage_pneu_ecran",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_affichage();",
+     "mat": "outillage_pneu_affiche",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_touches();",
+     "mat": "outillage_pneu_gris",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_touche_ok();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      -95.0,
+      -15.0,
+      0.0
+     ],
+     "label": "Outil de lecture et de programmation"
+    },
+    {
+     "call": "op_tpms_capteur();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -95.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Capteur de roue"
+    },
+    {
+     "call": "op_tpms_cap_joint();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -101.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Capteur de roue"
+    },
+    {
+     "call": "op_tpms_cap_tige();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      -95.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Capteur de roue"
+    },
+    {
+     "call": "op_tpms_cap_ecrou();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -109.0,
+      -7.0,
+      0.0
+     ],
+     "label": "Capteur de roue"
+    }
+   ],
+   "ancre": [
+    33,
+    90,
+    30
+   ]
+  },
+  {
+   "id": "equilibreuse",
+   "libelle": "Équilibreuse de roues",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À écran et bras de mesure semi-automatique",
+    "À saisie automatique des cotes (laser ou capteurs)",
+    "À lancement manuel, pour petit atelier ou camion",
+    "À rouleau de charge (contrôle de la roue sous effort)"
+   ],
+   "precision": "Fait tourner la roue et mesure les vibrations sur deux plans, puis affiche la masse à poser sur chacun et l'endroit où la poser. Le bras relève la distance et le diamètre de la jante. À l'éclaté, le panneau montre les deux défauts : balourd statique (la roue saute) et balourd dynamique (elle se dandine). Modèle représenté au quart de sa taille",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "Nettoyer la jante et ôter les anciennes masses, les cailloux et la boue. Saisir les trois cotes : distance, diamètre, largeur ; une cote fausse donne une masse fausse. Baisser le carter avant de lancer. Relancer après la pose : il doit rester 5 g ou moins par plan, ordre de grandeur courant. Le résultat change quand on remonte la même roue : centrage à revoir. Une forte masse demandée : tourner le pneu d'un demi-tour sur la jante, contrôler voile et faux-rond. Étalonner selon la notice. Au remontage sur le véhicule, serrage final des roues en étoile à la clé dynamométrique, au couple du constructeur.",
+   "associees": [
+    "cones_ecrou",
+    "pince_masses",
+    "masses"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "op_equilibreuse_bati();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_pieds();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_bac();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_palier();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_arbre();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_filet();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Bâti et arbre"
+    },
+    {
+     "call": "op_equilibreuse_ecran_boitier();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Écran et clavier"
+    },
+    {
+     "call": "op_equilibreuse_ecran();",
+     "mat": "outillage_pneu_ecran",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Écran et clavier"
+    },
+    {
+     "call": "op_equilibreuse_affichage();",
+     "mat": "outillage_pneu_affiche",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Écran et clavier"
+    },
+    {
+     "call": "op_equilibreuse_touches();",
+     "mat": "outillage_pneu_gris",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Écran et clavier"
+    },
+    {
+     "call": "op_equilibreuse_touche_depart();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Écran et clavier"
+    },
+    {
+     "call": "op_equilibreuse_mesure();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -45.0,
+      -51.0,
+      0.0
+     ],
+     "label": "Bras de mesure"
+    },
+    {
+     "call": "op_equilibreuse_carter();",
+     "mat": "outillage_pneu_coque",
+     "explode": [
+      -45.0,
+      -65.0,
+      0.0
+     ],
+     "label": "Carter de protection"
+    },
+    {
+     "call": "op_panneau_balourd_g_b_fond();",
+     "mat": "outillage_pneu_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_pneu1();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_jante1();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_pneu2();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_jante2();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_axe2();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_lourd();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_masse();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_fleches();",
+     "mat": "outillage_pneu_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_leg1();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_leg2();",
+     "mat": "outillage_pneu_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_balourd_g_b_texte();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : balourd statique et dynamique",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -237,
+    -62,
+    100
+   ]
+  },
+  {
+   "id": "cones_ecrou",
+   "libelle": "Cônes de centrage et écrou rapide d'équilibreuse",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Jeu de cônes pour voitures",
+    "Grand cône pour utilitaires et tout-terrain",
+    "Écrou rapide à cloche",
+    "Plateau à doigts (centrage par les trous de vis)"
+   ],
+   "precision": "Le cône centre la jante par son alésage, comme le moyeu du véhicule ; l'écrou rapide la plaque contre le plateau de l'arbre. À l'éclaté, dans l'ordre sur l'arbre : ressort, cône, roue, cloche, écrou. Trois cônes de rechange sont posés devant la machine",
+   "qte": "1 jeu par machine",
+   "position": "Poste pneumatique",
+   "conseil": "Choisir le cône qui porte au milieu de sa pente, petit côté vers la roue. Montage courant : cône côté machine, poussé par le ressort ; par l'extérieur seulement si la forme de la jante l'impose, sans la cloche contre le cône. Faire tourner la roue pendant le serrage pour qu'elle se centre. Portées propres et sans coup : une poussière sous le cône suffit à fausser l'équilibrage. À remplacer : cône marqué, caoutchouc de cloche déchiré, écrou qui glisse. Diamètre d'arbre et filetage propres à chaque machine.",
+   "associees": [
+    "equilibreuse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "op_equilibreuse_ressort();",
+     "mat": "outillage_pneu_ressort",
+     "explode": [
+      -45.0,
+      -31.0,
+      0.0
+     ],
+     "label": "Ressort"
+    },
+    {
+     "call": "op_equilibreuse_cone();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -45.0,
+      -3.0,
+      0.0
+     ],
+     "label": "Cônes de centrage"
+    },
+    {
+     "call": "op_equilibreuse_cloche();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -45.0,
+      90.0,
+      0.0
+     ],
+     "label": "Écrou rapide et cloche"
+    },
+    {
+     "call": "op_equilibreuse_ecrou();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -45.0,
+      107.0,
+      0.0
+     ],
+     "label": "Écrou rapide et cloche"
+    },
+    {
+     "call": "op_equilibreuse_cone0();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -39.0,
+      -59.0,
+      0.0
+     ],
+     "label": "Cônes de centrage"
+    },
+    {
+     "call": "op_equilibreuse_cone1();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -39.0,
+      -59.0,
+      0.0
+     ],
+     "label": "Cônes de centrage"
+    },
+    {
+     "call": "op_equilibreuse_cone2();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -39.0,
+      -59.0,
+      0.0
+     ],
+     "label": "Cônes de centrage"
+    }
+   ]
+  },
+  {
+   "id": "pince_masses",
+   "libelle": "Pince à masses d'équilibrage",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pince à tête marteau",
+    "Pince à couper les masses adhésives",
+    "Racloir en plastique pour masses adhésives"
+   ],
+   "precision": "Outil à trois usages : le bec accroche l'agrafe et l'arrache, la tête marteau frappe la masse neuve sur le rebord, les mâchoires resserrent ou coupent l'agrafe. Longueur courante : 230 à 280 mm",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "Sur une jante en alliage, décoller les masses adhésives au racloir en plastique, jamais à la pince ni au tournevis. Lunettes de protection : une agrafe arrachée saute. Frapper droit, l'agrafe doit plaquer sur tout le rebord. À remplacer : bec ébréché, axe qui a du jeu.",
+   "associees": [
+    "masses",
+    "equilibreuse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "op_pince_branche1();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -200.0,
+      0.0,
+      0.0
+     ],
+     "label": "Branches et tête marteau"
+    },
+    {
+     "call": "op_pince_branche2();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -200.0,
+      0.0,
+      0.0
+     ],
+     "label": "Branches et tête marteau"
+    },
+    {
+     "call": "op_pince_axe();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -200.0,
+      0.0,
+      25.3
+     ],
+     "label": "Branches et tête marteau"
+    },
+    {
+     "call": "op_pince_poignee1();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -200.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poignées gainées"
+    },
+    {
+     "call": "op_pince_poignee2();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -200.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poignées gainées"
+    }
+   ]
+  },
+  {
+   "id": "masses",
+   "libelle": "Masse d'équilibrage",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommable d'atelier, boîtes et rouleaux)",
+   "sous_familles": [
+    "Adhésives en barrettes (jantes alliage)",
+    "À frapper avec agrafe (jantes tôle, rebords adaptés)",
+    "Zinc ou acier, revêtues"
+   ],
+   "precision": "Barrettes de 5 et 10 g ou masses à agrafe de 5 à 60 g ; plomb interdit pour les masses d'équilibrage dans l'UE depuis juillet 2005. Compensent le point lourd de la roue. Représentées 1,5 fois plus grandes que nature environ",
+   "qte": "Selon l'affichage de l'équilibreuse",
+   "position": "Sur la jante, bord intérieur et bord extérieur",
+   "conseil": "Adhésive : dégraisser et sécher la jante, retirer le film, appuyer fort sur toute la longueur, ne pas la recoller. À agrafe : choisir le profil qui correspond au rebord, jamais sur une jante alliage non prévue pour. Masse neuve à chaque équilibrage.",
+   "associees": [
+    "equilibreuse",
+    "pince_masses"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "op_masses_bande0();",
+     "mat": "outillage_pneu_ruban",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_adh0();",
+     "mat": "outillage_pneu_zinc",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_adh_t0();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_bande1();",
+     "mat": "outillage_pneu_ruban",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_adh1();",
+     "mat": "outillage_pneu_zinc",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_adh_t1();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses adhésives"
+    },
+    {
+     "call": "op_masses_agr0();",
+     "mat": "outillage_pneu_zinc",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_agr_t0();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_clip0();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_agr1();",
+     "mat": "outillage_pneu_zinc",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_agr_t1();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_clip1();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_agr2();",
+     "mat": "outillage_pneu_zinc",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_agr_t2();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    },
+    {
+     "call": "op_masses_clip2();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -198.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Masses à agrafe"
+    }
+   ]
+  },
+  {
+   "id": "reparation_pneu",
+   "libelle": "Nécessaire de réparation de pneu",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Champignon (pièce et tige en une seule pièce)",
+    "Pièce et tige séparées",
+    "Mèches avec râpe et aiguille (dépannage)",
+    "Dissolution, fraise, râpe à main et roulette"
+   ],
+   "precision": "Répare une perforation de la bande de roulement. Le champignon se pose par l'intérieur : sa tige bouche le trou, sa coupelle rend l'étanchéité. La mèche se pousse de l'extérieur, à l'aiguille, et ne sert que de dépannage. Champignon représenté près de 2 fois plus grand que nature",
+   "qte": "1 assortiment par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "RÉPARER SEULEMENT dans la bande de roulement, trou de 6 mm au plus. JAMAIS au flanc ni à l'épaule, ni sur un pneu usé à 1,6 mm, qui a roulé à plat ou dont on voit les câbles. Toujours démonter le pneu et regarder l'intérieur. ORDRE : repérer, fraiser le trou dans le sens de la perforation, râper la gomme intérieure sans toucher les câbles, dissolution, séchage, tirer le champignon, passer la roulette du centre vers les bords, couper la tige à ras. Deux réparations ne se chevauchent pas. Pneu à roulage à plat ou à indice de vitesse élevé : accord du manufacturier à vérifier. Dissolution inflammable, à garder à l'abri d'une flamme et à utiliser avant sa date limite.",
+   "associees": [
+    "demonte_pneu"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "op_reparation_rape_manche();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Râpe, aiguille et mèches (dépannage)"
+    },
+    {
+     "call": "op_reparation_aiguille_manche();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Râpe, aiguille et mèches (dépannage)"
+    },
+    {
+     "call": "op_reparation_rape_tige();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Râpe, aiguille et mèches (dépannage)"
+    },
+    {
+     "call": "op_reparation_aiguille_tige();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Râpe, aiguille et mèches (dépannage)"
+    },
+    {
+     "call": "op_reparation_meches();",
+     "mat": "outillage_pneu_meche",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Râpe, aiguille et mèches (dépannage)"
+    },
+    {
+     "call": "op_reparation_champ_disque();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Champignon"
+    },
+    {
+     "call": "op_reparation_champ_anneau();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Champignon"
+    },
+    {
+     "call": "op_reparation_champ_tige();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Champignon"
+    },
+    {
+     "call": "op_reparation_champ_fil();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Champignon"
+    },
+    {
+     "call": "op_reparation_tube_colle();",
+     "mat": "outillage_pneu_gris_clair",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Fraise, dissolution et roulette"
+    },
+    {
+     "call": "op_reparation_tube_bouchon();",
+     "mat": "outillage_pneu_bleu",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Fraise, dissolution et roulette"
+    },
+    {
+     "call": "op_reparation_fraise();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Fraise, dissolution et roulette"
+    },
+    {
+     "call": "op_reparation_roulette();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Fraise, dissolution et roulette"
+    },
+    {
+     "call": "op_reparation_roulette_manche();",
+     "mat": "outillage_pneu_bois",
+     "explode": [
+      -210.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Fraise, dissolution et roulette"
+    }
+   ],
+   "ancre": [
+    251,
+    165,
+    10
+   ]
+  },
+  {
+   "id": "jauge_profondeur",
+   "libelle": "Jauge de profondeur de sculpture",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À affichage numérique",
+    "À réglette coulissante",
+    "À cadran",
+    "Lecteur laser ou plaque de mesure au sol"
+   ],
+   "precision": "Mesure la hauteur de gomme restante au fond d'une rainure principale. Minimum légal : 1,6 mm ; un pneu neuf a 7 à 9 mm. Représentée 1,6 fois plus grande que nature, sur un morceau de bande de roulement avec son témoin d'usure",
+   "qte": "1 par atelier",
+   "position": "Poste pneumatique",
+   "conseil": "Remettre à zéro sur une surface plane. Poser la semelle à plat et la pointe au fond de la rainure, jamais sur le témoin d'usure. Mesurer à l'intérieur, au centre et à l'extérieur, en plusieurs points du tour. Bords usés : pression trop basse ; centre usé : pression trop haute ; un seul bord usé : géométrie à contrôler. Pneu hiver : peu efficace sur neige sous 4 mm environ.",
+   "associees": [
+    "banc_geometrie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "op_jauge_gomme();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -195.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bande de roulement (exemple)"
+    },
+    {
+     "call": "op_jauge_j_corps();",
+     "mat": "outillage_pneu_coque",
+     "explode": [
+      -195.0,
+      10.0,
+      30.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "op_jauge_j_ecran();",
+     "mat": "outillage_pneu_ecran",
+     "explode": [
+      -195.0,
+      10.0,
+      30.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "op_jauge_j_affichage();",
+     "mat": "outillage_pneu_affiche",
+     "explode": [
+      -195.0,
+      10.0,
+      30.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "op_jauge_j_touches();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -195.0,
+      10.0,
+      30.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "op_jauge_j_tige();",
+     "mat": "outillage_pneu_chrome",
+     "explode": [
+      -195.0,
+      10.0,
+      30.0
+     ],
+     "label": "Jauge à affichage"
+    }
+   ],
+   "ancre": [
+    304,
+    437,
+    48
+   ]
+  },
+  {
+   "id": "banc_geometrie",
+   "libelle": "Banc de géométrie à cibles et caméras",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À caméras et cibles passives",
+    "À têtes de mesure électroniques sur les roues",
+    "Sans contact (laser ou caméras, sans griffe)",
+    "Plateaux tournants et plaques à glissement",
+    "Griffes de roue à trois ou quatre bras"
+   ],
+   "precision": "Mesure la position des roues : les caméras suivent les cibles accrochées aux jantes, l'écran compare aux valeurs du constructeur. Le plateau tournant, monté sur billes, laisse la roue avant braquer et glisser sans contrainte. À l'éclaté, le panneau explique les trois angles. Ordres de grandeur sur voiture : carrossage avant de -0,5° à -1,5°, chasse de quelques degrés positifs ; parallélisme et tolérances à vérifier dans la documentation du constructeur. Modèle représenté au quart, avec une seule roue et une poutre raccourcie",
+   "qte": "1 par atelier",
+   "position": "Poste de géométrie",
+   "conseil": "AVANT : pneus identiques et à la bonne pression, aucun jeu dans les rotules, les roulements et les silentblocs, voiture à sa hauteur normale. Bloquer les plateaux pour monter la voiture, retirer les broches ensuite. Compenser le voile des jantes, puis faire rebondir la suspension. ORDRE DE RÉGLAGE : essieu arrière d'abord, puis carrossage et chasse avant, parallélisme en dernier, volant droit. APRÈS : calibrer le capteur d'angle de volant et les aides à la conduite si le constructeur le demande, serrer les roues à la clé dynamométrique. Entretien : cibles propres et sans coup, billes graissées, étalonnage périodique.",
+   "associees": [
+    "jauge_profondeur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "op_geometrie_pl_base();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Plateau tournant"
+    },
+    {
+     "call": "op_geometrie_pl_billes();",
+     "mat": "outillage_pneu_laiton",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Plateau tournant"
+    },
+    {
+     "call": "op_geometrie_pl_disque();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      -50.0,
+      35.0,
+      13.0
+     ],
+     "label": "Plateau tournant"
+    },
+    {
+     "call": "op_geometrie_pl_echelle();",
+     "mat": "outillage_pneu_encre_claire",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Plateau tournant"
+    },
+    {
+     "call": "op_geometrie_griffe();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      -23.5,
+      20.9,
+      26.0
+     ],
+     "label": "Cible et griffe de roue"
+    },
+    {
+     "call": "op_geometrie_griffe_poignee();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      -23.5,
+      20.9,
+      26.0
+     ],
+     "label": "Cible et griffe de roue"
+    },
+    {
+     "call": "op_geometrie_cible();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -23.5,
+      20.9,
+      26.0
+     ],
+     "label": "Cible et griffe de roue"
+    },
+    {
+     "call": "op_geometrie_cible_pts();",
+     "mat": "outillage_pneu_encre_claire",
+     "explode": [
+      -23.5,
+      20.9,
+      26.0
+     ],
+     "label": "Cible et griffe de roue"
+    },
+    {
+     "call": "op_geometrie_poste();",
+     "mat": "outillage_pneu_gris",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_roulettes();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_tiroirs();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_ecran_boitier();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_ecran();",
+     "mat": "outillage_pneu_ecran",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_affichage();",
+     "mat": "outillage_pneu_affiche",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_voyants();",
+     "mat": "outillage_pneu_voyant",
+     "explode": [
+      -50.0,
+      35.0,
+      0.0
+     ],
+     "label": "Poste et écran"
+    },
+    {
+     "call": "op_geometrie_poutre();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      -50.0,
+      35.0,
+      16.0
+     ],
+     "label": "Caméras"
+    },
+    {
+     "call": "op_geometrie_cameras();",
+     "mat": "outillage_pneu_acier_noir",
+     "explode": [
+      -50.0,
+      35.0,
+      16.0
+     ],
+     "label": "Caméras"
+    },
+    {
+     "call": "op_geometrie_optiques();",
+     "mat": "outillage_pneu_verre",
+     "explode": [
+      -50.0,
+      35.0,
+      16.0
+     ],
+     "label": "Caméras"
+    },
+    {
+     "call": "op_panneau_angles_g_a_fond();",
+     "mat": "outillage_pneu_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_pneus();",
+     "mat": "outillage_pneu_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_jante();",
+     "mat": "outillage_pneu_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_essieu();",
+     "mat": "outillage_pneu_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_sol();",
+     "mat": "outillage_pneu_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_ref();",
+     "mat": "outillage_pneu_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_incl();",
+     "mat": "outillage_pneu_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_fleches();",
+     "mat": "outillage_pneu_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    },
+    {
+     "call": "op_panneau_angles_g_a_texte();",
+     "mat": "outillage_pneu_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : parallélisme, carrossage, chasse",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -265,
+    445,
+    100
+   ]
+  },
+  {
+   "id": "roue",
+   "libelle": "Roues de démonstration (contexte)",
+   "vendable": false,
+   "precision": "Pneu 205/55 R16 sur jante en alliage, au quart de sa taille",
+   "position": "Sur l'équilibreuse et sur le plateau tournant",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "op_equilibreuse_pneu();",
+     "mat": "outillage_pneu_pneu_ctx",
+     "explode": [
+      -45.0,
+      35.0,
+      0.0
+     ],
+     "label": "Roue sur l'équilibreuse"
+    },
+    {
+     "call": "op_equilibreuse_jante();",
+     "mat": "outillage_pneu_jante_ctx",
+     "explode": [
+      -45.0,
+      35.0,
+      0.0
+     ],
+     "label": "Roue sur l'équilibreuse"
+    },
+    {
+     "call": "op_geometrie_pneu();",
+     "mat": "outillage_pneu_pneu_ctx",
+     "explode": [
+      -50.0,
+      35.0,
+      26.0
+     ],
+     "label": "Roue sur le plateau tournant"
+    },
+    {
+     "call": "op_geometrie_jante();",
+     "mat": "outillage_pneu_jante_ctx",
+     "explode": [
+      -50.0,
+      35.0,
+      26.0
+     ],
+     "label": "Roue sur le plateau tournant"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 14,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "op_etabli_plan();",
+     "mat": "outillage_pneu_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}
