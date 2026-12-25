@@ -1,0 +1,1716 @@
+{
+ "id": "suspension_arriere_bras_tires",
+ "titre": "Suspension arrière à bras tirés et barres de torsion",
+ "scad": "suspension_arriere_bras_tires.scad",
+ "camera": [
+  0.66,
+  0.74,
+  0.42
+ ],
+ "sources": [
+  "https://patents.google.com/patent/US4234205A/en",
+  "https://www.techtips.ie/Somora/psa-rear-axle-replacement.pdf",
+  "https://www.hagerty.co.uk/articles/peugeots-brilliant-torsion-bar-rear-axle/",
+  "https://www.largus.fr/actualite-automobile/peugeot-206-une-solution-aux-grincements-de-lessieu-arriere-8195389.html",
+  "https://205gtidrivers.com/forums/topic/94628-technical-drawings-of-the-205-torsion-bars",
+  "https://205gtidrivers.com/forums/topic/123188-torsion-bars-length-309-vs-306",
+  "https://en.wikipedia.org/wiki/Renault_4"
+ ],
+ "materiaux": {
+  "suspension_arriere_bras_tires_bras": {
+   "color": [
+    0.33,
+    0.335,
+    0.34
+   ],
+   "metalness": 0.35,
+   "roughness": 0.52
+  },
+  "suspension_arriere_bras_tires_repere": {
+   "color": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "suspension_arriere_bras_tires_titre": {
+   "color": [
+    0.22,
+    0.47,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "suspension_arriere_bras_tires_m_barre": {
+   "color": [
+    0.95,
+    0.45,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_arriere_bras_tires_m_trait": {
+   "color": [
+    0.05,
+    0.09,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "suspension_arriere_bras_tires_m_fixe": {
+   "color": [
+    0.55,
+    0.58,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "suspension_arriere_bras_tires_m_axe": {
+   "color": [
+    0.86,
+    0.87,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "suspension_arriere_bras_tires_m_bras": {
+   "color": [
+    0.16,
+    0.6,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "suspension_arriere_bras_tires_m_roue": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "suspension_arriere_bras_tires_m_rouge": {
+   "color": [
+    0.9,
+    0.13,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "amortisseur_ar",
+   "num": 1,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Bitube à gaz",
+    "Bitube à huile",
+    "Monotube à gaz"
+   ],
+   "precision": "Presque couché, logé sous le plancher pour libérer le coffre. Modèle représenté : bitube à gaz, corps Ø 44 mm, tige Ø 12,4 mm, un œil sur vis M12 à chaque bout",
+   "qte": "2 par véhicule (à changer par paire)",
+   "position": "Arrière gauche / arrière droit, entre le bas du bras et l'arrière du longeron de train",
+   "conseil": "Par paire sur l'essieu. L'amortisseur retient aussi le bras vers le bas : bras soutenu au cric avant de déposer une vis, la barre de torsion le pousse encore. Serrer les vis à la hauteur donnée par le constructeur, silent-blocs en position neutre.",
+   "associees": [
+    "bras_tire",
+    "barre_torsion"
+   ],
+   "explode": [
+    -40,
+    0,
+    -270
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_amo_corps();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_g() bt_m_amo_oeil();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_g() bt_m_amo_tige();",
+     "mat": "suspension_arriere_chrome",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_g() bt_m_amo_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_g() bt_m_amo_gomme();",
+     "mat": "caoutchouc",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_g() bt_m_amo_douille();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -40,
+      0,
+      -270
+     ],
+     "label": "Amortisseur"
+    },
+    {
+     "call": "bt_d() bt_m_amo_corps_l();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_oeil_l();",
+     "mat": "suspension_arriere_peinture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_tige_l();",
+     "mat": "suspension_arriere_chrome",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_joint_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_gomme_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_douille_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_g() bt_m_amo_vis1();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -40,
+      130,
+      -270
+     ],
+     "label": "Vis et écrous de fixation"
+    },
+    {
+     "call": "bt_g() bt_m_amo_ecrou1();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -40,
+      -50,
+      -270
+     ],
+     "label": "Vis et écrous de fixation"
+    },
+    {
+     "call": "bt_g() bt_m_amo_vis2();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -40,
+      110,
+      -270
+     ],
+     "label": "Vis et écrous de fixation"
+    },
+    {
+     "call": "bt_g() bt_m_amo_ecrou2();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -40,
+      -60,
+      -270
+     ],
+     "label": "Vis et écrous de fixation"
+    },
+    {
+     "call": "bt_d() bt_m_amo_vis1_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_ecrou1_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_vis2_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_amo_ecrou2_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2435,
+    491,
+    270
+   ]
+  },
+  {
+   "id": "butee_suspension_ar",
+   "num": 2,
+   "libelle": "Butée de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Butée seule",
+    "Butée avec support",
+    "Jeu pour l'essieu"
+   ],
+   "precision": "Polyuréthane ou caoutchouc, selon le modèle sur le bras ou sous la caisse. Modèle représenté : polyuréthane, Ø 40 mm, goujon M8, montée sur le bras",
+   "qte": "2 par véhicule",
+   "position": "Entre chaque bras et la caisse",
+   "conseil": "Elle arrête le bras en fin de course. Tassée, fendue ou marquée des deux côtés : contrôler la hauteur de caisse et les amortisseurs avant de la changer seule.",
+   "associees": [
+    "bras_tire",
+    "amortisseur_ar"
+   ],
+   "explode": [
+    0,
+    400,
+    120
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_butee();",
+     "mat": "suspension_arriere_pu",
+     "explode": [
+      0,
+      400,
+      120
+     ],
+     "label": "Butée"
+    },
+    {
+     "call": "bt_g() bt_m_butee_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      400,
+      120
+     ],
+     "label": "Butée"
+    },
+    {
+     "call": "bt_d() bt_m_butee_l();",
+     "mat": "suspension_arriere_pu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_butee_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_g() bt_m_butee_caisse();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      400,
+      190
+     ],
+     "label": "Appui sur la caisse"
+    },
+    {
+     "call": "bt_d() bt_m_butee_caisse_l();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2450,
+    626,
+    382
+   ]
+  },
+  {
+   "id": "moyeu_ar",
+   "num": 3,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Moyeu-roulement à bride, codeur ABS intégré",
+    "Roulement à emmancher",
+    "Tambour ou disque avec roulement monté",
+    "Kit avec écrou et capuchon"
+   ],
+   "precision": "Moyeu-roulement d'un bloc avec les freins à disque, roulement logé dans le tambour avec les freins à tambour. Modèle représenté : bride à 4 goujons M12 sur Ø 108 mm, codeur magnétique ABS, fusée Ø 25 mm, écrou M20 × 1,5",
+   "qte": "1 kit par côté",
+   "position": "Arrière gauche / arrière droit, sur la fusée",
+   "conseil": "Ne pas confondre avec les roulements de bras : un roulement de roue ronfle en roulant, un roulement de bras grince et penche la roue. Écrou et capuchon neufs, serrage au couple constructeur, ne jamais frapper sur la bride.",
+   "associees": [
+    "fusee_ar",
+    "bras_tire"
+   ],
+   "explode": [
+    0,
+    630,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bt_g() sa_m_moyeu();",
+     "mat": "acier",
+     "explode": [
+      0,
+      630,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "bt_g() sa_m_moyeu_bagues();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      630,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "bt_g() sa_m_moyeu_joints();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      630,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "bt_g() sa_m_moyeu_abs();",
+     "mat": "suspension_arriere_codeur",
+     "explode": [
+      0,
+      630,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "bt_g() sa_m_goujons();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      630,
+      0
+     ],
+     "label": "Moyeu-roulement et codeur ABS"
+    },
+    {
+     "call": "bt_g() sa_m_moyeu_ecrou();",
+     "mat": "acier",
+     "explode": [
+      0,
+      690,
+      0
+     ],
+     "label": "Écrou (usage unique)"
+    },
+    {
+     "call": "bt_g() sa_m_moyeu_capuchon();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      745,
+      0
+     ],
+     "label": "Capuchon"
+    },
+    {
+     "call": "bt_d() sa_m_moyeu_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_moyeu_bagues_l();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_moyeu_joints_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_moyeu_abs_l();",
+     "mat": "suspension_arriere_codeur",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_goujons_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_moyeu_capuchon_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2580,
+    752,
+    344
+   ]
+  },
+  {
+   "id": "fusee_ar",
+   "num": 4,
+   "libelle": "Fusée de roue arrière",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Fusée vissée",
+    "Fusée emmanchée",
+    "Bras équipé de sa fusée"
+   ],
+   "precision": "Emmanchée ou vissée dans le bras selon le modèle, souvent livrée avec lui. Modèle représenté : Ø 25 mm, filetage M20 × 1,5, platine à 4 vis M10",
+   "qte": "2 par véhicule",
+   "position": "Au bout de chaque bras, elle porte le moyeu",
+   "conseil": "Portée bleuie, marquée ou filetage abîmé : remplacer la fusée ou le bras, un roulement neuf n'y tiendrait pas. Une fusée faussée par un trottoir donne le même défaut de carrossage qu'un roulement de bras usé.",
+   "associees": [
+    "moyeu_ar",
+    "bras_tire"
+   ],
+   "explode": [
+    0,
+    510,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bt_g() sa_m_fusee();",
+     "mat": "acier",
+     "explode": [
+      0,
+      500,
+      0
+     ],
+     "label": "Fusée"
+    },
+    {
+     "call": "bt_g() sa_m_fusee_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      565,
+      0
+     ],
+     "label": "Vis de fixation"
+    },
+    {
+     "call": "bt_d() sa_m_fusee_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() sa_m_fusee_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2570,
+    692,
+    352
+   ]
+  },
+  {
+   "id": "bras_tire",
+   "num": 5,
+   "libelle": "Bras tiré de suspension arrière",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ou en échange standard ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Côté gauche / côté droit",
+    "Pour frein à tambour ou à disque",
+    "Bras nu ou équipé de ses roulements et de sa fusée"
+   ],
+   "precision": "Fonte ou acier, propre au côté et au type de frein. Il pivote sur l'axe du train et porte la roue derrière lui. Modèle représenté : fonte, 350 mm entre l'axe et la roue, logement de roulements de 88 mm, perçage à 32 cannelures",
+   "qte": "2 par véhicule (gauche et droit différents)",
+   "position": "De chaque côté du train, articulé au bout du tube",
+   "conseil": "Contrôler les logements de roulements et les cannelures avant de remonter un kit : s'ils sont creusés ou rouillés, le bras se change. Repérer sa position par rapport au longeron avant dépose. Serrage au couple constructeur.",
+   "associees": [
+    "kit_reparation_bras",
+    "barre_torsion",
+    "fusee_ar"
+   ],
+   "explode": [
+    0,
+    400,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_bras_g();",
+     "mat": "suspension_arriere_bras_tires_bras",
+     "explode": [
+      0,
+      400,
+      0
+     ],
+     "label": "Bras gauche"
+    },
+    {
+     "call": "bt_g() bt_m_bras_dents_g();",
+     "mat": "acier",
+     "explode": [
+      0,
+      400,
+      0
+     ],
+     "label": "Bras gauche"
+    },
+    {
+     "call": "bt_g() bt_m_bras_portees();",
+     "mat": "acier",
+     "explode": [
+      0,
+      400,
+      0
+     ],
+     "label": "Bras gauche"
+    },
+    {
+     "call": "bt_d() bt_m_bras_d();",
+     "mat": "suspension_arriere_bras_tires_bras",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_bras_dents_d();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_bras_portees_l();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2420,
+    626,
+    336
+   ]
+  },
+  {
+   "id": "kit_reparation_bras",
+   "num": 6,
+   "libelle": "Kit de réparation, bras de suspension arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Roulements et joints seuls",
+    "Roulements, joints et axe",
+    "Axe en cote réparation",
+    "Selon barre stabilisatrice et type de frein"
+   ],
+   "precision": "Pour un côté : axe de bras, deux roulements à aiguilles, joints, entretoise et petites pièces selon le kit. Modèle représenté : axe creux étagé Ø 50, 44 et 40 mm",
+   "qte": "1 kit par côté",
+   "position": "À l'articulation de chaque bras, au bout du tube",
+   "conseil": "Point faible de ce train : un joint durci laisse entrer l'eau, les aiguilles rouillent et creusent l'axe. Signes : grincement, roue penchée en haut vers la voiture, pneu usé à l'intérieur. Pris tôt, le kit suffit ; mesurer le logement du tube avant de choisir un axe cote d'origine ou cote réparation. Relever l'enfoncement de l'ancien axe, et avoir le kit en main avant de démonter : la voiture ne roule plus ensuite.",
+   "associees": [
+    "bras_tire",
+    "train_arriere"
+   ],
+   "explode": [
+    0,
+    85,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_kit_axe();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      85,
+      0
+     ],
+     "label": "Axe de bras (emmanché dans le tube)"
+    },
+    {
+     "call": "bt_g() bt_m_kit_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      150,
+      0
+     ],
+     "label": "Joint d'étanchéité intérieur"
+    },
+    {
+     "call": "bt_g() bt_m_kit_cage1();",
+     "mat": "acier",
+     "explode": [
+      0,
+      180,
+      0
+     ],
+     "label": "Roulement à aiguilles intérieur"
+    },
+    {
+     "call": "bt_g() bt_m_kit_aig1();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      180,
+      0
+     ],
+     "label": "Roulement à aiguilles intérieur"
+    },
+    {
+     "call": "bt_g() bt_m_kit_bague();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      195,
+      0
+     ],
+     "label": "Entretoise"
+    },
+    {
+     "call": "bt_g() bt_m_kit_cage2();",
+     "mat": "acier",
+     "explode": [
+      0,
+      210,
+      0
+     ],
+     "label": "Roulement à aiguilles extérieur"
+    },
+    {
+     "call": "bt_g() bt_m_kit_aig2();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      210,
+      0
+     ],
+     "label": "Roulement à aiguilles extérieur"
+    },
+    {
+     "call": "bt_g() bt_m_kit_joint2();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      250,
+      0
+     ],
+     "label": "Joint d'étanchéité extérieur"
+    },
+    {
+     "call": "bt_d() bt_m_kit_axe_l();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_kit_joint_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_kit_joint2_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ]
+  },
+  {
+   "id": "barre_torsion",
+   "num": 7,
+   "libelle": "Barre de torsion",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon réseau constructeur",
+   "sous_familles": [
+    "Côté gauche / côté droit",
+    "Suspension standard ou renforcée (utilitaire)",
+    "Vis et rondelles d'arrêt seules"
+   ],
+   "precision": "C'est le ressort du train : elle se tord quand le bras tourne. Environ 1 à 1,2 m, Ø 18 à 23 mm selon la motorisation et la charge. Modèle représenté : Ø 20 mm, 32 cannelures côté bras et 30 côté longeron",
+   "qte": "2 par véhicule (gauche et droite différentes)",
+   "position": "En travers, de part et d'autre du tube : chacune relie un bras au longeron du côté opposé",
+   "conseil": "Barre sous tension : voiture sur chandelles, bras soutenu, amortisseur déposé et bras détendu avant de la chasser. Relever la hauteur de caisse et pointer la position dans le bras et dans le longeron avant dépose. La hauteur se règle en décalant les cannelures, selon la méthode du constructeur. Ne jamais inverser gauche et droite, ni meuler ou rayer une barre.",
+   "associees": [
+    "bras_tire",
+    "train_arriere"
+   ],
+   "explode": [
+    -60,
+    0,
+    260
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_barre_torsion();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      -60,
+      0,
+      260
+     ],
+     "label": "Barre du bras gauche (derrière le tube)"
+    },
+    {
+     "call": "bt_g() bt_m_barre_torsion_repere();",
+     "mat": "suspension_arriere_bras_tires_repere",
+     "explode": [
+      -60,
+      0,
+      260
+     ],
+     "label": "Barre du bras gauche (derrière le tube)"
+    },
+    {
+     "call": "bt_g() bt_m_barre_torsion_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      -60,
+      0,
+      260
+     ],
+     "label": "Barre du bras gauche (derrière le tube)"
+    },
+    {
+     "call": "bt_barre_d() bt_m_barre_torsion();",
+     "mat": "suspension_arriere_ressort",
+     "explode": [
+      190,
+      0,
+      70
+     ],
+     "label": "Barre du bras droit (devant le tube)"
+    },
+    {
+     "call": "bt_barre_d() bt_m_barre_torsion_repere();",
+     "mat": "suspension_arriere_bras_tires_repere",
+     "explode": [
+      190,
+      0,
+      70
+     ],
+     "label": "Barre du bras droit (devant le tube)"
+    },
+    {
+     "call": "bt_barre_d() bt_m_barre_torsion_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      190,
+      0,
+      70
+     ],
+     "label": "Barre du bras droit (devant le tube)"
+    }
+   ]
+  },
+  {
+   "id": "barre_stab_ar",
+   "num": 8,
+   "libelle": "Barre stabilisatrice",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Pleine, diamètre selon version",
+    "Avec leviers",
+    "Visserie et obturateurs"
+   ],
+   "precision": "Dite aussi barre antiroulis. Cachée dans le tube, montée sur une partie des versions seulement. Modèle représenté : pleine, Ø 22 mm, un levier cannelé vissé sur chaque bras",
+   "qte": "1 par véhicule, selon version",
+   "position": "Dans le tube du train, d'un bras à l'autre",
+   "conseil": "Elle ne travaille que si les deux roues bougent différemment. Déposer un levier, puis sortir la barre par l'autre côté ; repérer la position des leviers sur leurs cannelures. Vérifier la présence de la barre avant de commander un kit de réparation : l'axe n'est pas le même.",
+   "associees": [
+    "bras_tire",
+    "kit_reparation_bras"
+   ],
+   "explode": [
+    0,
+    0,
+    370
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_stab_barre();",
+     "mat": "suspension_arriere_multibras_barre",
+     "explode": [
+      0,
+      0,
+      370
+     ],
+     "label": "Barre"
+    },
+    {
+     "call": "bt_g() bt_m_stab_levier();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      475,
+      0
+     ],
+     "label": "Leviers et vis"
+    },
+    {
+     "call": "bt_g() bt_m_stab_vis();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      530,
+      0
+     ],
+     "label": "Leviers et vis"
+    },
+    {
+     "call": "bt_g() bt_m_stab_cap();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      530,
+      0
+     ],
+     "label": "Leviers et vis"
+    },
+    {
+     "call": "bt_d() bt_m_stab_levier_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_stab_vis_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_stab_cap_l();",
+     "mat": "plastique_noir",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ]
+  },
+  {
+   "id": "supports_train_ar",
+   "num": 9,
+   "libelle": "Support élastique de train arrière",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Support avant",
+    "Support arrière",
+    "Côté gauche / côté droit",
+    "Jeu complet"
+   ],
+   "precision": "Bloc de caoutchouc entre deux armatures. Modèle représenté : Ø 60 mm, hauteur 36 mm, vis M12, avant et arrière identiques ; ils diffèrent souvent",
+   "qte": "4 par véhicule (2 avant, 2 arrière)",
+   "position": "Entre les longerons du train et la caisse",
+   "conseil": "Ils filtrent le bruit et, sur certains modèles, laissent le train pivoter légèrement en virage. Décollés ou fendus : claquements et arrière qui flotte. À changer quand le train est déposé, par quatre. Voiture calée et train soutenu avant de desserrer ; visserie au couple constructeur.",
+   "associees": [
+    "train_arriere"
+   ],
+   "explode": [
+    0,
+    0,
+    75
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_sup_gomme0();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support avant"
+    },
+    {
+     "call": "bt_g() bt_m_sup_metal0();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support avant"
+    },
+    {
+     "call": "bt_g() bt_m_sup_vis0();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support avant"
+    },
+    {
+     "call": "bt_g() bt_m_sup_gomme1();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support arrière"
+    },
+    {
+     "call": "bt_g() bt_m_sup_metal1();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support arrière"
+    },
+    {
+     "call": "bt_g() bt_m_sup_vis1();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      75
+     ],
+     "label": "Support arrière"
+    },
+    {
+     "call": "bt_d() bt_m_sup_gomme0_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_metal0_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_vis0_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_gomme1_l();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_metal1_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_vis1_l();",
+     "mat": "suspension_arriere_zingue",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_g() bt_m_sup_caisse0();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "label": "Appuis sur la caisse"
+    },
+    {
+     "call": "bt_g() bt_m_sup_caisse1();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "label": "Appuis sur la caisse"
+    },
+    {
+     "call": "bt_d() bt_m_sup_caisse0_l();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    },
+    {
+     "call": "bt_d() bt_m_sup_caisse1_l();",
+     "mat": "suspension_arriere_caisse",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Côté droit, monté"
+    }
+   ],
+   "ancre": [
+    -2132,
+    497,
+    372
+   ]
+  },
+  {
+   "id": "train_arriere",
+   "num": 10,
+   "libelle": "Train arrière complet",
+   "vendable": true,
+   "canal": "Échange standard, contre l'ancien train ; neuf en réseau constructeur ; réemploi",
+   "sous_familles": [
+    "Complet, prêt à poser",
+    "Avec ou sans barre stabilisatrice",
+    "Pour freins à tambour ou à disque",
+    "Tube nu avec longerons"
+   ],
+   "precision": "Tube transversal et deux longerons soudés, vendu équipé de ses bras, roulements, barres de torsion et parfois supports. Modèle représenté : tube Ø 62 mm, barre stabilisatrice intérieure",
+   "qte": "1 par véhicule",
+   "position": "Sous le plancher, entre les roues arrière",
+   "conseil": "À choisir quand le logement de l'axe est ovalisé ou le tube percé par la rouille. Commander selon le type de frein, l'ABS et la barre stabilisatrice ; rendre l'ancien train complet pour la consigne. Pièce lourde : voiture calée sur chandelles, train soutenu sur table élévatrice. Ensuite : purge des freins, hauteur de caisse et contrôle de géométrie.",
+   "associees": [
+    "kit_reparation_bras",
+    "bras_tire",
+    "barre_torsion",
+    "supports_train_ar"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bt_g() bt_m_tube();",
+     "mat": "suspension_arriere_essieu",
+     "label": "Tube et longerons"
+    },
+    {
+     "call": "bt_g() bt_m_longeron_g();",
+     "mat": "suspension_arriere_essieu",
+     "label": "Tube et longerons"
+    },
+    {
+     "call": "bt_d() bt_m_longeron_d();",
+     "mat": "suspension_arriere_essieu",
+     "label": "Tube et longerons"
+    },
+    {
+     "call": "bt_g() bt_m_longeron_dents_g();",
+     "mat": "acier",
+     "label": "Tube et longerons"
+    },
+    {
+     "call": "bt_d() bt_m_longeron_dents_d();",
+     "mat": "acier",
+     "label": "Tube et longerons"
+    }
+   ],
+   "ancre": [
+    -2250,
+    -150,
+    336
+   ]
+  },
+  {
+   "id": "repere_torsion",
+   "num": 11,
+   "libelle": "Repère de lecture : la barre se tord",
+   "vendable": false,
+   "precision": "Deux maquettes d'une même barre ; angles exagérés. Gris : ancrage fixe dans le longeron. Orange : barre. Vert : bras. Les traits peints sont droits quand la barre est détendue, et en hélice quand le poids de la voiture fait tourner le bras.",
+   "qte": "Maquette",
+   "position": "Maquettes de démonstration",
+   "conseil": "Les deux barres passent l'une devant, l'autre derrière le tube, mais les deux bras tournent ici sur le même axe : l'empattement est le même des deux côtés. Sur d'autres modèles, les bras ont chacun leur axe, l'un derrière l'autre : l'empattement diffère alors de quelques centimètres entre gauche et droite, et ce n'est pas un défaut.",
+   "associees": [
+    "barre_torsion",
+    "bras_tire"
+   ],
+   "explode": [
+    -1521.9,
+    -263.8,
+    -79.9
+   ],
+   "geo": [
+    {
+     "call": "bt_p1_barre();",
+     "mat": "suspension_arriere_bras_tires_m_barre",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_traits(0);",
+     "mat": "suspension_arriere_bras_tires_m_trait",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_ancrage();",
+     "mat": "suspension_arriere_bras_tires_m_fixe",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_bras(0);",
+     "mat": "suspension_arriere_bras_tires_m_bras",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_roue(0);",
+     "mat": "suspension_arriere_bras_tires_m_roue",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_titre(0);",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -1521.9,
+      -263.8,
+      -79.9
+     ],
+     "label": "Position 1 : bras libre, barre détendue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_barre();",
+     "mat": "suspension_arriere_bras_tires_m_barre",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_traits(1);",
+     "mat": "suspension_arriere_bras_tires_m_trait",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_ancrage();",
+     "mat": "suspension_arriere_bras_tires_m_fixe",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_bras(1);",
+     "mat": "suspension_arriere_bras_tires_m_bras",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_roue(1);",
+     "mat": "suspension_arriere_bras_tires_m_roue",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_titre(1);",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    },
+    {
+     "call": "bt_p1_fleche();",
+     "mat": "suspension_arriere_bras_tires_m_rouge",
+     "explode": [
+      -1865.9,
+      131.8,
+      -236.5
+     ],
+     "label": "Position 2 : voiture posée, barre tordue",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "repere_usure",
+   "num": 12,
+   "libelle": "Repère de lecture : roulements de bras usés",
+   "vendable": false,
+   "precision": "Coupe d'un côté vu de l'avant, centre de la voiture à gauche ; angle exagéré. Le bras vert tourne sur l'axe clair par ses roulements. Quand ils sont usés, le bras prend du jeu et la roue penche vers la voiture en haut : c'est le carrossage négatif.",
+   "qte": "Maquette",
+   "position": "Maquettes de démonstration",
+   "conseil": "À vérifier roue levée : jeu du bras sur son axe, grincement en appuyant sur l'arrière, écart d'usure entre l'intérieur et l'extérieur du pneu. Très avancé, le pneu peut frotter dans le passage de roue. Un carrossage qui a changé ne se règle pas : il faut réparer l'articulation.",
+   "associees": [
+    "kit_reparation_bras",
+    "bras_tire"
+   ],
+   "explode": [
+    -2694.0,
+    285.0,
+    794.8
+   ],
+   "geo": [
+    {
+     "call": "bt_u_tube();",
+     "mat": "suspension_arriere_bras_tires_m_fixe",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_axe();",
+     "mat": "suspension_arriere_bras_tires_m_axe",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_bras(0);",
+     "mat": "suspension_arriere_bras_tires_m_bras",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_rouleaux(0);",
+     "mat": "suspension_arriere_bras_tires_m_barre",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_roue(0);",
+     "mat": "suspension_arriere_bras_tires_m_roue",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_repere();",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_titre(0);",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -2694.0,
+      285.0,
+      794.8
+     ],
+     "label": "Roulements sains : la roue est droite",
+     "variante": true
+    },
+    {
+     "call": "bt_u_tube();",
+     "mat": "suspension_arriere_bras_tires_m_fixe",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_axe();",
+     "mat": "suspension_arriere_bras_tires_m_axe",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_bras(1);",
+     "mat": "suspension_arriere_bras_tires_m_bras",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_rouleaux(1);",
+     "mat": "suspension_arriere_bras_tires_m_rouge",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_roue(1);",
+     "mat": "suspension_arriere_bras_tires_m_roue",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_repere();",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_titre(1);",
+     "mat": "suspension_arriere_bras_tires_titre",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_usure();",
+     "mat": "suspension_arriere_bras_tires_m_rouge",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_fleche();",
+     "mat": "suspension_arriere_bras_tires_m_rouge",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    },
+    {
+     "call": "bt_u_texte();",
+     "mat": "suspension_arriere_bras_tires_m_rouge",
+     "explode": [
+      -3067.1,
+      617.8,
+      794.8
+     ],
+     "label": "Roulements usés : la roue penche, le pneu s'use à l'intérieur",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    162.9,
+    -95.2,
+    -11.3
+   ]
+  }
+ ]
+}

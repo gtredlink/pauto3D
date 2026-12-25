@@ -313,8 +313,7 @@
         },
         {
           "id": "suspension_arriere_bras_tires",
-          "titre": "Suspension arrière à bras tirés et barres de torsion",
-          "a_venir": true
+          "titre": "Suspension arrière à bras tirés et barres de torsion"
         }
       ],
       "motorisations": [
