@@ -1,0 +1,2232 @@
+{
+ "id": "outillage_haute_tension",
+ "titre": "Intervention haute tension et protection",
+ "scad": "outillage_haute_tension.scad",
+ "camera": [
+  0.62,
+  0.02,
+  0.78
+ ],
+ "materiaux": {
+  "outillage_haute_tension_latex": {
+   "color": [
+    0.78,
+    0.25,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_haute_tension_cuir": {
+   "color": [
+    0.72,
+    0.55,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.72
+  },
+  "outillage_haute_tension_cuir_fonce": {
+   "color": [
+    0.36,
+    0.23,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "outillage_haute_tension_coton": {
+   "color": [
+    0.9,
+    0.89,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "outillage_haute_tension_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_haute_tension_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_haute_tension_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_haute_tension_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_haute_tension_acier_noir": {
+   "color": [
+    0.06,
+    0.063,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_haute_tension_jaune": {
+   "color": [
+    0.9,
+    0.6,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_haute_tension_orange": {
+   "color": [
+    0.92,
+    0.27,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_haute_tension_rouge": {
+   "color": [
+    0.68,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "outillage_haute_tension_rouge_alu": {
+   "color": [
+    0.62,
+    0.03,
+    0.03
+   ],
+   "metalness": 0.6,
+   "roughness": 0.35
+  },
+  "outillage_haute_tension_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_haute_tension_cuivre": {
+   "color": [
+    0.72,
+    0.34,
+    0.13
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_haute_tension_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_haute_tension_tapis": {
+   "color": [
+    0.33,
+    0.35,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "outillage_haute_tension_visiere": {
+   "color": [
+    0.72,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.3
+  },
+  "outillage_haute_tension_mousse": {
+   "color": [
+    0.17,
+    0.19,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "outillage_haute_tension_gris": {
+   "color": [
+    0.62,
+    0.65,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "outillage_haute_tension_carte": {
+   "color": [
+    0.02,
+    0.22,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_haute_tension_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_haute_tension_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_haute_tension_voyant": {
+   "color": [
+    0.05,
+    0.5,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_haute_tension_voyant_eteint": {
+   "color": [
+    0.4,
+    0.14,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "outillage_haute_tension_bleu": {
+   "color": [
+    0.012,
+    0.2,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_haute_tension_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_haute_tension_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  }
+ },
+ "pieces": [
+  {
+   "id": "gants_isolants",
+   "libelle": "Gants isolants de classe 0",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Classe 00 : 500 V alternatif, 750 V continu",
+    "Classe 0 : 1 000 V alternatif, 1 500 V continu",
+    "Gants composites, avec protection mécanique intégrée",
+    "Sous-gants en coton",
+    "Gonfleur de contrôle"
+   ],
+   "precision": "Isolent les mains tant que l'absence de tension n'est pas vérifiée. Latex ou élastomère, norme EN 60903. La classe 0 convient aux batteries de traction de 400 et de 800 V ; la classe 00 s'arrête à 750 V en continu. Le marquage porte le double triangle, la classe, la taille, la tension, la date de fabrication et les dates de contrôle",
+   "qte": "1 paire par personne habilitée, à sa taille",
+   "position": "Mains de l'opérateur, sous les surgants",
+   "conseil": "Avant chaque usage : lire la classe et la date de contrôle, gonfler le gant, le rouler depuis la manchette, chercher une fuite, une coupure, une craquelure ou une trace de produit. Au moindre défaut, le mettre au rebut. Classes 00 et 0 : le contrôle périodique associe gonflage et examen visuel, à la périodicité donnée par le fabricant ; classes 1 à 4 : essai électrique de moins de 6 mois. Un gant neuf porte aussi une limite de stockage. Ranger à plat, dans son emballage, loin de la chaleur et du soleil.",
+   "associees": [
+    "surgants",
+    "ecran_facial",
+    "tapis_isolant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "ht_gants_gant_d();",
+     "mat": "outillage_haute_tension_latex",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant isolant de classe 0"
+    },
+    {
+     "call": "ht_gants_bord_d();",
+     "mat": "outillage_haute_tension_latex",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant isolant de classe 0"
+    },
+    {
+     "call": "ht_gants_etiq_d();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : classe, tension, date"
+    },
+    {
+     "call": "ht_gants_encre_d();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : classe, tension, date"
+    },
+    {
+     "call": "ht_gants_gant_g();",
+     "mat": "outillage_haute_tension_latex",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant isolant de classe 0"
+    },
+    {
+     "call": "ht_gants_bord_g();",
+     "mat": "outillage_haute_tension_latex",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant isolant de classe 0"
+    },
+    {
+     "call": "ht_gants_etiq_g();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : classe, tension, date"
+    },
+    {
+     "call": "ht_gants_encre_g();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : classe, tension, date"
+    },
+    {
+     "call": "ht_panneau_couches_g_c_fond();",
+     "mat": "outillage_haute_tension_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_g0();",
+     "mat": "outillage_haute_tension_coton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_g1();",
+     "mat": "outillage_haute_tension_latex",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_g2();",
+     "mat": "outillage_haute_tension_cuir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_pastilles();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_numeros();",
+     "mat": "outillage_haute_tension_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_couches_g_c_texte();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : les couches du gant",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -90,
+    -165,
+    38
+   ]
+  },
+  {
+   "id": "surgants",
+   "libelle": "Surgants de protection en cuir",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Surgants en cuir siliconé",
+    "Taille accordée à celle du gant isolant"
+   ],
+   "precision": "Protègent le gant isolant des coupures, des perforations et de l'abrasion. Ils n'isolent pas : jamais de surgants seuls sur un circuit haute tension. Leur manchette est plus courte que celle du gant isolant, pour garder une longueur isolante découverte",
+   "qte": "1 paire par paire de gants isolants",
+   "position": "Par-dessus les gants isolants",
+   "conseil": "Chercher à l'intérieur un copeau, une agrafe ou une couture qui dépasse : c'est ce qui perce le gant isolant. Remplacer un cuir percé, durci, mouillé ou taché de graisse. Ne pas s'en servir pour les travaux courants. Des gants composites, déjà résistants aux coupures, peuvent s'en passer selon la notice de leur fabricant.",
+   "associees": [
+    "gants_isolants"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "ht_surgants_cuir_d();",
+     "mat": "outillage_haute_tension_cuir",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surgant en cuir"
+    },
+    {
+     "call": "ht_surgants_couture_d();",
+     "mat": "outillage_haute_tension_cuir_fonce",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surgant en cuir"
+    },
+    {
+     "call": "ht_surgants_sangle_d();",
+     "mat": "outillage_haute_tension_cuir_fonce",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangle de serrage du poignet"
+    },
+    {
+     "call": "ht_surgants_boucle_d();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangle de serrage du poignet"
+    },
+    {
+     "call": "ht_surgants_cuir_g();",
+     "mat": "outillage_haute_tension_cuir",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surgant en cuir"
+    },
+    {
+     "call": "ht_surgants_couture_g();",
+     "mat": "outillage_haute_tension_cuir_fonce",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surgant en cuir"
+    },
+    {
+     "call": "ht_surgants_sangle_g();",
+     "mat": "outillage_haute_tension_cuir_fonce",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangle de serrage du poignet"
+    },
+    {
+     "call": "ht_surgants_boucle_g();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -82.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangle de serrage du poignet"
+    }
+   ],
+   "ancre": [
+    -96,
+    210,
+    44
+   ]
+  },
+  {
+   "id": "ecran_facial",
+   "libelle": "Écran facial contre l'arc électrique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À serre-tête réglable",
+    "À monter sur casque",
+    "Classe d'arc 1 (4 kA) ou 2 (7 kA)"
+   ],
+   "precision": "Protège le visage et le cou de l'éclair, de la chaleur et des projections d'un court-circuit. Un simple écran de meulage ne suffit pas : chercher le marquage EN 166 et la classe d'arc électrique, 1 (essai à 4 kA) ou 2 (essai à 7 kA). Visière en polycarbonate de 1,5 mm environ",
+   "qte": "1 par personne habilitée",
+   "position": "Tête de l'opérateur, visière baissée",
+   "conseil": "Le porter visière baissée pour la séparation et la vérification d'absence de tension. Remplacer une visière rayée, fendue, jaunie ou qui a subi un arc. Nettoyer à l'eau savonneuse, sans solvant. Vérifier que le serre-tête tient quand on se penche et que le menton est couvert. Retirer montre, bague et chaîne avant de commencer.",
+   "associees": [
+    "gants_isolants",
+    "verificateur_tension"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "ht_ecran_visiere();",
+     "mat": "outillage_haute_tension_visiere",
+     "explode": [
+      -60.0,
+      0.0,
+      0.0
+     ],
+     "label": "Visière transparente courbe"
+    },
+    {
+     "call": "ht_ecran_bord();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -60.0,
+      0.0,
+      0.0
+     ],
+     "label": "Visière transparente courbe"
+    },
+    {
+     "call": "ht_ecran_front();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -60.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protège-front"
+    },
+    {
+     "call": "ht_ecran_serre();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -117.0,
+      0.0,
+      55.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "ht_ecran_mousse();",
+     "mat": "outillage_haute_tension_mousse",
+     "explode": [
+      -117.0,
+      0.0,
+      55.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "ht_ecran_arceau();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -117.0,
+      0.0,
+      55.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "ht_ecran_molette();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -129.0,
+      0.0,
+      55.0
+     ],
+     "label": "Molette de serrage"
+    },
+    {
+     "call": "ht_ecran_pivots();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -117.0,
+      0.0,
+      55.0
+     ],
+     "label": "Pivots de relevage"
+    }
+   ],
+   "ancre": [
+    -117,
+    -485,
+    289
+   ]
+  },
+  {
+   "id": "tapis_isolant",
+   "libelle": "Tapis isolant",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Classe 0, en feuille ou au mètre",
+    "Classes 1 à 4, pour des tensions plus élevées",
+    "Nappe isolante souple, pour couvrir des pièces voisines"
+   ],
+   "precision": "Isole les pieds du sol pendant l'intervention. Norme EN 61111. Classe 0 : 1 000 V en alternatif ; épaisseur courante de 1,5 à 2,2 mm selon le modèle. Représenté roulé, sur 0,6 m de large. Un tapis d'atelier ordinaire en caoutchouc n'est pas un tapis isolant",
+   "qte": "1 par poste, assez grand pour garder les deux pieds dessus",
+   "position": "Au sol, du côté où l'on travaille",
+   "conseil": "Le poser sur un sol sec, propre et sans copeaux. Avant usage, le dérouler des deux côtés et chercher coupure, trou, craquelure ou corps incrusté. Le garder à l'abri de l'huile, du soleil et de la chaleur, roulé et non plié. Il complète les gants et ne les remplace pas.",
+   "associees": [
+    "gants_isolants",
+    "balisage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "ht_tapis_rouleau();",
+     "mat": "outillage_haute_tension_tapis",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tapis isolant de classe 0"
+    },
+    {
+     "call": "ht_tapis_marque();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : classe et tension"
+    }
+   ],
+   "ancre": [
+    -443,
+    -270,
+    99
+   ]
+  },
+  {
+   "id": "verificateur_tension",
+   "libelle": "Vérificateur d'absence de tension",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À deux pôles, à voyants",
+    "À deux pôles, à voyants et afficheur",
+    "Boîtier d'essai ou source connue pour le contrôler",
+    "Pointes et capuchons de rechange"
+   ],
+   "precision": "Dit sans ambiguïté si une tension est présente entre deux points. Conforme à l'EN 61243-3. Prendre un modèle dont la tension continue maximale dépasse celle de la batterie : certains s'arrêtent à 750 V, d'autres vont à 1 000 V. Un multimètre, un détecteur sans contact ou un tournevis testeur ne le remplace pas",
+   "qte": "1 par poste habilité",
+   "position": "Aux points de mesure désignés par le constructeur",
+   "conseil": "Toujours trois temps : contrôler l'appareil sur une source connue ou son dispositif d'essai, mesurer le circuit, recontrôler l'appareil. S'il ne répond plus au dernier contrôle, la mesure ne vaut rien. Mesurer entre le plus et le moins, puis entre chaque pôle et la masse. Garder gants et écran pendant la mesure et les mains derrière les gardes. Un résultat différent de l'absence de tension arrête l'intervention. Remplacer un appareil au boîtier fendu ou au câble entaillé.",
+   "associees": [
+    "gants_isolants",
+    "cadenas_etiquette",
+    "controleur_isolement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "ht_vat_corps();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_facade();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_voyants();",
+     "mat": "outillage_haute_tension_voyant_eteint",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_bouton();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_chiffres();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_test();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Poignée principale : voyants et bouton d'autotest"
+    },
+    {
+     "call": "ht_vat_garde();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Gardes de protection"
+    },
+    {
+     "call": "ht_vat_nez();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Pointes de touche"
+    },
+    {
+     "call": "ht_vat_pointe();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -174.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Pointes de touche"
+    },
+    {
+     "call": "ht_vat_corps2();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -174.0,
+      12.0,
+      0.0
+     ],
+     "label": "Seconde poignée"
+    },
+    {
+     "call": "ht_vat_garde2();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -174.0,
+      12.0,
+      0.0
+     ],
+     "label": "Gardes de protection"
+    },
+    {
+     "call": "ht_vat_nez2();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -174.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pointes de touche"
+    },
+    {
+     "call": "ht_vat_pointe2();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -174.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pointes de touche"
+    },
+    {
+     "call": "ht_vat_capuchon();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -200.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Capuchon de pointe"
+    },
+    {
+     "call": "ht_vat_cable();",
+     "mat": "outillage_haute_tension_caoutchouc",
+     "explode": [
+      -168.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble de liaison"
+    }
+   ],
+   "ancre": [
+    312,
+    -18,
+    38
+   ]
+  },
+  {
+   "id": "controleur_isolement",
+   "libelle": "Contrôleur d'isolement",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Appareil dédié, essai à 250, 500 et 1 000 V",
+    "Multimètre et contrôleur d'isolement pour véhicule électrique",
+    "Cordons, pointes et pince de masse"
+   ],
+   "precision": "Mesure la résistance entre un conducteur haute tension et la masse du véhicule, en appliquant une tension d'essai. Repère du règlement ONU n° 100 : au moins 100 Ω par volt pour un circuit continu, 500 Ω par volt pour un circuit alternatif ou relié à un circuit alternatif. À 500 Ω par volt, un circuit de 800 V doit donc dépasser 400 kΩ. Le seuil du constructeur, souvent plus sévère, fait foi",
+   "qte": "1 par atelier",
+   "position": "Organe débranché, entre un conducteur et la masse",
+   "conseil": "Seulement sur un circuit consigné et sur l'organe désigné par la méthode du constructeur. L'appareil envoie lui-même plusieurs centaines de volts : garder les gants, ne toucher à rien pendant l'essai, laisser l'organe se décharger ensuite. Trop de tension d'essai peut détruire l'électronique : suivre la valeur du constructeur. Défaut d'isolement affiché : débrancher les organes un par un pour trouver le fautif ; humidité dans un connecteur et compresseur de climatisation sont à contrôler.",
+   "associees": [
+    "verificateur_tension",
+    "capuchons_obturateurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "ht_isolement_dos();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîtier et gaine"
+    },
+    {
+     "call": "ht_isolement_gaine();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -75.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîtier et gaine"
+    },
+    {
+     "call": "ht_isolement_carte();",
+     "mat": "outillage_haute_tension_carte",
+     "explode": [
+      -75.0,
+      0.0,
+      28.0
+     ],
+     "label": "Carte : générateur d'essai"
+    },
+    {
+     "call": "ht_isolement_puces();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      28.0
+     ],
+     "label": "Carte : générateur d'essai"
+    },
+    {
+     "call": "ht_isolement_blindage();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -75.0,
+      0.0,
+      28.0
+     ],
+     "label": "Carte : générateur d'essai"
+    },
+    {
+     "call": "ht_isolement_face();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Façade, écran et sélecteur"
+    },
+    {
+     "call": "ht_isolement_dalle();",
+     "mat": "outillage_haute_tension_ecran",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Façade, écran et sélecteur"
+    },
+    {
+     "call": "ht_isolement_chiffres();",
+     "mat": "outillage_haute_tension_affiche",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Façade, écran et sélecteur"
+    },
+    {
+     "call": "ht_isolement_bouton();",
+     "mat": "outillage_haute_tension_gris",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Façade, écran et sélecteur"
+    },
+    {
+     "call": "ht_isolement_reperes();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Façade, écran et sélecteur"
+    },
+    {
+     "call": "ht_isolement_essai();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Bouton d'essai"
+    },
+    {
+     "call": "ht_isolement_essai_t();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Bouton d'essai"
+    },
+    {
+     "call": "ht_isolement_fiche_noir();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Cordons isolés"
+    },
+    {
+     "call": "ht_isolement_cordon_noir();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Cordons isolés"
+    },
+    {
+     "call": "ht_isolement_fiche_rouge();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Cordons isolés"
+    },
+    {
+     "call": "ht_isolement_cordon_rouge();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Cordons isolés"
+    },
+    {
+     "call": "ht_isolement_pointe();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    },
+    {
+     "call": "ht_isolement_contact();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    },
+    {
+     "call": "ht_isolement_pince_haut();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    },
+    {
+     "call": "ht_isolement_pince_bas();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    },
+    {
+     "call": "ht_isolement_pince_iso();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    },
+    {
+     "call": "ht_isolement_pince_axe();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -75.0,
+      0.0,
+      60.0
+     ],
+     "label": "Pointe et pince de masse"
+    }
+   ],
+   "ancre": [
+    -75,
+    483,
+    65
+   ]
+  },
+  {
+   "id": "cadenas_etiquette",
+   "libelle": "Cadenas et étiquette de consignation",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cadenas à corps isolant, clé unique",
+    "Étiquettes à remplir",
+    "Moraillon à plusieurs cadenas",
+    "Coffret de consignation complet"
+   ],
+   "precision": "Le cadenas empêche la remise sous tension, l'étiquette dit qui a consigné et quand. L'ordre ne change jamais : séparer, condamner, attendre, vérifier l'absence de tension. Intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Cette vue explique le matériel ; elle ne remplace ni la formation, ni l'habilitation délivrée par l'employeur, ni la méthode du constructeur",
+   "qte": "1 cadenas par intervenant, 1 étiquette par consignation",
+   "position": "Sur l'organe de séparation ou sur le coffret du sectionneur",
+   "conseil": "Couper le contact, éloigner la clé, débrancher le câble de recharge, puis la 12 V, retirer le sectionneur. Condamner, étiqueter, garder la clé sur soi. Attendre la décharge des condensateurs : de 3 à 10 minutes selon le constructeur, parfois plus. Vérifier enfin l'absence de tension. Seule la personne qui a consigné, ou celle désignée par l'employeur, déconsigne. Un cadenas dont la clé existe en double ne condamne rien.",
+   "associees": [
+    "coffret_sectionneur",
+    "verificateur_tension",
+    "balisage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "ht_cadenas_corps();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -185.0,
+      -19.0,
+      0.0
+     ],
+     "label": "Cadenas à corps isolant"
+    },
+    {
+     "call": "ht_cadenas_anse();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -185.0,
+      -19.0,
+      0.0
+     ],
+     "label": "Cadenas à corps isolant"
+    },
+    {
+     "call": "ht_cadenas_serrure();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -185.0,
+      -19.0,
+      0.0
+     ],
+     "label": "Cadenas à corps isolant"
+    },
+    {
+     "call": "ht_cadenas_cle();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -185.0,
+      -9.0,
+      0.0
+     ],
+     "label": "Clé unique, gardée sur soi"
+    },
+    {
+     "call": "ht_cadenas_carte();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -171.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette de consignation"
+    },
+    {
+     "call": "ht_cadenas_bandeau();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -171.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette de consignation"
+    },
+    {
+     "call": "ht_cadenas_danger();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -171.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette de consignation"
+    },
+    {
+     "call": "ht_cadenas_texte();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      -171.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette de consignation"
+    },
+    {
+     "call": "ht_cadenas_oeillet();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -171.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette de consignation"
+    },
+    {
+     "call": "ht_cadenas_mousqueton();",
+     "mat": "outillage_haute_tension_rouge_alu",
+     "explode": [
+      -191.0,
+      3.0,
+      0.0
+     ],
+     "label": "Moraillon à plusieurs trous"
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_fond();",
+     "mat": "outillage_haute_tension_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_pastilles();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_cases();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_s_or();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_s_cu();",
+     "mat": "outillage_haute_tension_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_s_gr();",
+     "mat": "outillage_haute_tension_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_c_corps();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_c_anse();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_c_trou();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_e_carte();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_h_cercle();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_h_fond();",
+     "mat": "outillage_haute_tension_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_courbe();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_v_0();",
+     "mat": "outillage_haute_tension_voyant",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_v_1();",
+     "mat": "outillage_haute_tension_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_v_2();",
+     "mat": "outillage_haute_tension_voyant",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_numeros();",
+     "mat": "outillage_haute_tension_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_rouge();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    },
+    {
+     "call": "ht_panneau_ordre_g_o_texte();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : l'ordre de la consignation",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    316,
+    -231,
+    24
+   ]
+  },
+  {
+   "id": "coffret_sectionneur",
+   "libelle": "Coffret de rangement du sectionneur",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Coffret isolant à cadenas",
+    "Pochette de consignation à cadenas",
+    "Obturateur pour l'embase du sectionneur"
+   ],
+   "precision": "Garde sous clé la poignée du sectionneur retirée du véhicule : personne ne peut la remettre par erreur. Couvercle transparent, pour voir qu'elle est dedans. Certains véhicules n'ont pas de sectionneur à retirer : la coupure se fait alors par un connecteur basse tension, à condamner selon la méthode du constructeur",
+   "qte": "1 par véhicule consigné",
+   "position": "Hors du véhicule, sous la garde du chargé de consignation",
+   "conseil": "Poser un obturateur sur l'embase laissée ouverte. Ranger la poignée propre et sèche : un contact noirci ou un verrou cassé impose son remplacement. Même après consignation, l'intérieur de la batterie reste sous tension. L'ouvrir demande une habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL).",
+   "associees": [
+    "cadenas_etiquette",
+    "capuchons_obturateurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "ht_coffret_cuve();",
+     "mat": "outillage_haute_tension_gris",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Cuve isolante"
+    },
+    {
+     "call": "ht_coffret_calage();",
+     "mat": "outillage_haute_tension_mousse",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Calage en mousse"
+    },
+    {
+     "call": "ht_coffret_poignee();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      -195.0,
+      -5.0,
+      42.0
+     ],
+     "label": "Poignée du sectionneur déposée"
+    },
+    {
+     "call": "ht_coffret_lames();",
+     "mat": "outillage_haute_tension_cuivre",
+     "explode": [
+      -195.0,
+      -5.0,
+      42.0
+     ],
+     "label": "Poignée du sectionneur déposée"
+    },
+    {
+     "call": "ht_coffret_patte0();",
+     "mat": "outillage_haute_tension_gris",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Cuve isolante"
+    },
+    {
+     "call": "ht_coffret_couvercle();",
+     "mat": "outillage_haute_tension_visiere",
+     "explode": [
+      -195.0,
+      -5.0,
+      75.0
+     ],
+     "label": "Couvercle transparent"
+    },
+    {
+     "call": "ht_coffret_patte1();",
+     "mat": "outillage_haute_tension_gris",
+     "explode": [
+      -195.0,
+      -5.0,
+      75.0
+     ],
+     "label": "Couvercle transparent"
+    },
+    {
+     "call": "ht_coffret_charnieres();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Charnières"
+    },
+    {
+     "call": "ht_coffret_fond_etiq();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette"
+    },
+    {
+     "call": "ht_coffret_texte();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -195.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Étiquette"
+    },
+    {
+     "call": "ht_coffret_cad_corps();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -173.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Cadenas de condamnation"
+    },
+    {
+     "call": "ht_coffret_cad_anse();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -173.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Cadenas de condamnation"
+    },
+    {
+     "call": "ht_coffret_cad_serrure();",
+     "mat": "outillage_haute_tension_laiton",
+     "explode": [
+      -173.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Cadenas de condamnation"
+    }
+   ],
+   "ancre": [
+    328,
+    -470,
+    102
+   ]
+  },
+  {
+   "id": "balisage",
+   "libelle": "Balisage de la zone haute tension",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Chaînette et poteaux",
+    "Chevalet ou panneau de signalisation",
+    "Plaque de toit ou de pare-brise « véhicule consigné »"
+   ],
+   "precision": "Tient à distance les personnes non habilitées. Autour d'une pièce nue sous tension, la zone de voisinage est de 3 m ; elle est ramenée à 1 m autour du véhicule quand un balisage est posé. Chaînette représentée sans ses poteaux",
+   "qte": "1 jeu par poste",
+   "position": "Autour du véhicule, avant toute ouverture d'un capot ou d'un cache haute tension",
+   "conseil": "Baliser en premier, retirer en dernier. Fermer tout le tour, sans passage libre. Écrire l'état réel du véhicule : sous tension ou consigné. Préférer chaînette et poteaux en plastique. Remplacer un panneau devenu illisible. Un véhicule accidenté à batterie endommagée se place à l'écart, dehors, et se surveille.",
+   "associees": [
+    "cadenas_etiquette",
+    "perche_sauvetage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "ht_balisage_chevalet();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chevalet de signalisation"
+    },
+    {
+     "call": "ht_balisage_decor();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chevalet de signalisation"
+    },
+    {
+     "call": "ht_balisage_bande();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chevalet de signalisation"
+    },
+    {
+     "call": "ht_balisage_maillons_r();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chaînette rouge et blanche"
+    },
+    {
+     "call": "ht_balisage_maillons_b();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chaînette rouge et blanche"
+    }
+   ],
+   "ancre": [
+    -418,
+    331,
+    154
+   ]
+  },
+  {
+   "id": "outils_isoles",
+   "libelle": "Outils isolés 1 000 V",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Tournevis à lame gainée",
+    "Clés, cliquets et douilles gainés",
+    "Pinces à manches isolés",
+    "Clé dynamométrique isolée",
+    "Coffret complet"
+   ],
+   "precision": "Outils à main isolés pour 1 000 V en alternatif et 1 500 V en continu, norme EN 60900. Ils évitent le court-circuit quand l'outil touche deux pièces à la fois. Le marquage porte le double triangle et 1 000 V. Sur certains, une sous-couche d'une autre couleur apparaît quand la gaine est entamée",
+   "qte": "1 coffret par poste habilité",
+   "position": "Servante réservée à la haute tension",
+   "conseil": "Regarder la gaine avant chaque usage : coupure, bulle, manque ou sous-couche visible, l'outil est à remplacer. Ne pas le réparer au ruban adhésif, ne pas le meuler. Un manche simplement recouvert de plastique n'est pas isolé. L'outil isolé ne dispense ni de la consignation ni des gants. Le garder propre et sec, à part de l'outillage courant.",
+   "associees": [
+    "gants_isolants",
+    "capuchons_obturateurs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "ht_isoles_tv_manche();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -200.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tournevis à lame gainée"
+    },
+    {
+     "call": "ht_isoles_tv_gaine();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -200.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tournevis à lame gainée"
+    },
+    {
+     "call": "ht_isoles_tv_lame();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -200.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tournevis à lame gainée"
+    },
+    {
+     "call": "ht_isoles_cp_gaine();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -200.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Clé plate gainée"
+    },
+    {
+     "call": "ht_isoles_cp_acier();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -200.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Clé plate gainée"
+    },
+    {
+     "call": "ht_isoles_cl_corps();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -200.0,
+      4.0,
+      14.0
+     ],
+     "label": "Cliquet et douille gainés"
+    },
+    {
+     "call": "ht_isoles_cl_levier();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      -200.0,
+      4.0,
+      14.0
+     ],
+     "label": "Cliquet et douille gainés"
+    },
+    {
+     "call": "ht_isoles_douille();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      -200.0,
+      4.0,
+      0.0
+     ],
+     "label": "Cliquet et douille gainés"
+    },
+    {
+     "call": "ht_isoles_pi_m1();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -200.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pince universelle à manches isolés"
+    },
+    {
+     "call": "ht_isoles_pi_m2();",
+     "mat": "outillage_haute_tension_acier",
+     "explode": [
+      -200.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pince universelle à manches isolés"
+    },
+    {
+     "call": "ht_isoles_pi_axe();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -200.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pince universelle à manches isolés"
+    },
+    {
+     "call": "ht_isoles_pi_g2();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -200.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pince universelle à manches isolés"
+    },
+    {
+     "call": "ht_isoles_pi_g0();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -200.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pince universelle à manches isolés"
+    },
+    {
+     "call": "ht_isoles_marques();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      -200.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Marquage : double triangle et 1000 V"
+    }
+   ],
+   "ancre": [
+    326,
+    218,
+    42
+   ]
+  },
+  {
+   "id": "capuchons_obturateurs",
+   "libelle": "Capuchons et obturateurs de connecteurs",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Capuchons pour connecteurs haute tension",
+    "Obturateurs ronds, jeu de plusieurs diamètres",
+    "Capuchons souples de cosse",
+    "Obturateur d'embase de sectionneur"
+   ],
+   "precision": "Couvrent les connecteurs débranchés, côté câble et côté organe. Ils évitent un contact accidentel et gardent les broches propres et sèches. Exemple représenté : connecteur orange à deux broches",
+   "qte": "1 jeu par atelier",
+   "position": "Sur chaque connecteur ouvert",
+   "conseil": "Poser le capuchon juste après avoir débranché, une fois l'absence de tension vérifiée. Prendre un modèle isolant prévu pour cet usage : un ruban adhésif ordinaire ne tient pas lieu de capuchon. Au remontage, les compter, puis regarder joints, broches et verrouillage du connecteur. Remplacer un capuchon fendu ou devenu lâche. De l'eau ou une trace verte sur une broche : réparer avant de rebrancher.",
+   "associees": [
+    "coffret_sectionneur",
+    "controleur_isolement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "ht_capuchons_prise();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Connecteur haute tension débranché"
+    },
+    {
+     "call": "ht_capuchons_broches();",
+     "mat": "outillage_haute_tension_cuivre",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Connecteur haute tension débranché"
+    },
+    {
+     "call": "ht_capuchons_cables();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Connecteur haute tension débranché"
+    },
+    {
+     "call": "ht_capuchons_capuchon();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -154.0,
+      15.0,
+      0.0
+     ],
+     "label": "Capuchon isolant pour connecteur"
+    },
+    {
+     "call": "ht_capuchons_obt0();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Obturateurs de bornes, plusieurs diamètres"
+    },
+    {
+     "call": "ht_capuchons_obt1();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Obturateurs de bornes, plusieurs diamètres"
+    },
+    {
+     "call": "ht_capuchons_obt2();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Obturateurs de bornes, plusieurs diamètres"
+    },
+    {
+     "call": "ht_capuchons_obt3();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -188.0,
+      15.0,
+      0.0
+     ],
+     "label": "Obturateurs de bornes, plusieurs diamètres"
+    },
+    {
+     "call": "ht_capuchons_cosse0();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      -188.0,
+      23.0,
+      0.0
+     ],
+     "label": "Capuchon souple de cosse"
+    },
+    {
+     "call": "ht_capuchons_cosse1();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      -188.0,
+      23.0,
+      0.0
+     ],
+     "label": "Capuchon souple de cosse"
+    }
+   ],
+   "ancre": [
+    288,
+    450,
+    50
+   ]
+  },
+  {
+   "id": "perche_sauvetage",
+   "libelle": "Perche de sauvetage à crochet",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "D'une seule pièce, 1,65 à 1,80 m environ",
+    "Télescopique ou en deux tronçons",
+    "Avec supports muraux"
+   ],
+   "precision": "Sert à écarter une victime d'une pièce sous tension sans la toucher. Tube isolant en fibre de verre et crochet. Modèles courants donnés pour 45 kV, à longueur entièrement déployée pour les modèles télescopiques. Représentée repliée",
+   "qte": "1 par zone haute tension",
+   "position": "Au mur, près du poste, accessible sans clé",
+   "conseil": "Couper d'abord l'alimentation si c'est possible sans danger, puis tirer la victime avec la perche, en se tenant sur un sol isolant. Alerter les secours : 15, 18 ou 112. Ne jamais toucher à mains nues une personne encore en contact. Garder le tube propre et sec, vérifier qu'il n'est ni fendu ni rayé en profondeur, que le crochet et le verrouillage tiennent. Une seconde personne doit savoir s'en servir.",
+   "associees": [
+    "balisage",
+    "tapis_isolant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "ht_perche_manche();",
+     "mat": "outillage_haute_tension_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tube isolant télescopique"
+    },
+    {
+     "call": "ht_perche_coulisse();",
+     "mat": "outillage_haute_tension_orange",
+     "explode": [
+      0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Tube isolant télescopique"
+    },
+    {
+     "call": "ht_perche_embout();",
+     "mat": "outillage_haute_tension_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Embout et gardes de limite de prise"
+    },
+    {
+     "call": "ht_perche_verrou();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bague de verrouillage"
+    },
+    {
+     "call": "ht_perche_tete();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Crochet"
+    },
+    {
+     "call": "ht_perche_crochet();",
+     "mat": "outillage_haute_tension_rouge",
+     "explode": [
+      0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Crochet"
+    },
+    {
+     "call": "ht_perche_cales();",
+     "mat": "outillage_haute_tension_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Support"
+    },
+    {
+     "call": "ht_perche_plaque();",
+     "mat": "outillage_haute_tension_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : tension, longueur utile"
+    },
+    {
+     "call": "ht_perche_encre();",
+     "mat": "outillage_haute_tension_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : tension, longueur utile"
+    }
+   ],
+   "ancre": [
+    -565,
+    -19,
+    56
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "contexte": true,
+   "num": 13,
+   "geo": [
+    {
+     "call": "ht_etabli_plan();",
+     "mat": "outillage_haute_tension_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Règles de consignation, zones de voisinage, seuils de 60 V et 180 Ah : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6423.pdf",
+  "Symboles B1L, B2L, B1VL, B2VL, BCL, B1XL, B2XL, B1TL et B2TL, NF C18-550 : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6313.pdf",
+  "Ordre séparation, condamnation, identification, vérification ; un multimètre n'est pas un vérificateur : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6109.pdf",
+  "Équipements portés pour vérifier l'absence de tension, cadenas et cache : https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9787/9787-tp-6m-risques-electriques-sur-ve-vh-prof.pdf",
+  "Contenu d'un coffret de consignation pour véhicule (figure regardée) : https://res.cloudinary.com/sonepar-fr/raw/upload/s--42jsNx3z--/v1/documents/81/b2c632a86b8542a8869393c1de47d967.pdf",
+  "Classes, tensions et marquage des gants (figure regardée) : https://www.materielelectrique.com/content/fichiers_produits/CATU%20plaquette%20gants%20dexteri_2021%20V2.pdf",
+  "Contrôle par gonflage, essai des classes 1 à 4, stockage : https://res.cloudinary.com/sonepar-fr/raw/upload/s--8mQlWHPR--/v1/documents/81/CG05B.pdf",
+  "Gants de 1 000 V, attente puis mesure : https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-disconnect-the-high-voltage-power-in-an-ev",
+  "Attente de 5 minutes : https://www.manualslib.com/manual/1900699/Kia-Niro.html?page=19",
+  "Attente de 5 à 10 minutes : https://www.manualslib.com/manual/1958504/Hyundai-Nexo.html?page=25",
+  "Vérificateur EN 61243-3 : https://www.fluke.com/fr-fr/apprendre/blog/securite/securite-electrique-bipolaire",
+  "Écran facial, EN 166 et classe d'arc 1 : https://res.cloudinary.com/sonepar-fr/raw/upload/s--4AypJDWK--/v1/documents/81/MO286.pdf",
+  "Classe d'arc 1, 4 kA : https://www.bati-avenue.com/media/akeneo_connector/media_files/K/0/K0081171600_01_8d3a.pdf",
+  "Tapis classe 0, 1,5 mm : https://res.cloudinary.com/afdb/raw/upload/s---A11S47w--/v1/documents/207032_tapis_isolant_ks_tool.pdf",
+  "Tapis classe 0, 1 000 V, 2,2 mm : https://www.la-bs.com/ObjetsMultimedia/68381/FR/TAPIS-ISOLANT-GM_CATU_dt.pdf",
+  "Résistance d'isolement, 100 et 500 Ω par volt : https://www.batterydesign.net/isolation-resistance-calculator/",
+  "Essai d'isolement jusqu'à 1 000 V, tension résiduelle : https://service.tesla.com/docs/ModelS/ServiceManual/fr-ca/GUID-30A90537-F54A-4DF8-86BD-41A80462D8ED.html",
+  "Outils isolés 1 000 V alternatif et 1 500 V continu : https://norminfo.afnor.org/consultation/nf-en-iec-60900/travaux-sous-tension-outils-a-main-pour-usage-jusqua-1-000-v-en-courant-alternatif-et-1-500-v-en-courant-continu/76279",
+  "Perche de 1,79 m, 45 kV : https://www.lasertools.co.uk/pis%5C8740_PIS_FR.pdf"
+ ]
+}

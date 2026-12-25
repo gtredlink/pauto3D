@@ -957,8 +957,7 @@
         },
         {
           "id": "outillage_haute_tension",
-          "titre": "Intervention haute tension et protection",
-          "a_venir": true
+          "titre": "Intervention haute tension et protection"
         },
         {
           "id": "outillage_etabli",
