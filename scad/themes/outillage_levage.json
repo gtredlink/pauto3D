@@ -1,0 +1,2393 @@
+{
+ "id": "outillage_levage",
+ "titre": "Levage et soutien : crics, chandelles, grue",
+ "scad": "outillage_levage.scad",
+ "camera": [
+  0.8,
+  -0.12,
+  0.56
+ ],
+ "materiaux": {
+  "outillage_levage_rouge": {
+   "color": [
+    0.62,
+    0.03,
+    0.025
+   ],
+   "metalness": 0.25,
+   "roughness": 0.36,
+   "clearcoat": 0.5
+  },
+  "outillage_levage_bleu": {
+   "color": [
+    0.05,
+    0.17,
+    0.42
+   ],
+   "metalness": 0.25,
+   "roughness": 0.4,
+   "clearcoat": 0.4
+  },
+  "outillage_levage_jaune": {
+   "color": [
+    0.93,
+    0.66,
+    0.05
+   ],
+   "metalness": 0.15,
+   "roughness": 0.45
+  },
+  "outillage_levage_noir": {
+   "color": [
+    0.07,
+    0.075,
+    0.085
+   ],
+   "metalness": 0.35,
+   "roughness": 0.45
+  },
+  "outillage_levage_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "outillage_levage_acier_noir": {
+   "color": [
+    0.17,
+    0.175,
+    0.19
+   ],
+   "metalness": 0.7,
+   "roughness": 0.42
+  },
+  "outillage_levage_chrome": {
+   "color": [
+    0.82,
+    0.83,
+    0.85
+   ],
+   "metalness": 0.95,
+   "roughness": 0.16
+  },
+  "outillage_levage_fonte": {
+   "color": [
+    0.32,
+    0.33,
+    0.35
+   ],
+   "metalness": 0.7,
+   "roughness": 0.52
+  },
+  "outillage_levage_coupe": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0.35,
+   "roughness": 0.5
+  },
+  "outillage_levage_laiton": {
+   "color": [
+    0.8,
+    0.6,
+    0.26
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_levage_bille": {
+   "color": [
+    0.9,
+    0.91,
+    0.94
+   ],
+   "metalness": 0.95,
+   "roughness": 0.1
+  },
+  "outillage_levage_joint": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_levage_caoutchouc": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.78
+  },
+  "outillage_levage_grip": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "outillage_levage_huile": {
+   "color": [
+    0.85,
+    0.45,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "outillage_levage_pression": {
+   "color": [
+    0.62,
+    0.01,
+    0.005
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "outillage_levage_retour": {
+   "color": [
+    0.74,
+    0.14,
+    0.005
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "outillage_levage_encre": {
+   "color": [
+    0.04,
+    0.045,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "outillage_levage_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_levage_contexte": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  }
+ },
+ "sources": [
+  "Cric rouleur de 3 t, vues éclatées du châssis et du groupe hydraulique, capacités, huile ISO 32, purge : https://archive.org/download/manualsonline-id-942b637c-dd4c-412f-a267-06ccf4dbb206/942b637c-dd4c-412f-a267-06ccf4dbb206.pdf",
+  "Groupe hydraulique de cric de 3 t, billes, limiteur, piston de pompe, vis de descente à pignon : https://images.carid.com/performance-tool/items/pdf/w1616-owners-manual.pdf",
+  "Crics à châssis long, limiteur réglé en usine, pannes de clapets : https://archive.org/download/manualsonline-id-57e0d283-de14-c9c4-1997-36525faa001e/57e0d283-de14-c9c4-1997-36525faa001e.pdf",
+  "Fonctionnement d'un cric hydraulique, clapets et vis de descente : https://tameson.com/pages/hydraulic-floor-jack",
+  "EN 1494:2000+A1:2008, domaine d'application (crics mobiles et équipements associés) : https://cdn.standards.iteh.ai/samples/32111/18bfc0b488d340acaafc5d485890ec05/SIST-EN-1494-2002-A1-2009.pdf",
+  "Arrêté du 1er mars 2004, vérifications des appareils et accessoires de levage : https://echafaudage-coffrage-etaiement.org/wp-content/uploads/2024/03/Arrete-du-1er-mars-2004-verifications-des-appareils-et-accessoires-de-levage.pdf",
+  "INRS ED 6339, fiche 20 (cric rouleur, grue d'atelier) : https://inrs.fr/dam/jcr:ff7ae54e-8a1b-4d1d-b5f8-9818eaff4cdb/ed6339.pdf",
+  "Levée d'un véhicule sur cric, au moins deux chandelles, fiches de poste : https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/11846/11846-fiches-postes-equipements-vehicules-legers.pdf",
+  "Jamais sous un véhicule tenu par un cric seul, calage en diagonale : https://www.cchst.ca/oshanswers/safety_haz/garages/working_under.pdf",
+  "Capacité des chandelles donnée par paire : https://images.thdstatic.com/catalog/pdfImages/a8/a8cb9c8c-cd5b-4c6d-88aa-ae5b74788c5c.pdf",
+  "Chandelles de 3 t à crémaillère et goupille, EN 1494 : https://medias.descours-cabaud.com/d180001/medias/docus/216/P76EA7O_A.pdf",
+  "Crics bouteille de 12 et 20 t, hauteurs, emploi couché : https://assets.jpwindustries.com/asset/bc8827e9-c681-49a3-becc-7aca5133170c/AHJ-Bottle-Jacks-Manual.pdf",
+  "Grue pliante de 1 t, charge selon la position de la flèche, huile : https://www.bati-avenue.com/media/akeneo_connector/media_files/1/3/13085___Notice_d_utilisation_f21f.pdf",
+  "Traverse de support moteur de 500 kg : https://www.lasertools.co.uk/items/PDF/Products/4842_Instructions_FR.pdf",
+  "Vérins de fosse de 500 kg et de 1 t : https://www.dompro.fr/verin-de-fosse-hydraulique-simple-piston-500-kg-p150823.pdf ; https://res.cloudinary.com/afdb/raw/upload/s--m0fL_chJ--/v1/documents/670782_notice_verin_de_fosse.pdf",
+  "Planche de visite, dimensions et charge : https://oci.udobaer.ch/fr/CHF/gedore-905-rollbrett-1000x480x115mm-tragfaehigkeit-130-kg-252158.html"
+ ],
+ "pieces": [
+  {
+   "id": "cric_rouleur",
+   "libelle": "Cric rouleur hydraulique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cric compact, 2 t environ",
+    "Cric d'atelier, 2 à 3 t",
+    "Cric extra-plat pour véhicule surbaissé",
+    "Cric à châssis long",
+    "Cric à double pompe, approche rapide",
+    "Cric en aluminium, plus léger"
+   ],
+   "precision": "Lève un côté ou un essieu du véhicule. La tige du vérin pousse la noix du bras ; le bras tourne autour de son axe et la biellette garde la sellette horizontale. Les roulettes ne sont pas un détail : le cric avance sous la charge pendant que le bras décrit son arc. Ordre de grandeur en 2 à 3 t : 75 à 145 mm au plus bas, 330 à 515 mm au plus haut, 11 à 40 kg. Norme des crics mobiles : EN 1494. Modèle représenté : 3 t, à mi-course",
+   "qte": "1 par poste sans pont",
+   "position": "Sol dur, plat et propre, sous le point de levage du constructeur",
+   "conseil": "Ne jamais passer sous un véhicule tenu par un cric seul : le cric lève, les chandelles soutiennent. Avant de lever : poids sous la capacité, roues opposées calées, cric libre de rouler. À contrôler : châssis ou bras déformé, soudures, axes et circlips, ressorts de rappel, fuite d'huile. En entreprise, vérification générale périodique tous les 12 mois (arrêté du 1er mars 2004), résultat consigné. Un cric qui redescend en charge est mis hors service.",
+   "associees": [
+    "groupe_hydraulique",
+    "clapets_joints",
+    "roulettes_manche",
+    "chandelles",
+    "cales"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "ole_cric_chassis_chassis();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      110.0
+     ],
+     "label": "Châssis"
+    },
+    {
+     "call": "ole_cric_bras_bras();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      335.0
+     ],
+     "label": "Bras de levage"
+    },
+    {
+     "call": "ole_cric_bras_axe_bras();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      150.0,
+      0.0,
+      335.0
+     ],
+     "label": "Axe d'articulation du bras"
+    },
+    {
+     "call": "ole_cric_bras_biellette_av();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      72.0,
+      0.0,
+      270.0
+     ],
+     "label": "Biellette de parallélisme"
+    },
+    {
+     "call": "ole_cric_bras_vis_biellette_av();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      112.0,
+      0.0,
+      270.0
+     ],
+     "label": "Biellette de parallélisme"
+    },
+    {
+     "call": "ole_cric_bras_biellette_ar();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      -72.0,
+      0.0,
+      270.0
+     ],
+     "label": "Biellette de parallélisme"
+    },
+    {
+     "call": "ole_cric_bras_vis_biellette_ar();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -112.0,
+      0.0,
+      270.0
+     ],
+     "label": "Biellette de parallélisme"
+    },
+    {
+     "call": "ole_cric_bras_porte_sellette();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      0.0,
+      70.0,
+      430.0
+     ],
+     "label": "Porte-sellette"
+    },
+    {
+     "call": "ole_cric_bras_axe_sellette();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      110.0,
+      70.0,
+      430.0
+     ],
+     "label": "Porte-sellette"
+    },
+    {
+     "call": "ole_cric_bras_sellette();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      70.0,
+      485.0
+     ],
+     "label": "Sellette pivotante"
+    },
+    {
+     "call": "ole_cric_groupe_noix();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      210.0
+     ],
+     "label": "Noix de poussée du bras"
+    },
+    {
+     "call": "ole_cric_groupe_ressort_av();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      26.0,
+      0.0,
+      210.0
+     ],
+     "label": "Ressort de rappel du bras"
+    },
+    {
+     "call": "ole_cric_groupe_ressort_ar();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      -26.0,
+      0.0,
+      210.0
+     ],
+     "label": "Ressort de rappel du bras"
+    },
+    {
+     "call": "ole_cric_groupe_vis_bloc_av();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      48.0,
+      0.0,
+      110.0
+     ],
+     "label": "Vis de fixation du groupe"
+    },
+    {
+     "call": "ole_cric_groupe_vis_bloc_ar();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -48.0,
+      0.0,
+      110.0
+     ],
+     "label": "Vis de fixation du groupe"
+    }
+   ]
+  },
+  {
+   "id": "groupe_hydraulique",
+   "libelle": "Groupe hydraulique de cric",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; pièces de rechange par le fabricant du cric",
+   "sous_familles": [
+    "Groupe complet : bloc, cylindre, réservoir et tige",
+    "Groupe à simple pompe",
+    "Groupe à double pompe",
+    "Bouchon de réservoir",
+    "Huile pour cric hydraulique"
+   ],
+   "precision": "Multiplie l'effort : un petit piston de pompe (Ø 14 mm environ) alimente un gros piston de vérin (Ø 45 à 50 mm environ), soit une dizaine de fois plus de surface. Le réservoir entoure le cylindre. Les trois coupes de principe, hors échelle et canaux ramenés dans un seul plan, montrent le trajet de l'huile. Aspiration : le piston monte, le clapet 1 s'ouvre, le clapet 2 tient la charge. Refoulement : le piston descend, le clapet 1 se ferme, le clapet 2 s'ouvre, la tige sort. Descente : la vis 3 desserrée relie le cylindre au réservoir, le poids du véhicule repousse la tige",
+   "qte": "1 par cric",
+   "position": "Entre les flancs du châssis, derrière le bras",
+   "conseil": "Le cric ne monte pas jusqu'en haut : niveau d'huile, à contrôler tige rentrée. Il est mou ou saccadé : purger l'air, vis de descente ouverte, par quelques coups de pompe à vide. Huile pour cric, souvent ISO VG 32 : jamais de liquide de frein ni d'huile de boîte, qui abîment les joints. Tige rayée ou piquée : remplacer le groupe, un joint neuf n'y tiendra pas. Ouvrir seulement sans charge et bras au repos.",
+   "associees": [
+    "clapets_joints",
+    "cric_rouleur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "ole_cric_groupe_bloc();",
+     "mat": "outillage_levage_fonte",
+     "explode": [
+      285.0,
+      -10.0,
+      45.0
+     ],
+     "label": "Bloc de pompe (canaux et sièges de clapets)"
+    },
+    {
+     "call": "ole_cric_groupe_cylindre();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      68.0,
+      45.0
+     ],
+     "label": "Cylindre du vérin"
+    },
+    {
+     "call": "ole_cric_groupe_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      180.0,
+      45.0
+     ],
+     "label": "Piston et tige du vérin"
+    },
+    {
+     "call": "ole_cric_groupe_reservoir();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      285.0,
+      400.0,
+      45.0
+     ],
+     "label": "Réservoir d'huile"
+    },
+    {
+     "call": "ole_cric_groupe_bouchon();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      400.0,
+      77.0
+     ],
+     "label": "Bouchon de remplissage"
+    },
+    {
+     "call": "ole_cric_groupe_ecrou();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      438.0,
+      45.0
+     ],
+     "label": "Écrou de fermeture"
+    },
+    {
+     "call": "ole_coupes_g1_corps();",
+     "mat": "outillage_levage_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_fond();",
+     "mat": "outillage_levage_fonte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_huile();",
+     "mat": "outillage_levage_huile",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_pression();",
+     "mat": "outillage_levage_pression",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_piston();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_joint();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_joint2();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_billes();",
+     "mat": "outillage_levage_bille",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_ressorts();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_vis_descente();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_vis_limiteur();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_fleches();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_fleches_ext();",
+     "mat": "outillage_levage_pression",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_reperes();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_cartouche();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g1_titre();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 1 : aspiration (manche levé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_corps();",
+     "mat": "outillage_levage_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_fond();",
+     "mat": "outillage_levage_fonte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_huile();",
+     "mat": "outillage_levage_huile",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_pression();",
+     "mat": "outillage_levage_pression",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_piston();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_joint();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_joint2();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_billes();",
+     "mat": "outillage_levage_bille",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_ressorts();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_vis_descente();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_vis_limiteur();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_fleches();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_fleches_ext();",
+     "mat": "outillage_levage_pression",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_reperes();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_cartouche();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g2_titre();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 2 : refoulement (manche abaissé)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_corps();",
+     "mat": "outillage_levage_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_fond();",
+     "mat": "outillage_levage_fonte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_huile();",
+     "mat": "outillage_levage_huile",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_pression();",
+     "mat": "outillage_levage_retour",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_piston();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_joint();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_joint2();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_billes();",
+     "mat": "outillage_levage_bille",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_ressorts();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_vis_descente();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_vis_limiteur();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_fleches();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_fleches_ext();",
+     "mat": "outillage_levage_pression",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_reperes();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_cartouche();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    },
+    {
+     "call": "ole_coupes_g3_titre();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coupe de principe 3 : descente (vis desserrée)",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "clapets_joints",
+   "libelle": "Pochette de joints et clapets de cric",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; pièces de rechange par le fabricant du cric",
+   "sous_familles": [
+    "Pochette de joints complète, avec billes",
+    "Piston de pompe et ses joints",
+    "Vis de descente et sa bille",
+    "Clapets d'aspiration et de refoulement",
+    "Limiteur de charge"
+   ],
+   "precision": "Des billes d'acier de 4 à 10 mm environ ferment les canaux sur un siège usiné dans le bloc. Clapet d'aspiration : laisse entrer l'huile du réservoir. Clapet de refoulement : empêche l'huile du cylindre de revenir vers la pompe. Vis de descente : pousse sa bille sur le siège, une rotation du manche la desserre. Limiteur de charge : son ressort est taré pour renvoyer l'huile au réservoir quand on dépasse la capacité",
+   "qte": "1 pochette par cric",
+   "position": "Dans le bloc de pompe, sur le piston et aux deux bouts du réservoir",
+   "conseil": "La charge redescend seule : vis de descente mal serrée, impureté sous une bille, siège marqué ou joint de piston usé. Le cric ne lève pas : vis de descente ouverte, air, clapet qui colle. Commander la pochette d'après la plaque du cric. Au remontage : propreté absolue, billes et joints neufs, huile neuve. Ne jamais retoucher le limiteur de charge : il est réglé en usine et souvent plombé.",
+   "associees": [
+    "groupe_hydraulique",
+    "roulettes_manche"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "ole_cric_groupe_joint_piston();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      140.0,
+      45.0
+     ],
+     "label": "Pochette de joints : joint de piston"
+    },
+    {
+     "call": "ole_cric_groupe_racleur();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      458.0,
+      45.0
+     ],
+     "label": "Pochette de joints : joint racleur de tige"
+    },
+    {
+     "call": "ole_cric_groupe_joint_reservoir_ar();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      385.0,
+      45.0
+     ],
+     "label": "Pochette de joints : joint de réservoir"
+    },
+    {
+     "call": "ole_cric_groupe_joint_reservoir_av();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      420.0,
+      45.0
+     ],
+     "label": "Pochette de joints : joint de réservoir"
+    },
+    {
+     "call": "ole_cric_groupe_joint_cylindre();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      35.0,
+      45.0
+     ],
+     "label": "Pochette de joints : joint de cylindre"
+    },
+    {
+     "call": "ole_cric_groupe_piston_pompe();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      -10.0,
+      123.0
+     ],
+     "label": "Piston de pompe et son ressort"
+    },
+    {
+     "call": "ole_cric_groupe_ressort_pompe();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -10.0,
+      97.0
+     ],
+     "label": "Piston de pompe et son ressort"
+    },
+    {
+     "call": "ole_cric_groupe_joints_pompe();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      285.0,
+      -10.0,
+      75.0
+     ],
+     "label": "Pochette de joints : joint et bague d'appui de pompe"
+    },
+    {
+     "call": "ole_cric_groupe_vis_descente();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -10.0,
+      107.0
+     ],
+     "label": "Vis de descente, son pignon et sa bille"
+    },
+    {
+     "call": "ole_cric_groupe_bille_descente();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      -10.0,
+      69.0
+     ],
+     "label": "Vis de descente, son pignon et sa bille"
+    },
+    {
+     "call": "ole_cric_groupe_asp_bille();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      -36.0,
+      45.0
+     ],
+     "label": "Clapet d'aspiration (bille et bouchon)"
+    },
+    {
+     "call": "ole_cric_groupe_asp_vis();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -88.0,
+      45.0
+     ],
+     "label": "Clapet d'aspiration (bille et bouchon)"
+    },
+    {
+     "call": "ole_cric_groupe_ref_bille();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      -36.0,
+      45.0
+     ],
+     "label": "Clapet de refoulement (bille, ressort et bouchon)"
+    },
+    {
+     "call": "ole_cric_groupe_ref_ressort();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -56.0,
+      45.0
+     ],
+     "label": "Clapet de refoulement (bille, ressort et bouchon)"
+    },
+    {
+     "call": "ole_cric_groupe_ref_vis();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -88.0,
+      45.0
+     ],
+     "label": "Clapet de refoulement (bille, ressort et bouchon)"
+    },
+    {
+     "call": "ole_cric_groupe_lim_bille();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      285.0,
+      -36.0,
+      45.0
+     ],
+     "label": "Limiteur de charge (bille, ressort taré et vis de réglage plombée)"
+    },
+    {
+     "call": "ole_cric_groupe_lim_ressort();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      285.0,
+      -56.0,
+      45.0
+     ],
+     "label": "Limiteur de charge (bille, ressort taré et vis de réglage plombée)"
+    },
+    {
+     "call": "ole_cric_groupe_lim_vis();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      285.0,
+      -88.0,
+      45.0
+     ],
+     "label": "Limiteur de charge (bille, ressort taré et vis de réglage plombée)"
+    }
+   ]
+  },
+  {
+   "id": "roulettes_manche",
+   "libelle": "Roulettes et manche de cric",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage ; pièces de rechange par le fabricant du cric",
+   "sous_familles": [
+    "Roue avant en acier ou en polyamide",
+    "Roulette arrière pivotante",
+    "Manche en une ou deux parties",
+    "Chape et galet de pompe",
+    "Fourreau de protection du manche"
+   ],
+   "precision": "Le manche a trois gestes : basculer pour pomper, tourner pour ouvrir ou fermer la descente, tirer pour déplacer. Son pignon engrène celui de la vis de descente ; d'autres crics ont un cardan. Le galet de la chape appuie sur le piston de pompe. Modèle représenté : roues avant de 80 mm, roulettes arrière de 58 mm, manche dessiné raccourci",
+   "qte": "2 roues avant, 2 roulettes arrière, 1 manche",
+   "position": "Roues sur l'essieu avant, roulettes sous les semelles arrière",
+   "conseil": "Fermer la descente dans le sens des aiguilles d'une montre, sans forcer ; pour descendre, ouvrir très lentement, d'une fraction de tour. Une roue bloquée empêche le cric d'avancer : la sellette ripe alors sous la caisse. Graisser axes, butées à billes et pignons. Bloquer ou retirer le manche une fois la charge posée : on ne trébuche pas dessus et personne ne l'ouvre.",
+   "associees": [
+    "cric_rouleur",
+    "clapets_joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "ole_cric_roues_roue_d();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      45.0,
+      0.0,
+      110.0
+     ],
+     "label": "Roue avant en acier"
+    },
+    {
+     "call": "ole_cric_roues_clip_d();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      72.0,
+      0.0,
+      110.0
+     ],
+     "label": "Roue avant en acier"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_roue_d();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_chape_d();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_billes_d();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      20.0
+     ],
+     "label": "Butée à billes"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_ecrou_d();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      150.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_roues_roue_g();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      -45.0,
+      0.0,
+      110.0
+     ],
+     "label": "Roue avant en acier"
+    },
+    {
+     "call": "ole_cric_roues_clip_g();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -72.0,
+      0.0,
+      110.0
+     ],
+     "label": "Roue avant en acier"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_roue_g();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_chape_g();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_billes_g();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      20.0
+     ],
+     "label": "Butée à billes"
+    },
+    {
+     "call": "ole_cric_roues_pivotante_ecrou_g();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      150.0
+     ],
+     "label": "Roulette arrière pivotante"
+    },
+    {
+     "call": "ole_cric_manche_chape();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      -0.0,
+      -70.0,
+      150.0
+     ],
+     "label": "Chape du manche et galet de pompe"
+    },
+    {
+     "call": "ole_cric_manche_galet();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -0.0,
+      -70.0,
+      150.0
+     ],
+     "label": "Chape du manche et galet de pompe"
+    },
+    {
+     "call": "ole_cric_manche_pivot_av();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      60.0,
+      -70.0,
+      150.0
+     ],
+     "label": "Vis de pivot du manche"
+    },
+    {
+     "call": "ole_cric_manche_pivot_ar();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -60.0,
+      -70.0,
+      150.0
+     ],
+     "label": "Vis de pivot du manche"
+    },
+    {
+     "call": "ole_cric_manche_manche_bas();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      -0.0,
+      -141.7,
+      252.4
+     ],
+     "label": "Manche, partie basse"
+    },
+    {
+     "call": "ole_cric_manche_manche_haut();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      -0.0,
+      -209.4,
+      239.1
+     ],
+     "label": "Manche, partie haute"
+    },
+    {
+     "call": "ole_cric_manche_poignee();",
+     "mat": "outillage_levage_grip",
+     "explode": [
+      -0.0,
+      -243.8,
+      288.3
+     ],
+     "label": "Manche, partie haute"
+    },
+    {
+     "call": "ole_cric_manche_mousse();",
+     "mat": "outillage_levage_grip",
+     "explode": [
+      -0.0,
+      -141.7,
+      252.4
+     ],
+     "label": "Fourreau de protection en mousse"
+    },
+    {
+     "call": "ole_cric_manche_pignon();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      -0.0,
+      -44.2,
+      113.1
+     ],
+     "label": "Pignon de commande de la vis de descente"
+    }
+   ]
+  },
+  {
+   "id": "tampon_cric",
+   "libelle": "Tampon de cric en caoutchouc",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Tampon rond à rainure pour sellette",
+    "Tampon haut à rainure profonde",
+    "Adaptateur à ergot pour véhicule électrique",
+    "Bloc rainuré pour pont élévateur"
+   ],
+   "precision": "Interposé entre la sellette et la caisse : il protège la tôle et limite le glissement. La rainure loge l'arête du bas de caisse pour ne pas l'écraser. L'adaptateur à ergot se centre dans le logement prévu sous certains véhicules électriques. Modèles représentés : Ø 65 à 95 mm. Le bloc rainuré est celui de la vue Pont élévateur",
+   "qte": "1 par cric, 4 pour un jeu d'adaptateurs",
+   "position": "Dans la sellette, sous le point de levage du constructeur",
+   "conseil": "Remplacer un tampon fendu, durci, gras ou écrasé. Diamètre à accorder à la sellette : un tampon trop grand n'est pas tenu. Véhicule électrique : lever sur les seuls points prévus, jamais sous la batterie.",
+   "associees": [
+    "cric_rouleur",
+    "chandelles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "ole_tampons_sellette();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      70.0,
+      535.0
+     ],
+     "label": "Tampon rond à rainure, posé dans la sellette"
+    },
+    {
+     "call": "ole_tampons_haut();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tampon haut à rainure profonde, bas de caisse à arête"
+    },
+    {
+     "call": "ole_tampons_ergot();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Adaptateur à ergot, point de levage de véhicule électrique"
+    },
+    {
+     "call": "ole_tampons_ergot_noyau();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Adaptateur à ergot, point de levage de véhicule électrique"
+    },
+    {
+     "call": "ole_tampon_pont();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Bloc rainuré du pont élévateur"
+    }
+   ]
+  },
+  {
+   "id": "chandelles",
+   "libelle": "Chandelle de soutien",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À crémaillère et cliquet, 2 à 3 t la paire",
+    "À crémaillère, 6 t et plus",
+    "À goupille (broche traversante)",
+    "À vis de réglage",
+    "À tête en V ou à tampon caoutchouc"
+   ],
+   "precision": "Soutient le véhicule une fois levé : un appui mécanique, sans huile. Crémaillère : la colonne monte librement, le cliquet la retient, une goupille de sécurité double le cliquet sur beaucoup de modèles. Goupille : une broche traverse le fût et la colonne ; réglage par crans, rien à déclencher par erreur. Course très variable en 3 t : de 250 à 300 mm pour une chandelle basse, de 295 à 425 mm pour une chandelle courante. Des fabricants les déclarent conformes à l'EN 1494, qui couvre les crics et les équipements de levage associés",
+   "qte": "2 au minimum, par paire identique",
+   "position": "Sous les points d'appui du constructeur, sur sol dur et plat",
+   "conseil": "Capacité : elle est souvent donnée pour la paire, lire la plaque. Même hauteur des deux côtés, goupille engagée, puis descendre le cric lentement et vérifier l'assise en poussant la caisse avant de passer dessous. À contrôler à chaque emploi : pied voilé, soudure fissurée, dents ou cliquet usés, broche d'origine présente. Jamais de vis à la place de la broche, jamais de parpaing ni de cale en bois empilée.",
+   "associees": [
+    "cric_rouleur",
+    "cales",
+    "tampon_cric"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "ole_cremaillere_crem_pied();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chandelle à crémaillère"
+    },
+    {
+     "call": "ole_cremaillere_crem_colonne();",
+     "mat": "outillage_levage_fonte",
+     "explode": [
+      0.0,
+      0.0,
+      165.0
+     ],
+     "label": "Chandelle à crémaillère"
+    },
+    {
+     "call": "ole_cremaillere_crem_cliquet();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chandelle à crémaillère"
+    },
+    {
+     "call": "ole_cremaillere_crem_levier();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      75.0,
+      30.0
+     ],
+     "label": "Chandelle à crémaillère"
+    },
+    {
+     "call": "ole_cremaillere_crem_goupille();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      62.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chandelle à crémaillère"
+    },
+    {
+     "call": "ole_goupille_goup_pied();",
+     "mat": "outillage_levage_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chandelle à goupille"
+    },
+    {
+     "call": "ole_goupille_goup_colonne();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      165.0
+     ],
+     "label": "Chandelle à goupille"
+    },
+    {
+     "call": "ole_goupille_goup_broche();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      66.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chandelle à goupille"
+    }
+   ]
+  },
+  {
+   "id": "cric_bouteille",
+   "libelle": "Cric bouteille hydraulique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "2 à 5 t, véhicule léger et utilitaire",
+    "10 à 20 t, poids lourd",
+    "À vis de rallonge",
+    "Télescopique, à deux tiges",
+    "Hydropneumatique",
+    "Pochette de joints"
+   ],
+   "precision": "Vérin vertical compact : beaucoup de force, peu de course et une petite assise. Même principe que le cric rouleur : pompe, deux clapets à bille, vis de descente. La vis de rallonge se dévisse à vide pour approcher la charge. Ordre de grandeur : 245 à 475 mm pour un modèle de 12 ou 20 t. Modèle représenté : petit cric de 5 t environ",
+   "qte": "1 selon le besoin",
+   "position": "Vertical, sous un essieu, un longeron ou une pièce à pousser",
+   "conseil": "À employer debout, base entièrement posée : il bascule si la charge se déplace de côté. Trop haut pour passer sous beaucoup de voitures. Travail couché : seulement si la notice le permet, pompe vers le bas. Soutenir par des chandelles dès que la hauteur est atteinte. À contrôler : tige piquée, fuite à l'écrou, vis de rallonge faussée. Ranger tige et vis rentrées.",
+   "associees": [
+    "chandelles",
+    "clapets_joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "ole_bouteille_semelle();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Corps du cric bouteille"
+    },
+    {
+     "call": "ole_bouteille_cylindre();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Cylindre et tige"
+    },
+    {
+     "call": "ole_bouteille_reservoir();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      175.0
+     ],
+     "label": "Corps du cric bouteille"
+    },
+    {
+     "call": "ole_bouteille_bouchon();",
+     "mat": "outillage_levage_joint",
+     "explode": [
+      24.0,
+      0.0,
+      175.0
+     ],
+     "label": "Corps du cric bouteille"
+    },
+    {
+     "call": "ole_bouteille_ecrou();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      222.0
+     ],
+     "label": "Écrou de réservoir"
+    },
+    {
+     "call": "ole_bouteille_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      275.0
+     ],
+     "label": "Cylindre et tige"
+    },
+    {
+     "call": "ole_bouteille_vis();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      355.0
+     ],
+     "label": "Vis de rallonge et tête"
+    },
+    {
+     "call": "ole_bouteille_pompe();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      72.0
+     ],
+     "label": "Pompe et levier"
+    },
+    {
+     "call": "ole_bouteille_levier();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      22.0,
+      118.0
+     ],
+     "label": "Pompe et levier"
+    },
+    {
+     "call": "ole_bouteille_vis_descente();",
+     "mat": "outillage_levage_laiton",
+     "explode": [
+      0.0,
+      38.0,
+      0.0
+     ],
+     "label": "Vis de descente"
+    }
+   ]
+  },
+  {
+   "id": "grue_atelier",
+   "libelle": "Grue d'atelier hydraulique pliante",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Pliante, 500 kg",
+    "Pliante, 1 t",
+    "Pliante, 2 t",
+    "À châssis fixe ou encadrant",
+    "Balancier de charge",
+    "Vérin de rechange"
+   ],
+   "precision": "Dépose et repose un moteur ou une boîte par le haut. Représentée à l'échelle 1/3. La capacité tombe quand on allonge la flèche : sur un modèle de 1 t, 1 000, 750, 500 puis 250 kg de la position la plus courte à la plus longue, soit 855 à 1 130 mm. Crochet à 1,9 à 2,5 m au plus haut selon le modèle. Les pieds se relèvent pour le rangement",
+   "qte": "1 par atelier",
+   "position": "Sur sol plat, pieds glissés sous l'avant du véhicule",
+   "conseil": "Lire la charge admise à la position réelle de la flèche, pas la plaque « 1 t ». Broches de flèche et de pieds engagées, linguet du crochet fermé, élingue ou chaîne marquée de sa charge. Déplacer la charge au plus bas, sans à-coup ; personne dessous. Vérification générale périodique tous les 12 mois, y compris élingues et chaînes ; l'INRS conseille cette périodicité. Huile du vérin : environ 30 cSt à 40 °C, niveau contrôlé tige rentrée.",
+   "associees": [
+    "traverse_moteur",
+    "verin_fosse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "ole_grue_chassis();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis pliant"
+    },
+    {
+     "call": "ole_grue_roues();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis pliant"
+    },
+    {
+     "call": "ole_grue_chapes();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis pliant"
+    },
+    {
+     "call": "ole_grue_fleche();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      150.0
+     ],
+     "label": "Flèche et rallonge à positions"
+    },
+    {
+     "call": "ole_grue_rallonge();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      110.0,
+      173.0
+     ],
+     "label": "Flèche et rallonge à positions"
+    },
+    {
+     "call": "ole_grue_crochet();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      110.0,
+      90.0
+     ],
+     "label": "Crochet à linguet"
+    },
+    {
+     "call": "ole_grue_verin();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      45.0,
+      0.0
+     ],
+     "label": "Vérin à pompe incorporée"
+    },
+    {
+     "call": "ole_grue_verin_tige();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      45.0,
+      60.0
+     ],
+     "label": "Vérin à pompe incorporée"
+    }
+   ]
+  },
+  {
+   "id": "traverse_moteur",
+   "libelle": "Traverse de support moteur",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Traverse à deux crochets, 500 kg",
+    "Traverse à un crochet",
+    "Traverse à appuis sur longerons ou tourelles",
+    "Chaînes et crochets de rechange"
+   ],
+   "precision": "Tient le moteur par le haut pendant qu'on dépose un support moteur, la boîte ou le berceau. Représentée à l'échelle 1/3, posée sur deux gouttières d'aile. Ordre de grandeur : 500 kg, appuis réglables de 730 à 1 490 mm, tiges filetées à crochet et poignées de réglage",
+   "qte": "1 par atelier",
+   "position": "En travers du compartiment moteur, sur les gouttières d'aile ou les longerons",
+   "conseil": "Poser les patins sur la partie rigide de la gouttière, jamais sur l'aile elle-même. Si la tôle risque de plier, prendre une traverse à appui sur longerons. Accrocher aux anneaux de levage du moteur. Elle retient un moteur : elle ne remplace pas une grue. À contrôler : filetages, crochets ouverts, patins caoutchouc.",
+   "associees": [
+    "grue_atelier",
+    "verin_fosse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "ole_traverse_poutre();",
+     "mat": "outillage_levage_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poutre et pieds réglables"
+    },
+    {
+     "call": "ole_traverse_pied_g();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      -14.0,
+      0.0
+     ],
+     "label": "Poutre et pieds réglables"
+    },
+    {
+     "call": "ole_traverse_patin_g();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      -14.0,
+      0.0
+     ],
+     "label": "Poutre et pieds réglables"
+    },
+    {
+     "call": "ole_traverse_etrier_g();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      22.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    },
+    {
+     "call": "ole_traverse_tige_g();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    },
+    {
+     "call": "ole_traverse_poignee_g();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      44.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    },
+    {
+     "call": "ole_traverse_pied_d();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      14.0,
+      0.0
+     ],
+     "label": "Poutre et pieds réglables"
+    },
+    {
+     "call": "ole_traverse_patin_d();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      14.0,
+      0.0
+     ],
+     "label": "Poutre et pieds réglables"
+    },
+    {
+     "call": "ole_traverse_etrier_d();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      22.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    },
+    {
+     "call": "ole_traverse_tige_d();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    },
+    {
+     "call": "ole_traverse_poignee_d();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      44.0
+     ],
+     "label": "Tiges filetées, crochets et poignées"
+    }
+   ]
+  },
+  {
+   "id": "verin_fosse",
+   "libelle": "Vérin de fosse, vérin de boîte",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Simple tige, 500 kg",
+    "Télescopique à deux étages, 500 kg à 1 t",
+    "Bas, à table inclinable",
+    "Plateau à griffes et chaîne",
+    "Tête de rechange en V"
+   ],
+   "precision": "Accompagne une boîte, un pont, un réservoir ou un échappement sous un véhicule déjà soutenu par un pont élévateur ou au-dessus d'une fosse. Représenté à l'échelle 1/3. Ordre de grandeur en 500 kg : 1 110 à 1 175 mm au plus bas, 1 925 à 1 985 mm au plus haut ; version à deux étages de 1 t : 940 à 1 940 mm. Pompe à pédale, mains libres pour guider la pièce",
+   "qte": "1 par pont élévateur",
+   "position": "Sous l'organe à déposer, tige verticale",
+   "conseil": "Il ne sert ni à lever ni à soutenir le véhicule. Centrer la pièce, régler les griffes, passer la chaîne avant de retirer la dernière vis. Descendre avant de déplacer. À contrôler : fuite aux tiges, roulettes et freins, griffes tordues. Appareil de levage : vérification générale périodique tous les 12 mois.",
+   "associees": [
+    "grue_atelier",
+    "traverse_moteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "ole_fosse_pied();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piétement à roulettes"
+    },
+    {
+     "call": "ole_fosse_roues();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piétement à roulettes"
+    },
+    {
+     "call": "ole_fosse_chapes();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Piétement à roulettes"
+    },
+    {
+     "call": "ole_fosse_corps();",
+     "mat": "outillage_levage_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Vérin et pompe à pédale"
+    },
+    {
+     "call": "ole_fosse_tige1();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Tiges télescopiques (deux étages)"
+    },
+    {
+     "call": "ole_fosse_tige2();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      190.0
+     ],
+     "label": "Tiges télescopiques (deux étages)"
+    },
+    {
+     "call": "ole_fosse_pompe();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vérin et pompe à pédale"
+    },
+    {
+     "call": "ole_fosse_plateau();",
+     "mat": "outillage_levage_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      245.0
+     ],
+     "label": "Plateau à griffes réglables"
+    },
+    {
+     "call": "ole_fosse_chaine();",
+     "mat": "outillage_levage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      245.0
+     ],
+     "label": "Plateau à griffes réglables"
+    }
+   ]
+  },
+  {
+   "id": "planche_visite",
+   "libelle": "Planche de visite à roulettes",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Planche rembourrée à appui-tête",
+    "Planche moulée en plastique",
+    "Planche convertible en siège",
+    "Roulettes de rechange"
+   ],
+   "precision": "Pour travailler allongé sous un véhicule posé sur chandelles. Représentée à l'échelle 1/3 : 1 000 × 420 mm, six roulettes. Ordre de grandeur : 1 000 × 480 × 115 mm et 130 kg admis. Une planche basse laisse plus de place sous la caisse",
+   "qte": "1 par mécanicien",
+   "position": "Au sol, hors du passage une fois le travail fini",
+   "conseil": "Vérifier d'abord les chandelles, ensuite s'allonger. Lunettes de protection : rouille et liquides tombent sur le visage. Roulettes propres et libres, sinon la planche bute et bascule. La relever contre un mur après usage : on glisse dessus comme sur une planche à roulettes.",
+   "associees": [
+    "chandelles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "ole_planche_cadre();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cadre et roulettes"
+    },
+    {
+     "call": "ole_planche_roues();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cadre et roulettes"
+    },
+    {
+     "call": "ole_planche_chapes();",
+     "mat": "outillage_levage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cadre et roulettes"
+    },
+    {
+     "call": "ole_planche_plateau();",
+     "mat": "outillage_levage_noir",
+     "explode": [
+      0.0,
+      0.0,
+      28.0
+     ],
+     "label": "Plateau et coussins"
+    },
+    {
+     "call": "ole_planche_coussins();",
+     "mat": "outillage_levage_grip",
+     "explode": [
+      0.0,
+      0.0,
+      52.0
+     ],
+     "label": "Plateau et coussins"
+    },
+    {
+     "call": "ole_planche_tete();",
+     "mat": "outillage_levage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      52.0
+     ],
+     "label": "Plateau et coussins"
+    }
+   ]
+  },
+  {
+   "id": "cales",
+   "libelle": "Cales de roue",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "En caoutchouc, vendues par paire",
+    "En plastique, véhicule léger",
+    "Pliantes en acier",
+    "Paire reliée par une corde",
+    "Grande taille, utilitaire et poids lourd"
+   ],
+   "precision": "Empêchent le véhicule de rouler pendant la levée : dès qu'une roue quitte le sol, le frein de stationnement peut ne plus rien retenir. Modèle représenté : paire en caoutchouc de 190 × 100 mm, haute de 108 mm, dessous rainuré, reliée par une corde",
+   "qte": "2 au minimum (1 paire)",
+   "position": "Devant et derrière une roue qui reste au sol, en diagonale de la roue levée",
+   "conseil": "Pousser la cale bien au contact, face inclinée vers le pneu, au milieu de la bande de roulement. Taille à accorder au diamètre de la roue. Remplacer une cale fendue, polie ou imbibée d'huile. Ne pas se contenter du frein de stationnement ni d'un rapport engagé.",
+   "associees": [
+    "cric_rouleur",
+    "chandelles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "ole_cales_corps_a();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_cales_bande_a();",
+     "mat": "outillage_levage_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_cales_corps_b();",
+     "mat": "outillage_levage_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_cales_bande_b();",
+     "mat": "outillage_levage_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_cales_corde();",
+     "mat": "outillage_levage_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "libelle": "Socle à l'échelle 1/3 et appuis (contexte)",
+   "vendable": false,
+   "precision": "Socle des appareils représentés à l'échelle 1/3 : grue, vérin de fosse, traverse et planche",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "ole_traverse_aile_g();",
+     "mat": "outillage_levage_contexte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_traverse_aile_d();",
+     "mat": "outillage_levage_contexte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_sol_socle();",
+     "mat": "outillage_levage_contexte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "ole_sol_texte();",
+     "mat": "outillage_levage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}
