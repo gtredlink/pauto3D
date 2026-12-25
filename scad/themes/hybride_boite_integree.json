@@ -1,0 +1,1375 @@
+{
+ "id": "hybride_boite_integree",
+ "titre": "Machine électrique et embrayage de coupure entre moteur et boîte",
+ "scad": "hybride_boite_integree.scad",
+ "camera": [
+  0.93,
+  -0.3,
+  0.27
+ ],
+ "materiaux": {
+  "hybride_boite_integree_thermique": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "hybride_boite_integree_rotor": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "hybride_boite_integree_boite": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "hybride_boite_integree_cuivre": {
+   "color": [
+    0.78,
+    0.4,
+    0.2
+   ],
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "hybride_boite_integree_tole": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "hybride_boite_integree_aimant": {
+   "color": [
+    0.2,
+    0.2,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "hybride_boite_integree_orange": {
+   "color": [
+    0.95,
+    0.36,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_boite_integree_ctx": {
+   "color": [
+    0.78,
+    0.8,
+    0.83
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.22
+  },
+  "hybride_boite_integree_garniture": {
+   "color": [
+    0.24,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.1,
+   "roughness": 0.85
+  },
+  "hybride_boite_integree_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "hybride_boite_integree_arret": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "hybride_boite_integree_rouge": {
+   "color": [
+    0.75,
+    0.08,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "hybride_boite_integree_ressort": {
+   "color": [
+    0.3,
+    0.33,
+    0.4
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  }
+ },
+ "sources": [
+  {
+   "titre": "Programme d'autoformation 538, boîte à double embrayage 0DD : p. 6 à 9 (éclaté et coupe du module, figures regardées), 18, 19, 24 et 33",
+   "url": "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_538_La_bo%C3%AEte_DSG_%C3%A0_double_embrayage_0DD.pdf"
+  },
+  {
+   "titre": "Brevet US 11267331 : module hybride, figure 1 en coupe regardée (rotor lié à la cage commune de K1 et K2)",
+   "url": "https://patents.google.com/patent/US11267331B2/en"
+  },
+  {
+   "titre": "Brevet US 10843557 : embrayage de coupure et double embrayage dans le rotor",
+   "url": "https://patents.google.com/patent/US10843557B2/en"
+  },
+  {
+   "titre": "Demande US 2019/0232775 : arbre moteur, embrayage de coupure et support de rotor",
+   "url": "https://patents.google.com/patent/US20190232775A1/en"
+  },
+  {
+   "titre": "BorgWarner : trois embrayages dans une boîte hybride à double embrayage",
+   "url": "https://vehicleservicepros.com/service-repair/underhood/article/21185874/borgwarner-provides-innovative-friction-technology-for-volkswagens-new-hybrid-dual-clutch-transmission"
+  },
+  {
+   "titre": "ZF : boîte automatique huit rapports, machine à la place du convertisseur, 160 kW et 450 Nm",
+   "url": "https://www.zf.com/products/en/cars/stories/8hpgen4.html"
+  },
+  {
+   "titre": "Bulletin Kia (NHTSA) : recalage du résolveur et adaptation de l'embrayage moteur",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10152856-9999.pdf"
+  },
+  {
+   "titre": "Brevet US 11377090 : lancement du moteur par la machine ou par un démarreur",
+   "url": "https://patents.justia.com/patent/11377090"
+  },
+  {
+   "titre": "Schaeffler LuK : volant bimasse, technique et diagnostic",
+   "url": "https://lott.de/media/documents/tecdoc_broschuere/16730792_broschuere_154619593049371.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "flux",
+   "num": 1,
+   "libelle": "Chemin de l'énergie (repère de lecture)",
+   "vendable": false,
+   "ancre": [
+    203,
+    -360,
+    -437
+   ],
+   "precision": "La même coupe dans les deux états, simplifiée. K0 OUVERT : le piston est reculé, les disques orange et bleus ne se touchent plus ; la machine électrique pousse seule, moteur thermique arrêté (gris). K0 FERMÉ : l'huile pousse le piston, les disques sont serrés ; moteur thermique et rotor tournent ensemble et poussent tous les deux vers la boîte (vert)",
+   "qte": "2 états",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "K0 est aussi fermé quand la machine lance le moteur thermique, quand le moteur thermique entraîne seul la voiture et quand il recharge la batterie en roulant. Dans tous les cas, c'est un embrayage de la boîte, ici en vert, qui transmet le mouvement aux roues.",
+   "associees": [
+    "embrayage_coupure",
+    "machine",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_e_thermique(0);",
+     "mat": "hybride_boite_integree_arret",
+     "label": "État 1 — K0 ouvert, roulage électrique : moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_rotor(0);",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "État 1 — K0 ouvert, roulage électrique : rotor et cage",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_piston(0);",
+     "mat": "acier_poli",
+     "label": "État 1 — K0 ouvert, roulage électrique : piston reculé, disques séparés",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_sortie(0);",
+     "mat": "hybride_boite_integree_boite",
+     "label": "État 1 — K0 ouvert, roulage électrique : embrayage de boîte serré et arbre primaire",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_stator(0);",
+     "mat": "hybride_boite_integree_tole",
+     "label": "État 1 — K0 ouvert, roulage électrique : stator",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_bobines(0);",
+     "mat": "hybride_boite_integree_cuivre",
+     "label": "État 1 — K0 ouvert, roulage électrique : stator",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_fl_elec(0);",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "État 1 — K0 ouvert, roulage électrique : poussée de la machine électrique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_fl_sortie(0);",
+     "mat": "hybride_boite_integree_boite",
+     "label": "État 1 — K0 ouvert, roulage électrique : sortie vers la boîte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_stop();",
+     "mat": "hybride_boite_integree_rouge",
+     "label": "État 1 — K0 ouvert, roulage électrique : moteur thermique arrêté",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_plaque(0);",
+     "mat": "plastique_noir",
+     "label": "État 1 — K0 ouvert, roulage électrique : légende",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_texte(0);",
+     "mat": "hybride_boite_integree_etiquette",
+     "label": "État 1 — K0 ouvert, roulage électrique : légende",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_thermique(1);",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : moteur thermique entraîné ou entraînant",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_rotor(1);",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : rotor et cage",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_piston(1);",
+     "mat": "acier_poli",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : piston poussé par l'huile, disques serrés",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_sortie(1);",
+     "mat": "hybride_boite_integree_boite",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : embrayage de boîte serré et arbre primaire",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_stator(1);",
+     "mat": "hybride_boite_integree_tole",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : stator",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_bobines(1);",
+     "mat": "hybride_boite_integree_cuivre",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : stator",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_fl_elec(1);",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : poussée de la machine électrique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_fl_sortie(1);",
+     "mat": "hybride_boite_integree_boite",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : sortie vers la boîte",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_fl_therm();",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : poussée du moteur thermique",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : légende",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "hbi_e_texte(1);",
+     "mat": "hybride_boite_integree_etiquette",
+     "label": "État 2 — K0 fermé, les deux moteurs poussent : légende",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "volant",
+   "num": 2,
+   "libelle": "Volant moteur bimasse",
+   "vendable": true,
+   "sous_familles": [
+    "Volant moteur bimasse",
+    "Amortisseur de torsion sur volant rigide (selon version)",
+    "Vis de volant (à remplacer)"
+   ],
+   "precision": "Filtre les à-coups du moteur thermique avant l'embrayage de coupure. Différence avec un bimasse de boîte manuelle : la sortie est un moyeu cannelé, sans portée pour un disque d'embrayage. Modèle représenté sans couronne de démarreur ; elle existe sur les versions qui gardent un démarreur séparé. Environ 8 kg sur une compacte. L'éclaté sépare les masses pour montrer l'intérieur : la pièce se vend assemblée",
+   "qte": "1",
+   "position": "Sur le vilebrequin, côté sec de la cloche",
+   "canal": "Rechange indépendante (seul ou en kit avec l'embrayage) ou réseau constructeur",
+   "conseil": "Claquement au lancement ou à l'arrêt du moteur thermique, vibrations au ralenti : contrôler d'abord les ratés d'allumage, puis le jeu angulaire et le basculement du volant. Au remplacement : vis neuves serrées au couple et à l'angle du constructeur, cannelures propres, trace d'huile à expliquer (joint d'arbre d'entrée).",
+   "associees": [
+    "embrayage_coupure",
+    "joints",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_volant_primaire();",
+     "mat": "acier_forge",
+     "label": "Masse primaire, vissée sur le vilebrequin",
+     "explode": [
+      0,
+      -440,
+      0
+     ]
+    },
+    {
+     "call": "hbi_volant_ressorts();",
+     "mat": "hybride_boite_integree_ressort",
+     "label": "Ressorts en arc",
+     "explode": [
+      0,
+      -440,
+      0
+     ]
+    },
+    {
+     "call": "hbi_volant_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de volant",
+     "explode": [
+      0,
+      -392,
+      0
+     ]
+    },
+    {
+     "call": "hbi_volant_flasque();",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "Flasque et moyeu cannelé de sortie",
+     "explode": [
+      0,
+      -385,
+      0
+     ]
+    },
+    {
+     "call": "hbi_volant_moyeu();",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "Flasque et moyeu cannelé de sortie",
+     "explode": [
+      0,
+      -385,
+      0
+     ]
+    },
+    {
+     "call": "hbi_volant_couvercle();",
+     "mat": "acier",
+     "label": "Couvercle primaire",
+     "explode": [
+      0,
+      -350,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embrayage_coupure",
+   "num": 3,
+   "libelle": "Embrayage de coupure K0 (multidisque)",
+   "vendable": true,
+   "sous_familles": [
+    "Jeu de disques garnis et lisses",
+    "Piston et ressorts de rappel",
+    "Groupe d'embrayages complet (K0, K1, K2)",
+    "Embrayage de coupure à sec (selon version)"
+   ],
+   "precision": "C'est lui qui relie ou sépare les deux moteurs. OUVERT : le moteur thermique est isolé, la voiture roule en électrique. FERMÉ : le moteur thermique est relié au rotor ; il pousse avec la machine, la recharge, ou se fait lancer par elle. Modèle représenté : à bain d'huile, quatre disques garnis, commande hydraulique ; le nombre de disques varie. D'autres modules utilisent un embrayage de coupure à sec",
+   "qte": "1 (4 disques garnis et 4 lisses représentés)",
+   "position": "À l'intérieur du rotor, côté moteur thermique",
+   "canal": "Réseau constructeur ; rechange indépendante rare, souvent en groupe d'embrayages complet",
+   "conseil": "Pas de pédale : le calculateur de boîte commande le piston. À-coup au lancement du moteur thermique en roulant, ou moteur qui ne se lance plus : lire les défauts, contrôler niveau et état de l'huile, puis l'adaptation de l'embrayage. Après remplacement des disques, de l'huile ou du bloc hydraulique : jeu du paquet à la cote du constructeur, disques neufs trempés dans l'huile neuve, réapprentissage à l'outil de diagnostic.",
+   "associees": [
+    "machine",
+    "volant",
+    "double_embrayage",
+    "bloc_hydraulique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_arbre_entree();",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "Arbre d'entrée et moyeu intérieur : liés au moteur thermique",
+     "explode": [
+      0,
+      336,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_piston();",
+     "mat": "acier_poli",
+     "label": "Piston de K0",
+     "explode": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_ressorts();",
+     "mat": "hybride_boite_integree_ressort",
+     "label": "Ressorts de rappel et coupelle",
+     "explode": [
+      0,
+      195,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_coupelle();",
+     "mat": "acier",
+     "label": "Ressorts de rappel et coupelle",
+     "explode": [
+      0,
+      195,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_ames();",
+     "mat": "hybride_boite_integree_thermique",
+     "label": "Disques garnis : cannelés sur l'arbre d'entrée",
+     "explode": [
+      0,
+      228,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_garnitures();",
+     "mat": "hybride_boite_integree_garniture",
+     "label": "Disques garnis : cannelés sur l'arbre d'entrée",
+     "explode": [
+      0,
+      228,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_lamelles();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "Disques lisses : cannelés dans la cage du rotor",
+     "explode": [
+      0,
+      205,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k0_butee();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "Plateau d'appui et anneau d'arrêt",
+     "explode": [
+      0,
+      236,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "num": 4,
+   "libelle": "Machine électrique de la cloche : traction et génératrice (non vendue seule en général)",
+   "vendable": false,
+   "precision": "Le rotor est fixé sur la cage qui porte les disques lisses des trois embrayages : cage et rotor tournent toujours ensemble. La machine agit donc à l'entrée de la boîte et profite de tous les rapports. Ordre de grandeur : 75 à 160 kW et 250 à 450 Nm sur les rechargeables, sous 300 à 400 V environ. Teintes de repérage : orange = lié au moteur thermique, bleu = lié au rotor, vert = lié à la boîte",
+   "qte": "1",
+   "position": "Dans la cloche, entre le volant et la boîte, sur l'axe du vilebrequin",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le rotor à aimants attire outils et limaille : extraction avec l'outillage de guidage seulement. Défaut d'isolement : mesurer phase par phase à la masse, câbles débranchés. Le plus souvent, c'est le module ou la boîte complète qui est échangé.",
+   "associees": [
+    "embrayage_coupure",
+    "cables",
+    "capteur_position",
+    "module"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_stator_toles();",
+     "mat": "hybride_boite_integree_tole",
+     "label": "Stator (fixe, ouvert d'un quart pour la vue)",
+     "explode": [
+      0,
+      -25,
+      0
+     ]
+    },
+    {
+     "call": "hbi_stator_bobines();",
+     "mat": "hybride_boite_integree_cuivre",
+     "label": "Stator (fixe, ouvert d'un quart pour la vue)",
+     "explode": [
+      0,
+      -25,
+      0
+     ]
+    },
+    {
+     "call": "hbi_rotor_toles();",
+     "mat": "hybride_boite_integree_tole",
+     "label": "Rotor à aimants et cage : solidaires (ouverts d'un quart pour la vue)",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    },
+    {
+     "call": "hbi_rotor_aimants();",
+     "mat": "hybride_boite_integree_aimant",
+     "label": "Rotor à aimants et cage : solidaires (ouverts d'un quart pour la vue)",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    },
+    {
+     "call": "hbi_rotor_bagues();",
+     "mat": "alu_fonderie",
+     "label": "Rotor à aimants et cage : solidaires (ouverts d'un quart pour la vue)",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    },
+    {
+     "call": "hbi_cage();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "Rotor à aimants et cage : solidaires (ouverts d'un quart pour la vue)",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "double_embrayage",
+   "num": 5,
+   "libelle": "Double embrayage à bain d'huile (K1 et K2)",
+   "vendable": true,
+   "sous_familles": [
+    "Double embrayage à bain d'huile complet",
+    "Jeu de disques K1 et K2",
+    "Segments d'étanchéité",
+    "Anneaux d'arrêt de réglage"
+   ],
+   "precision": "K1 entraîne l'arbre des rapports impairs, K2 celui des rapports pairs ; un seul est serré à la fois, sauf pendant le passage. Avec l'embrayage de coupure, le module compte trois embrayages. Autre architecture courante, non représentée : boîte automatique à trains épicycloïdaux, où la machine prend la place du convertisseur et où un embrayage multidisque sert au démarrage de la voiture",
+   "qte": "1 ensemble : 2 embrayages concentriques",
+   "position": "Dans la cage du rotor, côté boîte ; K1 entoure K2",
+   "canal": "Réseau constructeur ; rechange indépendante pour les boîtes courantes",
+   "conseil": "Patinage, broutement en manœuvre ou huile sombre à odeur de brûlé : contrôler le niveau, l'huile et les valeurs d'adaptation avant de déposer. Au remplacement : jeu de chaque embrayage réglé à la cote du constructeur par l'anneau d'arrêt, segments neufs, vidange et filtre, puis réglage de base à l'outil de diagnostic.",
+   "associees": [
+    "embrayage_coupure",
+    "bloc_hydraulique",
+    "joints",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_k1_moyeu();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "K1, moyeu intérieur : vers l'arbre primaire 1",
+     "explode": [
+      0,
+      349,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_ames();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "K1, disques garnis et lisses (couronne extérieure)",
+     "explode": [
+      0,
+      384,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_garnitures();",
+     "mat": "hybride_boite_integree_garniture",
+     "label": "K1, disques garnis et lisses (couronne extérieure)",
+     "explode": [
+      0,
+      384,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_lamelles();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "K1, disques garnis et lisses (couronne extérieure)",
+     "explode": [
+      0,
+      384,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_piston();",
+     "mat": "acier_poli",
+     "label": "Piston de K1",
+     "explode": [
+      0,
+      396,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_nez();",
+     "mat": "acier_poli",
+     "label": "Piston de K1",
+     "explode": [
+      0,
+      396,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_moyeu();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "K2, moyeu intérieur : vers l'arbre primaire 2",
+     "explode": [
+      0,
+      429,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_ames();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "K2, disques garnis et lisses (couronne intérieure)",
+     "explode": [
+      0,
+      459,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_garnitures();",
+     "mat": "hybride_boite_integree_garniture",
+     "label": "K2, disques garnis et lisses (couronne intérieure)",
+     "explode": [
+      0,
+      459,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_lamelles();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "K2, disques garnis et lisses (couronne intérieure)",
+     "explode": [
+      0,
+      459,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_piston();",
+     "mat": "acier_poli",
+     "label": "Piston de K2",
+     "explode": [
+      0,
+      469,
+      0
+     ]
+    },
+    {
+     "call": "hbi_couvercle_cage();",
+     "mat": "hybride_boite_integree_rotor",
+     "label": "Couvercle de cage, lié au rotor : cylindres et cage de K2",
+     "explode": [
+      0,
+      499,
+      0
+     ]
+    },
+    {
+     "call": "hbi_distributeur();",
+     "mat": "alu_piston",
+     "label": "Distributeur d'huile fixe et segments",
+     "explode": [
+      0,
+      526,
+      0
+     ]
+    },
+    {
+     "call": "hbi_distributeur_segments();",
+     "mat": "acier_noir",
+     "label": "Distributeur d'huile fixe et segments",
+     "explode": [
+      0,
+      526,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_position",
+   "num": 6,
+   "libelle": "Capteur de position du rotor (résolveur)",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur fixe",
+    "Couronne à lobes (livrée avec le rotor en général)",
+    "Vis de fixation"
+   ],
+   "precision": "Donne à l'onduleur l'angle exact du rotor : sans lui, la machine ne peut pas être pilotée. La couronne porte autant de lobes que la machine a de paires de pôles, 8 sur le modèle représenté. Des versions utilisent un autre principe de mesure",
+   "qte": "1",
+   "position": "En bout de cage, côté boîte ; l'emplacement varie selon le constructeur",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Défaut de position, à-coups ou machine coupée : contrôler le connecteur et les résistances des enroulements selon la documentation du constructeur. Après dépose ou remplacement du capteur, de la machine ou de l'onduleur : recalage du capteur à l'outil de diagnostic, obligatoire.",
+   "associees": [
+    "machine",
+    "cables"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_resolveur_rotor();",
+     "mat": "acier",
+     "label": "Couronne à lobes, calée sur la cage",
+     "explode": [
+      0,
+      562,
+      0
+     ]
+    },
+    {
+     "call": "hbi_resolveur_stator();",
+     "mat": "hybride_boite_integree_tole",
+     "label": "Capteur fixe et connecteur",
+     "explode": [
+      0,
+      576,
+      0
+     ]
+    },
+    {
+     "call": "hbi_resolveur_bobines();",
+     "mat": "hybride_boite_integree_cuivre",
+     "label": "Capteur fixe et connecteur",
+     "explode": [
+      0,
+      576,
+      0
+     ]
+    },
+    {
+     "call": "hbi_resolveur_vis();",
+     "mat": "acier_noir",
+     "label": "Capteur fixe et connecteur",
+     "explode": [
+      0,
+      576,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cables",
+   "num": 7,
+   "libelle": "Câble haute tension",
+   "vendable": true,
+   "sous_familles": [
+    "Onduleur → machine de la cloche",
+    "Batterie → onduleur"
+   ],
+   "precision": "Trois phases, câbles orange vers l'onduleur. Tension de l'ordre de 300 à 400 V sur les rechargeables. Certains modules 48 V ont la même architecture ; leurs câbles n'ont pas ce repérage de façon systématique",
+   "qte": "1 jeu de 3 phases",
+   "position": "Du dessus du module hybride à l'onduleur",
+   "canal": "Réseau constructeur seulement",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer ; joint de connecteur propre et intact.",
+   "associees": [
+    "machine",
+    "capteur_position"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_bornes();",
+     "mat": "hybride_boite_integree_cuivre",
+     "label": "Bornes de phases du stator",
+     "explode": [
+      0,
+      -260,
+      0
+     ]
+    },
+    {
+     "call": "hbi_connecteur();",
+     "mat": "plastique_noir",
+     "label": "Connecteur et câbles des trois phases",
+     "explode": [
+      0,
+      -260,
+      80
+     ]
+    },
+    {
+     "call": "hbi_cables();",
+     "mat": "hybride_boite_integree_orange",
+     "label": "Connecteur et câbles des trois phases",
+     "explode": [
+      0,
+      -260,
+      80
+     ]
+    },
+    {
+     "call": "hbi_manchons();",
+     "mat": "plastique_noir",
+     "label": "Connecteur et câbles des trois phases",
+     "explode": [
+      0,
+      -260,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloc_hydraulique",
+   "num": 8,
+   "libelle": "Bloc hydraulique et calculateur de boîte (mécatronique)",
+   "vendable": true,
+   "sous_familles": [
+    "Mécatronique complète",
+    "Électrovannes seules (selon boîte)",
+    "Joint de bloc hydraulique"
+   ],
+   "precision": "Actionne K0, K1 et K2 et change les rapports : les électrovannes envoient l'huile sous pression derrière chaque piston. Sur le modèle représenté, l'huile de K0 passe par le centre de l'arbre primaire 1 : canal de pression au milieu, huile de refroidissement autour",
+   "qte": "1",
+   "position": "Sur la boîte ; face ou dessous selon le modèle",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Codes de pression ou d'embrayage : contrôler l'huile, le filtre et la pompe avant de condamner le bloc. Mettre le circuit hors pression selon la méthode du constructeur avant toute dépose. Après remplacement : codage, réglage de base et adaptation des trois embrayages. Décharge électrostatique : toucher la masse avant le connecteur.",
+   "associees": [
+    "pompe",
+    "embrayage_coupure",
+    "double_embrayage",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_bloc();",
+     "mat": "alu_fonderie",
+     "label": "Bloc hydraulique et électrovannes",
+     "explode": [
+      120,
+      664,
+      0
+     ]
+    },
+    {
+     "call": "hbi_electrovannes();",
+     "mat": "acier_noir",
+     "label": "Bloc hydraulique et électrovannes",
+     "explode": [
+      120,
+      664,
+      0
+     ]
+    },
+    {
+     "call": "hbi_bloc_faisceau();",
+     "mat": "plastique_noir",
+     "label": "Bloc hydraulique et électrovannes",
+     "explode": [
+      120,
+      664,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 9,
+   "libelle": "Pompe à huile électrique, boîte hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe électrique principale à double engrenage",
+    "Pompe électrique auxiliaire (avec pompe mécanique)",
+    "Filtre à huile de boîte"
+   ],
+   "precision": "Assure la pression quand le moteur thermique est arrêté : c'est elle qui permet de fermer les embrayages en roulage électrique. Selon la boîte, elle est seule, avec un étage basse pression (refroidissement, graissage) et un étage haute pression (commande), ou elle seconde une pompe mécanique",
+   "qte": "1",
+   "position": "Contre la boîte, près du bloc hydraulique",
+   "canal": "Réseau constructeur",
+   "conseil": "Un léger bruit de pompe à l'ouverture de la porte ou à l'arrêt peut être normal. Pression trop basse : contrôler niveau, filtre et alimentation électrique avant la pompe. Au remplacement : joints neufs, niveau refait à la température indiquée. Capacité : de l'ordre de 7 litres à la vidange sur une boîte de ce type, à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "bloc_hydraulique",
+    "joints",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_pompe_moteur();",
+     "mat": "acier",
+     "label": "Moteur électrique",
+     "explode": [
+      90,
+      664,
+      -90
+     ]
+    },
+    {
+     "call": "hbi_pompe_connecteur();",
+     "mat": "plastique_noir",
+     "label": "Moteur électrique",
+     "explode": [
+      90,
+      664,
+      -90
+     ]
+    },
+    {
+     "call": "hbi_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Corps de pompe à engrenages",
+     "explode": [
+      90,
+      664,
+      -90
+     ]
+    },
+    {
+     "call": "hbi_pompe_tubes();",
+     "mat": "acier_poli",
+     "label": "Tube de pression vers le bloc hydraulique",
+     "explode": [
+      90,
+      664,
+      -90
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 10,
+   "libelle": "Joint spi, module hybride",
+   "vendable": true,
+   "sous_familles": [
+    "Joint d'arbre d'entrée",
+    "Joints de pistons",
+    "Joint de plan ou pâte d'étanchéité"
+   ],
+   "precision": "Le joint d'arbre d'entrée sépare le volant, à sec, des embrayages et de la machine, dans l'huile. Plan de joint à joint ou à la pâte selon le constructeur",
+   "qte": "1 joint d'arbre, 2 joints de piston, 1 plan de joint",
+   "position": "Cloison de la cloche, piston de K0, liaison avec la boîte",
+   "canal": "Réseau constructeur",
+   "conseil": "Huile dans la cloche côté volant : le joint d'arbre d'entrée fuit, à moins que la fuite vienne du vilebrequin ; comparer la couleur et l'odeur des huiles. Joints neufs à chaque ouverture, lèvre huilée, bague posée à l'outil sans marquer la portée.",
+   "associees": [
+    "volant",
+    "embrayage_coupure",
+    "module"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_joint_arbre();",
+     "mat": "caoutchouc",
+     "label": "Joint d'arbre d'entrée",
+     "explode": [
+      0,
+      -330,
+      0
+     ]
+    },
+    {
+     "call": "hbi_joints_piston();",
+     "mat": "caoutchouc",
+     "label": "Joints du piston de K0",
+     "explode": [
+      0,
+      180,
+      0
+     ]
+    },
+    {
+     "call": "hbi_joint_plan();",
+     "mat": "joint_metal",
+     "label": "Joint de plan, module et boîte",
+     "explode": [
+      0,
+      589,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "module",
+   "num": 11,
+   "libelle": "Module hybride complet (carter, machine et embrayages)",
+   "vendable": true,
+   "sous_familles": [
+    "Module hybride complet",
+    "Boîte de vitesses avec module hybride",
+    "Roulement de rotor"
+   ],
+   "precision": "Carter en aluminium qui remplace la cloche ordinaire. Le liquide de refroidissement circule dans les gorges de la chemise, autour du stator. Le module s'échange souvent en bloc, parfois avec la boîte",
+   "qte": "1",
+   "position": "Entre le moteur thermique et la boîte de vitesses",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Dépose de l'ensemble moteur et boîte ou de la boîte seule selon le véhicule ; poids élevé, prévoir le support. Purger le circuit de refroidissement après repose. Démarrage du moteur thermique : assuré par la machine, K0 fermé, ou par un démarreur séparé selon le modèle, à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "machine",
+    "joints",
+    "contexte"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_carter();",
+     "mat": "alu_fonderie",
+     "label": "Carter du module (ouvert d'un quart pour la vue)",
+     "explode": [
+      0,
+      -260,
+      0
+     ]
+    },
+    {
+     "call": "hbi_carter_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de liaison avec la boîte",
+     "explode": [
+      0,
+      539,
+      0
+     ]
+    },
+    {
+     "call": "hbi_chemise();",
+     "mat": "alu_piston",
+     "label": "Chemise de refroidissement",
+     "explode": [
+      0,
+      -115,
+      0
+     ]
+    },
+    {
+     "call": "hbi_roulement();",
+     "mat": "acier_poli",
+     "label": "Roulement de la cage du rotor",
+     "explode": [
+      0,
+      -130,
+      0
+     ]
+    },
+    {
+     "call": "hbi_aiguilles();",
+     "mat": "bronze",
+     "label": "Roulement à aiguilles de l'arbre d'entrée",
+     "explode": [
+      0,
+      -130,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 12,
+   "libelle": "Moteur thermique et boîte de vitesses (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Bout de vilebrequin, face arrière du bloc et boîte simplifiés. Deux arbres primaires emboîtés, un pignon représenté par arbre et un seul arbre secondaire ; les autres rapports et le différentiel ne sont pas dessinés",
+   "qte": "1",
+   "position": "De part et d'autre du module hybride",
+   "conseil": "Pièces de contexte, non vendues dans ce thème.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "hbi_ctx_vilebrequin();",
+     "mat": "acier_forge",
+     "label": "Bout de vilebrequin",
+     "explode": [
+      0,
+      -450,
+      0
+     ]
+    },
+    {
+     "call": "hbi_ctx_bloc();",
+     "mat": "hybride_boite_integree_ctx",
+     "label": "Bloc-moteur, simplifié",
+     "explode": [
+      0,
+      -480,
+      0
+     ]
+    },
+    {
+     "call": "hbi_arbre1();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "Arbre primaire 1, vers les rapports impairs",
+     "explode": [
+      0,
+      659,
+      0
+     ]
+    },
+    {
+     "call": "hbi_arbre2();",
+     "mat": "hybride_boite_integree_boite",
+     "label": "Arbre primaire 2 (creux), vers les rapports pairs",
+     "explode": [
+      0,
+      659,
+      0
+     ]
+    },
+    {
+     "call": "hbi_ctx_boite();",
+     "mat": "hybride_boite_integree_ctx",
+     "label": "Boîte de vitesses, simplifiée",
+     "explode": [
+      0,
+      659,
+      0
+     ]
+    },
+    {
+     "call": "hbi_ctx_roulements();",
+     "mat": "acier_poli",
+     "label": "Boîte de vitesses, simplifiée",
+     "explode": [
+      0,
+      659,
+      0
+     ]
+    },
+    {
+     "call": "hbi_ctx_secondaire();",
+     "mat": "acier",
+     "label": "Boîte de vitesses, simplifiée",
+     "explode": [
+      0,
+      659,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

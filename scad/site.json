@@ -732,8 +732,7 @@
           "titre": "Machine électrique et embrayage de coupure entre moteur et boîte",
           "motorisations": [
             "hybride"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "hybride_multimode",

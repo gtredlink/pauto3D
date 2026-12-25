@@ -360,7 +360,7 @@ function flyTo(target, position, ms = 900) {
     };
   });
 }
-// Cadrage exact d'une vue éclatée : tout ce qui est visible, monté comme éclaté, tient dans la zone libre de l'écran
+// Cadrage exact d'une vue éclatée : tout ce qui est visible, monté comme éclaté (une variante masquée une fois montée ne compte pas), tient dans la zone libre de l'écran
 // (sous la barre du haut, au-dessus des commandes, à gauche de la nomenclature). Modifie target, renvoie la distance.
 function fitView(target, dir, dist, etats) {
   const R = stage.getBoundingClientRect(), W = R.width, H = R.height; if (!W || !H) return dist;
@@ -375,7 +375,7 @@ function ajuste(target, dir, dist, W, H, x0, x1, y0, y1, etats) {
   const pts = [], v = new THREE.Vector3();
   for (const o of state.meshes) {
     const b = o.geometry.boundingBox, e = o.userData.explode;
-    for (const k of VIGNETTE ? [1] : state.hasExplode ? etats : [0]) for (let i = 0; i < 8; i++)
+    for (const k of (VIGNETTE ? [1] : state.hasExplode ? etats : [0]).filter((k) => k || !o.userData.variante || !state.hasExplode)) for (let i = 0; i < 8; i++)
       pts.push(root.localToWorld(v.set(i & 1 ? b.max.x : b.min.x, i & 2 ? b.max.y : b.min.y, i & 4 ? b.max.z : b.min.z).addScaledVector(e, k)).clone());
   }
   const right = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), dir).normalize(), up = new THREE.Vector3().crossVectors(dir, right);
