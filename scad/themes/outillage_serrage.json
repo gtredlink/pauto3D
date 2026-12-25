@@ -1,0 +1,2301 @@
+{
+ "id": "outillage_serrage",
+ "titre": "Serrage : clés dynamométriques, clés à chocs, douilles",
+ "scad": "outillage_serrage.scad",
+ "camera": [
+  0.62,
+  0.02,
+  0.78
+ ],
+ "materiaux": {
+  "outillage_serrage_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_serrage_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_serrage_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_serrage_acier_use": {
+   "color": [
+    0.42,
+    0.36,
+    0.3
+   ],
+   "metalness": 0.7,
+   "roughness": 0.5
+  },
+  "outillage_serrage_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_serrage_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_serrage_cuivre": {
+   "color": [
+    0.72,
+    0.34,
+    0.13
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_serrage_cuivre_gaine": {
+   "color": [
+    0.65,
+    0.28,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_serrage_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "outillage_serrage_masse": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0.85,
+   "roughness": 0.38
+  },
+  "outillage_serrage_tole_mag": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "outillage_serrage_aimant": {
+   "color": [
+    0.2,
+    0.21,
+    0.24
+   ],
+   "metalness": 0.8,
+   "roughness": 0.25
+  },
+  "outillage_serrage_phosphate": {
+   "color": [
+    0.075,
+    0.078,
+    0.085
+   ],
+   "metalness": 0.55,
+   "roughness": 0.48
+  },
+  "outillage_serrage_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_serrage_grip": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "outillage_serrage_coque": {
+   "color": [
+    0.03,
+    0.2,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.34
+  },
+  "outillage_serrage_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_serrage_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_serrage_jaune": {
+   "color": [
+    0.84,
+    0.5,
+    0.008
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_serrage_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_serrage_vert_encre": {
+   "color": [
+    0.02,
+    0.36,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_serrage_orange": {
+   "color": [
+    0.8,
+    0.2,
+    0.01
+   ],
+   "metalness": 0.1,
+   "roughness": 0.36
+  },
+  "outillage_serrage_palette": {
+   "color": [
+    0.36,
+    0.2,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_serrage_carte": {
+   "color": [
+    0.02,
+    0.22,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_serrage_cadran": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_serrage_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_serrage_tube_coupe": {
+   "color": [
+    0.55,
+    0.62,
+    0.72
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  },
+  "outillage_serrage_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_serrage_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_serrage_voyant": {
+   "color": [
+    0.1,
+    0.85,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_serrage_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_serrage_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_serrage_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  }
+ },
+ "pieces": [
+  {
+   "id": "cle_declenchement",
+   "libelle": "Clé dynamométrique à déclenchement",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Carré 1/4 pouce, environ 5 à 25 N·m",
+    "Carré 3/8 pouce, environ 10 à 50 N·m ou 20 à 100 N·m",
+    "Carré 1/2 pouce, 20 à 100, 40 à 200 ou 60 à 340 N·m",
+    "Carré 3/4 pouce, environ 100 à 500 N·m et plus",
+    "Embout interchangeable 9 × 12 ou 14 × 18 mm",
+    "Clé préréglée sans graduation"
+   ],
+   "precision": "Prévient par un clic et une petite secousse quand le couple réglé est atteint. Modèle représenté : carré 1/2 pouce, 40 à 200 N·m, environ 490 mm. Pour régler : déverrouiller le bouton rouge, tourner la poignée jusqu'à la graduation du tube, compléter avec la bague graduée, reverrouiller. Tolérance de la norme ISO 6789 : ± 4 % au-dessus de 10 N·m, ± 6 % jusqu'à 10 N·m",
+   "qte": "1 petite et 1 moyenne par atelier au minimum",
+   "position": "Dans son coffret, à plat, ressort détendu",
+   "conseil": "Tirer lentement, main au milieu de la poignée, et s'arrêter au premier clic : un deuxième clic serre plus que prévu. Choisir une clé dont la plage encadre le couple demandé, sans travailler tout en bas de l'échelle. Ne pas s'en servir pour débloquer. Après usage, revenir à la plus petite graduation, jamais en dessous. Étalonnage : au plus tard après 12 mois ou 5 000 serrages, et après une chute ou une surcharge.",
+   "associees": [
+    "mecanisme_declenchement",
+    "mesure_angle",
+    "cle_electronique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "ancre": [
+    250,
+    -235,
+    24
+   ],
+   "geo": [
+    {
+     "call": "ose_cle_tete();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      212.0,
+      -275.0,
+      0.0
+     ],
+     "label": "Tête à cliquet et bras pivotant"
+    },
+    {
+     "call": "ose_cle_tete_n();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      212.0,
+      -275.0,
+      0.0
+     ],
+     "label": "Tête à cliquet et bras pivotant"
+    },
+    {
+     "call": "ose_cle_tube();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      144.0,
+      -245.0,
+      0.0
+     ],
+     "label": "Tube"
+    },
+    {
+     "call": "ose_cle_echelle();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      144.0,
+      -245.0,
+      0.0
+     ],
+     "label": "Tube"
+    },
+    {
+     "call": "ose_cle_goupilles();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      144.0,
+      -245.0,
+      44.0
+     ],
+     "label": "Axe de pivot du bras"
+    },
+    {
+     "call": "ose_cle_poignee();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      144.0,
+      -125.0,
+      0.0
+     ],
+     "label": "Poignée tournante"
+    },
+    {
+     "call": "ose_cle_vernier();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      144.0,
+      -155.0,
+      0.0
+     ],
+     "label": "Bague graduée"
+    },
+    {
+     "call": "ose_cle_traits();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      144.0,
+      -155.0,
+      0.0
+     ],
+     "label": "Bague graduée"
+    },
+    {
+     "call": "ose_cle_verrou();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      144.0,
+      -90.0,
+      0.0
+     ],
+     "label": "Bouton de verrouillage"
+    }
+   ]
+  },
+  {
+   "id": "mecanisme_declenchement",
+   "libelle": "Mécanisme de déclenchement",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Kit de réparation du constructeur de la clé",
+    "Ressort taré",
+    "Basculeur et poussoir",
+    "Vis de réglage et écrou"
+   ],
+   "precision": "Le ressort pousse un poussoir, qui serre un petit basculeur à section carrée contre le bout du bras. Tant que le couple est faible, le basculeur reste à plat et le bras reste droit dans le tube. Au couple réglé, le bras pivote sur son axe : le basculeur se couche, le poussoir recule et le bras vient frapper le tube, c'est le clic. En relâchant, le ressort remet tout en ligne. Visser la poignée comprime le ressort : il faut alors plus de couple pour déclencher",
+   "qte": "1 par clé",
+   "position": "À l'intérieur du tube de la clé",
+   "conseil": "Le clic avertit, il ne limite pas : la clé continue de serrer si on insiste. Un ressort laissé comprimé longtemps peut perdre de sa force et fausser la clé. Clic mou, absent ou irrégulier : faire réviser et étalonner la clé, ne pas la démonter à l'atelier. Après un long repos, la faire déclencher quelques fois sur une vis d’essai, à réglage moyen, pour répartir la graisse.",
+   "associees": [
+    "cle_declenchement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "ancre": [
+    250,
+    -122,
+    27
+   ],
+   "geo": [
+    {
+     "call": "ose_cle_bascule();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      212.0,
+      -247.8,
+      0.0
+     ],
+     "label": "Basculeur : il tient le bras droit"
+    },
+    {
+     "call": "ose_cle_poussoir();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      212.0,
+      -220.8,
+      0.0
+     ],
+     "label": "Poussoir à siège"
+    },
+    {
+     "call": "ose_cle_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      212.0,
+      -188.9,
+      0.0
+     ],
+     "label": "Ressort taré"
+    },
+    {
+     "call": "ose_cle_coupelle();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      212.0,
+      -162.9,
+      0.0
+     ],
+     "label": "Coupelle d'appui du ressort"
+    },
+    {
+     "call": "ose_cle_vis();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      212.0,
+      -135.1,
+      0.0
+     ],
+     "label": "Vis de réglage"
+    },
+    {
+     "call": "ose_cle_ecrou();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      212.0,
+      -3.1,
+      0.0
+     ],
+     "label": "Écrou fixe goupillé dans le tube"
+    },
+    {
+     "call": "ose_agrandi_g_d1_fond();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_texte();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_tube();",
+     "mat": "outillage_serrage_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_bras();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_axe();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_bascule();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_poussoir();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d1_pousse();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : sous le couple réglé",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_fond();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_texte();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_tube();",
+     "mat": "outillage_serrage_tube_coupe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_bras();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_axe();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_bascule();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_poussoir();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_fleche();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_d2_pousse();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : au déclic",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cle_electronique",
+   "libelle": "Clé dynamométrique électronique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Affichage du couple seul",
+    "Couple et angle",
+    "Avec mémoire et transfert des serrages",
+    "Adaptateur électronique à monter sur un cliquet"
+   ],
+   "precision": "Des jauges collées sur un barreau d'acier mesurent sa flexion ; la carte électronique la convertit en couple. Voyants, bruiteur ou vibration préviennent à l'approche de la valeur. Les modèles à gyroscope mesurent aussi l'angle, sans disque ni point fixe. Représentée : carré 1/2 pouce, environ 460 mm, affichage de 120 N·m puis 90°",
+   "qte": "1 par atelier, selon les travaux",
+   "position": "Dans son coffret, à l'abri de l'humidité",
+   "conseil": "Allumer la clé posée, sans effort sur le carré : elle fait son zéro. Pour l'angle, tourner sans à-coups et suivre la notice en cas de reprise du cliquet. Contrôler les piles et les retirer avant un long stockage. Même périodicité d'étalonnage qu'une clé à déclenchement ; après un choc sur le boîtier, la faire vérifier.",
+   "associees": [
+    "cle_declenchement",
+    "mesure_angle"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "ancre": [
+    -245,
+    -478,
+    27
+   ],
+   "geo": [
+    {
+     "call": "ose_elec_tete();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Tête à cliquet"
+    },
+    {
+     "call": "ose_elec_tete_n();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Tête à cliquet"
+    },
+    {
+     "call": "ose_elec_barreau();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Barreau de mesure à jauges"
+    },
+    {
+     "call": "ose_elec_jauges();",
+     "mat": "outillage_serrage_cuivre",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Barreau de mesure à jauges"
+    },
+    {
+     "call": "ose_elec_boitier();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -233.0,
+      420.0,
+      52.0
+     ],
+     "label": "Boîtier et afficheur"
+    },
+    {
+     "call": "ose_elec_ecran();",
+     "mat": "outillage_serrage_ecran",
+     "explode": [
+      -233.0,
+      420.0,
+      52.0
+     ],
+     "label": "Boîtier et afficheur"
+    },
+    {
+     "call": "ose_elec_valeurs();",
+     "mat": "outillage_serrage_affiche",
+     "explode": [
+      -233.0,
+      420.0,
+      52.0
+     ],
+     "label": "Boîtier et afficheur"
+    },
+    {
+     "call": "ose_elec_leds();",
+     "mat": "outillage_serrage_voyant",
+     "explode": [
+      -233.0,
+      420.0,
+      52.0
+     ],
+     "label": "Boîtier et afficheur"
+    },
+    {
+     "call": "ose_elec_boutons();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -233.0,
+      420.0,
+      52.0
+     ],
+     "label": "Boîtier et afficheur"
+    },
+    {
+     "call": "ose_elec_carte();",
+     "mat": "outillage_serrage_carte",
+     "explode": [
+      -233.0,
+      420.0,
+      26.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "ose_elec_puces();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -233.0,
+      420.0,
+      26.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "ose_elec_tube();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Tube"
+    },
+    {
+     "call": "ose_elec_poignee();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -233.0,
+      420.0,
+      0.0
+     ],
+     "label": "Poignée"
+    },
+    {
+     "call": "ose_elec_piles();",
+     "mat": "outillage_serrage_coque",
+     "explode": [
+      -233.0,
+      492.0,
+      0.0
+     ],
+     "label": "Pile"
+    },
+    {
+     "call": "ose_elec_borne();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -233.0,
+      492.0,
+      0.0
+     ],
+     "label": "Pile"
+    },
+    {
+     "call": "ose_elec_bouchon();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -233.0,
+      518.0,
+      0.0
+     ],
+     "label": "Bouchon de pile"
+    }
+   ]
+  },
+  {
+   "id": "mesure_angle",
+   "libelle": "Mesure d'angle et vis à serrage angulaire",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Disque gradué à bras magnétique",
+    "Disque gradué à pince",
+    "Mesureur d'angle électronique",
+    "Vis de culasse à allongement, vendues par jeu"
+   ],
+   "precision": "Le disque se monte entre la clé et la douille ; le bras magnétique le bloque sur le moteur et l'aiguille montre l'angle tourné. Ordre habituel : une ou plusieurs passes au couple, faible, pour plaquer les pièces, puis une ou plusieurs passes à l'angle, par exemple 90° puis 90°. L'angle allonge la vis d'une longueur connue : la force de serrage dépend moins du frottement sous la tête et dans les filets",
+   "qte": "1 par atelier ; vis : 1 jeu par culasse",
+   "position": "Entre la clé et la douille",
+   "conseil": "Remettre l'aiguille à zéro après la dernière passe au couple. Finir l'angle d'un seul geste si possible. Beaucoup de vis serrées à l'angle s'allongent de façon permanente : elles servent une seule fois (vis de culasse, souvent bielle, volant moteur, moyeu). Les remplacer dès que le constructeur le demande et respecter son ordre de serrage. Trous borgnes propres et secs : de l'huile au fond peut fendre le bloc.",
+   "associees": [
+    "cle_declenchement",
+    "cle_electronique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "ancre": [
+    -75,
+    -140,
+    30
+   ],
+   "geo": [
+    {
+     "call": "ose_angle_disque();",
+     "mat": "outillage_serrage_cadran",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Disque gradué de 0 à 360°"
+    },
+    {
+     "call": "ose_angle_graduations();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Disque gradué de 0 à 360°"
+    },
+    {
+     "call": "ose_angle_axe();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -277.0,
+      165.0,
+      36.0
+     ],
+     "label": "Axe : carré femelle et carré mâle"
+    },
+    {
+     "call": "ose_angle_aiguille();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -277.0,
+      165.0,
+      62.0
+     ],
+     "label": "Aiguille"
+    },
+    {
+     "call": "ose_angle_bras();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Bras de blocage à aimant"
+    },
+    {
+     "call": "ose_angle_aimant();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Bras de blocage à aimant"
+    },
+    {
+     "call": "ose_angle_vis0();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Vis de culasse neuve"
+    },
+    {
+     "call": "ose_angle_vis1();",
+     "mat": "outillage_serrage_acier_use",
+     "explode": [
+      -277.0,
+      165.0,
+      0.0
+     ],
+     "label": "Vis déjà serrée à l'angle : allongée, à jeter"
+    }
+   ]
+  },
+  {
+   "id": "cle_chocs_batterie",
+   "libelle": "Clé à chocs à batterie",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Compacte, carré 3/8 ou 1/2 pouce, environ 200 à 400 N·m",
+    "Polyvalente, carré 1/2 pouce, environ 400 à 800 N·m",
+    "Forte puissance, carré 1/2 pouce, 1 000 N·m et plus",
+    "Carré 3/4 pouce pour utilitaire et poids lourd"
+   ],
+   "precision": "Débloque les vis serrées fort sans effort sur le poignet : la masse frappe le carré à petits coups, la main ne reçoit pas le couple. Modèle représenté : 18 V, moteur sans balais, carré 1/2 pouce. Ordres de grandeur : 2 000 à 3 500 chocs par minute, 1,5 à 3,5 kg. Le couple de desserrage annoncé est toujours plus élevé que le couple de serrage",
+   "qte": "1 par mécanicien",
+   "position": "En main ; sur son chargeur au repos",
+   "conseil": "Réservée au desserrage et à l'approche : finir à la clé dynamométrique, roues comprises. Vibrations déclarées : environ 7 à 12 m/s² ; bruit : environ 95 à 100 dB(A). Porter une protection auditive et des lunettes, et limiter la durée : la réglementation demande d'agir dès 2,5 m/s² ramenés à 8 heures. À contrôler : carré usé, jeu du nez, anneau de retenue, chocs irréguliers.",
+   "associees": [
+    "mecanisme_chocs",
+    "moteur_reducteur",
+    "batterie_outil",
+    "douilles_chocs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "ancre": [
+    -120,
+    240,
+    64
+   ],
+   "geo": [
+    {
+     "call": "ose_choc_carter();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -52.0,
+      -403.1,
+      0.0
+     ],
+     "label": "Carter avant en aluminium"
+    },
+    {
+     "call": "ose_choc_coque_haut();",
+     "mat": "outillage_serrage_coque",
+     "explode": [
+      6.0,
+      54.0,
+      0.0
+     ],
+     "label": "Demi-coque"
+    },
+    {
+     "call": "ose_choc_gaine_haut();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      6.0,
+      54.0,
+      0.0
+     ],
+     "label": "Demi-coque"
+    },
+    {
+     "call": "ose_choc_coque_bas();",
+     "mat": "outillage_serrage_coque",
+     "explode": [
+      -52.0,
+      182.0,
+      0.0
+     ],
+     "label": "Demi-coque"
+    },
+    {
+     "call": "ose_choc_gaine_bas();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -52.0,
+      182.0,
+      0.0
+     ],
+     "label": "Demi-coque"
+    },
+    {
+     "call": "ose_choc_gachette();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -52.0,
+      182.0,
+      46.0
+     ],
+     "label": "Gâchette et variateur"
+    },
+    {
+     "call": "ose_choc_variateur();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -52.0,
+      182.0,
+      46.0
+     ],
+     "label": "Gâchette et variateur"
+    },
+    {
+     "call": "ose_choc_carte();",
+     "mat": "outillage_serrage_carte",
+     "explode": [
+      -52.0,
+      182.0,
+      46.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "ose_choc_puces();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -52.0,
+      182.0,
+      46.0
+     ],
+     "label": "Carte électronique"
+    },
+    {
+     "call": "ose_choc_fils();",
+     "mat": "outillage_serrage_cuivre_gaine",
+     "explode": [
+      -52.0,
+      182.0,
+      46.0
+     ],
+     "label": "Carte électronique"
+    }
+   ]
+  },
+  {
+   "id": "moteur_reducteur",
+   "libelle": "Moteur sans balais et réducteur",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Rotor à aimants",
+    "Stator et carte électronique",
+    "Gâchette avec variateur",
+    "Satellites, couronne et porte-satellites",
+    "Roulements"
+   ],
+   "precision": "Les bobines du stator tournent autour du rotor à aimants : la carte les alimente l'une après l'autre, il n'y a ni charbons ni collecteur à user. Le pignon du rotor entraîne trois satellites dans une couronne fixe : la broche tourne environ 6 à 7 fois moins vite que le moteur, avec d'autant plus de couple. Le ventilateur refroidit le tout",
+   "qte": "1 par outil",
+   "position": "Dans la coque, derrière le mécanisme à chocs",
+   "conseil": "Souffler les ouïes : la poussière de frein est magnétique et se colle au rotor. Moteur qui broute, s'arrête à chaud ou sent le brûlé : vérifier d'abord la batterie et ses contacts, puis la carte et la gâchette. Réducteur bruyant : contrôler les dents et la graisse. Pièces au détail auprès du réseau de la marque de l'outil.",
+   "associees": [
+    "cle_chocs_batterie",
+    "mecanisme_chocs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "ancre": [
+    -120,
+    270,
+    55
+   ],
+   "geo": [
+    {
+     "call": "ose_choc_broche();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -52.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Broche à came et porte-satellites"
+    },
+    {
+     "call": "ose_choc_satellites();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      -52.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Satellites du réducteur"
+    },
+    {
+     "call": "ose_choc_axes();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -52.0,
+      -55.0,
+      0.0
+     ],
+     "label": "Satellites du réducteur"
+    },
+    {
+     "call": "ose_choc_couronne();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -52.0,
+      -16.4,
+      0.0
+     ],
+     "label": "Couronne dentée fixe"
+    },
+    {
+     "call": "ose_choc_stator();",
+     "mat": "outillage_serrage_tole_mag",
+     "explode": [
+      -52.0,
+      124.0,
+      0.0
+     ],
+     "label": "Stator bobiné"
+    },
+    {
+     "call": "ose_choc_bobines();",
+     "mat": "outillage_serrage_cuivre",
+     "explode": [
+      -52.0,
+      124.0,
+      0.0
+     ],
+     "label": "Stator bobiné"
+    },
+    {
+     "call": "ose_choc_carte_mot();",
+     "mat": "outillage_serrage_carte",
+     "explode": [
+      -52.0,
+      124.0,
+      0.0
+     ],
+     "label": "Stator bobiné"
+    },
+    {
+     "call": "ose_choc_rotor();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -52.0,
+      51.0,
+      0.0
+     ],
+     "label": "Rotor à aimants et pignon"
+    },
+    {
+     "call": "ose_choc_aimants();",
+     "mat": "outillage_serrage_aimant",
+     "explode": [
+      -52.0,
+      51.0,
+      0.0
+     ],
+     "label": "Rotor à aimants et pignon"
+    },
+    {
+     "call": "ose_choc_ventilateur();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -52.0,
+      51.0,
+      0.0
+     ],
+     "label": "Rotor à aimants et pignon"
+    },
+    {
+     "call": "ose_choc_flasque();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -52.0,
+      3.8,
+      0.0
+     ],
+     "label": "Flasque et roulement avant"
+    },
+    {
+     "call": "ose_choc_roulement();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -52.0,
+      3.8,
+      0.0
+     ],
+     "label": "Flasque et roulement avant"
+    }
+   ]
+  },
+  {
+   "id": "mecanisme_chocs",
+   "libelle": "Mécanisme à chocs : came, masse et enclume",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Enclume à carré 1/2 pouce",
+    "Masse frappante",
+    "Broche à came et billes",
+    "Ressort de masse",
+    "Anneau de retenue de la douille"
+   ],
+   "precision": "La broche entraîne la masse par deux billes logées dans des gorges en V. Sans résistance, tout tourne ensemble. Quand la vis résiste, l'enclume s'arrête mais la broche continue : les billes roulent dans les gorges et tirent la masse en arrière, contre son ressort. Les toques de la masse passent au-dessus de celles de l'enclume ; libérée, la masse est relancée vers l'avant en tournant et frappe. Deux chocs par tour de masse environ",
+   "qte": "1 par outil",
+   "position": "Dans le carter avant, entre la broche et la douille",
+   "conseil": "Garder la graisse prévue par le fabricant : à sec, les gorges et les toques se marquent vite. Signes d'usure : chocs faibles ou irréguliers, toques arrondies ou écaillées, ressort cassé, carré vrillé. Remplacer les deux billes ensemble. Une rallonge longue ou un cardan absorbe une partie du choc : garder la liaison la plus courte possible.",
+   "associees": [
+    "cle_chocs_batterie",
+    "moteur_reducteur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "ancre": [
+    -120,
+    182,
+    42
+   ],
+   "geo": [
+    {
+     "call": "ose_choc_enclume();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -52.0,
+      -222.5,
+      0.0
+     ],
+     "label": "Enclume et carré 1/2 pouce"
+    },
+    {
+     "call": "ose_choc_retenue();",
+     "mat": "outillage_serrage_caoutchouc",
+     "explode": [
+      -52.0,
+      -222.5,
+      0.0
+     ],
+     "label": "Enclume et carré 1/2 pouce"
+    },
+    {
+     "call": "ose_choc_masse();",
+     "mat": "outillage_serrage_masse",
+     "explode": [
+      -52.0,
+      -189.5,
+      0.0
+     ],
+     "label": "Masse frappante"
+    },
+    {
+     "call": "ose_choc_billes();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -52.0,
+      -149.4,
+      0.0
+     ],
+     "label": "Billes de came"
+    },
+    {
+     "call": "ose_choc_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      -52.0,
+      -129.0,
+      0.0
+     ],
+     "label": "Ressort de la masse"
+    },
+    {
+     "call": "ose_choc_bague();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      -52.0,
+      -290.6,
+      0.0
+     ],
+     "label": "Bague en bronze"
+    },
+    {
+     "call": "ose_agrandi_g_c1_fond();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_texte();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_enclume();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_masse();",
+     "mat": "outillage_serrage_masse",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_billes();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c1_broche();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse entraîne le carré",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_fond();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_texte();",
+     "mat": "outillage_serrage_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_enclume();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_masse();",
+     "mat": "outillage_serrage_masse",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_billes();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_ressort();",
+     "mat": "outillage_serrage_ressort",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_broche();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    },
+    {
+     "call": "ose_agrandi_g_c2_fleche();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écorché agrandi : la masse recule, puis frappe",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "batterie_outil",
+   "libelle": "Batterie d'outil 18 V",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "2 Ah, compacte",
+    "4 à 5 Ah, usage courant",
+    "8 Ah et plus, forte puissance",
+    "Chargeur"
+   ],
+   "precision": "Accumulateurs lithium-ion en série : 5 éléments de 3,6 V donnent 18 V. Une capacité plus grande augmente l'autonomie et, souvent, le couple disponible. La forme des glissières change d'un fabricant à l'autre. Modèle représenté : 5 Ah, soit 90 Wh",
+   "qte": "2 par outil, 1 chargeur",
+   "position": "Glissée sous la poignée",
+   "conseil": "Choisir la batterie de la même gamme que l'outil. Ne pas la charger sous 0 °C ni la laisser vide pendant des mois. Boîtier gonflé, fendu ou mouillé : ne plus la charger, l'isoler et la déposer au point de collecte. Contacts noircis : les nettoyer, sinon l'outil coupe sous l'effort.",
+   "associees": [
+    "cle_chocs_batterie"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "ancre": [
+    126,
+    314,
+    67
+   ],
+   "geo": [
+    {
+     "call": "ose_choc_batterie();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -30.0,
+      182.0,
+      0.0
+     ],
+     "label": "Batterie 18 V"
+    },
+    {
+     "call": "ose_choc_marque();",
+     "mat": "outillage_serrage_encre_claire",
+     "explode": [
+      -30.0,
+      182.0,
+      0.0
+     ],
+     "label": "Batterie 18 V"
+    },
+    {
+     "call": "ose_choc_voyants();",
+     "mat": "outillage_serrage_voyant",
+     "explode": [
+      -30.0,
+      182.0,
+      0.0
+     ],
+     "label": "Batterie 18 V"
+    }
+   ]
+  },
+  {
+   "id": "cle_chocs_pneumatique",
+   "libelle": "Clé à chocs pneumatique",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Carré 3/8 pouce",
+    "Carré 1/2 pouce",
+    "Carré 3/4 ou 1 pouce pour poids lourd",
+    "Version courte pour accès étroit",
+    "Kit de réparation (palettes, joints, roulements)"
+   ],
+   "precision": "L'air comprimé pousse les palettes d'un rotor monté décentré dans son cylindre : les chambres s'agrandissent, le rotor tourne, l'air ressort par l'échappement. Le moteur lance ensuite un mécanisme à masse, comme sur une clé à batterie. Représentée : carré 1/2 pouce, six palettes. Pression d'emploi : environ 6,3 bar, mesurée outil en marche",
+   "qte": "1 par poste de démontage",
+   "position": "Au bout du flexible d'air, derrière un filtre-régulateur",
+   "conseil": "Quelques gouttes d'huile pour outils pneumatiques dans le raccord chaque jour, sauf graisseur sur la ligne. Purger l'eau du réseau. Flexible trop fin ou trop long : la clé perd sa force. Palettes usées, collées ou ébréchées : l'outil démarre mal ou tourne lentement, poser le kit. Couper l'air et purger avant de changer de douille. Protection auditive et lunettes.",
+   "associees": [
+    "cle_chocs_batterie",
+    "douilles_chocs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "ancre": [
+    -125,
+    -380,
+    62
+   ],
+   "geo": [
+    {
+     "call": "ose_pneu_corps();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Corps en aluminium"
+    },
+    {
+     "call": "ose_pneu_gaine();",
+     "mat": "outillage_serrage_grip",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Corps en aluminium"
+    },
+    {
+     "call": "ose_pneu_carre();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Carré 1/2 pouce"
+    },
+    {
+     "call": "ose_pneu_retenue();",
+     "mat": "outillage_serrage_caoutchouc",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Carré 1/2 pouce"
+    },
+    {
+     "call": "ose_pneu_gachette();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Gâchette"
+    },
+    {
+     "call": "ose_pneu_raccord();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      -337.0,
+      -42.0,
+      0.0
+     ],
+     "label": "Raccord rapide d'air"
+    },
+    {
+     "call": "ose_pneu_cylindre();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      -337.0,
+      164.5,
+      0.0
+     ],
+     "label": "Cylindre excentré"
+    },
+    {
+     "call": "ose_pneu_rotor();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -337.0,
+      90.5,
+      0.0
+     ],
+     "label": "Rotor à palettes"
+    },
+    {
+     "call": "ose_pneu_palettes();",
+     "mat": "outillage_serrage_palette",
+     "explode": [
+      -337.0,
+      90.5,
+      0.0
+     ],
+     "label": "Rotor à palettes"
+    },
+    {
+     "call": "ose_pneu_flasque_av();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -337.0,
+      49.7,
+      0.0
+     ],
+     "label": "Flasque avant"
+    },
+    {
+     "call": "ose_pneu_flasque_ar();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -337.0,
+      185.3,
+      0.0
+     ],
+     "label": "Flasque arrière"
+    },
+    {
+     "call": "ose_pneu_couvercle();",
+     "mat": "outillage_serrage_alu",
+     "explode": [
+      -337.0,
+      194.9,
+      0.0
+     ],
+     "label": "Couvercle arrière"
+    },
+    {
+     "call": "ose_pneu_vis();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -337.0,
+      194.9,
+      0.0
+     ],
+     "label": "Couvercle arrière"
+    }
+   ]
+  },
+  {
+   "id": "douilles_chocs",
+   "libelle": "Douilles à chocs",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Douille courte ou longue, carré 1/2 pouce",
+    "Douille à paroi mince et manchon pour jante alliage",
+    "Douille à embout six pans, Torx ou XZN",
+    "Douille 3/4 pouce",
+    "Goupille et anneau de retenue"
+   ],
+   "precision": "Acier au chrome-molybdène, noir, plus souple et à paroi plus épaisse que celle d'une douille chromée, d'ordinaire en chrome-vanadium et plus dure. Elle encaisse le choc sans éclater. Les deux écorchés comparent la même cote de 19 mm. Représentées : 17, 19 et 21 mm longues à manchon pour les roues, 13, 15 et 24 mm courtes, embout six pans de 8 mm",
+   "qte": "1 coffret par carré",
+   "position": "Sur le carré de la clé à chocs",
+   "conseil": "Jamais de douille chromée sur une clé à chocs : dure et mince, elle peut se fendre et projeter des éclats. Mettre la goupille et l'anneau dès que le trou du carré le permet. Manchon plastique abîmé : le remplacer, la jante se raye. À jeter : fissure, pans arrondis, carré femelle évasé. Une douille à chocs peut servir à la main ; l'inverse est interdit.",
+   "associees": [
+    "cle_chocs_batterie",
+    "rallonge_torsion"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "ancre": [
+    -140,
+    411,
+    78
+   ],
+   "geo": [
+    {
+     "call": "ose_douilles_roue17();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 17 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_gaine17();",
+     "mat": "outillage_serrage_bleu",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 17 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_roue19();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 19 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_gaine19();",
+     "mat": "outillage_serrage_jaune",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 19 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_roue21();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 21 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_gaine21();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à chocs longue de 21 mm pour roue"
+    },
+    {
+     "call": "ose_douilles_c13();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douilles à chocs courtes de 13, 15 et 24 mm"
+    },
+    {
+     "call": "ose_douilles_c15();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douilles à chocs courtes de 13, 15 et 24 mm"
+    },
+    {
+     "call": "ose_douilles_c24();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douilles à chocs courtes de 13, 15 et 24 mm"
+    },
+    {
+     "call": "ose_douilles_embout();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Douille à embout six pans de 8 mm, à chocs"
+    },
+    {
+     "call": "ose_douilles_p1();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille à chocs, paroi épaisse"
+    },
+    {
+     "call": "ose_douilles_a1();",
+     "mat": "outillage_serrage_phosphate",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille à chocs, paroi épaisse"
+    },
+    {
+     "call": "ose_douilles_t1();",
+     "mat": "outillage_serrage_vert_encre",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille à chocs, paroi épaisse"
+    },
+    {
+     "call": "ose_douilles_p2();",
+     "mat": "outillage_serrage_panneau",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille chromée, paroi mince"
+    },
+    {
+     "call": "ose_douilles_a2();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille chromée, paroi mince"
+    },
+    {
+     "call": "ose_douilles_t2();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -245.0,
+      -50.0,
+      0.0
+     ],
+     "label": "Écorché : douille chromée, paroi mince"
+    },
+    {
+     "call": "ose_douilles_goupille();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      -245.0,
+      -50.0,
+      50.0
+     ],
+     "label": "Goupille et anneau de retenue"
+    },
+    {
+     "call": "ose_douilles_anneau();",
+     "mat": "outillage_serrage_caoutchouc",
+     "explode": [
+      -245.0,
+      -50.0,
+      66.0
+     ],
+     "label": "Goupille et anneau de retenue"
+    }
+   ]
+  },
+  {
+   "id": "rallonge_torsion",
+   "libelle": "Rallonge de torsion",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Jeu de 5 à 10 rallonges repérées par couleur",
+    "Rallonge à carré mâle",
+    "Rallonge à douille intégrée 17, 19 ou 21 mm"
+   ],
+   "precision": "Barre fine montée entre la clé à chocs et l'écrou de roue. À chaque coup elle se tord comme un ressort ; arrivée à sa valeur, elle absorbe le choc et l'écrou ne tourne presque plus. Plus la tige est épaisse, plus la valeur est élevée : 80, 110 et 140 N·m représentés. La précision dépend beaucoup des conditions : elle varie avec la puissance de la clé et la pression d'air",
+   "qte": "1 jeu par poste de montage de roues",
+   "position": "Entre la clé à chocs et l'écrou ou la vis de roue",
+   "conseil": "Elle évite de trop serrer, elle ne remplace pas la clé dynamométrique. Une clé à batterie puissante peut dépasser la valeur de la rallonge : prendre une valeur inférieure au couple demandé, puis finir à la clé. Les couleurs ne sont pas normalisées, lire la valeur gravée. Ne pas l'allonger avec une autre rallonge. Tige marquée, vrillée ou rouillée : la jeter.",
+   "associees": [
+    "cle_chocs_batterie",
+    "douilles_chocs",
+    "cle_declenchement"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "ancre": [
+    -253,
+    110,
+    22
+   ],
+   "geo": [
+    {
+     "call": "ose_torsion_barre80();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 80 N·m, douille de 17 mm"
+    },
+    {
+     "call": "ose_torsion_bague80();",
+     "mat": "outillage_serrage_vert",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 80 N·m, douille de 17 mm"
+    },
+    {
+     "call": "ose_torsion_val80();",
+     "mat": "outillage_serrage_encre_claire",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 80 N·m, douille de 17 mm"
+    },
+    {
+     "call": "ose_torsion_barre110();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 110 N·m, douille de 19 mm"
+    },
+    {
+     "call": "ose_torsion_bague110();",
+     "mat": "outillage_serrage_jaune",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 110 N·m, douille de 19 mm"
+    },
+    {
+     "call": "ose_torsion_val110();",
+     "mat": "outillage_serrage_encre_claire",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 110 N·m, douille de 19 mm"
+    },
+    {
+     "call": "ose_torsion_barre140();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 140 N·m, douille de 21 mm"
+    },
+    {
+     "call": "ose_torsion_bague140();",
+     "mat": "outillage_serrage_rouge",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 140 N·m, douille de 21 mm"
+    },
+    {
+     "call": "ose_torsion_val140();",
+     "mat": "outillage_serrage_encre_claire",
+     "explode": [
+      -75.0,
+      -355.0,
+      0.0
+     ],
+     "label": "Rallonge de torsion 140 N·m, douille de 21 mm"
+    }
+   ]
+  },
+  {
+   "id": "multiplicateur",
+   "libelle": "Multiplicateur de couple",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Rapport 5 : 1, entrée 1/2 et sortie 3/4 pouce",
+    "Rapport 15 : 1 ou 25 : 1, à plusieurs étages",
+    "Bras de réaction droit ou coudé"
+   ],
+   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 4 à 5 % selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
+   "qte": "1 par atelier, selon les travaux",
+   "position": "Entre la clé et la douille, bras en appui sur un point solide",
+   "conseil": "Le bras reçoit une force très élevée : ne jamais placer la main entre lui et son appui. Pour un serrage contrôlé, diviser le couple demandé par le rapport indiqué sur la notice et régler la clé à cette valeur. Ne pas l'entraîner avec une clé à chocs. Ne pas dépasser le couple maximal gravé : les pignons cassent d'un coup.",
+   "associees": [
+    "cle_declenchement",
+    "douilles_chocs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "ancre": [
+    -60,
+    108,
+    57
+   ],
+   "geo": [
+    {
+     "call": "ose_multi_corps();",
+     "mat": "outillage_serrage_orange",
+     "explode": [
+      455.0,
+      420.0,
+      24.0
+     ],
+     "label": "Corps à couronne dentée et bras de réaction"
+    },
+    {
+     "call": "ose_multi_butee();",
+     "mat": "outillage_serrage_acier_noir",
+     "explode": [
+      455.0,
+      420.0,
+      24.0
+     ],
+     "label": "Pied d'appui"
+    },
+    {
+     "call": "ose_multi_sortie();",
+     "mat": "outillage_serrage_acier",
+     "explode": [
+      455.0,
+      420.0,
+      0.0
+     ],
+     "label": "Porte-satellites et carré de sortie 3/4"
+    },
+    {
+     "call": "ose_multi_satellites();",
+     "mat": "outillage_serrage_laiton",
+     "explode": [
+      455.0,
+      420.0,
+      74.0
+     ],
+     "label": "Trois satellites"
+    },
+    {
+     "call": "ose_multi_entree();",
+     "mat": "outillage_serrage_chrome",
+     "explode": [
+      455.0,
+      420.0,
+      104.0
+     ],
+     "label": "Pignon d'entrée, carré 1/2"
+    },
+    {
+     "call": "ose_multi_couvercle();",
+     "mat": "outillage_serrage_orange",
+     "explode": [
+      455.0,
+      420.0,
+      128.0
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "ose_multi_texte();",
+     "mat": "outillage_serrage_encre_claire",
+     "explode": [
+      455.0,
+      420.0,
+      128.0
+     ],
+     "label": "Couvercle"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier, 1 200 × 700 mm",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "ose_etabli_plan();",
+     "mat": "outillage_serrage_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Clé à déclenchement, coupes du bras, du basculeur, du poussoir et du ressort (figures 1 à 4) : https://patents.google.com/patent/US7174818B1/en",
+  "Mécanisme à chocs à billes et came, éclaté et coupes (figures 2 à 6) : https://patents.google.com/patent/US7673702B2/en",
+  "Masse à gorges en V et course de la masse : https://patents.google.com/patent/US6227308B1/en",
+  "ISO 6789-1:2017, outils dynamométriques à commande manuelle : https://www.iso.org/standard/62549.html",
+  "Tolérances de 4 et 6 %, méthode d'étalonnage : https://www.operationsengineer.org.uk/plant-engineer-library/an-overview-of-torque-tool-calibration/238735",
+  "Périodicité d'étalonnage, 5 000 cycles ou 12 mois : https://www.norbar.com/News-Events/Blog/ArticleID/99/How-often-should-I-recalibrate-my-torque-wrench",
+  "Retour au réglage minimal après usage : https://456127.app.netsuite.com/c.456127/site/images/mountz-images/White%20Paper%20on%20Maintaining%20and%20Servicing%20Torque%20Wrench.pdf",
+  "Plages de couple par carré, longueurs et précision : https://res.cloudinary.com/afdb/raw/upload/s--Ddkmkii9--/v1/documents/415715_cle_a_declenchement_f.pdf",
+  "Serrage au couple puis à l'angle, remplacement des vis de culasse : https://www.elring.de/CELUM/10008/10019/2210_Ueberarbeitung_ZKS_Brosch_FR_03_web.pdf",
+  "Serrage contrôlé, couple et angle : https://j2rauto.com/non-classe/la-dynamometrie-le-serrage-controle",
+  "Douilles à chocs et douilles chromées : https://www.truckpartsandservice.com/semi-truck-repair-service/impact-vs-chrome-sockets/",
+  "Duretés comparées des douilles : https://www.finepowertools.com/drills/impact-sockets/",
+  "Rallonges de torsion, principe et limites : https://engineerfix.com/how-do-torque-sticks-work-and-are-they-accurate/",
+  "Rallonge de torsion de 140 N·m : https://www.tengtools.com/en-gb/products/1-2-torque-stick-140nm",
+  "Multiplicateurs de couple manuels, interdiction des outils à chocs : https://res.cloudinary.com/dt2dnk0ma/supplier-product-data-sheets/enerpac/E-Series_Manual_Multipliers_FR.pdf",
+  "Vibrations main-bras, valeurs de 2,5 et 5 m/s² : https://www.inrs.fr/risques/vibration-membres-superieurs/reglementation.html"
+ ]
+}
