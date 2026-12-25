@@ -641,7 +641,7 @@
    "precision": "Le rotor est fixé sur la cage qui porte les disques lisses des trois embrayages : cage et rotor tournent toujours ensemble. La machine agit donc à l'entrée de la boîte et profite de tous les rapports. Ordre de grandeur : 75 à 160 kW et 250 à 450 Nm sur les rechargeables, sous 300 à 400 V environ. Teintes de repérage : orange = lié au moteur thermique, bleu = lié au rotor, vert = lié à la boîte",
    "qte": "1",
    "position": "Dans la cloche, entre le volant et la boîte, sur l'axe du vilebrequin",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le rotor à aimants attire outils et limaille : extraction avec l'outillage de guidage seulement. Défaut d'isolement : mesurer phase par phase à la masse, câbles débranchés. Le plus souvent, c'est le module ou la boîte complète qui est échangé.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le rotor à aimants attire outils et limaille : extraction avec l'outillage de guidage seulement. Défaut d'isolement : mesurer phase par phase à la masse, câbles débranchés. Le plus souvent, c'est le module ou la boîte complète qui est échangé.",
    "associees": [
     "embrayage_coupure",
     "cables",
@@ -900,7 +900,7 @@
    "qte": "1",
    "position": "En bout de cage, côté boîte ; l'emplacement varie selon le constructeur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Défaut de position, à-coups ou machine coupée : contrôler le connecteur et les résistances des enroulements selon la documentation du constructeur. Après dépose ou remplacement du capteur, de la machine ou de l'onduleur : recalage du capteur à l'outil de diagnostic, obligatoire.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Défaut de position, à-coups ou machine coupée : contrôler le connecteur et les résistances des enroulements selon la documentation du constructeur. Après dépose ou remplacement du capteur, de la machine ou de l'onduleur : recalage du capteur à l'outil de diagnostic, obligatoire.",
    "associees": [
     "machine",
     "cables"
@@ -966,7 +966,7 @@
    "qte": "1 jeu de 3 phases",
    "position": "Du dessus du module hybride à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer ; joint de connecteur propre et intact.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer ; joint de connecteur propre et intact.",
    "associees": [
     "machine",
     "capteur_position"
@@ -1218,7 +1218,7 @@
    "qte": "1",
    "position": "Entre le moteur thermique et la boîte de vitesses",
    "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Dépose de l'ensemble moteur et boîte ou de la boîte seule selon le véhicule ; poids élevé, prévoir le support. Purger le circuit de refroidissement après repose. Démarrage du moteur thermique : assuré par la machine, K0 fermé, ou par un démarreur séparé selon le modèle, à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Dépose de l'ensemble moteur et boîte ou de la boîte seule selon le véhicule ; poids élevé, prévoir le support. Purger le circuit de refroidissement après repose. Démarrage du moteur thermique : assuré par la machine, K0 fermé, ou par un démarreur séparé selon le modèle, à vérifier dans la documentation du constructeur.",
    "associees": [
     "machine",
     "joints",

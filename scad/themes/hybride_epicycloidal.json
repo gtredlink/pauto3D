@@ -418,7 +418,7 @@
    "precision": "Synchrone à aimants permanents, triphasée. Elle lance le moteur thermique, produit le courant pour la batterie et la machine 2, et règle le régime du moteur. Elle remplace le démarreur et l'alternateur. Représentée : bobinage concentré, une bobine par dent ; le nombre de dents varie selon le modèle",
    "qte": "1",
    "position": "Dans l'axe du vilebrequin, du côté opposé au moteur thermique ; rotor cannelé sur le soleil",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne démarre pas : lire les défauts, contrôler la batterie de traction, le résolveur et l'isolement des trois phases avant de condamner la transmission. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne démarre pas : lire les défauts, contrôler la batterie de traction, le résolveur et l'isolement des trois phases avant de condamner la transmission. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
    "associees": [
     "train",
     "cables",
@@ -530,7 +530,7 @@
    "precision": "Synchrone à aimants permanents : entraîne les roues, seule ou avec le moteur thermique, et freine la voiture en rechargeant la batterie. Ordre de grandeur : 50 à 60 kW et 160 à 210 Nm sur une compacte, jusqu'à 17 000 tr/min. Représentée : stator à 48 encoches et bobinage en épingles, rotor à 8 pôles de 3 aimants",
    "qte": "1",
    "position": "Sur un axe parallèle, au-dessus et en arrière du train épicycloïdal",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Quelques ateliers spécialisés remplacent la machine seule ; le plus souvent, c'est la transmission qui est échangée.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Quelques ateliers spécialisés remplacent la machine seule ; le plus souvent, c'est la transmission qui est échangée.",
    "associees": [
     "pignons",
     "cables",
@@ -812,7 +812,7 @@
    "qte": "1",
    "position": "Compartiment moteur, côté gauche du moteur thermique",
    "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis : l'onduleur et le calculateur sont appairés. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage des résolveurs au diagnostic si le constructeur le demande.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis : l'onduleur et le calculateur sont appairés. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage des résolveurs au diagnostic si le constructeur le demande.",
    "associees": [
     "train",
     "machine1",
@@ -1104,7 +1104,7 @@
    "qte": "2 jeux de 3 phases",
    "position": "Du dessus de la transmission à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
    "associees": [
     "machine1",
     "machine2"

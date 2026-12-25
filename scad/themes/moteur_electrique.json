@@ -405,7 +405,7 @@
    "precision": "Paquet de tôles en 4 tronçons décalés, 8 pôles à aimants permanents en V, arbre creux à cannelures intérieures côté réducteur. Variante B : cage en aluminium coulé, barres inclinées et anneaux de court-circuit, sans aimant",
    "qte": "1",
    "position": "Dans le stator",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Aimants puissants : outillage de dépose dédié, jamais à la main.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble. Aimants puissants : outillage de dépose dédié, jamais à la main.",
    "associees": [
     "stator",
     "roulements",
@@ -469,7 +469,7 @@
    "precision": "Paquet de tôles à 48 encoches, 4 conducteurs rectangulaires par encoche (96 épingles). Côté réducteur : têtes pliées ; côté flasque : extrémités vrillées puis soudées deux à deux, avec les départs de phase U, V, W",
    "qte": "1",
    "position": "Fretté dans la chemise du carter moteur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. En général non vendu seul ; montré pour comprendre l'ensemble.",
    "associees": [
     "moteur",
     "rotor"
@@ -568,7 +568,7 @@
    "qte": "1",
    "position": "Essieu avant, transversal, entre les roues",
    "canal": "Réseau constructeur, neuf ou en échange standard ; kits de réparation en rechange indépendante pour certains essieux",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant de condamner un moteur, vérifier onduleur, résolveur et faisceau de phases. Dépose du groupe par le dessous, avec ou sans berceau.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Avant de condamner un moteur, vérifier onduleur, résolveur et faisceau de phases. Dépose du groupe par le dessous, avec ou sans berceau.",
    "associees": [
     "stator",
     "rotor",

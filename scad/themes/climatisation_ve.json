@@ -379,7 +379,7 @@
    "qte": "1",
    "position": "Compartiment avant, en bas (sur le berceau ou le groupe moto-réducteur selon modèle)",
    "canal": "Rechange indépendante pour une partie du parc ; sinon réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Uniquement l'huile isolante prescrite (POE le plus souvent) : 1 % d'huile PAG ordinaire suffit à dégrader l'isolement. Station de recharge et flexibles dédiés ou rincés ; rinçage du circuit et déshydrateur neuf à chaque remplacement.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Uniquement l'huile isolante prescrite (POE le plus souvent) : 1 % d'huile PAG ordinaire suffit à dégrader l'isolement. Station de recharge et flexibles dédiés ou rincés ; rinçage du circuit et déshydrateur neuf à chaque remplacement.",
    "associees": [
     "huile",
     "conduites",

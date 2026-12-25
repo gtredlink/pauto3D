@@ -348,7 +348,7 @@
    "precision": "Lèvre élastomère ou PTFE, dimensions gravées sur la bague. Modèle représenté : Ø 24 × 35 × 7 mm, lèvre FKM",
    "qte": "2",
    "position": "Façade de culasse, derrière les pignons",
-   "conseil": "Les fabricants de kits recommandent de remplacer les joints spi pendant le kit : une courroie touchée par l'huile doit être changée. Monter le joint à sec sur l'arbre, au tampon, avant le pignon.",
+   "conseil": "Les fabricants de kits recommandent de remplacer les joints spi pendant le kit : une courroie touchée par l'huile doit être changée. Monter le joint au tampon, avant le pignon : à sec pour une lèvre PTFE ; pour une lèvre élastomère, suivre la notice du fabricant (lèvre en général huilée).",
    "associees": [
     "pignons_aac",
     "courroie_distribution"

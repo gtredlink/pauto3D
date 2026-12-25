@@ -254,7 +254,7 @@
    "precision": "Plaque isolante vissée qui couvre l'électronique et les parties sous tension, sous le capot ; nombre de vis selon le modèle (6 représentées)",
    "qte": "1",
    "position": "Sous le capot avant",
-   "conseil": "Toujours le remettre avant de refermer : la grille du Consuel contrôle un IP2X ou IPXXB quand la porte d'un coffret extérieur est ouverte. Présent pour la compréhension ; non vendu seul d'après les sources consultées.",
+   "conseil": "Toujours le remettre avant de refermer : la grille du Consuel contrôle un IP2X ou IPXXB quand la porte d'un coffret extérieur est ouverte. Présent pour la compréhension ; non vendu seul en général.",
    "associees": [
     "capot"
    ],
@@ -285,7 +285,7 @@
    "qte": "1 par point de recharge",
    "position": "Bas de la face avant (socle) ; sortie par le dessous (câble attaché)",
    "canal": "Réseau du fabricant de la borne (remplacement prévu par certains fabricants) ; pose par un installateur qualifié IRVE",
-   "conseil": "En France, le socle Type 2 doit avoir des obturateurs quand le point de recharge est rattaché au point de livraison d'un bâtiment (décret n° 2017-26) ; le Consuel les contrôle jusqu'à 22 kW. Une borne à socle oblige l'utilisateur à avoir un câble mode 3 ; une borne à câble attaché n'en a pas besoin. Câble attaché usé ou écrasé : le remplacer complet, jamais le réparer.",
+   "conseil": "Quand le point de recharge est rattaché au point de livraison d'un bâtiment, le socle Type 2 doit satisfaire aux exigences de sécurité de la NF C 15-100 : en pratique un socle à obturateurs, que le Consuel contrôle jusqu'à 22 kW. Une borne à socle oblige l'utilisateur à avoir un câble mode 3 ; une borne à câble attaché n'en a pas besoin. Câble attaché usé ou écrasé : le remplacer complet, jamais le réparer.",
    "associees": [
     "borniers",
     "capot"
@@ -418,7 +418,7 @@
    "precision": "Un différentiel ≤ 30 mA dédié à chaque point de recharge. En mode 3 : type B, ou type A ou F associé à une détection du courant continu de fuite de 6 mA conforme à l'IEC 62955. Selon la borne : différentiel et détection intégrés (variante A, représentée) ; détection intégrée et différentiel type A ou F au tableau ; aucune détection et différentiel type B au tableau (variante B, visible à l'éclaté, à côté)",
    "qte": "1 différentiel par point de recharge",
    "position": "Rail DIN de la borne (variante A) ou tableau (variante B)",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Le type de différentiel dépend de la borne : lire sa notice avant de commander. La grille du Consuel (NF C 15-100 section 722) contrôle un différentiel individuel par point de recharge AC, sans réenclenchement automatique. Deux pratiques existent : type B au tableau, ou type F avec une borne qui détecte elle-même le courant continu de 6 mA.",
    "associees": [
     "contacteur",
@@ -555,7 +555,7 @@
    "precision": "Mesure l'énergie de chaque session ; certifié MID pour refacturer (salariés, copropriétaires, visiteurs). Intégré à la carte, modulaire sur rail DIN (représenté) ou externe relié par bus RS485",
    "qte": "1 par point de recharge",
    "position": "Rail DIN, sur la ligne de puissance",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Refacturer la recharge suppose un compteur certifié MID ; certaines bornes existent en version « mesure non certifiée », d'autres ont le MID en option : le vérifier à la commande.",
    "associees": [
     "carte",
@@ -592,7 +592,7 @@
    "qte": "1 jeu",
    "position": "Bas de l'enveloppe, au-dessus de l'entrée d'alimentation",
    "canal": "Distribution de matériel électrique (bornes sur rail) ; bornier sur carte : pièce de service du fabricant",
-   "conseil": "Dénuder à la longueur et serrer au couple de la notice ; resserrer après la mise en service si la notice le prévoit. Conducteur de protection de même section que les phases (notice d'un fabricant). Un contact sec bien câblé permet le délestage ou l'asservissement aux heures creuses.",
+   "conseil": "Dénuder à la longueur et serrer au couple de la notice ; resserrer après la mise en service si la notice le prévoit. Conducteur de protection de même section que les phases, sauf indication contraire de la notice de la borne. Un contact sec bien câblé permet le délestage ou l'asservissement aux heures creuses.",
    "associees": [
     "entrees",
     "alim",
@@ -715,8 +715,8 @@
    "precision": "3,7 ou 7,4 kW en monophasé 230 V (16 ou 32 A) ; 11 ou 22 kW en triphasé 400 V (16 ou 32 A) ; le véhicule ne prend que ce que son chargeur embarqué accepte. IP54 à IP55, IK08 à IK10 selon les fiches. Modèle représenté : borne en coffret à protections intégrées (environ 260 × 400 × 135 mm) ; les bornes compactes à protections au tableau sont plus petites",
    "qte": "1 par point de recharge",
    "position": "Mur ; prise entre 0,90 et 1,20 m du sol (CCTP d'un fabricant)",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
-   "conseil": "Installation par une entreprise qualifiée IRVE au-delà de 3,7 kW (décret n° 2017-26). Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100 section 722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou en cas de changement de puissance du point de livraison ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Un professionnel doit proposer un pilotage de la charge pour un point non ouvert au public (contacts secs, capteur ou compteur).",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
+   "conseil": "Installation par une entreprise qualifiée IRVE (code de l'énergie, art. D. 353-2) ; seule exception : 3,7 kW au plus dans une habitation privée. Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100 section 722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou quand une augmentation de puissance fait dépasser 36 kW ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Toute infrastructure de recharge doit permettre de piloter la recharge (contacts secs, capteur ou compteur).",
    "associees": [
     "protection",
     "fixation",
@@ -752,7 +752,7 @@
     "Gabarit de perçage",
     "Kit de fixation avec façade (borne en coffret)"
    ],
-   "precision": "Variante A représentée : accrochage direct sur 2 vis supérieures, puis 2 vis inférieures, chevilles selon le support ; variante B (visible à l'éclaté, à côté) : platine murale en tôle sur laquelle la borne s'accroche. Gabarit de perçage fourni sur un modèle lu",
+   "precision": "Variante A représentée : accrochage direct sur 2 vis supérieures, puis 2 vis inférieures, chevilles selon le support ; variante B (visible à l'éclaté, à côté) : platine murale en tôle sur laquelle la borne s'accroche. Gabarit de perçage fourni avec certaines bornes",
    "qte": "1 kit",
    "position": "Mur, derrière la borne",
    "canal": "Distribution de matériel électrique et d'après-vente ; souvent fourni avec la borne",

@@ -543,7 +543,7 @@
    "qte": "1",
    "position": "Sous le plancher ou sous la banquette arrière",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Autonomie électrique en baisse : relever l'état de santé et l'écart entre cellules au diagnostic avant toute décision ; le froid seul la réduit déjà. Pièce lourde : table élévatrice, vis de fixation et joint neufs si le constructeur le demande. Après la pose : contrôle d'étanchéité, d'isolement et du circuit de refroidissement. Pack choqué ou noyé : stockage isolé à l'extérieur, risque d'incendie différé.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Autonomie électrique en baisse : relever l'état de santé et l'écart entre cellules au diagnostic avant toute décision ; le froid seul la réduit déjà. Pièce lourde : table élévatrice, vis de fixation et joint neufs si le constructeur le demande. Après la pose : contrôle d'étanchéité, d'isolement et du circuit de refroidissement. Pack choqué ou noyé : stockage isolé à l'extérieur, risque d'incendie différé.",
    "associees": [
     "modules",
     "bms",
@@ -632,7 +632,7 @@
    "qte": "6",
    "position": "Sur la plaque de refroidissement, en deux rangées",
    "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Un module isolé reste sous tension : le coupe-circuit ne le décharge pas. Une seule cellule faible limite tout le pack : comparer les tensions au diagnostic. Remplacement en atelier spécialisé, module équilibré à la tension des autres avant remontage, pâte thermique et vis neuves selon le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Un module isolé reste sous tension : le coupe-circuit ne le décharge pas. Une seule cellule faible limite tout le pack : comparer les tensions au diagnostic. Remplacement en atelier spécialisé, module équilibré à la tension des autres avant remontage, pâte thermique et vis neuves selon le constructeur.",
    "associees": [
     "batterie",
     "bms",
@@ -749,7 +749,7 @@
    "qte": "1 calculateur et ses cartes",
    "position": "Dans la batterie, à l'avant ; cartes sur les modules",
    "canal": "Réseau constructeur, neuf ou en échange standard ; programmation au diagnostic du constructeur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Charge refusée ou arrêtée trop tôt : lire ses défauts avant de condamner le chargeur ou la prise. Contrôler d'abord la batterie 12 V et les connecteurs, un 12 V faible suffit à le mettre en défaut. Après remplacement : programmation et apprentissage au diagnostic du constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Charge refusée ou arrêtée trop tôt : lire ses défauts avant de condamner le chargeur ou la prise. Contrôler d'abord la batterie 12 V et les connecteurs, un 12 V faible suffit à le mettre en défaut. Après remplacement : programmation et apprentissage au diagnostic du constructeur.",
    "associees": [
     "modules",
     "boite_jonction",
@@ -839,7 +839,7 @@
    "qte": "1",
    "position": "Dans la batterie, à l'avant",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Relais collé ou défaut de précharge : la voiture ne passe plus au voyant « prêt » ou ne charge plus. Chercher la cause avant d'échanger : court-circuit d'un organe haute tension, défaut d'isolement, choc avec déclenchement d'airbags. Un relais collé laisse la tension en aval : la vérification d'absence de tension n'est jamais facultative.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Relais collé ou défaut de précharge : la voiture ne passe plus au voyant « prêt » ou ne charge plus. Chercher la cause avant d'échanger : court-circuit d'un organe haute tension, défaut d'isolement, choc avec déclenchement d'airbags. Un relais collé laisse la tension en aval : la vérification d'absence de tension n'est jamais facultative.",
    "associees": [
     "batterie",
     "bms",
@@ -958,7 +958,7 @@
    "qte": "1",
    "position": "Sur la batterie, accessible par l'habitacle ou le coffre selon le modèle",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ordre habituel : contact coupé, câble de recharge débranché, 12 V débranchée, sectionneur retiré et gardé sur soi, attente de 3 à 10 minutes selon le constructeur, puis vérification d'absence de tension. Suivre la procédure du modèle. L'intérieur de la batterie reste sous tension. Contacts brunis ou verrou cassé : remplacer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Ordre habituel : contact coupé, câble de recharge débranché, 12 V débranchée, sectionneur retiré et gardé sur soi, attente de 3 à 10 minutes selon le constructeur, puis vérification d'absence de tension. Suivre la procédure du modèle. L'intérieur de la batterie reste sous tension. Contacts brunis ou verrou cassé : remplacer.",
    "associees": [
     "batterie",
     "boite_jonction"
@@ -1016,7 +1016,7 @@
    "qte": "3 liaisons",
    "position": "Sous le plancher, entre les organes haute tension",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. À chaque passage sur pont : regarder gaine, agrafes et connecteurs, et ne jamais placer un patin de levage dessus. Le câble du chargeur est sous tension pendant la charge. Gaine blessée ou connecteur chauffé : remplacer le câble, ne pas le réparer. Verrou de connecteur engagé à fond, sinon la voiture reste immobilisée.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. À chaque passage sur pont : regarder gaine, agrafes et connecteurs, et ne jamais placer un patin de levage dessus. Le câble du chargeur est sous tension pendant la charge. Gaine blessée ou connecteur chauffé : remplacer le câble, ne pas le réparer. Verrou de connecteur engagé à fond, sinon la voiture reste immobilisée.",
    "associees": [
     "batterie",
     "obc",
@@ -1125,7 +1125,7 @@
    "qte": "1",
    "position": "À l'arrière sous le coffre, ou dans le compartiment avant",
    "canal": "Réseau constructeur, neuf ; rechange indépendante encore rare, pour quelques modèles ; ou réparation de la pièce du client",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. La voiture ne charge plus : essayer une autre prise et un autre câble, puis contrôler la prise, son verrou et la 12 V avant de condamner le chargeur. Charge lente : comparer avec la puissance du chargeur, une borne plus puissante n'y change rien. Au remplacement : purge du circuit de refroidissement, mise à jour et apprentissage au diagnostic.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. La voiture ne charge plus : essayer une autre prise et un autre câble, puis contrôler la prise, son verrou et la 12 V avant de condamner le chargeur. Charge lente : comparer avec la puissance du chargeur, une borne plus puissante n'y change rien. Au remplacement : purge du circuit de refroidissement, mise à jour et apprentissage au diagnostic.",
    "associees": [
     "prise",
     "cables_ht",
@@ -1255,7 +1255,7 @@
    "qte": "1",
    "position": "Derrière la trappe, vissée sur la caisse",
    "canal": "Réseau constructeur ; pose réservée aux ateliers habilités",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Broches brunies, plastique fondu ou fiche dure à entrer : remplacer la prise et contrôler le câble de recharge. Fiche bloquée : déverrouiller la voiture, puis tirer la commande de secours, jamais la fiche en force. Charge refusée sans défaut de chargeur : contrôler le verrou et les deux petites broches. Joint neuf et évacuation d'eau dégagée au remontage.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Broches brunies, plastique fondu ou fiche dure à entrer : remplacer la prise et contrôler le câble de recharge. Fiche bloquée : déverrouiller la voiture, puis tirer la commande de secours, jamais la fiche en force. Charge refusée sans défaut de chargeur : contrôler le verrou et les deux petites broches. Joint neuf et évacuation d'eau dégagée au remontage.",
    "associees": [
     "trappe",
     "obc",
@@ -1497,7 +1497,7 @@
    "qte": "1",
    "position": "Compartiment avant ou sous le plancher",
    "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se vide : mesurer 13,5 à 14,5 V à ses bornes, voyant « prêt » allumé, avant de la condamner. Une 12 V à plat empêche la voiture de démarrer et de charger, même batterie de traction pleine. Contrôler aussi le serrage du câble de sortie et son fusible, traversés par un fort courant.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se vide : mesurer 13,5 à 14,5 V à ses bornes, voyant « prêt » allumé, avant de la condamner. Une 12 V à plat empêche la voiture de démarrer et de charger, même batterie de traction pleine. Contrôler aussi le serrage du câble de sortie et son fusible, traversés par un fort courant.",
    "associees": [
     "cables_ht",
     "batterie",

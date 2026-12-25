@@ -240,7 +240,7 @@
    ],
    "position": "Sous le couvre-culasse, branché au bout de chaque électrovanne",
    "precision": "Relie l'électrovanne de chaque injecteur-pompe au calculateur moteur. Un seul connecteur est représenté ; forme du connecteur et passage des fils à vérifier dans la documentation du constructeur.",
-   "conseil": "Baigne dans les projections d'huile sous le couvre-culasse : à contrôler en cas de défaut électrique d'un injecteur-pompe (pratique d'atelier, non sourcée).",
+   "conseil": "Baigne dans les projections d'huile sous le couvre-culasse : à contrôler en cas de défaut électrique d'un injecteur-pompe.",
    "associees": [
     "pompes_injecteurs"
    ],

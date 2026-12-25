@@ -398,7 +398,7 @@
    "precision": "Surveille les côtés et l'arrière : angle mort, changement de voie, sortie de stationnement ; modèle représenté : quatre radars, deux à l'avant et deux à l'arrière",
    "qte": "2 (arrière) ou 4",
    "position": "Derrière les angles des pare-chocs",
-   "conseil": "CALIBRAGE : variable. Certains constructeurs l'imposent après dépose ou remplacement ; d'autres demandent seulement un contrôle de fonctionnement. Méthode : cible placée d'après des repères de caisse reportés au sol, puis outil de diagnostic. Mêmes règles de peinture que le radar avant. Cas relevé : un autocollant métallique à l'intérieur du pare-chocs faisait échouer le calibrage. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : variable. Certains constructeurs l'imposent après dépose ou remplacement ; d'autres demandent seulement un contrôle de fonctionnement. Méthode : cible placée d'après des repères de caisse reportés au sol, puis outil de diagnostic. Mêmes règles de peinture que le radar avant. Un autocollant métallique à l'intérieur du pare-chocs peut faire échouer le calibrage. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
    "associees": [
     "radar_avant",
     "calculateur_adas",

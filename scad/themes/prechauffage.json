@@ -57,7 +57,7 @@
    "precision": "Filetage M8 × 1, M10 × 1, M10 × 1,25 ou M12 × 1,25 ; métal : préchauffage jusqu'à 11,5 V puis post-chauffage à 4,4 V effectifs ; céramique jusqu'à 1350 °C ; modèle représenté : bougie métallique M10 × 1",
    "qte": "4 (jeu)",
    "position": "Culasse diesel, une par cylindre",
-   "conseil": "Déposer moteur chaud, sans forcer ; couples très bas, à suivre strictement (exemple relevé sur un moteur : desserrage à 20 N·m au plus, serrage à 12 N·m), sinon risque de casse et dépose de la culasse. Reposer à la main jusqu'au siège conique, puits nettoyé. Respecter la tension de la bougie d'origine.",
+   "conseil": "Déposer moteur chaud, sans forcer ; couples très bas, à suivre strictement (par exemple : desserrage à 20 N·m au plus, serrage à 12 N·m), sinon risque de casse et dépose de la culasse. Reposer à la main jusqu'au siège conique, puits nettoyé. Respecter la tension de la bougie d'origine.",
    "associees": [
     "faisceau_prechauffage",
     "relais_prechauffage"

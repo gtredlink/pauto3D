@@ -181,7 +181,7 @@
    "qte": "1",
    "position": "Derrière la trappe, vissée sur la caisse",
    "canal": "Réseau constructeur ; pose réservée aux ateliers habilités",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Souvent livrée avec son faisceau (câbles DC et AC) : vérifier la longueur et les connecteurs. Contrôler l'échauffement des broches (traces brunes) avant de condamner le chargeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Souvent livrée avec son faisceau (câbles DC et AC) : vérifier la longueur et les connecteurs. Contrôler l'échauffement des broches (traces brunes) avant de condamner le chargeur.",
    "associees": [
     "capuchons",
     "actionneur",
@@ -280,7 +280,7 @@
    "qte": "2 sondes DC + 1 chaîne AC",
    "position": "À l'arrière des broches de la prise",
    "canal": "Réseau constructeur, souvent livré avec la prise",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Souvent indissociable de la prise : vérifier la disponibilité seule. Charge limitée ou interrompue sans raison : mesurer la résistance des sondes à froid.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Souvent indissociable de la prise : vérifier la disponibilité seule. Charge limitée ou interrompue sans raison : mesurer la résistance des sondes à froid.",
    "associees": [
     "prise"
    ],
@@ -326,7 +326,7 @@
    "qte": "1",
    "position": "De la prise vers la batterie (DC) et vers le chargeur embarqué (AC), le long du passage de roue et sous le plancher de coffre",
    "canal": "Réseau constructeur seulement ; pas de réparation hors procédure du constructeur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Connecteurs verrouillés à double verrou ; ne jamais plier les câbles DC sous leur rayon minimal. Remplacer le faisceau au moindre défaut de gaine.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Connecteurs verrouillés à double verrou ; ne jamais plier les câbles DC sous leur rayon minimal. Remplacer le faisceau au moindre défaut de gaine.",
    "associees": [
     "prise",
     "filtre_entree",
@@ -395,7 +395,7 @@
    "qte": "0 à 1",
    "position": "Entre le faisceau de prise et le chargeur embarqué",
    "canal": "Réseau constructeur ; rechange indépendante annoncée depuis octobre 2025 pour quelques modèles",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Défaut de charge AC avec chargeur sain : penser au filtre d'entrée quand le véhicule en possède un séparé.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Défaut de charge AC avec chargeur sain : penser au filtre d'entrée quand le véhicule en possède un séparé.",
    "associees": [
     "faisceau",
     "obc"
@@ -426,7 +426,7 @@
    "qte": "1",
    "position": "Arrière droit sous le plancher de coffre (selon les constructeurs : compartiment avant, au-dessus du moteur)",
    "canal": "Réseau constructeur, neuf ; rechange indépendante annoncée depuis fin 2025 pour quelques modèles ; ou réparation de la pièce du client",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Vidanger ou pincer le circuit de refroidissement avant dépose ; mise à jour logicielle et apprentissage au diagnostic après remplacement. Avant de condamner le chargeur, essayer une autre borne et un autre câble.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Vidanger ou pincer le circuit de refroidissement avant dépose ; mise à jour logicielle et apprentissage au diagnostic après remplacement. Avant de condamner le chargeur, essayer une autre borne et un autre câble.",
    "associees": [
     "faisceau",
     "filtre_entree",
@@ -465,7 +465,7 @@
    "qte": "1",
    "position": "Sous le plancher, du chargeur au connecteur arrière de la batterie",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension.",
    "associees": [
     "obc"
    ],

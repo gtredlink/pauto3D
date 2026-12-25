@@ -298,7 +298,7 @@
    "qte": "2",
    "position": "Faces latérales de la tête, vers 1 m du sol",
    "canal": "Réseau du fabricant de la borne (pièce de rechange) ; pose par un installateur qualifié IRVE",
-   "conseil": "Le socle Type 2 doit avoir des obturateurs quand le point est rattaché au point de livraison d'un bâtiment (décret n° 2017-26) ; le Consuel les contrôle jusqu'à 22 kW. Une borne à socles oblige l'utilisateur à apporter un câble mode 3 Type 2 - Type 2.",
+   "conseil": "Quand le point de recharge est rattaché au point de livraison d'un bâtiment, le socle Type 2 doit satisfaire aux exigences de sécurité de la NF C 15-100 : en pratique un socle à obturateurs, que le Consuel contrôle jusqu'à 22 kW. Une borne à socles oblige l'utilisateur à apporter un câble mode 3 Type 2 - Type 2.",
    "associees": [
     "contacteurs",
     "carte"
@@ -400,7 +400,7 @@
    "qte": "1",
    "position": "Haut de la platine",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
-   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Un fabricant écrit que l'ISO 15118-20 s'appliquera aux points installés ou rénovés à partir du 1er janvier 2027 (règlement AFIR) : source unique, non recoupée. Supervision obligatoire pour un point ouvert au public, sauf station isolée ≤ 36 kVA.",
+   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Les points de recharge installés ou rénovés à partir du 1er janvier 2027 devront dialoguer avec le véhicule selon l'ISO 15118-20 (règlement européen AFIR) : vérifier que la borne commandée y est préparée. Supervision obligatoire pour un point ouvert au public, sauf station isolée ≤ 36 kVA.",
    "associees": [
     "rfid",
     "contacteurs",
@@ -501,7 +501,7 @@
    "precision": "Modulaire sur rail DIN, certifié MID, un par point ; mesure l'énergie de chaque session",
    "qte": "2",
    "position": "Platine, rail du haut",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Indispensable pour refacturer la recharge (salariés, visiteurs, copropriétaires). Vérifier à la commande que la borne a bien des compteurs MID : sur certaines gammes, ils sont en option.",
    "associees": [
     "carte",
@@ -568,7 +568,7 @@
    "precision": "Un par point, dans la version « complète » : 40 A, 30 mA, type A ou F quand la borne détecte le courant continu de fuite de 6 mA (IEC 62955), sinon type B. Certaines gammes associent un disjoncteur différentiel 40 A 30 mA type F par point",
    "qte": "2",
    "position": "Platine, rail du milieu",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "La grille du Consuel (NF C 15-100 section 722) contrôle un différentiel ≤ 30 mA individuel par point de recharge AC, sans réenclenchement automatique ; en mode 3 : type B ou équivalent (type A ou F avec détection DC selon IEC 62955). Lire la notice de la borne avant de choisir le type.",
    "associees": [
     "declencheurs",
@@ -635,7 +635,7 @@
    "precision": "Tétrapolaire, 100 A sur certains modèles, pré-câblé en tête de ligne ; coupe et sectionne la borne entière pour la maintenance",
    "qte": "1",
    "position": "Platine, au centre du rail du milieu",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Il sert à la maintenance de la borne ; le Consuel contrôle aussi la coupure et le sectionnement omnipolaires à l'origine du circuit, au tableau.",
    "associees": [
     "diff",
@@ -669,7 +669,7 @@
    "precision": "Module accolé au disjoncteur différentiel, qu'il fait déclencher sur ordre de la borne (signal de sécurité). Prévu par un fabricant ; la grille du Consuel ne le cite pas",
    "qte": "2",
    "position": "Platine, accolé à chaque différentiel",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
    "conseil": "Choisir le déclencheur compatible avec la gamme du différentiel (accouplement latéral) et la tension de commande de la borne.",
    "associees": [
     "diff"
@@ -851,8 +851,8 @@
    "precision": "2 × 7,4 kW en monophasé ou 2 × 22 kW en triphasé (32 A par point) ; IP55 et IK10 sur de nombreux modèles ; environ 1,3 à 1,4 m de haut. Modèle représenté : tête « version complète » sur un pied séparé ; sur d'autres gammes, enveloppe et pied forment une seule colonne",
    "qte": "1",
    "position": "Parking : entre deux places",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
-   "conseil": "Installation par une entreprise qualifiée IRVE (décret n° 2017-26) ; un circuit et un différentiel ≤ 30 mA par point (NF C 15-100 section 722) ; socles Type 2 (IEC 62196), dialogue IEC 61851-1. Consuel obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou en cas de changement de puissance du point de livraison. Parkings non résidentiels existants de plus de 20 places : au moins un point par tranche de 20 places et un point accessible PMR depuis le 1er janvier 2025. Point ouvert au public : supervision, paiement à l'acte sans abonnement, inspection au moins annuelle. ADVENIR finance le résidentiel collectif, la voirie et les poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers.",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
+   "conseil": "Installation par une entreprise qualifiée IRVE (code de l'énergie, art. D. 353-2) ; un circuit et un différentiel ≤ 30 mA par point (NF C 15-100 section 722) ; socles Type 2 (IEC 62196), dialogue IEC 61851-1. Consuel obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou quand une augmentation de puissance fait dépasser 36 kW. Parkings non résidentiels existants de plus de 20 places : au moins un point par tranche de 20 places et un point accessible PMR depuis le 1er janvier 2025. Point ouvert au public : supervision, paiement à l'acte sans abonnement, inspection au moins annuelle. ADVENIR finance le résidentiel collectif, la voirie et les poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers.",
    "associees": [
     "pied",
     "diff",
@@ -885,7 +885,7 @@
    "qte": "1",
    "position": "Sous la tête, boulonné sur le massif",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pied propre à une gamme",
-   "conseil": "Vérifier la compatibilité du pied avec la borne. Poser sur un massif ou une dalle d'au moins 600 × 600 mm (guide de site d'un fabricant). Ordre de pose usuel, à adapter à la notice : massif et fourreaux, tiges au gabarit, pied, terre, câble, protections, mise en service, façade.",
+   "conseil": "Vérifier la compatibilité du pied avec la borne. Poser sur un massif ou une dalle d'au moins 600 × 600 mm (ordre de grandeur, à vérifier dans la notice du pied). Ordre de pose usuel, à adapter à la notice : massif et fourreaux, tiges au gabarit, pied, terre, câble, protections, mise en service, façade.",
    "associees": [
     "scellement",
     "terre",

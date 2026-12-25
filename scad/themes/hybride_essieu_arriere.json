@@ -578,7 +578,7 @@
    "precision": "Synchrone à aimants permanents le plus souvent, asynchrone sur certains petits modèles. Elle entraîne les roues arrière et freine en rechargeant la batterie. Puissance selon le modèle : environ 5 kW pour une simple aide au démarrage, 40 à 50 kW sur un SUV courant (40 kW et 121 Nm : modèle représenté), jusqu'à près de 80 kW sur un grand SUV. Tension jusqu'à 650 V. Représentée : stator à 48 encoches, bobinage en épingles, rotor à 8 pôles",
    "qte": "1",
    "position": "Sur l'essieu arrière, au-dessus et à côté des arbres de roue",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues arrière tournent, contact coupé compris, et peut produire du courant : remorquage sur plateau, les quatre roues décollées du sol. Plus d'aide de l'arrière : lire les défauts, contrôler la batterie de traction, les câbles et le capteur de position, puis l'isolement des trois phases à la masse. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues arrière tournent, contact coupé compris, et peut produire du courant : remorquage sur plateau, les quatre roues décollées du sol. Plus d'aide de l'arrière : lire les défauts, contrôler la batterie de traction, les câbles et le capteur de position, puis l'isolement des trois phases à la masse. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
    "associees": [
     "position",
     "pignons",
@@ -841,7 +841,7 @@
    "qte": "1",
    "position": "Sous le plancher de coffre, porté par le berceau arrière",
    "canal": "Réseau constructeur ; occasion contrôlée",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles, le capteur de position et l'onduleur, qui est souvent placé à l'avant. Référence à relever au numéro de châssis. Voiture calée et essieu soutenu au vérin de fosse. Après la pose : huile neuve au niveau, contrôle d'isolement, effacement des défauts et apprentissages au diagnostic.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles, le capteur de position et l'onduleur, qui est souvent placé à l'avant. Référence à relever au numéro de châssis. Voiture calée et essieu soutenu au vérin de fosse. Après la pose : huile neuve au niveau, contrôle d'isolement, effacement des défauts et apprentissages au diagnostic.",
    "associees": [
     "machine",
     "pignons",
@@ -1099,7 +1099,7 @@
    "qte": "1 jeu de 3 phases",
    "position": "De la machine arrière à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». À chaque passage sur pont : regarder la gaine, les agrafes et les connecteurs sous le plancher (choc, corrosion, frottement), et ne jamais placer un patin de levage dessus. Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». À chaque passage sur pont : regarder la gaine, les agrafes et les connecteurs sous le plancher (choc, corrosion, frottement), et ne jamais placer un patin de levage dessus. Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
    "associees": [
     "machine",
     "flux"

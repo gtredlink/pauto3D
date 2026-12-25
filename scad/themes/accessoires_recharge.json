@@ -514,7 +514,7 @@
    "qte": "Selon le besoin",
    "position": "Avec le câble",
    "canal": "Distribution de matériel électrique et d'après-vente automobile, vente B2B ; aucune pose",
-   "conseil": "Mise en garde : d'après une association du secteur de la recharge, qui cite la norme IEC 61851-1 (édition 3), les adaptateurs ne doivent pas être utilisés ; seuls des adaptateurs à la prise de la borne sont admis, sous conditions (fixées par la norme). Elle ajoute qu'aucune norme ne couvre les adaptateurs entre systèmes de charge, et qu'en cas de mise sur le marché la responsabilité de la sécurité revient au fabricant de l'adaptateur. Risques cités : usure de la prise du véhicule sous le poids, calibre de courant inférieur à celui de la borne et du véhicule, échauffement. Un adaptateur ne lève aucune limite : sur une prise domestique ordinaire, la charge reste limitée à 8 A (décret n° 2017-26).",
+   "conseil": "Mise en garde : la norme IEC 61851-1 n'admet pas d'adaptateur entre le câble et le véhicule ; seuls des adaptateurs côté prise de la borne sont admis, sous conditions. Aucune norme ne couvre les adaptateurs entre systèmes de charge : la sécurité repose alors sur le seul fabricant de l'adaptateur. Risques cités : usure de la prise du véhicule sous le poids, calibre de courant inférieur à celui de la borne et du véhicule, échauffement. Un adaptateur ne lève aucune limite : sur une prise domestique ordinaire, la charge reste limitée à 8 A (décret n° 2017-26).",
    "associees": [
     "mode3",
     "mode2"
@@ -570,8 +570,8 @@
    "precision": "Tore ouvrant à clipser sur l'arrivée du bâtiment et module pour rail DIN ; la borne baisse ou suspend la charge pour rester sous la puissance souscrite",
    "qte": "1 par installation",
    "position": "Tableau du bâtiment (voir la vue Raccordement)",
-   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE au-delà de 3,7 kW",
-   "conseil": "Un professionnel qui installe un point non ouvert au public doit proposer un système de mesure et de contrôle de la charge (décret n° 2017-26). Choisir un capteur compatible avec la borne (liaison, calibre du tore).",
+   "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
+   "conseil": "Toute infrastructure de recharge doit permettre de piloter la recharge (décret n° 2017-26, art. 7). Choisir un capteur compatible avec la borne (liaison, calibre du tore).",
    "associees": [
     "badges"
    ],

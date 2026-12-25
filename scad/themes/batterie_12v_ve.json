@@ -364,7 +364,7 @@
    "vendable": false,
    "precision": "Recharge la batterie 12 V à partir de la haute tension (13,5 à 14,5 V) ; détaillé dans le thème « Onduleur et convertisseur DC/DC »",
    "position": "Sous la batterie 12 V",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension.",
    "explode": [
     0,
     0,

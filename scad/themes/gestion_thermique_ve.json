@@ -166,7 +166,7 @@
    "precision": "Durites EPDM moulées Ø 16 à 25 mm intérieur, raccords rapides à verrou ; tracés propres à chaque boucle",
    "qte": "1 jeu",
    "position": "Entre radiateur, pompes, vanne, chiller, chauffage, électronique, moteur et batterie",
-   "canal": "Réseau constructeur (offre indépendante non vérifiée pour ces boucles)",
+   "canal": "Réseau constructeur",
    "conseil": "Pincer les durites avant de déposer un raccord ; raccord rapide : contrôler le clic de verrouillage et tirer pour vérifier. Toujours purger l'air après intervention.",
    "associees": [
     "vase",
@@ -502,7 +502,7 @@
    "qte": "0 à 1",
    "position": "Compartiment avant, sur la boucle batterie / chauffage",
    "canal": "Rechange indépendante pour une partie du parc, sinon réseau constructeur ; pose réservée aux ateliers habilités",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension.",
    "associees": [
     "durites"
    ],

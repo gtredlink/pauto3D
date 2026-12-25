@@ -108,7 +108,7 @@
    "precision": "Couvercle embouti (acier ou composite) vissé tout autour du bord sur un joint ; ouverture réservée aux ateliers habilités",
    "qte": "1 couvercle, 1 joint, environ 40 vis",
    "position": "Dessus du pack, contre le plancher",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Joint et vis neufs à chaque ouverture ; contrôle d'étanchéité du pack après fermeture selon le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Joint et vis neufs à chaque ouverture ; contrôle d'étanchéité du pack après fermeture selon le constructeur.",
    "associees": [
     "batterie",
     "sectionneur"
@@ -160,7 +160,7 @@
    "qte": "1",
    "position": "Variable selon les constructeurs : sous la banquette arrière, sous le capot ou dans une boîte à fusibles",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le retrait du sectionneur fait partie de la consignation : suivre l'ordre et le délai de décharge du constructeur, garder la poignée sur soi.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le retrait du sectionneur fait partie de la consignation : suivre l'ordre et le délai de décharge du constructeur, garder la poignée sur soi.",
    "associees": [
     "batterie",
     "boite_jonction"
@@ -196,7 +196,7 @@
    "precision": "Barres de cuivre vissées entre modules, câbles de puissance vers la boîte de jonction et vers le sectionneur",
    "qte": "1 jeu",
    "position": "Sur les modules",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Couple de serrage des barres selon le constructeur, vis neuves si prescrit ; outillage isolé.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Couple de serrage des barres selon le constructeur, vis neuves si prescrit ; outillage isolé.",
    "associees": [
     "modules",
     "boite_jonction",
@@ -238,7 +238,7 @@
    "qte": "1 maître + 1 carte par module",
    "position": "Dans le pack, à l'avant (maître) et sur chaque module (cartes)",
    "canal": "Réseau constructeur, neuf ou en échange standard ; programmation au diagnostic du constructeur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Programmation et apprentissage au diagnostic du constructeur. Le calculateur conserve l'état de santé de la batterie.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Programmation et apprentissage au diagnostic du constructeur. Le calculateur conserve l'état de santé de la batterie.",
    "associees": [
     "modules",
     "boite_jonction"
@@ -289,7 +289,7 @@
    "qte": "12",
    "position": "Sur la plaque de refroidissement, en deux rangées",
    "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Remplacement par module seulement dans les centres agréés ; équilibrage des tensions avant remontage. Impossible sur un pack sans modules (« cell-to-pack »).",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Remplacement par module seulement dans les centres agréés ; équilibrage des tensions avant remontage. Impossible sur un pack sans modules (« cell-to-pack »).",
    "associees": [
     "cellules",
     "bms",
@@ -322,7 +322,7 @@
    "precision": "Cellules lithium-ion prismatiques de 3,6 à 3,7 V nominal, 12 en série par module ici",
    "qte": "12 par module",
    "position": "Dans chaque module",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ne se remplacent pas à l'unité en atelier ; une cellule défaillante entraîne le remplacement du module ou du pack.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Ne se remplacent pas à l'unité en atelier ; une cellule défaillante entraîne le remplacement du module ou du pack.",
    "associees": [
     "modules"
    ],
@@ -351,7 +351,7 @@
    "qte": "1",
    "position": "Dans le pack, près de la boîte de jonction",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. À remplacer après tout déclenchement (choc avec airbags) ; vis neuves et enregistrement de la pièce selon le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). À remplacer après tout déclenchement (choc avec airbags) ; vis neuves et enregistrement de la pièce selon le constructeur.",
    "associees": [
     "boite_jonction"
    ],
@@ -383,7 +383,7 @@
    "qte": "1",
    "position": "Dans le pack, à l'avant (accessible pour une dépose d'un bloc)",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Pièce la plus souvent remplacée du pack (contacteurs collés, défaut de précharge) ; disponibilité des éléments seuls variable selon le constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Pièce la plus souvent remplacée du pack (contacteurs collés, défaut de précharge) ; disponibilité des éléments seuls variable selon le constructeur.",
    "associees": [
     "pyrofusible",
     "bms",
@@ -467,7 +467,7 @@
    "qte": "1",
    "position": "Face avant du pack, puis sous le plancher vers le compartiment avant",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Ne pas lever le véhicule sous la zone avant du pack, où passent les câbles. Remplacer le câble plutôt que de le réparer hors procédure du constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Ne pas lever le véhicule sous la zone avant du pack, où passent les câbles. Remplacer le câble plutôt que de le réparer hors procédure du constructeur.",
    "associees": [
     "boite_jonction",
     "batterie"
@@ -577,7 +577,7 @@
    "qte": "14 périphériques + 3 centrales (ici)",
    "position": "Sous le pack, dans le bas de caisse et les traverses",
    "canal": "Réseau constructeur",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Dépose du pack à la table élévatrice, après vidange et débranchement : il sort par le bas. Vis à usage unique selon constructeur, couple et angle prescrits.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Dépose du pack à la table élévatrice, après vidange et débranchement : il sort par le bas. Vis à usage unique selon constructeur, couple et angle prescrits.",
    "associees": [
     "batterie"
    ],
@@ -641,7 +641,7 @@
    "qte": "1",
    "position": "Sous le plancher, des roues avant à l'essieu arrière",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Diagnostic de l'état de santé avant toute décision ; passeport batterie à partir de 2027. Pack endommagé : stockage en zone isolée, risque de réinflammation.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Diagnostic de l'état de santé avant toute décision ; passeport batterie à partir de 2027. Pack endommagé : stockage en zone isolée, risque de réinflammation.",
    "associees": [
     "couvercle",
     "modules",
@@ -663,7 +663,7 @@
    ],
    "selon": {
     "hybride": {
-     "precision": "Pack complet : 1 à 2 kWh pour un hybride non rechargeable, 13 à 21 kWh pour un rechargeable, sous 200 à 360 V ; vendu complet, neuf ou reconditionné. Représenté : un grand pack de voiture électrique, au même principe de montage"
+     "precision": "Pack complet : 1 à 2 kWh pour un hybride non rechargeable, 10 à 20 kWh le plus souvent pour un rechargeable, jusqu'à 26 kWh environ, sous 200 à 360 V ; vendu complet, neuf ou reconditionné. Représenté : un grand pack de voiture électrique, au même principe de montage"
     }
    }
   }

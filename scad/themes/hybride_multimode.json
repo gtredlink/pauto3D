@@ -762,7 +762,7 @@
    "precision": "Toujours engrenée avec le moteur thermique : elle produit le courant, règle le régime du moteur et le lance. Son arbre plein passe dans l'arbre creux de la machine de traction. Ordre de grandeur : une centaine de kW sur une berline. Représentée : une bobine par dent, multiplication 2 entre moteur et génératrice ; sur d'autres modèles, les deux machines sont sur des axes séparés",
    "qte": "1",
    "position": "En bout de transmission, sur le même axe que la machine de traction",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne se lance plus : lire les défauts, contrôler la batterie de traction, le capteur de position et l'isolement des trois phases avant de condamner la transmission. Présence d'un démarreur 12 V séparé : à vérifier dans la documentation du constructeur. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Moteur thermique qui ne se lance plus : lire les défauts, contrôler la batterie de traction, le capteur de position et l'isolement des trois phases avant de condamner la transmission. Présence d'un démarreur 12 V séparé : à vérifier dans la documentation du constructeur. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
    "associees": [
     "traction",
     "cables",
@@ -875,7 +875,7 @@
    "precision": "Toujours engrenée avec les roues : elle entraîne la voiture dans presque tous les cas et freine en rechargeant la batterie. Marche arrière : elle tourne à l'envers, sans pignon inverseur. Ordre de grandeur sur une berline : 124 à 135 kW et 307 à 315 Nm, jusqu'à 12 500 tr/min environ. Démultiplication représentée : 2,45, puis 3,42 au pont. Stator à 48 encoches et bobinage en épingles, rotor à 8 pôles",
    "qte": "1",
    "position": "Entre les pignons et la génératrice, sur un arbre creux",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Le plus souvent, c'est la transmission qui est échangée.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Le plus souvent, c'est la transmission qui est échangée.",
    "associees": [
     "generatrice",
     "pignons",
@@ -1087,7 +1087,7 @@
    "qte": "1",
    "position": "Compartiment moteur, côté gauche du moteur thermique",
    "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage de l'embrayage et des capteurs de position au diagnostic si le constructeur le demande.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Avant d'échanger : lire les défauts, contrôler l'huile, les câbles de phases, l'amortisseur et l'onduleur. Référence à relever au numéro de châssis. Après la pose : huile neuve au niveau, purge du circuit de refroidissement, apprentissage de l'embrayage et des capteurs de position au diagnostic si le constructeur le demande.",
    "associees": [
     "generatrice",
     "traction",
@@ -1399,7 +1399,7 @@
    "qte": "2 jeux de 3 phases",
    "position": "Du dessus de la transmission à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1VL, B2VL ou BCL selon NF C18-550), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
    "associees": [
     "generatrice",
     "traction"

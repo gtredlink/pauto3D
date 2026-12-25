@@ -226,7 +226,7 @@
    "precision": "Lève un côté ou un essieu du véhicule. La tige du vérin pousse la noix du bras ; le bras tourne autour de son axe et la biellette garde la sellette horizontale. Les roulettes ne sont pas un détail : le cric avance sous la charge pendant que le bras décrit son arc. Ordre de grandeur en 2 à 3 t : 75 à 145 mm au plus bas, 330 à 515 mm au plus haut, 11 à 40 kg. Norme des crics mobiles : EN 1494. Modèle représenté : 3 t, à mi-course",
    "qte": "1 par poste sans pont",
    "position": "Sol dur, plat et propre, sous le point de levage du constructeur",
-   "conseil": "Ne jamais passer sous un véhicule tenu par un cric seul : le cric lève, les chandelles soutiennent. Avant de lever : poids sous la capacité, roues opposées calées, cric libre de rouler. À contrôler : châssis ou bras déformé, soudures, axes et circlips, ressorts de rappel, fuite d'huile. En entreprise, vérification générale périodique tous les 12 mois (arrêté du 1er mars 2004), résultat consigné. Un cric qui redescend en charge est mis hors service.",
+   "conseil": "Ne jamais passer sous un véhicule tenu par un cric seul : le cric lève, les chandelles soutiennent. Avant de lever : poids sous la capacité, roues opposées calées, cric libre de rouler. À contrôler : châssis ou bras déformé, soudures, axes et circlips, ressorts de rappel, fuite d'huile. En entreprise, vérification générale périodique tous les 12 mois, tous les 6 mois si le cric change de site d'utilisation, par exemple en dépannage (arrêté du 1er mars 2004), résultat consigné. Un cric qui redescend en charge est mis hors service.",
    "associees": [
     "groupe_hydraulique",
     "clapets_joints",
@@ -1825,7 +1825,7 @@
    "precision": "Dépose et repose un moteur ou une boîte par le haut. Représentée à l'échelle 1/3. La capacité tombe quand on allonge la flèche : sur un modèle de 1 t, 1 000, 750, 500 puis 250 kg de la position la plus courte à la plus longue, soit 855 à 1 130 mm. Crochet à 1,9 à 2,5 m au plus haut selon le modèle. Les pieds se relèvent pour le rangement",
    "qte": "1 par atelier",
    "position": "Sur sol plat, pieds glissés sous l'avant du véhicule",
-   "conseil": "Lire la charge admise à la position réelle de la flèche, pas la plaque « 1 t ». Broches de flèche et de pieds engagées, linguet du crochet fermé, élingue ou chaîne marquée de sa charge. Déplacer la charge au plus bas, sans à-coup ; personne dessous. Vérification générale périodique tous les 12 mois, y compris élingues et chaînes ; l'INRS conseille cette périodicité. Huile du vérin : environ 30 cSt à 40 °C, niveau contrôlé tige rentrée.",
+   "conseil": "Lire la charge admise à la position réelle de la flèche, pas la plaque « 1 t ». Broches de flèche et de pieds engagées, linguet du crochet fermé, élingue ou chaîne marquée de sa charge. Déplacer la charge au plus bas, sans à-coup ; personne dessous. Vérification générale périodique tous les 12 mois, y compris élingues et chaînes : c'est une obligation (arrêté du 1er mars 2004), pas un simple conseil. Huile du vérin : environ 30 cSt à 40 °C, niveau contrôlé tige rentrée.",
    "associees": [
     "traverse_moteur",
     "verin_fosse"
