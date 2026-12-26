@@ -1,0 +1,3221 @@
+{
+ "id": "peinture_produits",
+ "titre": "Peinture : produits et matériel",
+ "scad": "peinture_produits.scad",
+ "camera": [
+  0.93,
+  0.06,
+  0.4
+ ],
+ "materiaux": {
+  "peinture_produits_fer": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "peinture_produits_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.95,
+   "roughness": 0.28
+  },
+  "peinture_produits_inox": {
+   "color": [
+    0.56,
+    0.58,
+    0.6
+   ],
+   "metalness": 0.75,
+   "roughness": 0.36
+  },
+  "peinture_produits_inox_fond": {
+   "color": [
+    0.34,
+    0.36,
+    0.385
+   ],
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "peinture_produits_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 0.6,
+   "roughness": 0.38
+  },
+  "peinture_produits_blanc": {
+   "color": [
+    0.9,
+    0.91,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_gris_clair": {
+   "color": [
+    0.66,
+    0.68,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_gris": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_produits_gris_fonce": {
+   "color": [
+    0.1,
+    0.105,
+    0.115
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_noir": {
+   "color": [
+    0.03,
+    0.032,
+    0.036
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_caoutchouc": {
+   "color": [
+    0.13,
+    0.15,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "peinture_produits_plastique": {
+   "color": [
+    0.84,
+    0.85,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "peinture_produits_rouge": {
+   "color": [
+    0.6,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_ligne": {
+   "color": [
+    0.42,
+    0.45,
+    0.48
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_produits_danger": {
+   "color": [
+    0.72,
+    0.02,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "peinture_produits_encre": {
+   "color": [
+    0.03,
+    0.035,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_e_ocre": {
+   "color": [
+    0.46,
+    0.13,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_gris": {
+   "color": [
+    0.16,
+    0.18,
+    0.21
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_vert": {
+   "color": [
+    0.03,
+    0.27,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_or": {
+   "color": [
+    0.78,
+    0.4,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_rouge": {
+   "color": [
+    0.6,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_bleu": {
+   "color": [
+    0.02,
+    0.13,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_e_violet": {
+   "color": [
+    0.24,
+    0.05,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_ocre": {
+   "color": [
+    0.42,
+    0.13,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "peinture_produits_appret": {
+   "color": [
+    0.4,
+    0.42,
+    0.44
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "peinture_produits_incolore": {
+   "color": [
+    0.8,
+    0.82,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.1
+  },
+  "peinture_produits_solvant": {
+   "color": [
+    0.75,
+    0.8,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.08
+  },
+  "peinture_produits_vernis": {
+   "color": [
+    0.95,
+    0.74,
+    0.34
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "opacity": 0.62
+  },
+  "peinture_produits_durcisseur": {
+   "color": [
+    0.95,
+    0.5,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "opacity": 0.7
+  },
+  "peinture_produits_verre": {
+   "color": [
+    0.8,
+    0.88,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "opacity": 0.3
+  },
+  "peinture_produits_godet": {
+   "color": [
+    0.86,
+    0.92,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.34
+  },
+  "peinture_produits_bleu": {
+   "color": [
+    0.012,
+    0.06,
+    0.36
+   ],
+   "metalness": 0.25,
+   "roughness": 0.25
+  },
+  "peinture_produits_bleu_v": {
+   "color": [
+    0.02,
+    0.11,
+    0.44
+   ],
+   "metalness": 0.25,
+   "roughness": 0.25
+  },
+  "peinture_produits_bleu_g": {
+   "color": [
+    0.012,
+    0.04,
+    0.21
+   ],
+   "metalness": 0.25,
+   "roughness": 0.25
+  },
+  "peinture_produits_violet": {
+   "color": [
+    0.18,
+    0.02,
+    0.28
+   ],
+   "metalness": 0.25,
+   "roughness": 0.25
+  },
+  "peinture_produits_nacre": {
+   "color": [
+    0.85,
+    0.86,
+    0.84
+   ],
+   "metalness": 0.1,
+   "roughness": 0.2
+  },
+  "peinture_produits_rouge_t": {
+   "color": [
+    0.5,
+    0.01,
+    0.02
+   ],
+   "metalness": 0.2,
+   "roughness": 0.25
+  },
+  "peinture_produits_argent": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.7,
+   "roughness": 0.3
+  },
+  "peinture_produits_bleu_clair": {
+   "color": [
+    0.07,
+    0.26,
+    0.52
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "peinture_produits_ambre": {
+   "color": [
+    0.76,
+    0.5,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "peinture_produits_tissu": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "peinture_produits_boite": {
+   "color": [
+    0.88,
+    0.9,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_produits_marron": {
+   "color": [
+    0.17,
+    0.055,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_produits_visiere": {
+   "color": [
+    0.72,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.35
+  },
+  "peinture_produits_orange": {
+   "color": [
+    0.85,
+    0.16,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_produits_abr_1": {
+   "color": [
+    0.1,
+    0.2,
+    0.34
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_abr_2": {
+   "color": [
+    0.16,
+    0.3,
+    0.4
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_abr_3": {
+   "color": [
+    0.42,
+    0.2,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_abr_4": {
+   "color": [
+    0.5,
+    0.1,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_feutre_rouge": {
+   "color": [
+    0.3,
+    0.035,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 1.0
+  },
+  "peinture_produits_feutre_gris": {
+   "color": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 1.0
+  },
+  "peinture_produits_crepe": {
+   "color": [
+    0.8,
+    0.62,
+    0.26
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "peinture_produits_filet": {
+   "color": [
+    0.05,
+    0.2,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "peinture_produits_carton": {
+   "color": [
+    0.42,
+    0.28,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "peinture_produits_film": {
+   "color": [
+    0.55,
+    0.7,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "peinture_produits_film_clair": {
+   "color": [
+    0.7,
+    0.84,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.45
+  },
+  "peinture_produits_mousse": {
+   "color": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_mousse_o": {
+   "color": [
+    0.82,
+    0.3,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "peinture_produits_pate": {
+   "color": [
+    0.8,
+    0.82,
+    0.84
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_ecran": {
+   "color": [
+    0.02,
+    0.05,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "peinture_produits_chiffres": {
+   "color": [
+    0.35,
+    0.85,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_produits_papier": {
+   "color": [
+    0.9,
+    0.88,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "peinture_produits_tamis": {
+   "color": [
+    0.15,
+    0.3,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "peinture_produits_poils": {
+   "color": [
+    0.1,
+    0.06,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "peinture_produits_panneau": {
+   "color": [
+    0.84,
+    0.86,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "peinture_produits_gris_panneau": {
+   "color": [
+    0.3,
+    0.36,
+    0.44
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_produits_vitre_panneau": {
+   "color": [
+    0.68,
+    0.8,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.2
+  }
+ },
+ "pieces": [
+  {
+   "id": "protection_peintre",
+   "num": 1,
+   "libelle": "Protection du peintre : masque, combinaison, gants, lunettes",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Demi-masque à cartouches de type A et filtre à particules",
+    "Appareil isolant à adduction d'air (peintures à deux composants)",
+    "Combinaison à capuche, antistatique",
+    "Gants nitrile",
+    "Lunettes-masque"
+   ],
+   "precision": "À mettre avant d'ouvrir un pot. La cartouche de type A, à bague marron, retient les vapeurs de solvant ; le filtre à particules arrête le brouillard. La combinaison garde aussi la poussière des habits loin de la peinture. Combinaison représentée au tiers de sa taille",
+   "qte": "1 tenue par personne ; cartouches par paire",
+   "position": "Visage, corps et mains du peintre",
+   "conseil": "ISOCYANATES : les durcisseurs et les bombes 2K en contiennent. Ils peuvent rendre allergique pour toujours et donner un asthme. Un masque à cartouches ne suffit pas pour les pulvériser : une cartouche se sature et la fuite ne se sent pas. Il faut un masque isolant à adduction d'air, en cabine ventilée, gardé jusqu'à la fin de la purge. FORMATION obligatoire avant tout usage professionnel d'un produit à 0,1 % ou plus de diisocyanates, à renouveler tous les cinq ans. PREMIERS SECOURS : peau, ôter les vêtements souillés et laver à grande eau ; yeux, rincer au moins 15 minutes, paupières ouvertes ; gêne à respirer, sortir la personne à l'air libre et appeler les secours. Garder l'emballage. Barbe : le masque n'est plus étanche. Voir la vue Vêtements de travail et protection.",
+   "associees": [
+    "vernis_durcisseur",
+    "bombes"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_masque_m_jupe();",
+     "mat": "peinture_produits_caoutchouc",
+     "explode": [
+      26.0,
+      0.0,
+      0.0
+     ],
+     "label": "Demi-masque à cartouches"
+    },
+    {
+     "call": "pp_masque_m_soupape();",
+     "mat": "peinture_produits_gris",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Soupape d'expiration"
+    },
+    {
+     "call": "pp_masque_m_soupape_grille();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Soupape d'expiration"
+    },
+    {
+     "call": "pp_masque_m_cartouche_d();",
+     "mat": "peinture_produits_gris_clair",
+     "explode": [
+      43.0,
+      29.2,
+      3.4
+     ],
+     "label": "Cartouche antigaz"
+    },
+    {
+     "call": "pp_masque_m_couleur_d();",
+     "mat": "peinture_produits_marron",
+     "explode": [
+      43.0,
+      29.2,
+      3.4
+     ],
+     "label": "Bague de couleur : type A, marron"
+    },
+    {
+     "call": "pp_masque_m_prefiltre_d();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      60.0,
+      58.5,
+      6.8
+     ],
+     "label": "Filtre à particules"
+    },
+    {
+     "call": "pp_masque_m_couvercle_d();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      74.0,
+      82.6,
+      9.6
+     ],
+     "label": "Couvercle du filtre"
+    },
+    {
+     "call": "pp_masque_m_cartouche_g();",
+     "mat": "peinture_produits_gris_clair",
+     "explode": [
+      43.0,
+      -29.2,
+      3.4
+     ],
+     "label": "Cartouche antigaz"
+    },
+    {
+     "call": "pp_masque_m_couleur_g();",
+     "mat": "peinture_produits_marron",
+     "explode": [
+      43.0,
+      -29.2,
+      3.4
+     ],
+     "label": "Bague de couleur : type A, marron"
+    },
+    {
+     "call": "pp_masque_m_prefiltre_g();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      60.0,
+      -58.5,
+      6.8
+     ],
+     "label": "Filtre à particules"
+    },
+    {
+     "call": "pp_masque_m_couvercle_g();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      74.0,
+      -82.6,
+      9.6
+     ],
+     "label": "Couvercle du filtre"
+    },
+    {
+     "call": "pp_masque_m_sangles();",
+     "mat": "peinture_produits_gris",
+     "explode": [
+      26.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangles de tête"
+    },
+    {
+     "call": "pp_masque_m_calotte();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      26.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangles de tête"
+    },
+    {
+     "call": "pp_lunettes_l_verre();",
+     "mat": "peinture_produits_visiere",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "pp_lunettes_l_monture();",
+     "mat": "peinture_produits_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "pp_lunettes_l_branches();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "pp_gants_g_boite();",
+     "mat": "peinture_produits_boite",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gants nitrile"
+    },
+    {
+     "call": "pp_gants_g_bandeau();",
+     "mat": "peinture_produits_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gants nitrile"
+    },
+    {
+     "call": "pp_combinaison_combinaison();",
+     "mat": "peinture_produits_tissu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Combinaison à capuche"
+    },
+    {
+     "call": "pp_combinaison_combi_fermeture();",
+     "mat": "peinture_produits_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Combinaison à capuche"
+    },
+    {
+     "call": "pp_combinaison_combi_elastiques();",
+     "mat": "peinture_produits_bleu_clair",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Combinaison à capuche"
+    }
+   ],
+   "ancre": [
+    168,
+    -662,
+    77
+   ]
+  },
+  {
+   "id": "degraissant",
+   "num": 2,
+   "libelle": "Dégraissant, chiffons et tampon collant",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Dégraissant à base de solvant",
+    "Dégraissant à base d'eau",
+    "Dégraissant antistatique pour plastique",
+    "Chiffons d'essuyage non pelucheux",
+    "Tampon collant, contre la poussière"
+   ],
+   "precision": "Le dégraissant enlève graisse, cire et silicone, cause de cratères dans la peinture. Le tampon collant ramasse la dernière poussière, juste avant de peindre. Modèle représenté : pulvérisateur de 500 ml",
+   "qte": "2 chiffons propres par passage",
+   "position": "Avant le ponçage, après le ponçage et avant chaque peinture",
+   "conseil": "Deux chiffons : un pour étaler le produit, un propre et sec pour l'essuyer avant qu'il sèche. Dégraisser avant de poncer, sinon le papier enfonce la graisse. Passer le tampon collant sans appuyer. Refermer son sachet. INCENDIE : beaucoup de dégraissants s'enflamment et le frottement crée de l'électricité statique. Ventiler, pas de flamme ni d'étincelle, vêtements et chaussures antistatiques. Chiffons souillés dans une poubelle métallique fermée, vidée chaque soir : ce sont des déchets dangereux.",
+   "associees": [
+    "abrasifs_matage",
+    "appret_primaire"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_degraissant_corps();",
+     "mat": "peinture_produits_plastique",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_degraissant_tete();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Tête de pulvérisation"
+    },
+    {
+     "call": "pp_degraissant_levier();",
+     "mat": "peinture_produits_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Tête de pulvérisation"
+    },
+    {
+     "call": "pp_degraissant_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_degraissant_bande();",
+     "mat": "peinture_produits_e_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_degraissant_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_degraissant_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_degraissant_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Dégraissant en pulvérisateur"
+    },
+    {
+     "call": "pp_chiffons_chiffon_0();",
+     "mat": "peinture_produits_bleu_clair",
+     "explode": [
+      10.0,
+      0.0,
+      0.0
+     ],
+     "label": "Chiffons d'essuyage non pelucheux"
+    },
+    {
+     "call": "pp_chiffons_chiffon_1();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      10.0,
+      0.0,
+      16.0
+     ],
+     "label": "Chiffons d'essuyage non pelucheux"
+    },
+    {
+     "call": "pp_chiffons_chiffon_2();",
+     "mat": "peinture_produits_bleu_clair",
+     "explode": [
+      10.0,
+      0.0,
+      32.0
+     ],
+     "label": "Chiffons d'essuyage non pelucheux"
+    },
+    {
+     "call": "pp_chiffons_chiffon_3();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      10.0,
+      0.0,
+      48.0
+     ],
+     "label": "Chiffons d'essuyage non pelucheux"
+    },
+    {
+     "call": "pp_tampon_tampon();",
+     "mat": "peinture_produits_ambre",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tampon collant"
+    }
+   ],
+   "ancre": [
+    -10,
+    -323,
+    131
+   ]
+  },
+  {
+   "id": "abrasifs_matage",
+   "num": 3,
+   "libelle": "Disques abrasifs et feutres de matage",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Disques à trous, du dégrossissage à la finition",
+    "Papier à l'eau",
+    "Feutre de matage rouge, fin",
+    "Feutre de matage gris, très fin",
+    "Pâte ou gel de matage"
+   ],
+   "precision": "L'apprêt et la peinture tiennent sur une surface dépolie. Le disque aplanit ; le feutre, souple, matit les creux, les bords et les raccords. Plus le chiffre du grain est grand, plus l'abrasif est fin. Grains courants sur l'apprêt avant la base : P400 à P500",
+   "qte": "Un jeu de grains par réparation",
+   "position": "Préparation de surface, puis reprise entre les couches",
+   "conseil": "Lire le grain sur la fiche technique du produit qui vient ensuite : trop gros, les rayures se voient ; trop fin, la peinture tient mal. Ne pas percer une arête. Zone brillante oubliée : la peinture s'y décolle. Dépoussiérer à l'aspirateur, puis dégraisser. Masque filtrant P3, lunettes et gants. Ponceuse, cales et mastic : voir la vue Carrosserie et vitrage. Ordre des grains et des couches : voir la vue Peinture : couches et réparation.",
+   "associees": [
+    "degraissant",
+    "appret_primaire"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_disques_disque_3();",
+     "mat": "peinture_produits_abr_1",
+     "explode": [
+      30.0,
+      0.0,
+      102.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_velours_3();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      102.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_velours_2();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      68.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_disque_2();",
+     "mat": "peinture_produits_abr_2",
+     "explode": [
+      30.0,
+      0.0,
+      68.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_velours_1();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      34.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_disque_1();",
+     "mat": "peinture_produits_abr_3",
+     "explode": [
+      30.0,
+      0.0,
+      34.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_velours_0();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_disques_disque_0();",
+     "mat": "peinture_produits_abr_4",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs, du grain moyen au grain fin"
+    },
+    {
+     "call": "pp_feutres_feutre_1();",
+     "mat": "peinture_produits_feutre_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Feutres de matage, fin et très fin"
+    },
+    {
+     "call": "pp_feutres_feutre_2();",
+     "mat": "peinture_produits_feutre_gris",
+     "explode": [
+      0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Feutres de matage, fin et très fin"
+    }
+   ],
+   "ancre": [
+    219,
+    -278,
+    10
+   ]
+  },
+  {
+   "id": "masquage",
+   "num": 4,
+   "libelle": "Rubans, film et mousse de masquage",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Ruban de masquage en plusieurs largeurs",
+    "Ruban fin pour limite nette ou courbe",
+    "Film de masquage",
+    "Papier de masquage",
+    "Mousse de feuillure"
+   ],
+   "precision": "Protègent ce qui ne se peint pas. Le ruban tient le film ou le papier. La mousse, collée dans une feuillure de porte, de capot ou de coffre, bouche l'ouverture et évite une marche de peinture",
+   "qte": "Selon la réparation",
+   "position": "Autour de la zone à peindre, joints, vitres et feuillures",
+   "conseil": "Coller sur une surface propre et sèche. Appuyer sur le bord du ruban, c'est lui qui fait la limite. Mousse : la poser sans l'étirer, surtout dans les angles. Choisir un ruban et une colle prévus pour la température de séchage. Retirer lentement, rabattu sur lui-même, dès que la fiche de la peinture le permet : un ruban oublié laisse sa colle. Masquer aussi les capteurs et les caméras. Un ruban de bureau ou d'emballage ne convient pas.",
+   "associees": [
+    "degraissant",
+    "base_eau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_rubans_ruban_0();",
+     "mat": "peinture_produits_crepe",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pp_rubans_mandrin_0();",
+     "mat": "peinture_produits_carton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pp_rubans_ruban_1();",
+     "mat": "peinture_produits_crepe",
+     "explode": [
+      0.0,
+      0.0,
+      36.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pp_rubans_mandrin_1();",
+     "mat": "peinture_produits_carton",
+     "explode": [
+      0.0,
+      0.0,
+      36.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pp_rubans_ruban_2();",
+     "mat": "peinture_produits_filet",
+     "explode": [
+      0.0,
+      0.0,
+      72.0
+     ],
+     "label": "Ruban fin pour limite nette"
+    },
+    {
+     "call": "pp_rubans_mandrin_2();",
+     "mat": "peinture_produits_carton",
+     "explode": [
+      0.0,
+      0.0,
+      72.0
+     ],
+     "label": "Ruban fin pour limite nette"
+    },
+    {
+     "call": "pp_film_film();",
+     "mat": "peinture_produits_film",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Film de masquage"
+    },
+    {
+     "call": "pp_film_film_mandrin();",
+     "mat": "peinture_produits_carton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Film de masquage"
+    },
+    {
+     "call": "pp_film_nappe();",
+     "mat": "peinture_produits_film_clair",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Film de masquage"
+    },
+    {
+     "call": "pp_mousse_boudin();",
+     "mat": "peinture_produits_mousse",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mousse de feuillure"
+    }
+   ],
+   "ancre": [
+    39,
+    -58,
+    48
+   ]
+  },
+  {
+   "id": "appret_primaire",
+   "num": 5,
+   "libelle": "Primaire anticorrosion et apprêt garnissant",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Primaire époxy à deux composants",
+    "Primaire réactif (phosphatant)",
+    "Apprêt garnissant à deux composants, à poncer",
+    "Apprêt sans ponçage (mouillé sur mouillé)",
+    "Gris clair, gris foncé, blanc ou noir selon la teinte"
+   ],
+   "precision": "Le primaire protège le métal nu de la rouille et fait tenir la suite. L'apprêt garnissant remplit les fines rayures et se ponce. Son gris peut aider la teinte à couvrir. Après mélange, un apprêt à deux composants s'emploie souvent en 1 à 2 heures à 20 °C",
+   "qte": "Selon la surface",
+   "position": "Sur la tôle nue et le mastic, avant la teinte",
+   "conseil": "UN SEUL SYSTÈME : primaire, apprêt, base, vernis, durcisseurs et diluants se choisissent ensemble, sur les fiches techniques d'un même fabricant. Un mélange improvisé peut cloquer, friser ou ne pas durcir. Remuer le fond du pot avant de verser. Respecter le temps entre deux couches. Aluminium et acier galvanisé : vérifier que le produit est prévu pour. L'apprêt à deux composants contient souvent des isocyanates : même protection que pour le vernis. Limite européenne de solvants : 540 g/L pour un apprêt prêt à l'emploi.",
+   "associees": [
+    "abrasifs_matage",
+    "base_eau",
+    "primaire_plastique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_appret_a_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_primaire_p_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_liquide();",
+     "mat": "peinture_produits_ocre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_couvercle();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "pp_primaire_p_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_bande();",
+     "mat": "peinture_produits_e_ocre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_primaire_p_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire anticorrosion"
+    },
+    {
+     "call": "pp_appret_a_liquide();",
+     "mat": "peinture_produits_appret",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_couvercle();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      86.0
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "pp_appret_a_anse();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_bande();",
+     "mat": "peinture_produits_e_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    },
+    {
+     "call": "pp_appret_a_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Apprêt garnissant"
+    }
+   ],
+   "ancre": [
+    -85,
+    -76,
+    261
+   ]
+  },
+  {
+   "id": "primaire_plastique",
+   "num": 6,
+   "libelle": "Primaire d'adhérence pour plastique",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Incolore à un composant, en pot ou en aérosol",
+    "À deux composants, teinté",
+    "Additif d'assouplissement pour l'apprêt et le vernis"
+   ],
+   "precision": "Couche très mince qui fait tenir la peinture sur un pare-chocs, une baguette ou une coque de rétroviseur en plastique nu",
+   "qte": "1 couche mince",
+   "position": "Pièces en plastique non peintes",
+   "conseil": "Lire le repère du plastique au dos de la pièce : un primaire n'est pas prévu pour tous. Le polyéthylène pur ne se peint pas. Bien laver : le produit de démoulage reste en surface. Matir au feutre, dégraisser au produit antistatique, laisser sécher, puis appliquer. Pare-chocs neuf déjà apprêté : pas de primaire, un matage suffit en général. Ni primaire ni apprêt en plus devant un radar sans l'accord du constructeur : l'épaisseur peut fausser sa mesure.",
+   "associees": [
+    "degraissant",
+    "appret_primaire"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_plastique_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_liquide();",
+     "mat": "peinture_produits_incolore",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_couvercle();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "pp_plastique_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_bande();",
+     "mat": "peinture_produits_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    },
+    {
+     "call": "pp_plastique_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Primaire d'adhérence"
+    }
+   ],
+   "ancre": [
+    -131,
+    -222,
+    197
+   ]
+  },
+  {
+   "id": "code_couleur",
+   "num": 7,
+   "libelle": "Étiquette du code couleur",
+   "vendable": false,
+   "precision": "Le code de la teinte d'origine est imprimé sur une étiquette ou une plaque du véhicule. Emplacements usuels, montrés sur le panneau : montant de porte, coffre, compartiment moteur, tablier. Le code désigne une couleur ; il ne dit pas quelle variante a reçu ce véhicule",
+   "qte": "1 par véhicule",
+   "position": "Souvent sur le montant d'une porte avant ; sinon coffre, compartiment moteur ou tablier",
+   "conseil": "Photographier l'étiquette avant de commander. Ne pas confondre le code de la peinture avec celui de la garniture. Étiquette absente ou élément déjà repeint : demander la teinte au réseau constructeur avec le numéro d'identification du véhicule. Certaines teintes demandent trois couches : le vendeur le voit d'après le code.",
+   "associees": [
+    "nuancier",
+    "retouche"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_code_etiquette();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_panneau();",
+     "mat": "peinture_produits_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_caisse();",
+     "mat": "peinture_produits_gris_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_vitres();",
+     "mat": "peinture_produits_vitre_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_roues();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_traits();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    },
+    {
+     "call": "pp_code_points();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : où lire le code couleur"
+    }
+   ],
+   "ancre": [
+    -256,
+    379,
+    466
+   ]
+  },
+  {
+   "id": "nuancier",
+   "num": 8,
+   "libelle": "Nuancier et plaquettes de contrôle",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Nuancier en éventail, par constructeur",
+    "Plaquettes de contrôle en métal ou en carton",
+    "Appareil de lecture de teinte (spectrophotomètre)",
+    "Lampe de contrôle de teinte"
+   ],
+   "precision": "Un même code existe en plusieurs variantes, plus claires, plus foncées ou d'un autre reflet. Le nuancier aide à choisir la formule ; la plaquette peinte dit si elle est juste. À l'éclaté : trois variantes d'une même teinte",
+   "qte": "1 plaquette par essai",
+   "position": "Contre la carrosserie propre, près de la zone à peindre",
+   "conseil": "TIRER UNE PLAQUETTE AVANT DE PEINDRE : même pistolet, même pression, même nombre de couches que sur la voiture, puis vernis. Comparer une fois sèche, à la lumière du jour, de face et de biais. Sur une teinte métallisée ou nacrée, c'est de biais que l'écart se voit. Nettoyer et lustrer la zone de comparaison. Un petit écart se cache par un raccord fondu sur l'élément voisin : voir la vue Peinture : couches et réparation. Garder la plaquette avec la formule.",
+   "associees": [
+    "code_couleur",
+    "base_eau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_nuancier_lames();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_bleu();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_bleu_v();",
+     "mat": "peinture_produits_bleu_v",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_bleu_g();",
+     "mat": "peinture_produits_bleu_g",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_violet();",
+     "mat": "peinture_produits_violet",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_nacre();",
+     "mat": "peinture_produits_nacre",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_rouge_t();",
+     "mat": "peinture_produits_rouge_t",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_past_argent();",
+     "mat": "peinture_produits_argent",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_nuancier_rivet();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nuancier"
+    },
+    {
+     "call": "pp_plaquettes_plq_0();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_t0();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      30.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_n0();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      30.0,
+      -27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_1();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_t1();",
+     "mat": "peinture_produits_bleu_v",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_n1();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_2();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_t2();",
+     "mat": "peinture_produits_bleu_g",
+     "explode": [
+      30.0,
+      27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    },
+    {
+     "call": "pp_plaquettes_plq_n2();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      30.0,
+      27.0,
+      0.0
+     ],
+     "label": "Plaquettes de contrôle : variantes d'une même teinte"
+    }
+   ],
+   "ancre": [
+    278,
+    96,
+    11
+   ]
+  },
+  {
+   "id": "base_eau",
+   "num": 9,
+   "libelle": "Base à l'eau",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Teintes de base à mélanger selon la formule",
+    "Teinte prête à l'emploi au code du véhicule",
+    "Unie, métallisée ou nacrée",
+    "Diluant à l'eau du même système"
+   ],
+   "precision": "Donne la couleur et l'effet, mais ni le brillant ni la résistance : un vernis la recouvre toujours. Plusieurs teintes de base se pèsent selon une formule. Limite européenne de solvants : 420 g/L de produit prêt à l'emploi, eau non comptée",
+   "qte": "Selon la surface et le pouvoir couvrant",
+   "position": "Après l'apprêt poncé, avant le vernis",
+   "conseil": "GEL : une base à l'eau gelée est perdue. La garder au-dessus de 5 °C, au magasin comme pendant le transport. Remuer ou agiter les teintes avant de peser : les pigments se déposent. Diluer avec le produit prévu, pas avec l'eau du robinet. Laisser chaque couche devenir mate avant la suivante. Contrôler la date de péremption. À L'EAU NE VEUT PAS DIRE SANS DANGER : elle contient des solvants, et du brouillard se respire au pistolet. Pistolet et réglages : voir la vue Carrosserie et vitrage.",
+   "associees": [
+    "nuancier",
+    "melange",
+    "vernis_durcisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_base_eau_b2_corps();",
+     "mat": "peinture_produits_plastique",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base violette"
+    },
+    {
+     "call": "pp_base_eau_b1_corps();",
+     "mat": "peinture_produits_plastique",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base bleue"
+    },
+    {
+     "call": "pp_base_eau_b1_liquide();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base bleue"
+    },
+    {
+     "call": "pp_base_eau_b1_bouchon();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Bouchon doseur"
+    },
+    {
+     "call": "pp_base_eau_b1_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base bleue"
+    },
+    {
+     "call": "pp_base_eau_b1_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base bleue"
+    },
+    {
+     "call": "pp_base_eau_b2_liquide();",
+     "mat": "peinture_produits_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base violette"
+    },
+    {
+     "call": "pp_base_eau_b2_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base violette"
+    },
+    {
+     "call": "pp_base_eau_b2_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base violette"
+    },
+    {
+     "call": "pp_base_eau_b3_corps();",
+     "mat": "peinture_produits_plastique",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base blanche"
+    },
+    {
+     "call": "pp_base_eau_b3_liquide();",
+     "mat": "peinture_produits_nacre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base blanche"
+    },
+    {
+     "call": "pp_base_eau_b3_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base blanche"
+    },
+    {
+     "call": "pp_base_eau_b3_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Base blanche"
+    }
+   ],
+   "ancre": [
+    -141,
+    224,
+    211
+   ]
+  },
+  {
+   "id": "vernis_durcisseur",
+   "num": 10,
+   "libelle": "Vernis, durcisseur et diluant",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Vernis brillant à deux composants",
+    "Vernis mat ou satiné",
+    "Vernis résistant aux rayures",
+    "Durcisseur rapide, normal ou lent, selon la température",
+    "Diluant rapide, normal ou lent"
+   ],
+   "precision": "Le vernis donne le brillant et protège la teinte. Il durcit par réaction avec son durcisseur ; le diluant règle seulement la fluidité. Une fois mélangé, il s'épaissit puis prend dans le godet : de 20 minutes à 2 heures 30 à 20 °C selon le produit. Limite européenne de solvants : 420 g/L prêt à l'emploi",
+   "qte": "Rapport de mélange sur la fiche technique",
+   "position": "Dernière couche, sur la base mate et sèche",
+   "conseil": "ISOCYANATES dans le durcisseur : masque isolant à adduction d'air pour pulvériser, gants et lunettes dès le mélange ; voir la fiche Protection du peintre. Toujours le durcisseur du vernis, jamais celui d'une autre gamme. Plus de durcisseur ne fait pas sécher plus vite, il gâche le vernis. Reboucher aussitôt : le durcisseur réagit avec l'humidité de l'air. Ne pas remettre un reste mélangé dans le pot. DÉCHETS : ne pas verser un fond de vernis et de durcisseur dans la poubelle à chiffons, leur réaction chauffe et peut mettre le feu. Emballages, restes et solvants partent chez un collecteur de déchets dangereux. INCENDIE : loin de toute flamme, bidons fermés, sur bac de rétention, en local ventilé.",
+   "associees": [
+    "protection_peintre",
+    "melange",
+    "base_eau"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_vernis_v_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_liquide();",
+     "mat": "peinture_produits_vernis",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_couvercle();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      86.0
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "pp_vernis_v_anse();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_bande();",
+     "mat": "peinture_produits_e_or",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_vernis_v_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vernis"
+    },
+    {
+     "call": "pp_durcisseur_h_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_liquide();",
+     "mat": "peinture_produits_solvant",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_bouchon();",
+     "mat": "peinture_produits_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      62.0
+     ],
+     "label": "Bouchon"
+    },
+    {
+     "call": "pp_durcisseur_h_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_bande();",
+     "mat": "peinture_produits_e_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_durcisseur_h_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durcisseur"
+    },
+    {
+     "call": "pp_diluant_d_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_liquide();",
+     "mat": "peinture_produits_solvant",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_bouchon();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      62.0
+     ],
+     "label": "Bouchon"
+    },
+    {
+     "call": "pp_diluant_d_poignee();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_bande();",
+     "mat": "peinture_produits_e_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    },
+    {
+     "call": "pp_diluant_d_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Diluant"
+    }
+   ],
+   "ancre": [
+    -99,
+    345,
+    247
+   ]
+  },
+  {
+   "id": "melange",
+   "num": 11,
+   "libelle": "Balance, godet gradué, réglette et filtre-cône",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Godet gradué, à usage unique ou lavable",
+    "Réglette de mélange à plusieurs rapports",
+    "Filtre-cône en papier, tamis plus ou moins fin",
+    "Balance électronique",
+    "Couvercle de godet"
+   ],
+   "precision": "La teinte se pèse sur la balance. Vernis, durcisseur et diluant se dosent en volume, au godet ou à la réglette. Un rapport 2:1 veut dire deux volumes de produit pour un de durcisseur ; on trouve aussi 4:1 ou 5:1. Le filtre-cône retient peaux et grumeaux quand on remplit le pistolet",
+   "qte": "1 godet et 1 filtre par mélange",
+   "position": "Laboratoire de peinture, près de la cabine",
+   "conseil": "LIRE LE RAPPORT SUR LA FICHE TECHNIQUE, jamais de mémoire. Ne pas confondre rapport en volume et rapport en poids : les chiffres diffèrent. Suivre une seule colonne de la réglette. Godet propre et vertical, puis bien mélanger, bords compris. Noter l'heure : passé la durée de vie en pot, jeter le mélange même s'il coule encore. Ne pas le rallonger au diluant. Ventilation en marche pendant la pesée, gants et lunettes. Balance de niveau, à l'abri des courants d'air.",
+   "associees": [
+    "base_eau",
+    "vernis_durcisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_dosage_godet_v();",
+     "mat": "peinture_produits_godet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué : vernis et durcisseur"
+    },
+    {
+     "call": "pp_balance_plateau();",
+     "mat": "peinture_produits_inox",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_bati();",
+     "mat": "peinture_produits_gris_clair",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_pieds();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_afficheur();",
+     "mat": "peinture_produits_gris_fonce",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_ecran();",
+     "mat": "peinture_produits_ecran",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_chiffres();",
+     "mat": "peinture_produits_chiffres",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Balance de laboratoire"
+    },
+    {
+     "call": "pp_balance_godet_t();",
+     "mat": "peinture_produits_godet",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Godet gradué : teinte pesée"
+    },
+    {
+     "call": "pp_balance_grad_t();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Godet gradué : teinte pesée"
+    },
+    {
+     "call": "pp_balance_teinte();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      60.0
+     ],
+     "label": "Godet gradué : teinte pesée"
+    },
+    {
+     "call": "pp_dosage_grad_v();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué : vernis et durcisseur"
+    },
+    {
+     "call": "pp_dosage_vernis();",
+     "mat": "peinture_produits_vernis",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué : vernis et durcisseur"
+    },
+    {
+     "call": "pp_dosage_durc();",
+     "mat": "peinture_produits_durcisseur",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué : vernis et durcisseur"
+    },
+    {
+     "call": "pp_dosage_reglette();",
+     "mat": "peinture_produits_alu",
+     "explode": [
+      0.0,
+      0.0,
+      205.0
+     ],
+     "label": "Réglette de mélange"
+    },
+    {
+     "call": "pp_dosage_reglette_traits();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      205.0
+     ],
+     "label": "Réglette de mélange"
+    },
+    {
+     "call": "pp_dosage_godet_f();",
+     "mat": "peinture_produits_godet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué vide"
+    },
+    {
+     "call": "pp_dosage_grad_f();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Godet gradué vide"
+    },
+    {
+     "call": "pp_dosage_filtre();",
+     "mat": "peinture_produits_papier",
+     "explode": [
+      0.0,
+      0.0,
+      96.0
+     ],
+     "label": "Filtre-cône"
+    },
+    {
+     "call": "pp_dosage_tamis();",
+     "mat": "peinture_produits_tamis",
+     "explode": [
+      0.0,
+      0.0,
+      96.0
+     ],
+     "label": "Filtre-cône"
+    }
+   ],
+   "ancre": [
+    33,
+    327,
+    116
+   ]
+  },
+  {
+   "id": "bombes",
+   "num": 12,
+   "libelle": "Bombe de peinture 1K et bombe 2K",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "1K : apprêt, teinte au code, vernis",
+    "2K : vernis, apprêt ou primaire époxy, à durcisseur intégré",
+    "Primaire pour plastique",
+    "Bombe prégazée, remplie à la teinte par le magasin"
+   ],
+   "precision": "La 1K sèche par évaporation : simple, mais son vernis résiste moins aux carburants. La 2K renferme une cartouche de durcisseur : le bouton du fond pousse une aiguille qui la perce, et le vernis durcit pour de bon. Bombe 2K activée : utilisable quelques heures, souvent 5 à 8 h à 20 °C",
+   "qte": "Petite surface : un rétroviseur, un angle de pare-chocs",
+   "position": "Petites réparations, sans pistolet",
+   "conseil": "BOMBE 2K = ISOCYANATES : même danger et même protection qu'un vernis au pistolet, masque à cartouches insuffisant. Dehors ou garage ouvert ne remplacent pas la protection. ORDRE : agiter 1 à 2 minutes, retourner, enfoncer le bouton à fond, agiter de nouveau, essayer sur un carton. Ne l'activer qu'une fois tout prêt : elle ne se garde pas. Couches fines et croisées. Finir tête en bas pour vider le gicleur. INCENDIE : gaz et solvants très inflammables, pas de flamme, pas de soleil, ne pas percer. Bombe non vide : déchet dangereux. Limite européenne de solvants des aérosols : 840 g/L.",
+   "associees": [
+    "protection_peintre",
+    "retouche"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_bombes_k2_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k1_corps();",
+     "mat": "peinture_produits_fer",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_decor();",
+     "mat": "peinture_produits_e_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_valve();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_poussoir();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      36.0
+     ],
+     "label": "Diffuseur"
+    },
+    {
+     "call": "pp_bombes_k1_gicleur();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      36.0
+     ],
+     "label": "Diffuseur"
+    },
+    {
+     "call": "pp_bombes_k1_capuchon();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      88.0
+     ],
+     "label": "Capuchon"
+    },
+    {
+     "call": "pp_bombes_k1_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k1_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bombe 1K"
+    },
+    {
+     "call": "pp_bombes_k2_decor();",
+     "mat": "peinture_produits_e_or",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_valve();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_plongeur();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_poussoir();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      208.0
+     ],
+     "label": "Diffuseur"
+    },
+    {
+     "call": "pp_bombes_k2_gicleur();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      208.0
+     ],
+     "label": "Diffuseur"
+    },
+    {
+     "call": "pp_bombes_k2_capuchon();",
+     "mat": "peinture_produits_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      260.0
+     ],
+     "label": "Capuchon"
+    },
+    {
+     "call": "pp_bombes_k2_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_danger();",
+     "mat": "peinture_produits_danger",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_dessin();",
+     "mat": "peinture_produits_encre",
+     "explode": [
+      0.0,
+      0.0,
+      172.0
+     ],
+     "label": "Bombe 2K"
+    },
+    {
+     "call": "pp_bombes_k2_ampoule();",
+     "mat": "peinture_produits_verre",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Cartouche de durcisseur et aiguille"
+    },
+    {
+     "call": "pp_bombes_k2_durcisseur();",
+     "mat": "peinture_produits_durcisseur",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Cartouche de durcisseur et aiguille"
+    },
+    {
+     "call": "pp_bombes_k2_coupelle();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Cartouche de durcisseur et aiguille"
+    },
+    {
+     "call": "pp_bombes_k2_aiguille();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      0.0,
+      0.0,
+      74.0
+     ],
+     "label": "Cartouche de durcisseur et aiguille"
+    },
+    {
+     "call": "pp_bombes_k2_bouton();",
+     "mat": "peinture_produits_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      30.0
+     ],
+     "label": "Bouton d'activation"
+    },
+    {
+     "call": "pp_bombes_k2_sous();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sous-bouchon"
+    }
+   ],
+   "ancre": [
+    5,
+    639,
+    154
+   ]
+  },
+  {
+   "id": "retouche",
+   "num": 13,
+   "libelle": "Stylo et flacon de retouche",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Flacon à pinceau, au code du véhicule",
+    "Coffret couleur et vernis",
+    "Stylo à pointe",
+    "Apprêt antirouille au pinceau"
+   ],
+   "precision": "Bouche un éclat de gravillon ou une rayure fine avant que la rouille parte. La retouche protège et se voit moins ; de près, elle reste visible. Modèles représentés : flacon de couleur, flacon de vernis et stylo",
+   "qte": "1 jeu par véhicule",
+   "position": "Éclats et rayures, capot, bas de caisse, bords de porte",
+   "conseil": "Vérifier le code couleur, puis essayer sur un endroit caché. Agiter longuement. Zone propre, sèche et dégraissée. Métal visible : ôter la rouille et poser d'abord un apprêt antirouille. Remplir le creux par petites couches, sans déborder, en laissant sécher entre chaque. Vernis en dernier. Rouille qui soulève la peinture autour : la retouche ne suffit plus, il faut reprendre la zone.",
+   "associees": [
+    "code_couleur",
+    "pate_polir"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_retouche_f0_corps();",
+     "mat": "peinture_produits_verre",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flacon de couleur"
+    },
+    {
+     "call": "pp_retouche_f0_liquide();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flacon de couleur"
+    },
+    {
+     "call": "pp_retouche_f0_bouchon();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      30.0,
+      0.0,
+      74.0
+     ],
+     "label": "Bouchon à pinceau"
+    },
+    {
+     "call": "pp_retouche_f0_tige();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      74.0
+     ],
+     "label": "Bouchon à pinceau"
+    },
+    {
+     "call": "pp_retouche_f0_poils();",
+     "mat": "peinture_produits_poils",
+     "explode": [
+      30.0,
+      0.0,
+      74.0
+     ],
+     "label": "Bouchon à pinceau"
+    },
+    {
+     "call": "pp_retouche_f1_corps();",
+     "mat": "peinture_produits_verre",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flacon de vernis"
+    },
+    {
+     "call": "pp_retouche_f1_liquide();",
+     "mat": "peinture_produits_vernis",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Flacon de vernis"
+    },
+    {
+     "call": "pp_retouche_stylo();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Stylo de retouche"
+    },
+    {
+     "call": "pp_retouche_stylo_teinte();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Stylo de retouche"
+    },
+    {
+     "call": "pp_retouche_stylo_pointe();",
+     "mat": "peinture_produits_acier",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Stylo de retouche"
+    },
+    {
+     "call": "pp_retouche_stylo_capuchon();",
+     "mat": "peinture_produits_bleu",
+     "explode": [
+      30.0,
+      46.0,
+      0.0
+     ],
+     "label": "Capuchon du stylo"
+    }
+   ],
+   "ancre": [
+    190,
+    469,
+    43
+   ]
+  },
+  {
+   "id": "pate_polir",
+   "num": 14,
+   "libelle": "Pâte à polir",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Pâte de coupe, après ponçage fin",
+    "Pâte de finition",
+    "Produit unique, coupe puis finition",
+    "Tampons de mousse, du ferme au souple"
+   ],
+   "precision": "Rend le brillant à un vernis neuf après avoir retiré une poussière ou une coulure au papier très fin, ou sur un raccord. Plus abrasive qu'un polish d'entretien. Modèle représenté : flacon et tampon de mousse",
+   "qte": "Quelques gouttes par zone",
+   "position": "Vernis dur, sur la zone poncée",
+   "conseil": "Attendre que le vernis soit dur : le délai est sur sa fiche technique. Une petite zone à la fois, tampon toujours en mouvement, tôle tiède au plus. Arêtes et plis : le vernis y perce vite, les masquer au ruban. Essuyer à la microfibre propre. Une mousse par produit. JAMAIS sur une peinture mate. Polish, polisseuse et cire : voir la vue Lavage et entretien du véhicule.",
+   "associees": [
+    "abrasifs_matage",
+    "retouche"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_polir_corps();",
+     "mat": "peinture_produits_gris_clair",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pâte à polir"
+    },
+    {
+     "call": "pp_polir_bouchon();",
+     "mat": "peinture_produits_noir",
+     "explode": [
+      30.0,
+      0.0,
+      58.0
+     ],
+     "label": "Bouchon"
+    },
+    {
+     "call": "pp_polir_fond();",
+     "mat": "peinture_produits_blanc",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pâte à polir"
+    },
+    {
+     "call": "pp_polir_bande();",
+     "mat": "peinture_produits_e_violet",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pâte à polir"
+    },
+    {
+     "call": "pp_polir_lignes();",
+     "mat": "peinture_produits_ligne",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pâte à polir"
+    },
+    {
+     "call": "pp_polir_tampon();",
+     "mat": "peinture_produits_mousse_o",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tampon de mousse"
+    },
+    {
+     "call": "pp_polir_noix();",
+     "mat": "peinture_produits_pate",
+     "explode": [
+      30.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pâte à polir"
+    }
+   ],
+   "ancre": [
+    173,
+    720,
+    127
+   ]
+  },
+  {
+   "id": "paillasse",
+   "libelle": "Paillasse de laboratoire (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail métallique, gradin et fond perforé d'un laboratoire de peinture, relié à la ventilation",
+   "position": "Laboratoire de peinture",
+   "contexte": true,
+   "num": 15,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pp_paillasse_plan();",
+     "mat": "peinture_produits_inox",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pp_paillasse_fond();",
+     "mat": "peinture_produits_inox_fond",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Le brouillard de peinture à isocyanates peut causer un asthme, parfois définitif ; ensuite, une dose infime suffit à déclencher une crise. : https://www.hse.gov.uk/pubns/indg388.pdf",
+  "Sensibilisation des voies respiratoires irréversible, asthme professionnel. : https://www.capeb.fr/www/capeb/media/document/formation-diisocyanates.pdf",
+  "Diisocyanates : puissants allergènes cutanés et respiratoires. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6406.pdf",
+  "À saturation, le filtre laisse passer la totalité du gaz. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-98.pdf",
+  "Les fuites d'isocyanates ne peuvent pas être détectées : porter un appareil à adduction d'air. : https://www.cchst.ca/oshanswers/safety_haz/garages/autobody_repair.pdf",
+  "Peintures polyuréthanes contenant des isocyanates : protection respiratoire à adduction d'air conseillée. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-839.pdf",
+  "Masque à adduction d'air pendant la pulvérisation et jusqu'à élimination des vapeurs. : https://reptox.cnesst.gouv.qc.ca/asthme/prevention-intervention/Documents/GuideCarrosserie.pdf",
+  "Usage industriel ou professionnel interdit après le 24 août 2023 si la teneur atteint 0,1 % en masse, sauf formation réussie ; renouvellement au moins tous les cinq ans. : https://www.legislation.gov.uk/eur/2020/1149/annex/adopted",
+  "Rincer à l'eau courante au moins 15 minutes. : https://msds.baslac.com/files/50834730_MSDS_FR_FR.PDF",
+  "Laver à l'eau durant 15 minutes en maintenant les paupières écartées. : https://media.trenois.com/static/durcisseur-n25_sep1720_fiche-de-securite.pdf",
+  "Mêmes lettres et mêmes couleurs ; source déjà relevée pour la vue vetements_protection. : https://www.suva.ch/de-ch/praevention/lebenswichtige-regeln-und-bestimmungen/gut-geschuetzt-mit-persoenlicher-schutzausruestung/atemschutzmasken-bei-der-arbeit/auswahlhilfe-fuer-partikelfilter-und-gasfilter",
+  "Sécher avec un chiffon propre et sec avant l'évaporation du dégraissant. : https://www.sikkensvr.com/storage/pwx_media/1783/POSTER_3_Sikkens_Processus-de-preparation-des-pi%C3%A8ces-en-plastique-sans-primaire-d_origine.pdf",
+  "Dégraisser, puis essuyer l'excès avec un chiffon propre jusqu'à enlèvement complet. : https://www.3market.cz/user/related_files/3m-50401-tack-cloth-ceemea_1120.pdf",
+  "Chiffon collant pour surfaces automobiles avant peinture. : https://www.contecinc.com/hubfs/1%20-%20Website%20Assets/Product%20Center/Technical%20Data%20Sheets/Surface%20Prep/TDS004ISP_Polyester%20Tack%20Cloth.pdf",
+  "Déchets dangereux d'un garage : emballages souillés, solvants usagés, chiffons souillés, filtres de cabine, aérosols. : https://www.lehavreseinemetropole.fr/sites/default/files/media/downloads/gestion-des-dechets-pro-garagiste-le-havre-seine-metropole.pdf",
+  "Poncer l'apprêt au P400 à sec avant la base. : https://ressources.carross.eu/4a15cf333b4fad4f64788a437d59967a/Lechler-0400-F_FT.pdf",
+  "Ponçage final de l'apprêt au P500. : https://msp.images.akzonobel.com/prd/dh/ebebam/documents/c7/1a/97/23/20201_autosurfacer_hb_frbe.pdf",
+  "Poncer au P400 les apprêts et fonds d'origine. : https://techinfo.rmpaint.com/fr_FR/documents/pdf/tech_infos/HB_002_ONYX_HD_Waterborne_basecoat_line.pdf",
+  "Ponçage : masque P3, combinaison, gants nitrile ; source déjà relevée pour la vue outillage_carrosserie. : https://www.inrs.fr/dam/inrs/PDF/Metiers-secteurs/Garages/poids-lourds/Fiches_PL_ToleriePeinture-pon-age.pdf",
+  "Appliquer sans étirer la mousse, particulièrement dans les angles, puis presser. : https://webshop.andrekoch.ch/web/content/46667",
+  "Durée de vie à 20 °C : 1 à 2 heures. : https://u-pol.com/wp-content/uploads/S2025-1-TDS-FR.pdf",
+  "Primaire surfaceur et primaires divers pour métaux : 540 g/L ; primaire réactif : 780 g/L. : https://www.legislation.gov.uk/eudr/2004/42/annex/II",
+  "Arrêté du 29 mai 2006 : mise sur le marché interdite au-dessus des seuils de l'annexe II, applicables au produit prêt à l'emploi. : https://aida.ineris.fr/node/27387",
+  "Primaire époxy : haute protection anticorrosion et très bonne adhérence sur acier, aluminium et acier zingué. : https://www.mipa-paints.com/fileadmin/product/fr/pi/lm/Mipa_EP-Grundierfiller_FR.pdf",
+  "Promoteur d'adhérence pour plastiques automobiles : film sec de 3 à 5 µm, une passe. : https://www.mipa-paints.com/fileadmin/product/fr/pi/lm/Mipa_1K-Haftpromoter_FR.pdf",
+  "Le code peut être imprimé sur une étiquette fixée au véhicule. : https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_3/HTML/fr-ca/GUID-769C9625-76EE-467B-B756-C9032AC2B99A.html",
+  "Autocollant ou plaque dans le compartiment moteur, sur la face intérieure de la porte conducteur ou dans le logement de la roue de secours (coffre). Le tablier n'y est pas cité. : https://www.t-online.de/auto/technik/id_46291342/lackschaeden-reparieren-mit-dem-richtigen-farbcode.html",
+  "Même matériel et même geste que sur le véhicule, sinon la couleur change. : https://www.ppg.com/refinish/en-US/pd-0632-creating-sprayout-card",
+  "Préparer une plaquette, base et vernis compris, et la comparer au véhicule avant de peindre. : https://automotivetechinfo.com/wp-content/uploads/2018/02/Waterborne-Paint-Throughput-Hero.pdf",
+  "Faire un essai de pulvérisation pour vérifier la teinte avant la réparation. : https://media.novol.com/product_card/EN_ST_WAVE_2_0.pdf",
+  "Durée de vie en pot : 20 minutes à 20 °C avec le durcisseur rapide. : https://msp.images.akzonobel.com/prd/dh/efrlsn/documents/c5/39/87/aa/l10529_2k_ultra_air_clear_fr.pdf",
+  "1 heure à 20 °C avec le durcisseur rapide, 2,5 heures avec le standard. : https://ressources.carross.eu/09df167c6b696ea6a17698400872118f/FT-4CR-7262.pdf",
+  "Vernis : limite de 420 g/L prêt à l'emploi. : https://msp.images.akzonobel.com/prd/dh/ebelsn/documents/43/f0/db/f9/l10539_2k_ultimate_clear_fr_tds.pdf",
+  "Garder couvercles et récipients fermés, ventilation du local de mélange, rétention. : https://www.hse.gov.uk/pubns/guidance/mr1.pdf",
+  "Coupe d'une bombe à deux composants : poche intérieure de durcisseur, aiguille et ressort, bouton sous le fond (figures 1 à 4). : https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11845606",
+  "Durcisseur intégré à la bombe, activé en appuyant sur le bouton rouge du fond. : https://msp.images.akzonobel.com/prd/dh/ebelsn/documents/10526_2k_optic_clear_be.pdf",
+  "Vie en pot : environ 5 à 6 h à 20 °C. : https://www.mipa-paints.com/fileadmin/product/fr/pi/spray/Mipa_2K-Klarlack-Spray_hochglaenzend_FR.pdf",
+  "Bombe à durcisseur intégré pour peintures réticulant aux isocyanates. : https://www.mipa-paints.com/fileadmin/product/fr/pi/spray/Mipa_2K-Prefilled-Spray_FR.pdf"
+ ]
+}

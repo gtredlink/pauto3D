@@ -898,8 +898,7 @@
         {
           "id": "peinture_couches",
           "titre": "Peinture : couches et réparation",
-          "mots": "peinture carrosserie, apprêt, base, vernis, teinte, raccord, ponçage, polissage, coulure, peau d'orange, cratères, rayure, retouche",
-          "a_venir": true
+          "mots": "peinture carrosserie, apprêt, base, vernis, teinte, raccord, ponçage, polissage, coulure, peau d'orange, cratères, rayure, retouche"
         },
         {
           "id": "poste_conduite",
@@ -1019,8 +1018,7 @@
         {
           "id": "peinture_produits",
           "titre": "Peinture : produits et matériel",
-          "mots": "apprêt, base, vernis, durcisseur, diluant, dégraissant, bombe, stylo de retouche, masquage, nuancier, code couleur, isocyanates, cartouche de masque",
-          "a_venir": true
+          "mots": "apprêt, base, vernis, durcisseur, diluant, dégraissant, bombe, stylo de retouche, masquage, nuancier, code couleur, isocyanates, cartouche de masque"
         },
         {
           "id": "entretien_vehicule",

@@ -1,0 +1,1619 @@
+{
+ "id": "peinture_couches",
+ "titre": "Peinture : couches et réparation",
+ "scad": "peinture_couches.scad",
+ "camera": [
+  0.97,
+  0.0,
+  0.16
+ ],
+ "materiaux": {
+  "peinture_couches_tole": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "peinture_couches_zinc": {
+   "color": [
+    0.74,
+    0.79,
+    0.84
+   ],
+   "metalness": 0.75,
+   "roughness": 0.42
+  },
+  "peinture_couches_phosphate": {
+   "color": [
+    0.36,
+    0.37,
+    0.37
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "peinture_couches_cata": {
+   "color": [
+    0.2,
+    0.25,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "peinture_couches_appret": {
+   "color": [
+    0.66,
+    0.67,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "peinture_couches_base": {
+   "color": [
+    0.02,
+    0.16,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.42
+  },
+  "peinture_couches_base_mate": {
+   "color": [
+    0.03,
+    0.13,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "peinture_couches_vernis": {
+   "color": [
+    0.42,
+    0.58,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "opacity": 0.2,
+   "clearcoat": 1
+  },
+  "peinture_couches_vernis_a": {
+   "color": [
+    0.72,
+    0.6,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_couches_laque": {
+   "color": [
+    0.008,
+    0.075,
+    0.29
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "peinture_couches_opaque": {
+   "color": [
+    0.42,
+    0.008,
+    0.006
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_couches_vernis_b": {
+   "color": [
+    0.16,
+    0.27,
+    0.46
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.3
+  },
+  "peinture_couches_base_b": {
+   "color": [
+    0.01,
+    0.085,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "peinture_couches_support": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.45
+  },
+  "peinture_couches_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "peinture_couches_cale": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_couches_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "peinture_couches_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "peinture_couches_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "peinture_couches_mastic": {
+   "color": [
+    0.78,
+    0.68,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_couches_metal": {
+   "color": [
+    0.05,
+    0.16,
+    0.34
+   ],
+   "metalness": 0.2,
+   "roughness": 0.6
+  },
+  "peinture_couches_paillette": {
+   "color": [
+    0.88,
+    0.92,
+    0.97
+   ],
+   "metalness": 1,
+   "roughness": 0.18
+  },
+  "peinture_couches_nacre_v": {
+   "color": [
+    0.02,
+    0.17,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_couches_eclat": {
+   "color": [
+    0.55,
+    0.9,
+    0.72
+   ],
+   "metalness": 0.7,
+   "roughness": 0.2
+  },
+  "peinture_couches_fond_blanc": {
+   "color": [
+    0.72,
+    0.7,
+    0.64
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "peinture_couches_nacre_t": {
+   "color": [
+    0.8,
+    0.62,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.55
+  },
+  "peinture_couches_eclat_or": {
+   "color": [
+    0.95,
+    0.72,
+    0.42
+   ],
+   "metalness": 0.8,
+   "roughness": 0.2
+  },
+  "peinture_couches_vert": {
+   "color": [
+    0.1,
+    0.5,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_couches_orange": {
+   "color": [
+    0.95,
+    0.45,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_couches_bleu": {
+   "color": [
+    0.03,
+    0.24,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_couches_plastique": {
+   "color": [
+    0.09,
+    0.095,
+    0.105
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "peinture_couches_promoteur": {
+   "color": [
+    0.86,
+    0.66,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "peinture_couches_vernis_p": {
+   "color": [
+    0.55,
+    0.74,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.12
+  },
+  "peinture_couches_noir": {
+   "color": [
+    0.04,
+    0.042,
+    0.048
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "peinture_couches_gris": {
+   "color": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  }
+ },
+ "pieces": [
+  {
+   "id": "aile",
+   "num": 1,
+   "libelle": "Aile avant",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièce adaptable) ou réseau constructeur",
+   "sous_familles": [
+    "Aile en acier",
+    "Aile en aluminium",
+    "Aile en plastique",
+    "Avec ou sans trou de répétiteur",
+    "Côté gauche / côté droit"
+   ],
+   "precision": "Le support de la peinture. Modèle représenté : aile en acier, posée sur un support ; chaque couche est coupée en gradin pour montrer celle du dessous. Couches dessinées très agrandies, sans échelle commune : en vrai, toute la peinture tient dans 80 à 130 µm le plus souvent, autour d'un dixième de millimètre",
+   "qte": "1 par côté (gauche et droite distinctes)",
+   "position": "Au-dessus des roues avant",
+   "conseil": "PIÈCE NEUVE : livrée apprêtée, à peindre avant la pose ; suivre la fiche du fabricant pour savoir si ce fond se ponce et se recouvre tel quel. ALUMINIUM : le mastic et l'apprêt ordinaires n'y accrochent pas toujours ; poser d'abord un apprêt prévu pour l'aluminium. Même règle sur une tôle zinguée. Poussières d'acier et d'aluminium jamais mélangées : aspiration et abrasifs séparés. CONTRÔLE : tôle nue sans rouille, sans graisse et sans trace de doigts avant la première couche.",
+   "associees": [
+    "zinc_phosphate",
+    "etapes_reparation"
+   ],
+   "geo": [
+    {
+     "call": "pc_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Tôle d'acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pc_support();",
+     "mat": "peinture_couches_support",
+     "label": "Support de présentation",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    185.6,
+    -457.6,
+    423.2
+   ]
+  },
+  {
+   "id": "zinc_phosphate",
+   "num": 2,
+   "libelle": "Zinc et phosphatation",
+   "vendable": false,
+   "precision": "Deux couches posées en usine. Le zinc, 5 à 10 µm environ par face, se corrode à la place de l'acier, même au bord d'une rayure. La phosphatation est un tapis de cristaux, 2 à 3 g/m² environ : elle accroche la peinture et freine la corrosion sous le film",
+   "position": "Sur la tôle, des deux côtés",
+   "conseil": "Un ponçage trop appuyé enlève ces deux couches, et l'atelier ne sait pas les refaire à l'identique : poncer seulement ce qu'il faut. Sur la tôle mise à nu, un apprêt anticorrosion les remplace. Apprêt phosphatant : pas de mastic polyester dessus, il ne durcit pas bien. SIGNE D'USURE : cloques, rouille qui avance sous la peinture à partir d'un éclat.",
+   "associees": [
+    "aile",
+    "cataphorese"
+   ],
+   "geo": [
+    {
+     "call": "pc_zinc();",
+     "mat": "peinture_couches_zinc",
+     "label": "Zinc",
+     "explode": [
+      80.4,
+      52.2,
+      34.7
+     ]
+    },
+    {
+     "call": "pc_phosphate();",
+     "mat": "peinture_couches_phosphate",
+     "label": "Phosphatation",
+     "explode": [
+      160.9,
+      104.5,
+      69.4
+     ]
+    }
+   ],
+   "explode": [
+    80.4,
+    52.2,
+    34.7
+   ],
+   "ancre": [
+    144.3,
+    -371.9,
+    435.6
+   ]
+  },
+  {
+   "id": "cataphorese",
+   "num": 3,
+   "libelle": "Cataphorèse (antirouille)",
+   "vendable": false,
+   "precision": "Peinture antirouille déposée par courant électrique : la caisse est plongée entière dans un bain, et le film se dépose jusque dans les corps creux. Environ 20 µm. Une pièce neuve est souvent livrée avec ce fond, noir ou gris",
+   "position": "Sur la phosphatation, dedans comme dehors",
+   "conseil": "C'est la vraie barrière contre la rouille. Percée jusqu'au métal, elle se remplace par un apprêt anticorrosion, souvent un époxy. Avant de peindre une pièce neuve : contrôler le fond, reprendre rayures de transport et points nus. À l'intérieur d'un corps creux ouvert ou chauffé, refaire la protection avec une cire prévue pour.",
+   "associees": [
+    "zinc_phosphate",
+    "appret"
+   ],
+   "geo": [
+    {
+     "call": "pc_cataphorese();",
+     "mat": "peinture_couches_cata",
+     "label": "Cataphorèse",
+     "explode": [
+      241.3,
+      156.7,
+      104.1
+     ]
+    }
+   ],
+   "explode": [
+    241.3,
+    156.7,
+    104.1
+   ],
+   "ancre": [
+    86.3,
+    -200.5,
+    448.3
+   ]
+  },
+  {
+   "id": "appret",
+   "num": 4,
+   "libelle": "Apprêt",
+   "vendable": false,
+   "precision": "Il lisse le support, accroche la base et protège la cataphorèse de la lumière et des gravillons. En usine, 20 à 35 µm environ. En réparation, l'apprêt garnissant est bien plus épais : il se ponce pour retrouver une surface plane",
+   "position": "Entre la cataphorèse et la base",
+   "conseil": "PONÇAGE : P400 à P500 à sec avant la base ; plus gros, les rayures se voient à travers le vernis. L'apprêt percé jusqu'à la tôle se refait. Laisser sécher à fond avant de poncer : un apprêt encore frais se retasse, et le contour de la réparation réapparaît. Teinte d'apprêt : selon la formule de la couleur, un gris plus clair ou plus foncé aide à couvrir.",
+   "associees": [
+    "cataphorese",
+    "base",
+    "etapes_reparation"
+   ],
+   "geo": [
+    {
+     "call": "pc_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Apprêt",
+     "explode": [
+      321.8,
+      209.0,
+      138.8
+     ]
+    }
+   ],
+   "explode": [
+    321.8,
+    209.0,
+    138.8
+   ],
+   "ancre": [
+    60.2,
+    -108.6,
+    451.0
+   ]
+  },
+  {
+   "id": "base",
+   "num": 5,
+   "libelle": "Base teintée",
+   "vendable": false,
+   "precision": "La couleur, et elle seule : 10 à 25 µm. Elle sèche mate et n'a ni brillant ni résistance sans vernis. Elle porte aussi les paillettes d'aluminium ou de nacre",
+   "position": "Entre l'apprêt et le vernis",
+   "conseil": "TEINTE : partir du code couleur du véhicule, puis pulvériser une plaquette d'essai et la comparer à la voiture, en lumière du jour. Une même référence a plusieurs variantes. Attendre que chaque couche soit devenue mate avant la suivante : c'est l'évaporation. Le temps exact dépend du produit, de la température et de l'air : lire sa fiche technique. Vernir trop tôt enferme le solvant ou l'eau.",
+   "associees": [
+    "appret",
+    "vernis",
+    "teintes"
+   ],
+   "geo": [
+    {
+     "call": "pc_base();",
+     "mat": "peinture_couches_base",
+     "label": "Base teintée",
+     "explode": [
+      402.2,
+      261.2,
+      173.5
+     ]
+    }
+   ],
+   "explode": [
+    402.2,
+    261.2,
+    173.5
+   ],
+   "ancre": [
+    21.2,
+    -5.5,
+    451.3
+   ]
+  },
+  {
+   "id": "vernis",
+   "num": 6,
+   "libelle": "Vernis",
+   "vendable": false,
+   "precision": "Couche transparente à deux composants : brillant, tenue aux ultraviolets et aux lavages. Autour de 50 µm, parfois de 30 à 75 µm. Sur le total, une jauge lit 80 à 130 µm en peinture d'origine le plus souvent",
+   "position": "Dernière couche, à l'air",
+   "conseil": "NE PAS LE GASPILLER : il protège la teinte des ultraviolets, et un polissage l'use à chaque fois. JAUGE D'ÉPAISSEUR : elle donne le total des couches, pas le vernis seul. Une jauge magnétique ne lit que sur acier ; sur aluminium, il faut une jauge mixte, sur plastique une jauge à ultrasons (vue Carrosserie et vitrage). Comparer avec l'élément symétrique. DÉFAUT : vernis qui blanchit ou se décolle en plaques, à poncer et refaire ; le polissage n'y peut rien. POSE : nombre de couches, temps d'attente et séchage selon la fiche technique du produit.",
+   "selon": {
+    "electrique": {
+     "conseil": "VÉHICULE ÉLECTRIQUE OU HYBRIDE : la température d'étuvage est limitée par la batterie de traction, souvent 60 °C et 45 minutes au plus ; suivre le constructeur, sinon sécher à l'air ou déposer la batterie. NE PAS LE GASPILLER : il protège la teinte des ultraviolets, et un polissage l'use à chaque fois. JAUGE D'ÉPAISSEUR : elle donne le total des couches, pas le vernis seul. Une jauge magnétique ne lit que sur acier ; sur aluminium, il faut une jauge mixte, sur plastique une jauge à ultrasons (vue Carrosserie et vitrage). Comparer avec l'élément symétrique. DÉFAUT : vernis qui blanchit ou se décolle en plaques, à poncer et refaire ; le polissage n'y peut rien. POSE : nombre de couches, temps d'attente et séchage selon la fiche technique du produit."
+    },
+    "hybride": {
+     "conseil": "VÉHICULE ÉLECTRIQUE OU HYBRIDE : la température d'étuvage est limitée par la batterie de traction, souvent 60 °C et 45 minutes au plus ; suivre le constructeur, sinon sécher à l'air ou déposer la batterie. NE PAS LE GASPILLER : il protège la teinte des ultraviolets, et un polissage l'use à chaque fois. JAUGE D'ÉPAISSEUR : elle donne le total des couches, pas le vernis seul. Une jauge magnétique ne lit que sur acier ; sur aluminium, il faut une jauge mixte, sur plastique une jauge à ultrasons (vue Carrosserie et vitrage). Comparer avec l'élément symétrique. DÉFAUT : vernis qui blanchit ou se décolle en plaques, à poncer et refaire ; le polissage n'y peut rien. POSE : nombre de couches, temps d'attente et séchage selon la fiche technique du produit."
+    }
+   },
+   "associees": [
+    "base",
+    "rayures",
+    "defauts"
+   ],
+   "geo": [
+    {
+     "call": "pc_vernis();",
+     "mat": "peinture_couches_vernis",
+     "label": "Vernis",
+     "explode": [
+      482.7,
+      313.4,
+      208.2
+     ]
+    }
+   ],
+   "explode": [
+    482.7,
+    313.4,
+    208.2
+   ],
+   "ancre": [
+    -41.3,
+    135.9,
+    453.1
+   ]
+  },
+  {
+   "id": "etapes_reparation",
+   "num": 7,
+   "libelle": "Étapes d'une réparation",
+   "vendable": false,
+   "precision": "Huit étapes, de gauche à droite. Dégraisser, mettre à nu (P80 à P180), mastiquer, poncer le mastic (P80 à P240), apprêter, poncer l'apprêt (P400 à P500), poser la base puis le vernis. Polir ensuite les seuls défauts : P1200, P1500, puis P3000 et polish",
+   "position": "Zone abîmée, puis élément entier pour le vernis",
+   "conseil": "DÉGRAISSER D'ABORD : poncer une surface grasse enfonce la graisse dans les rayures. Dégraisser de nouveau avant chaque produit. PONÇAGE DÉGRESSIF : chaque grain efface les rayures du précédent ; ne pas sauter plus d'un grain. Mastic en couches fines, jamais pour cacher une tôle percée ou rouillée. SÉCHAGE : les temps d'évaporation et de cuisson sont ceux de la fiche technique, à la température de la tôle et non de l'air. Pots, durcisseurs et masquage : vue Peinture : produits et matériel. Pistolet, ponceuse et mastic : vue Carrosserie et vitrage.",
+   "associees": [
+    "appret",
+    "raccord",
+    "securite_peinture"
+   ],
+   "geo": [
+    {
+     "call": "pc_e_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_cale();",
+     "mat": "peinture_couches_cale",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_pastille();",
+     "mat": "peinture_couches_rouge",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_chiffre();",
+     "mat": "peinture_couches_encre_claire",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_fleches();",
+     "mat": "peinture_couches_rouge",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_mastic();",
+     "mat": "peinture_couches_mastic",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_base_mate();",
+     "mat": "peinture_couches_base_mate",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_base();",
+     "mat": "peinture_couches_base_b",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_vernis();",
+     "mat": "peinture_couches_vernis_b",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_e_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Les étapes d'une réparation, de la tôle nue au polissage",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    -610.0,
+    -350
+   ]
+  },
+  {
+   "id": "teintes",
+   "num": 8,
+   "libelle": "Types de teinte",
+   "vendable": false,
+   "precision": "Opaque : pigments seuls. Métallisée : paillettes d'aluminium, claires de face et sombres de biais. Nacrée : paillettes de mica recouvertes, dont le reflet change avec l'angle. Monocouche : la teinte brille sans vernis. Bicouche : base et vernis. Tricouche : fond opaque, couche nacrée transparente, vernis",
+   "position": "Panneau de l'éclaté",
+   "conseil": "MONOCOUCHE OU VERNIS : frotter un coin discret avec un chiffon blanc et un peu de polish ; le chiffon se colore si la teinte n'est pas vernie. MÉTALLISÉE : la couleur dépend de la main du peintre ; couche trop mouillée, paillettes couchées autrement et teinte plus foncée. TRICOUCHE : le nombre de couches de nacre change la couleur ; pulvériser une plaquette avec 1, 2, 3 couches et plus, vernir, puis choisir. Prévoir un raccord sur les éléments voisins.",
+   "associees": [
+    "base",
+    "raccord"
+   ],
+   "geo": [
+    {
+     "call": "pc_t_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_cale();",
+     "mat": "peinture_couches_cale",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_cata();",
+     "mat": "peinture_couches_cata",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_opaque();",
+     "mat": "peinture_couches_opaque",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_metal();",
+     "mat": "peinture_couches_metal",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_vernis();",
+     "mat": "peinture_couches_vernis_b",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_paillette();",
+     "mat": "peinture_couches_paillette",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_nacre_v();",
+     "mat": "peinture_couches_nacre_v",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_eclat();",
+     "mat": "peinture_couches_eclat",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_fond_blanc();",
+     "mat": "peinture_couches_fond_blanc",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_nacre_t();",
+     "mat": "peinture_couches_nacre_t",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_eclat_or();",
+     "mat": "peinture_couches_eclat_or",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_t_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Quatre façons de faire la teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    -1060.0,
+    955
+   ]
+  },
+  {
+   "id": "defauts",
+   "num": 9,
+   "libelle": "Défauts de peinture",
+   "vendable": false,
+   "precision": "Coulure : couche trop chargée ou pistolet trop près. Peau d'orange : peinture trop épaisse ou séchée trop vite, pression trop faible. Cratères : silicone, huile ou graisse. Microbullage : solvant enfermé par une surface sèche trop tôt. Cloquage : humidité, solvant ou saleté sous le film. Rayures de ponçage : grain trop gros",
+   "position": "Panneau de l'éclaté, reliefs agrandis",
+   "conseil": "Peau d'orange légère, grain de poussière, petite coulure dans le vernis : laisser durcir, poncer fin puis polir. Cratères : poncer jusqu'à les effacer, dégraisser, repeindre ; un additif anticratères ne remplace pas un support propre. Aucun produit au silicone près de la cabine. Microbullage : poncer et refaire ; les cas graves se reprennent jusqu'à l'apprêt. Cloquage : enlever la peinture jusqu'à une couche saine. AIR COMPRIMÉ : purger et contrôler les filtres, l'eau et l'huile donnent cratères et cloques. Une légère peau d'orange existe aussi en peinture d'origine : comparer avec l'élément voisin.",
+   "associees": [
+    "vernis",
+    "base"
+   ],
+   "geo": [
+    {
+     "call": "pc_d_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_cale();",
+     "mat": "peinture_couches_cale",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_cata();",
+     "mat": "peinture_couches_cata",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_laque();",
+     "mat": "peinture_couches_laque",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_d_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Défauts reconnaissables",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    1090.0,
+    955
+   ]
+  },
+  {
+   "id": "rayures",
+   "num": 10,
+   "libelle": "Diagnostic d'une rayure",
+   "vendable": false,
+   "precision": "Tout dépend de la couche atteinte. Dans le vernis : trait blanc qui disparaît quand on le mouille, à polir. Dans la base : la couleur manque, à retoucher ou repeindre. Gris ou noir au fond : apprêt ou cataphorèse. Métal brillant ou rouille : tôle nue, à traiter vite",
+   "position": "Panneau de l'éclaté",
+   "conseil": "LAVER avant de juger. Passer l'ongle en travers : s'il accroche, la rayure est trop profonde pour être polie sans risque ; c'est un indice, pas une mesure. Mesurer l'épaisseur avant et après polissage. RETOUCHE au stylo ou au pinceau : elle protège et se voit moins, elle ne rend pas la surface neuve. ZINC OU TÔLE À NU : enlever la rouille et protéger sans attendre, même si la peinture attendra. PEINTURE MATE : ne jamais polir, l'élément entier se repeint.",
+   "associees": [
+    "vernis",
+    "etapes_reparation"
+   ],
+   "geo": [
+    {
+     "call": "pc_r_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_cale();",
+     "mat": "peinture_couches_cale",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_cata();",
+     "mat": "peinture_couches_cata",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_base();",
+     "mat": "peinture_couches_base_b",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_vernis_p();",
+     "mat": "peinture_couches_vernis_p",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_repere_v();",
+     "mat": "peinture_couches_vert",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_repere_o();",
+     "mat": "peinture_couches_orange",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_repere_j();",
+     "mat": "peinture_couches_orange",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_repere_r();",
+     "mat": "peinture_couches_rouge",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_r_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Quelle couche la rayure a-t-elle atteinte ?",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    460.0,
+    -344
+   ]
+  },
+  {
+   "id": "raccord",
+   "num": 11,
+   "libelle": "Raccord et raccord noyé",
+   "vendable": false,
+   "precision": "Raccord de base : la teinte neuve se fond dans l'ancienne, puis le vernis couvre tout l'élément, jusqu'à un bord ou un joint. C'est la méthode sûre. Raccord noyé : le vernis neuf s'arrête au milieu de l'élément et son bord est fondu avec un diluant à raccord",
+   "position": "Autour de la zone réparée",
+   "conseil": "Dépolir l'ancien vernis de toute la zone à vernir, P800 à P1000, sans le percer : la peinture ne tient pas sur du brillant. RACCORD NOYÉ : le bord fondu est mince et vieillit moins bien ; il peut réapparaître. Le réserver à une petite surface, près d'une arête ou d'un montant, et seulement si le fabricant du vernis et le constructeur l'admettent. Teinte métallisée : fondre loin de la réparation, sinon un cerne sombre se voit.",
+   "associees": [
+    "base",
+    "vernis",
+    "teintes"
+   ],
+   "geo": [
+    {
+     "call": "pc_a_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_cale();",
+     "mat": "peinture_couches_cale",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_tole();",
+     "mat": "peinture_couches_tole",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_cata();",
+     "mat": "peinture_couches_cata",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_base_mate();",
+     "mat": "peinture_couches_base_mate",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_vernis_a();",
+     "mat": "peinture_couches_vernis_a",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_base();",
+     "mat": "peinture_couches_base_b",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_vernis_p();",
+     "mat": "peinture_couches_vernis_p",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_fleches();",
+     "mat": "peinture_couches_rouge",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_a_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Raccord de base et raccord noyé",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    -1340,
+    211.5
+   ]
+  },
+  {
+   "id": "parechocs_radar",
+   "num": 12,
+   "libelle": "Pare-chocs peint et radar",
+   "vendable": false,
+   "precision": "Un plastique brut demande un promoteur d'adhérence, film très mince posé avant l'apprêt. Un assouplissant s'ajoute au vernis ou à l'apprêt selon le système : certains l'exigent, d'autres le réservent aux plastiques très souples. Devant un radar, l'épaisseur totale est limitée",
+   "position": "Pare-chocs avant et arrière",
+   "conseil": "RADAR : la règle du constructeur décide, avant toute réparation. Certains interdisent mastic, réparation ou retouche locale dans sa zone ; d'autres limitent la peinture, par exemple à 150 µm ou à 300 µm au total. Mesurer à la jauge à ultrasons. Peinture ancienne trop épaisse : la retirer avant de repeindre, ou remplacer la peau. CAPTEURS DE STATIONNEMENT : les déposer, les peindre à part en couche fine ; un capteur déjà peint ne se repeint pas chez certains constructeurs. Après repose, contrôle ou calibrage : vue Aides à la conduite. PLASTIQUE : laver, dégraisser avec un produit antistatique, dépolir, promoteur, puis suivre la fiche.",
+   "associees": [
+    "vernis",
+    "appret"
+   ],
+   "geo": [
+    {
+     "call": "pc_p_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_plastique();",
+     "mat": "peinture_couches_plastique",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_promoteur();",
+     "mat": "peinture_couches_promoteur",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_appret();",
+     "mat": "peinture_couches_appret",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_base();",
+     "mat": "peinture_couches_base_b",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_vernis_p();",
+     "mat": "peinture_couches_vernis_p",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_radar();",
+     "mat": "peinture_couches_noir",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_radar_f();",
+     "mat": "peinture_couches_gris",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_radar_c();",
+     "mat": "peinture_couches_noir",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_ondes();",
+     "mat": "peinture_couches_orange",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_traits();",
+     "mat": "peinture_couches_encre",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_p_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Pare-chocs peint devant un radar",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    1070.0,
+    -412
+   ]
+  },
+  {
+   "id": "securite_peinture",
+   "num": 13,
+   "libelle": "Sécurité du peintre",
+   "vendable": false,
+   "precision": "Durcisseurs d'apprêt et de vernis : isocyanates, cause d'asthme. Formation obligatoire pour tout usage professionnel à 0,1 % ou plus de diisocyanates, à renouveler tous les cinq ans au moins. Composés organiques volatils, produit prêt à l'emploi : 420 g/L au plus pour une finition, 540 g/L pour un apprêt garnissant, 250 g/L pour un mastic",
+   "position": "Cabine, aire de préparation et local de mélange",
+   "conseil": "PISTOLET : cabine ventilée, pistolet asservi à la ventilation, masque isolant à adduction d'air. Un masque à cartouches seul ne prévient pas de sa saturation. Garder le masque jusqu'à la fin de la purge de la cabine : l'air paraît propre alors que le brouillard est encore là. Combinaison, gants nitrile et lunettes, aussi pour le mélange et le nettoyage (vue Vêtements de travail et protection). Toux, sifflement ou gêne à respirer : arrêter et voir le médecin du travail. PONÇAGE : outil aspirant et masque P3, jamais de soufflette. INCENDIE : pas de flamme ni d'étincelle, pistolet et véhicule reliés à la terre, chiffons souillés dans une poubelle fermée. Ne jamais pulvériser un produit à isocyanates dehors ou dans un garage sans protection.",
+   "associees": [
+    "etapes_reparation"
+   ],
+   "geo": [
+    {
+     "call": "pc_s_fond();",
+     "mat": "peinture_couches_panneau",
+     "label": "Sécurité au poste de peinture",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_s_b_rouge();",
+     "mat": "peinture_couches_rouge",
+     "label": "Sécurité au poste de peinture",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_s_b_orange();",
+     "mat": "peinture_couches_orange",
+     "label": "Sécurité au poste de peinture",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_s_b_bleu();",
+     "mat": "peinture_couches_bleu",
+     "label": "Sécurité au poste de peinture",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    },
+    {
+     "call": "pc_s_texte();",
+     "mat": "peinture_couches_encre",
+     "label": "Sécurité au poste de peinture",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "variante": true
+    }
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ancre": [
+    -254.0,
+    1295,
+    152.0
+   ]
+  }
+ ],
+ "sources": [
+  "http://publications.europa.eu/resource/celex/32020R1149",
+  "https://assets-us-01.kc-usercontent.com/2a927e0d-6649-001d-033d-d488bdff5f23/127d0f1c-92bf-4a4d-99c9-8820c6b03b92/identifying-common-paint-defects.pdf",
+  "https://automotive.arcelormittal.com/products/flat/coatings/extragal",
+  "https://buyat.ppg.com/Refinish_SSA/Common/ShowPdf.aspx?AppId=2&BrandId=3&LanguageId=fr-FR&IntDialCode=33&PdfId=19024&ProductCode=RLD284V",
+  "https://download.kwasny.com/datasheets/TMB-233055_FR.pdf",
+  "https://industrial.sherwin-williams.com/content/dam/pcg/sherwin-williams/automotive/na/mx/es-mx/pdfs/marketing-uploads/Troubleshooting_Guide_English.pdf",
+  "https://msp.images.akzonobel.com/prd/dh/ebebam/documents/38/5e/d2/ba/polykit_iv_fr_be_tds.pdf",
+  "https://msp.images.akzonobel.com/prd/dh/ebebam/documents/c7/1a/97/23/20201_autosurfacer_hb_frbe.pdf",
+  "https://ownersmanual.kia.com/full_webhelp/CV1/2024/en_US/topics/t00767.html",
+  "https://patents.google.com/patent/US6322906B1/en",
+  "https://patents.google.com/patent/US6509099B1/en",
+  "https://patents.google.com/patent/US6939601B2/en",
+  "https://patents.google.com/patent/US7083830B2/en",
+  "https://patents.google.com/patent/US7968206B2/en",
+  "https://rts.i-car.com/crn-1184.html",
+  "https://rts.i-car.com/crn-1376.html",
+  "https://rts.i-car.com/crn-1755.html",
+  "https://scrs.com/wp-content/uploads/2017/11/paintcompanyresponsestoscrsonflexadditive.pdf",
+  "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_3/HTML/en-us/GUID-F84349CC-945F-4443-8257-B9EC50CC88CC.html",
+  "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y_2025/en-us/GUID-68C87AAD-73AC-48DA-B4A4-A95499CF5A0A.html",
+  "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/17023/17023-les-grains-de-poncage-utilises-en-carrosserie-copie.pdf",
+  "https://stogrup.com/wp-content/uploads/2023/03/EN-DXBC.pdf",
+  "https://techinfo.rmpaint.com/fr_FR/documents/pdf/tech_infos/HB_002_ONYX_HD_Waterborne_basecoat_line.pdf",
+  "https://u-pol.com/wp-content/uploads/S2025-1-TDS-FR.pdf",
+  "https://u-pol.com/wp-content/uploads/UPO3788.001_Filler-Range-Brochure_7_FR_LR.pdf",
+  "https://www.axalta.com/au/en_GB/newsroom/news-releases/tech-tip--bumper-repairs-with-sensors.html",
+  "https://www.bodyshopbusiness.com/matching-tricoat-pearls-think-groundcoat/",
+  "https://www.capeb.fr/www/capeb/media/document/formation-diisocyanates.pdf",
+  "https://www.fiev.fr/media/2023/11/ADAS-Bonnes_pratiques_EGEA-VF.pdf",
+  "https://www.hse.gov.uk/pubns/indg388.pdf",
+  "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6406.pdf",
+  "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-839.pdf",
+  "https://www.inrs.fr/dam/inrs/PDF/Metiers-secteurs/Garages/poids-lourds/Fiches_PL_ToleriePeinture-pon-age.pdf",
+  "https://www.legislation.gov.uk/eudr/2004/42/annex/II",
+  "https://www.legisocial.fr/actualites-sociales/6113-diisocyanates-nouvelle-formation-obligatoire.html",
+  "https://www.mdpi.com/2079-6412/6/2/24",
+  "https://www.mipa-paints.com/fileadmin/product/fr/pi/lm/Mipa_P_182_PE-Glasurspachtel_FR.pdf",
+  "https://www.osti.gov/etdeweb/servlets/purl/20671850",
+  "https://www.ppg.com/en-AU/refinish-anz/support/oem-paint-support/oem-film-builds",
+  "https://www.ppg.com/refinish/en-US/matte-finish-care-guide",
+  "https://www.repairerdrivennews.com/2021/05/26/ford-keep-hybrid-ev-batteries-away-from-paint-booths-hotter-than-140-f/",
+  "https://www.sata.com/en/news/paint-layer-thickness",
+  "https://www.thyssenkrupp-steel.com/en/products/sheet-coated-products/surface-finishing/surface-finishing.html"
+ ]
+}
