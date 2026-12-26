@@ -766,7 +766,7 @@
     "Valve de débit",
     "Joints de pompe"
    ],
-   "precision": "Entraînée par le moteur, elle fournit la pression qui serre la courroie, commande les embrayages et graisse la boîte. Pression de ligne : environ 10 bar au ralenti, jusqu'à 60 bar environ en pleine charge, bien plus que sur une boîte automatique classique. Représentée : à engrenage intérieur, menée par le moyeu du convertisseur ; d'autres sont à palettes, déportées et menées par chaîne",
+   "precision": "Entraînée par le moteur, elle fournit la pression qui serre la courroie, commande les embrayages et graisse la boîte. Pression de ligne : de 7 à 10 bar environ au ralenti, jusqu'à 60 bar environ en pleine charge, bien plus que sur une boîte automatique classique. Représentée : à engrenage intérieur, menée par le moyeu du convertisseur ; d'autres sont à palettes, déportées et menées par chaîne",
    "qte": "1",
    "position": "Derrière le convertisseur, sur la cloison de cloche",
    "canal": "Réseau constructeur ; rechange indépendante chez les spécialistes de la boîte automatique",
@@ -846,7 +846,7 @@
     "Roulements de poulie",
     "Segments d'étanchéité"
    ],
-   "precision": "Chaque poulie a un flasque fixe, taillé avec l'arbre, et un flasque mobile poussé par l'huile. Faces coniques à 11° en général, 9° sur des modèles récents. La poulie menante règle le rapport, la poulie menée serre la courroie ; son ressort garde un serrage minimal à l'arrêt. Course du flasque mobile : environ 17 mm sur le modèle représenté, pour un entraxe de 170 mm (de 143 mm sur une petite boîte à 180 mm sur une plus grosse)",
+   "precision": "Chaque poulie a un flasque fixe, taillé avec l'arbre, et un flasque mobile poussé par l'huile. Faces coniques à 11° en général, 9° sur des modèles récents. La poulie menante règle le rapport, la poulie menée serre la courroie ; son ressort garde un serrage minimal à l'arrêt. Entraxe : de 143 mm sur une petite boîte à 180 mm sur une plus grosse. Modèle représenté : entraxe de 170 mm, course du flasque mobile d'environ 17 mm",
    "qte": "2",
    "position": "Au cœur de la boîte, sur deux arbres parallèles",
    "canal": "Réseau constructeur (souvent en jeu avec la courroie) ; échange standard chez les reconditionneurs spécialisés",
@@ -993,7 +993,7 @@
     "Courroie poussée à éléments et anneaux",
     "Chaîne à maillons (autre conception)"
    ],
-   "precision": "Environ 400 petits éléments d'acier, guidés par deux jeux d'anneaux très minces (6 à 12 anneaux de 0,2 mm par côté). Les éléments transmettent l'effort en se poussant l'un l'autre, les anneaux restent tendus. Elle travaille dans l'huile. D'autres boîtes utilisent une chaîne à maillons, pour des couples plus élevés. Longueur : environ 680 mm sur le modèle représenté ; éléments dessinés plus épais et moins nombreux",
+   "precision": "Environ 400 petits éléments d'acier, guidés par deux jeux d'anneaux très minces (6 à 12 anneaux de 0,2 mm par côté). Les éléments transmettent l'effort en se poussant l'un l'autre, les anneaux restent tendus. Elle travaille dans l'huile. D'autres boîtes utilisent une chaîne à maillons, pour des couples plus élevés. Modèle représenté : longueur d'environ 680 mm, éléments dessinés plus épais et moins nombreux",
    "qte": "1",
    "position": "Entre les deux poulies",
    "canal": "Rechange indépendante (spécialistes de la boîte automatique) ou réseau constructeur",

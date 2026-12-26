@@ -1,0 +1,1344 @@
+{
+ "id": "additif_fap",
+ "titre": "Additif de filtre à particules",
+ "scad": "additif_fap.scad",
+ "camera": [
+  -0.86,
+  0.45,
+  0.36
+ ],
+ "materiaux": {
+  "additif_fap_contexte": {
+   "color": [
+    0.74,
+    0.76,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.7,
+   "opacity": 0.3
+  },
+  "additif_fap_contexte_tube": {
+   "color": [
+    0.7,
+    0.72,
+    0.74
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6,
+   "opacity": 0.45
+  },
+  "additif_fap_faisceau": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "additif_fap_pehd": {
+   "color": [
+    0.86,
+    0.85,
+    0.78
+   ],
+   "metalness": 0,
+   "roughness": 0.45,
+   "opacity": 0.52
+  },
+  "additif_fap_liquide": {
+   "color": [
+    0.42,
+    0.2,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.25,
+   "opacity": 0.9
+  },
+  "additif_fap_coque": {
+   "color": [
+    0.13,
+    0.14,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "additif_fap_pom": {
+   "color": [
+    0.82,
+    0.8,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "additif_fap_platine": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "additif_fap_zingue": {
+   "color": [
+    0.78,
+    0.77,
+    0.7
+   ],
+   "metalness": 0.85,
+   "roughness": 0.35
+  },
+  "additif_fap_laiton": {
+   "color": [
+    0.8,
+    0.63,
+    0.3
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "additif_fap_tuyau": {
+   "color": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "additif_fap_vert": {
+   "color": [
+    0.08,
+    0.5,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "additif_fap_capuchon": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "additif_fap_joint": {
+   "color": [
+    0.1,
+    0.32,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "additif_fap_conduite": {
+   "color": [
+    0.2,
+    0.21,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "additif_fap_raccord": {
+   "color": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "additif_fap_crepine": {
+   "color": [
+    0.93,
+    0.92,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "additif_fap_aimant": {
+   "color": [
+    0.35,
+    0.36,
+    0.38
+   ],
+   "metalness": 0.8,
+   "roughness": 0.3
+  },
+  "additif_fap_boitier": {
+   "color": [
+    0.7,
+    0.71,
+    0.72
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "additif_fap_poche": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "additif_fap_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "additif_fap_encre": {
+   "color": [
+    0.05,
+    0.06,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "additif_fap_bac": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.45
+  },
+  "additif_fap_bidon": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "additif_fap_filet": {
+   "color": [
+    0.15,
+    0.4,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "additif_fap_souple": {
+   "color": [
+    0.8,
+    0.86,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.25,
+   "opacity": 0.6
+  },
+  "additif_fap_rouge": {
+   "color": [
+    0.8,
+    0.1,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "additif_fap_panneau": {
+   "color": [
+    0.13,
+    0.17,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "additif_fap_cadre": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "additif_fap_texte": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "additif_fap_barre_sans": {
+   "color": [
+    0.85,
+    0.3,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "additif_fap_barre_avec": {
+   "color": [
+    0.2,
+    0.68,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "additif_fap_bleu": {
+   "color": [
+    0.08,
+    0.32,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "additif_fap_brun": {
+   "color": [
+    0.6,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "protection",
+   "libelle": "Protection, réservoir d'additif",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Écran en plastique sous le réservoir",
+    "Écran thermique en tôle",
+    "Bac de protection (version à poche)",
+    "Vis de fixation"
+   ],
+   "precision": "Écran posé sous le réservoir d'additif. Il l'abrite des projections, et de la chaleur quand l'échappement passe à côté. Modèle représenté : coque en plastique à ouïes, 4 vis",
+   "qte": "1",
+   "position": "Sous la caisse, derrière le réservoir de carburant",
+   "conseil": "Première pièce déposée, par le dessous. Voiture sur pont ou chandelles, ligne d'échappement froide. Remplacer une coque fendue ou une fixation arrachée : sans elle, le réservoir et ses raccords prennent les chocs. Au remontage, vérifier qu'aucun tuyau n'est pincé.",
+   "associees": [
+    "reservoir_additif"
+   ],
+   "explode": [
+    0,
+    0,
+    -370
+   ],
+   "geo": [
+    {
+     "call": "af_protection();",
+     "mat": "additif_fap_coque",
+     "label": "Coque de protection"
+    },
+    {
+     "call": "af_protection_vis();",
+     "mat": "additif_fap_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      -420
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 1
+  },
+  {
+   "id": "conduite",
+   "libelle": "Conduite, additif de filtre à particules",
+   "canal": "Réseau constructeur (conduite formée)",
+   "sous_familles": [
+    "Conduite de la pompe à l'injecteur",
+    "Raccord rapide",
+    "Agrafe de maintien"
+   ],
+   "precision": "Petit tube qui mène l'additif de la pompe à l'injecteur posé sur le réservoir de carburant, avec un raccord rapide à chaque bout. Modèle représenté : tube de 8 mm, une agrafe sur la traverse",
+   "qte": "1",
+   "position": "Entre la pompe doseuse et le réservoir de carburant",
+   "conseil": "Placer un récipient dessous : l'additif s'écoule à l'ouverture. Presser les deux languettes, tirer droit, boucher aussitôt les deux embouts. Au remontage, pousser jusqu'au déclic puis tirer pour vérifier. Toute conduite ouverte prend de l'air : l'amorcer avec la commande prévue par le constructeur, sinon les premières doses manquent.",
+   "associees": [
+    "pompe",
+    "injecteur"
+   ],
+   "explode": [
+    -175,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "af_conduite();",
+     "mat": "additif_fap_conduite",
+     "label": "Conduite"
+    },
+    {
+     "call": "af_conduite_raccords();",
+     "mat": "additif_fap_raccord",
+     "label": "Raccords rapides"
+    },
+    {
+     "call": "af_conduite_clips();",
+     "mat": "plastique_noir",
+     "label": "Agrafe",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 2
+  },
+  {
+   "id": "remplissage",
+   "libelle": "Raccord de remplissage, réservoir d'additif",
+   "canal": "Réseau constructeur, souvent avec le réservoir",
+   "sous_familles": [
+    "Raccord de remplissage",
+    "Raccord de trop-plein",
+    "Capuchons",
+    "Tuyaux et colliers"
+   ],
+   "precision": "Deux embouts à raccord rapide : l'un reçoit l'additif, l'autre laisse sortir l'air, puis le trop-plein. Des capuchons les ferment. Modèle représenté : raccords près du passage de roue arrière",
+   "qte": "1 jeu",
+   "position": "Passage de roue arrière ou dessous de caisse, selon le modèle",
+   "conseil": "Nettoyer autour avant d'ôter les capuchons : une poussière finit dans la pompe. Repérer le trop-plein avant de brancher le kit. La couleur du raccord aide à reconnaître la génération d'additif, sans suffire à elle seule. Remettre les deux capuchons. Ces raccords ne reçoivent jamais d'urée.",
+   "associees": [
+    "reservoir_additif",
+    "kit",
+    "additif"
+   ],
+   "explode": [
+    0,
+    45,
+    -215
+   ],
+   "geo": [
+    {
+     "call": "af_tuyaux_remplissage();",
+     "mat": "additif_fap_tuyau",
+     "label": "Tuyaux"
+    },
+    {
+     "call": "af_colliers();",
+     "mat": "additif_fap_zingue",
+     "label": "Tuyaux"
+    },
+    {
+     "call": "af_embouts_atelier();",
+     "mat": "additif_fap_platine",
+     "label": "Raccords"
+    },
+    {
+     "call": "af_capuchon_remplissage();",
+     "mat": "additif_fap_vert",
+     "label": "Capuchon de remplissage",
+     "explode": [
+      0,
+      95,
+      -215
+     ]
+    },
+    {
+     "call": "af_capuchon_tropplein();",
+     "mat": "additif_fap_capuchon",
+     "label": "Capuchon de trop-plein",
+     "explode": [
+      0,
+      95,
+      -215
+     ]
+    },
+    {
+     "call": "af_agrafes();",
+     "mat": "additif_fap_zingue",
+     "label": "Support de tuyaux",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 3
+  },
+  {
+   "id": "reservoir_additif",
+   "libelle": "Réservoir d'additif, filtre à particules",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Réservoir rigide seul",
+    "Réservoir avec pompe intégrée",
+    "Plots et vis de fixation",
+    "Mise à l'air"
+   ],
+   "precision": "Réservoir en plastique séparé, à remplir. Il contient environ 1,8 à 5 L selon le modèle, soit assez pour des dizaines de milliers de kilomètres. Modèle représenté : réservoir rigide sur trois plots en caoutchouc",
+   "qte": "1",
+   "position": "À côté ou à l'arrière du réservoir de carburant",
+   "conseil": "Débrancher la prise et la conduite, vider dans un récipient propre, soutenir, puis dévisser et descendre. Sur certains modèles, il faut aussi abaisser la traverse arrière. Ne pas réutiliser l'additif vidangé. Chercher une trace brune autour des raccords et du joint de pompe. Réservoir neuf : remplir, amorcer la conduite et déclarer le remplissage à l'outil de diagnostic.",
+   "associees": [
+    "protection",
+    "pompe",
+    "sonde",
+    "remplissage",
+    "poche"
+   ],
+   "explode": [
+    0,
+    0,
+    -215
+   ],
+   "geo": [
+    {
+     "call": "af_reservoir();",
+     "mat": "additif_fap_pehd",
+     "label": "Réservoir rigide"
+    },
+    {
+     "call": "af_liquide();",
+     "mat": "additif_fap_liquide",
+     "label": "Additif contenu"
+    },
+    {
+     "call": "af_event();",
+     "mat": "plastique_noir",
+     "label": "Mise à l'air"
+    },
+    {
+     "call": "af_silentblocs();",
+     "mat": "caoutchouc",
+     "label": "Plots en caoutchouc",
+     "explode": [
+      0,
+      0,
+      -215
+     ]
+    },
+    {
+     "call": "af_fixations();",
+     "mat": "additif_fap_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      -290
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 4
+  },
+  {
+   "id": "poche",
+   "libelle": "Poche d'additif, filtre à particules",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Poche souple pleine, avec raccord rapide",
+    "Poche avec bac",
+    "Bac de support seul"
+   ],
+   "precision": "Remplace le réservoir rigide sur une partie des modèles. La poche fermée se dégonfle à mesure que l'additif part : elle ne prend pas d'air et se change pleine. Modèle représenté : poche dans un bac rigide, pompe séparée",
+   "qte": "1",
+   "position": "Dans un bac, sous la caisse",
+   "conseil": "Lire l'étiquette et la référence de l'ancienne poche avant de commander : elles désignent l'additif. Déposer la protection, soutenir la poche, presser le verrou, déclipser du raccord de pompe. Clipser la neuve jusqu'au déclic, sans la plier ni la percer. Entrer ensuite la nouvelle quantité à l'outil de diagnostic : le calculateur compte les doses. Ne pas remplir une poche vide.",
+   "associees": [
+    "reservoir_additif",
+    "pompe",
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-360,-330,-130]) af_bac();",
+     "mat": "additif_fap_bac",
+     "label": "Bac de support",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-330,-245]) af_poche();",
+     "mat": "additif_fap_poche",
+     "label": "Poche souple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-330,-245]) af_poche_etiquette();",
+     "mat": "additif_fap_etiquette",
+     "label": "Poche souple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-330,-245]) af_poche_texte();",
+     "mat": "additif_fap_encre",
+     "label": "Poche souple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-330,-245]) af_poche_raccord();",
+     "mat": "additif_fap_platine",
+     "label": "Poche souple",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-375,-245]) af_poche_verrou();",
+     "mat": "additif_fap_vert",
+     "label": "Raccord rapide de la poche",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-640,-245]) af_pompe_ligne();",
+     "mat": "additif_fap_zingue",
+     "label": "Pompe extérieure",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-360,-640,-245]) af_pompe_ligne_support();",
+     "mat": "caoutchouc",
+     "label": "Pompe extérieure",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "vendable": true,
+   "num": 5
+  },
+  {
+   "id": "pompe",
+   "libelle": "Pompe doseuse, additif de filtre à particules",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc, seule ou avec le réservoir",
+   "sous_familles": [
+    "Module plongeant dans le réservoir",
+    "Pompe extérieure, sur plots",
+    "Ensemble réservoir et pompe",
+    "Joint et vis"
+   ],
+   "precision": "Pompe électrique à piston. Après chaque plein de gazole, elle envoie une petite dose d'additif, calculée d'après le carburant ajouté. Modèle représenté : module plongeant avec crépine, 6 vis",
+   "qte": "1",
+   "position": "Dans le réservoir d'additif ou juste à côté",
+   "conseil": "Avant de la condamner : niveau, prise, conduite bouchée ou désamorcée, contact du bouchon de carburant. Commander la pompe à l'outil de diagnostic. Sur certains modèles, elle ne se change qu'avec le réservoir. Joint neuf, plan de joint propre, aucune poussière. Refaire l'amorçage après la pose.",
+   "associees": [
+    "reservoir_additif",
+    "conduite",
+    "calculateur"
+   ],
+   "explode": [
+    -150,
+    0,
+    -215
+   ],
+   "geo": [
+    {
+     "call": "af_pompe_platine();",
+     "mat": "additif_fap_platine",
+     "label": "Pompe doseuse"
+    },
+    {
+     "call": "af_pompe_broches();",
+     "mat": "additif_fap_laiton",
+     "label": "Pompe doseuse"
+    },
+    {
+     "call": "af_pompe_corps();",
+     "mat": "additif_fap_pom",
+     "label": "Pompe doseuse"
+    },
+    {
+     "call": "af_pompe_electro();",
+     "mat": "additif_fap_zingue",
+     "label": "Pompe doseuse"
+    },
+    {
+     "call": "af_pompe_crepine();",
+     "mat": "additif_fap_crepine",
+     "label": "Pompe doseuse"
+    },
+    {
+     "call": "af_pompe_joint();",
+     "mat": "additif_fap_joint",
+     "label": "Joint de pompe",
+     "explode": [
+      -14,
+      0,
+      -215
+     ]
+    },
+    {
+     "call": "af_pompe_vis();",
+     "mat": "additif_fap_zingue",
+     "label": "Vis de pompe",
+     "explode": [
+      -210,
+      0,
+      -215
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 6
+  },
+  {
+   "id": "sonde",
+   "libelle": "Capteur, niveau d'additif",
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Sonde de niveau vissée",
+    "Capteur intégré au module de pompe",
+    "Joint de sonde"
+   ],
+   "precision": "Signale un réservoir presque vide. Sur d'autres modèles, le capteur est intégré à la pompe, ou le niveau est seulement calculé d'après les doses envoyées. Modèle représenté : sonde vissée sur le dessus",
+   "qte": "1 (selon le modèle)",
+   "position": "Dessus du réservoir d'additif",
+   "conseil": "Message de niveau bas après un remplissage : vérifier d'abord que le compteur a été remis à zéro, puis la prise et la sonde. Joint remplacé s'il est abîmé. Respecter l'orientation marquée sur le réservoir : la prise doit rester dans l'axe du faisceau.",
+   "associees": [
+    "reservoir_additif",
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    -95
+   ],
+   "geo": [
+    {
+     "call": "af_sonde_tete();",
+     "mat": "additif_fap_platine",
+     "label": "Sonde"
+    },
+    {
+     "call": "af_sonde_tube();",
+     "mat": "additif_fap_pom",
+     "label": "Sonde"
+    },
+    {
+     "call": "af_sonde_joint();",
+     "mat": "additif_fap_joint",
+     "label": "Joint de sonde",
+     "explode": [
+      0,
+      0,
+      -143
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 7
+  },
+  {
+   "id": "injecteur",
+   "libelle": "Injecteur d'additif, réservoir de carburant",
+   "canal": "Réseau constructeur, seul ou avec le réservoir de carburant",
+   "sous_familles": [
+    "Injecteur à clapet clipsé sur le réservoir",
+    "Raccord d'entrée sur la conduite de retour de gazole",
+    "Joint"
+   ],
+   "precision": "Simple clapet, sans commande électrique. La pression de la pompe l'ouvre et l'additif tombe dans le gazole ; il se referme ensuite et empêche le retour. Modèle représenté : injecteur sur le dessus du réservoir",
+   "qte": "1",
+   "position": "Dessus du réservoir de carburant",
+   "conseil": "Rien à voir avec un injecteur du moteur ou d'urée. Il se dégage vers le haut, réservoir de carburant descendu si la place manque. Joint neuf, portée propre. Dépôt ou clapet collé : la dose n'arrive plus alors que la pompe tourne.",
+   "associees": [
+    "conduite",
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    115
+   ],
+   "geo": [
+    {
+     "call": "af_injecteur();",
+     "mat": "additif_fap_platine",
+     "label": "Injecteur à clapet"
+    },
+    {
+     "call": "af_injecteur_joint();",
+     "mat": "additif_fap_joint",
+     "label": "Joint",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 8
+  },
+  {
+   "id": "bouchon",
+   "libelle": "Bouchon, réservoir de carburant",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bouchon à clé",
+    "Bouchon sans clé avec cordon",
+    "Bouchon avec aimant (système additivé)"
+   ],
+   "precision": "Ferme la goulotte. Sur certains diesels à additif, il porte un aimant qui signale son ouverture au calculateur ; sur d'autres, l'aimant est dans la trappe. Modèle représenté : bouchon à aimant",
+   "qte": "1",
+   "position": "Goulotte de remplissage",
+   "conseil": "Un bouchon adaptable sans aimant ferme bien, mais le plein n'est plus détecté et l'additif n'est plus dosé. Le vérifier en premier si la pompe ne démarre jamais. Contrôler aussi le joint.",
+   "associees": [
+    "contact_bouchon"
+   ],
+   "explode": [
+    0,
+    0,
+    170
+   ],
+   "geo": [
+    {
+     "call": "af_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bouchon"
+    },
+    {
+     "call": "af_bouchon_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de bouchon",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "af_aimant();",
+     "mat": "additif_fap_aimant",
+     "label": "Aimant",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 9
+  },
+  {
+   "id": "contact_bouchon",
+   "libelle": "Contacteur, bouchon ou trappe de carburant",
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Contact près de la goulotte, aimant dans le bouchon",
+    "Contact près de la trappe, aimant dans la trappe"
+   ],
+   "precision": "Contact à lame souple, commandé par un aimant. Il prévient le calculateur que le réservoir s'ouvre puis se referme : c'est le signe d'un plein. Modèle représenté : sous la tête de goulotte",
+   "qte": "1",
+   "position": "Goulotte ou trappe à carburant",
+   "conseil": "Contrôler à l'outil de diagnostic : l'état doit changer à chaque ouverture. S'il ne change pas, chercher l'aimant absent, le contact décalé, la prise oxydée ou le fil coupé avant de remplacer la pompe.",
+   "associees": [
+    "bouchon",
+    "calculateur"
+   ],
+   "explode": [
+    -85,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "af_contact();",
+     "mat": "additif_fap_platine",
+     "label": "Contact"
+    },
+    {
+     "call": "af_contact_broches();",
+     "mat": "additif_fap_laiton",
+     "label": "Contact"
+    },
+    {
+     "call": "af_contact_fiche();",
+     "mat": "additif_fap_faisceau",
+     "label": "Prise du faisceau",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 10
+  },
+  {
+   "id": "calculateur",
+   "libelle": "Calculateur, additif de filtre à particules",
+   "canal": "Réseau constructeur ; configuration à l'outil de diagnostic",
+   "sous_familles": [
+    "Boîtier séparé",
+    "Fonction intégrée à un autre calculateur",
+    "Boîtier intégré au réservoir ou à la pompe"
+   ],
+   "precision": "Il compare le niveau de gazole avant et après le plein, calcule la dose, commande la pompe et compte l'additif consommé. Modèle représenté : boîtier séparé fixé sur la caisse",
+   "qte": "1 (selon le modèle)",
+   "position": "Dans l'habitacle ou près du réservoir, selon le modèle",
+   "conseil": "Boîtier neuf : le configurer, puis déclarer la quantité d'additif présente. Après chaque remplissage ou changement de poche, remettre le compteur à zéro à l'outil de diagnostic ; sans cela, le message reste et le calcul est faux. Filtre à particules remplacé : le déclarer aussi, car l'additif laisse des cendres que le calculateur prend en compte.",
+   "associees": [
+    "pompe",
+    "sonde",
+    "contact_bouchon"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "af_calculateur();",
+     "mat": "additif_fap_boitier",
+     "label": "Boîtier"
+    },
+    {
+     "call": "af_calc_broches();",
+     "mat": "additif_fap_laiton",
+     "label": "Boîtier"
+    },
+    {
+     "call": "af_calc_vis();",
+     "mat": "additif_fap_zingue",
+     "label": "Vis",
+     "explode": [
+      0,
+      0,
+      185
+     ]
+    }
+   ],
+   "vendable": true,
+   "num": 11
+  },
+  {
+   "id": "additif",
+   "libelle": "Additif, filtre à particules",
+   "canal": "Rechange indépendante (distributeurs) ou réseau constructeur ; usage professionnel conseillé par la fiche de données de sécurité",
+   "sous_familles": [
+    "1re génération (cérium)",
+    "2e génération (cérium et fer)",
+    "3e génération (fer)",
+    "Flacon de 1, 3 ou 5 L",
+    "Poche pleine"
+   ],
+   "precision": "Catalyseur dissous dans un solvant pétrolier, de couleur brune. Il se lie à la suie et abaisse la température où elle brûle, d'environ 550 °C à environ 450 °C. Le filtre catalysé, lui, porte son catalyseur sur ses parois et n'en a pas besoin",
+   "qte": "Selon le réservoir",
+   "position": "Réservoir ou poche d'additif, jamais dans le gazole",
+   "conseil": "Générations non interchangeables : choisir d'après l'immatriculation ou le numéro de série, puis confirmer par l'étiquette ou la couleur du raccord. Remplissage souvent prévu entre 60 000 et 120 000 km selon le modèle : suivre le carnet. Ce n'est pas de la solution d'urée (AUS 32) : l'urée va dans son réservoir à bouchon bleu. Urée versée dans le gazole : ne pas démarrer, faire vider. Gants nitrile, lunettes, local aéré, pas de flamme. En cas d'ingestion, ne pas faire vomir et appeler un centre antipoison. Absorber les fuites, rien à l'égout.",
+   "associees": [
+    "kit",
+    "reservoir_additif",
+    "poche"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-350,-850,-590]) af_bidon();",
+     "mat": "additif_fap_bidon",
+     "label": "Bidon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-350,-850,-560]) af_bidon_bouchon();",
+     "mat": "additif_fap_vert",
+     "label": "Bouchon du bidon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-350,-850,-590]) af_bidon_etiquette();",
+     "mat": "additif_fap_etiquette",
+     "label": "Bidon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-350,-850,-590]) af_bidon_texte();",
+     "mat": "additif_fap_encre",
+     "label": "Bidon",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "vendable": true,
+   "num": 12
+  },
+  {
+   "id": "kit",
+   "libelle": "Kit de remplissage, additif de filtre à particules",
+   "canal": "Rechange indépendante (outillage) ou réseau constructeur",
+   "sous_familles": [
+    "Kit complet avec additif",
+    "Tuyau à robinet et raccord rapide",
+    "Flacon de trop-plein",
+    "Filet et crochet"
+   ],
+   "precision": "Tuyau à robinet à brancher sur le raccord de remplissage, tuyau et flacon vide pour le trop-plein, filet et crochet pour les suspendre. L'additif descend par gravité",
+   "qte": "1",
+   "position": "Atelier",
+   "conseil": "Voiture levée, bidon plus bas que le réservoir et robinet fermé : brancher les deux tuyaux. Lever le bidon, ouvrir, et arrêter dès que l'additif sort par le trop-plein. Refermer, redescendre, laisser revenir le reste, puis débrancher et remettre les capuchons. Un kit par type d'additif, rangé fermé et propre. Finir par la remise à zéro du compteur.",
+   "associees": [
+    "additif",
+    "remplissage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-350,-660,-590]) af_kit_flacon();",
+     "mat": "additif_fap_bidon",
+     "label": "Flacon de trop-plein",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-350,-660,-590]) af_kit_filet();",
+     "mat": "additif_fap_filet",
+     "label": "Filet et crochet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-350,-660,-590]) af_kit_crochet();",
+     "mat": "additif_fap_zingue",
+     "label": "Filet et crochet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-410,-495,-590]) af_kit_tuyau();",
+     "mat": "additif_fap_souple",
+     "label": "Tuyau à robinet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-410,-495,-590]) af_kit_robinet();",
+     "mat": "additif_fap_rouge",
+     "label": "Tuyau à robinet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-410,-495,-590]) af_kit_coupleur();",
+     "mat": "additif_fap_raccord",
+     "label": "Tuyau à robinet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "vendable": true,
+   "num": 13
+  },
+  {
+   "id": "role",
+   "libelle": "Rôle de l'additif",
+   "vendable": false,
+   "precision": "Le même filtre à particules, sans et avec additif : la suie s'enflamme vers 550 °C sans additif et vers 450 °C avec lui. Le calculateur a donc moins à chauffer les gaz pour nettoyer le filtre",
+   "qte": "1",
+   "position": "Panneau explicatif",
+   "conseil": "Sans additif, les nettoyages du filtre échouent, il se bouche, le voyant moteur s'allume et la puissance peut être limitée. Message de niveau bas : intervenir sans attendre. Une fois le réservoir vide, un voyant de défaut s'allume.",
+   "associees": [
+    "additif"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-330,850,-20]) af_pan_fond();",
+     "mat": "additif_fap_panneau",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_cadre();",
+     "mat": "additif_fap_cadre",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_texte();",
+     "mat": "additif_fap_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_barre_sans();",
+     "mat": "additif_fap_barre_sans",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_barre_avec();",
+     "mat": "additif_fap_barre_avec",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_echelle();",
+     "mat": "additif_fap_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_bidon_fap();",
+     "mat": "additif_fap_brun",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_bidon_uree();",
+     "mat": "additif_fap_bleu",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_noms();",
+     "mat": "additif_fap_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-330,850,-20]) af_pan_noms2();",
+     "mat": "additif_fap_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "num": 14,
+   "ancre": [
+    -423,
+    673,
+    70
+   ]
+  },
+  {
+   "id": "contexte",
+   "libelle": "Réservoir de carburant et caisse (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Montrés pour situer le système. Goulotte de carburant raccourcie sur le modèle représenté",
+   "qte": "1",
+   "position": "Arrière de la caisse",
+   "conseil": null,
+   "associees": [
+    "injecteur",
+    "reservoir_additif"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "af_ctx_reservoir();",
+     "mat": "additif_fap_contexte",
+     "label": "Réservoir de carburant"
+    },
+    {
+     "call": "af_ctx_dessus();",
+     "mat": "additif_fap_contexte_tube",
+     "label": "Réservoir de carburant"
+    },
+    {
+     "call": "af_ctx_sangles();",
+     "mat": "additif_fap_contexte_tube",
+     "label": "Sangles"
+    },
+    {
+     "call": "af_ctx_traverse();",
+     "mat": "additif_fap_contexte",
+     "label": "Traverse et longeron"
+    },
+    {
+     "call": "af_ctx_goulotte();",
+     "mat": "additif_fap_contexte_tube",
+     "label": "Goulotte"
+    },
+    {
+     "call": "af_ctx_manchon();",
+     "mat": "additif_fap_contexte_tube",
+     "label": "Goulotte"
+    },
+    {
+     "call": "af_ctx_faisceau();",
+     "mat": "additif_fap_faisceau",
+     "label": "Faisceau"
+    },
+    {
+     "call": "af_ctx_fiches();",
+     "mat": "additif_fap_faisceau",
+     "label": "Faisceau"
+    }
+   ],
+   "num": 15
+  }
+ ]
+}

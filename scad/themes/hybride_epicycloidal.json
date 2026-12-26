@@ -639,7 +639,7 @@
    "num": 5,
    "libelle": "Pignons, arbre intermédiaire et différentiel (non vendus seuls)",
    "vendable": false,
-   "precision": "Réunissent les deux chemins vers les roues sur une seule roue de 53 dents. Démultiplication représentée jusqu'aux roues : 2,83 depuis la couronne du train, 10,84 depuis la machine 2. Sur des générations plus anciennes : chaîne, ou second train épicycloïdal pour réduire la machine 2",
+   "precision": "Réunissent les deux chemins vers les roues sur une seule roue. Modèle représenté : roue de 53 dents ; démultiplication jusqu'aux roues de 2,83 depuis la couronne du train, de 10,84 depuis la machine 2. Sur des générations plus anciennes : chaîne, ou second train épicycloïdal pour réduire la machine 2",
    "qte": "1 jeu",
    "position": "Entre le train épicycloïdal et les arbres de transmission",
    "conseil": "Présents pour la compréhension. Ronflement qui suit la vitesse de la voiture : contrôler d'abord les roulements de roue et les pneus, puis l'aspect de l'huile. Particules métalliques dans l'huile : diagnostic de la transmission avant tout échange.",
@@ -808,7 +808,7 @@
     "Transmission reconditionnée en échange standard",
     "Transmission d'occasion contrôlée"
    ],
-   "precision": "Ensemble échangé en bloc : carters, train épicycloïdal, deux machines, pignons et différentiel. Environ 80 kg pour une compacte. Ni embrayage, ni convertisseur de couple, ni démarreur, ni alternateur. Carters représentés translucides (non vendus seuls)",
+   "precision": "Ensemble échangé en bloc : carters, train épicycloïdal, deux machines, pignons et différentiel. De 80 à 90 kg environ avec l'huile pour une compacte. Ni embrayage, ni convertisseur de couple, ni démarreur, ni alternateur. Carters représentés translucides (non vendus seuls)",
    "qte": "1",
    "position": "Compartiment moteur, côté gauche du moteur thermique",
    "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
@@ -1166,8 +1166,8 @@
     "Huile de transmission automatique à la référence du constructeur",
     "Rondelles de bouchons (à remplacer)"
    ],
-   "precision": "Lubrifie le train épicycloïdal et refroidit les deux machines électriques ; à la référence exacte du constructeur, car elle est au contact des bobinages. Ordre de grandeur : 3,5 à 4 L pour une compacte",
-   "qte": "3 à 4 bidons de 1 L",
+   "precision": "Lubrifie le train épicycloïdal et refroidit les deux machines électriques ; à la référence exacte du constructeur, car elle est au contact des bobinages. Ordre de grandeur : 3,3 à 3,6 L pour une compacte",
+   "qte": "4 bidons de 1 L",
    "position": "Dans la transmission ; circuit séparé de l'huile moteur",
    "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
    "conseil": "Jamais une huile de boîte générique. Vidange par le bas, remplissage jusqu'au débordement de l'orifice, véhicule à plat, puis contrôle après un court essai. Huile noire ou odeur de brûlé : contrôler l'isolement des machines.",
