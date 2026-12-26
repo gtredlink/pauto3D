@@ -152,7 +152,7 @@
    "precision": "H7, 12 V, 55 W, culot PX26d",
    "qte": "2 (1 par projecteur)",
    "position": "Feu de croisement",
-   "conseil": "Remplacer par paire pour garder un éclairage homogène. Ne pas toucher le verre de quartz avec les doigts. Contrôler le réglage des projecteurs après remplacement. Une H7 à LED n'est admise sur route que si elle est homologuée et si le véhicule figure dans la liste du fabricant. Garder à bord le justificatif d'homologation, ou coller près du projecteur l'autocollant fourni : le contrôle technique les demande.",
+   "conseil": "Remplacer par paire pour garder un éclairage homogène. Ne pas toucher le verre de quartz avec les doigts. Contrôler le réglage des projecteurs après remplacement. Une H7 à LED n'est admise sur route que si elle est homologuée et si le véhicule figure dans la liste du fabricant. Garder à bord le justificatif d'homologation et coller près du projecteur l'autocollant fourni : ils prouvent la conformité en cas de contrôle.",
    "associees": [
     "projecteur",
     "ampoule_h1"
@@ -261,7 +261,7 @@
     "Verre argenté (lumière orange)",
     "Longue durée"
    ],
-   "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés à 150°)",
+   "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés)",
    "qte": "2 à l'avant (et 2 à l'arrière)",
    "position": "Clignotants avant",
    "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement plus rapide, ou un témoin qui reste fixe ou éteint, signale une ampoule grillée.",
@@ -306,7 +306,7 @@
     "Électrique à molette (halogène)",
     "Automatique (xénon et LED, pilotage par calculateur)"
    ],
-   "precision": "Moteur électrique 12 V propre au projecteur. Modèle représenté : fixation à baïonnette, rotule, prise 3 voies",
+   "precision": "Moteur électrique 12 V propre au projecteur. Réglage manuel par molette, ou automatique. Le réglage automatique et le lave-projecteurs sont obligatoires quand la source du feu de croisement dépasse 2 000 lumens : c'est le cas du xénon courant de 35 W. Modèle représenté : fixation à baïonnette, rotule, prise 3 voies",
    "qte": "1 par projecteur",
    "position": "Arrière du projecteur, en bas",
    "conseil": "Quart de tour puis dégager la rotule du support de réflecteur. Après pose, molette au tableau de bord sur 0 et régler la portée au régloscope.",

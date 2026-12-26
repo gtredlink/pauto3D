@@ -491,6 +491,12 @@
           "id": "roues",
           "titre": "Jantes, valves et fixations",
           "mots": "Jantes, valves, capteurs de pression et fixations"
+        },
+        {
+          "id": "equipement_hiver",
+          "titre": "Chaînes et équipements d'hiver",
+          "mots": "chaînes à neige chaussettes hiver loi Montagne",
+          "a_venir": true
         }
       ]
     },
@@ -681,6 +687,12 @@
             "hybride",
             "electrique"
           ]
+        },
+        {
+          "id": "depannage_batterie",
+          "titre": "Charge et dépannage de batterie",
+          "mots": "chargeur booster câbles de démarrage pinces batterie à plat",
+          "a_venir": true
         }
       ],
       "motorisations": [
@@ -756,6 +768,12 @@
             "hybride",
             "electrique"
           ]
+        },
+        {
+          "id": "chauffage_habitacle",
+          "titre": "Chauffage et distribution d'air",
+          "mots": "aérotherme radiateur de chauffage volet mélangeur pulseur",
+          "a_venir": true
         }
       ],
       "motorisations": [
@@ -858,6 +876,12 @@
           "id": "habitacle",
           "titre": "Sièges et habitacle",
           "mots": "Sièges et aménagement intérieur"
+        },
+        {
+          "id": "attelage",
+          "titre": "Attelage de remorque",
+          "mots": "attelage crochet rotule faisceau 7 broches 13 broches remorque caravane",
+          "a_venir": true
         }
       ],
       "motorisations": [

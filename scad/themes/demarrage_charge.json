@@ -164,7 +164,7 @@
    "precision": "Forte section, propre au véhicule : le démarreur appelle plusieurs centaines d'ampères, cosses à œillet M6 à M10 ; modèle représenté : câble +, câble de charge et câble de masse",
    "qte": "3 (1 de chaque)",
    "position": "Batterie, démarreur, alternateur, masse caisse",
-   "conseil": "Contrôler la chute de tension au démarrage (ordre de grandeur : 0,3 V environ côté positif, 0,2 V au plus côté masse, soit 0,5 V au total) ; remplacer tout câble oxydé ou à gaine fendue.",
+   "conseil": "Contrôler la chute de tension au démarrage (ordre de grandeur : 0,2 à 0,3 V côté positif, 0,2 V au plus côté masse, 0,5 V au total au maximum) ; remplacer tout câble oxydé ou à gaine fendue.",
    "associees": [
     "cosse_batterie",
     "capteur_batterie",

@@ -1085,7 +1085,7 @@
    "precision": "Un vernis chargé d'argent rétablit le courant sur une petite coupure : 25 mm au plus en ordre de grandeur. Modèle représenté : flacon, pinceau et pochoir adhésif. Sur la loupe, un filament est coupé, le suivant est réparé entre deux bandes de ruban.",
    "qte": "1 flacon pour plusieurs filaments",
    "position": "Face intérieure de la lunette",
-   "conseil": "Chauffage et contact coupés. Nettoyer à l'alcool, poser un ruban au-dessus et au-dessous du filament, bien agiter le vernis, puis le déposer en débordant de 3 à 6 mm de chaque côté de la coupure. Passer deux ou trois couches, selon la notice. Retirer le ruban et attendre avant de remettre le chauffage : de 3 à 24 heures selon le produit. Au-delà de quelques filaments coupés (un constructeur fixe la limite à 4), remplacer la lunette. Ne sert à rien si la panne vient du fusible, du relais ou d'une cosse.",
+   "conseil": "Chauffage et contact coupés. Nettoyer à l'alcool, poser un ruban au-dessus et au-dessous du filament, bien agiter le vernis, puis le déposer en débordant de 3 à 6 mm de chaque côté de la coupure. Passer deux ou trois couches, selon la notice. Retirer le ruban et attendre avant de remettre le chauffage : jusqu'à 24 heures selon le produit. Au-delà de quelques filaments coupés (un constructeur fixe la limite à 4), remplacer la lunette. Ne sert à rien si la panne vient du fusible, du relais ou d'une cosse.",
    "associees": [
     "lunette",
     "connexion_lunette"

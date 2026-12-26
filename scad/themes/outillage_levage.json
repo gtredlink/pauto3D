@@ -405,10 +405,10 @@
     "Bouchon de réservoir",
     "Huile pour cric hydraulique"
    ],
-   "precision": "Multiplie l'effort : un petit piston de pompe (Ø 14 mm environ) alimente un gros piston de vérin (Ø 45 à 50 mm environ), soit une dizaine de fois plus de surface. Le réservoir entoure le cylindre. Les trois coupes de principe, hors échelle et canaux ramenés dans un seul plan, montrent le trajet de l'huile. Aspiration : le piston monte, le clapet 1 s'ouvre, le clapet 2 tient la charge. Refoulement : le piston descend, le clapet 1 se ferme, le clapet 2 s'ouvre, la tige sort. Descente : la vis 3 desserrée relie le cylindre au réservoir, le poids du véhicule repousse la tige",
+   "precision": "Multiplie l'effort : un petit piston de pompe alimente un gros piston de vérin, de surface bien plus grande. La force est multipliée dans le même rapport. Le réservoir entoure le cylindre. Les trois coupes de principe, hors échelle et canaux ramenés dans un seul plan, montrent le trajet de l'huile. Aspiration : le piston monte, le clapet 1 s'ouvre, le clapet 2 tient la charge. Refoulement : le piston descend, le clapet 1 se ferme, le clapet 2 s'ouvre, la tige sort. Descente : la vis 3 desserrée relie le cylindre au réservoir, le poids du véhicule repousse la tige",
    "qte": "1 par cric",
    "position": "Entre les flancs du châssis, derrière le bras",
-   "conseil": "Le cric ne monte pas jusqu'en haut : niveau d'huile, à contrôler tige rentrée. Il est mou ou saccadé : purger l'air, vis de descente ouverte, par quelques coups de pompe à vide. Huile pour cric, souvent ISO VG 32 : jamais de liquide de frein ni d'huile de boîte, qui abîment les joints. Tige rayée ou piquée : remplacer le groupe, un joint neuf n'y tiendra pas. Ouvrir seulement sans charge et bras au repos.",
+   "conseil": "Le cric ne monte pas jusqu'en haut : niveau d'huile, à contrôler tige rentrée. Il est mou ou saccadé : purger l'air, vis de descente ouverte, par quelques coups de pompe à vide. Huile hydraulique pour cric, à la viscosité donnée par la notice : jamais de liquide de frein, d'huile de boîte ni d'huile moteur, qui abîment les joints. Tige rayée ou piquée : remplacer le groupe, un joint neuf n'y tiendra pas. Ouvrir seulement sans charge et bras au repos.",
    "associees": [
     "clapets_joints",
     "cric_rouleur"
@@ -1055,7 +1055,7 @@
     "Clapets d'aspiration et de refoulement",
     "Limiteur de charge"
    ],
-   "precision": "Des billes d'acier de 4 à 10 mm environ ferment les canaux sur un siège usiné dans le bloc. Clapet d'aspiration : laisse entrer l'huile du réservoir. Clapet de refoulement : empêche l'huile du cylindre de revenir vers la pompe. Vis de descente : pousse sa bille sur le siège, une rotation du manche la desserre. Limiteur de charge : son ressort est taré pour renvoyer l'huile au réservoir quand on dépasse la capacité",
+   "precision": "Des billes d'acier ferment les canaux sur un siège usiné dans le bloc. Clapet d'aspiration : laisse entrer l'huile du réservoir. Clapet de refoulement : empêche l'huile du cylindre de revenir vers la pompe. Vis de descente : pousse sa bille sur le siège, une rotation du manche la desserre. Limiteur de charge : son ressort est taré pour renvoyer l'huile au réservoir quand on dépasse la capacité",
    "qte": "1 pochette par cric",
    "position": "Dans le bloc de pompe, sur le piston et aux deux bouts du réservoir",
    "conseil": "La charge redescend seule : vis de descente mal serrée, impureté sous une bille, siège marqué ou joint de piston usé. Le cric ne lève pas : vis de descente ouverte, air, clapet qui colle. Commander la pochette d'après la plaque du cric. Au remontage : propreté absolue, billes et joints neufs, huile neuve. Ne jamais retoucher le limiteur de charge : il est réglé en usine et souvent plombé.",
@@ -1581,7 +1581,7 @@
     "À vis de réglage",
     "À tête en V ou à tampon caoutchouc"
    ],
-   "precision": "Soutient le véhicule une fois levé : un appui mécanique, sans huile. Crémaillère : la colonne monte librement, le cliquet la retient, une goupille de sécurité double le cliquet sur beaucoup de modèles. Goupille : une broche traverse le fût et la colonne ; réglage par crans, rien à déclencher par erreur. Course très variable en 3 t : de 250 à 300 mm pour une chandelle basse, de 295 à 425 mm pour une chandelle courante. Des fabricants les déclarent conformes à l'EN 1494, qui couvre les crics et les équipements de levage associés",
+   "precision": "Soutient le véhicule une fois levé : un appui mécanique, sans huile. Crémaillère : la colonne monte librement, le cliquet la retient, une goupille de sécurité double le cliquet sur beaucoup de modèles. Goupille : une broche traverse le fût et la colonne ; réglage par crans, rien à déclencher par erreur. Hauteur très variable en 3 t : de 250 à 300 mm pour une chandelle basse, de 290 à 425 mm pour une chandelle courante. Des fabricants les déclarent conformes à l'EN 1494, qui couvre les crics et les équipements de levage associés",
    "qte": "2 au minimum, par paire identique",
    "position": "Sous les points d'appui du constructeur, sur sol dur et plat",
    "conseil": "Capacité : elle est souvent donnée pour la paire, lire la plaque. Même hauteur des deux côtés, goupille engagée, puis descendre le cric lentement et vérifier l'assise en poussant la caisse avant de passer dessous. À contrôler à chaque emploi : pied voilé, soudure fissurée, dents ou cliquet usés, broche d'origine présente. Jamais de vis à la place de la broche, jamais de parpaing ni de cale en bois empilée.",
@@ -1822,7 +1822,7 @@
     "Balancier de charge",
     "Vérin de rechange"
    ],
-   "precision": "Dépose et repose un moteur ou une boîte par le haut. Représentée à l'échelle 1/3. La capacité tombe quand on allonge la flèche : sur un modèle de 1 t, 1 000, 750, 500 puis 250 kg de la position la plus courte à la plus longue, soit 855 à 1 130 mm. Crochet à 1,9 à 2,5 m au plus haut selon le modèle. Les pieds se relèvent pour le rangement",
+   "precision": "Dépose et repose un moteur ou une boîte par le haut. Représentée à l'échelle 1/3. La capacité tombe quand on allonge la flèche : sur un modèle de 1 t, 1 000, 750, 500 puis 250 kg de la position la plus courte à la plus longue, soit 855 à 1 130 mm. Crochet à 2 m environ au plus haut sur un modèle de 1 t. Les pieds se relèvent pour le rangement",
    "qte": "1 par atelier",
    "position": "Sur sol plat, pieds glissés sous l'avant du véhicule",
    "conseil": "Lire la charge admise à la position réelle de la flèche, pas la plaque « 1 t ». Broches de flèche et de pieds engagées, linguet du crochet fermé, élingue ou chaîne marquée de sa charge. Déplacer la charge au plus bas, sans à-coup ; personne dessous. Vérification générale périodique tous les 12 mois, y compris élingues et chaînes : c'est une obligation (arrêté du 1er mars 2004), pas un simple conseil. Huile du vérin : environ 30 cSt à 40 °C, niveau contrôlé tige rentrée.",
