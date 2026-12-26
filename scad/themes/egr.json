@@ -127,6 +127,105 @@
    "metalness": 0,
    "roughness": 0.6,
    "opacity": 0.38
+  },
+  "egr_siege": {
+   "color": [
+    0.86,
+    0.66,
+    0.28
+   ],
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "egr_panneau": {
+   "color": [
+    0.13,
+    0.17,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "egr_cadre": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "egr_texte": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "egr_air": {
+   "color": [
+    0.16,
+    0.46,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "egr_chaud": {
+   "color": [
+    0.9,
+    0.4,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "egr_boucle_hp": {
+   "color": [
+    0.92,
+    0.2,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "egr_boucle_bp": {
+   "color": [
+    0.2,
+    0.72,
+    0.38
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "egr_organe": {
+   "color": [
+    0.38,
+    0.42,
+    0.49
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "egr_calamine": {
+   "color": [
+    0.012,
+    0.011,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "egr_gaz": {
+   "color": [
+    0.5,
+    0.27,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.7
   }
  },
  "pieces": [
@@ -140,10 +239,10 @@
     "Capteur intégré à la vanne (non vendu seul)",
     "Capteur rapporté vissé"
    ],
-   "precision": "Potentiomètre ou capteur sans contact (effet Hall) selon la vanne, 3 à 5 broches ; mesure l'angle de la roue de sortie, donc l'ouverture du clapet. Modèle représenté : capteur rapporté sur le couvercle de la vanne",
+   "precision": "Potentiomètre ou capteur sans contact (effet Hall) selon la vanne. Mesure l'angle de la roue de sortie, donc l'ouverture du clapet : le calculateur vérifie que la vanne obéit. Modèle représenté : capteur rapporté sur le couvercle de la vanne",
    "qte": "1",
    "position": "Sur le couvercle de la vanne EGR, dans l'axe de la tige",
-   "conseil": "Sur beaucoup de vannes le capteur n'est pas vendu seul : remplacer la vanne. Apprentissage des butées à la valise après montage.",
+   "conseil": "Sur beaucoup de vannes le capteur n'est pas vendu seul : remplacer la vanne. Apprentissage des butées à l'outil de diagnostic après montage. Signal incohérent : contrôler d'abord le connecteur et chercher un clapet bloqué par la calamine.",
    "associees": [
     "vanne"
    ],
@@ -161,7 +260,10 @@
       0,
       245
      ],
-     "label": "Capteur"
+     "label": "Capteur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_capteur_position_vis();",
@@ -171,8 +273,14 @@
       0,
       270
      ],
-     "label": "Vis du capteur"
+     "label": "Vis du capteur",
+     "motorisations": [
+      "diesel"
+     ]
     }
+   ],
+   "motorisations": [
+    "diesel"
    ]
   },
   {
@@ -188,15 +296,16 @@
     "Basse pression (diesel, module après FAP)",
     "Essence (non refroidie ou refroidie)"
    ],
-   "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Modèle représenté : électrique haute pression diesel, à clapet, placée après le refroidisseur",
+   "precision": "Dose les gaz brûlés renvoyés à l'admission. Il y a moins d'oxygène dans le cylindre, la combustion est moins chaude et il se forme moins d'oxydes d'azote. Clapet ou papillon commandé, corps parfois refroidi par liquide. Modèle représenté : électrique haute pression diesel, à clapet, placée après le refroidisseur",
    "qte": "1",
    "position": "Sur le collecteur d'admission, après le boîtier papillon, côté boîte (bout de moteur)",
-   "conseil": "La calamine est un symptôme (EGR trop sollicitée, injection, huile) : nettoyer aussi le piquage et le tube. Joints neufs, apprentissage à la valise.",
+   "conseil": "Bloquée ouverte : ralenti instable, à-coups, manque de puissance, fumée noire. Bloquée fermée : plus d'oxydes d'azote, voyant moteur. La calamine est un symptôme (EGR trop sollicitée, injection, huile) : traiter la cause et nettoyer aussi le piquage et le tube. Nettoyage : possible sur un simple encrassement, déconseillé par certains fabricants ; ne répare pas une vanne en panne. Joints neufs, apprentissage à l'outil de diagnostic. Travailler moteur froid. Supprimer ou neutraliser l'EGR est interdit par le Code de la route et puni d'une amende.",
    "associees": [
     "capteur_position",
     "tubes",
     "joints",
-    "refroidisseur"
+    "refroidisseur",
+    "papillon"
    ],
    "explode": [
     15,
@@ -212,7 +321,10 @@
       0,
       150
      ],
-     "label": "Corps en aluminium"
+     "label": "Corps en aluminium",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_clapet();",
@@ -222,7 +334,10 @@
       0,
       84
      ],
-     "label": "Clapet et tige"
+     "label": "Clapet et tige",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_siege();",
@@ -232,7 +347,10 @@
       0,
       116
      ],
-     "label": "Siège du clapet"
+     "label": "Siège du clapet",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_ressort();",
@@ -242,7 +360,10 @@
       0,
       84
      ],
-     "label": "Ressort de rappel"
+     "label": "Ressort de rappel",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_reducteur();",
@@ -252,7 +373,10 @@
       0,
       173
      ],
-     "label": "Réducteur"
+     "label": "Réducteur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_axe();",
@@ -262,7 +386,10 @@
       0,
       173
      ],
-     "label": "Réducteur"
+     "label": "Réducteur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_pignon();",
@@ -272,7 +399,10 @@
       0,
       150
      ],
-     "label": "Pignon du moteur électrique"
+     "label": "Pignon du moteur électrique",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_actionneur();",
@@ -282,7 +412,10 @@
       0,
       210
      ],
-     "label": "Couvercle et connecteur du moteur"
+     "label": "Couvercle et connecteur du moteur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_vis_couvercle();",
@@ -292,7 +425,10 @@
       0,
       236
      ],
-     "label": "Vis du couvercle"
+     "label": "Vis du couvercle",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vanne_vis();",
@@ -302,25 +438,172 @@
       0,
       185
      ],
-     "label": "Vis de fixation de la vanne"
+     "label": "Vis de fixation de la vanne",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "ege_vanne_corps();",
+     "mat": "egr_alu",
+     "label": "Corps refroidi, ouvert par une coupe",
+     "explode": [
+      64,
+      95,
+      28
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_tubulures();",
+     "mat": "egr_inox",
+     "label": "Corps refroidi, ouvert par une coupe",
+     "explode": [
+      64,
+      95,
+      28
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_siege();",
+     "mat": "egr_siege",
+     "label": "Siège du clapet",
+     "explode": [
+      64,
+      95,
+      28
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_clapet();",
+     "mat": "acier",
+     "label": "Clapet et tige",
+     "explode": [
+      43,
+      95,
+      76
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_guide();",
+     "mat": "egr_inox",
+     "label": "Guide de la tige",
+     "explode": [
+      37,
+      95,
+      88
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_ressort();",
+     "mat": "acier",
+     "label": "Ressort de rappel",
+     "explode": [
+      32,
+      95,
+      99
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_moteur();",
+     "mat": "egr_plastique",
+     "label": "Moteur électrique et connecteur",
+     "explode": [
+      9,
+      95,
+      152
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_moteur_vis();",
+     "mat": "egr_zingue",
+     "label": "Vis du moteur",
+     "explode": [
+      -3,
+      95,
+      178
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_vis();",
+     "mat": "egr_zingue",
+     "label": "Vis de fixation de la vanne",
+     "explode": [
+      80,
+      95,
+      35
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vanne_vis_culasse();",
+     "mat": "egr_zingue",
+     "label": "Vis de fixation de la vanne",
+     "explode": [
+      64,
+      143,
+      28
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
    ],
    "selon": {
     "essence": {
-     "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Sur un moteur à essence, la recirculation réduit aussi la consommation à charge partielle. Montage représenté : disposition d'un diesel",
+     "position": "Boulonnée à la sortie de l'échangeur, au bout de la culasse côté boîte, avant le collecteur d'admission",
      "sous_familles": [
       "Électrique (moteur à courant continu)",
       "Pneumatique (à dépression)",
       "Essence (non refroidie ou refroidie)"
-     ]
+     ],
+     "conseil": "Bloquée ouverte : ralenti instable, à-coups, risque de calage. Bloquée fermée : cliquetis à l'accélération, consommation en hausse, voyant moteur. Avant de commander, vérifier que le moteur a bien une vanne. Nettoyage : possible sur un simple encrassement, déconseillé par certains fabricants ; ne répare pas une vanne en panne. Joints neufs, procédure d'apprentissage du constructeur, circuit d'eau purgé si le corps est refroidi. Travailler moteur froid. Supprimer ou neutraliser l'EGR est interdit par le Code de la route et puni d'une amende.",
+     "precision": "Beaucoup de moteurs à essence n'ont pas de vanne EGR : le calage variable des arbres à cames garde une part des gaz brûlés dans le cylindre (EGR interne). Quand le circuit externe existe, la vanne dose des gaz refroidis : moins d'oxydes d'azote. Sur un moteur à essence, la recirculation réduit aussi la consommation à charge partielle. Modèle représenté : électrique, à clapet, corps refroidi par eau et ouvert par une coupe"
     },
     "hybride": {
-     "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Sur un hybride à essence, les gaz sont prélevés après le catalyseur, refroidis, puis dosés par la vanne. Montage représenté : disposition d'un diesel",
+     "position": "Boulonnée à la sortie de l'échangeur, au bout de la culasse côté boîte, avant le collecteur d'admission",
      "sous_familles": [
       "Électrique (moteur à courant continu)",
       "Pneumatique (à dépression)",
       "Essence (non refroidie ou refroidie)"
-     ]
+     ],
+     "conseil": "Bloquée ouverte : ralenti instable, à-coups, risque de calage. Bloquée fermée : cliquetis à l'accélération, consommation en hausse, voyant moteur. Avant de commander, vérifier que le moteur a bien une vanne. Nettoyage : possible sur un simple encrassement, déconseillé par certains fabricants ; ne répare pas une vanne en panne. Joints neufs, procédure d'apprentissage du constructeur, circuit d'eau purgé si le corps est refroidi. Travailler moteur froid. Supprimer ou neutraliser l'EGR est interdit par le Code de la route et puni d'une amende.",
+     "precision": "Sur un hybride à essence, les gaz sont prélevés après le catalyseur, refroidis, puis dosés par la vanne : moins d'oxydes d'azote et moins de consommation. Tous les hybrides n'ont pas ce circuit externe : le calage variable des arbres à cames peut garder les gaz brûlés dans le cylindre (EGR interne). Modèle représenté : électrique, à clapet, corps refroidi par eau et ouvert par une coupe"
     }
    }
   },
@@ -335,10 +618,10 @@
     "Tube avec soufflet (compensateur)",
     "Tube flexible tressé"
    ],
-   "precision": "Inox Ø 30 à 45 mm, paroi mince, brides 2 trous ; soufflet de dilatation côté échappement",
+   "precision": "Inox à paroi mince, brides à deux trous. Le soufflet, côté échappement, absorbe la dilatation du métal chaud",
    "qte": "2",
    "position": "Collecteur d'échappement → refroidisseur ; refroidisseur → vanne",
-   "conseil": "Contrôler le soufflet (fissures, fuites noires) ; joints neufs aux deux brides, ne pas tordre le tube au montage.",
+   "conseil": "Contrôler le soufflet et les brides : une fissure laisse des traces de suie et un sifflement. Joints neufs aux deux brides, présenter toutes les vis à la main avant de serrer, ne pas tordre le tube au montage.",
    "associees": [
     "joints",
     "refroidisseur",
@@ -358,7 +641,10 @@
       80,
       -20
      ],
-     "label": "Tube collecteur d'échappement → refroidisseur"
+     "label": "Tube collecteur d'échappement → refroidisseur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_tube_1_soufflet();",
@@ -368,7 +654,10 @@
       80,
       -20
      ],
-     "label": "Soufflet de dilatation"
+     "label": "Soufflet de dilatation",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vis_tube_1();",
@@ -378,7 +667,10 @@
       112,
       -20
      ],
-     "label": "Vis de bride"
+     "label": "Vis de bride",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vis_tube_1_haut();",
@@ -388,7 +680,10 @@
       80,
       -46
      ],
-     "label": "Vis de bride"
+     "label": "Vis de bride",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_tube_2();",
@@ -398,7 +693,10 @@
       80,
       60
      ],
-     "label": "Tube refroidisseur → vanne"
+     "label": "Tube refroidisseur → vanne",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vis_tube_2();",
@@ -408,7 +706,10 @@
       80,
       60
      ],
-     "label": "Vis de bride"
+     "label": "Vis de bride",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_vis_tube_2_vanne();",
@@ -418,9 +719,76 @@
       108,
       60
      ],
-     "label": "Vis de bride"
+     "label": "Vis de bride",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "ege_tube();",
+     "mat": "egr_inox",
+     "label": "Tube vanne → collecteur d'admission",
+     "explode": [
+      119,
+      95,
+      52
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vis_tube_vanne();",
+     "mat": "egr_zingue",
+     "label": "Vis de bride",
+     "explode": [
+      148,
+      95,
+      65
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_vis_tube_adm();",
+     "mat": "egr_zingue",
+     "label": "Vis de bride",
+     "explode": [
+      119,
+      129,
+      52
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
-   ]
+   ],
+   "selon": {
+    "essence": {
+     "qte": "1",
+     "position": "Vanne → collecteur d'admission",
+     "sous_familles": [
+      "Tube rigide",
+      "Tube avec soufflet (compensateur)"
+     ],
+     "precision": "Inox à paroi mince, une bride à deux trous à chaque bout. Le tube d'entrée fait corps avec l'échangeur. Modèle représenté : tube rigide, gaz déjà refroidis",
+     "conseil": "Contrôler les brides et chercher les traces de suie. Une entrée d'air à ce tube dérègle le ralenti. Joints neufs aux deux brides, présenter toutes les vis à la main avant de serrer."
+    },
+    "hybride": {
+     "qte": "1",
+     "position": "Vanne → collecteur d'admission",
+     "sous_familles": [
+      "Tube rigide",
+      "Tube avec soufflet (compensateur)"
+     ],
+     "precision": "Inox à paroi mince, une bride à deux trous à chaque bout. Le tube d'entrée fait corps avec l'échangeur. Modèle représenté : tube rigide, gaz déjà refroidis",
+     "conseil": "Contrôler les brides et chercher les traces de suie. Une entrée d'air à ce tube dérègle le ralenti. Joints neufs aux deux brides, présenter toutes les vis à la main avant de serrer."
+    }
+   }
   },
   {
    "id": "joints",
@@ -433,10 +801,10 @@
     "Joint graphite",
     "Kit de joints EGR"
    ],
-   "precision": "Tôle d'acier emboutie, multicouche, ou graphite ; 2 ou 3 trous selon la bride",
+   "precision": "Tôle d'acier emboutie, multicouche, ou graphite ; forme et nombre de trous selon la bride",
    "qte": "5",
    "position": "Aux cinq brides du circuit EGR",
-   "conseil": "Toujours neufs, sans pâte ; plans de joint décalaminés.",
+   "conseil": "Toujours neufs, sans pâte ; plans de joint décalaminés. Après montage, chercher une fuite de gaz moteur tournant.",
    "associees": [
     "tubes",
     "vanne",
@@ -456,7 +824,10 @@
       42,
       -10
      ],
-     "label": "Joint collecteur d'échappement / tube"
+     "label": "Joint collecteur d'échappement / tube",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_joint_refroid_entree();",
@@ -466,7 +837,10 @@
       80,
       22
      ],
-     "label": "Joint tube / entrée du refroidisseur"
+     "label": "Joint tube / entrée du refroidisseur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_joint_refroid_sortie();",
@@ -476,7 +850,10 @@
       80,
       60
      ],
-     "label": "Joint sortie du refroidisseur / tube"
+     "label": "Joint sortie du refroidisseur / tube",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_joint_vanne_entree();",
@@ -486,7 +863,10 @@
       16,
       150
      ],
-     "label": "Joint tube / entrée de vanne"
+     "label": "Joint tube / entrée de vanne",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_joint_vanne_sortie();",
@@ -496,9 +876,78 @@
       0,
       44
      ],
-     "label": "Joint vanne / collecteur d'admission"
+     "label": "Joint vanne / collecteur d'admission",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "ege_joint_catalyseur();",
+     "mat": "egr_joint",
+     "label": "Joint catalyseur / échangeur",
+     "explode": [
+      0,
+      45,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_joint_vanne_entree();",
+     "mat": "egr_joint",
+     "label": "Joint échangeur / vanne",
+     "explode": [
+      33,
+      95,
+      15
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_joint_vanne_sortie();",
+     "mat": "egr_joint",
+     "label": "Joint vanne / tube",
+     "explode": [
+      91,
+      95,
+      40
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_joint_admission();",
+     "mat": "egr_joint",
+     "label": "Joint tube / collecteur d'admission",
+     "explode": [
+      40,
+      70,
+      20
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
-   ]
+   ],
+   "selon": {
+    "essence": {
+     "qte": "4",
+     "position": "Aux quatre brides du circuit EGR"
+    },
+    "hybride": {
+     "qte": "4",
+     "position": "Aux quatre brides du circuit EGR"
+    }
+   }
   },
   {
    "id": "actionneur_bypass",
@@ -510,7 +959,7 @@
     "Capsule à dépression (avec électrovanne de commande)",
     "Actionneur électrique"
    ],
-   "precision": "Capsule à dépression, tige et levier sur l'axe du volet de by-pass. Moteur froid, le volet fait passer les gaz à côté du faisceau : le moteur et le catalyseur chauffent plus vite. Modèle représenté : pneumatique",
+   "precision": "Capsule à dépression, tige et levier sur l'axe du volet de by-pass. Moteur froid, le volet fait passer les gaz à côté du faisceau : le moteur et le catalyseur chauffent plus vite. Il sert aussi quand il faut des gaz chauds, pour régénérer le filtre à particules. Modèle représenté : pneumatique",
    "qte": "1",
    "position": "Sur le boîtier du volet, à l'entrée du refroidisseur EGR",
    "conseil": "Volet bloqué = défaut de température de gaz EGR : contrôler la dépression et la liberté de l'axe avant de changer le refroidisseur.",
@@ -518,7 +967,7 @@
     "refroidisseur"
    ],
    "explode": [
-    -50,
+    -25,
     125,
     85
    ],
@@ -527,42 +976,57 @@
      "call": "egr_actionneur_bypass();",
      "mat": "egr_plastique",
      "explode": [
-      -50,
+      -25,
       125,
       85
      ],
-     "label": "Capsule à dépression"
+     "label": "Capsule à dépression",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_actionneur_tige();",
      "mat": "egr_zingue",
      "explode": [
-      -50,
+      -25,
       125,
       85
      ],
-     "label": "Tige et levier du volet"
+     "label": "Tige et levier du volet",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_actionneur_support();",
      "mat": "egr_inox",
      "explode": [
-      -50,
+      -25,
       125,
       85
      ],
-     "label": "Support"
+     "label": "Support",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_actionneur_vis();",
      "mat": "egr_zingue",
      "explode": [
-      -50,
+      -25,
       125,
       108
      ],
-     "label": "Vis du support"
+     "label": "Vis du support",
+     "motorisations": [
+      "diesel"
+     ]
     }
+   ],
+   "motorisations": [
+    "diesel"
    ]
   },
   {
@@ -576,15 +1040,16 @@
     "Refroidisseur seul",
     "Module refroidisseur + vanne (EGR basse pression)"
    ],
-   "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : haute pression avec by-pass, ouvert par des coupes",
+   "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau. Des gaz plus froids abaissent encore la température de combustion, donc les oxydes d'azote. Volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : haute pression avec by-pass, ouvert par des coupes",
    "qte": "1",
    "position": "Bout de moteur côté boîte, entre collecteur d'échappement et vanne",
-   "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Purger le circuit de refroidissement après remplacement : une bulle d'air crée un point chaud qui peut fissurer le refroidisseur neuf. Contrôler aussi la pompe à eau et l'absence de fuite.",
+   "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Moteur arrêté, le liquide peut couler vers l'échappement ou l'admission, jusque dans un cylindre. Risque d'incendie connu : sur certains diesels rappelés, le liquide mêlé à la suie a pu brûler et percer le collecteur d'admission ; vérifier les rappels du véhicule. Moteur froid pour ouvrir le circuit : le liquide chaud est sous pression. Purger le circuit de refroidissement après remplacement : une bulle d'air crée un point chaud qui peut fissurer le refroidisseur neuf. Contrôler aussi la pompe à eau et l'absence de fuite.",
    "associees": [
     "actionneur_bypass",
     "tubes",
     "durites",
-    "joints"
+    "joints",
+    "vanne"
    ],
    "explode": [
     -30,
@@ -600,7 +1065,10 @@
       80,
       60
      ],
-     "label": "Corps du refroidisseur"
+     "label": "Corps du refroidisseur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_boitier();",
@@ -610,7 +1078,10 @@
       80,
       60
      ],
-     "label": "Boîtier du volet de by-pass"
+     "label": "Boîtier du volet de by-pass",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_volet();",
@@ -620,7 +1091,10 @@
       80,
       60
      ],
-     "label": "Volet de by-pass et cloison"
+     "label": "Volet de by-pass et cloison",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_faisceau();",
@@ -630,7 +1104,10 @@
       80,
       60
      ],
-     "label": "Faisceau de tubes plats"
+     "label": "Faisceau de tubes plats",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_ailettes();",
@@ -640,7 +1117,10 @@
       80,
       60
      ],
-     "label": "Ailettes ondulées des tubes"
+     "label": "Ailettes ondulées des tubes",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_canal();",
@@ -650,7 +1130,10 @@
       80,
       60
      ],
-     "label": "Canal direct (by-pass)"
+     "label": "Canal direct (by-pass)",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_tubulures();",
@@ -660,7 +1143,10 @@
       80,
       60
      ],
-     "label": "Tubulures d'eau"
+     "label": "Tubulures d'eau",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_pattes();",
@@ -670,7 +1156,10 @@
       80,
       60
      ],
-     "label": "Pattes de fixation"
+     "label": "Pattes de fixation",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_refroidisseur_vis();",
@@ -680,15 +1169,116 @@
       112,
       60
      ],
-     "label": "Vis de fixation"
+     "label": "Vis de fixation",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "ege_refroidisseur();",
+     "mat": "egr_inox",
+     "label": "Échangeur et son tube d'entrée",
+     "explode": [
+      0,
+      95,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_tubes_plats();",
+     "mat": "egr_tube_plat",
+     "label": "Faisceau de tubes plats",
+     "explode": [
+      0,
+      95,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_ailettes();",
+     "mat": "egr_inox",
+     "label": "Ailettes ondulées des tubes",
+     "explode": [
+      0,
+      95,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_tubulures();",
+     "mat": "egr_inox",
+     "label": "Tubulures d'eau",
+     "explode": [
+      0,
+      95,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_refroidisseur_vis();",
+     "mat": "egr_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      135,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_ecrous_catalyseur();",
+     "mat": "egr_zingue",
+     "label": "Écrous côté catalyseur",
+     "explode": [
+      0,
+      135,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
    ],
    "selon": {
     "essence": {
-     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : refroidisseur de diesel avec by-pass, ouvert par des coupes"
+     "position": "Bout de moteur côté boîte, entre le catalyseur et la vanne",
+     "sous_familles": [
+      "Échangeur avec tube d'entrée",
+      "Échangeur seul",
+      "Module échangeur + vanne"
+     ],
+     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau. Les gaz sont pris après le catalyseur : ils arrivent épurés. Modèle représenté : échangeur d'une seule pièce avec son tube d'entrée, sans volet de by-pass, ouvert par une coupe",
+     "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Moteur arrêté, le liquide peut couler vers l'échappement ou l'admission, jusque dans un cylindre. Moteur froid pour ouvrir le circuit : le liquide chaud est sous pression. Purger le circuit de refroidissement après remplacement : une bulle d'air crée un point chaud qui peut fissurer le refroidisseur neuf. Contrôler aussi la pompe à eau et l'absence de fuite."
     },
     "hybride": {
-     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : refroidisseur de diesel avec by-pass, ouvert par des coupes"
+     "position": "Bout de moteur côté boîte, entre le catalyseur et la vanne",
+     "sous_familles": [
+      "Échangeur avec tube d'entrée",
+      "Échangeur seul",
+      "Module échangeur + vanne"
+     ],
+     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau. Les gaz sont pris après le catalyseur : ils arrivent épurés. Modèle représenté : échangeur d'une seule pièce avec son tube d'entrée, sans volet de by-pass, ouvert par une coupe",
+     "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Moteur arrêté, le liquide peut couler vers l'échappement ou l'admission, jusque dans un cylindre. Moteur froid pour ouvrir le circuit : le liquide chaud est sous pression. Purger le circuit de refroidissement après remplacement : une bulle d'air crée un point chaud qui peut fissurer le refroidisseur neuf. Contrôler aussi la pompe à eau et l'absence de fuite. Si l'onduleur ou un câble orange gêne l'accès : intervention réservée aux techniciens habilités, après consignation du véhicule et vérification d'absence de tension."
     }
    }
   },
@@ -702,10 +1292,10 @@
     "Durite d'entrée",
     "Durite de sortie"
    ],
-   "precision": "EPDM, Ø intérieur 16 à 20 mm, colliers à bande élastique",
+   "precision": "Caoutchouc résistant au liquide de refroidissement (EPDM), colliers à bande élastique. Diamètre et forme propres au véhicule",
    "qte": "2",
    "position": "Tubulures d'eau du refroidisseur EGR",
-   "conseil": "Colliers élastiques neufs ; purge du circuit de refroidissement après intervention.",
+   "conseil": "Ouvrir le circuit moteur froid. Durite gonflée, craquelée ou grasse : la changer. Colliers élastiques neufs ; purge du circuit de refroidissement après intervention.",
    "associees": [
     "refroidisseur"
    ],
@@ -723,7 +1313,10 @@
       80,
       105
      ],
-     "label": "Durite de sortie d'eau"
+     "label": "Durite de sortie d'eau",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_colliers_a();",
@@ -733,7 +1326,10 @@
       80,
       105
      ],
-     "label": "Colliers élastiques"
+     "label": "Colliers élastiques",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_durite_b();",
@@ -743,7 +1339,10 @@
       80,
       0
      ],
-     "label": "Durite d'arrivée d'eau"
+     "label": "Durite d'arrivée d'eau",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_colliers_b();",
@@ -753,16 +1352,663 @@
       80,
       0
      ],
-     "label": "Colliers élastiques"
+     "label": "Colliers élastiques",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "ege_durite(0);",
+     "mat": "caoutchouc",
+     "label": "Durite d'eau de l'échangeur",
+     "explode": [
+      0,
+      95,
+      95
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_colliers(0);",
+     "mat": "egr_zingue",
+     "label": "Colliers élastiques",
+     "explode": [
+      0,
+      95,
+      95
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_durite(1);",
+     "mat": "caoutchouc",
+     "label": "Durite d'eau de l'échangeur",
+     "explode": [
+      0,
+      95,
+      -45
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_colliers(1);",
+     "mat": "egr_zingue",
+     "label": "Colliers élastiques",
+     "explode": [
+      0,
+      95,
+      -45
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_durite(2);",
+     "mat": "caoutchouc",
+     "label": "Durite échangeur → vanne",
+     "explode": [
+      -28,
+      145,
+      64
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_colliers(2);",
+     "mat": "egr_zingue",
+     "label": "Colliers élastiques",
+     "explode": [
+      -28,
+      145,
+      64
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_durite(3);",
+     "mat": "caoutchouc",
+     "label": "Durite d'eau de la vanne",
+     "explode": [
+      86,
+      95,
+      -22
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_colliers(3);",
+     "mat": "egr_zingue",
+     "label": "Colliers élastiques",
+     "explode": [
+      86,
+      95,
+      -22
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
-   ]
+   ],
+   "selon": {
+    "essence": {
+     "qte": "4",
+     "position": "Tubulures d'eau de l'échangeur et de la vanne",
+     "sous_familles": [
+      "Durite d'entrée",
+      "Durite de sortie",
+      "Durite échangeur → vanne"
+     ]
+    },
+    "hybride": {
+     "qte": "4",
+     "position": "Tubulures d'eau de l'échangeur et de la vanne",
+     "sous_familles": [
+      "Durite d'entrée",
+      "Durite de sortie",
+      "Durite échangeur → vanne"
+     ]
+    }
+   }
+  },
+  {
+   "id": "papillon",
+   "libelle": "Boîtier papillon",
+   "vendable": true,
+   "motorisations": [
+    "diesel"
+   ],
+   "explode": [
+    165,
+    -70,
+    0
+   ],
+   "geo": [
+    {
+     "call": "egr_papillon();",
+     "mat": "egr_alu",
+     "label": "Corps",
+     "explode": [
+      165,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "egr_papillon_volet();",
+     "mat": "egr_inox",
+     "label": "Volet et axe",
+     "explode": [
+      165,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "egr_papillon_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de bride",
+     "explode": [
+      165,
+      -24,
+      0
+     ]
+    },
+    {
+     "call": "egr_papillon_couvercle();",
+     "mat": "egr_plastique",
+     "label": "Couvercle et connecteur",
+     "explode": [
+      205,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "egr_papillon_couvercle_vis();",
+     "mat": "egr_zingue",
+     "label": "Vis du couvercle",
+     "explode": [
+      222,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "egr_papillon_vis();",
+     "mat": "egr_zingue",
+     "label": "Vis de bride",
+     "explode": [
+      165,
+      -122,
+      0
+     ]
+    }
+   ],
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Papillon motorisé (volet d'air diesel)",
+    "Volet à commande par dépression"
+   ],
+   "qte": "1",
+   "precision": "Ouvert en marche normale. Il se ferme en partie pour créer la dépression qui aspire les gaz recyclés, et aide la régénération du filtre à particules et l'arrêt sans à-coups. Modèle représenté : motorisé",
+   "position": "Entrée du collecteur d'admission, avant l'arrivée des gaz recyclés",
+   "conseil": "Souvent encrassé en même temps que la vanne. Ne pas forcer le volet. Apprentissage des butées à l'outil de diagnostic après nettoyage ou remplacement. Joint de bride neuf.",
+   "associees": [
+    "vanne"
+   ],
+   "num": 8
+  },
+  {
+   "id": "boucles",
+   "libelle": "Boucles haute et basse pression",
+   "vendable": false,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "egp([-500,270,178]) egp_fond();",
+     "mat": "egr_panneau",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_cadre();",
+     "mat": "egr_cadre",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_air();",
+     "mat": "egr_air",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_ech();",
+     "mat": "egr_chaud",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_hp();",
+     "mat": "egr_boucle_hp",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_leg_hp();",
+     "mat": "egr_boucle_hp",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_bp();",
+     "mat": "egr_boucle_bp",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_leg_bp();",
+     "mat": "egr_boucle_bp",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_organes();",
+     "mat": "egr_organe",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_texte();",
+     "mat": "egr_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_d_fleches();",
+     "mat": "egr_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "diesel"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_air();",
+     "mat": "egr_air",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_ech();",
+     "mat": "egr_chaud",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_hp();",
+     "mat": "egr_boucle_hp",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_organes();",
+     "mat": "egr_organe",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_soupapes();",
+     "mat": "egr_cadre",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_gaz();",
+     "mat": "egr_gaz",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,178]) egp_e_texte();",
+     "mat": "egr_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "motorisations": [
+      "essence",
+      "hybride"
+     ],
+     "variante": true
+    }
+   ],
+   "precision": "Haute pression : les gaz sont pris avant la turbine et rendus après le papillon ; c'est le montage représenté sur le moteur. Basse pression : ils sont pris après le filtre à particules, presque sans suie, refroidis, puis rendus avant le compresseur du turbo. Beaucoup de diesels récents ont les deux boucles",
+   "qte": "1",
+   "position": "Panneau explicatif",
+   "conseil": "Avant de commander une vanne ou un refroidisseur, demander quelle boucle : les deux pièces sont différentes. Un défaut de vanne basse pression se cherche côté filtre à particules et entrée du turbo, pas sur le collecteur d'admission.",
+   "associees": [
+    "vanne",
+    "refroidisseur"
+   ],
+   "ancre": [
+    -654,
+    346,
+    178
+   ],
+   "selon": {
+    "essence": {
+     "libelle": "EGR externe et EGR interne",
+     "precision": "Externe : un tube, un échangeur et une vanne ramènent des gaz d'échappement à l'admission. Interne : les soupapes d'admission et d'échappement restent un instant ouvertes ensemble, une part des gaz brûlés reste dans le cylindre ; il n'y a ni vanne ni échangeur. Beaucoup de moteurs à essence à calage variable n'ont que l'EGR interne",
+     "conseil": "Pas de vanne EGR au catalogue pour un moteur à essence : c'est souvent normal. Le défaut se cherche alors sur le calage variable : huile, électrovanne de commande et déphaseur d'arbre à cames."
+    },
+    "hybride": {
+     "libelle": "EGR externe et EGR interne",
+     "precision": "Externe : un tube, un échangeur et une vanne ramènent des gaz d'échappement à l'admission. Interne : les soupapes d'admission et d'échappement restent un instant ouvertes ensemble, une part des gaz brûlés reste dans le cylindre ; il n'y a ni vanne ni échangeur. Beaucoup de moteurs à essence à calage variable n'ont que l'EGR interne",
+     "conseil": "Pas de vanne EGR au catalogue pour un moteur à essence : c'est souvent normal. Le défaut se cherche alors sur le calage variable : huile, électrovanne de commande et déphaseur d'arbre à cames."
+    }
+   },
+   "num": 9
+  },
+  {
+   "id": "encrassement",
+   "libelle": "Encrassement de la vanne et de l'échangeur",
+   "vendable": false,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "egp([-500,270,-104]) egp_fond();",
+     "mat": "egr_panneau",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egp_cadre();",
+     "mat": "egr_cadre",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_corps();",
+     "mat": "egr_organe",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_siege();",
+     "mat": "egr_siege",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_clapets();",
+     "mat": "egr_inox",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_calamine();",
+     "mat": "egr_calamine",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_tubes();",
+     "mat": "egr_tube_plat",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_ailettes();",
+     "mat": "egr_inox",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "egp([-500,270,-104]) egs_texte();",
+     "mat": "egr_texte",
+     "label": "Panneau explicatif",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "precision": "À gauche, le clapet ferme sur son siège et les gaz traversent librement les tubes de l'échangeur. À droite, la suie collée par les vapeurs d'huile tient le clapet ouvert et bouche les tubes : la vanne ne dose plus, l'échangeur refroidit mal",
+   "qte": "1",
+   "position": "Panneau explicatif",
+   "conseil": "Chercher d'où vient l'huile ou la suie avant de remplacer : reniflard, turbo, injecteurs, niveau d'huile trop haut. Une vanne peut être très encrassée sans code défaut : la déposer pour la contrôler.",
+   "associees": [
+    "vanne",
+    "refroidisseur"
+   ],
+   "ancre": [
+    -654,
+    346,
+    -104
+   ],
+   "selon": {
+    "essence": {
+     "conseil": "Chercher d'où vient l'huile ou la suie avant de remplacer : reniflard, guides et joints de soupapes, niveau d'huile trop haut. Une vanne peut être très encrassée sans code défaut : la déposer pour la contrôler."
+    },
+    "hybride": {
+     "conseil": "Chercher d'où vient l'huile ou la suie avant de remplacer : reniflard, guides et joints de soupapes, niveau d'huile trop haut. Une vanne peut être très encrassée sans code défaut : la déposer pour la contrôler."
+    }
+   },
+   "num": 10
   },
   {
    "id": "moteur",
-   "num": 8,
+   "num": 11,
    "libelle": "Moteur et collecteurs (contexte)",
    "vendable": false,
-   "precision": "Culasse, haut du bloc, collecteurs d'échappement (côté tablier) et d'admission (avant), boîtier papillon et sorties d'eau, simplifiés",
+   "precision": "Culasse, haut du bloc, collecteurs d'échappement (côté tablier) et d'admission (avant) et sorties d'eau, simplifiés",
    "position": "Compartiment moteur",
    "explode": [
     0,
@@ -773,34 +2019,116 @@
     {
      "call": "egr_contexte_moteur();",
      "mat": "egr_contexte",
-     "label": "Moteur"
+     "label": "Moteur",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_contexte_eau();",
      "mat": "egr_collecteur_ech",
-     "label": "Raccords d'eau de la culasse"
+     "label": "Raccords d'eau de la culasse",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_contexte_echappement();",
      "mat": "egr_collecteur_ech",
-     "label": "Collecteur d'échappement"
+     "label": "Collecteur d'échappement",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_contexte_admission();",
      "mat": "egr_collecteur_adm",
-     "label": "Collecteur d'admission"
+     "label": "Collecteur d'admission",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
      "call": "egr_contexte_piquage();",
      "mat": "egr_collecteur_adm",
-     "label": "Piquage EGR du collecteur d'admission"
+     "label": "Piquage EGR du collecteur d'admission",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
-     "call": "egr_contexte_papillon();",
+     "call": "ege_contexte_moteur();",
+     "mat": "egr_contexte",
+     "label": "Moteur",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_contexte_eau();",
+     "mat": "egr_collecteur_ech",
+     "label": "Raccords d'eau",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_contexte_echappement();",
+     "mat": "egr_collecteur_ech",
+     "label": "Collecteur d'échappement et catalyseur",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_contexte_admission();",
      "mat": "egr_collecteur_adm",
-     "label": "Boîtier papillon"
+     "label": "Collecteur d'admission",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_contexte_piquage();",
+     "mat": "egr_collecteur_adm",
+     "label": "Collecteur d'admission",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "ege_contexte_papillon();",
+     "mat": "egr_collecteur_adm",
+     "label": "Boîtier papillon",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "egr_papillon_joint();",
+     "mat": "egr_collecteur_adm",
+     "label": "Boîtier papillon",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     }
-   ]
+   ],
+   "contexte": true,
+   "selon": {
+    "essence": {
+     "precision": "Culasse, haut du bloc, collecteur d'échappement et catalyseur (côté tablier), collecteur d'admission et boîtier papillon (avant), simplifiés"
+    },
+    "hybride": {
+     "precision": "Culasse, haut du bloc, collecteur d'échappement et catalyseur (côté tablier), collecteur d'admission et boîtier papillon (avant), simplifiés"
+    }
+   }
   }
  ],
  "sources": [
@@ -813,6 +2141,16 @@
    "titre": "Équipementier : électrovannes pneumatiques en automobile",
    "url": "https://www.ms-motorservice.com/sg/en/technipedia/electropneumatic-valves-in-motor-cars-1415",
    "confirme": "Convertisseurs de pression pour la vanne EGR et le turbo à géométrie variable ; électrovannes pour le volet de by-pass du refroidisseur EGR."
+  },
+  {
+   "titre": "Équipementier : boucles haute et basse pression",
+   "url": "https://www.ms-motorservice.com/int/en/technipedia/high-pressure-low-pressure-exhaust-gas-recirculation",
+   "confirme": "Schéma des deux boucles : prélèvement, échangeur, volet de by-pass, vanne et réinjection."
+  },
+  {
+   "titre": "Manuel de réparation : tube EGR à échangeur d'un hybride à essence",
+   "url": "https://attachments.priuschat.com/attachment-files/2019/04/166047_Exhaust_Gas_Recirculation_EGR.pdf",
+   "confirme": "Planche éclatée : catalyseur, échangeur, vanne refroidie, tube, collecteur d'admission."
   }
  ]
 }
