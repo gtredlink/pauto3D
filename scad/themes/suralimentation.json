@@ -123,7 +123,7 @@
     "Tube rigide plastique ou aluminium",
     "Durite à raccord rapide avec joint"
    ],
-   "precision": "Air comprimé, chaud avant l'échangeur (ordre de grandeur : 120 à 200 °C, parfois plus à forte charge), refroidi après ; Ø intérieur courant 45 à 60 mm. Modèle représenté : deux durites et un tube rigide, à colliers",
+   "precision": "Air comprimé, chaud avant l'échangeur (ordre de grandeur : 120 à 200 °C, parfois plus à forte charge), refroidi après ; diamètre selon le moteur. Modèle représenté : deux durites et un tube rigide, à colliers, Ø intérieur 54 mm",
    "qte": "1 ligne (2 durites + 1 tube)",
    "position": "De la sortie du compresseur à l'échangeur, par le côté boîte de vitesses",
    "conseil": "Trace d'huile, gonflement ou craquelure : remplacer. Une fuite donne sifflement, fumée et manque de puissance. Embouts dégraissés et secs au montage.",
@@ -181,7 +181,7 @@
     "Tube rigide avec bossage de capteur",
     "Durite à raccord rapide avec joint"
    ],
-   "precision": "Air refroidi ; Ø intérieur 45 à 60 mm. Modèle représenté : deux durites et un tube rigide portant le capteur de pression",
+   "precision": "Air refroidi ; diamètre selon le moteur. Modèle représenté : deux durites et un tube rigide portant le capteur de pression, Ø intérieur 54 mm",
    "qte": "1 ligne (2 durites + 1 tube)",
    "position": "De l'échangeur au boîtier papillon, côté distribution",
    "conseil": "Contrôler l'étanchéité à basse pression (fumigène) avant de remplacer un capteur ou le turbo.",
@@ -240,7 +240,7 @@
     "Collier à ressort",
     "Collier à oreille (à sertir)"
    ],
-   "precision": "Plage de serrage courante 50 à 70 mm, largeur 9 à 13 mm. Modèle représenté : à vis tangente",
+   "precision": "Plage de serrage courante 50 à 70 mm, largeur 9 ou 12 mm. Modèle représenté : à vis tangente",
    "qte": "8",
    "position": "Aux deux bouts de chaque durite",
    "conseil": "Neufs à chaque remplacement de durite ; placer le collier derrière le bout de la durite, sans serrer en excès.",
@@ -464,7 +464,7 @@
     "Flexible formé",
     "Flexible au mètre"
    ],
-   "precision": "Caoutchouc renforcé, Ø intérieur 4 à 7 mm",
+   "precision": "Caoutchouc renforcé, petit diamètre intérieur (quelques millimètres), à reprendre à l'identique",
    "qte": "3",
    "position": "Entre électrovanne, compresseur et capsule",
    "conseil": "Un flexible fendu ou débranché côté capsule prive la wastegate de commande : surpression et mode dégradé. Contrôler avant de condamner le turbo.",
@@ -603,7 +603,7 @@
     "Conduite d'alimentation tressée",
     "Conduite de retour à bride"
    ],
-   "precision": "Alimentation sous pression Ø intérieur 3 à 5 mm, arrivée par le haut ; retour par gravité Ø 14 à 20 mm, par le bas",
+   "precision": "Alimentation sous pression par un tube fin (ordre de grandeur : 6 mm intérieur sur un turbo à paliers lisses), arrivée par le haut ; retour par gravité par un tube nettement plus gros, toujours en pente, sans partie horizontale ni remontée, par le bas",
    "qte": "1 alimentation + 1 retour",
    "position": "Du moteur à la cartouche centrale ; retour vers le carter moteur",
    "conseil": "Remplacer l'alimentation à chaque échange de turbo (dépôts de calamine). Pas de pâte à joint sur le retour. Remplir le palier d'huile avant le premier démarrage. Au premier démarrage, laisser tourner au ralenti sans accélérer, le temps de contrôler les fuites d'huile, d'air et de gaz.",
@@ -680,7 +680,7 @@
     "Conduite d'arrivée",
     "Conduite de sortie"
    ],
-   "precision": "Tube acier Ø 8 à 12 mm à raccords banjo, arrivée basse et sortie haute",
+   "precision": "Tube acier à raccords banjo, arrivée basse et sortie haute",
    "qte": "2",
    "position": "Du bloc et de la culasse à la cartouche centrale",
    "conseil": "Purger le circuit après intervention : une poche d'air dans la cartouche cuit l'huile des paliers. Rondelles neuves.",
@@ -1038,7 +1038,7 @@
    "sous_familles": [
     "Papillon motorisé"
    ],
-   "precision": "Motorisé, Ø 40 à 60 mm",
+   "precision": "Motorisé, alésage de 40 à 60 mm (ordre de grandeur)",
    "qte": "1",
    "position": "Entrée du collecteur d'admission",
    "conseil": "Apprentissage des butées à l'outil de diagnostic après nettoyage ou remplacement.",

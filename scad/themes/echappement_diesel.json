@@ -242,7 +242,7 @@
     "Silencieux arrière longitudinal",
     "Avec ou sans embout"
    ],
-   "precision": "Acier aluminisé ou inox, volume 10 à 25 L, entrée à manchon Ø 50 à 65. Modèle représenté : transversal, une sortie",
+   "precision": "Acier aluminisé ou inox, volume et diamètre d'entrée selon le véhicule. Modèle représenté : transversal, une sortie, entrée à manchon Ø 60 mm",
    "qte": "1",
    "position": "Arrière, sous le bouclier",
    "conseil": "Collier et suspentes neufs ; graisser le manchon à la pâte d'échappement et aligner avant serrage.",
@@ -365,7 +365,7 @@
     "Collier étrier en U",
     "Collier à bride en V"
    ],
-   "precision": "Ø 55 à 70 mm, 2 vis. Modèle représenté : à manchon",
+   "precision": "Diamètre selon le tube. Modèle représenté : à manchon, 2 vis, pour tube Ø 60 mm",
    "qte": "2",
    "position": "Sortie tube de mélange / SCR et SCR / tube arrière",
    "conseil": "Colliers neufs à chaque démontage, serrage alterné après alignement de la ligne.",
@@ -433,7 +433,7 @@
     "Filtre à particules à revêtement SCR (SCRF)",
     "Avec catalyseur de blocage d'ammoniac (ASC) intégré"
    ],
-   "precision": "Réduction des NOx par l'ammoniac issu de la solution d'urée (AUS 32), volume 2 à 4 L. Modèle représenté : SCR sous plancher, bloc d'arrêt d'ammoniac à part en sortie",
+   "precision": "Réduction des NOx par l'ammoniac issu de la solution d'urée (AUS 32) ; volume selon le moteur. Modèle représenté : SCR sous plancher, bloc d'arrêt d'ammoniac à part en sortie",
    "qte": "1",
    "position": "Sous le plancher, après le tube de mélange",
    "conseil": "Un SCR inefficace vient souvent d'un dosage défaillant (injecteur cristallisé, solution d'urée dégradée) : contrôler d'abord injecteur, pompe et qualité de la solution.",
@@ -766,7 +766,7 @@
     "Avec goulotte et bouchon",
     "Réservoir complet avec module"
    ],
-   "precision": "PEHD, 10 à 20 L selon modèle, goulotte vers une trappe proche du bouchon de gazole (ou sous le capot selon modèle), bouchon bleu",
+   "precision": "PEHD, environ 11 à 20 L selon le modèle, goulotte vers la trappe à carburant, à côté du bouchon de gazole (ou dans le coffre ou sous le capot selon le modèle), bouchon bleu",
    "qte": "1",
    "position": "Arrière du véhicule, près du réservoir de gazole",
    "conseil": "Solution d'urée AUS 32 conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets. La solution gèle vers −11 °C et se dilate ; dégelée, elle reste utilisable. Stocker les bidons à l'abri du gel et du soleil.",
@@ -832,7 +832,7 @@
     "Tresse avec brides",
     "Tresse à souder / à collier"
    ],
-   "precision": "Inox tressé, Ø 50 à 65 × 150 à 250 mm. Modèle représenté : à brides",
+   "precision": "Inox tressé ; diamètre et longueur selon la ligne. Modèle représenté : à brides, Ø 60 mm, soufflet de 100 mm",
    "qte": "1",
    "position": "Entre sortie du module DOC + FAP et tube de mélange",
    "conseil": "Ne jamais vriller ni plier ; une fuite en amont fausse capteurs NOx et sonde lambda.",
@@ -1082,7 +1082,7 @@
     "FAP additivé (avec réservoir d'additif)",
     "Module DOC + FAP complet"
    ],
-   "precision": "Monolithe à parois filtrantes Ø 140 à 170 mm, régénération passive 350 à 500 °C et active vers 600 à 650 °C. Modèle représenté : FAP séparable du DOC par collier en V",
+   "precision": "Monolithe à parois filtrantes, régénération passive 350 à 500 °C et active vers 600 à 650 °C. Modèle représenté : FAP séparable du DOC par collier en V",
    "qte": "1",
    "position": "Module rapproché sous le turbo, côté tablier",
    "conseil": "Traiter la cause du colmatage (trajets courts, injecteurs, EGR, capteur) ; cendres d'huile non éliminables ; réinitialiser la charge à la valise après remplacement. Ne pas souffler ni brosser un filtre déposé : suies et cendres sont dangereuses à respirer. Le filtre dépasse 600 °C en régénération : laisser refroidir la ligne avant d'y toucher.",
@@ -1161,7 +1161,7 @@
     "Collier à bride en V (DOC / FAP)",
     "Collier de sortie de turbo"
    ],
-   "precision": "Ø 150 à 170 mm, 1 vis",
+   "precision": "Diamètre selon le filtre. Modèle représenté : Ø 153 mm, 1 vis",
    "qte": "1",
    "position": "Jonction catalyseur d'oxydation / FAP",
    "conseil": "Collier neuf à chaque dépose ; graisse haute température sur la vis, serrage par paliers.",
@@ -1206,7 +1206,7 @@
     "Module DOC + FAP",
     "Piège à NOx (LNT) selon génération"
    ],
-   "precision": "Monolithe métallique ou céramique (platine, palladium), Ø 140 à 170 mm, bride 3 goujons sur la turbine, fixé au bloc. Modèle représenté : DOC séparé, haut du module rapproché",
+   "precision": "Monolithe métallique ou céramique (platine, palladium), bride 3 goujons sur la turbine, fixé au bloc. Modèle représenté : DOC séparé, haut du module rapproché",
    "qte": "1",
    "position": "Sortie de turbine, face arrière du moteur (côté tablier)",
    "conseil": "Joint et écrous neufs côté turbo ; un DOC colmaté de suie (huile, EGR) fait échouer les régénérations.",

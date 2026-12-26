@@ -95,7 +95,7 @@
     "Butée vissée réglable",
     "Butée emboîtée (tampon)"
    ],
-   "precision": "Tampon en caoutchouc sur tige filetée M8 avec contre-écrou, Ø 20 à 30 mm, course de réglage de 10 à 20 mm",
+   "precision": "Tampon en caoutchouc sur tige filetée avec contre-écrou, réglable en hauteur. Modèle représenté : tampon Ø 25 mm, tige M8",
    "qte": "2 à 4",
    "position": "Sur le bord de la baie de coffre",
    "conseil": "La butée règle l'affleurement et supprime les vibrations ; elle ne remplace pas le réglage de la serrure. Visser jusqu'au contact, capot ou coffre fermé, puis bloquer le contre-écrou.",
@@ -142,7 +142,7 @@
     "Joint de hayon",
     "Joint au mètre"
    ],
-   "precision": "Profil tubulaire creux sur pince armée qui serre le bord de tôle ; développé de 3 à 5 m, d'une seule pièce",
+   "precision": "Profil tubulaire creux sur pince armée qui serre le bord de tôle ; d'une seule pièce, longueur selon l'ouverture",
    "qte": "1",
    "position": "Sur tout le bord de la baie de coffre",
    "conseil": "Eau dans le coffre : contrôler aussi les feux, les aérations et les passe-fils. Poser la jonction en bas au milieu, enfoncer au maillet caoutchouc sans étirer dans les angles.",
@@ -416,7 +416,7 @@
     "Gâche de hayon",
     "Cale de réglage"
    ],
-   "precision": "Fil d'acier d'environ 8 mm soudé sur platine de 3 mm, 2 vis M8 dans des trous de réglage",
+   "precision": "Fil d'acier soudé sur platine, vissée dans des trous de réglage. Modèle représenté : fil Ø 8 mm environ, platine de 3 mm, 2 vis M8",
    "qte": "1",
    "position": "Sur le seuil de coffre, en face de la serrure",
    "conseil": "Tracer sa position avant de desserrer. La régler pour que le couvercle se centre sans forcer et comprime le joint ; serrer au couple du constructeur.",

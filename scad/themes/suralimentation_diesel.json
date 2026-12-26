@@ -141,7 +141,7 @@
     "Tube rigide plastique ou aluminium",
     "Durite à raccord rapide avec joint"
    ],
-   "precision": "Ø intérieur courant 45 à 70 mm. Modèle représenté : deux durites et un tube rigide par ligne, à colliers",
+   "precision": "Diamètre selon le moteur. Modèle représenté : deux durites et un tube rigide par ligne, à colliers, Ø intérieur 54 mm",
    "qte": "2 lignes (4 durites et 2 tubes rigides)",
    "position": "Du compresseur à l'échangeur par le côté boîte de vitesses, puis de l'échangeur au papillon côté distribution",
    "conseil": "Perte de puissance, fumée noire et sifflement en charge : rechercher une fissure ou une durite huileuse qui saute. Contrôler l'étanchéité à basse pression (fumigène). Embouts dégraissés et secs, colliers neufs.",
@@ -230,7 +230,7 @@
     "Collier à ressort",
     "Agrafe de raccord rapide"
    ],
-   "precision": "Plage de serrage courante 50 à 75 mm, largeur 9 à 13 mm. Modèle représenté : à vis tangente",
+   "precision": "Plages de serrage courantes 50 à 70 mm ou 60 à 80 mm, largeur 9 ou 12 mm. Modèle représenté : à vis tangente",
    "qte": "8",
    "position": "Aux deux bouts de chaque durite",
    "conseil": "Collier neuf si la bande est marquée ; dégraisser l'embout (avec de l'huile, la durite saute en charge) ; ne pas serrer en excès.",
@@ -475,7 +475,7 @@
     "Flexible formé",
     "Flexible au mètre"
    ],
-   "precision": "Caoutchouc renforcé, Ø intérieur 3 à 5 mm",
+   "precision": "Caoutchouc renforcé, petit diamètre intérieur (quelques millimètres), à reprendre à l'identique",
    "qte": "2",
    "position": "Entre la pompe à vide, l'électrovanne et la capsule",
    "conseil": "Un flexible fendu, débranché ou fondu laisse les ailettes ouvertes : manque de couple à bas régime et mode dégradé. Contrôler à la pompe à dépression avant de condamner le turbo.",
@@ -622,7 +622,7 @@
     "Conduite d'alimentation",
     "Conduite de retour"
    ],
-   "precision": "Alimentation sous pression Ø intérieur 3 à 5 mm, par le haut ; retour par gravité Ø 14 à 20 mm, par le bas",
+   "precision": "Alimentation sous pression par un tube fin (ordre de grandeur : 6 mm intérieur sur un turbo à paliers lisses), par le haut ; retour par gravité par un tube nettement plus gros, toujours en pente, sans partie horizontale ni remontée, par le bas",
    "qte": "1 alimentation et 1 retour",
    "position": "Du moteur à la cartouche, puis retour vers le carter d'huile",
    "conseil": "Toujours neuves avec un turbo neuf (calamine et limaille) ; pas de pâte à joint sur le retour ; remplir le palier d'huile avant le premier démarrage. Au premier démarrage, laisser tourner au ralenti sans accélérer, le temps de contrôler les fuites d'huile, d'air et de gaz.",
@@ -1109,7 +1109,7 @@
     "Papillon motorisé (volet d'air diesel)",
     "Volet à commande par dépression"
    ],
-   "precision": "Ouvert en marche normale ; se ferme pour aider le recyclage des gaz, la régénération du filtre à particules et l'arrêt sans à-coups. Ø 40 à 60 mm",
+   "precision": "Ouvert en marche normale ; se ferme pour aider le recyclage des gaz, la régénération du filtre à particules et l'arrêt sans à-coups. Alésage de 40 à 60 mm (ordre de grandeur)",
    "qte": "1",
    "position": "Entrée du collecteur d'admission",
    "conseil": "Apprentissage des butées à l'outil de diagnostic après nettoyage ou remplacement.",

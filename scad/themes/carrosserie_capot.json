@@ -96,7 +96,7 @@
     "Feutre avec film aluminisé",
     "Agrafes de fixation"
    ],
-   "precision": "Panneau de mousse ou de feutre de 10 à 25 mm, difficilement inflammable, tenu par 6 à 12 agrafes en plastique",
+   "precision": "Panneau de mousse ou de feutre, difficilement inflammable, tenu par des agrafes en plastique. Modèle représenté : panneau de 21 mm, 7 agrafes",
    "qte": "1",
    "position": "Sous le capot, au-dessus du moteur",
    "conseil": "Prévoir des agrafes neuves : elles cassent souvent à la dépose. Remplacer un panneau imbibé d'huile ou de carburant (risque d'incendie) ou qui se délite vers la courroie.",
@@ -231,7 +231,7 @@
     "Bague de pivot",
     "Agrafe de maintien"
    ],
-   "precision": "Tige d'acier de 7 à 9 mm de diamètre, longueur 600 à 900 mm, pivotant dans une bague en plastique ; conception qui remplace les vérins",
+   "precision": "Tige d'acier pivotant dans une bague en plastique ; conception qui remplace les vérins. Modèle représenté : tige Ø 8 mm, longue de 590 mm environ",
    "qte": "1",
    "position": "Sur la traverse supérieure ou le long de l'aile, rangée dans son agrafe",
    "conseil": "Vérifier la bague de pivot et l'agrafe : usées, la béquille vibre ou sort de son logement. Toujours engager le bout dans le trou prévu du capot.",
@@ -391,7 +391,7 @@
     "Crochet de sécurité",
     "Ensemble gâche et crochet"
    ],
-   "precision": "Fil d'acier d'environ 9 mm soudé sur platine ; crochet à ressort de rappel, avec doigt de déverrouillage",
+   "precision": "Fil d'acier soudé sur platine ; crochet à ressort de rappel, avec doigt de déverrouillage. Modèle représenté : fil Ø 9 mm",
    "qte": "1",
    "position": "Sous le bord avant du capot, en face de la serrure",
    "conseil": "Le crochet retient le capot si la serrure s'ouvre en roulant : il doit revenir seul et s'engager franchement. Remplacer s'il est tordu, ne pas le redresser. Après toute intervention, poser le capot sans verrouiller la serrure et tenter de le soulever : le crochet doit le retenir. Contrôler l'alignement avec la serrure après tout réglage du capot.",
@@ -485,7 +485,7 @@
     "Câble seul",
     "Câble en deux parties (avec raccord)"
    ],
-   "precision": "Âme en acier sous gaine, arrêts de gaine sertis, passe-cloison au tablier ; longueur 1 500 à 2 200 mm (raccourci ici)",
+   "precision": "Âme en acier sous gaine, arrêts de gaine sertis, passe-cloison au tablier ; longueur selon le véhicule (raccourci ici)",
    "qte": "1",
    "position": "De la manette, dans l'habitacle, à la serrure de capot, le long de l'aile",
    "conseil": "Avant de déposer l'ancien, y attacher une ficelle pour tirer le neuf dans le même passage. Graisser la serrure de capot et régler la tension pour que le crochet revienne seul.",
@@ -568,7 +568,7 @@
     "Butée vissée réglable",
     "Butée emboîtée (tampon)"
    ],
-   "precision": "Tampon en caoutchouc sur tige filetée M8 avec contre-écrou, Ø 20 à 30 mm, course de réglage de 10 à 20 mm",
+   "precision": "Tampon en caoutchouc sur tige filetée avec contre-écrou, réglable en hauteur. Modèle représenté : tampon Ø 25 mm, tige M8",
    "qte": "2 à 4",
    "position": "Sur la traverse avant",
    "conseil": "La butée règle l'affleurement et supprime les vibrations ; elle ne remplace pas le réglage de la serrure. Visser jusqu'au contact, capot ou coffre fermé, puis bloquer le contre-écrou.",

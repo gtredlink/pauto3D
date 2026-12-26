@@ -1,0 +1,1515 @@
+{
+ "id": "portage",
+ "titre": "Barres de toit, coffre et porte-vélos",
+ "scad": "portage.scad",
+ "camera": [
+  -0.72,
+  0.66,
+  0.36
+ ],
+ "materiaux": {
+  "portage_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.81
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "portage_noir": {
+   "color": [
+    0.06,
+    0.063,
+    0.07
+   ],
+   "metalness": 0.1,
+   "roughness": 0.48
+  },
+  "portage_gris": {
+   "color": [
+    0.3,
+    0.32,
+    0.35
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "portage_fonte": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.6,
+   "roughness": 0.45
+  },
+  "portage_acier_sombre": {
+   "color": [
+    0.17,
+    0.18,
+    0.2
+   ],
+   "metalness": 0.5,
+   "roughness": 0.38
+  },
+  "portage_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "portage_coque": {
+   "color": [
+    0.13,
+    0.15,
+    0.18
+   ],
+   "metalness": 0.25,
+   "roughness": 0.2
+  },
+  "portage_coque_basse": {
+   "color": [
+    0.09,
+    0.095,
+    0.105
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "portage_rouge": {
+   "color": [
+    0.78,
+    0.09,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "portage_feu_rouge": {
+   "color": [
+    0.75,
+    0.03,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.16
+  },
+  "portage_feu_orange": {
+   "color": [
+    0.96,
+    0.45,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.18
+  },
+  "portage_feu_blanc": {
+   "color": [
+    0.88,
+    0.9,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.14
+  },
+  "portage_plaque": {
+   "color": [
+    0.94,
+    0.94,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "portage_bleu": {
+   "color": [
+    0.05,
+    0.2,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "portage_sangle": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "portage_sangle_rouge": {
+   "color": [
+    0.72,
+    0.1,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "portage_velo": {
+   "color": [
+    0.12,
+    0.42,
+    0.55
+   ],
+   "metalness": 0.3,
+   "roughness": 0.3
+  },
+  "portage_velo_noir": {
+   "color": [
+    0.07,
+    0.07,
+    0.075
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "portage_velo_metal": {
+   "color": [
+    0.66,
+    0.67,
+    0.69
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "portage_c_tole": {
+   "color": [
+    0.6,
+    0.66,
+    0.75
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4,
+   "opacity": 0.2
+  },
+  "portage_c_pavillon": {
+   "color": [
+    0.6,
+    0.66,
+    0.75
+   ],
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "opacity": 0.32
+  },
+  "portage_c_vitre": {
+   "color": [
+    0.32,
+    0.4,
+    0.48
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.22
+  },
+  "portage_c_feu": {
+   "color": [
+    0.8,
+    0.12,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.35
+  },
+  "portage_c_pneu": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.9,
+   "opacity": 0.28
+  },
+  "portage_c_attelage": {
+   "color": [
+    0.35,
+    0.38,
+    0.43
+   ],
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "opacity": 0.55
+  },
+  "attelage_boule": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 1,
+   "roughness": 0.17
+  },
+  "attelage_encre": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "attelage_c_plaque": {
+   "color": [
+    0.93,
+    0.93,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.75
+  }
+ },
+ "pieces": [
+  {
+   "id": "barres_toit",
+   "num": 1,
+   "libelle": "Barres de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Profilées en aluminium",
+    "En acier, section carrée",
+    "Pour toit nu",
+    "Pour points de fixation",
+    "Pour barres longitudinales",
+    "Embouts et joints de rainure"
+   ],
+   "precision": "Deux traverses qui portent coffre, porte-vélos ou porte-skis. La limite est la charge de toit de la notice du véhicule : elle comprend le poids des barres, des accessoires et du chargement. Exemple : 75 kg admis, barres de 8 kg et coffre vide de 20 kg laissent 47 kg de bagages. Normes de référence : ISO 11154 (édition 2023) et DIN 75302 (édition 2019)",
+   "qte": "1 jeu de 2",
+   "position": "En travers du pavillon, aux emplacements de la notice",
+   "conseil": "La plus petite limite commande : toit, barres ou accessoire. Répartir la charge sur les deux barres, au plus bas. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers. Ne pas dépasser 130 km/h, ou moins si la notice le dit. Toit vitré ou ouvrant : choisir des barres autorisées pour cette version et ne pas ouvrir le toit une fois les barres posées. Remplacer une barre pliée ou fissurée, un embout perdu, un joint durci. Déposer les barres quand elles ne servent plus : coffre et galerie peuvent augmenter la consommation de 10 à 20 %.",
+   "associees": [
+    "pieds_barres",
+    "kit_fixation",
+    "serrures"
+   ],
+   "explode": [
+    0,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "pt_barres();",
+     "mat": "portage_alu",
+     "label": "Barres profilées"
+    },
+    {
+     "call": "pt_barres_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint de rainure",
+     "explode": [
+      0,
+      0,
+      305
+     ]
+    },
+    {
+     "call": "intersection(){pt_barres_bouts();translate([0,1000,1500])cube([9000,2000,900],center=true);}",
+     "mat": "plastique_noir",
+     "label": "Embouts",
+     "explode": [
+      0,
+      130,
+      230
+     ]
+    },
+    {
+     "call": "intersection(){pt_barres_bouts();translate([0,-1000,1500])cube([9000,2000,900],center=true);}",
+     "mat": "plastique_noir",
+     "label": "Embouts",
+     "explode": [
+      0,
+      -130,
+      230
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Deux traverses qui portent coffre, porte-vélos ou porte-skis. La limite est la charge de toit de la notice du véhicule : elle comprend le poids des barres, des accessoires et du chargement. Vérifier dans la notice de la version exacte que les barres et une charge sur le toit sont admises, surtout avec un toit vitré. Exemple : 75 kg admis, barres de 8 kg et coffre vide de 20 kg laissent 47 kg de bagages. Normes de référence : ISO 11154 (édition 2023) et DIN 75302 (édition 2019)",
+     "conseil": "La plus petite limite commande : toit, barres ou accessoire. Répartir la charge sur les deux barres, au plus bas. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers. Ne pas dépasser 130 km/h, ou moins si la notice le dit. Toit vitré ou ouvrant : choisir des barres autorisées pour cette version et ne pas ouvrir le toit une fois les barres posées. Remplacer une barre pliée ou fissurée, un embout perdu, un joint durci. L'air freiné par le coffre réduit l'autonomie, surtout sur autoroute : prévoir des recharges plus proches et déposer les barres quand elles ne servent plus."
+    },
+    "hybride": {
+     "position": "En travers du pavillon, aux emplacements de la notice de la version hybride, dont la charge de toit peut différer"
+    }
+   }
+  },
+  {
+   "id": "pieds_barres",
+   "num": 2,
+   "libelle": "Pieds de barres de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Pour toit nu, à griffe",
+    "Pour points de fixation (insert fileté ou logement)",
+    "Pour barres longitudinales ajourées",
+    "Pour barres longitudinales intégrées au toit",
+    "Pour gouttière"
+   ],
+   "precision": "Ils portent la barre et transmettent la charge au toit. Le type de toit décide du pied : toit nu, serré par une griffe sous le bord du pavillon ; points de fixation, vissé dans un insert sous un cache ; barres longitudinales, serré autour du tube ou de la barre intégrée",
+   "qte": "4",
+   "position": "Sur les bords du pavillon, sous chaque extrémité de barre",
+   "conseil": "Identifier le toit avant de vendre : une même voiture peut exister en toit nu, à points de fixation ou à barres longitudinales. Nettoyer le toit et la semelle : un grain de sable raye le vernis. Respecter le repère avant, arrière, gauche ou droit. Serrer peu à peu, un côté puis l'autre, au couple de la notice. Remplacer un pied fissuré, une semelle durcie ou un filetage abîmé ; ne jamais monter un pied d'un autre type avec une cale.",
+   "associees": [
+    "barres_toit",
+    "kit_fixation",
+    "serrures"
+   ],
+   "explode": [
+    0,
+    0,
+    120
+   ],
+   "geo": [
+    {
+     "call": "pt_quatre(1) pt_pied();",
+     "mat": "portage_noir",
+     "label": "Pieds pour toit nu"
+    },
+    {
+     "call": "pt_quatre(-1) pt_pied();",
+     "mat": "portage_noir",
+     "label": "Pieds pour toit nu"
+    },
+    {
+     "call": "translate([2650,1000,1640]) rotate([0,0,20]) scale(2.8) pt_var_point();",
+     "mat": "portage_noir",
+     "label": "Variante : pied pour point de fixation (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,1640]) rotate([0,0,20]) scale(2.8) pt_var_point_metal();",
+     "mat": "portage_zingue",
+     "label": "Variante : pied pour point de fixation (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,1640]) rotate([0,0,20]) scale(2.8) pt_var_point_semelle();",
+     "mat": "caoutchouc",
+     "label": "Variante : pied pour point de fixation (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,1640]) rotate([0,0,20]) scale(2.8) pt_var_point_tole();",
+     "mat": "portage_c_tole",
+     "label": "Variante : pied pour point de fixation (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,1640]) rotate([0,0,20]) scale(2.8) pt_var_barre(92.4);",
+     "mat": "portage_alu",
+     "label": "Variante : pied pour point de fixation (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,840]) rotate([0,0,20]) scale(2.8) pt_var_rail_pied();",
+     "mat": "portage_noir",
+     "label": "Variante : pied pour barres longitudinales (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,840]) rotate([0,0,20]) scale(2.8) pt_var_rail_bride();",
+     "mat": "portage_zingue",
+     "label": "Variante : pied pour barres longitudinales (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,840]) rotate([0,0,20]) scale(2.8) pt_var_rail();",
+     "mat": "acier",
+     "label": "Variante : pied pour barres longitudinales (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([2650,1000,840]) rotate([0,0,20]) scale(2.8) pt_var_barre(112.4);",
+     "mat": "portage_alu",
+     "label": "Variante : pied pour barres longitudinales (agrandi)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "kit_fixation",
+   "num": 3,
+   "libelle": "Kit de fixation de barres de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; choisi par modèle, année et type de toit",
+   "sous_familles": [
+    "Griffes et patins pour toit nu",
+    "Visserie pour points de fixation",
+    "Cales et brides pour barres longitudinales",
+    "Visserie et clé de serrage"
+   ],
+   "precision": "Pièces propres au véhicule : elles adaptent un pied universel à la forme exacte du toit. Pour un toit nu, il comprend les griffes, leurs patins, les semelles et les vis",
+   "qte": "1 kit (4 points)",
+   "position": "Entre le pied, le toit et l'entrée de porte",
+   "conseil": "Choisir le kit par marque, modèle, carrosserie, année et type de toit : un kit voisin peut sembler aller et lâcher en route. Au changement de voiture, on garde souvent barres et pieds, et on change le kit. Griffe bien engagée sous un appui métallique, patin entier, joint de porte non pincé. Fermer la porte et vérifier qu'elle ne touche pas. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers.",
+   "associees": [
+    "pieds_barres",
+    "barres_toit"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_quatre(1) pt_griffe();",
+     "mat": "portage_zingue",
+     "label": "Griffes pour toit nu",
+     "explode": [
+      0,
+      150,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_griffe();",
+     "mat": "portage_zingue",
+     "label": "Griffes pour toit nu",
+     "explode": [
+      0,
+      -150,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(1) pt_griffe_patin();",
+     "mat": "caoutchouc",
+     "label": "Patins de griffe",
+     "explode": [
+      0,
+      95,
+      80
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_griffe_patin();",
+     "mat": "caoutchouc",
+     "label": "Patins de griffe",
+     "explode": [
+      0,
+      -95,
+      80
+     ]
+    },
+    {
+     "call": "pt_quatre(1) pt_griffe_vis();",
+     "mat": "acier",
+     "label": "Vis de serrage",
+     "explode": [
+      0,
+      250,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_griffe_vis();",
+     "mat": "acier",
+     "label": "Vis de serrage",
+     "explode": [
+      0,
+      -250,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(1) pt_pied_semelle();",
+     "mat": "caoutchouc",
+     "label": "Semelles de pied",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_pied_semelle();",
+     "mat": "caoutchouc",
+     "label": "Semelles de pied",
+     "explode": [
+      0,
+      0,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "serrures",
+   "num": 4,
+   "libelle": "Serrures antivol de portage",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Barillets de pieds de barres",
+    "Serrure de coffre de toit",
+    "Serrure de collier de porte-vélos",
+    "Jeu à clé unique",
+    "Clé seule, selon numéro"
+   ],
+   "precision": "Elles bloquent le capot des pieds, le coffre et le collier du porte-vélos. Un jeu à clé unique permet d'ouvrir le tout avec une seule clé",
+   "qte": "4 pour les barres, 1 pour le coffre, 1 pour le collier",
+   "position": "Capots de pieds, côté du coffre et levier du collier",
+   "conseil": "Verrouiller toutes les serrures avant de rouler : elles empêchent aussi une ouverture en route. Noter le numéro de clé dès l'achat et le ranger ailleurs que dans la voiture. Barillet dur : dépoussiérer, graphite, pas de graisse épaisse. Barillet qui tourne sans bloquer ou clé tordue : remplacer. Après un arrêt sans surveillance, contrôler les fixations.",
+   "associees": [
+    "pieds_barres",
+    "coffre_toit",
+    "collier_porte_velos"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_quatre(1) pt_capot();",
+     "mat": "plastique_noir",
+     "label": "Capots de pieds",
+     "explode": [
+      0,
+      340,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_capot();",
+     "mat": "plastique_noir",
+     "label": "Capots de pieds",
+     "explode": [
+      0,
+      -340,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(1) pt_serrure_pied();",
+     "mat": "acier_poli",
+     "label": "Barillets de pieds",
+     "explode": [
+      0,
+      430,
+      120
+     ]
+    },
+    {
+     "call": "pt_quatre(-1) pt_serrure_pied();",
+     "mat": "acier_poli",
+     "label": "Barillets de pieds",
+     "explode": [
+      0,
+      -430,
+      120
+     ]
+    },
+    {
+     "call": "pt_serrure_coffre();",
+     "mat": "acier_poli",
+     "label": "Serrure de coffre",
+     "explode": [
+      0,
+      170,
+      1010
+     ]
+    },
+    {
+     "call": "translate([1355,394.3,1732]) pt_cle();",
+     "mat": "acier",
+     "label": "Clé",
+     "explode": [
+      0,
+      260,
+      1010
+     ]
+    },
+    {
+     "call": "pt_serrure_collier();",
+     "mat": "acier_poli",
+     "label": "Serrure de collier",
+     "explode": [
+      -330,
+      110,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coffre_toit",
+   "num": 5,
+   "libelle": "Coffre de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Rigide, court et large",
+    "Rigide, long et étroit (skis)",
+    "Souple, pliant",
+    "Ouverture d'un côté ou des deux",
+    "Coque, charnière et serrure au détail"
+   ],
+   "precision": "Volume fermé en deux coques de plastique : la coque basse se fixe aux barres, la coque haute s'ouvre sur le côté. Sa notice donne la charge maximale, qui s'ajoute au poids du coffre et des barres dans la charge de toit",
+   "qte": "1",
+   "position": "Sur les barres, dans l'axe de la voiture, partie effilée vers l'avant",
+   "conseil": "Avant de vendre : longueur libre du toit, hayon ouvert sans toucher le coffre, écart des barres. Charges lourdes au centre, entre les barres ; charges légères aux bouts ; tout sangler. Mesurer la nouvelle hauteur et la noter près du volant : parkings, péages et portiques. Freiner plus tôt et tenir compte du vent latéral. Déposer le coffre avant une station de lavage. Remplacer une coque fendue, surtout près des fixations ou des charnières.",
+   "associees": [
+    "fixations_coffre",
+    "verins_coffre",
+    "serrures",
+    "sangles_arrimage"
+   ],
+   "explode": [
+    0,
+    0,
+    560
+   ],
+   "geo": [
+    {
+     "call": "pt_coffre_bas();",
+     "mat": "portage_coque_basse",
+     "label": "Coque basse"
+    },
+    {
+     "call": "pt_coffre_rebord();",
+     "mat": "plastique_noir",
+     "label": "Coque basse"
+    },
+    {
+     "call": "pt_coffre_haut();",
+     "mat": "portage_coque",
+     "label": "Coque haute",
+     "explode": [
+      0,
+      0,
+      1010
+     ]
+    },
+    {
+     "call": "pt_coffre_filets();",
+     "mat": "portage_coque",
+     "label": "Coque haute",
+     "explode": [
+      0,
+      0,
+      1010
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Avant de vendre : charge de toit admise par la notice, longueur libre du toit, hayon ouvert sans toucher le coffre, écart des barres. Charges lourdes au centre, entre les barres ; charges légères aux bouts ; tout sangler. Mesurer la nouvelle hauteur et la noter près du volant : parkings, péages et portiques. L'autonomie baisse, surtout à vitesse d'autoroute : rouler moins vite et prévoir des recharges plus proches. Déposer le coffre avant une station de lavage et dès qu'il ne sert plus. Remplacer une coque fendue, surtout près des fixations ou des charnières."
+    }
+   }
+  },
+  {
+   "id": "fixations_coffre",
+   "num": 6,
+   "libelle": "Fixations rapides de coffre de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; au détail selon le coffre",
+   "sous_familles": [
+    "À griffes et molette",
+    "À étrier et écrous papillon",
+    "Pour rainure en T",
+    "Avec témoin ou limiteur de serrage"
+   ],
+   "precision": "Quatre mâchoires serrées de l'intérieur du coffre. Leurs griffes traversent le fond et se referment sous la barre",
+   "qte": "4",
+   "position": "Au fond du coffre, au droit des deux barres",
+   "conseil": "Vérifier la largeur de barre admise avant l'achat : une barre profilée large demande des griffes adaptées ou une fixation en rainure. Griffes fermées dessous des deux côtés, molette au bout de sa course ou au déclic. Secouer le coffre : la voiture doit bouger avec lui. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers. Remplacer les quatre si une griffe est tordue ou si une molette saute.",
+   "associees": [
+    "coffre_toit",
+    "barres_toit"
+   ],
+   "explode": [
+    0,
+    0,
+    670
+   ],
+   "geo": [
+    {
+     "call": "pt_fixations();",
+     "mat": "portage_zingue",
+     "label": "Griffes"
+    },
+    {
+     "call": "pt_fixations_molette();",
+     "mat": "portage_rouge",
+     "label": "Molettes de serrage",
+     "explode": [
+      0,
+      0,
+      750
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verins_coffre",
+   "num": 7,
+   "libelle": "Vérins de coffre de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; au détail selon le coffre",
+   "sous_familles": [
+    "Vérin à gaz",
+    "Bras à ressort",
+    "Rotules et platines"
+   ],
+   "precision": "Deux vérins à gaz ou bras à ressort qui lèvent la coque haute et la tiennent ouverte",
+   "qte": "2",
+   "position": "Aux deux bouts du coffre, entre les coques",
+   "conseil": "Couvercle qui retombe ou tige grasse : remplacer les deux ensemble, en soutenant la coque. Même longueur et même effort que l'origine : un vérin trop fort arrache la platine. Ne jamais percer ni chauffer un vérin à gaz. Ne pas laisser le couvercle ouvert par grand vent.",
+   "associees": [
+    "coffre_toit"
+   ],
+   "explode": [
+    0,
+    0,
+    860
+   ],
+   "geo": [
+    {
+     "call": "pt_verins_corps();",
+     "mat": "portage_noir",
+     "label": "Vérins"
+    },
+    {
+     "call": "pt_verins_tige();",
+     "mat": "acier_poli",
+     "label": "Vérins"
+    },
+    {
+     "call": "pt_verins_rotule();",
+     "mat": "portage_noir",
+     "label": "Vérins"
+    }
+   ]
+  },
+  {
+   "id": "porte_velos_boule",
+   "num": 8,
+   "libelle": "Porte-vélos d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Sur boule, 2 vélos",
+    "Sur boule, 3 ou 4 vélos",
+    "Renforcé pour vélos électriques",
+    "Basculant, pour ouvrir le hayon",
+    "Pliant",
+    "Rampe de chargement"
+   ],
+   "precision": "Il se pose sur la boule de 50 mm, sans remorque. La charge verticale S de l'attelage se partage entre le porte-vélos et les vélos. Exemple : S 80 kg, porte-vélos de 18 kg, il reste 62 kg pour les vélos, si la notice du porte-vélos les admet. La limite du véhicule peut être plus basse que celle de l'attelage",
+   "qte": "1",
+   "position": "Sur la boule d'attelage, derrière la voiture",
+   "conseil": "Lire S sur la plaque de l'attelage et dans la notice du véhicule ; retenir la plus petite valeur. Vélo le plus lourd au plus près de la voiture : loin de la boule, l'effort augmente. Vélo électrique : vérifier la charge par rail et retirer la batterie, transportée dans l'habitacle. Ne pas dépasser 130 km/h, ou moins si la notice le dit. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers. Dépassement arrière : 3 mètres au plus ; au-delà de 1 mètre, dispositif réfléchissant de jour comme de nuit, et feu rouge la nuit. Hayon : basculer ou déposer le porte-vélos avant d'ouvrir, et couper l'ouverture électrique.",
+   "associees": [
+    "collier_porte_velos",
+    "bras_porte_velos",
+    "rampe_feux",
+    "sangles_arrimage"
+   ],
+   "explode": [
+    -430,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_pv_cadre();",
+     "mat": "portage_noir",
+     "label": "Plateforme"
+    },
+    {
+     "call": "pt_pv_rails();",
+     "mat": "portage_alu",
+     "label": "Rails à roues",
+     "explode": [
+      -430,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "pt_pv_embouts();",
+     "mat": "plastique_noir",
+     "label": "Rails à roues",
+     "explode": [
+      -430,
+      0,
+      130
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Il se pose sur la boule de 50 mm, sans remorque. Lire la notice : l'autorisation du constructeur peut valoir pour une remorque ou seulement pour un porte-vélos, et certains modèles n'en ont aucune. La charge verticale S se partage entre le porte-vélos et les vélos. Exemple : S 80 kg, porte-vélos de 18 kg, il reste 62 kg pour les vélos, si la notice du porte-vélos les admet. Le constructeur peut fixer une limite plus basse pour les vélos",
+     "conseil": "Lire S sur la plaque de l'attelage et dans la notice du véhicule ; retenir la plus petite valeur. Vélo le plus lourd au plus près de la voiture : loin de la boule, l'effort augmente. Vélo électrique : vérifier la charge par rail et retirer la batterie, transportée dans l'habitacle. Ne pas dépasser 130 km/h, ou moins si la notice le dit. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers. Dépassement arrière : 3 mètres au plus ; au-delà de 1 mètre, dispositif réfléchissant de jour comme de nuit, et feu rouge la nuit. Hayon : basculer ou déposer le porte-vélos avant d'ouvrir, et couper l'ouverture électrique. Porte-vélos non branché : le freinage automatique en marche arrière peut réagir, suivre la notice."
+    },
+    "hybride": {
+     "position": "Sur la boule d'attelage, derrière la voiture ; vérifier que la version hybride admet l'attelage et sa charge verticale S"
+    }
+   }
+  },
+  {
+   "id": "collier_porte_velos",
+   "num": 9,
+   "libelle": "Collier de serrage de porte-vélos",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; au détail selon le porte-vélos",
+   "sous_familles": [
+    "À levier",
+    "À molette",
+    "Mâchoires et garnitures",
+    "Vis de réglage et contre-écrou"
+   ],
+   "precision": "Il serre la boule de 50 mm et tient tout l'ensemble par frottement. Le levier ferme les mâchoires, une vis règle l'effort, une serrure bloque le levier",
+   "qte": "1",
+   "position": "Sur la boule d'attelage",
+   "conseil": "Boule propre, sèche, sans graisse ni peinture : graissée, elle laisse tourner le porte-vélos. Régler le serrage selon la notice, bloquer le contre-écrou, puis essayer de faire pivoter l'ensemble à la main : rien ne doit bouger. Certains porte-vélos refusent une rotule en aluminium. Mesurer la boule : à 49 mm ou moins, elle est usée. Mâchoire usée, fissure ou levier qui ferme sans effort : ne pas rouler.",
+   "associees": [
+    "porte_velos_boule",
+    "serrures"
+   ],
+   "explode": [
+    -200,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "pt_collier();",
+     "mat": "portage_fonte",
+     "label": "Collier"
+    },
+    {
+     "call": "pt_levier();",
+     "mat": "portage_zingue",
+     "label": "Levier de serrage",
+     "explode": [
+      -250,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "pt_levier_poignee();",
+     "mat": "portage_rouge",
+     "label": "Levier de serrage",
+     "explode": [
+      -250,
+      0,
+      230
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bras_porte_velos",
+   "num": 10,
+   "libelle": "Arceau et bras de maintien de porte-vélos",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; au détail selon le porte-vélos",
+   "sous_familles": [
+    "Bras court, premier vélo",
+    "Bras long, deuxième ou troisième vélo",
+    "Protection pour cadre en carbone",
+    "Molette à serrure"
+   ],
+   "precision": "L'arceau se dresse entre la voiture et les vélos. Les bras pincent le cadre pour empêcher le vélo de basculer ; le poids reste porté par les roues",
+   "qte": "1 arceau, 1 ou 2 bras par vélo",
+   "position": "Entre l'arceau et le cadre du vélo",
+   "conseil": "Pincer un tube rond et solide, jamais un câble ni une durite. Cadre en carbone : suivre la notice du vélo et mettre une protection, ou choisir un porte-vélos qui tient par les roues. Serrer sans écraser, puis secouer le vélo. Garniture usée, molette fendue ou bras qui glisse : remplacer.",
+   "associees": [
+    "porte_velos_boule",
+    "sangles_arrimage"
+   ],
+   "explode": [
+    -430,
+    0,
+    420
+   ],
+   "geo": [
+    {
+     "call": "pt_pv_arceau();",
+     "mat": "portage_noir",
+     "label": "Arceau"
+    },
+    {
+     "call": "pt_pv_bras();",
+     "mat": "portage_gris",
+     "label": "Bras de maintien",
+     "explode": [
+      -600,
+      0,
+      420
+     ]
+    },
+    {
+     "call": "pt_pv_molettes();",
+     "mat": "portage_rouge",
+     "label": "Bras de maintien",
+     "explode": [
+      -290,
+      0,
+      420
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rampe_feux",
+   "num": 11,
+   "libelle": "Rampe de feux et plaque de porte-vélos",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur ; plaque d'immatriculation chez un poseur de plaques",
+   "sous_familles": [
+    "Rampe complète",
+    "Feu gauche ou droit au détail",
+    "Support de plaque",
+    "Plaque d'immatriculation répétée",
+    "Câble et fiche 13 ou 7 broches"
+   ],
+   "precision": "Elle répète à l'arrière les feux et la plaque que les vélos ou le porte-vélos cachent. Elle se branche sur la prise d'attelage",
+   "qte": "1",
+   "position": "À l'arrière du porte-vélos",
+   "conseil": "Vérifier avant chaque départ : position, stop, clignotants, antibrouillard et éclairage de plaque. Plaque ou feux de la voiture masqués, même en partie : il faut les répéter. L'article du code de la route sur les plaques ne cite pas le porte-vélos, mais il exige une plaque arrière en évidence et lisible. La plaque répétée porte le même numéro et le même format réglementaire ; pas de copie en carton. Fiche 13 broches sur prise 7 broches : adaptateur. Remplacer un feu fendu, un cabochon perdu ou un câble pincé. À l'étranger, les règles changent, par exemple un panneau de signalisation à poser : se renseigner avant de partir.",
+   "associees": [
+    "porte_velos_boule"
+   ],
+   "explode": [
+    -800,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_rampe();",
+     "mat": "plastique_noir",
+     "label": "Rampe de feux"
+    },
+    {
+     "call": "pt_rampe_feux(0);",
+     "mat": "portage_feu_rouge",
+     "label": "Rampe de feux",
+     "explode": [
+      -900,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_rampe_feux(1);",
+     "mat": "portage_feu_orange",
+     "label": "Rampe de feux",
+     "explode": [
+      -900,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_rampe_feux(2);",
+     "mat": "portage_feu_blanc",
+     "label": "Rampe de feux",
+     "explode": [
+      -900,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_plaque();",
+     "mat": "portage_plaque",
+     "label": "Plaque répétée",
+     "explode": [
+      -960,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_plaque_bleu();",
+     "mat": "portage_bleu",
+     "label": "Plaque répétée",
+     "explode": [
+      -960,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_plaque_texte();",
+     "mat": "attelage_encre",
+     "label": "Plaque répétée",
+     "explode": [
+      -960,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "pt_cable();",
+     "mat": "caoutchouc",
+     "label": "Câble et fiche 13 broches",
+     "explode": [
+      -560,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "pt_fiche();",
+     "mat": "plastique_noir",
+     "label": "Câble et fiche 13 broches",
+     "explode": [
+      -560,
+      0,
+      -150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sangles_arrimage",
+   "num": 12,
+   "libelle": "Sangles d'arrimage",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "Sangles de roue à cliquet",
+    "Sangle de sécurité de porte-vélos",
+    "Sangles intérieures de coffre",
+    "Sangle à boucle à came",
+    "Sangle à cliquet"
+   ],
+   "precision": "Bandes textiles qui retiennent les roues, relient les vélos à l'arceau et bloquent les bagages dans le coffre",
+   "qte": "2 par vélo, 1 sangle de sécurité, 2 dans le coffre",
+   "position": "Roues et cadres des vélos, fond du coffre",
+   "conseil": "Tension vérifiée avant chaque départ, après 50 km ou 30 minutes, puis à chaque arrêt. Passer la sangle à plat, sans vrille, loin des arêtes ; nouer ou ranger le bout libre. Pas de tendeur élastique à crochets pour retenir une charge. Remplacer une sangle coupée, effilochée, brûlée, durcie par le soleil, ou une boucle qui glisse. Retirer du vélo pompe, sacoches, siège enfant et batterie.",
+   "associees": [
+    "porte_velos_boule",
+    "bras_porte_velos",
+    "coffre_toit"
+   ],
+   "explode": [
+    -430,
+    0,
+    300
+   ],
+   "geo": [
+    {
+     "call": "pt_sangles_roues();",
+     "mat": "portage_sangle",
+     "label": "Sangles de roue",
+     "explode": [
+      -430,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "pt_sangles_roues_boucle();",
+     "mat": "portage_rouge",
+     "label": "Sangles de roue",
+     "explode": [
+      -430,
+      0,
+      230
+     ]
+    },
+    {
+     "call": "pt_sangle_securite();",
+     "mat": "portage_sangle_rouge",
+     "label": "Sangle de sécurité",
+     "explode": [
+      -930,
+      0,
+      560
+     ]
+    },
+    {
+     "call": "pt_sangle_securite_boucle();",
+     "mat": "portage_noir",
+     "label": "Sangle de sécurité",
+     "explode": [
+      -930,
+      0,
+      560
+     ]
+    },
+    {
+     "call": "pt_sangles_coffre();",
+     "mat": "portage_sangle_rouge",
+     "label": "Sangles de coffre",
+     "explode": [
+      0,
+      0,
+      810
+     ]
+    },
+    {
+     "call": "pt_sangles_boucle();",
+     "mat": "portage_noir",
+     "label": "Sangles de coffre",
+     "explode": [
+      0,
+      0,
+      810
+     ]
+    }
+   ]
+  },
+  {
+   "id": "porte_velos_toit",
+   "num": 13,
+   "libelle": "Porte-vélos de toit",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "À bras, tient par le cadre",
+    "À bras, tient par la roue",
+    "À fourche, roue avant déposée",
+    "Adaptateur de rainure en T"
+   ],
+   "precision": "Rail fixé en long sur les deux barres : un bras tient le vélo debout. Il laisse le hayon, la plaque et les feux libres, mais ajoute de la hauteur",
+   "qte": "1 par vélo",
+   "position": "Sur les barres de toit, à la place ou à côté du coffre",
+   "conseil": "Compter porte-vélos, vélo et barres dans la charge de toit. Un vélo électrique dépasse souvent la limite par vélo : vérifier la notice et retirer la batterie. Mesurer la hauteur avec le vélo et la noter près du volant : c'est l'accident classique du parking. Vent latéral sensible, consommation nettement plus forte que sur attelage. Ne pas dépasser 130 km/h, ou moins si la notice le dit. Contrôler le serrage avant chaque trajet, puis après 50 km ou 30 minutes, puis à intervalles réguliers.",
+   "associees": [
+    "barres_toit",
+    "sangles_arrimage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-1150,-100,2280]) rotate([0,0,0]) scale(1) pt_toit_rail();",
+     "mat": "portage_alu",
+     "label": "Variante : porte-vélos de toit",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1150,-100,2280]) rotate([0,0,0]) scale(1) pt_toit_noir();",
+     "mat": "plastique_noir",
+     "label": "Variante : porte-vélos de toit",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1150,-100,2280]) rotate([0,0,0]) scale(1) pt_toit_bras();",
+     "mat": "portage_acier_sombre",
+     "label": "Variante : porte-vélos de toit",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1150,-100,2280]) rotate([0,0,0]) scale(1) pt_toit_sangles();",
+     "mat": "portage_sangle",
+     "label": "Variante : porte-vélos de toit",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "porte_velos_hayon",
+   "num": 14,
+   "libelle": "Porte-vélos de hayon à sangles",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoiristes de portage, centres auto) ou accessoires du réseau constructeur",
+   "sous_familles": [
+    "À 6 sangles, 2 ou 3 vélos",
+    "À fixation rigide, propre au véhicule",
+    "Adaptateurs de crochet pour hayon en verre ou en plastique"
+   ],
+   "precision": "Cadre appuyé sur le hayon et retenu par des sangles à crochets. Léger et bon marché, sans attelage, mais il charge le hayon et cache souvent la plaque ou les feux",
+   "qte": "1",
+   "position": "Contre le hayon",
+   "conseil": "Vérifier que ce hayon est admis : crochets sur le métal seulement, jamais sur du verre, du plastique ou un becquet. Nettoyer les appuis pour ne pas rayer. Serrer les sangles en alternance et revérifier souvent leur tension en route. Ne pas ouvrir le hayon chargé, ne pas utiliser l'essuie-glace arrière. Vitesse limitée par la notice, souvent plus basse que sur attelage : par exemple 90 km/h. Plaque et feux visibles, sinon rampe de feux et plaque répétée. Vélos électriques : en général trop lourds pour ce type.",
+   "associees": [
+    "rampe_feux",
+    "sangles_arrimage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "translate([-1850,-800,1500]) rotate([0,0,0]) scale(1) pt_hayon_tubes();",
+     "mat": "portage_acier_sombre",
+     "label": "Variante : porte-vélos de hayon à sangles",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1850,-800,1500]) rotate([0,0,0]) scale(1) pt_hayon_noir();",
+     "mat": "caoutchouc",
+     "label": "Variante : porte-vélos de hayon à sangles",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1850,-800,1500]) rotate([0,0,0]) scale(1) pt_hayon_sangles();",
+     "mat": "portage_sangle",
+     "label": "Variante : porte-vélos de hayon à sangles",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-1850,-800,1500]) rotate([0,0,0]) scale(1) pt_hayon_crochets();",
+     "mat": "portage_zingue",
+     "label": "Variante : porte-vélos de hayon à sangles",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "contexte_velo",
+   "num": 101,
+   "libelle": "Vélo transporté",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    -740,
+    0,
+    560
+   ],
+   "geo": [
+    {
+     "call": "pt_velo_cadre();",
+     "mat": "portage_velo"
+    },
+    {
+     "call": "pt_velo_pneus();",
+     "mat": "portage_velo_noir"
+    },
+    {
+     "call": "pt_velo_noir();",
+     "mat": "portage_velo_noir"
+    },
+    {
+     "call": "pt_velo_metal();",
+     "mat": "portage_velo_metal"
+    }
+   ]
+  },
+  {
+   "id": "contexte_voiture",
+   "num": 102,
+   "libelle": "Arrière de la voiture",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_c_caisse(0);",
+     "mat": "portage_c_tole"
+    },
+    {
+     "call": "pt_c_caisse(1);",
+     "mat": "portage_c_tole"
+    },
+    {
+     "call": "pt_c_caisse(2);",
+     "mat": "portage_c_tole"
+    },
+    {
+     "call": "pt_c_caisse(3);",
+     "mat": "portage_c_tole"
+    },
+    {
+     "call": "pt_c_caisse(4);",
+     "mat": "portage_c_tole"
+    },
+    {
+     "call": "pt_c_pavillon();",
+     "mat": "portage_c_pavillon"
+    },
+    {
+     "call": "pt_c_vitres();",
+     "mat": "portage_c_vitre"
+    },
+    {
+     "call": "pt_c_feux();",
+     "mat": "portage_c_feu"
+    },
+    {
+     "call": "translate([-9,0,0]) at_c_plaque();",
+     "mat": "attelage_c_plaque"
+    },
+    {
+     "call": "translate([-8.4,0,0]) at_c_plaque_texte();",
+     "mat": "attelage_encre"
+    }
+   ]
+  },
+  {
+   "id": "contexte_attelage",
+   "num": 103,
+   "libelle": "Attelage et boule",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pt_c_attelage();",
+     "mat": "portage_c_attelage"
+    },
+    {
+     "call": "pt_c_boule();",
+     "mat": "attelage_boule"
+    },
+    {
+     "call": "pt_c_prise();",
+     "mat": "portage_c_attelage"
+    }
+   ]
+  },
+  {
+   "id": "contexte_roues",
+   "num": 104,
+   "libelle": "Roues arrière",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_c_pneus();",
+     "mat": "portage_c_pneu"
+    },
+    {
+     "call": "at_c_jantes();",
+     "mat": "portage_c_tole"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r312-21-du-code-de-la-route-poids-et-dimensions-des-vehicules.pdf",
+  "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r317-8-du-code-de-la-route-plaques-et-inscriptions.pdf",
+  "https://dekra-norisko.fr/media/news/1356/CP_DEKRA_-_Transport_des_vélos-DEF.pdf",
+  "https://cdn.shopify.com/s/files/1/0559/6243/5686/files/11514.pdf",
+  "https://cdn.shopify.com/s/files/1/0559/6243/5686/files/11563.pdf",
+  "https://fvstorageprod.blob.core.windows.net/pdf/612290/73-notice_1.pdf",
+  "https://www.roofbox.co.uk/fitting/cruz/cruz-product-safety-instructions.pdf",
+  "https://digitalassets.tesla.com/tesla-contents/image/upload/model_3_roof_rack_owners_manual_fr",
+  "https://www.polestar.com/fr-lu/manual/polestar-2/2027/article/a7a28377c8895798c0a801512be7171f/",
+  "https://www.polestar.com/fr/manual/polestar-2/2025/article/c679ba9c03e16094c0a8015158c83019/",
+  "https://ownersmanual.kia.com/full_webhelp/NQ5SH/2024/fr_FR/topics/chapter5_28_1.html",
+  "https://www.montblancgroup.com/documents/caution-notes/Caution_Notes_v2.pdf",
+  "https://www.beuth.de/en/standard/din-75302/302935782",
+  "https://www.evs.ee/en/iso-11154-2023",
+  "https://www.din.de/en/getting-involved/standards-committees/naorg/publications/wdc-beuth:din21:396673990",
+  "https://librairie.ademe.fr/ged/7442/transcription-textuelle-infographie-10-gestes-economiser-energie-deplacements.pdf",
+  "https://www.tcs.ch/fr/tests-conseils/tests/velos-e-bikes/porte-velos.php",
+  "https://www.trekbikes.com/fr/fr_FR/ebike_faq/"
+ ]
+}
