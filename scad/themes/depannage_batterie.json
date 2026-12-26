@@ -1,0 +1,3547 @@
+{
+ "id": "depannage_batterie",
+ "titre": "Charge et dépannage de batterie",
+ "scad": "depannage_batterie.scad",
+ "camera": [
+  0.78,
+  0.02,
+  0.66
+ ],
+ "materiaux": {
+  "depannage_batterie_coque": {
+   "color": [
+    0.05,
+    0.053,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "depannage_batterie_coque_claire": {
+   "color": [
+    0.2,
+    0.215,
+    0.235
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "depannage_batterie_bouton": {
+   "color": [
+    0.15,
+    0.165,
+    0.185
+   ],
+   "metalness": 0.0,
+   "roughness": 0.33
+  },
+  "depannage_batterie_gaine_rouge": {
+   "color": [
+    0.47,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.37
+  },
+  "depannage_batterie_accu": {
+   "color": [
+    0.06,
+    0.1,
+    0.2
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_circuit": {
+   "color": [
+    0.008,
+    0.16,
+    0.075
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "depannage_batterie_puce": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_etain": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "depannage_batterie_piste": {
+   "color": [
+    0.8,
+    0.58,
+    0.22
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "depannage_batterie_laiton": {
+   "color": [
+    0.83,
+    0.64,
+    0.3
+   ],
+   "metalness": 0.95,
+   "roughness": 0.28
+  },
+  "depannage_batterie_cuivre": {
+   "color": [
+    0.8,
+    0.42,
+    0.24
+   ],
+   "metalness": 0.95,
+   "roughness": 0.28
+  },
+  "depannage_batterie_nickel": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.24
+  },
+  "depannage_batterie_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "depannage_batterie_tole": {
+   "color": [
+    0.62,
+    0.64,
+    0.66
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "depannage_batterie_noyau": {
+   "color": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "depannage_batterie_ceramique": {
+   "color": [
+    0.92,
+    0.91,
+    0.86
+   ],
+   "metalness": 0.0,
+   "roughness": 0.3
+  },
+  "depannage_batterie_capot": {
+   "color": [
+    0.5,
+    0.11,
+    0.004
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39
+  },
+  "depannage_batterie_ecran": {
+   "color": [
+    0.006,
+    0.008,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.36
+  },
+  "depannage_batterie_iso_rouge": {
+   "color": [
+    0.5,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "depannage_batterie_iso_noir": {
+   "color": [
+    0.055,
+    0.055,
+    0.06
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "depannage_batterie_cable_rouge": {
+   "color": [
+    0.45,
+    0.012,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "depannage_batterie_cable_noir": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.42
+  },
+  "depannage_batterie_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0.0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "depannage_batterie_e_blanc": {
+   "color": [
+    0.522,
+    0.528,
+    0.533
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.451,
+    0.461,
+    0.47
+   ]
+  },
+  "depannage_batterie_e_gris": {
+   "color": [
+    0.303,
+    0.341,
+    0.385
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.151,
+    0.192,
+    0.245
+   ]
+  },
+  "depannage_batterie_e_vert": {
+   "color": [
+    0.11,
+    0.468,
+    0.231
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.02,
+    0.361,
+    0.088
+   ]
+  },
+  "depannage_batterie_e_ambre": {
+   "color": [
+    0.55,
+    0.341,
+    0.066
+   ],
+   "metalness": 0.0,
+   "roughness": 0.39,
+   "lueur": [
+    0.5,
+    0.192,
+    0.007
+   ]
+  },
+  "depannage_batterie_vert": {
+   "color": [
+    0.02,
+    0.3,
+    0.09
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_jaune": {
+   "color": [
+    0.84,
+    0.52,
+    0.008
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.4
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_rouge": {
+   "color": [
+    0.6,
+    0.015,
+    0.012
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "depannage_batterie_acier_poli": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "depannage_batterie_plomb": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "depannage_batterie_poche": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.55,
+   "roughness": 0.35
+  },
+  "depannage_batterie_fume": {
+   "color": [
+    0.75,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.4
+  },
+  "depannage_batterie_caisse": {
+   "color": [
+    0.6,
+    0.65,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.35
+  },
+  "depannage_batterie_e_rouge": {
+   "color": [
+    0.5,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.39,
+   "lueur": [
+    0.35,
+    0.02,
+    0.01
+   ]
+  },
+  "depannage_batterie_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "depannage_batterie_p_rouge": {
+   "color": [
+    0.72,
+    0.03,
+    0.02
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_p_vert": {
+   "color": [
+    0.02,
+    0.38,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_gris_clair": {
+   "color": [
+    0.72,
+    0.76,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "depannage_batterie_batterie": {
+   "color": [
+    0.1,
+    0.105,
+    0.12
+   ],
+   "metalness": 0.0,
+   "roughness": 0.38
+  },
+  "depannage_batterie_caisse_p": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "depannage_batterie_bac": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "depannage_batterie_bouchons": {
+   "color": [
+    0.5,
+    0.51,
+    0.53
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "depannage_batterie_etiquette": {
+   "color": [
+    0.05,
+    0.22,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "clearcoat": 0.5
+  },
+  "depannage_batterie_marquage": {
+   "color": [
+    0.93,
+    0.93,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  }
+ },
+ "pieces": [
+  {
+   "id": "chargeur",
+   "libelle": "Chargeur de batterie",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Chargeur électronique avec maintien de charge",
+    "Chargeur d'entretien de faible courant",
+    "Chargeur d'atelier de forte intensité",
+    "Chargeur compatible lithium 12 V"
+   ],
+   "precision": "Recharge une batterie de 12 V, puis la garde pleine sans surcharge : il limite le courant, plafonne la tension et passe seul en maintien. Batterie AGM : 14,4 à 14,8 V, jamais plus. Plomb ouvert et EFB : 14,8 V au plus quand la batterie reste branchée au véhicule. Lithium-fer-phosphate 12 V : 14,4 à 14,6 V, avec un programme prévu pour elle. Courant conseillé : environ un dixième de la capacité, soit 6 A pour 60 Ah",
+   "qte": "1 par poste de charge",
+   "position": "Pince rouge sur la borne +, pince noire sur la masse prévue du véhicule",
+   "conseil": "Dans l'ordre : chargeur débranché du secteur, pince rouge, pince noire sur la masse loin de la batterie, puis secteur. À la fin : secteur coupé d'abord, pince noire, pince rouge. Local ventilé, ni flamme ni étincelle : la charge dégage de l'hydrogène, explosif dès 4 % dans l'air. Ne jamais charger une batterie gelée ou abîmée. Lithium : pas de charge sous 0 °C, pas de programme de désulfatation. Un programme à 16 V demande de débrancher la batterie du véhicule. À remplacer : cordon blessé, pinces oxydées, tension mesurée hors de ces valeurs.",
+   "associees": [
+    "testeur_batterie",
+    "mainteneur_tension",
+    "points_branchement"
+   ],
+   "selon": {
+    "hybride": {
+     "position": "Points de charge de 12 V prévus, souvent loin de la batterie, dans le compartiment moteur"
+    },
+    "electrique": {
+     "position": "Points de charge de 12 V prévus, souvent sous le capot"
+    }
+   },
+   "num": 1,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_chargeur_e_dos();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_chargeur_e_pieds();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_chargeur_e_circuit();",
+     "mat": "depannage_batterie_circuit",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_puces();",
+     "mat": "depannage_batterie_puce",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_metal();",
+     "mat": "depannage_batterie_etain",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_pistes();",
+     "mat": "depannage_batterie_piste",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_transfo();",
+     "mat": "depannage_batterie_noyau",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_bobine();",
+     "mat": "depannage_batterie_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_condens();",
+     "mat": "depannage_batterie_accu",
+     "explode": [
+      0.0,
+      0.0,
+      48.0
+     ],
+     "label": "Carte de puissance"
+    },
+    {
+     "call": "dpb_chargeur_e_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_chargeur_e_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_chargeur_e_t_blanc();",
+     "mat": "depannage_batterie_e_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_chargeur_e_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      0.0,
+      0.0,
+      84.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_chargeur_e_face();",
+     "mat": "depannage_batterie_coque_claire",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_chargeur_e_touches();",
+     "mat": "depannage_batterie_vert",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_chargeur_e_marques();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_chargeur_e_leds();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      118.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_chargeur_e_manchon_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles de charge"
+    },
+    {
+     "call": "dpb_chargeur_e_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles de charge"
+    },
+    {
+     "call": "dpb_chargeur_e_p_iso_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire (masse)"
+    },
+    {
+     "call": "dpb_chargeur_e_p_cu_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire (masse)"
+    },
+    {
+     "call": "dpb_chargeur_e_p_axe_noir();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire (masse)"
+    },
+    {
+     "call": "dpb_chargeur_e_sertie_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire (masse)"
+    },
+    {
+     "call": "dpb_chargeur_e_manchon_rouge();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles de charge"
+    },
+    {
+     "call": "dpb_chargeur_e_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles de charge"
+    },
+    {
+     "call": "dpb_chargeur_e_p_iso_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge (borne +)"
+    },
+    {
+     "call": "dpb_chargeur_e_p_cu_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge (borne +)"
+    },
+    {
+     "call": "dpb_chargeur_e_p_axe_rouge();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge (borne +)"
+    },
+    {
+     "call": "dpb_chargeur_e_sertie_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge (borne +)"
+    },
+    {
+     "call": "dpb_chargeur_e_manchon_s();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon secteur"
+    },
+    {
+     "call": "dpb_chargeur_e_cordon();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon secteur"
+    },
+    {
+     "call": "dpb_chargeur_e_fiche();",
+     "mat": "depannage_batterie_coque_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon secteur"
+    },
+    {
+     "call": "dpb_chargeur_e_broches();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cordon secteur"
+    }
+   ],
+   "ancre": [
+    150,
+    -86,
+    50
+   ]
+  },
+  {
+   "id": "booster_lithium",
+   "libelle": "Booster de démarrage au lithium",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Booster compact au lithium",
+    "Booster lithium d'atelier de forte intensité",
+    "Booster à condensateurs, sans batterie",
+    "Pinces à module de protection, au détail"
+   ],
+   "precision": "Petite batterie au lithium qui fournit un instant le courant du démarreur. Le module des pinces bloque le courant en cas d'inversion des pinces, de court-circuit ou de surchauffe. Choisir d'après le courant de démarrage, pas seulement d'après le courant de crête, bien plus flatteur. Prévu en général pour une batterie de démarrage au plomb (ouverte, EFB, AGM), pas pour une batterie au lithium",
+   "qte": "1 par véhicule d'intervention",
+   "position": "Pince rouge sur la borne +, pince noire sur la masse prévue",
+   "conseil": "Contact coupé, brancher le + puis la masse, attendre le voyant vert. Essais de 10 secondes au plus, avec quelques minutes de pause. Moteur lancé : retirer la pince noire puis la rouge, sans tarder. Le recharger après usage et à intervalles réguliers, le garder loin du gel et de la chaleur. Boîtier gonflé, choqué ou qui chauffe au repos : ne plus s'en servir, l'isoler dehors et le confier au recyclage.",
+   "associees": [
+    "booster_atelier",
+    "testeur_batterie",
+    "points_branchement"
+   ],
+   "selon": {
+    "hybride": {
+     "precision": "Petite batterie au lithium de 12 V. Ici, elle ne lance pas le moteur : elle réveille les calculateurs, puis la batterie de traction prend le relais. Le module des pinces bloque le courant en cas d'inversion des pinces, de court-circuit ou de surchauffe. Vérifier que la notice du booster admet les hybrides et la technologie de la batterie 12 V",
+     "conseil": "Se brancher aux points de 12 V prévus, jamais sur un câble orange. Mettre le véhicule en marche normalement ; voyant READY allumé, retirer la pince noire puis la rouge. Laisser ensuite le véhicule en marche pour recharger la batterie 12 V. Recharger le booster après usage. Boîtier gonflé, choqué ou qui chauffe au repos : ne plus s'en servir, l'isoler dehors et le confier au recyclage."
+    },
+    "electrique": {
+     "precision": "Petite batterie au lithium de 12 V. Sur un électrique, il n'y a pas de démarreur : elle réveille les calculateurs, puis la batterie de traction recharge la batterie 12 V. Le module des pinces bloque le courant en cas d'inversion des pinces, de court-circuit ou de surchauffe. Certaines notices de booster excluent les électriques : vérifier",
+     "conseil": "Se brancher aux points de 12 V prévus, jamais sur un câble orange. Mettre le véhicule en marche ; voyant READY allumé, retirer la pince noire puis la rouge. Laisser ensuite le véhicule en marche pour recharger la batterie 12 V. Recharger le booster après usage. Boîtier gonflé, choqué ou qui chauffe au repos : ne plus s'en servir, l'isoler dehors et le confier au recyclage."
+    }
+   },
+   "num": 2,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_booster_l_gaine();",
+     "mat": "depannage_batterie_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine de protection"
+    },
+    {
+     "call": "dpb_booster_l_dos();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      34.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_booster_l_cellules();",
+     "mat": "depannage_batterie_poche",
+     "explode": [
+      0.0,
+      0.0,
+      64.0
+     ],
+     "label": "Éléments au lithium"
+    },
+    {
+     "call": "dpb_booster_l_onglets();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      64.0
+     ],
+     "label": "Éléments au lithium"
+    },
+    {
+     "call": "dpb_booster_l_circuit();",
+     "mat": "depannage_batterie_circuit",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte de gestion"
+    },
+    {
+     "call": "dpb_booster_l_puces();",
+     "mat": "depannage_batterie_puce",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte de gestion"
+    },
+    {
+     "call": "dpb_booster_l_metal();",
+     "mat": "depannage_batterie_etain",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte de gestion"
+    },
+    {
+     "call": "dpb_booster_l_pistes();",
+     "mat": "depannage_batterie_piste",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Carte de gestion"
+    },
+    {
+     "call": "dpb_booster_l_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_booster_l_t_blanc();",
+     "mat": "depannage_batterie_e_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_booster_l_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_booster_l_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_booster_l_face();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      162.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_booster_l_touches();",
+     "mat": "depannage_batterie_bouton",
+     "explode": [
+      0.0,
+      0.0,
+      162.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_booster_l_marques();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      162.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_booster_l_prise();",
+     "mat": "depannage_batterie_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_module();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_mod_e_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_mod_e_rouge();",
+     "mat": "depannage_batterie_e_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_mod_encre_claire();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_liaison_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_liaison_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_sertie_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_iso_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_cu_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_axe_noir();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_sertie_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_iso_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_cu_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    },
+    {
+     "call": "dpb_booster_l_p_axe_rouge();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Module de protection et pinces"
+    }
+   ],
+   "ancre": [
+    240,
+    -303,
+    30
+   ]
+  },
+  {
+   "id": "booster_atelier",
+   "libelle": "Booster d'atelier au plomb",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Booster 12 V",
+    "Booster 12/24 V à commutateur",
+    "Batterie interne de rechange",
+    "Pinces et câbles de rechange"
+   ],
+   "precision": "Batterie AGM étanche dans un coffret, avec câbles de forte section, coupe-circuit et voltmètre. Plus lourd qu'un modèle au lithium, il convient aux démarrages répétés de l'atelier et du dépannage. Modèle 12/24 V : la position 24 V détruit l'équipement d'une voiture en 12 V",
+   "qte": "1 par atelier",
+   "position": "Pince rouge sur la borne +, pince noire sur la masse prévue",
+   "conseil": "Commutateur sur ARRÊT avant de poser les pinces, dans l'ordre + puis masse. Essais de 10 secondes au plus, avec quelques minutes de pause. Moteur lancé : pince noire d'abord, puis commutateur sur ARRÊT, puis pince rouge. Le remettre en charge après chaque usage : une batterie au plomb laissée à plat se sulfate. S'il faiblit alors qu'il sort de charge, tester sa batterie interne ; elle se remplace.",
+   "associees": [
+    "booster_lithium",
+    "cables_demarrage",
+    "testeur_batterie"
+   ],
+   "selon": {
+    "hybride": {
+     "conseil": "Seulement sur les points de 12 V prévus, en position 12 V. Commutateur sur ARRÊT avant de poser les pinces, dans l'ordre + puis masse. Voyant READY allumé : pince noire d'abord, puis commutateur sur ARRÊT, puis pince rouge. Le remettre en charge après chaque usage : une batterie au plomb laissée à plat se sulfate."
+    },
+    "electrique": {
+     "conseil": "Seulement sur les points de 12 V prévus, en position 12 V et si sa notice admet les électriques. Commutateur sur ARRÊT avant de poser les pinces, dans l'ordre + puis masse. Voyant READY allumé : pince noire d'abord, puis commutateur sur ARRÊT, puis pince rouge. Le remettre en charge après chaque usage : une batterie au plomb laissée à plat se sulfate."
+    }
+   },
+   "num": 3,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_booster_p_dos();",
+     "mat": "depannage_batterie_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_booster_p_patins();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_booster_p_bat();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      92.0,
+      0.0,
+      0.0
+     ],
+     "label": "Batterie interne au plomb"
+    },
+    {
+     "call": "dpb_booster_p_bat_c();",
+     "mat": "depannage_batterie_coque_claire",
+     "explode": [
+      92.0,
+      0.0,
+      0.0
+     ],
+     "label": "Batterie interne au plomb"
+    },
+    {
+     "call": "dpb_booster_p_bat_b();",
+     "mat": "depannage_batterie_plomb",
+     "explode": [
+      92.0,
+      0.0,
+      0.0
+     ],
+     "label": "Batterie interne au plomb"
+    },
+    {
+     "call": "dpb_booster_p_bat_t();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      92.0,
+      0.0,
+      0.0
+     ],
+     "label": "Batterie interne au plomb"
+    },
+    {
+     "call": "dpb_booster_p_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_t_ambre();",
+     "mat": "depannage_batterie_e_ambre",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_face();",
+     "mat": "depannage_batterie_bleu",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_socle();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_selecteur();",
+     "mat": "depannage_batterie_rouge",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_marques();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      40.0,
+      -318.0,
+      0.0
+     ],
+     "label": "Façade, commutateur et voltmètre"
+    },
+    {
+     "call": "dpb_booster_p_support_noir();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_booster_p_manchon_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_sertie_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_p_iso_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_p_cu_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_p_axe_noir();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_booster_p_support_rouge();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_booster_p_manchon_rouge();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_booster_p_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_booster_p_sertie_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_booster_p_p_iso_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_booster_p_p_cu_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_booster_p_p_axe_rouge();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    }
+   ],
+   "ancre": [
+    -190,
+    -487,
+    302
+   ]
+  },
+  {
+   "id": "cables_demarrage",
+   "libelle": "Câbles de démarrage",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Câbles 16 mm² (petits moteurs essence)",
+    "Câbles 25 mm²",
+    "Câbles 35 mm² (diesel, utilitaires)",
+    "Câbles avec protection contre les surtensions"
+   ],
+   "precision": "Relient la batterie d'un véhicule de secours à celle du véhicule en panne. Section à choisir selon le moteur à lancer : 16 mm² jusqu'à 2,5 litres essence ; 25 mm² jusqu'à 5,5 litres essence ou 3 litres diesel ; 35 mm² jusqu'à 7 litres essence ou 4 litres diesel. Norme DIN 72553. Aluminium cuivré : regarder la section équivalente en cuivre, plus petite que la section réelle",
+   "qte": "1 jeu (un câble rouge, un câble noir)",
+   "position": "Entre deux véhicules, moteurs arrêtés pendant le branchement",
+   "conseil": "Deux batteries de même tension, contacts coupés, véhicules qui ne se touchent pas. Brancher : 1, + de la batterie à plat ; 2, + du secours ; 3, − du secours ; 4, masse prévue du véhicule en panne, loin de la batterie. Débrancher dans l'ordre inverse. La dernière pince fait souvent une étincelle : loin de la batterie, elle ne peut pas enflammer l'hydrogène. Jamais sur une batterie gelée : elle peut exploser. Faire tourner ou non le moteur du secours : suivre la notice, les constructeurs diffèrent. Un booster ménage mieux l'électronique. Rebuter un jeu à gaine fendue, à pince desserrée ou qui chauffe.",
+   "associees": [
+    "booster_lithium",
+    "points_branchement"
+   ],
+   "selon": {
+    "hybride": {
+     "conseil": "Deux batteries de même tension, contacts coupés, véhicules qui ne se touchent pas. Brancher : 1, + de la batterie à plat ; 2, + du secours ; 3, − du secours ; 4, masse prévue du véhicule en panne, loin de la batterie. Débrancher dans l'ordre inverse. Se brancher aux points de 12 V prévus, jamais sur un câble orange. Une hybride se fait dépanner, mais ne sert pas de véhicule de secours, sauf si sa notice l'autorise : sa batterie 12 V n'est pas faite pour lancer un autre moteur. Jamais sur une batterie gelée : elle peut exploser."
+    },
+    "electrique": {
+     "conseil": "Deux batteries de même tension, contacts coupés, véhicules qui ne se touchent pas. Brancher : 1, + de la batterie à plat ; 2, + du secours ; 3, − du secours ; 4, masse prévue du véhicule en panne, loin de la batterie. Débrancher dans l'ordre inverse. Se brancher aux points de 12 V prévus, jamais sur un câble orange, et pas pendant une recharge. Un électrique se fait dépanner, mais ne sert pas de véhicule de secours, sauf si sa notice l'autorise : sa batterie 12 V et ses points de charge ne sont pas faits pour lancer un moteur. Jamais sur une batterie gelée : elle peut exploser."
+    }
+   },
+   "num": 4,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_cables_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_sertie_rougea();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_p_haut_rougea();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      -0.0,
+      36.0,
+      75.0
+     ],
+     "label": "Pince ouverte : demi-pinces isolées"
+    },
+    {
+     "call": "dpb_cables_p_bas_rougea();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      -36.0,
+      75.0
+     ],
+     "label": "Pince ouverte : demi-pinces isolées"
+    },
+    {
+     "call": "dpb_cables_p_cuh_rougea();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      34.0,
+      18.0,
+      75.0
+     ],
+     "label": "Pince ouverte : mors en cuivre"
+    },
+    {
+     "call": "dpb_cables_p_cub_rougea();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      34.0,
+      -18.0,
+      75.0
+     ],
+     "label": "Pince ouverte : mors en cuivre"
+    },
+    {
+     "call": "dpb_cables_p_axe_rougea();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      75.0
+     ],
+     "label": "Pince ouverte : axe et ressort"
+    },
+    {
+     "call": "dpb_cables_sertie_rougeb();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_p_iso_rougeb();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces rouges (+)"
+    },
+    {
+     "call": "dpb_cables_p_cu_rougeb();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces rouges (+)"
+    },
+    {
+     "call": "dpb_cables_p_axe_rougeb();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces rouges (+)"
+    },
+    {
+     "call": "dpb_cables_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_sertie_noira();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_p_iso_noira();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_cables_p_cu_noira();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_cables_p_axe_noira();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_cables_sertie_noirb();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câbles rouge et noir, cuivre souple"
+    },
+    {
+     "call": "dpb_cables_p_iso_noirb();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_cables_p_cu_noirb();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_cables_p_axe_noirb();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces noires (−)"
+    },
+    {
+     "call": "dpb_panneau_g_panneau();",
+     "mat": "depannage_batterie_panneau",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_gris_clair();",
+     "mat": "depannage_batterie_gris_clair",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_rouge();",
+     "mat": "depannage_batterie_p_rouge",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_encre();",
+     "mat": "depannage_batterie_encre",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_batterie();",
+     "mat": "depannage_batterie_batterie",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_encre_claire();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_vert();",
+     "mat": "depannage_batterie_p_vert",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_plomb();",
+     "mat": "depannage_batterie_plomb",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    },
+    {
+     "call": "dpb_panneau_g_caisse_p();",
+     "mat": "depannage_batterie_caisse_p",
+     "explode": [
+      -40.0,
+      0.0,
+      205.0
+     ],
+     "label": "Ordre de branchement entre deux véhicules",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    52,
+    -480,
+    10
+   ]
+  },
+  {
+   "id": "testeur_batterie",
+   "libelle": "Testeur de batterie",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Testeur par conductance (batteries plomb, EFB, AGM, gel)",
+    "Testeur avec contrôle du démarreur et de l'alternateur",
+    "Testeur avec imprimante",
+    "Testeur à décharge (résistance de charge)"
+   ],
+   "precision": "Évalue une batterie de 12 V par sa conductance, sans la décharger, et la compare au courant de démarrage à froid inscrit sur l'étiquette. À relier à la tension au repos : une batterie au plomb pleine donne environ 12,7 V, un peu plus en AGM (de l'ordre de 12,9 V) ; à 12,4 ou 12,5 V, la recharger sans attendre. Une batterie au lithium se juge autrement : suivre sa notice. Écran représenté : 12,64 V, 612 A mesurés pour 660 A EN inscrits, soit 92 % de santé",
+   "qte": "1 par atelier",
+   "position": "Bornes de la batterie de 12 V",
+   "conseil": "Tester avant de vendre une batterie : une batterie à plat n'est pas forcément morte, la recharger puis refaire le test. Choisir la bonne technologie (plomb, EFB, AGM) et la bonne norme (EN, SAE, DIN). Après un trajet ou une charge, allumer les feux un court moment puis laisser reposer, pour éliminer la charge de surface. Pinces sur le plomb des bornes, pas sur les vis. Ne convient pas à la batterie de traction.",
+   "associees": [
+    "chargeur",
+    "mainteneur_tension",
+    "points_branchement"
+   ],
+   "num": 5,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_testeur_gaine();",
+     "mat": "depannage_batterie_gaine_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine surmoulée"
+    },
+    {
+     "call": "dpb_testeur_dos();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      45.0
+     ],
+     "label": "Coque arrière"
+    },
+    {
+     "call": "dpb_testeur_circuit();",
+     "mat": "depannage_batterie_circuit",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "dpb_testeur_puces();",
+     "mat": "depannage_batterie_puce",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "dpb_testeur_metal();",
+     "mat": "depannage_batterie_etain",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "dpb_testeur_pistes();",
+     "mat": "depannage_batterie_piste",
+     "explode": [
+      0.0,
+      0.0,
+      90.0
+     ],
+     "label": "Carte de mesure"
+    },
+    {
+     "call": "dpb_testeur_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_testeur_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_testeur_t_noir_t();",
+     "mat": "depannage_batterie_encre",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_testeur_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_testeur_t_blanc();",
+     "mat": "depannage_batterie_e_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      130.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_testeur_face();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      175.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_testeur_touches();",
+     "mat": "depannage_batterie_bouton",
+     "explode": [
+      0.0,
+      0.0,
+      175.0
+     ],
+     "label": "Façade et touches"
+    },
+    {
+     "call": "dpb_testeur_manchon();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et manchon"
+    },
+    {
+     "call": "dpb_testeur_gaine_c();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et manchon"
+    },
+    {
+     "call": "dpb_testeur_p_metal_rouge();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_axe_rouge();",
+     "mat": "depannage_batterie_acier_poli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_iso_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince rouge à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_metal_noir();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_axe_noir();",
+     "mat": "depannage_batterie_acier_poli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_iso_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire à quatre fils"
+    },
+    {
+     "call": "dpb_testeur_p_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince noire à quatre fils"
+    }
+   ],
+   "ancre": [
+    222,
+    325,
+    30
+   ]
+  },
+  {
+   "id": "mainteneur_tension",
+   "libelle": "Chargeur-mainteneur de tension",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Alimentation stabilisée pour reprogrammation (de l'ordre de 50 à 120 A)",
+    "Chargeur d'atelier avec mode maintien",
+    "Chargeur d'entretien de faible courant"
+   ],
+   "precision": "Fournit une tension stable au réseau de 12 V pendant la programmation d'un calculateur ou un long diagnostic contact mis : le courant s'adapte à la consommation du véhicule. Écran représenté : 13,6 V et 42 A. Tension à régler selon le constructeur, de 13,2 à 14,5 V selon les marques ; certaines interdisent de dépasser 13,5 ou 14 V ; prévoir un appareil de forte intensité, à la valeur demandée par le constructeur",
+   "qte": "1 par poste de programmation",
+   "position": "Bornes de la batterie de 12 V ou points de charge du compartiment moteur",
+   "conseil": "Une chute de tension pendant l'écriture peut rendre un calculateur inutilisable : installer le mainteneur avant de commencer et ne rien débrancher avant la fin. Un chargeur ordinaire ou un booster ne convient pas, faute de tension stable. Pince noire sur la masse prévue, pour ne pas fausser le capteur de batterie. Sur un électrique, il alimente seulement le réseau de 12 V.",
+   "associees": [
+    "chargeur",
+    "testeur_batterie",
+    "sauvegarde_memoire"
+   ],
+   "num": 6,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_mainteneur_fond();",
+     "mat": "depannage_batterie_tole",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_pieds();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_circuit();",
+     "mat": "depannage_batterie_circuit",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_puces();",
+     "mat": "depannage_batterie_puce",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_metal();",
+     "mat": "depannage_batterie_etain",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_pistes();",
+     "mat": "depannage_batterie_piste",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_tore();",
+     "mat": "depannage_batterie_noyau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_bobine();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_radiateur();",
+     "mat": "depannage_batterie_alu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_condens();",
+     "mat": "depannage_batterie_accu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Châssis et étage de puissance"
+    },
+    {
+     "call": "dpb_mainteneur_helice();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      -70.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "dpb_mainteneur_cadre_v();",
+     "mat": "depannage_batterie_coque_claire",
+     "explode": [
+      -70.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "dpb_mainteneur_arriere();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      -70.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventilateur et panneau arrière"
+    },
+    {
+     "call": "dpb_mainteneur_capot();",
+     "mat": "depannage_batterie_capot",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Capot ajouré"
+    },
+    {
+     "call": "dpb_mainteneur_poignee();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      120.0
+     ],
+     "label": "Capot ajouré"
+    },
+    {
+     "call": "dpb_mainteneur_facade();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_t_blanc();",
+     "mat": "depannage_batterie_e_blanc",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_t_ambre();",
+     "mat": "depannage_batterie_e_ambre",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_touches();",
+     "mat": "depannage_batterie_bouton",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_marques();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Façade et afficheur"
+    },
+    {
+     "call": "dpb_mainteneur_c_manchon_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_mainteneur_c_cable_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_mainteneur_c_metal_noir();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_mainteneur_c_axe_noir();",
+     "mat": "depannage_batterie_acier_poli",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_mainteneur_c_iso_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince noire"
+    },
+    {
+     "call": "dpb_mainteneur_c_manchon_rouge();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_mainteneur_c_cable_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_mainteneur_c_metal_rouge();",
+     "mat": "depannage_batterie_cuivre",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_mainteneur_c_axe_rouge();",
+     "mat": "depannage_batterie_acier_poli",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    },
+    {
+     "call": "dpb_mainteneur_c_iso_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      52.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble et pince rouge"
+    }
+   ],
+   "ancre": [
+    -190,
+    490,
+    100
+   ]
+  },
+  {
+   "id": "sauvegarde_memoire",
+   "libelle": "Sauvegarde de mémoire de bord",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cordon pour prise de diagnostic",
+    "Cordon pour prise 12 V permanente",
+    "Boîtier autonome à batterie interne"
+   ],
+   "precision": "Alimente un peu le réseau de 12 V pendant l'échange de la batterie, pour garder réglages, codes et apprentissages. Modèle représenté : cordon à fusible, branché d'un côté sur la prise de diagnostic (16 broches), de l'autre sur une source de 12 V, booster ou petite batterie",
+   "qte": "1 par atelier",
+   "position": "Prise de diagnostic, sous la planche de bord",
+   "conseil": "Le câble + débranché reste alors sous tension : l'emballer dans un isolant et l'éloigner de la caisse. Contact coupé, portes fermées, rien d'allumé, sinon le fusible fond. Certains véhicules refusent ce branchement par la prise de diagnostic : voir la notice. L'outil ne remplace pas la déclaration de la batterie neuve au calculateur quand le véhicule la demande.",
+   "associees": [
+    "mainteneur_tension",
+    "points_branchement"
+   ],
+   "num": 7,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_memoire_dos();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîtier, dos"
+    },
+    {
+     "call": "dpb_memoire_circuit();",
+     "mat": "depannage_batterie_circuit",
+     "explode": [
+      0.0,
+      0.0,
+      42.0
+     ],
+     "label": "Carte et fusible"
+    },
+    {
+     "call": "dpb_memoire_puces();",
+     "mat": "depannage_batterie_puce",
+     "explode": [
+      0.0,
+      0.0,
+      42.0
+     ],
+     "label": "Carte et fusible"
+    },
+    {
+     "call": "dpb_memoire_metal();",
+     "mat": "depannage_batterie_etain",
+     "explode": [
+      0.0,
+      0.0,
+      42.0
+     ],
+     "label": "Carte et fusible"
+    },
+    {
+     "call": "dpb_memoire_pistes();",
+     "mat": "depannage_batterie_piste",
+     "explode": [
+      0.0,
+      0.0,
+      42.0
+     ],
+     "label": "Carte et fusible"
+    },
+    {
+     "call": "dpb_memoire_fusible();",
+     "mat": "depannage_batterie_ceramique",
+     "explode": [
+      0.0,
+      0.0,
+      42.0
+     ],
+     "label": "Carte et fusible"
+    },
+    {
+     "call": "dpb_memoire_dalle();",
+     "mat": "depannage_batterie_ecran",
+     "explode": [
+      0.0,
+      0.0,
+      76.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_memoire_t_vert();",
+     "mat": "depannage_batterie_e_vert",
+     "explode": [
+      0.0,
+      0.0,
+      76.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_memoire_t_gris();",
+     "mat": "depannage_batterie_e_gris",
+     "explode": [
+      0.0,
+      0.0,
+      76.0
+     ],
+     "label": "Afficheur"
+    },
+    {
+     "call": "dpb_memoire_face();",
+     "mat": "depannage_batterie_vert",
+     "explode": [
+      0.0,
+      0.0,
+      108.0
+     ],
+     "label": "Boîtier, façade"
+    },
+    {
+     "call": "dpb_memoire_marques();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      108.0
+     ],
+     "label": "Boîtier, façade"
+    },
+    {
+     "call": "dpb_memoire_obd();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche de diagnostic (16 broches)"
+    },
+    {
+     "call": "dpb_memoire_obd_dos();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche de diagnostic (16 broches)"
+    },
+    {
+     "call": "dpb_memoire_obd_br();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche de diagnostic (16 broches)"
+    },
+    {
+     "call": "dpb_memoire_obd_m();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche de diagnostic (16 broches)"
+    },
+    {
+     "call": "dpb_memoire_obd_c();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fiche de diagnostic (16 broches)"
+    },
+    {
+     "call": "dpb_memoire_c_noir();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pm_noir();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pa_noir();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pi_noir();",
+     "mat": "depannage_batterie_iso_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_c_rouge();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pm_rouge();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pa_rouge();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    },
+    {
+     "call": "dpb_memoire_pi_rouge();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pinces d'alimentation (source de 12 V)"
+    }
+   ],
+   "ancre": [
+    206,
+    430,
+    26
+   ]
+  },
+  {
+   "id": "coupe_batterie",
+   "libelle": "Coupe-batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoires et équipement électrique)",
+   "sous_familles": [
+    "À visser sur la borne négative",
+    "À levier, sur la borne",
+    "Robinet à clé amovible, sur câble",
+    "Coupe-circuit commandé à distance"
+   ],
+   "precision": "Isole la batterie d'un véhicule qui roule peu, sans outil : on dévisse le bouton et la consommation au repos s'arrête. Modèle représenté : à visser, monté entre la borne − et sa cosse. Choisir d'après le courant permanent et le courant de démarrage, tous deux inscrits sur le produit",
+   "qte": "1",
+   "position": "Borne négative de la batterie, ou câble de forte section",
+   "conseil": "Contact coupé, débrancher la cosse −, poser le coupe-batterie sur la borne, puis fixer la cosse sur son plot. Vérifier que le capot et le cache ferment encore. Ne jamais couper moteur tournant : la surtension peut détruire l'électronique. Coupure = perte possible des mémoires, de l'alarme et de la fermeture à distance. Capteur de batterie sur la borne : vérifier la place et l'accord du constructeur.",
+   "associees": [
+    "cosse_batterie",
+    "points_branchement"
+   ],
+   "selon": {
+    "hybride": {
+     "conseil": "Contact coupé, débrancher la cosse −, poser le coupe-batterie sur la borne, puis fixer la cosse sur son plot. Il isole la batterie 12 V, mais ne met pas la haute tension hors tension : il ne remplace jamais la consignation. Ne pas couper pendant une recharge ni voyant READY allumé. Coffre ou capot à commande électrique : repérer l'ouverture de secours avant de couper."
+    },
+    "electrique": {
+     "conseil": "Contact coupé, débrancher la cosse −, poser le coupe-batterie sur la borne, puis fixer la cosse sur son plot. Il isole la batterie 12 V, mais ne met pas la haute tension hors tension : il ne remplace jamais la consignation. Ne pas couper pendant une recharge ni voyant READY allumé. Coffre ou capot à commande électrique : repérer l'ouverture de secours avant de couper."
+    }
+   },
+   "num": 8,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_coupe_corps();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier de borne −"
+    },
+    {
+     "call": "dpb_coupe_boulon();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier de borne −"
+    },
+    {
+     "call": "dpb_coupe_embase();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier de borne −"
+    },
+    {
+     "call": "dpb_coupe_isolant();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      28.0
+     ],
+     "label": "Rondelle isolante"
+    },
+    {
+     "call": "dpb_coupe_sortie();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      52.0
+     ],
+     "label": "Plot de sortie vers le câble de masse"
+    },
+    {
+     "call": "dpb_coupe_tige();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Bouton à visser"
+    },
+    {
+     "call": "dpb_coupe_bouton();",
+     "mat": "depannage_batterie_vert",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Bouton à visser"
+    },
+    {
+     "call": "dpb_coupe_marque();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      92.0
+     ],
+     "label": "Bouton à visser"
+    }
+   ],
+   "ancre": [
+    78,
+    540,
+    48
+   ]
+  },
+  {
+   "id": "cosse_batterie",
+   "libelle": "Cosse de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou par paire)",
+   "sous_familles": [
+    "Cosse à serrage par boulon",
+    "Cosse à serrage rapide",
+    "Cosse avec porte-fusible"
+   ],
+   "precision": "Collier fendu serré sur la borne conique : Ø 19,5 mm pour la borne +, Ø 17,9 mm pour la borne −, à ne pas intervertir. Câble serti dans une cosse à œillet, sur goujon M6 à M8. Modèle représenté : paire à boulon, avec cache rouge",
+   "qte": "1 paire",
+   "position": "Bornes de la batterie",
+   "conseil": "À remplacer si elle est fendue, étirée ou rongée. Débrancher le − en premier, rebrancher le + en premier. Nettoyer bornes et cosses à la brosse, enfoncer à la main sans frapper, serrer sans excès (la borne en plomb se déforme), protéger à la graisse de vaseline. La cosse ne doit plus tourner à la main.",
+   "associees": [
+    "entretien_bornes",
+    "coupe_batterie"
+   ],
+   "num": 9,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_cosses_plus();",
+     "mat": "depannage_batterie_plomb",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosse de borne + (Ø 19,5 mm)"
+    },
+    {
+     "call": "dpb_cosses_plus_b();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosse de borne + (Ø 19,5 mm)"
+    },
+    {
+     "call": "dpb_cosses_plus_g();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Cosse de borne + (Ø 19,5 mm)"
+    },
+    {
+     "call": "dpb_cosses_moins();",
+     "mat": "depannage_batterie_plomb",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosse de borne − (Ø 17,9 mm)"
+    },
+    {
+     "call": "dpb_cosses_moins_b();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosse de borne − (Ø 17,9 mm)"
+    },
+    {
+     "call": "dpb_cosses_moins_g();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      38.0
+     ],
+     "label": "Cosse de borne − (Ø 17,9 mm)"
+    },
+    {
+     "call": "dpb_cosses_cache();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cache de borne positive"
+    },
+    {
+     "call": "dpb_cosses_cache_t();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cache de borne positive"
+    }
+   ],
+   "ancre": [
+    228,
+    590,
+    18
+   ]
+  },
+  {
+   "id": "entretien_bornes",
+   "libelle": "Brosse et protecteur de bornes de batterie",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Brosse à bornes (intérieur et extérieur)",
+    "Protecteur en aérosol",
+    "Graisse de vaseline ou graisse sans acide",
+    "Rondelles de feutre imprégnées"
+   ],
+   "precision": "La brosse décape la borne par sa couronne et l'intérieur de la cosse par son cône. Le protecteur, ou une fine couche de graisse sans acide, freine ensuite l'oxydation. Une borne oxydée se comporte comme une batterie faible : démarrage mou, charge incomplète",
+   "qte": "1 brosse, 1 aérosol",
+   "position": "Bornes et cosses, batterie débranchée",
+   "conseil": "Lunettes et gants : le dépôt blanc ou vert contient de l'acide. Débrancher le − en premier. Dépôt épais : eau et bicarbonate de soude, sans rien laisser entrer dans la batterie, puis rincer et sécher. Brosser jusqu'au métal clair, remonter le + puis le −, serrer, et seulement ensuite pulvériser le protecteur. Un dépôt qui revient vite sur une borne : chercher une fuite ou une surcharge.",
+   "associees": [
+    "cosse_batterie",
+    "testeur_batterie"
+   ],
+   "num": 10,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_brosse_br_corps();",
+     "mat": "depannage_batterie_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Brosse à bornes"
+    },
+    {
+     "call": "dpb_brosse_br_poils();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Brosse à bornes"
+    },
+    {
+     "call": "dpb_brosse_br_tige();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Brosse à bornes"
+    },
+    {
+     "call": "dpb_brosse_br_cone();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Brosse à bornes"
+    },
+    {
+     "call": "dpb_brosse_br_capot();",
+     "mat": "depannage_batterie_fume",
+     "explode": [
+      0.0,
+      0.0,
+      70.0
+     ],
+     "label": "Brosse à bornes"
+    },
+    {
+     "call": "dpb_brosse_aero();",
+     "mat": "depannage_batterie_nickel",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protecteur de bornes en aérosol"
+    },
+    {
+     "call": "dpb_brosse_aero_bande();",
+     "mat": "depannage_batterie_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protecteur de bornes en aérosol"
+    },
+    {
+     "call": "dpb_brosse_aero_t();",
+     "mat": "depannage_batterie_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Protecteur de bornes en aérosol"
+    },
+    {
+     "call": "dpb_brosse_aero_cap();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      45.0
+     ],
+     "label": "Protecteur de bornes en aérosol"
+    }
+   ],
+   "ancre": [
+    102,
+    651,
+    18
+   ]
+  },
+  {
+   "id": "points_branchement",
+   "libelle": "Batterie et points de branchement 12 V (contexte)",
+   "vendable": false,
+   "precision": "Batterie dans son compartiment, borne positive déportée sous son capot rouge, point de masse sur la caisse. Quand la batterie est cachée (coffre, siège), on charge et on démarre par ces deux points. Le capteur de la borne − mesure le courant de la batterie : la pince noire va sur la masse prévue, pas sur la borne, sinon ce courant échappe au calcul.",
+   "position": "Compartiment moteur ; batterie parfois dans le coffre ou sous un siège",
+   "conseil": "Batterie à plat par grand froid : elle gèle bien avant une batterie pleine. Bac gonflé ou glace visible : ni charge ni démarrage, la remplacer. Batterie neuve : même technologie, ou AGM à la place d'une EFB, puis la déclarer au diagnostic si le véhicule le demande ; sinon la charge reste réglée pour l'ancienne. Débrancher le − en premier, le rebrancher en dernier. Hybride léger 48 V : ne jamais relier un chargeur, un booster ou des câbles au réseau 48 V, qui travaille entre 36 et 52 V.",
+   "associees": [
+    "chargeur",
+    "cables_demarrage",
+    "testeur_batterie"
+   ],
+   "selon": {
+    "hybride": {
+     "precision": "Batterie de servitude de 12 V, borne positive déportée sous son capot rouge, point de masse sur la caisse. La batterie est souvent dans le coffre ou sous un siège : on la dépanne par ces deux points. Le capteur de la borne − mesure le courant de la batterie : la pince noire va sur la masse prévue, pas sur la borne.",
+     "position": "Coffre, sous un siège ou compartiment moteur",
+     "conseil": "Dépanner seulement la batterie 12 V. Ne rien brancher sur les câbles orange ni sur la batterie de traction. Batterie à plat par grand froid : elle gèle bien avant une batterie pleine. Bac gonflé ou glace visible : ni charge ni démarrage, la remplacer. Batterie neuve : même technologie, ou AGM à la place d'une EFB, puis la déclarer au diagnostic si le véhicule le demande ; sinon la charge reste réglée pour l'ancienne. Débrancher le − en premier, le rebrancher en dernier. Hybride léger 48 V : ne jamais relier un chargeur, un booster ou des câbles au réseau 48 V, qui travaille entre 36 et 52 V."
+    },
+    "electrique": {
+     "precision": "Batterie de servitude de 12 V, borne positive déportée sous son capot rouge, point de masse sur la caisse. Quand elle est à plat, le véhicule ne se réveille plus et ne se recharge plus, même si la batterie de traction est pleine. La pince noire va sur la masse prévue, pas sur la borne − qui porte le capteur de batterie.",
+     "position": "Compartiment avant ou coffre",
+     "conseil": "Dépanner seulement la batterie 12 V, jamais la batterie de traction ni un câble orange. Pas de démarrage de secours pendant une recharge. Batterie 12 V au lithium d'origine : la remplacer par la même technologie et suivre la notice pour la charge. Batterie à plat par grand froid : elle gèle bien avant une batterie pleine. Bac gonflé ou glace visible : ni charge ni démarrage, la remplacer. Déclarer la batterie neuve au diagnostic si le véhicule le demande. Débrancher le − en premier, le rebrancher en dernier."
+    }
+   },
+   "num": 11,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_contexte_fond();",
+     "mat": "depannage_batterie_caisse",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Caisse du compartiment"
+    },
+    {
+     "call": "dpb_contexte_flanc_gauche();",
+     "mat": "depannage_batterie_caisse",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Caisse du compartiment"
+    },
+    {
+     "call": "dpb_contexte_flanc_droite();",
+     "mat": "depannage_batterie_caisse",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Caisse du compartiment"
+    },
+    {
+     "call": "dpb_contexte_masse();",
+     "mat": "depannage_batterie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Point de masse prévu sur la caisse"
+    },
+    {
+     "call": "dpb_contexte_plus_socle();",
+     "mat": "depannage_batterie_coque",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Borne positive déportée"
+    },
+    {
+     "call": "dpb_contexte_plus_plot();",
+     "mat": "depannage_batterie_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Borne positive déportée"
+    },
+    {
+     "call": "dpb_contexte_plus_capot();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Borne positive déportée"
+    },
+    {
+     "call": "dpb_contexte_plus_charniere();",
+     "mat": "depannage_batterie_iso_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Borne positive déportée"
+    },
+    {
+     "call": "dpb_contexte_cable_plus();",
+     "mat": "depannage_batterie_cable_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble positif"
+    },
+    {
+     "call": "dpb_contexte_cable_masse();",
+     "mat": "depannage_batterie_cable_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Câble de masse"
+    },
+    {
+     "call": "dpc_bac();",
+     "mat": "depannage_batterie_bac",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_bouchons();",
+     "mat": "depannage_batterie_bouchons",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_poignee();",
+     "mat": "depannage_batterie_coque",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_bornes();",
+     "mat": "depannage_batterie_plomb",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_etiquette();",
+     "mat": "depannage_batterie_etiquette",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_marquage();",
+     "mat": "depannage_batterie_marquage",
+     "label": "Batterie de 12 V"
+    },
+    {
+     "call": "dpc_cosse();",
+     "mat": "depannage_batterie_plomb",
+     "label": "Cosse de la borne +"
+    },
+    {
+     "call": "dpc_capuchon();",
+     "mat": "depannage_batterie_rouge",
+     "label": "Cache-borne",
+     "explode": [
+      0,
+      0,
+      75
+     ]
+    },
+    {
+     "call": "dpc_capteur_collier();",
+     "mat": "depannage_batterie_plomb",
+     "label": "Capteur de batterie sur la borne −"
+    },
+    {
+     "call": "dpc_capteur();",
+     "mat": "depannage_batterie_coque",
+     "label": "Capteur de batterie sur la borne −"
+    },
+    {
+     "call": "dpc_oeillets_plus();",
+     "mat": "depannage_batterie_cuivre",
+     "label": "Câble positif"
+    },
+    {
+     "call": "dpc_oeillets_masse();",
+     "mat": "depannage_batterie_cuivre",
+     "label": "Câble de masse"
+    },
+    {
+     "call": "dpc_vis_masse();",
+     "mat": "depannage_batterie_acier",
+     "label": "Câble de masse"
+    }
+   ],
+   "ancre": [
+    -61,
+    -100,
+    40
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "contexte": true,
+   "num": 12,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dpb_etabli_plan();",
+     "mat": "depannage_batterie_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Organisation professionnelle",
+   "url": "https://zvei.org/fileadmin/user_upload/Verband/Fachverbaende/Batterien/Merkblaetter/Starterbatterien/32e_Charging-lead-starter-batteries-_07_2020_en.pdf",
+   "confirme": "VRLA (AGM et gel) : 14,4 V au moins, 14,8 V au plus."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000007202401/319186/1715855835422_2176236014.pdf",
+   "confirme": "AGM : chargeur à tension régulée, 14,8 V au plus."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://cdn.shopify.com/s/files/1/1454/9898/files/Lifeline_Lithium_Owners_Manual_3ded86ad-6621-4e27-b3bf-d2194d51c200.pdf",
+   "confirme": "Tension de charge conseillée 14,4 à 14,6 V."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://cdn.shopify.com/s/files/1/0782/2077/files/ROLLS-12V-24V-LFP-OPERATING-MANUAL.pdf",
+   "confirme": "Réglage 14,4 V, arrêt à 14,6 V ; plage admise 14 à 14,6 V."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://cdn.shopify.com/s/files/1/0219/0154/files/BLF-12200AS_User_Manual_rev_04_24_2019.pdf",
+   "confirme": "Chargeur LiFePO4 de 14,6 V seulement."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.ringautomotive.com/files/mydocs/RESC701%20RESC704%20RESC706%20Ring%20Smart%20Charge%20instructions%20French.pdf",
+   "confirme": "Batterie montée : rouge sur le +, noir sur le bloc moteur loin de la batterie, puis secteur."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.bati-avenue.com/media/akeneo_connector/media_files/N/O/NO_501200_01_858f.pdf",
+   "confirme": "Batterie montée : borne non reliée à la masse, puis châssis loin de la batterie ; secteur débranché avant de toucher aux pinces."
+  },
+  {
+   "titre": "Organisme de prévention",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6120.pdf",
+   "confirme": "Mélange explosif dès 4 % en volume dans l'air."
+  },
+  {
+   "titre": "Organisme de prévention",
+   "url": "https://www.suva.ch/fr-ch/prevention/par-danger/materiaux-rayonnements-et-situations-a-risque/explosions-dues-a-des-substances-inflammables-et-facilement-inflammables/mesures-de-ventilation-lors-de-la-charge-d-accumulateurs-au-plomb",
+   "confirme": "Limite inférieure d'explosibilité de l'hydrogène : 4 % en volume."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://topix.landrover.jlrext.com/topix/service/procedure/541574/PDF/7e127eb9-b257-4b77-9177-fddc69b2c2da/fr_FR?page=1",
+   "confirme": "Ne pas charger ni démarrer avec une batterie gelée : explosion possible."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://gys.fr/pdf/datasheet/fr/025875.pdf",
+   "confirme": "Câble intelligent : anti-étincelles, court-circuit, inversion, surintensité, température."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.clas.com/media/pdf/manuals/OE%205051_NO_A.pdf",
+   "confirme": "Uniquement pour des véhicules à batterie de démarrage au plomb."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.anjou-connectique.com/media/files/49828/o5501810f-manuel-d-utilisation.pdf",
+   "confirme": "Arrêter après 3 à 10 secondes et attendre au moins 3 minutes."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.mazdausa.com/static/manuals/2017/cx5/contents/08030100.html",
+   "confirme": "Une source de 24 V abîme sans retour le démarreur, l'allumage et l'électronique 12 V."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://ownersmanual.kia.com/full_webhelp/LQ2AH/2027/en_US/topics/t00749.html",
+   "confirme": "Système de 12 V seulement ; 24 V endommage les organes 12 V."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://mediasecu.espace-emeraude.com/DocTech/512427_056336.pdf",
+   "confirme": "16 mm² : essence jusqu'à 2,5 l, pas de diesel."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://static.mercateo.com/4d/1219bbe7a71b4d878c37b272837f91e5/pdf/63510.pdf",
+   "confirme": "25 mm² : 5 500 cm³ essence, 3 000 cm³ diesel."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://static.mercateo.com/43/1219bbe7a71b4d878c37b272837f91e5/pdf/68080.pdf",
+   "confirme": "Équivalent 35 mm² : 7 000 cm³ essence, 4 000 cm³ diesel ; DIN 72553."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00668.html",
+   "confirme": "Même ordre, débranchement exactement inverse."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/leaf/2018/2018-Nissan-leaf-roadside-assistance-guide.pdf",
+   "confirme": "Schéma regardé : ordre 1 à 4, le dernier sur la caisse, puis 4 à 1."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://ownersmanual.kia.com/full_webhelp/MV1/2024/fr_FR/topics/id19CH0G00HYK.html",
+   "confirme": "Batterie gelée : risque d'éclatement."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.polestar.com/fr-be/manual/polestar-2/2021/article/d6c009b8516746fec0a80151776e5bdf/",
+   "confirme": "Les points de recharge ne sont pas conçus pour démarrer un autre véhicule."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.midtronics.com/wp-content/uploads/2019/06/PBT-200_Instruction-Manual.pdf",
+   "confirme": "Test par conductance, sans mettre la batterie en charge."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/starting-and-charging-system/service-work-on-the-charging-system/",
+   "confirme": "Batterie bonne entre 12,4 et 13,2 V au repos."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://cloreautomotive.com/oe-specified-voltage-environment-for-reprogramming/",
+   "confirme": "De 13,2-13,5 V à 13,5-14,5 V selon les marques ; une interdit de dépasser 14,0 V."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://cloreautomotive.com/change-batteries-like-a-pro/",
+   "confirme": "Batterie de 12 V auxiliaire reliée au réseau de bord par la prise de diagnostic."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.swe-check.com.au/catalog/9019.pdf",
+   "confirme": "Se monte sur la borne négative ; bouton à dévisser pour couper."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://discoverbattery.com/s4x_files/resources/terminal-torque-guide-tech.pdf",
+   "confirme": "Borne + 19,5 mm, borne − 17,9 mm, conicité 1:9 ; hauteur de mesure non précisée."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://publications.polaris.com/owner/owners-manuals/0000732456.xml/$/0000407324",
+   "confirme": "Brosse métallique, bicarbonate dans l'eau, rincer, sécher, ne rien laisser entrer ; puis graisse ou vaseline."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://publications.polaris.com/owner/owners-manuals/0000732456.xml/$/0000400668",
+   "confirme": "Gel vers −51 °C pleine, −18 °C à moitié, −4 °C à plat."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.varta-automotive.com/en/knowledge/articles/article-details/start-stop-battery-replacement",
+   "confirme": "Même type de batterie ; une EFB peut passer en AGM ; compatible avec la gestion de batterie."
+  },
+  {
+   "titre": "Organisation professionnelle",
+   "url": "https://www.zvei.org/fileadmin/user_upload/Presse_und_Medien/Publikationen/2016/april/48-Volt_Electrical_Systems_-_A_Key_Technology_Paving_the_Road_to_Electric_Mobility/48-Volt-Electrical-Systems-Electric-Mobility-engl-2016.pdf",
+   "confirme": "36 V mini et 52 V maxi en service normal (lu pour la vue hybride_leger_48v)."
+  },
+  {
+   "titre": "Document technique de fabricant ou de constructeur",
+   "url": "https://www.mahle-powertrain.com/media/mahle-powertrain/news-&-press/flyers/48-v-battery/mpt-48-v-battery-25.pdf",
+   "confirme": "Plage de tension 36 à 52 V (lu pour la vue hybride_leger_48v)."
+  }
+ ]
+}

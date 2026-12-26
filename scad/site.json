@@ -691,8 +691,7 @@
         {
           "id": "depannage_batterie",
           "titre": "Charge et dépannage de batterie",
-          "mots": "chargeur booster câbles de démarrage pinces batterie à plat",
-          "a_venir": true
+          "mots": "chargeur booster câbles de démarrage pinces batterie à plat"
         }
       ],
       "motorisations": [
