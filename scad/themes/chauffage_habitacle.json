@@ -1,0 +1,1474 @@
+{
+ "id": "chauffage_habitacle",
+ "titre": "Chauffage et distribution d'air",
+ "scad": "chauffage_habitacle.scad",
+ "camera": [
+  -0.86,
+  0.46,
+  0.36
+ ],
+ "materiaux": {
+  "ch_carter": {
+   "color": [
+    0.42,
+    0.5,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.24
+  },
+  "ch_conduit": {
+   "color": [
+    0.34,
+    0.37,
+    0.41
+   ],
+   "metalness": 0,
+   "roughness": 0.45,
+   "opacity": 0.5
+  },
+  "ch_volet": {
+   "color": [
+    0.86,
+    0.83,
+    0.74
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "ch_mousse": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "ch_moteur": {
+   "color": [
+    0.12,
+    0.13,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_levier": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_biellette": {
+   "color": [
+    0.93,
+    0.55,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_noir": {
+   "color": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_chrome": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 1,
+   "roughness": 0.25
+  },
+  "ch_alu": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 1,
+   "roughness": 0.38
+  },
+  "ch_ailettes": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 1,
+   "roughness": 0.46
+  },
+  "ch_ctp": {
+   "color": [
+    0.55,
+    0.2,
+    0.12
+   ],
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "ch_ht": {
+   "color": [
+    0.95,
+    0.42,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_zingue": {
+   "color": [
+    0.78,
+    0.76,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "ch_sonde": {
+   "color": [
+    0.15,
+    0.42,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "ch_eau": {
+   "color": [
+    0.35,
+    0.65,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.15,
+   "opacity": 0.7
+  },
+  "ch_fond": {
+   "color": [
+    0.13,
+    0.17,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "ch_trait": {
+   "color": [
+    0.72,
+    0.76,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "ch_texte": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "ch_froid": {
+   "color": [
+    0.2,
+    0.6,
+    0.98
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "ch_chaud": {
+   "color": [
+    0.93,
+    0.25,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "couvercle",
+   "num": 1,
+   "libelle": "Couvercle, logement du filtre d'habitacle",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Couvercle de logement",
+    "Agrafe seule"
+   ],
+   "precision": "Ferme la fente par où l'on sort le filtre. Modèle représenté : couvercle plastique à charnière et clip, joint mousse au dos",
+   "qte": "1",
+   "position": "Derrière la boîte à gants, côté passager (selon modèle : sous la boîte à gants ou sous l'auvent)",
+   "conseil": "Presser le clip, faire pivoter puis dégager la charnière ; clips fragiles à froid. Un couvercle mal fermé laisse passer de l'air non filtré et siffle.",
+   "associees": [
+    "filtre"
+   ],
+   "explode": [
+    -330,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "ch_f() fhv() fhv_couvercle();",
+     "mat": "ch_noir",
+     "label": "Couvercle"
+    },
+    {
+     "call": "ch_f() fhv() fhv_couvercle_joint();",
+     "mat": "ch_mousse",
+     "label": "Couvercle"
+    },
+    {
+     "call": "ch_f() fhv_couvercle_marquage();",
+     "mat": "ch_levier",
+     "label": "Couvercle"
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 2,
+   "libelle": "Filtre d'habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
+   "sous_familles": [
+    "Filtre à particules (pollen)",
+    "Filtre à charbon actif",
+    "Filtre biofonctionnel / antiallergène",
+    "Filtre haute efficacité (type HEPA)"
+   ],
+   "precision": "Retient poussières et pollens avant le pulseur ; le charbon actif retient aussi une partie des odeurs et des gaz. Modèle représenté : charbon actif, un coin ouvert pour montrer les trois couches",
+   "qte": "1",
+   "position": "Fente du bloc, entre l'entrée d'air et le pulseur",
+   "conseil": "Première chose à contrôler quand le débit d'air est faible sur toutes les bouches. Monter la flèche dans le sens de l'air, ici vers le bas (vers le pulseur). Remplacer selon le plan d'entretien ; ne pas souffler ni laver un filtre pour le réutiliser.",
+   "associees": [
+    "couvercle",
+    "pulseur"
+   ],
+   "explode": [
+    -215,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "ch_filtre(0);",
+     "mat": "filtration_non_tisse",
+     "label": "Filtre"
+    },
+    {
+     "call": "ch_filtre(1);",
+     "mat": "filtration_charbon",
+     "label": "Filtre"
+    },
+    {
+     "call": "ch_filtre(2);",
+     "mat": "filtration_voile",
+     "label": "Filtre"
+    },
+    {
+     "call": "ch_filtre(3);",
+     "mat": "filtration_non_tisse",
+     "label": "Filtre"
+    },
+    {
+     "call": "ch_filtre(4);",
+     "mat": "filtration_non_tisse",
+     "label": "Filtre"
+    },
+    {
+     "call": "ch_filtre(5);",
+     "mat": "filtration_marquage",
+     "label": "Filtre"
+    }
+   ]
+  },
+  {
+   "id": "pulseur",
+   "num": 3,
+   "libelle": "Pulseur d'air habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Moteur avec turbine",
+    "Avec régulateur électronique intégré",
+    "Conduite à gauche / conduite à droite"
+   ],
+   "precision": "Aspire l'air à travers le filtre et le pousse dans tout le bloc. Moteur à balais ou sans balais, selon modèle. Modèle représenté : turbine Ø 150 mm, fixation 3 vis",
+   "qte": "1",
+   "position": "Sous la planche de bord, côté passager",
+   "conseil": "Se dépose par le dessous, bloc en place. Bruit ou vibration : débris dans la turbine ou roulement usé. Une vitesse qui manque vient d'abord de la résistance ou du régulateur. Pulseur muet : contrôler fusible, alimentation et masse au connecteur avant de le remplacer.",
+   "associees": [
+    "resistance",
+    "filtre"
+   ],
+   "explode": [
+    0,
+    0,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "ch_pulseur(0);",
+     "mat": "climatisation_bobine",
+     "label": "Moteur et turbine"
+    },
+    {
+     "call": "ch_pulseur(1);",
+     "mat": "climatisation_plastique_noir",
+     "label": "Moteur et turbine"
+    },
+    {
+     "call": "ch_pulseur(2);",
+     "mat": "climatisation_plastique_gris",
+     "label": "Moteur et turbine"
+    },
+    {
+     "call": "ch_pulseur(3);",
+     "mat": "ch_zingue",
+     "label": "Vis",
+     "explode": [
+      0,
+      0,
+      -245
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resistance",
+   "num": 4,
+   "libelle": "Résistance, pulseur d'air habitacle",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Bloc de résistances (climatisation manuelle)",
+    "Régulateur électronique (climatisation automatique)",
+    "Faisceau de réparation du connecteur"
+   ],
+   "precision": "Règle la vitesse du pulseur. Placée dans le conduit, elle est refroidie par l'air soufflé. En climatisation automatique, un régulateur électronique la remplace. Modèle représenté : 4 vitesses, fusible thermique, connecteur 5 voies",
+   "qte": "1",
+   "position": "Dans le conduit d'air, en sortie de pulseur",
+   "conseil": "Seule la vitesse maxi fonctionne : résistance hors service, car la grande vitesse ne passe pas par elle. Regarder aussi le connecteur (bornes noircies ou fondues) et la rotation du pulseur : un moteur qui force surcharge la pièce neuve.",
+   "associees": [
+    "pulseur"
+   ],
+   "explode": [
+    0,
+    0,
+    -250
+   ],
+   "geo": [
+    {
+     "call": "ch_resistance(0);",
+     "mat": "climatisation_plastique_noir",
+     "label": "Résistance"
+    },
+    {
+     "call": "ch_resistance(1);",
+     "mat": "climatisation_inox",
+     "label": "Résistance"
+    },
+    {
+     "call": "ch_resistance(2);",
+     "mat": "ch_zingue",
+     "label": "Résistance"
+    }
+   ]
+  },
+  {
+   "id": "moteurs_volets",
+   "num": 5,
+   "libelle": "Moteur de volet, chauffage et climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante pour une partie du parc ; sinon réseau constructeur",
+   "sous_familles": [
+    "Moteur de volet de mélange (température)",
+    "Moteur de volet de répartition",
+    "Moteur de volet de recyclage",
+    "Levier et biellette (selon modèle)"
+   ],
+   "precision": "Petit moteur électrique à réducteur qui place un volet à l'angle demandé par le calculateur. Certains véhicules à commande manuelle gardent un câble. Modèle représenté : un moteur pour le mélange, un pour le recyclage, un pour la répartition, qui entraîne trois volets par leviers et biellettes",
+   "qte": "3 représentés ; davantage en climatisation à plusieurs zones",
+   "position": "Sur les flancs du bloc",
+   "conseil": "Claquement répété derrière la planche au changement de réglage : engrenage du moteur cassé, ou volet bloqué ou cassé. Air toujours chaud ou toujours froid : contrôler le moteur de mélange et son volet. Noter la position du levier avant la dépose, vérifier à la main que le volet tourne librement et jusqu'au bout, mais ne pas forcer l'axe du moteur. Après remplacement, lancer l'initialisation à l'outil de diagnostic ou selon la procédure du constructeur : le calculateur réapprend les butées, ou l'adresse du moteur.",
+   "associees": [
+    "volets",
+    "sondes"
+   ],
+   "explode": [
+    0,
+    540,
+    60
+   ],
+   "geo": [
+    {
+     "call": "ch_mot_mel(0);",
+     "mat": "ch_moteur",
+     "label": "Moteur de mélange"
+    },
+    {
+     "call": "ch_mot_mel(1);",
+     "mat": "ch_levier",
+     "label": "Moteur de mélange"
+    },
+    {
+     "call": "ch_mot_mel(2);",
+     "mat": "ch_zingue",
+     "label": "Moteur de mélange"
+    },
+    {
+     "call": "ch_mot_mel(3);",
+     "mat": "ch_zingue",
+     "label": "Moteur de mélange"
+    },
+    {
+     "call": "ch_mot_dis(0);",
+     "mat": "ch_moteur",
+     "label": "Moteur de répartition",
+     "explode": [
+      0,
+      540,
+      110
+     ]
+    },
+    {
+     "call": "ch_mot_dis(1);",
+     "mat": "ch_levier",
+     "label": "Moteur de répartition",
+     "explode": [
+      0,
+      540,
+      110
+     ]
+    },
+    {
+     "call": "ch_mot_dis(2);",
+     "mat": "ch_zingue",
+     "label": "Moteur de répartition",
+     "explode": [
+      0,
+      540,
+      110
+     ]
+    },
+    {
+     "call": "ch_mot_dis(3);",
+     "mat": "ch_zingue",
+     "label": "Moteur de répartition",
+     "explode": [
+      0,
+      540,
+      110
+     ]
+    },
+    {
+     "call": "ch_leviers();",
+     "mat": "ch_levier",
+     "label": "Leviers et biellettes",
+     "explode": [
+      0,
+      465,
+      60
+     ]
+    },
+    {
+     "call": "ch_biellettes();",
+     "mat": "ch_biellette",
+     "label": "Leviers et biellettes",
+     "explode": [
+      0,
+      495,
+      60
+     ]
+    },
+    {
+     "call": "ch_mot_rec(0);",
+     "mat": "ch_moteur",
+     "label": "Moteur de recyclage",
+     "explode": [
+      0,
+      75,
+      150
+     ]
+    },
+    {
+     "call": "ch_mot_rec(1);",
+     "mat": "ch_zingue",
+     "label": "Moteur de recyclage",
+     "explode": [
+      0,
+      75,
+      150
+     ]
+    },
+    {
+     "call": "ch_mot_rec(2);",
+     "mat": "ch_zingue",
+     "label": "Moteur de recyclage",
+     "explode": [
+      0,
+      75,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sondes",
+   "num": 6,
+   "libelle": "Sonde de température, chauffage et climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Sonde d'évaporateur",
+    "Sonde d'air soufflé",
+    "Sonde d'habitacle",
+    "Tuyau d'aspiration de la sonde d'habitacle"
+   ],
+   "precision": "Thermistances CTN : leur résistance baisse quand la température monte. Celle de l'évaporateur évite qu'il givre ; celle d'air soufflé et celle d'habitacle servent à la régulation automatique. Modèle représenté : sonde d'habitacle ventilée par un tuyau relié au bloc ; d'autres ont un petit ventilateur",
+   "qte": "3 représentées ; nombre variable selon l'équipement",
+   "position": "Derrière l'évaporateur, dans la chambre de mélange et en façade de planche de bord",
+   "conseil": "Lire les températures à l'outil de diagnostic, moteur froid et véhicule au repos : toutes doivent être proches. Débit d'air qui baisse peu à peu en climatisation, puis revient après un arrêt : l'évaporateur givre, contrôler sa sonde. Tuyau de la sonde d'habitacle débranché ou pincé : elle mesure la chaleur de la planche, et la régulation se trompe.",
+   "associees": [
+    "evaporateur",
+    "moteurs_volets"
+   ],
+   "explode": [
+    0,
+    540,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_sonde_evap();",
+     "mat": "ch_sonde",
+     "label": "Sonde d'évaporateur",
+     "explode": [
+      60,
+      540,
+      -60
+     ]
+    },
+    {
+     "call": "ch_sonde_air();",
+     "mat": "ch_sonde",
+     "label": "Sonde d'air soufflé",
+     "explode": [
+      0,
+      540,
+      25
+     ]
+    },
+    {
+     "call": "ch_sonde_hab();",
+     "mat": "ch_noir",
+     "label": "Sonde d'habitacle",
+     "explode": [
+      -60,
+      560,
+      50
+     ]
+    },
+    {
+     "call": "ch_sonde_tuyau();",
+     "mat": "ch_mousse",
+     "label": "Tuyau d'aspiration",
+     "explode": [
+      -20,
+      560,
+      50
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chauffage_12v",
+   "num": 7,
+   "libelle": "Chauffage additionnel électrique (CTP 12 V)",
+   "vendable": true,
+   "motorisations": [
+    "diesel"
+   ],
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Élément chauffant complet",
+    "Relais ou module de commande (selon modèle)"
+   ],
+   "precision": "Fréquent en diesel, dont le liquide de refroidissement chauffe lentement. Placé après le radiateur de chauffage, il réchauffe directement l'air en attendant le moteur. Résistances CTP : elles limitent d'elles-mêmes leur température. Modèle représenté : 12 V, barreaux et ailettes, tête à deux connecteurs",
+   "qte": "1 selon équipement",
+   "position": "Dans le bloc, juste après le radiateur de chauffage",
+   "conseil": "Se glisse par le flanc du bloc, sans l'ouvrir sur beaucoup de modèles. Chauffage lent à froid alors que le moteur chauffe normalement : contrôler les fusibles, les relais et la tension aux bornes pendant la commande. Forte intensité : bornes serrées et propres, aucune trace d'échauffement. Une évacuation des condensats bouchée peut le mettre en court-circuit.",
+   "associees": [
+    "radiateur_chauffage",
+    "evacuation"
+   ],
+   "explode": [
+    0,
+    610,
+    -215
+   ],
+   "geo": [
+    {
+     "call": "ch_ctp_ailettes();",
+     "mat": "ch_ailettes",
+     "label": "Chauffage additionnel"
+    },
+    {
+     "call": "ch_ctp_barreaux();",
+     "mat": "ch_ctp",
+     "label": "Chauffage additionnel"
+    },
+    {
+     "call": "ch_ctp_cadre();",
+     "mat": "ch_noir",
+     "label": "Chauffage additionnel"
+    },
+    {
+     "call": "ch_ctp12_tete();",
+     "mat": "ch_noir",
+     "label": "Chauffage additionnel"
+    },
+    {
+     "call": "ch_ctp12_broches();",
+     "mat": "ch_zingue",
+     "label": "Chauffage additionnel"
+    }
+   ]
+  },
+  {
+   "id": "chauffage_ht",
+   "num": 8,
+   "libelle": "Chauffage d'appoint électrique (PTC haute tension)",
+   "vendable": true,
+   "motorisations": [
+    "hybride",
+    "electrique"
+   ],
+   "canal": "Rechange indépendante pour une partie du parc, sinon réseau constructeur ; pose réservée aux ateliers habilités",
+   "sous_familles": [
+    "Chauffage haute tension sur air (bloc de climatisation)",
+    "Chauffage haute tension sur liquide"
+   ],
+   "precision": "Résistances CTP alimentées par la batterie de traction, qui réchauffent directement l'air soufflé. Modèle représenté : sur l'air, dans le bloc. D'autres véhicules chauffent un circuit de liquide relié à un radiateur de chauffage classique",
+   "qte": "0 à 1",
+   "position": "Dans le bloc, dernier échangeur avant la chambre de mélange",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Câbles et connecteur orange. Pas de chauffage : lire d'abord les défauts au diagnostic, car un défaut d'isolement ou de verrouillage du connecteur suffit à le couper.",
+   "associees": [
+    "volets"
+   ],
+   "explode": [
+    0,
+    610,
+    -215
+   ],
+   "geo": [
+    {
+     "call": "ch_ctp_ailettes(12);",
+     "mat": "ch_ailettes",
+     "label": "Chauffage haute tension"
+    },
+    {
+     "call": "ch_ctp_barreaux(14);",
+     "mat": "ch_ctp",
+     "label": "Chauffage haute tension"
+    },
+    {
+     "call": "ch_ctp_cadre();",
+     "mat": "ch_noir",
+     "label": "Chauffage haute tension"
+    },
+    {
+     "call": "ch_ctpht_boitier();",
+     "mat": "ch_alu",
+     "label": "Chauffage haute tension"
+    },
+    {
+     "call": "ch_ctpht_prise();",
+     "mat": "ch_ht",
+     "label": "Chauffage haute tension"
+    },
+    {
+     "call": "ch_ctpht_vis();",
+     "mat": "ch_zingue",
+     "label": "Chauffage haute tension"
+    }
+   ]
+  },
+  {
+   "id": "radiateur_chauffage",
+   "num": 9,
+   "libelle": "Radiateur de chauffage",
+   "vendable": true,
+   "motorisations": [
+    "essence",
+    "diesel",
+    "hybride"
+   ],
+   "canal": "Rechange indépendante (équipementiers de la thermique)",
+   "sous_familles": [
+    "Aluminium brasé",
+    "Aluminium assemblé mécaniquement",
+    "Avec ou sans tubulures",
+    "Joints de tubulure seuls"
+   ],
+   "precision": "Le liquide de refroidissement chaud du moteur y circule et chauffe l'air. Dimensions propres au bloc de chauffage. Modèle représenté : 160 × 130 × 30 mm, 2 tubulures Ø 16, sorti par le flanc du bloc",
+   "qte": "1",
+   "position": "Bloc de chauffage, derrière la planche de bord",
+   "conseil": "Odeur sucrée de liquide de refroidissement, film gras sur le pare-brise, tapis avant humide, niveau qui baisse : fuite probable. Confirmer par une mise en pression du circuit. Chauffage faible avec un moteur à bonne température : radiateur encrassé, air dans le circuit ou volet de mélange ; comparer la température des deux durites. Moteur froid avant d'ouvrir le circuit ; protéger l'habitacle, le liquide coule à la dépose. Rincer le circuit avant de monter le neuf, joints neufs, liquide prescrit, puis purger avec soin et contrôler l'étanchéité et le niveau. Pas de produit anti-fuite : il peut boucher les canaux.",
+   "associees": [
+    "volets",
+    "carter"
+   ],
+   "explode": [
+    0,
+    610,
+    0
+   ],
+   "selon": {
+    "hybride": {
+     "precision": "Le liquide de refroidissement chaud du moteur y circule et chauffe l'air. En roulage électrique, moteur arrêté, sa chaleur s'épuise vite : le chauffage électrique prend le relais. Modèle représenté : 160 × 130 × 30 mm, 2 tubulures Ø 16, sorti par le flanc du bloc"
+    }
+   },
+   "geo": [
+    {
+     "call": "ch_radiateur_ailettes();",
+     "mat": "ch_ailettes",
+     "label": "Radiateur et tubes"
+    },
+    {
+     "call": "ch_radiateur_tubes();",
+     "mat": "ch_alu",
+     "label": "Radiateur et tubes"
+    },
+    {
+     "call": "ch_radiateur_boites();",
+     "mat": "ch_alu",
+     "label": "Radiateur et tubes"
+    },
+    {
+     "call": "ch_radiateur_joint();",
+     "mat": "ch_mousse",
+     "label": "Joint",
+     "explode": [
+      0,
+      455,
+      0
+     ]
+    },
+    {
+     "call": "ch_radiateur_bride();",
+     "mat": "ch_noir",
+     "label": "Bride de maintien",
+     "explode": [
+      0,
+      670,
+      0
+     ]
+    },
+    {
+     "call": "ch_radiateur_bride_vis();",
+     "mat": "ch_zingue",
+     "label": "Bride de maintien",
+     "explode": [
+      0,
+      695,
+      0
+     ]
+    },
+    {
+     "call": "ch_radiateur_passage();",
+     "mat": "ch_mousse",
+     "label": "Joint de passage de tablier",
+     "explode": [
+      60,
+      610,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "condenseur_interieur",
+   "num": 10,
+   "libelle": "Condenseur intérieur, pompe à chaleur",
+   "vendable": true,
+   "motorisations": [
+    "electrique"
+   ],
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Condenseur intérieur",
+    "Joints toriques de raccord"
+   ],
+   "precision": "En mode chauffage, le fluide frigorigène chaud sortant du compresseur y cède sa chaleur à l'air soufflé. Il prend la place du radiateur de chauffage. Absent sans pompe à chaleur : le chauffage haute tension travaille alors seul. Sur d'autres véhicules, la pompe à chaleur chauffe un circuit de liquide. Modèle représenté : aluminium, sorti par le flanc du bloc",
+   "qte": "0 à 1",
+   "position": "Bloc de climatisation, après le volet de mélange",
+   "conseil": "Circuit de fluide frigorigène : récupération, ouverture et recharge seulement par une personne titulaire de l'attestation. Chauffage faible par temps froid : contrôler d'abord la charge en fluide et les vannes au diagnostic. Traces d'huile sur les raccords : fuite à rechercher. Joints toriques neufs et huile prescrite. Consignation haute tension avant toute intervention sur le compresseur électrique ou le chauffage haute tension.",
+   "associees": [
+    "chauffage_ht",
+    "evaporateur"
+   ],
+   "explode": [
+    0,
+    610,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_radiateur_ailettes();",
+     "mat": "ch_ailettes",
+     "label": "Condenseur intérieur"
+    },
+    {
+     "call": "ch_radiateur_tubes();",
+     "mat": "ch_alu",
+     "label": "Condenseur intérieur"
+    },
+    {
+     "call": "ch_condenseur_boites();",
+     "mat": "ch_alu",
+     "label": "Condenseur intérieur"
+    },
+    {
+     "call": "ch_radiateur_joint();",
+     "mat": "ch_mousse",
+     "label": "Joint",
+     "explode": [
+      0,
+      455,
+      0
+     ]
+    },
+    {
+     "call": "ch_radiateur_bride();",
+     "mat": "ch_noir",
+     "label": "Bride de maintien",
+     "explode": [
+      0,
+      670,
+      0
+     ]
+    },
+    {
+     "call": "ch_radiateur_bride_vis();",
+     "mat": "ch_zingue",
+     "label": "Bride de maintien",
+     "explode": [
+      0,
+      695,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aerateur",
+   "num": 11,
+   "libelle": "Aérateur de planche de bord",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Aérateur central",
+    "Aérateur latéral",
+    "Ailettes ou curseur seuls"
+   ],
+   "precision": "Boîtier clipsé, ailettes horizontales devant, verticales derrière, orientées par un curseur",
+   "qte": "4 en général : 2 au centre, 2 sur les côtés",
+   "position": "Façade de planche de bord",
+   "conseil": "Ailette qui pend : biellette ou ergot cassé, l'aérateur se remplace souvent complet. Déclipser avec un outil plastique, en protégeant la planche. Débit faible sur toutes les bouches : contrôler d'abord le filtre d'habitacle.",
+   "associees": [
+    "conduits"
+   ],
+   "explode": [
+    -190,
+    0,
+    270
+   ],
+   "geo": [
+    {
+     "call": "ch_aer_cadre();",
+     "mat": "ch_noir",
+     "label": "Aérateurs"
+    },
+    {
+     "call": "ch_aer_ailettes();",
+     "mat": "climatisation_plastique_gris",
+     "label": "Aérateurs"
+    },
+    {
+     "call": "ch_aer_curseur();",
+     "mat": "ch_chrome",
+     "label": "Aérateurs"
+    }
+   ]
+  },
+  {
+   "id": "conduits",
+   "num": 12,
+   "libelle": "Conduit d'air de planche de bord",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi",
+   "sous_familles": [
+    "Conduit de dégivrage",
+    "Conduit d'aérateurs",
+    "Conduit de pieds"
+   ],
+   "precision": "Mènent l'air du bloc au pare-brise, aux aérateurs et aux pieds. Plastique soufflé ou mousse rigide. Modèle représenté : dégivrage, aérateurs centraux et latéraux, pieds avant",
+   "qte": "3 représentés",
+   "position": "Entre le bloc et la planche de bord",
+   "conseil": "Souffle entendu mais peu d'air à une bouche : conduit déboîté ou écrasé après une dépose de planche. Vérifier que chaque manchon est bien emboîté avant de refermer. Dégivrage inefficace : contrôler ce conduit et son volet.",
+   "associees": [
+    "aerateur",
+    "volets"
+   ],
+   "explode": [
+    0,
+    0,
+    270
+   ],
+   "geo": [
+    {
+     "call": "ch_conduit_degivrage();",
+     "mat": "ch_conduit",
+     "label": "Conduit de dégivrage",
+     "explode": [
+      70,
+      0,
+      250
+     ]
+    },
+    {
+     "call": "ch_degivrage_grille();",
+     "mat": "ch_noir",
+     "label": "Conduit de dégivrage",
+     "explode": [
+      70,
+      0,
+      250
+     ]
+    },
+    {
+     "call": "ch_conduit_aeration();",
+     "mat": "ch_conduit",
+     "label": "Conduit d'aérateurs",
+     "explode": [
+      -40,
+      0,
+      270
+     ]
+    },
+    {
+     "call": "ch_conduit_pieds();",
+     "mat": "ch_conduit",
+     "label": "Conduit de pieds",
+     "explode": [
+      -90,
+      0,
+      -175
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volets",
+   "num": 13,
+   "libelle": "Volet de chauffage et de climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; souvent vendu avec le bloc complet ou une coquille",
+   "sous_familles": [
+    "Volet de recyclage",
+    "Volet de mélange",
+    "Volets de répartition (dégivrage, aération, pieds)"
+   ],
+   "precision": "Le recyclage choisit l'air extérieur ou celui de l'habitacle. Le mélange dose l'air qui traverse le chauffage et celui qui l'évite : c'est lui qui règle la température. La répartition envoie l'air vers le pare-brise, les aérateurs ou les pieds. Modèle représenté : volets à axe et lèvres de mousse ; il existe aussi des volets coulissants ou à tambour",
+   "qte": "5 représentés",
+   "position": "Dans le bloc, axes tenus entre les deux coquilles",
+   "conseil": "Axe cassé : le moteur tourne mais la température ou la répartition ne change pas. Contrôler aussi les lèvres de mousse, qui font l'étanchéité, et l'absence d'objet coincé contre le volet. Le remplacement demande presque toujours d'ouvrir le bloc. Vitres qui s'embuent : quitter le recyclage et laisser la climatisation en marche.",
+   "associees": [
+    "moteurs_volets",
+    "carter"
+   ],
+   "explode": [
+    -40,
+    200,
+    165
+   ],
+   "geo": [
+    {
+     "call": "ch_v_melange();",
+     "mat": "ch_volet",
+     "label": "Volet de mélange",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_v_degivrage();",
+     "mat": "ch_volet",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_v_aeration();",
+     "mat": "ch_volet",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_v_pieds();",
+     "mat": "ch_volet",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_volet_joint(CH_MEL, CH_A_MEL, 80, false);",
+     "mat": "ch_mousse",
+     "label": "Volet de mélange",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_volet_joint(CH_DEG, 0, 27.4, true);",
+     "mat": "ch_mousse",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_volet_joint(CH_AER, CH_A_AER, 32, true);",
+     "mat": "ch_mousse",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_volet_joint(CH_PIED, CH_A_PIED, 36, false);",
+     "mat": "ch_mousse",
+     "label": "Volets de répartition",
+     "explode": [
+      -40,
+      200,
+      165
+     ]
+    },
+    {
+     "call": "ch_recyclage();",
+     "mat": "ch_volet",
+     "label": "Volet de recyclage",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    },
+    {
+     "call": "ch_recyclage_joint();",
+     "mat": "ch_mousse",
+     "label": "Volet de recyclage",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evaporateur",
+   "num": 14,
+   "libelle": "Évaporateur, climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers de la thermique) ; ouverture du circuit réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Évaporateur seul",
+    "Évaporateur avec détendeur"
+   ],
+   "precision": "Refroidit et assèche tout l'air du bloc, avant le chauffage : c'est pourquoi la climatisation désembue vite. Aluminium, propre au bloc de climatisation. Modèle représenté : à plaques, 180 × 230 × 38 mm",
+   "qte": "1",
+   "position": "Bloc de climatisation, derrière la planche de bord",
+   "conseil": "Circuit de fluide frigorigène : récupération, ouverture et recharge seulement par une personne titulaire de l'attestation. Dépose longue (planche de bord, puis ouverture du bloc sur beaucoup de modèles). Mauvaises odeurs : nettoyant désinfectant et filtre d'habitacle neuf. Une fuite se confirme au détecteur ou au traceur UV. Joints toriques neufs.",
+   "associees": [
+    "sondes",
+    "evacuation"
+   ],
+   "explode": [
+    110,
+    200,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "ch_evaporateur(0);",
+     "mat": "climatisation_ailettes",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "ch_evaporateur(1);",
+     "mat": "climatisation_alu",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "ch_evaporateur(2);",
+     "mat": "climatisation_alu",
+     "label": "Évaporateur"
+    },
+    {
+     "call": "ch_evaporateur(3);",
+     "mat": "ch_mousse",
+     "label": "Évaporateur"
+    }
+   ]
+  },
+  {
+   "id": "carter",
+   "num": 15,
+   "libelle": "Bloc de chauffage et de climatisation",
+   "vendable": true,
+   "canal": "Réseau constructeur ; aussi en réemploi ; ouverture du circuit de climatisation réservée aux titulaires de l'attestation fluides frigorigènes",
+   "sous_familles": [
+    "Bloc complet",
+    "Coquille ou boîtier d'entrée d'air seul (selon modèle)",
+    "Joints et agrafes"
+   ],
+   "precision": "Boîtier en plastique qui porte les échangeurs, les volets et le pulseur, et guide l'air. Rendu translucide pour voir l'intérieur. Modèle représenté : deux coquilles assemblées par 8 vis, boîtier d'entrée d'air vissé sur le pulseur",
+   "qte": "1",
+   "position": "Sous la planche de bord, contre le tablier",
+   "conseil": "Bloc sorti seulement quand il le faut : filtre, pulseur, résistance et moteurs de volets se remplacent souvent en place. Avant la dépose : fluide frigorigène récupéré par une personne titulaire de l'attestation, liquide de refroidissement vidangé, tubes bouchés. À la fermeture, vérifier que chaque axe de volet est dans son logement et manœuvrer les volets à la main avant de reposer la planche.",
+   "associees": [
+    "volets",
+    "evaporateur",
+    "radiateur_chauffage",
+    "condenseur_interieur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Bloc sorti seulement quand il le faut : filtre, pulseur, résistance et moteurs de volets se remplacent souvent en place. Avant la dépose : consignation haute tension par du personnel habilité, puis fluide frigorigène récupéré par une personne titulaire de l'attestation, tubes bouchés. À la fermeture, vérifier que chaque axe de volet est dans son logement et manœuvrer les volets à la main avant de reposer la planche.",
+     "associees": [
+      "volets",
+      "evaporateur",
+      "condenseur_interieur"
+     ]
+    },
+    "hybride": {
+     "conseil": "Bloc sorti seulement quand il le faut : filtre, pulseur, résistance et moteurs de volets se remplacent souvent en place. Avant la dépose : consignation haute tension par du personnel habilité, puis fluide frigorigène récupéré par une personne titulaire de l'attestation, liquide de refroidissement vidangé, tubes bouchés. À la fermeture, vérifier que chaque axe de volet est dans son logement et manœuvrer les volets à la main avant de reposer la planche.",
+     "associees": [
+      "volets",
+      "evaporateur",
+      "radiateur_chauffage"
+     ]
+    },
+    "essence": {
+     "associees": [
+      "volets",
+      "evaporateur",
+      "radiateur_chauffage"
+     ]
+    },
+    "diesel": {
+     "associees": [
+      "volets",
+      "evaporateur",
+      "radiateur_chauffage"
+     ]
+    }
+   },
+   "geo": [
+    {
+     "call": "ch_coquille_d();",
+     "mat": "ch_carter",
+     "label": "Coquille droite et volute du pulseur"
+    },
+    {
+     "call": "ch_coquille_g();",
+     "mat": "ch_carter",
+     "label": "Coquille gauche",
+     "explode": [
+      0,
+      410,
+      0
+     ]
+    },
+    {
+     "call": "ch_vis_coquilles();",
+     "mat": "ch_zingue",
+     "label": "Coquille gauche",
+     "explode": [
+      0,
+      455,
+      0
+     ]
+    },
+    {
+     "call": "ch_entree();",
+     "mat": "ch_carter",
+     "label": "Boîtier d'entrée d'air",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    },
+    {
+     "call": "ch_joint_entree();",
+     "mat": "ch_mousse",
+     "label": "Boîtier d'entrée d'air",
+     "explode": [
+      0,
+      0,
+      175
+     ]
+    },
+    {
+     "call": "ch_entree_vis();",
+     "mat": "ch_zingue",
+     "label": "Boîtier d'entrée d'air",
+     "explode": [
+      0,
+      0,
+      175
+     ]
+    },
+    {
+     "call": "ch_obturateur_ctp();",
+     "mat": "ch_noir",
+     "label": "Obturateur (sans chauffage électrique)",
+     "explode": [
+      0,
+      470,
+      0
+     ],
+     "motorisations": [
+      "essence"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evacuation",
+   "num": 16,
+   "libelle": "Tuyau d'évacuation des condensats",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "sous_familles": [
+    "Tuyau d'évacuation",
+    "Passe-tablier"
+   ],
+   "precision": "L'air humide laisse son eau sur l'évaporateur froid ; elle descend dans le fond du bloc et sort sous la voiture par ce tuyau. Une flaque d'eau claire sous un véhicule climatisé est donc normale. Modèle représenté : tuyau caoutchouc avec collerette de passage de tablier",
+   "qte": "1",
+   "position": "Sous le bloc, à travers le tablier ou le plancher",
+   "conseil": "Eau claire et sans odeur sur le tapis avant, surtout climatisation en marche : tuyau bouché, pincé ou déboîté. Déboucher par le dessous, sans percer le bloc, puis vérifier que l'eau s'écoule. Liquide coloré ou à odeur sucrée : chercher plutôt une fuite du radiateur de chauffage.",
+   "associees": [
+    "evaporateur",
+    "carter"
+   ],
+   "explode": [
+    0,
+    0,
+    -75
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Eau claire et sans odeur sur le tapis avant, surtout climatisation en marche : tuyau bouché, pincé ou déboîté. Déboucher par le dessous, sans percer le bloc, puis vérifier que l'eau s'écoule."
+    }
+   },
+   "geo": [
+    {
+     "call": "ch_evacuation();",
+     "mat": "ch_mousse",
+     "label": "Tuyau"
+    },
+    {
+     "call": "ch_goutte();",
+     "mat": "ch_eau",
+     "label": "Tuyau"
+    }
+   ]
+  },
+  {
+   "id": "trajet_air",
+   "num": 17,
+   "libelle": "Trajet de l'air (explication)",
+   "vendable": false,
+   "precision": "Trois coupes du même bloc. Tout l'air traverse l'évaporateur. Chaud : le volet de mélange ferme le passage direct, l'air passe par le chauffage puis descend aux pieds. Froid : le volet ferme le chauffage, l'air va droit aux aérateurs. Dégivrage : air asséché par l'évaporateur, puis réchauffé, envoyé au pare-brise",
+   "qte": "—",
+   "position": "Panneau explicatif",
+   "conseil": "Pour désembuer : air extérieur, climatisation en marche, air chaud vers le pare-brise.",
+   "associees": [
+    "volets"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ch_pan_fond();",
+     "mat": "ch_fond",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_parois();",
+     "mat": "ch_trait",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_volets();",
+     "mat": "ch_levier",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_evap();",
+     "mat": "ch_froid",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_rad();",
+     "mat": "ch_chaud",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_froid();",
+     "mat": "ch_froid",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_chaud();",
+     "mat": "ch_chaud",
+     "label": "Trajet de l'air",
+     "variante": true
+    },
+    {
+     "call": "ch_pan_textes();",
+     "mat": "ch_texte",
+     "label": "Trajet de l'air",
+     "variante": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Équipementier : évacuation des condensats et chauffage CTP",
+   "url": "https://www.hella.com/techworld/uk/bi/Volvo-S-80-Condensation-water-drain-9163/",
+   "confirme": "Évacuation des condensats bouchée : l'eau peut mettre en court-circuit le chauffage CTP."
+  },
+  {
+   "titre": "Équipementier : rinçage et purge du circuit de refroidissement",
+   "url": "https://www.hella.com/techworld/uk/technical/car-cooling-system/rinsing-and-ventilating-cooling-system/",
+   "confirme": "Rincer le circuit, purger avec soin, remplissage sous vide ; pas de produit d'étanchéité ; un échangeur peut se boucher."
+  },
+  {
+   "titre": "Équipementier : évaporateur givré et sonde",
+   "url": "https://www.hella.com/techworld/en/bi/pdf/nissan-pathfinder-frozen-evaporator/nissan-pathfinder-frozen-evaporator.pdf",
+   "confirme": "Évaporateur givré après un long trajet, débit réduit aux bouches : sonde d'évaporateur en cause ; comparer sa mesure à la température intérieure."
+  },
+  {
+   "titre": "Équipementier : chauffages électriques d'air",
+   "url": "https://www.eberspaecher.com/en/products/electrical-heaters",
+   "confirme": "Chauffages d'air CTP 12 V et 48 V placés dans le bloc de climatisation ; les CTP limitent d'eux-mêmes leur température."
+  },
+  {
+   "titre": "Équipementier : gestion thermique des véhicules électriques et hybrides",
+   "url": "https://www.hella.com/techworld/uk/technical/car-air-conditioning/thermal-management-in-electric-and-hybrid-vehicles/",
+   "confirme": "Véhicule électrique : chauffage électrique dans la ventilation ; hybride : la chaleur du moteur s'épuise vite, le chauffage d'air haute tension prend le relais."
+  },
+  {
+   "titre": "Constructeur : claquement d'un moteur de volet",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10170917-0001.pdf",
+   "confirme": "Claquement venant d'un moteur de volet endommagé : le remplacer, puis lancer l'étalonnage qui réapprend les butées."
+  },
+  {
+   "titre": "Constructeur : organes de la climatisation et du chauffage",
+   "url": "https://archive.org/download/BMWTechnicalTrainingDocuments/ST054%20Climate%20Control/05_Climate%20Control%20Components.pdf",
+   "confirme": "Après remplacement, le moteur de volet doit être adressé à l'outil de diagnostic ; il ne doit pas être tourné à la main."
+  },
+  {
+   "titre": "Constructeur : pulseur et résistance",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10131813-9999.pdf",
+   "confirme": "Pulseur qui ne marche qu'à la grande vitesse : contrôler les bornes du connecteur de la résistance."
+  },
+  {
+   "titre": "Constructeur : tapis mouillé, évacuation des condensats",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10209001-9999.pdf",
+   "confirme": "Tapis avant mouillé : évacuation des condensats bouchée, à dégager."
+  },
+  {
+   "titre": "Constructeur : pompe à chaleur, condenseur dans le bloc",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10121131-9999.pdf",
+   "confirme": "Pompe à chaleur : condenseur de chauffage et évaporateur placés tous deux dans le bloc de chauffage et climatisation."
+  },
+  {
+   "titre": "Constructeur : désembuage du pare-brise",
+   "url": "https://ownersmanual.kia.com/full_webhelp/MV1/2025/en_GB/topics/t00439.html",
+   "confirme": "Dégivrage : air extérieur et climatisation sélectionnés d'office ; le recyclage prolongé sans climatisation augmente l'humidité et peut embuer le pare-brise."
+  },
+  {
+   "titre": "Organisme de formation : fuite du radiateur de chauffage",
+   "url": "https://www.autotrainingcentre.com/blog/heater-core-symptoms-fogged-windows-weak-heat/",
+   "confirme": "Fuite du radiateur de chauffage : film sur le pare-brise, odeur sucrée, tapis humide, baisse du niveau de liquide."
+  },
+  {
+   "titre": "Textes officiels : fluides frigorigènes, climatisations de véhicules",
+   "url": "https://aida.ineris.fr/node/45036",
+   "confirme": "Arrêté du 21 novembre 2025 : climatisations de véhicules, contrôle, maintenance et récupération par des titulaires d'attestation."
+  },
+  {
+   "titre": "Prévention : véhicules électriques et hybrides",
+   "url": "https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6313.pdf",
+   "confirme": "Habilitations des intervenants sur véhicules électriques et hybrides ; consignation."
+  }
+ ]
+}

@@ -772,8 +772,7 @@
         {
           "id": "chauffage_habitacle",
           "titre": "Chauffage et distribution d'air",
-          "mots": "aérotherme radiateur de chauffage volet mélangeur pulseur",
-          "a_venir": true
+          "mots": "aérotherme radiateur de chauffage volet mélangeur pulseur"
         }
       ],
       "motorisations": [
