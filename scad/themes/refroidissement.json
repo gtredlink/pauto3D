@@ -570,7 +570,7 @@
    "precision": "Dimensions du faisceau et raccords propres au véhicule. Modèle représenté : tubes plats et ailettes en aluminium brasé, 600 × 400 × 26 mm, boîtes à eau en plastique serties, entrée Ø 34, sortie Ø 38",
    "qte": "1",
    "position": "Face avant, derrière le condenseur de climatisation",
-   "conseil": "Après remplacement : rincer le circuit, liquide neuf à la norme du constructeur, purge soignée. Remplacer les silentblocs s'ils sont durcis.",
+   "conseil": "Après remplacement : rincer le circuit, liquide neuf à la norme du constructeur, purge soignée. Remplacer les silent-blocs s'ils sont durcis.",
    "associees": [
     "durite_superieure",
     "durite_inferieure",
@@ -1014,7 +1014,7 @@
    "precision": "Entraînement par les accessoires, par la distribution ou électrique selon le moteur. Modèle représenté : cartouche à 5 vis, corps aluminium, turbine à 7 aubes, poulie à 6 nervures Ø 90 mm",
    "qte": "1",
    "position": "Bout droit du bloc, côté radiateur, entraînée par la courroie d'accessoires",
-   "conseil": "Remplacer la courroie d'accessoires et son galet tendeur en même temps. Fuite au trou témoin ou jeu à la poulie : pompe à changer. Joint neuf, plan propre, pas de pâte en excès.",
+   "conseil": "Remplacer la courroie d'accessoires et son galet tendeur en même temps. Fuite au trou témoin ou jeu à la poulie : pompe à changer. Joint neuf, plan propre, sans pâte d'étanchéité : la pâte ne sert que si la pompe est livrée sans joint ou si le constructeur la demande.",
    "associees": [
     "conduite_eau",
     "durite_inferieure"

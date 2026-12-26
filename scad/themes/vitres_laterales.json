@@ -447,7 +447,7 @@
    "precision": "Relie le bord bas de la vitre au chariot du lève-vitre. Un patin souple sépare toujours le verre de la pièce dure. Trois principes : pince, verre percé, support collé.",
    "qte": "1 ou 2 par vitre",
    "position": "Bord bas de la vitre, dans la porte",
-   "conseil": "Signes d'usure : vitre qui descend de travers, claque ou tombe dans la porte, alors que le moteur tourne. Contrôler patins et mors ; les remplacer s'ils sont écrasés, fendus ou pleins d'éclats de verre. Serrage : ordre de grandeur 8 à 12 Nm ; prendre la valeur du constructeur, car trop serrer casse le verre au point de pince. Support décollé : la plupart des vitres sont livrées avec le support neuf ; recoller seulement avec le produit prévu par le constructeur. Caler ou scotcher la vitre avant de desserrer.",
+   "conseil": "Signes d'usure : vitre qui descend de travers, claque ou tombe dans la porte, alors que le moteur tourne. Contrôler patins et mors ; les remplacer s'ils sont écrasés, fendus ou pleins d'éclats de verre. Serrage : ordre de grandeur 8 à 12 N·m ; prendre la valeur du constructeur, car trop serrer casse le verre au point de pince. Support décollé : la plupart des vitres sont livrées avec le support neuf ; recoller seulement avec le produit prévu par le constructeur. Caler ou scotcher la vitre avant de desserrer.",
    "associees": [
     "vitre_porte"
    ],

@@ -72,15 +72,15 @@
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
    "sous_familles": [
-    "Triangle supérieur équipé (rotule et silentblocs)",
+    "Triangle supérieur équipé (rotule et silent-blocs)",
     "Triangle supérieur sans rotule",
     "Aluminium forgé, tôle emboutie ou acier",
     "Côté gauche / côté droit si différents"
    ],
-   "precision": "Triangle supérieur, plus court que l'inférieur. Modèle représenté : aluminium forgé, coudé pour laisser passer le ressort, rotule intégrée, 2 silentblocs à axe horizontal",
+   "precision": "Triangle supérieur, plus court que l'inférieur. Modèle représenté : aluminium forgé, coudé pour laisser passer le ressort, rotule intégrée, 2 silent-blocs à axe horizontal",
    "qte": "1 par côté (gauche / droite)",
    "position": "Avant, au-dessus du pneu ou à hauteur de son sommet, entre la caisse et le haut du pivot",
-   "conseil": "Guide le haut du pivot ; c'est lui qui remplace la coupelle et la tige porteuse du MacPherson. Souvent livré complet, avec rotule et silentblocs. Signes d'usure : claquement, volant qui flotte, usure du pneu sur un bord. Serrer les vis d'articulation voiture à hauteur de roulage. Vis et écrous neufs si le constructeur le demande, puis contrôle de géométrie.",
+   "conseil": "Guide le haut du pivot ; c'est lui qui remplace la coupelle et la tige porteuse du MacPherson. Souvent livré complet, avec rotule et silent-blocs. Signes d'usure : claquement, volant qui flotte, usure du pneu sur un bord. Serrer les vis d'articulation voiture à hauteur de roulage. Vis et écrous neufs si le constructeur le demande, puis contrôle de géométrie.",
    "associees": [
     "rotule",
     "silent_blocs",
@@ -175,7 +175,7 @@
      "explode": [
       0,
       110,
-      -90
+      -65
      ],
      "label": "Rotule inférieure"
     },
@@ -185,7 +185,7 @@
      "explode": [
       0,
       110,
-      -90
+      -65
      ],
      "label": "Rotule inférieure"
     },
@@ -195,7 +195,7 @@
      "explode": [
       0,
       110,
-      -90
+      -65
      ],
      "label": "Rotule inférieure"
     },
@@ -205,7 +205,7 @@
      "explode": [
       0,
       110,
-      -225
+      -215
      ],
      "label": "Écrou à créneaux et goupille"
     }
@@ -263,7 +263,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       90,
-      60,
+      110,
       -170
      ],
      "label": "Triangle inférieur, avant"
@@ -273,7 +273,7 @@
      "mat": "jambe_avant_caoutchouc",
      "explode": [
       90,
-      60,
+      110,
       -170
      ],
      "label": "Triangle inférieur, avant"
@@ -283,7 +283,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      60,
+      110,
       -95
      ],
      "label": "Triangle inférieur, arrière"
@@ -293,7 +293,7 @@
      "mat": "jambe_avant_caoutchouc",
      "explode": [
       0,
-      60,
+      110,
       -95
      ],
      "label": "Triangle inférieur, arrière"
@@ -303,7 +303,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       90,
-      60,
+      110,
       -170
      ],
      "label": "Appui de la fourche"
@@ -313,7 +313,7 @@
      "mat": "jambe_avant_caoutchouc",
      "explode": [
       90,
-      60,
+      110,
       -170
      ],
      "label": "Appui de la fourche"
@@ -353,7 +353,7 @@
      "mat": "train_avant_cataphorese",
      "explode": [
       0,
-      60,
+      110,
       -170
      ]
     }
@@ -616,7 +616,7 @@
     "Fourche en aluminium",
     "Côté gauche / côté droit si différents"
    ],
-   "precision": "Modèle représenté : fonte, collier fendu serré par une vis, deux branches prises sur un silentbloc du triangle inférieur",
+   "precision": "Modèle représenté : fonte, collier fendu serré par une vis, deux branches prises sur un silent-bloc du triangle inférieur",
    "qte": "1 par côté",
    "position": "Sous l'amortisseur, à cheval sur la transmission",
    "conseil": "Ses deux branches passent devant et derrière l'arbre de transmission pour appuyer sur le triangle inférieur. À la repose, engager l'ergot de l'amortisseur dans la fente du collier. Vis et écrou bas neufs si le constructeur le demande ; serrage final voiture à hauteur de roulage. Un collier grippé s'ouvre au coin, sans chauffer l'amortisseur.",
@@ -682,8 +682,8 @@
      "call": "dt_trans_joints();",
      "mat": "cardan_forge",
      "explode": [
-      200,
-      -60,
+      0,
+      -330,
       0
      ],
      "label": "Transmission"
@@ -692,8 +692,8 @@
      "call": "dt_trans_acier();",
      "mat": "cardan_usine",
      "explode": [
-      200,
-      -60,
+      0,
+      -330,
       0
      ],
      "label": "Transmission"
@@ -702,8 +702,8 @@
      "call": "dt_trans_soufflets();",
      "mat": "cardan_thermoplastique",
      "explode": [
-      200,
-      -60,
+      0,
+      -330,
       0
      ],
      "label": "Transmission"
@@ -712,8 +712,8 @@
      "call": "dt_trans_colliers();",
      "mat": "cardan_usine",
      "explode": [
-      200,
-      -60,
+      0,
+      -330,
       0
      ],
      "label": "Transmission"
@@ -760,27 +760,27 @@
      "call": "dt_biellette_metal();",
      "mat": "train_avant_cataphorese",
      "explode": [
-      -250,
-      250,
-      -240
+      -150,
+      -470,
+      130
      ]
     },
     {
      "call": "dt_biellette_goujons();",
      "mat": "jambe_avant_zingue",
      "explode": [
-      -250,
-      250,
-      -240
+      -150,
+      -470,
+      130
      ]
     },
     {
      "call": "dt_biellette_soufflets();",
      "mat": "jambe_avant_caoutchouc",
      "explode": [
-      -250,
-      250,
-      -240
+      -150,
+      -470,
+      130
      ]
     }
    ]
@@ -799,7 +799,7 @@
    "precision": "Appelée aussi barre antiroulis. Diamètre propre à la motorisation et à la suspension. Modèle représenté : pleine, Ø 22 mm, moitié gauche montrée",
    "qte": "1 par véhicule",
    "position": "Train avant, sur le berceau, en arrière de l'axe de roue",
-   "conseil": "Limite le roulis en liant les deux triangles inférieurs. Remplacer biellettes et silentblocs de barre à la même occasion ; serrer les brides voiture à hauteur de roulage.",
+   "conseil": "Limite le roulis en liant les deux triangles inférieurs. Remplacer biellettes et silent-blocs de barre à la même occasion ; serrer les brides voiture à hauteur de roulage.",
    "associees": [
     "biellette"
    ],
@@ -977,7 +977,7 @@
      "mat": "suspension_avant_double_triangle_contexte",
      "explode": [
       0,
-      -190,
+      -260,
       -290
      ]
     },
@@ -986,7 +986,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      -190,
+      -260,
       -290
      ]
     },
@@ -995,7 +995,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      -190,
+      -260,
       -290
      ]
     }
@@ -1055,9 +1055,9 @@
      "call": "dt_abaque_fond();",
      "mat": "suspension_avant_double_triangle_ardoise",
      "explode": [
-      20,
-      1420,
-      740
+      0,
+      -600,
+      700
      ],
      "variante": true
     },
@@ -1065,9 +1065,9 @@
      "call": "dt_abaque_traits();",
      "mat": "suspension_avant_double_triangle_blanc",
      "explode": [
-      20,
-      1420,
-      740
+      0,
+      -600,
+      700
      ],
      "variante": true
     },
@@ -1075,9 +1075,9 @@
      "call": "dt_abaque_double();",
      "mat": "suspension_avant_double_triangle_vert",
      "explode": [
-      20,
-      1420,
-      740
+      0,
+      -600,
+      700
      ],
      "variante": true
     },
@@ -1085,9 +1085,9 @@
      "call": "dt_abaque_mac();",
      "mat": "suspension_avant_double_triangle_orange",
      "explode": [
-      20,
-      1420,
-      740
+      0,
+      -600,
+      700
      ],
      "variante": true
     }

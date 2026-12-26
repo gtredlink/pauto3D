@@ -174,7 +174,7 @@
    ],
    "precision": "Boîtier métallique étanche, carte électronique, deux connecteurs à levier ; modèle représenté : calculateur à deux connecteurs, vissé sur un support",
    "qte": "1",
-   "position": "Compartiment moteur, près de la batterie ou du tablier selon le véhicule ; véhicules essence et diesel seulement",
+   "position": "Compartiment moteur, près de la batterie ou du tablier selon le véhicule ; moteurs thermiques, hybrides compris",
    "conseil": "Échange : neuf à programmer avec l'outil du constructeur ; en échange standard, à coder au véhicule ; ou réparation de la pièce du client. Sans codage, l'antidémarrage bloque le démarrage ; certaines procédures demandent le code confidentiel du véhicule, le report du codage et des adaptations de l'ancien boîtier, et une batterie à 12 V au moins. Avant de condamner la pièce : alimentations, masses, fusibles, faisceau, traces d'eau. Symptômes : mode dégradé, calages, démarrage impossible, voyant moteur. Dépose : borne négative débranchée, puis connecteurs, puis boîtier.",
    "associees": [
     "support_calculateur",
@@ -283,7 +283,7 @@
    "precision": "Tôle pliée à écrous soudés ; modèle représenté : support à quatre pieds vissés",
    "qte": "1",
    "position": "Sous le calculateur moteur",
-   "conseil": "Disponibilité en pièce seule et contrôles : à vérifier dans la documentation du constructeur.",
+   "conseil": "Contrôler les écrous soudés, les pattes et la corrosion : un support desserré laisse vibrer le calculateur et fatigue ses connecteurs. Vendu seul sur une partie des véhicules seulement.",
    "associees": [
     "calculateur_moteur"
    ],
@@ -400,7 +400,8 @@
    "selon": {
     "hybride": {
      "libelle": "Calculateur de gestion hybride",
-     "precision": "S'ajoute au calculateur moteur. Répartit la demande du conducteur entre le moteur thermique et les machines électriques, commande la récupération au freinage et dialogue avec la gestion de batterie. Modèle représenté : boîtier séparé, montré à part dans l'éclaté ; il peut être intégré à l'électronique de puissance"
+     "precision": "S'ajoute au calculateur moteur. Répartit la demande du conducteur entre le moteur thermique et les machines électriques, commande la récupération au freinage et dialogue avec la gestion de batterie. Modèle représenté : boîtier séparé, montré à part dans l'éclaté ; il peut être intégré à l'électronique de puissance",
+     "position": "Compartiment avant (emplacement variable)"
     }
    }
   },
@@ -685,7 +686,7 @@
    "precision": "Cosse à collier côté batterie, cosse à œil côté boîte ; modèle représenté : câble unique",
    "qte": "1",
    "position": "Entre la borne positive de la batterie et la boîte à fusibles",
-   "conseil": "Débrancher d'abord la borne négative. Couple de serrage, échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Débrancher d'abord la borne négative. Serrer les cosses au couple du constructeur. Cosse oxydée, gaine fondue ou câble qui chauffe : remplacer le câble complet, sans épissure.",
    "associees": [
     "boite_fusibles_moteur"
    ],
@@ -721,7 +722,7 @@
    "precision": "Boîtiers de fiche avec languette de verrouillage ou levier ; chaque fiche n'entre que dans son embase",
    "qte": "Selon le véhicule",
    "position": "Extrémités du faisceau",
-   "conseil": "Déverrouiller le levier ou la languette, ne jamais tirer sur les fils. Réparation : poser un raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles, deux réparations au plus sur un circuit de sécurité. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "conseil": "Déverrouiller le levier ou la languette, ne jamais tirer sur les fils. Réparation : poser un raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles, deux réparations au plus sur un circuit de sécurité. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "faisceau"
    ],

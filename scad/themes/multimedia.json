@@ -233,9 +233,9 @@
      "mat": "multimedia_coque",
      "label": "Boîtier",
      "explode": [
-      -104.6,
-      0,
-      34.0
+      -110.0,
+      0.0,
+      36.0
      ]
     },
     {
@@ -243,9 +243,9 @@
      "mat": "multimedia_carte",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -156.9,
-      0,
-      51.0
+      -235.0,
+      0.0,
+      76.0
      ]
     },
     {
@@ -253,9 +253,9 @@
      "mat": "multimedia_embase",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -156.9,
-      0,
-      51.0
+      -235.0,
+      0.0,
+      76.0
      ]
     },
     {
@@ -263,9 +263,9 @@
      "mat": "multimedia_composant",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -156.9,
-      0,
-      51.0
+      -235.0,
+      0.0,
+      76.0
      ]
     },
     {
@@ -273,9 +273,9 @@
      "mat": "multimedia_dalle",
      "label": "Dalle d'affichage",
      "explode": [
-      -204.5,
-      0,
-      66.4
+      -280.0,
+      0.0,
+      91.0
      ]
     },
     {
@@ -283,9 +283,9 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -204.5,
-      0,
-      66.4
+      -280.0,
+      0.0,
+      91.0
      ],
      "motorisations": [
       "essence",
@@ -297,9 +297,9 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -204.5,
-      0,
-      66.4
+      -280.0,
+      0.0,
+      91.0
      ],
      "motorisations": [
       "hybride",
@@ -311,9 +311,9 @@
      "mat": "multimedia_brillant",
      "label": "Cadre et vitre",
      "explode": [
-      -252.0,
-      0,
-      81.9
+      -345.0,
+      0.0,
+      112.0
      ]
     },
     {
@@ -321,9 +321,9 @@
      "mat": "multimedia_vitre",
      "label": "Cadre et vitre",
      "explode": [
-      -275.8,
-      0,
-      89.6
+      -410.0,
+      0.0,
+      133.0
      ]
     },
     {
@@ -331,9 +331,9 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -137.9,
-      0,
-      44.8
+      -145.0,
+      0.0,
+      47.0
      ]
     },
     {
@@ -430,9 +430,9 @@
      "mat": "multimedia_coque",
      "label": "Coque arrière",
      "explode": [
-      -68.5,
-      0,
-      124.6
+      -68.0,
+      0.0,
+      185.0
      ]
     },
     {
@@ -440,9 +440,9 @@
      "mat": "multimedia_carte",
      "label": "Carte de commande (non vendue seule)",
      "explode": [
-      -115.4,
-      0,
-      134.5
+      -155.0,
+      0.0,
+      204.0
      ]
     },
     {
@@ -450,9 +450,9 @@
      "mat": "multimedia_embase",
      "label": "Carte de commande (non vendue seule)",
      "explode": [
-      -115.4,
-      0,
-      134.5
+      -155.0,
+      0.0,
+      204.0
      ]
     },
     {
@@ -460,9 +460,9 @@
      "mat": "multimedia_dalle",
      "label": "Dalle d'affichage",
      "explode": [
-      -164.3,
-      0,
-      144.9
+      -200.0,
+      0.0,
+      214.0
      ]
     },
     {
@@ -470,9 +470,9 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -164.3,
-      0,
-      144.9
+      -200.0,
+      0.0,
+      214.0
      ]
     },
     {
@@ -480,9 +480,9 @@
      "mat": "multimedia_vitre",
      "label": "Vitre tactile",
      "explode": [
-      -215.2,
-      0,
-      155.7
+      -255.0,
+      0.0,
+      226.0
      ]
     },
     {
@@ -549,9 +549,9 @@
      "mat": "multimedia_carte",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470,
-      -190,
-      72
+      -470.0,
+      -190.0,
+      85.0
      ]
     },
     {
@@ -559,9 +559,9 @@
      "mat": "multimedia_embase",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470,
-      -190,
-      72
+      -470.0,
+      -190.0,
+      85.0
      ]
     },
     {
@@ -569,9 +569,9 @@
      "mat": "multimedia_composant",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470,
-      -190,
-      72
+      -470.0,
+      -190.0,
+      85.0
      ]
     },
     {
@@ -579,9 +579,9 @@
      "mat": "alu_fonderie",
      "label": "Dissipateur",
      "explode": [
-      -470,
-      -190,
-      114
+      -470.0,
+      -190.0,
+      135.0
      ]
     },
     {
@@ -589,9 +589,9 @@
      "mat": "acier",
      "label": "Capot et vis",
      "explode": [
-      -470,
-      -190,
-      130
+      -470.0,
+      -190.0,
+      165.0
      ]
     },
     {
@@ -599,9 +599,9 @@
      "mat": "acier_noir",
      "label": "Capot et vis",
      "explode": [
-      -470,
-      -190,
-      158
+      -470.0,
+      -190.0,
+      200.0
      ]
     },
     {
@@ -719,7 +719,7 @@
    "precision": "Un seul boîtier pour plusieurs réseaux : pastille céramique pour la position par satellite, circuits pour le téléphone et la radio ; modèle représenté : antenne en aileron à trois prises. Variante B : antenne fouet",
    "qte": "1",
    "position": "Pavillon, à l'arrière",
-   "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Couple donné par un fabricant d'antennes : 10 Nm conseillés, 13 Nm au plus ; suivre celui du véhicule. Contrôler l'écrasement du joint après serrage. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard : sans objet.",
+   "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Serrage : ordre de grandeur 10 N·m, sans dépasser 13 N·m ; la valeur du constructeur fait foi. Contrôler l'écrasement du joint après serrage. Mauvaise réception ou position perdue : contrôler d'abord les prises sous le pavillon et la masse.",
    "associees": [
     "boitier_telematique",
     "calculateur_multimedia",
@@ -1237,7 +1237,7 @@
    "precision": "Fiches à languette pour l'alimentation et les réseaux ; fiches coaxiales à détrompage de couleur pour les antennes et les images",
    "qte": "Selon l'équipement",
    "position": "Sur chaque appareil",
-   "conseil": "Câble coaxial : remplacer le cordon, ou utiliser le kit de réparation prévu. Autres circuits : raccord neuf, épissures à plus de 100 mm du connecteur, jamais dans une zone qui bouge. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "conseil": "Câble coaxial : remplacer le cordon, ou utiliser le kit de réparation prévu. Autres circuits : raccord neuf, épissures à plus de 100 mm du connecteur, jamais dans une zone qui bouge. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "cables"
    ],
@@ -1262,9 +1262,9 @@
      "mat": "multimedia_fiche",
      "label": "Fiche de l'écran",
      "explode": [
-      -29.3,
-      0,
-      66.2
+      -29.0,
+      0.0,
+      126.0
      ]
     },
     {

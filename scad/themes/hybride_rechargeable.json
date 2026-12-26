@@ -839,7 +839,7 @@
    "qte": "1",
    "position": "Dans la batterie, à l'avant",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Relais collé ou défaut de précharge : la voiture ne passe plus au voyant « prêt » ou ne charge plus. Chercher la cause avant d'échanger : court-circuit d'un organe haute tension, défaut d'isolement, choc avec déclenchement d'airbags. Un relais collé laisse la tension en aval : la vérification d'absence de tension n'est jamais facultative.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Pack ouvert : l'intérieur reste sous tension même après consignation ; il faut l'habilitation propre aux opérations sur batterie (B1XL ou B2XL) ou aux travaux sous tension (B1TL ou B2TL). Relais collé ou défaut de précharge : le témoin READY (prêt) ne s'allume plus ou la charge ne démarre plus. Chercher la cause avant d'échanger : court-circuit d'un organe haute tension, défaut d'isolement, choc avec déclenchement d'airbags. Un relais collé laisse la tension en aval : la vérification d'absence de tension n'est jamais facultative.",
    "associees": [
     "batterie",
     "bms",
@@ -1497,7 +1497,7 @@
    "qte": "1",
    "position": "Compartiment avant ou sous le plancher",
    "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se vide : mesurer 13,5 à 14,5 V à ses bornes, voyant « prêt » allumé, avant de la condamner. Une 12 V à plat empêche la voiture de démarrer et de charger, même batterie de traction pleine. Contrôler aussi le serrage du câble de sortie et son fusible, traversés par un fort courant.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se vide : mesurer 13,5 à 14,5 V à ses bornes, témoin READY (prêt) allumé, avant de la condamner. Une 12 V à plat empêche la voiture de démarrer et de charger, même batterie de traction pleine. Contrôler aussi le serrage du câble de sortie et son fusible, traversés par un fort courant.",
    "associees": [
     "cables_ht",
     "batterie",

@@ -212,7 +212,7 @@
     "Capteur avant et arrière (suspension pilotée)",
     "Biellette seule"
    ],
-   "precision": "Capteur à levier fixé à la caisse, relié au bras de suspension par une biellette ; sert au correcteur automatique de portée des projecteurs, monté surtout avec les projecteurs au xénon ou à DEL ; modèle représenté : capteur arrière gauche sur bras tiré",
+   "precision": "Capteur à levier fixé à la caisse, relié au bras de suspension par une biellette ; sert au correcteur automatique de portée des projecteurs, monté surtout avec les projecteurs au xénon ou à LED ; modèle représenté : capteur arrière gauche sur bras tiré",
    "qte": "1 (arrière) ou 2 (avant et arrière)",
    "position": "Sous le plancher arrière, au-dessus du bras de suspension arrière gauche",
    "conseil": "Symptômes : projecteurs qui éblouissent ou éclairent trop bas, voyant de correcteur ; levier ou biellette cassés après un choc. Contrôle : tension de signal ou valeur au diagnostic en levant et baissant la caisse. Après remplacement : initialisation de la position de référence au diagnostic, véhicule à vide sur sol plat, puis réglage des projecteurs.",

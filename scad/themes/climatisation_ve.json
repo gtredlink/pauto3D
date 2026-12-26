@@ -313,7 +313,7 @@
    "qte": "1",
    "position": "Bouteille verticale sur le côté gauche du condenseur",
    "canal": "Rechange indépendante",
-   "conseil": "À remplacer à chaque ouverture prolongée du circuit et avec le compresseur.",
+   "conseil": "À remplacer à chaque ouverture du circuit (le dessiccant sature à l'air) et avec tout compresseur neuf. Le poser en dernier, bouchons retirés au moment du montage.",
    "associees": [
     "condenseur"
    ],

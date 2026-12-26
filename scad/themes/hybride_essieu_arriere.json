@@ -134,7 +134,7 @@
    "url": "https://toyota-club.net/files/faq/19-10-10_faq_e-four_4wd_eng.htm"
   },
   {
-   "titre": "Fiche technique constructeur : machine arrière 40 kW et 121 Nm, rapport arrière 10,781",
+   "titre": "Fiche technique constructeur : machine arrière 40 kW et 121 N·m, rapport arrière 10,781",
    "url": "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241127-RAV4-PHEV-Tech-Specs.pdf"
   },
   {
@@ -575,7 +575,7 @@
    "num": 2,
    "libelle": "Machine électrique arrière (non vendue seule en général)",
    "vendable": false,
-   "precision": "Synchrone à aimants permanents le plus souvent, asynchrone sur certains petits modèles. Elle entraîne les roues arrière et freine en rechargeant la batterie. Puissance selon le modèle : environ 5 kW pour une simple aide au démarrage, 40 à 50 kW sur un SUV courant (40 kW et 121 Nm : modèle représenté), jusqu'à près de 80 kW sur un grand SUV. Tension jusqu'à 650 V. Représentée : stator à 48 encoches, bobinage en épingles, rotor à 8 pôles",
+   "precision": "Synchrone à aimants permanents le plus souvent, asynchrone sur certains petits modèles. Elle entraîne les roues arrière et freine en rechargeant la batterie. Puissance selon le modèle : environ 5 kW pour une simple aide au démarrage, 40 à 50 kW sur un SUV courant (40 kW et 121 N·m : modèle représenté), jusqu'à près de 80 kW sur un grand SUV. Tension jusqu'à 650 V. Représentée : stator à 48 encoches, bobinage en épingles, rotor à 8 pôles",
    "qte": "1",
    "position": "Sur l'essieu arrière, au-dessus et à côté des arbres de roue",
    "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues arrière tournent, contact coupé compris, et peut produire du courant : remorquage sur plateau, les quatre roues décollées du sol. Plus d'aide de l'arrière : lire les défauts, contrôler la batterie de traction, les câbles et le capteur de position, puis l'isolement des trois phases à la masse. Rotor à aimants puissants : outillage de dépose dédié, danger pour les porteurs de stimulateur cardiaque.",
@@ -1099,7 +1099,7 @@
    "qte": "1 jeu de 3 phases",
    "position": "De la machine arrière à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». À chaque passage sur pont : regarder la gaine, les agrafes et les connecteurs sous le plancher (choc, corrosion, frottement), et ne jamais placer un patin de levage dessus. Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au témoin READY (prêt). À chaque passage sur pont : regarder la gaine, les agrafes et les connecteurs sous le plancher (choc, corrosion, frottement), et ne jamais placer un patin de levage dessus. Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
    "associees": [
     "machine",
     "flux"
@@ -1150,10 +1150,10 @@
    "sous_familles": [
     "Support avant",
     "Support arrière",
-    "Silentbloc seul (selon modèle)",
+    "Silent-bloc seul (selon modèle)",
     "Vis de support"
    ],
-   "precision": "Bras en aluminium et silentbloc en caoutchouc collé : ils tiennent l'essieu au berceau, filtrent le sifflement des pignons et reprennent le couple. Trois points représentés ; nombre et forme propres au modèle",
+   "precision": "Bras en aluminium et silent-bloc en caoutchouc collé : ils tiennent l'essieu au berceau, filtrent le sifflement des pignons et reprennent le couple. Trois points représentés ; nombre et forme propres au modèle",
    "qte": "3",
    "position": "Entre le carter de l'essieu et le berceau arrière",
    "canal": "Réseau constructeur ; rechange indépendante selon le modèle",

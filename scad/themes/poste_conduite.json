@@ -372,7 +372,7 @@
    "precision": "Transmet l'effort du conducteur à la colonne et porte l'airbag, l'avertisseur et les touches. Diamètre courant 350 à 390 mm. Modèle représenté : trois branches, jante gainée et cousue, touches de régulateur et d'audio, vis centrale sur cannelures",
    "qte": "1",
    "position": "Haut de la colonne de direction",
-   "conseil": "Usure : cuir lisse ou décousu, mousse collante, touches effacées ou muettes. Jeu ou claquement : contrôler la vis, puis la colonne et ses cardans. Dépose : airbag déposé selon sa procédure, roues droites, repère tracé entre volant et colonne. Repose sur les repères, vis neuve quand le constructeur l'impose ; serrage propre à chaque modèle, par exemple 30 Nm + 90° ou 80 Nm. Volant de travers en ligne droite : régler la géométrie, ne pas décaler le volant d'une cannelure. Finir par le recalage de l'angle de volant au diagnostic. Touches muettes avec avertisseur muet et voyant d'airbag : suspecter le contacteur tournant.",
+   "conseil": "Usure : cuir lisse ou décousu, mousse collante, touches effacées ou muettes. Jeu ou claquement : contrôler la vis, puis la colonne et ses cardans. Dépose : airbag déposé selon sa procédure, roues droites, repère tracé entre volant et colonne. Repose sur les repères, vis neuve quand le constructeur l'impose ; serrage propre à chaque modèle, par exemple 30 N·m + 90° ou 80 N·m. Volant de travers en ligne droite : régler la géométrie, ne pas décaler le volant d'une cannelure. Finir par le recalage de l'angle de volant au diagnostic. Touches muettes avec avertisseur muet et voyant d'airbag : suspecter le contacteur tournant.",
    "associees": [
     "airbag",
     "contacteur_tournant"
@@ -1656,7 +1656,7 @@
    "url": "https://workshop-manuals.com/volkswagen/r32_4motion/v6-3.2l_(cbra)/lighting_and_horns/turn_signals/combination_switch/component_information/locations/"
   },
   {
-   "titre": "Notice d'atelier : dépose et repose du volant, repères, vis neuve, 30 Nm + 90°",
+   "titre": "Notice d'atelier : dépose et repose du volant, repères, vis neuve, 30 N·m + 90°",
    "url": "https://workshop-manuals.com/volkswagen/golf-mk5/running_gear_axles_steering/steering/steering_wheel/removing_and_installing_steering_wheel/"
   },
   {
@@ -1668,7 +1668,7 @@
    "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-091C66CC-E2B0-48D8-A698-207C42F2F5DC.html"
   },
   {
-   "titre": "Tesla, manuel de réparation : volant, vis neuve, 80 Nm",
+   "titre": "Tesla, manuel de réparation : volant, vis neuve, 80 N·m",
    "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-A8654666-5B69-4082-ADE0-4373AE46C154.html"
   },
   {

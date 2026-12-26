@@ -203,7 +203,7 @@
     "Façade métal de borne en coffret",
     "Capot avec ou sans afficheur"
    ],
-   "precision": "Coque plastique (borne compacte) ou façade métal (borne en coffret), avec fenêtre du lecteur de badge et voyant d'état ; IP54 à IP55 et IK08 à IK10 selon le modèle. Modèle représenté : coque fixée par 2 vis par le dessous. Joint périphérique : à vérifier dans la documentation du fabricant",
+   "precision": "Coque plastique (borne compacte) ou façade métal (borne en coffret), avec fenêtre du lecteur de badge et voyant d'état ; IP54 à IP55 et IK08 à IK10 selon le modèle. Modèle représenté : coque fixée par 2 vis par le dessous",
    "qte": "1",
    "position": "Face avant",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
@@ -281,7 +281,7 @@
     "Câble attaché Type 2 monophasé",
     "Câble attaché Type 2 triphasé"
    ],
-   "precision": "Interface vers le véhicule selon IEC 62196-2 Type 2 (7 contacts : CP, PP, phases, neutre, terre). Variante A représentée sur la borne : socle à obturateurs et couvercle ; variante B (visible à l'éclaté, à côté) : câble attaché, raccordé sur un bornier interne et remplaçable. Actionneur de verrouillage de la fiche côté borne : à vérifier dans la documentation du fabricant",
+   "precision": "Interface vers le véhicule selon IEC 62196-2 Type 2 (7 contacts : CP, PP, phases, neutre, terre). Variante A représentée sur la borne : socle à obturateurs et couvercle ; variante B (visible à l'éclaté, à côté) : câble attaché, raccordé sur un bornier interne et remplaçable. Selon la borne, un actionneur verrouille la fiche dans le socle pendant la charge",
    "qte": "1 par point de recharge",
    "position": "Bas de la face avant (socle) ; sortie par le dessous (câble attaché)",
    "canal": "Réseau du fabricant de la borne (remplacement prévu par certains fabricants) ; pose par un installateur qualifié IRVE",
@@ -367,7 +367,7 @@
     "Carte ou module de communication (Ethernet, Wi-Fi, 4G)",
     "Lecteur de badge RFID"
    ],
-   "precision": "Dialogue avec le véhicule selon IEC 61851-1 (signal CP ±12 V à 1 kHz, lecture de la résistance PP), unité centrale, Ethernet, Wi-Fi, Bluetooth, 4G avec carte SIM selon les versions, supervision OCPP 1.6 (2.0.1 annoncé par certains) ; lecteur de badge 13,56 MHz ISO/IEC 14443. Découpage en une ou plusieurs cartes : à vérifier dans la documentation du fabricant",
+   "precision": "Dialogue avec le véhicule selon IEC 61851-1 (signal CP ±12 V à 1 kHz, lecture de la résistance PP), unité centrale, Ethernet, Wi-Fi, Bluetooth, 4G avec carte SIM selon les versions, supervision OCPP 1.6 (2.0.1 annoncé par certains) ; lecteur de badge 13,56 MHz ISO/IEC 14443. Une ou plusieurs cartes selon le fabricant",
    "qte": "1",
    "position": "Haut de l'enveloppe ; lecteur de badge derrière la fenêtre du capot",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité des cartes à vérifier auprès de lui",
@@ -804,7 +804,7 @@
    "num": 12,
    "libelle": "Câble d'alimentation de la borne (contexte)",
    "vendable": false,
-   "precision": "3G en monophasé, 5G en triphasé ; section selon la note de calcul (minimums cités de 2,5 à 10 mm² selon la puissance et la longueur, voir la vue Raccordement)",
+   "precision": "3G en monophasé, 5G en triphasé ; section selon la note de calcul (minimums courants de 2,5 à 10 mm² selon la puissance et la longueur, voir la vue Raccordement)",
    "position": "Arrive par le dessous, depuis le tableau",
    "explode": [
     0,

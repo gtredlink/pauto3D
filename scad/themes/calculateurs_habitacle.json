@@ -566,7 +566,7 @@
    "precision": "Prise normalisée en forme de D, 2 rangées de 8 voies, type A pour les véhicules 12 V ; modèle représenté : prise encliquetée dans une patte",
    "qte": "1",
    "position": "Habitacle, côté conducteur, en général sous la planche de bord ; parfois vers la console centrale",
-   "conseil": "Contrôles, codage, échange standard et réparation : à vérifier dans la documentation du constructeur. Sur les véhicules récents, un outil peut devoir s'authentifier auprès du véhicule.",
+   "conseil": "Outil qui ne communique pas : contrôler le fusible de la prise, le positif permanent en broche 16, les masses en broches 4 et 5, puis les broches écartées ou enfoncées. Sur les véhicules récents, un outil peut devoir s'authentifier auprès du véhicule.",
    "associees": [
     "passerelle"
    ],
@@ -669,7 +669,7 @@
    "precision": "Boîtiers de fiche à languette ; chaque fiche n'entre que dans son embase",
    "qte": "Selon le véhicule",
    "position": "Extrémités du faisceau d'habitacle",
-   "conseil": "Repérer ou photographier les fiches avant la dépose. Réparation : raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "conseil": "Repérer ou photographier les fiches avant la dépose. Réparation : raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "faisceau"
    ],
@@ -815,7 +815,7 @@
    "precision": "Caoutchouc, une collerette côté caisse et une côté porte",
    "qte": "1 par porte",
    "position": "Entre le pied avant et le chant de porte",
-   "conseil": "Contrôles et remplacement : à vérifier dans la documentation du constructeur.",
+   "conseil": "Soufflet fendu ou déboîté : l'eau entre et les fils cassent à la pliure. Panne qui va et vient quand on ouvre la porte : regarder les fils dans le soufflet. Au remontage, emboîter les deux collerettes à fond.",
    "associees": [
     "faisceau",
     "module_porte"

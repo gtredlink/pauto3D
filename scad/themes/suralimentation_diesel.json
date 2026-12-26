@@ -191,9 +191,9 @@
      "call": "sud_durite(SUD_PB1);",
      "mat": "suralimentation_diesel_durite",
      "explode": [
-      150,
-      -110,
-      -60
+      0.0,
+      -500.0,
+      -200.0
      ],
      "label": "Échangeur → papillon : durite côté échangeur"
     },
@@ -201,9 +201,9 @@
      "call": "sud_tube_b();",
      "mat": "suralimentation_diesel_tube",
      "explode": [
-      60,
-      -190,
-      -30
+      0.0,
+      -500.0,
+      -115.0
      ],
      "label": "Échangeur → papillon : tube rigide porte-capteur"
     },
@@ -211,9 +211,9 @@
      "call": "sud_durite(SUD_PB3);",
      "mat": "suralimentation_diesel_durite",
      "explode": [
-      30,
-      -130,
-      70
+      0.0,
+      -500.0,
+      -30.0
      ],
      "label": "Échangeur → papillon : durite côté papillon"
     }
@@ -287,9 +287,9 @@
      "call": "sud_collier_n(4);",
      "mat": "acier",
      "explode": [
-      200,
-      -110,
-      -60
+      45.0,
+      -500.0,
+      -200.0
      ],
      "label": "Circuit échangeur → papillon"
     },
@@ -297,9 +297,9 @@
      "call": "sud_collier_n(5);",
      "mat": "acier",
      "explode": [
-      150,
-      -110,
-      -15
+      0.0,
+      -500.0,
+      -157.5
      ],
      "label": "Circuit échangeur → papillon"
     },
@@ -307,9 +307,9 @@
      "call": "sud_collier_n(6);",
      "mat": "acier",
      "explode": [
-      30,
-      -130,
-      25
+      0.0,
+      -500.0,
+      -72.5
      ],
      "label": "Circuit échangeur → papillon"
     },
@@ -317,9 +317,9 @@
      "call": "sud_collier_n(7);",
      "mat": "acier",
      "explode": [
-      30,
-      -85,
-      70
+      0.0,
+      -465.0,
+      -30.0
      ],
      "label": "Circuit échangeur → papillon"
     }
@@ -351,15 +351,20 @@
    "geo": [
     {
      "call": "sud_capteur();",
-     "mat": "plastique_noir"
+     "mat": "plastique_noir",
+     "explode": [
+      0.0,
+      -585.0,
+      -115.0
+     ]
     },
     {
      "call": "sud_capteur_vis();",
      "mat": "acier",
      "explode": [
-      60,
-      -315,
-      -30
+      0.0,
+      -625.0,
+      -115.0
      ]
     }
    ]
@@ -1113,7 +1118,7 @@
    ],
    "explode": [
     0,
-    -60,
+    -420,
     0
    ],
    "geo": [

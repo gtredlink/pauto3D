@@ -290,7 +290,7 @@
    "precision": "Tube acier Ø 8 environ, cintré, écrous à cône (filetage M12 à M14)",
    "qte": "1",
    "position": "Entre la pompe haute pression et la rampe",
-   "conseil": "Conduite à usage unique sur beaucoup de moteurs (cônes d'étanchéité déformés au serrage) : la remplacer après dépose et serrer au couple.",
+   "conseil": "Avant de desserrer : moteur arrêté, attendre la chute de pression le temps indiqué par le constructeur, lunettes de protection. Ne jamais chercher une fuite à la main. Conduite à usage unique sur beaucoup de moteurs (cônes d'étanchéité déformés au serrage) : la remplacer après dépose et serrer au couple.",
    "associees": [
     "pompe_hp",
     "rampe"

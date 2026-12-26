@@ -27,7 +27,7 @@
   {
    "id": "ecrou_transmission",
    "num": 1,
-   "libelle": "Écrou de fusée d'essieu",
+   "libelle": "Écrou de transmission (écrou de fusée d'essieu)",
    "vendable": true,
    "canal": "Rechange indépendante, souvent dans le kit de roulement ou de transmission",
    "sous_familles": [

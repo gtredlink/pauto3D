@@ -985,7 +985,7 @@
    "precision": "Les chevilles empêchent la colonne de basculer vers le véhicule. Ordre de grandeur : 8 à 12 chevilles pour le pont, diamètre 12 à 20 mm, béton de la classe demandée par la notice, C20/25 le plus souvent ; l'épaisseur de dalle demandée va jusqu'à 200 ou 300 mm selon le pont",
    "qte": "1 par colonne",
    "position": "Au pied des colonnes",
-   "conseil": "Suivre la notice du pont pour le béton, l'épaisseur et le couple (exemple : 100 à 120 Nm pour des chevilles M20). Contrôler le serrage à la clé dynamométrique à l'intervalle de la notice, de deux à six mois selon le pont. Béton neuf : attendre trois à quatre semaines. Cheville qui tourne ou béton fissuré : pont arrêté.",
+   "conseil": "Suivre la notice du pont pour le béton, l'épaisseur et le couple (exemple : 100 à 120 N·m pour des chevilles M20). Contrôler le serrage à la clé dynamométrique à l'intervalle de la notice, de deux à six mois selon le pont. Béton neuf : attendre trois à quatre semaines. Cheville qui tourne ou béton fissuré : pont arrêté.",
    "associees": [
     "colonne"
    ],

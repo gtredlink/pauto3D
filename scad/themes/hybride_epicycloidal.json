@@ -145,7 +145,7 @@
    "url": "https://attachments.priuschat.com/attachment-files/2019/08/172241_Transaxle_Fluid.pdf"
   },
   {
-   "titre": "Procédure constructeur, bouchon de transmission hybride (50 Nm)",
+   "titre": "Procédure constructeur, bouchon de transmission hybride (50 N·m)",
    "url": "https://attachments.priuschat.com/attachment-files/2016/11/116723_P510_HYBRID_TRANSMISSION_HYBRID_TRANSAXLE_FLUID__ADJUSTMENT_2013_MY_Prius_C_12_2012_-_.pdf"
   },
   {
@@ -200,7 +200,7 @@
      "label": "Porte-satellites et arbre d'entrée : reliés au moteur thermique",
      "explode": [
       0,
-      -200,
+      -180,
       0
      ]
     },
@@ -259,8 +259,8 @@
      "mat": "hybride_epicycloidal_soleil",
      "label": "Détail agrandi deux fois : soleil (machine 1)",
      "explode": [
-      -60,
-      -390,
+      -50,
+      -335,
       60
      ],
      "variante": true
@@ -270,8 +270,8 @@
      "mat": "hybride_epicycloidal_thermique",
      "label": "Détail agrandi deux fois : porte-satellites (moteur thermique)",
      "explode": [
-      -60,
-      -390,
+      -50,
+      -335,
       60
      ],
      "variante": true
@@ -281,8 +281,8 @@
      "mat": "acier_poli",
      "label": "Détail agrandi deux fois : satellites",
      "explode": [
-      -60,
-      -390,
+      -50,
+      -335,
       60
      ],
      "variante": true
@@ -292,8 +292,8 @@
      "mat": "hybride_epicycloidal_roues",
      "label": "Détail agrandi deux fois : couronne (roues et machine 2)",
      "explode": [
-      -60,
-      -390,
+      -50,
+      -335,
       60
      ],
      "variante": true
@@ -303,8 +303,8 @@
      "mat": "hybride_epicycloidal_roues",
      "label": "Détail agrandi deux fois : couronne (roues et machine 2)",
      "explode": [
-      -60,
-      -390,
+      -50,
+      -335,
       60
      ],
      "variante": true
@@ -343,7 +343,7 @@
      "label": "Disque amortisseur",
      "explode": [
       0,
-      -370,
+      -310,
       0
      ]
     },
@@ -353,7 +353,7 @@
      "label": "Disque amortisseur",
      "explode": [
       0,
-      -370,
+      -310,
       0
      ]
     },
@@ -363,7 +363,7 @@
      "label": "Disque amortisseur",
      "explode": [
       0,
-      -370,
+      -310,
       0
      ]
     },
@@ -373,7 +373,7 @@
      "label": "Garnitures du limiteur de couple",
      "explode": [
       0,
-      -470,
+      -400,
       0
      ]
     },
@@ -383,7 +383,7 @@
      "label": "Limiteur de couple",
      "explode": [
       0,
-      -470,
+      -400,
       0
      ]
     },
@@ -393,7 +393,7 @@
      "label": "Limiteur de couple",
      "explode": [
       0,
-      -470,
+      -400,
       0
      ]
     },
@@ -403,7 +403,7 @@
      "label": "Roue libre, selon version",
      "explode": [
       0,
-      -290,
+      -250,
       0
      ],
      "variante": true
@@ -527,7 +527,7 @@
    "num": 4,
    "libelle": "Machine électrique 2 : traction et récupération (non vendue seule en général)",
    "vendable": false,
-   "precision": "Synchrone à aimants permanents : entraîne les roues, seule ou avec le moteur thermique, et freine la voiture en rechargeant la batterie. Ordre de grandeur : 50 à 60 kW et 160 à 210 Nm sur une compacte, jusqu'à 17 000 tr/min. Représentée : stator à 48 encoches et bobinage en épingles, rotor à 8 pôles de 3 aimants",
+   "precision": "Synchrone à aimants permanents : entraîne les roues, seule ou avec le moteur thermique, et freine la voiture en rechargeant la batterie. Ordre de grandeur : 50 à 60 kW et 160 à 210 N·m sur une compacte, jusqu'à 17 000 tr/min. Représentée : stator à 48 encoches et bobinage en épingles, rotor à 8 pôles de 3 aimants",
    "qte": "1",
    "position": "Sur un axe parallèle, au-dessus et en arrière du train épicycloïdal",
    "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Elle tourne dès que les roues avant tournent, contact coupé compris, et peut produire du courant : remorquer roues motrices soulevées ou sur plateau, selon la notice. Défaut d'isolement : mesurer phase par phase à la masse. Quelques ateliers spécialisés remplacent la machine seule ; le plus souvent, c'est la transmission qui est échangée.",
@@ -832,9 +832,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Carter côté moteur thermique",
      "explode": [
-      0,
-      30,
-      -420
+      0.0,
+      330.0,
+      -470.0
      ]
     },
     {
@@ -842,9 +842,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Carter principal",
      "explode": [
-      0,
-      290,
-      -420
+      0.0,
+      590.0,
+      -470.0
      ]
     },
     {
@@ -852,9 +852,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Carter principal",
      "explode": [
-      0,
-      290,
-      -420
+      0.0,
+      590.0,
+      -470.0
      ]
     },
     {
@@ -862,9 +862,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Carter principal",
      "explode": [
-      0,
-      290,
-      -420
+      0.0,
+      590.0,
+      -470.0
      ]
     },
     {
@@ -872,9 +872,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Carter principal",
      "explode": [
-      0,
-      290,
-      -420
+      0.0,
+      590.0,
+      -470.0
      ]
     },
     {
@@ -882,9 +882,9 @@
      "mat": "hybride_epicycloidal_carter",
      "label": "Couvercle d'extrémité",
      "explode": [
-      0,
-      480,
-      -420
+      0.0,
+      780.0,
+      -470.0
      ]
     },
     {
@@ -892,9 +892,9 @@
      "mat": "acier",
      "label": "Carter principal",
      "explode": [
-      0,
-      290,
-      -420
+      0.0,
+      590.0,
+      -470.0
      ]
     }
    ]
@@ -929,9 +929,9 @@
      "mat": "acier_poli",
      "label": "Rotors de pompe",
      "explode": [
-      0,
-      560,
-      -420
+      0.0,
+      860.0,
+      -470.0
      ]
     },
     {
@@ -939,9 +939,9 @@
      "mat": "acier",
      "label": "Rotors de pompe",
      "explode": [
-      0,
-      560,
-      -420
+      0.0,
+      860.0,
+      -470.0
      ]
     },
     {
@@ -949,9 +949,9 @@
      "mat": "alu_fonderie",
      "label": "Couvercle de pompe",
      "explode": [
-      0,
-      620,
-      -420
+      0.0,
+      920.0,
+      -470.0
      ]
     },
     {
@@ -959,9 +959,9 @@
      "mat": "acier",
      "label": "Couvercle de pompe",
      "explode": [
-      0,
-      620,
-      -420
+      0.0,
+      920.0,
+      -470.0
      ]
     },
     {
@@ -969,9 +969,9 @@
      "mat": "hybride_epicycloidal_thermique",
      "label": "Arbre de commande de pompe",
      "explode": [
-      0,
-      560,
-      -420
+      0.0,
+      860.0,
+      -470.0
      ]
     }
    ]
@@ -1008,9 +1008,9 @@
      "mat": "caoutchouc",
      "label": "Joint d'arbre d'entrée",
      "explode": [
-      0,
-      -60,
-      -420
+      0.0,
+      240.0,
+      -470.0
      ]
     },
     {
@@ -1018,9 +1018,9 @@
      "mat": "caoutchouc",
      "label": "Joint de sortie droite",
      "explode": [
-      0,
-      -40,
-      -420
+      0.0,
+      260.0,
+      -470.0
      ]
     },
     {
@@ -1028,9 +1028,9 @@
      "mat": "caoutchouc",
      "label": "Joint de sortie gauche",
      "explode": [
-      0,
-      400,
-      -420
+      0.0,
+      700.0,
+      -470.0
      ]
     },
     {
@@ -1038,9 +1038,9 @@
      "mat": "moteur_electrique_joint",
      "label": "Joint de couvercle d'extrémité",
      "explode": [
-      0,
-      390,
-      -420
+      0.0,
+      690.0,
+      -470.0
      ]
     }
    ]
@@ -1074,9 +1074,9 @@
      "mat": "plastique_noir",
      "label": "Actionneur",
      "explode": [
-      190,
-      290,
-      -360
+      190.0,
+      590.0,
+      -410.0
      ]
     },
     {
@@ -1084,9 +1084,9 @@
      "mat": "acier",
      "label": "Poussoir de verrou",
      "explode": [
-      90,
-      290,
-      -390
+      90.0,
+      590.0,
+      -440.0
      ]
     }
    ]
@@ -1104,7 +1104,7 @@
    "qte": "2 jeux de 3 phases",
    "position": "Du dessus de la transmission à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le circuit peut rester chargé jusqu'à 10 minutes après l'arrêt. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au témoin READY (prêt). Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer.",
    "associees": [
     "machine1",
     "machine2"
@@ -1187,8 +1187,8 @@
      "mat": "hybride_epicycloidal_bidon",
      "label": "Bidon de 1 L",
      "explode": [
-      80,
-      660,
+      -330,
+      -60,
       -400
      ],
      "variante": true
@@ -1198,8 +1198,8 @@
      "mat": "plastique_noir",
      "label": "Bidon de 1 L",
      "explode": [
-      80,
-      660,
+      -330,
+      -60,
       -400
      ],
      "variante": true
@@ -1209,8 +1209,8 @@
      "mat": "hybride_epicycloidal_etiquette",
      "label": "Bidon de 1 L",
      "explode": [
-      80,
-      660,
+      -330,
+      -60,
       -400
      ],
      "variante": true
@@ -1231,7 +1231,7 @@
    "qte": "2 + 2 rondelles",
    "position": "Carter principal",
    "canal": "Rechange indépendante ou réseau constructeur",
-   "conseil": "Ouvrir le bouchon de remplissage avant de vidanger : s'il est grippé, la transmission ne reste pas vide. Rondelles neuves. Ordre de grandeur du serrage : 40 à 50 Nm, à vérifier dans la documentation du constructeur.",
+   "conseil": "Ouvrir le bouchon de remplissage avant de vidanger : s'il est grippé, la transmission ne reste pas vide. Rondelles neuves. Ordre de grandeur du serrage : 40 à 50 N·m, à vérifier dans la documentation du constructeur.",
    "associees": [
     "huile",
     "joints"
@@ -1247,9 +1247,9 @@
      "mat": "acier",
      "label": "Bouchons de vidange et de remplissage",
      "explode": [
-      0,
-      290,
-      -480
+      0.0,
+      590.0,
+      -530.0
      ]
     },
     {
@@ -1257,9 +1257,9 @@
      "mat": "joint_metal",
      "label": "Rondelles d'étanchéité",
      "explode": [
-      0,
-      290,
-      -450
+      0.0,
+      590.0,
+      -500.0
      ]
     }
    ]
@@ -1284,7 +1284,7 @@
      "label": "Volant et vilebrequin du moteur thermique",
      "explode": [
       0,
-      -560,
+      -480,
       0
      ]
     }

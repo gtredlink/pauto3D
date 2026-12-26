@@ -217,7 +217,13 @@
    "sous_familles": [
     "Roulement de palier relais seul",
     "Palier relais complet (support et roulement)"
-   ]
+   ],
+   "selon": {
+    "electrique": {
+     "position": "Groupe motopropulseur, transmission droite",
+     "precision": "Roulement à billes étanche dans un support fixé au groupe motopropulseur (arbre long uniquement)"
+    }
+   }
   },
   {
    "id": "joint_spi",
@@ -270,7 +276,18 @@
    "sous_familles": [
     "Joint spi de sortie de boîte côté droit",
     "Joint spi de sortie de boîte côté gauche"
-   ]
+   ],
+   "selon": {
+    "electrique": {
+     "libelle": "Joint spi de sortie de réducteur",
+     "precision": "Bague à lèvre de sortie de réducteur / différentiel, avec lèvre anti-poussière",
+     "conseil": "À remplacer à chaque dépose de transmission ; huiler la lèvre et compléter le niveau d'huile du réducteur.",
+     "sous_familles": [
+      "Joint spi de sortie de réducteur côté droit",
+      "Joint spi de sortie de réducteur côté gauche"
+     ]
+    }
+   }
   },
   {
    "id": "arbre",

@@ -377,7 +377,7 @@
    "qte": "2",
    "position": "Du pack au compartiment avant, puis entre les boîtiers",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Remplacer plutôt que réparer hors procédure du constructeur.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Câble blessé ou connecteur chauffé : le remplacer, ne pas le réparer.",
    "associees": [
     "onduleur",
     "dcdc"

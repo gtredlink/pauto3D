@@ -107,7 +107,7 @@
     {
       "id": "freinage",
       "titre": "Freinage",
-      "resume": "Disques, plaquettes, étriers, tambours, maître-cylindre",
+      "resume": "Disques, plaquettes, étriers, tambours, maître-cylindre, servofrein, ABS et ESP",
       "themes": [
         {
           "id": "freinage_avant",
@@ -218,7 +218,7 @@
     {
       "id": "embrayage",
       "titre": "Embrayage",
-      "resume": "Kit d'embrayage, volant moteur, émetteur et récepteur",
+      "resume": "Kit d'embrayage, volant moteur, émetteur et butée hydraulique",
       "themes": [
         {
           "id": "embrayage",
@@ -233,7 +233,7 @@
     {
       "id": "transmission",
       "titre": "Transmission",
-      "resume": "Cardans, soufflets, joints homocinétiques",
+      "resume": "Cardans et joints homocinétiques, boîtes manuelle, à double embrayage, automatique et à variation continue",
       "themes": [
         {
           "id": "cardan",
@@ -289,11 +289,11 @@
       "themes": [
         {
           "id": "jambe_avant",
-          "titre": "Jambe de force avant (McPherson)"
+          "titre": "Jambe de force avant (MacPherson)"
         },
         {
           "id": "train_avant",
-          "titre": "Train avant (McPherson)"
+          "titre": "Train avant (MacPherson)"
         },
         {
           "id": "suspension_avant_double_triangle",
@@ -629,7 +629,7 @@
     {
       "id": "carrosserie",
       "titre": "Carrosserie et habitacle",
-      "resume": "Rétroviseurs, lève-vitres, vérins de hayon",
+      "resume": "Pare-chocs, ailes, portes, capot, coffre, poste de conduite, sièges",
       "themes": [
         {
           "id": "carrosserie",

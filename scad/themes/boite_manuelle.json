@@ -142,15 +142,15 @@
    "url": "https://www.hondabook.ru/en/Civic/5/transmission/gearbox-s4c/blokiruyuschee-kolco-sinhronizatora-shesternya"
   },
   {
-   "titre": "Manuel d'atelier : jeu minimal de bague 0,6 à 0,8 mm ; capacités 2,6 et 4,2 L ; bouchons 49 Nm",
+   "titre": "Manuel d'atelier : jeu minimal de bague 0,6 à 0,8 mm ; capacités 2,6 et 4,2 L ; bouchons 49 N·m",
    "url": "https://servicemanuals-backend.fly.storage.tigris.dev/manuals/Toyota/Camry/1999/MANUAL_TRANSAXLE.pdf"
   },
   {
-   "titre": "Manuel d'atelier : GL-4 75W-80, 2,40 L, bouchons 39 à 59 Nm",
+   "titre": "Manuel d'atelier : GL-4 75W-80, 2,40 L, bouchons 39 à 59 N·m",
    "url": "https://mazda3.neocities.org/esicont/srvc/html/id0515mb159700.html"
   },
   {
-   "titre": "Manuel d'atelier : GL-4 75W-80, 2,91 L, bouchon 39 à 59 Nm",
+   "titre": "Manuel d'atelier : GL-4 75W-80, 2,91 L, bouchon 39 à 59 N·m",
    "url": "https://mazda3.neocities.org/esicont/srvc/html/id0515a1159700.html"
   }
  ],
@@ -713,7 +713,7 @@
    "precision": "Elle graisse les dentures et les roulements par barbotage, et laisse frotter les bagues de synchroniseur : ni trop glissante, ni trop épaisse. Grade 75W-80 ou 75W-90 selon la boîte. Le pont baigne dans la même huile",
    "qte": "Selon la boîte : par exemple 2,4 L, 2,9 L ou 4,2 L",
    "position": "Carter de boîte ; vidange dessous, remplissage sur le côté",
-   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage au couple du constructeur, par exemple 40 à 60 Nm, selon le filetage et le carter. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
+   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage au couple du constructeur, par exemple 40 à 60 N·m, selon le filetage et le carter. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
    "associees": [
     "boite",
     "joints",

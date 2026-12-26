@@ -106,7 +106,7 @@
    "precision": "Usage unique. Modèle représenté : M14 × 1,5 à embase, six pans de 21",
    "qte": "1 par jambe (2 par véhicule)",
    "position": "Haut de jambe, sur la tige d'amortisseur",
-   "conseil": "Écrou autofreiné à usage unique : toujours le remplacer. Serrer au couple constructeur en tenant la tige par son six pans creux, jamais à la pince sur la partie chromée.",
+   "conseil": "Danger : ne jamais desserrer cet écrou tant que le ressort n'est pas comprimé au compresseur, il retient le ressort. Écrou autofreiné à usage unique : toujours le remplacer. Serrer au couple constructeur en tenant la tige par son six pans creux, jamais à la pince sur la partie chromée.",
    "associees": [
     "coupelle",
     "amortisseur"
@@ -403,7 +403,7 @@
    "precision": "Jambe de force, bitube à gaz le plus souvent. Modèle représenté : tube Ø 50 mm, tige Ø 22 mm, bride 2 vis, patte de biellette, support de flexible",
    "qte": "2 par véhicule (à changer par paire)",
    "position": "Avant gauche (l'avant droit est symétrique : patte de biellette et bride inversées)",
-   "conseil": "Amortisseurs à remplacer par paire sur un même essieu, avec kits de protection et coupelles ; contrôler la géométrie (carrossage, parallélisme) après intervention.",
+   "conseil": "Ressort sous forte compression : le comprimer avec un compresseur adapté avant de démonter la jambe, jamais de clé à chocs sur l'écrou de tige. Amortisseurs à remplacer par paire sur un même essieu, avec kits de protection et coupelles ; contrôler la géométrie (carrossage, parallélisme) après intervention.",
    "associees": [
     "kit_protection",
     "coupelle",

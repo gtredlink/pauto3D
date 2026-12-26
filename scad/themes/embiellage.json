@@ -722,7 +722,7 @@
    "precision": "Serrage couple puis angle, usage unique dans la plupart des cas. Modèle représenté : M14 à rondelle",
    "qte": "1",
    "position": "Nez de vilebrequin",
-   "conseil": "Neuve à chaque démontage ; elle serre ensemble la poulie et le pignon : immobiliser le vilebrequin avec l'outil de calage.",
+   "conseil": "À remplacer quand elle est serrée à l'angle ou quand le constructeur le demande, ce qui est le cas le plus courant ; elle serre ensemble la poulie et le pignon : immobiliser le vilebrequin avec l'outil de calage.",
    "associees": [
     "poulie_damper"
    ],
@@ -741,7 +741,7 @@
   {
    "id": "roue_cible",
    "num": 16,
-   "libelle": "Roue cible de vilebrequin",
+   "libelle": "Roue d'impulsions de vilebrequin (roue cible)",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [

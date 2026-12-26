@@ -277,7 +277,13 @@
      "call": "crb_soupape_ventilation();",
      "mat": "plastique_noir"
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "precision": "Clapet à flotteur sur le dessus du réservoir",
+     "conseil": "Arrêts prématurés au remplissage ou odeur de carburant : contrôler cette soupape."
+    }
+   }
   },
   {
    "id": "canister",
@@ -286,8 +292,7 @@
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [
-    "Canister (essence)",
-    "Absent en diesel"
+    "Canister (essence)"
    ],
    "precision": "Boîtier plastique de charbon actif, dimensionné selon le réservoir, 3 embouts (réservoir, purge vers le moteur, atmosphère)",
    "qte": "1",
@@ -308,6 +313,10 @@
      "call": "crb_canister();",
      "mat": "plastique_noir"
     }
+   ],
+   "motorisations": [
+    "essence",
+    "hybride"
    ]
   },
   {
@@ -344,6 +353,10 @@
      ],
      "label": "Durites de vapeur"
     }
+   ],
+   "motorisations": [
+    "essence",
+    "hybride"
    ]
   },
   {
@@ -411,6 +424,10 @@
      "call": "crb_electrovanne_purge();",
      "mat": "plastique_noir"
     }
+   ],
+   "motorisations": [
+    "essence",
+    "hybride"
    ]
   },
   {

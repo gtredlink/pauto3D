@@ -149,7 +149,7 @@
    "url": "https://vehicleservicepros.com/service-repair/underhood/article/21185874/borgwarner-provides-innovative-friction-technology-for-volkswagens-new-hybrid-dual-clutch-transmission"
   },
   {
-   "titre": "ZF : boîte automatique huit rapports, machine à la place du convertisseur, 160 kW et 450 Nm",
+   "titre": "ZF : boîte automatique huit rapports, machine à la place du convertisseur, 160 kW et 450 N·m",
    "url": "https://www.zf.com/products/en/cars/stories/8hpgen4.html"
   },
   {
@@ -638,7 +638,7 @@
    "num": 4,
    "libelle": "Machine électrique de la cloche : traction et génératrice (non vendue seule en général)",
    "vendable": false,
-   "precision": "Le rotor est fixé sur la cage qui porte les disques lisses des trois embrayages : cage et rotor tournent toujours ensemble. La machine agit donc à l'entrée de la boîte et profite de tous les rapports. Ordre de grandeur : 75 à 160 kW et 250 à 450 Nm sur les rechargeables, sous 300 à 400 V environ. Teintes de repérage : orange = lié au moteur thermique, bleu = lié au rotor, vert = lié à la boîte",
+   "precision": "Le rotor est fixé sur la cage qui porte les disques lisses des trois embrayages : cage et rotor tournent toujours ensemble. La machine agit donc à l'entrée de la boîte et profite de tous les rapports. Ordre de grandeur : 75 à 160 kW et 250 à 450 N·m sur les rechargeables, sous 300 à 400 V environ. Teintes de repérage : orange = lié au moteur thermique, bleu = lié au rotor, vert = lié à la boîte",
    "qte": "1",
    "position": "Dans la cloche, entre le volant et la boîte, sur l'axe du vilebrequin",
    "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Le rotor à aimants attire outils et limaille : extraction avec l'outillage de guidage seulement. Défaut d'isolement : mesurer phase par phase à la masse, câbles débranchés. Le plus souvent, c'est le module ou la boîte complète qui est échangé.",
@@ -966,7 +966,7 @@
    "qte": "1 jeu de 3 phases",
    "position": "Du dessus du module hybride à l'onduleur",
    "canal": "Réseau constructeur seulement",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au voyant « prêt ». Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer ; joint de connecteur propre et intact.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Moteur thermique silencieux ne veut pas dire véhicule arrêté : se fier au témoin READY (prêt). Ne pas permuter les phases ; remplacer un câble blessé, ne pas le réparer ; joint de connecteur propre et intact.",
    "associees": [
     "machine",
     "capteur_position"

@@ -242,7 +242,7 @@
     "Capot plastique (borne compacte)",
     "Façade avec fenêtre de lecteur de badge et voyants"
    ],
-   "precision": "Façade acier peinte avec fenêtre du lecteur de badge et un voyant par point ; IP55 et IK10 sur de nombreux modèles. Modèle représenté : 4 vis ; fixation et joint réels : à vérifier dans la documentation du fabricant",
+   "precision": "Façade acier peinte avec fenêtre du lecteur de badge et un voyant par point ; IP55 et IK10 sur de nombreux modèles. Modèle représenté : 4 vis ; fixation et joint propres à chaque fabricant",
    "qte": "1",
    "position": "Face avant de la tête",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
@@ -396,7 +396,7 @@
     "Modem 4G, Wi-Fi, Ethernet",
     "Licence de gestion de charge"
    ],
-   "precision": "Pilote IEC 61851-1 des deux points (CP, PP), interface de détection 6 mA DC, gestion de charge statique ou dynamique (jusqu'à 200 bornes en maître / esclave sur certaines gammes), supervision OCPP 1.6 (2.0.1 annoncé), 4G avec carte SIM, Wi-Fi, Ethernet. Découpage en cartes : à vérifier dans la documentation du fabricant",
+   "precision": "Pilote IEC 61851-1 des deux points (CP, PP), interface de détection 6 mA DC, gestion de charge statique ou dynamique (jusqu'à 200 bornes en maître / esclave sur certaines gammes), supervision OCPP 1.6 (2.0.1 annoncé), 4G avec carte SIM, Wi-Fi, Ethernet. Une ou plusieurs cartes selon le fabricant",
    "qte": "1",
    "position": "Haut de la platine",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
@@ -1028,7 +1028,7 @@
    "num": 17,
    "libelle": "Câble d'alimentation de la borne (contexte)",
    "vendable": false,
-   "precision": "5G, section selon la note de calcul (10 mm² cité pour 22 kW par point, jusqu'à 50 mm² admis au bornier) ; une ligne commune ou une par point ; remonte du fourreau par le pied",
+   "precision": "5G, section selon la note de calcul (10 mm² au minimum pour 22 kW par point, jusqu'à 50 mm² admis au bornier) ; une ligne commune ou une par point ; remonte du fourreau par le pied",
    "position": "Du tableau à la borne, en fourreau",
    "explode": [
     0,
@@ -1090,7 +1090,7 @@
    "num": 19,
    "libelle": "Butées ou potelets anti-collision (contexte)",
    "vendable": false,
-   "precision": "Proposés par un distributeur de travaux publics ; usage à vérifier dans la notice du pied",
+   "precision": "Protègent la borne des chocs de véhicules en manœuvre ; à poser selon la notice du pied",
    "position": "Devant la borne, de part et d'autre",
    "explode": [
     0,

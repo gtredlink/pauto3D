@@ -386,7 +386,7 @@
    "precision": "Forme et épaisseur propres à l'étrier. Modèle représenté : 146 mm de large, 16,4 mm d'épaisseur hors cale antibruit, préparé pour témoin d'usure",
    "qte": "1 jeu (4 plaquettes) par essieu",
    "position": "Essieu avant",
-   "conseil": "Toujours par essieu, avec contrôle des disques. Nettoyer les appuis du support, repousser le piston, puis roder sans freinage appuyé sur les premières centaines de kilomètres.",
+   "conseil": "Toujours par essieu, avec contrôle des disques. Nettoyer les appuis du support, repousser le piston. Avant de rouler, pomper à la pédale jusqu'à ce qu'elle redevienne ferme : sinon le premier coup de frein va au plancher. Contrôler le niveau du liquide, puis roder sans freinage appuyé sur les premières centaines de kilomètres.",
    "associees": [
     "disque",
     "temoin_usure",

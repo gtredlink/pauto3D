@@ -2127,13 +2127,13 @@
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Lampe à ampoule (6 à 24 V)",
-    "Testeur à DEL à faible courant",
+    "Testeur à LED à faible courant",
     "Testeur de circuit alimenté, avec injection de tension"
    ],
    "precision": "Contrôle rapide de la présence d'un positif ou d'une masse : la pince va à la masse, la pointe touche le point à vérifier et l'ampoule s'allume. L'ampoule tire de l'ordre de 0,1 à 0,3 A : elle charge vraiment le circuit et révèle un mauvais contact qu'un multimètre peut laisser passer",
    "qte": "1 par technicien",
    "position": "Fusibles, relais, faisceaux de 12 V",
-   "conseil": "Réserver l'ampoule aux circuits de puissance simples : son courant peut endommager la sortie d'un calculateur, à contrôler plutôt au multimètre ou au testeur à DEL. Jamais sur un circuit d'airbag ou de prétensionneur (risque de déclenchement), ni sur la haute tension.",
+   "conseil": "Réserver l'ampoule aux circuits de puissance simples : son courant peut endommager la sortie d'un calculateur, à contrôler plutôt au multimètre ou au testeur à LED. Jamais sur un circuit d'airbag ou de prétensionneur (risque de déclenchement), ni sur la haute tension.",
    "associees": [
     "multimetre"
    ],
@@ -2252,7 +2252,7 @@
     "Sonde à double caméra (avant et côté)",
     "Sonde à tête orientable"
    ],
-   "precision": "Caméra au bout d'une sonde semi-rigide, éclairée par des DEL réglables. Diamètre de tête courant de 4 à 9 mm : 8,5 mm pour l'usage général, 5,5 mm environ pour les passages étroits comme certains puits d'injecteur. L'écran représenté montre une calotte de piston vue par le puits de bougie, avec ses quatre dégagements de soupapes. Miroir, crochet et aimant se fixent sur la tête",
+   "precision": "Caméra au bout d'une sonde semi-rigide, éclairée par des LED réglables. Diamètre de tête courant de 4 à 9 mm : 8,5 mm pour l'usage général, 5,5 mm environ pour les passages étroits comme certains puits d'injecteur. L'écran représenté montre une calotte de piston vue par le puits de bougie, avec ses quatre dégagements de soupapes. Miroir, crochet et aimant se fixent sur la tête",
    "qte": "1 par atelier",
    "position": "Puits de bougie ou d'injecteur, admission, corps creux de carrosserie",
    "conseil": "Moteur froid et arrêté, clé retirée : ne jamais faire tourner le moteur avec la sonde dans un cylindre. Vérifier que la tête et l'accessoire passent avant d'insérer, ne pas forcer ni plier court la sonde. Seule la sonde résiste aux liquides, pas l'appareil.",

@@ -160,7 +160,7 @@
    "precision": "Ruban souple enroulé (ressort spiral) qui relie l'airbag, l'avertisseur et les commandes au volant au faisceau tout en laissant tourner le volant ; modèle représenté : contacteur tournant derrière le volant, index de centrage",
    "qte": "1",
    "position": "Sous le volant, devant le support de commodos",
-   "conseil": "Symptômes : voyant d'airbag, avertisseur ou commandes au volant inopérants, après une intervention ou en braquant. Procédure : roues droites ; couper le contact, débrancher la batterie et attendre le délai du constructeur (de 1 à plusieurs minutes, condensateur de réserve) avant de déposer le coussin d'airbag ; stocker le coussin face vers le haut. Ne jamais tourner un contacteur déposé : le neuf est livré centré et bloqué par un ergot, à ne retirer qu'après repose du volant. Rebrancher la batterie sans personne devant le volant, puis effacer les défauts et recalibrer l'angle de braquage si le constructeur le demande.",
+   "conseil": "Symptômes : voyant d'airbag, avertisseur ou commandes au volant inopérants, après une intervention ou en braquant. Procédure : roues droites ; couper le contact, débrancher la batterie et attendre le délai du constructeur (de 10 secondes à plusieurs minutes selon le véhicule ; sans consigne du constructeur, au moins 10 minutes : le calculateur garde une réserve d'énergie) avant de déposer le coussin d'airbag ; stocker le coussin face vers le haut. Ne jamais tourner un contacteur déposé : le neuf est livré centré et bloqué par un ergot, à ne retirer qu'après repose du volant. Rebrancher la batterie sans personne devant le volant, puis effacer les défauts et recalibrer l'angle de braquage si le constructeur le demande.",
    "associees": [
     "commodo_eclairage",
     "avertisseur"
