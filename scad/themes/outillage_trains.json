@@ -866,7 +866,7 @@
     "Compresseur mural ou sur pied",
     "Compresseur hydraulique"
    ],
-   "precision": "Comprime le ressort pour libérer la coupelle avant d'ôter l'écrou de tige. Deux compresseurs face à face, à 180°, prennent le même nombre de spires, les plus écartées possible. Tourner la vis rapproche les griffes ; la tête appuie sur la rondelle de butée. Le ressort est assez comprimé quand il a du jeu dans sa coupelle, avant que les spires se touchent. Charge admise : celle de l'outil, 900 kg environ pour un modèle courant, davantage pour une station d'atelier",
+   "precision": "Comprime le ressort pour libérer la coupelle avant d'ôter l'écrou de tige. Deux compresseurs face à face, à 180°, prennent le même nombre de spires, les plus écartées possible. Tourner la vis rapproche les griffes ; la tête appuie sur la rondelle de butée. Le ressort est assez comprimé quand il a du jeu dans sa coupelle, avant que les spires se touchent. Charge admise : celle de l'outil, de 550 à 900 kg environ selon le modèle, davantage pour une station d'atelier",
    "qte": "1 jeu de 2",
    "position": "Sur le ressort, jambe de force déposée",
    "conseil": "Danger mortel : un ressort comprimé qui s'échappe part comme un projectile. Jamais de clé à chocs. Griffes bien assises et goupilles en place ; serrer par quelques tours, un côté puis l'autre. Rester hors de l'axe du ressort, lunettes portées. Ne pas dévisser l'écrou de tige tant que le ressort pousse encore. Filetage graissé, outil fêlé ou tordu au rebut. Détendre aussi lentement qu'on a comprimé.",
@@ -1365,7 +1365,7 @@
    "precision": "Sépare le joint homocinétique de l'arbre, pour changer un soufflet. Les mors serrent la gorge de l'arbre ; l'écrou de transmission, vissé sur l'embout fileté du joint, s'appuie sur l'anneau et tire le joint. Le jonc d'arrêt se referme dans les cannelures et le joint sort",
    "qte": "1 par atelier",
    "position": "Sur l'arbre de transmission, soufflet reculé",
-   "conseil": "Au moins 5 mm de filetage doivent dépasser de l'anneau avant de serrer. Si le joint est tenu par un circlip à œillets, l'ouvrir à la pince pendant l'extraction. Vérifier que le joint n'est pas d'un type qui se démonte autrement. Jonc d'arrêt, colliers et graisse neufs au remontage ; enfoncer le joint jusqu'au déclic, puis tirer dessus pour contrôler.",
+   "conseil": "Au moins 5 mm de l'embout fileté doivent entrer dans l'anneau avant de serrer. Si le joint est tenu par un circlip à œillets, l'ouvrir à la pince pendant l'extraction. Vérifier que le joint n'est pas d'un type qui se démonte autrement. Jonc d'arrêt, colliers et graisse neufs au remontage ; enfoncer le joint jusqu'au déclic, puis tirer dessus pour contrôler.",
    "associees": [
     "pousse_cardan"
    ],

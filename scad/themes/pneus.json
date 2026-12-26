@@ -698,7 +698,7 @@
    "vendable": false,
    "precision": "La tringle (fils d'acier enroulés et gommés) ancre la carcasse, retournée autour d'elle, et serre le talon sur le siège de la jante ; le bourrage, profilé de gomme dure posé sur la tringle, raidit le bas du flanc ; le talon assure l'étanchéité d'un pneu sans chambre",
    "position": "Bord intérieur du pneu, sur le siège de la jante",
-   "conseil": "Au montage : lubrifier les talons avec une pâte de montage, ne pas dépasser la pression de talonnage prescrite, contrôler la ligne de centrage. Talon abîmé par le démonte-pneu : pneu à remplacer.",
+   "conseil": "Au montage : lubrifier les talons avec une pâte de montage, ne pas dépasser la pression de talonnage prescrite, contrôler la ligne de centrage. Pendant le gonflage, ne jamais se placer face à la roue ni au-dessus d'elle : rester à distance. Talon abîmé par le démonte-pneu : pneu à remplacer.",
    "associees": [
     "carcasse",
     "gomme_interieure"

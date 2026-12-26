@@ -1034,7 +1034,7 @@
     "Coffret avec sifflet de recherche du point mort haut",
     "Adaptateurs M10, M12, M14, M18 et diesel"
    ],
-   "precision": "Envoie de l'air comprimé dans le cylindre arrêté au point mort haut, soupapes fermées. Le premier manomètre montre la pression réglée, le second celle que le cylindre retient après l'étrangleur : l'écart est la fuite. Exemple représenté : 100 % puis 80 %, soit 20 % de fuite. Repère courant : moins de 20 % sur un moteur en bon état. Comparer surtout les cylindres entre eux",
+   "precision": "Envoie de l'air comprimé dans le cylindre arrêté au point mort haut, soupapes fermées. Le premier manomètre montre la pression réglée, le second celle que le cylindre retient après l'étrangleur : l'écart est la fuite. Exemple représenté : 100 % puis 80 %, soit 20 % de fuite. Repères courants : 5 à 10 % sur un moteur en bon état, 10 à 20 % sur un moteur usé qui tourne encore bien, réparation à prévoir au-delà de 20 %. Comparer surtout les cylindres entre eux",
    "qte": "1 par atelier",
    "position": "Entre le réseau d'air et le puits de bougie",
    "conseil": "Moteur chaud, piston exactement au point mort haut en fin de compression, vilebrequin tenu : l'air peut le faire tourner, garder les mains loin des courroies. Écouter ensuite : échappement, soupape d'échappement ; admission, soupape d'admission ; bouchon ou jauge d'huile, segments ou cylindre ; bulles dans le vase d'expansion, joint de culasse ou fissure. Un léger souffle au carter est normal. L'adaptateur ne doit pas contenir de clapet : prendre ceux du testeur, pas ceux du compressiomètre.",
