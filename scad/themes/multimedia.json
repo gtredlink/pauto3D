@@ -4,19 +4,19 @@
  "scad": "multimedia.scad",
  "camera": [
   -0.8,
-  -0.55,
-  0.5
+  -0.5,
+  0.36
  ],
  "materiaux": {
   "multimedia_contexte": {
    "color": [
-    0.42,
-    0.45,
-    0.5
+    0.72,
+    0.75,
+    0.79
    ],
-   "metalness": 0.2,
+   "metalness": 0,
    "roughness": 0.6,
-   "opacity": 0.22
+   "opacity": 0.16
   },
   "multimedia_carte": {
    "color": [
@@ -56,18 +56,18 @@
   },
   "multimedia_gaine": {
    "color": [
-    0.045,
-    0.045,
-    0.05
+    0.09,
+    0.09,
+    0.1
    ],
    "metalness": 0,
    "roughness": 0.75
   },
   "multimedia_coque": {
    "color": [
-    0.11,
-    0.11,
-    0.12
+    0.2,
+    0.205,
+    0.225
    ],
    "metalness": 0,
    "roughness": 0.55
@@ -92,8 +92,8 @@
   },
   "multimedia_image": {
    "color": [
-    0.45,
-    0.8,
+    0.92,
+    0.95,
     1.0
    ],
    "metalness": 0,
@@ -180,6 +180,79 @@
    ],
    "metalness": 0,
    "roughness": 0.5
+  },
+  "multimedia_tole": {
+   "color": [
+    0.78,
+    0.8,
+    0.84
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.38
+  },
+  "multimedia_cadre": {
+   "color": [
+    0.5,
+    0.53,
+    0.58
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "multimedia_satin": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.8,
+   "roughness": 0.32
+  },
+  "multimedia_plan": {
+   "color": [
+    0.13,
+    0.2,
+    0.27
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "multimedia_tuile": {
+   "color": [
+    0.13,
+    0.15,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "multimedia_route": {
+   "color": [
+    0.36,
+    0.46,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "multimedia_bleu": {
+   "color": [
+    0.15,
+    0.5,
+    1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "multimedia_vert": {
+   "color": [
+    0.12,
+    0.78,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.45
   }
  },
  "sources": [
@@ -223,9 +296,9 @@
     "ecran_tactile"
    ],
    "explode": [
-    -104.6,
+    -85.6,
     0,
-    34.0
+    27.8
    ],
    "geo": [
     {
@@ -233,9 +306,9 @@
      "mat": "multimedia_coque",
      "label": "Boîtier",
      "explode": [
-      -110.0,
-      0.0,
-      36.0
+      -85.6,
+      0,
+      27.8
      ]
     },
     {
@@ -243,9 +316,9 @@
      "mat": "multimedia_carte",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -235.0,
-      0.0,
-      76.0
+      -152.2,
+      0,
+      49.4
      ]
     },
     {
@@ -253,9 +326,9 @@
      "mat": "multimedia_embase",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -235.0,
-      0.0,
-      76.0
+      -152.2,
+      0,
+      49.4
      ]
     },
     {
@@ -263,9 +336,9 @@
      "mat": "multimedia_composant",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -235.0,
-      0.0,
-      76.0
+      -152.2,
+      0,
+      49.4
      ]
     },
     {
@@ -273,9 +346,9 @@
      "mat": "multimedia_dalle",
      "label": "Dalle d'affichage",
      "explode": [
-      -280.0,
-      0.0,
-      91.0
+      -209.2,
+      0,
+      68.0
      ]
     },
     {
@@ -283,9 +356,23 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -280.0,
-      0.0,
-      91.0
+      -209.2,
+      0,
+      68.0
+     ],
+     "motorisations": [
+      "essence",
+      "diesel"
+     ]
+    },
+    {
+     "call": "mm_comb_aiguilles();",
+     "mat": "multimedia_aiguille",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -209.2,
+      0,
+      68.0
      ],
      "motorisations": [
       "essence",
@@ -297,9 +384,37 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -280.0,
-      0.0,
-      91.0
+      -209.2,
+      0,
+      68.0
+     ],
+     "motorisations": [
+      "hybride",
+      "electrique"
+     ]
+    },
+    {
+     "call": "mm_comb_aiguilles_ve();",
+     "mat": "multimedia_aiguille",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -209.2,
+      0,
+      68.0
+     ],
+     "motorisations": [
+      "hybride",
+      "electrique"
+     ]
+    },
+    {
+     "call": "mm_comb_vert_ve();",
+     "mat": "multimedia_vert",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -209.2,
+      0,
+      68.0
      ],
      "motorisations": [
       "hybride",
@@ -311,9 +426,9 @@
      "mat": "multimedia_brillant",
      "label": "Cadre et vitre",
      "explode": [
-      -345.0,
-      0.0,
-      112.0
+      -266.3,
+      0,
+      86.5
      ]
     },
     {
@@ -321,9 +436,9 @@
      "mat": "multimedia_vitre",
      "label": "Cadre et vitre",
      "explode": [
-      -410.0,
-      0.0,
-      133.0
+      -266.3,
+      0,
+      86.5
      ]
     },
     {
@@ -331,9 +446,19 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -145.0,
-      0.0,
-      47.0
+      -313.8,
+      0,
+      102.0
+     ]
+    },
+    {
+     "call": "mm_comb_enjoliveur();",
+     "mat": "multimedia_satin",
+     "label": "Enjoliveur clipsé",
+     "explode": [
+      -366.1,
+      0,
+      119.0
      ]
     },
     {
@@ -341,9 +466,9 @@
      "mat": "multimedia_coque",
      "label": "Variante B — combiné à aiguilles",
      "explode": [
-      -330,
-      40,
-      -190
+      0,
+      830,
+      -120
      ],
      "variante": true,
      "motorisations": [
@@ -356,9 +481,9 @@
      "mat": "multimedia_blanc",
      "label": "Variante B — combiné à aiguilles",
      "explode": [
-      -330,
-      40,
-      -190
+      0,
+      830,
+      -120
      ],
      "variante": true,
      "motorisations": [
@@ -371,9 +496,9 @@
      "mat": "multimedia_aiguille",
      "label": "Variante B — combiné à aiguilles",
      "explode": [
-      -330,
-      40,
-      -190
+      0,
+      830,
+      -120
      ],
      "variante": true,
      "motorisations": [
@@ -420,9 +545,9 @@
     "connecteurs"
    ],
    "explode": [
-    -68.5,
+    -97.8,
     0,
-    124.6
+    20.8
    ],
    "geo": [
     {
@@ -430,9 +555,9 @@
      "mat": "multimedia_coque",
      "label": "Coque arrière",
      "explode": [
-      -68.0,
-      0.0,
-      185.0
+      -97.8,
+      0,
+      20.8
      ]
     },
     {
@@ -440,9 +565,9 @@
      "mat": "multimedia_carte",
      "label": "Carte de commande (non vendue seule)",
      "explode": [
-      -155.0,
-      0.0,
-      204.0
+      -144.7,
+      0,
+      30.8
      ]
     },
     {
@@ -450,9 +575,9 @@
      "mat": "multimedia_embase",
      "label": "Carte de commande (non vendue seule)",
      "explode": [
-      -155.0,
-      0.0,
-      204.0
+      -144.7,
+      0,
+      30.8
      ]
     },
     {
@@ -460,9 +585,49 @@
      "mat": "multimedia_dalle",
      "label": "Dalle d'affichage",
      "explode": [
-      -200.0,
-      0.0,
-      214.0
+      -185.8,
+      0,
+      39.5
+     ]
+    },
+    {
+     "call": "mm_ecran_plan();",
+     "mat": "multimedia_plan",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -185.8,
+      0,
+      39.5
+     ]
+    },
+    {
+     "call": "mm_ecran_tuiles();",
+     "mat": "multimedia_tuile",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -185.8,
+      0,
+      39.5
+     ]
+    },
+    {
+     "call": "mm_ecran_routes();",
+     "mat": "multimedia_route",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -185.8,
+      0,
+      39.5
+     ]
+    },
+    {
+     "call": "mm_ecran_trajet();",
+     "mat": "multimedia_bleu",
+     "label": "Dalle d'affichage",
+     "explode": [
+      -185.8,
+      0,
+      39.5
      ]
     },
     {
@@ -470,9 +635,9 @@
      "mat": "multimedia_image",
      "label": "Dalle d'affichage",
      "explode": [
-      -200.0,
-      0.0,
-      214.0
+      -185.8,
+      0,
+      39.5
      ]
     },
     {
@@ -480,29 +645,39 @@
      "mat": "multimedia_vitre",
      "label": "Vitre tactile",
      "explode": [
-      -255.0,
-      0.0,
-      226.0
+      -232.8,
+      0,
+      49.5
      ]
     },
     {
      "call": "mm_ecran_pied();",
      "mat": "acier_noir",
-     "label": "Support et vis",
+     "label": "Support",
      "explode": [
+      -53.8,
       0,
-      0,
-      50
+      11.4
      ]
     },
     {
      "call": "mm_ecran_vis();",
      "mat": "acier",
-     "label": "Support et vis",
+     "label": "Vis du support",
      "explode": [
+      -140,
       0,
+      0
+     ]
+    },
+    {
+     "call": "mm_ecran_enjoliveur();",
+     "mat": "multimedia_satin",
+     "label": "Bandeau clipsé, devant les vis",
+     "explode": [
+      -170,
       0,
-      85
+      0
      ]
     }
    ]
@@ -529,9 +704,9 @@
     "prise_usb"
    ],
    "explode": [
-    -470,
-    -190,
-    -20
+    -355,
+    0,
+    0
    ],
    "geo": [
     {
@@ -539,9 +714,19 @@
      "mat": "acier",
      "label": "Bac",
      "explode": [
-      -470,
-      -190,
-      -20
+      -355,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_mm_facade();",
+     "mat": "multimedia_coque",
+     "label": "Bac",
+     "explode": [
+      -355,
+      0,
+      0
      ]
     },
     {
@@ -549,9 +734,9 @@
      "mat": "multimedia_carte",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470.0,
-      -190.0,
-      85.0
+      -355,
+      0,
+      75
      ]
     },
     {
@@ -559,9 +744,9 @@
      "mat": "multimedia_embase",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470.0,
-      -190.0,
-      85.0
+      -355,
+      0,
+      75
      ]
     },
     {
@@ -569,9 +754,9 @@
      "mat": "multimedia_composant",
      "label": "Carte électronique (non vendue seule)",
      "explode": [
-      -470.0,
-      -190.0,
-      85.0
+      -355,
+      0,
+      75
      ]
     },
     {
@@ -579,9 +764,9 @@
      "mat": "alu_fonderie",
      "label": "Dissipateur",
      "explode": [
-      -470.0,
-      -190.0,
-      135.0
+      -355,
+      0,
+      75
      ]
     },
     {
@@ -589,9 +774,9 @@
      "mat": "acier",
      "label": "Capot et vis",
      "explode": [
-      -470.0,
-      -190.0,
-      165.0
+      -355,
+      0,
+      130
      ]
     },
     {
@@ -599,9 +784,9 @@
      "mat": "acier_noir",
      "label": "Capot et vis",
      "explode": [
-      -470.0,
-      -190.0,
-      200.0
+      -355,
+      0,
+      155
      ]
     },
     {
@@ -609,9 +794,19 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -530,
-      -190,
-      -20
+      -415,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_mm_enjoliveur();",
+     "mat": "multimedia_satin",
+     "label": "Enjoliveur clipsé, devant les vis",
+     "explode": [
+      -440,
+      0,
+      0
      ]
     }
    ]
@@ -637,9 +832,9 @@
     "calculateur_multimedia"
    ],
    "explode": [
-    -330,
-    -140,
-    -20
+    -230,
+    0,
+    0
    ],
    "geo": [
     {
@@ -647,9 +842,9 @@
      "mat": "multimedia_coque",
      "label": "Boîtier",
      "explode": [
-      -330,
-      -140,
-      -20
+      -230,
+      0,
+      0
      ]
     },
     {
@@ -657,9 +852,9 @@
      "mat": "multimedia_embase",
      "label": "Boîtier",
      "explode": [
-      -330,
-      -140,
-      -20
+      -230,
+      0,
+      0
      ]
     },
     {
@@ -667,9 +862,9 @@
      "mat": "multimedia_batterie",
      "label": "Batterie de secours",
      "explode": [
-      -375,
-      -140,
-      -20
+      -280,
+      0,
+      0
      ]
     },
     {
@@ -677,9 +872,9 @@
      "mat": "multimedia_coque",
      "label": "Trappe de batterie",
      "explode": [
-      -415,
-      -140,
-      -20
+      -325,
+      0,
+      0
      ]
     },
     {
@@ -687,9 +882,9 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -360,
-      -140,
-      -20
+      -365,
+      0,
+      0
      ]
     },
     {
@@ -699,7 +894,7 @@
      "explode": [
       0,
       0,
-      -75
+      -45
      ]
     }
    ]
@@ -716,7 +911,7 @@
     "Antenne dans la vitre, avec amplificateur",
     "Antenne de navigation seule"
    ],
-   "precision": "Un seul boîtier pour plusieurs réseaux : pastille céramique pour la position par satellite, circuits pour le téléphone et la radio ; modèle représenté : antenne en aileron à trois prises. Variante B : antenne fouet",
+   "precision": "Un seul boîtier pour plusieurs réseaux : pastille céramique pour la position par satellite, circuits pour le téléphone et la radio ; modèle représenté : antenne en aileron à trois prises, dessinée une fois et demie plus grande que les autres pièces. Variante B : antenne fouet",
    "qte": "1",
    "position": "Pavillon, à l'arrière",
    "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Serrage : ordre de grandeur 10 N·m, sans dépasser 13 N·m ; la valeur du constructeur fait foi. Contrôler l'écrasement du joint après serrage. Mauvaise réception ou position perdue : contrôler d'abord les prises sous le pavillon et la masse.",
@@ -728,97 +923,97 @@
    "explode": [
     0,
     0,
-    60
+    105
    ],
    "geo": [
     {
-     "call": "mm_ant_socle();",
+     "call": "mm_zt() mm_ant_socle();",
      "mat": "multimedia_coque",
      "label": "Socle et circuits d'antenne",
      "explode": [
       0,
       0,
-      60
+      105
      ]
     },
     {
-     "call": "mm_ant_circuits();",
+     "call": "mm_zt() mm_ant_circuits();",
      "mat": "multimedia_carte",
      "label": "Socle et circuits d'antenne",
      "explode": [
       0,
       0,
-      95
+      140
      ]
     },
     {
-     "call": "mm_ant_pastilles();",
+     "call": "mm_zt() mm_ant_pastilles();",
      "mat": "multimedia_ceram",
      "label": "Socle et circuits d'antenne",
      "explode": [
       0,
       0,
-      112
+      157
      ]
     },
     {
-     "call": "mm_ant_cordons();",
+     "call": "mm_zt() mm_ant_cordons();",
      "mat": "multimedia_gaine",
      "label": "Cordons et prises coaxiales",
      "explode": [
       0,
       0,
-      -45
+      105
      ]
     },
     {
-     "call": "mm_ant_embases();",
+     "call": "mm_zt() mm_ant_embases();",
      "mat": "multimedia_fiche_a",
      "label": "Cordons et prises coaxiales",
      "explode": [
       0,
       0,
-      -45
+      105
      ]
     },
     {
-     "call": "mm_ant_dome();",
+     "call": "mm_zt() mm_ant_dome();",
      "mat": "multimedia_coque",
      "label": "Dôme",
      "explode": [
       0,
       0,
-      150
+      210
      ]
     },
     {
-     "call": "mm_ant_joint();",
+     "call": "mm_zt() mm_ant_joint();",
      "mat": "caoutchouc",
      "label": "Joint d'embase",
      "explode": [
       0,
       0,
-      25
+      28
      ]
     },
     {
-     "call": "mm_ant_ecrou();",
+     "call": "mm_zt() mm_ant_ecrou();",
      "mat": "acier",
      "label": "Écrou, sous le pavillon",
      "explode": [
       0,
       0,
-      -95
+      -77
      ]
     },
     {
-     "call": "mm_ant_fouet();",
+     "call": "mm_zt() mm_ant_fouet();",
      "mat": "multimedia_coque",
      "label": "Variante B — antenne fouet (radio)",
      "explode": [
-      300,
-      0,
-      60
+      -84,
+      -231,
+      -182
      ],
      "variante": true
     }
@@ -846,7 +1041,7 @@
    ],
    "explode": [
     0,
-    -110,
+    -80,
     0
    ],
    "geo": [
@@ -856,7 +1051,7 @@
      "label": "Haut-parleur de porte, côté gauche",
      "explode": [
       0,
-      -110,
+      -65,
       0
      ]
     },
@@ -866,7 +1061,7 @@
      "label": "Haut-parleur de porte, côté droit",
      "explode": [
       0,
-      110,
+      65,
       0
      ]
     },
@@ -876,7 +1071,7 @@
      "label": "Haut-parleur de porte, côté gauche",
      "explode": [
       0,
-      -70,
+      -65,
       0
      ]
     },
@@ -886,7 +1081,7 @@
      "label": "Haut-parleur de porte, côté droit",
      "explode": [
       0,
-      70,
+      65,
       0
      ]
     },
@@ -896,7 +1091,7 @@
      "label": "Haut-parleur de porte, côté gauche",
      "explode": [
       0,
-      -110,
+      -65,
       0
      ]
     },
@@ -906,7 +1101,7 @@
      "label": "Haut-parleur de porte, côté droit",
      "explode": [
       0,
-      110,
+      65,
       0
      ]
     },
@@ -916,7 +1111,7 @@
      "label": "Membrane et suspension (non vendues seules), côté gauche",
      "explode": [
       0,
-      -150,
+      -100,
       0
      ]
     },
@@ -926,7 +1121,7 @@
      "label": "Membrane et suspension (non vendues seules), côté droit",
      "explode": [
       0,
-      150,
+      100,
       0
      ]
     },
@@ -936,7 +1131,7 @@
      "label": "Membrane et suspension (non vendues seules), côté gauche",
      "explode": [
       0,
-      -150,
+      -100,
       0
      ]
     },
@@ -946,7 +1141,7 @@
      "label": "Membrane et suspension (non vendues seules), côté droit",
      "explode": [
       0,
-      150,
+      100,
       0
      ]
     },
@@ -956,7 +1151,7 @@
      "label": "Vis, côté gauche",
      "explode": [
       0,
-      -190,
+      -130,
       0
      ]
     },
@@ -966,7 +1161,27 @@
      "label": "Vis, côté droit",
      "explode": [
       0,
-      190,
+      130,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(1) mm_hp_grille();",
+     "mat": "multimedia_satin",
+     "label": "Grille clipsée, côté gauche",
+     "explode": [
+      0,
+      -160,
+      0
+     ]
+    },
+    {
+     "call": "mm_cote(-1) mm_hp_grille();",
+     "mat": "multimedia_satin",
+     "label": "Grille clipsée, côté droit",
+     "explode": [
+      0,
+      160,
       0
      ]
     },
@@ -976,7 +1191,7 @@
      "label": "Haut-parleur d'aigus, côté gauche",
      "explode": [
       0,
-      -75,
+      -70,
       0
      ]
     },
@@ -986,7 +1201,7 @@
      "label": "Haut-parleur d'aigus, côté droit",
      "explode": [
       0,
-      75,
+      70,
       0
      ]
     },
@@ -996,7 +1211,7 @@
      "label": "Haut-parleur d'aigus, côté gauche",
      "explode": [
       0,
-      -75,
+      -70,
       0
      ]
     },
@@ -1006,7 +1221,7 @@
      "label": "Haut-parleur d'aigus, côté droit",
      "explode": [
       0,
-      75,
+      70,
       0
      ]
     },
@@ -1016,7 +1231,7 @@
      "label": "Haut-parleur d'aigus, côté gauche",
      "explode": [
       0,
-      -75,
+      -70,
       0
      ]
     },
@@ -1026,7 +1241,7 @@
      "label": "Haut-parleur d'aigus, côté droit",
      "explode": [
       0,
-      75,
+      70,
       0
      ]
     }
@@ -1051,9 +1266,9 @@
     "calculateur_multimedia"
    ],
    "explode": [
-    -55,
     0,
-    -70
+    0,
+    -45
    ],
    "geo": [
     {
@@ -1061,9 +1276,9 @@
      "mat": "multimedia_coque",
      "label": "Microphone",
      "explode": [
-      -55,
       0,
-      -70
+      0,
+      -45
      ]
     },
     {
@@ -1071,9 +1286,9 @@
      "mat": "multimedia_embase",
      "label": "Microphone",
      "explode": [
-      -55,
       0,
-      -70
+      0,
+      -45
      ]
     },
     {
@@ -1083,7 +1298,7 @@
      "explode": [
       0,
       0,
-      -125
+      -95
      ]
     },
     {
@@ -1093,7 +1308,7 @@
      "explode": [
       0,
       0,
-      -170
+      -150
      ]
     }
    ]
@@ -1118,9 +1333,9 @@
     "connecteurs"
    ],
    "explode": [
-    -60,
-    140,
-    45
+    -88.0,
+    0,
+    66.0
    ],
    "geo": [
     {
@@ -1128,9 +1343,9 @@
      "mat": "multimedia_coque",
      "label": "Module",
      "explode": [
-      -60,
-      140,
-      45
+      -88.0,
+      0,
+      66.0
      ]
     },
     {
@@ -1138,9 +1353,9 @@
      "mat": "multimedia_blanc",
      "label": "Module",
      "explode": [
-      -60,
-      140,
-      45
+      -88.0,
+      0,
+      66.0
      ]
     },
     {
@@ -1148,9 +1363,9 @@
      "mat": "multimedia_embase",
      "label": "Module",
      "explode": [
-      -60,
-      140,
-      45
+      -88.0,
+      0,
+      66.0
      ]
     }
    ]
@@ -1166,7 +1381,7 @@
     "Caméra dans la poignée ou le logo",
     "Caméra de système à vision périphérique"
    ],
-   "precision": "Caméra grand angle étanche, inclinée vers le sol ; modèle représenté : caméra fixée au hayon, au-dessus de la plaque",
+   "precision": "Caméra grand angle étanche, inclinée vers le sol ; modèle représenté : caméra vissée sur le hayon, au-dessus de la plaque, dessinée deux fois plus grande que les autres pièces",
    "qte": "1",
    "position": "Hayon, poignée ou bandeau de plaque",
    "conseil": "Image absente : lire les défauts, vérifier la version du logiciel, puis les broches desserrées ou tordues dans les connecteurs de la caméra et du hayon. Après dépose, remplacement ou réparation du hayon : vérifier les lignes de guidage ; si elles sont décalées, calibrer avec l'outil de diagnostic. Calibrage obligatoire sur certains véhicules à vision périphérique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
@@ -1176,7 +1391,7 @@
     "connecteurs"
    ],
    "explode": [
-    -90,
+    -75,
     0,
     0
    ],
@@ -1186,7 +1401,7 @@
      "mat": "multimedia_coque",
      "label": "Caméra",
      "explode": [
-      -90,
+      -75,
       0,
       0
      ]
@@ -1196,7 +1411,7 @@
      "mat": "multimedia_brillant",
      "label": "Caméra",
      "explode": [
-      -90,
+      -75,
       0,
       0
      ]
@@ -1206,17 +1421,17 @@
      "mat": "multimedia_embase",
      "label": "Caméra",
      "explode": [
-      -90,
+      -75,
       0,
       0
      ]
     },
     {
      "call": "mm_camera_vis();",
-     "mat": "acier_noir",
+     "mat": "acier",
      "label": "Vis",
      "explode": [
-      45,
+      -135,
       0,
       0
      ]
@@ -1242,7 +1457,7 @@
     "cables"
    ],
    "explode": [
-    60,
+    0,
     0,
     0
    ],
@@ -1252,9 +1467,9 @@
      "mat": "multimedia_fiche",
      "label": "Fiche du combiné",
      "explode": [
-      -47.6,
       0,
-      15.5
+      0,
+      0
      ]
     },
     {
@@ -1262,9 +1477,9 @@
      "mat": "multimedia_fiche",
      "label": "Fiche de l'écran",
      "explode": [
-      -29.0,
-      0.0,
-      126.0
+      0,
+      0,
+      0
      ]
     },
     {
@@ -1272,9 +1487,9 @@
      "mat": "multimedia_fiche_b",
      "label": "Fiches du calculateur multimédia",
      "explode": [
-      -330,
-      -190,
-      15
+      0,
+      0,
+      0
      ]
     },
     {
@@ -1282,19 +1497,19 @@
      "mat": "multimedia_fiche",
      "label": "Fiches du boîtier télématique",
      "explode": [
-      -470,
-      -140,
-      -20
+      0,
+      0,
+      0
      ]
     },
     {
-     "call": "mm_ant_fiches();",
+     "call": "mm_zt() mm_ant_fiches();",
      "mat": "multimedia_fiche_a",
      "label": "Fiches coaxiales d'antenne",
      "explode": [
-      60,
       0,
-      -45
+      0,
+      0
      ]
     },
     {
@@ -1303,7 +1518,7 @@
      "label": "Fiche de haut-parleur, côté gauche",
      "explode": [
       0,
-      60,
+      0,
       0
      ]
     },
@@ -1313,7 +1528,7 @@
      "label": "Fiche de haut-parleur, côté droit",
      "explode": [
       0,
-      -60,
+      0,
       0
      ]
     },
@@ -1323,7 +1538,7 @@
      "label": "Fiche de haut-parleur d'aigus, côté gauche",
      "explode": [
       0,
-      60,
+      0,
       0
      ]
     },
@@ -1333,7 +1548,7 @@
      "label": "Fiche de haut-parleur d'aigus, côté droit",
      "explode": [
       0,
-      -60,
+      0,
       0
      ]
     },
@@ -1342,9 +1557,9 @@
      "mat": "multimedia_fiche",
      "label": "Fiche du microphone",
      "explode": [
-      15,
       0,
-      -70
+      0,
+      0
      ]
     },
     {
@@ -1352,9 +1567,9 @@
      "mat": "multimedia_fiche",
      "label": "Fiche du module USB",
      "explode": [
-      20,
-      140,
-      -25
+      0,
+      0,
+      0
      ]
     },
     {
@@ -1362,7 +1577,7 @@
      "mat": "multimedia_fiche",
      "label": "Fiche de la caméra",
      "explode": [
-      85,
+      0,
       0,
       0
      ]
@@ -1397,36 +1612,91 @@
     {
      "call": "mm_gaine();",
      "mat": "multimedia_gaine",
-     "label": "Faisceau de planche et de pavillon"
+     "label": "Faisceau de planche",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cables_planche();",
      "mat": "multimedia_gaine",
-     "label": "Faisceau de planche et de pavillon"
+     "label": "Faisceau de planche",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_gaine_pavillon();",
+     "mat": "multimedia_gaine",
+     "label": "Faisceau de pavillon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cables_toit();",
      "mat": "multimedia_gaine",
-     "label": "Faisceau de planche et de pavillon"
+     "label": "Faisceau de pavillon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cote(1) mm_cables_porte();",
      "mat": "multimedia_gaine",
-     "label": "Câbles de haut-parleurs"
+     "label": "Câbles de haut-parleurs",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cote(-1) mm_cables_porte();",
      "mat": "multimedia_gaine",
-     "label": "Câbles de haut-parleurs"
+     "label": "Câbles de haut-parleurs",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_zt() mm_cables_antenne();",
+     "mat": "multimedia_gaine",
+     "label": "Câbles d'antenne, sous le toit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_cables_camera();",
+     "mat": "multimedia_gaine",
+     "label": "Câble de caméra, dans le hayon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     }
    ]
   },
   {
    "id": "contexte",
    "num": 12,
-   "libelle": "Planche de bord, console, pavillon, portes et hayon (contexte)",
+   "libelle": "Planche de bord, console, portes, morceaux de toit et de hayon (contexte)",
    "vendable": false,
-   "precision": "Simplifiés",
+   "precision": "Simplifiés ; le toit et le hayon sont réduits à deux morceaux encadrés, placés à côté de la planche de bord",
    "qte": "1",
    "position": "Habitacle",
    "conseil": "Pièces de contexte, non vendues ici.",
@@ -1440,39 +1710,125 @@
     {
      "call": "mm_planche();",
      "mat": "multimedia_contexte",
-     "label": "Planche de bord et traverse"
+     "label": "Planche de bord et traverse",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_supports();",
      "mat": "multimedia_contexte",
-     "label": "Planche de bord et traverse"
+     "label": "Planche de bord et traverse",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_console();",
      "mat": "multimedia_contexte",
-     "label": "Console centrale"
+     "label": "Console centrale",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_pavillon();",
      "mat": "multimedia_contexte",
-     "label": "Pavillon et montants"
+     "label": "Pavillon et montants avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cote(1) mm_panneau_porte();",
      "mat": "multimedia_contexte",
-     "label": "Panneaux de porte avant"
+     "label": "Panneaux de porte avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_cote(-1) mm_panneau_porte();",
      "mat": "multimedia_contexte",
-     "label": "Panneaux de porte avant"
+     "label": "Panneaux de porte avant",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_zt() mm_toit();",
+     "mat": "multimedia_tole",
+     "label": "Morceau de toit, à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_zt() mm_toit_cadre();",
+     "mat": "multimedia_cadre",
+     "label": "Morceau de toit, à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_zt() mm_toit_texte();",
+     "mat": "multimedia_blanc",
+     "label": "Morceau de toit, à l'arrière",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     },
     {
      "call": "mm_hayon();",
-     "mat": "multimedia_contexte",
-     "label": "Hayon"
+     "mat": "multimedia_tole",
+     "label": "Morceau de hayon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_hayon_cadre();",
+     "mat": "multimedia_cadre",
+     "label": "Morceau de hayon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "mm_hayon_texte();",
+     "mat": "multimedia_blanc",
+     "label": "Morceau de hayon",
+     "explode": [
+      0,
+      0,
+      0
+     ]
     }
-   ]
+   ],
+   "contexte": true
   }
  ]
 }
