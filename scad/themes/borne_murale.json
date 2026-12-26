@@ -588,7 +588,7 @@
     "Bornier débrochable RS485 et contacts secs",
     "Bornier sur carte (borne compacte)"
    ],
-   "precision": "Arrivée L, N, PE (monophasé) ou L1, L2, L3, N, PE (triphasé), à vis, de 2,5 à 10 mm² sur une borne compacte ; bornier débrochable pour compteur externe (RS485) et contacts secs (délestage, heures creuses)",
+   "precision": "Arrivée L, N, PE (monophasé) ou L1, L2, L3, N, PE (triphasé), à vis, pour du câble de 10 mm² au plus sur une borne compacte, jusqu'à 25 ou 35 mm² sur d'autres bornes ; bornier débrochable pour compteur externe (RS485) et contacts secs (délestage, heures creuses)",
    "qte": "1 jeu",
    "position": "Bas de l'enveloppe, au-dessus de l'entrée d'alimentation",
    "canal": "Distribution de matériel électrique (bornes sur rail) ; bornier sur carte : pièce de service du fabricant",

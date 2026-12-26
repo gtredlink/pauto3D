@@ -447,7 +447,7 @@
    "precision": "Relie le bord bas de la vitre au chariot du lève-vitre. Un patin souple sépare toujours le verre de la pièce dure. Trois principes : pince, verre percé, support collé.",
    "qte": "1 ou 2 par vitre",
    "position": "Bord bas de la vitre, dans la porte",
-   "conseil": "Signes d'usure : vitre qui descend de travers, claque ou tombe dans la porte, alors que le moteur tourne. Contrôler patins et mors ; les remplacer s'ils sont écrasés, fendus ou pleins d'éclats de verre. Serrage : ordre de grandeur 8 à 12 N·m ; prendre la valeur du constructeur, car trop serrer casse le verre au point de pince. Support décollé : la plupart des vitres sont livrées avec le support neuf ; recoller seulement avec le produit prévu par le constructeur. Caler ou scotcher la vitre avant de desserrer.",
+   "conseil": "Signes d'usure : vitre qui descend de travers, claque ou tombe dans la porte, alors que le moteur tourne. Contrôler patins et mors ; les remplacer s'ils sont écrasés, fendus ou pleins d'éclats de verre. Serrage : ordre de grandeur 7 à 10 N·m ; prendre la valeur du constructeur, car trop serrer casse le verre au point de pince. Support décollé : la plupart des vitres sont livrées avec le support neuf ; recoller seulement avec le produit prévu par le constructeur. Caler ou scotcher la vitre avant de desserrer.",
    "associees": [
     "vitre_porte"
    ],
@@ -851,7 +851,7 @@
    "precision": "Verre trempé, 3 à 5 mm en ordre de grandeur, collé à la caisse. Les filaments sont une pâte d'argent cuite sur la face intérieure, branchés entre deux barres collectrices. Modèle représenté : 14 filaments et une antenne à deux brins (couleurs choisies pour les distinguer).",
    "qte": "1",
    "position": "Arrière de l'habitacle, collée sur la baie",
-   "conseil": "CONTRÔLE DU CHAUFFAGE, moteur tournant et commande allumée : tension de batterie entre les deux barres collectrices, puis environ 6 V au milieu de chaque filament. Plus de 6 V : coupure côté masse ; moins de 6 V : coupure côté alimentation. Déplacer la pointe jusqu'au saut de tension pour trouver la coupure, sans rayer le filament. Aucune tension : fusible, relais, cosses, masse. Le courant est fort, 10 à 20 A en ordre de grandeur. ENTRETIEN : essuyer dans le sens des filaments, avec un chiffon doux ; jamais de lame ni d'éponge abrasive, attention aux bagages. Mauvaise réception radio : contrôler la prise et l'amplificateur d'antenne. Lunette éclatée : elle se remplace toujours. COMMANDE : relever antenne, nombre de cosses, teinte, feu stop, trou d'essuie-glace.",
+   "conseil": "CONTRÔLE DU CHAUFFAGE, moteur tournant et commande allumée : tension de batterie entre les deux barres collectrices, puis environ 6 V au milieu de chaque filament. Plus de 6 V : coupure côté masse ; moins de 6 V : coupure côté alimentation. Déplacer la pointe jusqu'au saut de tension pour trouver la coupure, sans rayer le filament. Aucune tension : fusible, relais, cosses, masse. Le courant est fort. ENTRETIEN : essuyer dans le sens des filaments, avec un chiffon doux ; jamais de lame ni d'éponge abrasive, attention aux bagages. Mauvaise réception radio : contrôler la prise et l'amplificateur d'antenne. Lunette éclatée : elle se remplace toujours. COMMANDE : relever antenne, nombre de cosses, teinte, feu stop, trou d'essuie-glace.",
    "associees": [
     "connexion_lunette",
     "kit_filament",
@@ -1502,7 +1502,7 @@
    "libelle": "Verre trempé et verre feuilleté, échantillons cassés",
    "vendable": false,
    "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est environ quatre fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande au moins 40 fragments dans tout carré de 5 cm de côté, et aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
-   "position": "Échantillons de 20 cm, agrandis",
+   "position": "Modèle représenté : échantillons de 20 cm, agrandis",
    "associees": [
     "vitre_porte",
     "lunette"

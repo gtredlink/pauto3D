@@ -358,6 +358,15 @@
           ]
         },
         {
+          "id": "double_embrayage_sec",
+          "titre": "Double embrayage à sec",
+          "mots": "DCT à sec, kit double embrayage, fourchettes, butées, volant bimasse, boîte à double embrayage 7 rapports",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ]
+        },
+        {
           "id": "boite_automatique",
           "titre": "Boîte automatique",
           "motorisations": [

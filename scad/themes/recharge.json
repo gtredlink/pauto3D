@@ -461,7 +461,7 @@
     "Batterie → onduleur",
     "Batterie → compresseur / chauffage"
    ],
-   "precision": "Paire de câbles orange blindés 16 à 35 mm², connecteurs verrouillés avec boucle de détection d'ouverture. Modèle représenté : chargeur → batterie",
+   "precision": "Paire de câbles orange blindés, plus fins que les câbles de charge rapide : le chargeur débite environ 30 A en 11 kW et 60 A en 22 kW (par exemple du câble de 16 mm² sur un chargeur de 22 kW) ; connecteurs verrouillés avec boucle de détection d'ouverture. Modèle représenté : chargeur → batterie",
    "qte": "1",
    "position": "Sous le plancher, du chargeur au connecteur arrière de la batterie",
    "canal": "Réseau constructeur seulement",
@@ -498,7 +498,7 @@
     "Mode 2 (prise domestique, boîtier de contrôle)",
     "Câble spiralé / avec sac de rangement"
    ],
-   "precision": "Mode 3 (borne), fiches Type 2 aux deux bouts, 5 à 10 m : monophasé 3,7 à 7,4 kW, triphasé 11 kW (16 A) ou 22 kW (32 A, 5 × 6 mm² + pilote). Mode 2 (prise domestique, boîtier de contrôle intégré) : environ 2 kW. Modèle représenté : mode 3 Type 2 → Type 2",
+   "precision": "Mode 3 (borne), fiches Type 2 aux deux bouts, longueur au choix (4 m pour les plus courts) : monophasé 3,7 à 7,4 kW, triphasé 11 kW (16 A) ou 22 kW (32 A, 5 × 6 mm² + pilote). Mode 2 (prise domestique, boîtier de contrôle intégré) : environ 2 kW. Modèle représenté : mode 3 Type 2 → Type 2",
    "qte": "1",
    "position": "Rangé dans le coffre (ou sous le plancher de coffre)",
    "canal": "Rechange indépendante (catalogues de pièces et d'accessoires de recharge)",

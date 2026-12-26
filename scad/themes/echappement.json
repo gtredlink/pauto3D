@@ -111,7 +111,7 @@
     "Silencieux arrière longitudinal",
     "Avec embout (une ou deux sorties)"
    ],
-   "precision": "Acier aluminisé ou inox, corps ovale serti, volume courant 10 à 25 L selon la motorisation, entrée à manchon Ø 45 à 60. Modèle représenté : transversal, entrée et sortie par les fonds, trois tubes perforés entre deux cloisons, une sortie avec embout",
+   "precision": "Acier aluminisé ou inox, corps ovale serti, volume et diamètre d'entrée selon le véhicule. Modèle représenté : transversal, entrée à manchon pour tube Ø 52 mm, entrée et sortie par les fonds, trois tubes perforés entre deux cloisons, une sortie avec embout",
    "qte": "1",
    "position": "Arrière, sous le plancher de coffre",
    "conseil": "Se monte avec collier et suspentes neufs ; graisser le manchon à la pâte d'échappement (jamais de pâte en amont du catalyseur), aligner l'embout avant de serrer le collier.",
@@ -225,7 +225,7 @@
     "Collier étrier en U",
     "Collier à bride en V"
    ],
-   "precision": "Ø 40 à 65 mm selon la ligne. Modèle représenté : à manchon, 2 vis",
+   "precision": "Diamètre selon le tube. Modèle représenté : à manchon, 2 vis, pour tube Ø 52 mm",
    "qte": "2",
    "position": "Raccords filtre à particules (GPF) / tube intermédiaire et tube intermédiaire / silencieux arrière",
    "conseil": "Changer les joints de bride et les colliers à chaque démontage ; serrer les deux vis alternativement après avoir aligné la ligne.",
@@ -292,7 +292,7 @@
     "Avec tube intermédiaire",
     "Silencieux seul (à souder ou à collier)"
    ],
-   "precision": "Acier aluminisé, tube Ø 45 à 55, manchon d'entrée. Modèle représenté : avec tube intermédiaire, corps ovale traversé par un tube perforé et deux cloisons",
+   "precision": "Acier aluminisé, manchon d'entrée, diamètre selon la ligne. Modèle représenté : tube Ø 52 mm, avec tube intermédiaire, corps ovale traversé par un tube perforé et deux cloisons",
    "qte": "1",
    "position": "Sous le plancher, entre le filtre à particules (GPF) et le silencieux arrière",
    "conseil": "Souvent vendu tube compris : vérifier le passage au-dessus de l'essieu arrière ; colliers et suspentes neufs.",
@@ -391,7 +391,7 @@
     "GPF couplé au catalyseur (proche moteur)",
     "Catalyseur à revêtement filtrant (cGPF)"
    ],
-   "precision": "Céramique cordiérite à parois filtrantes : canaux bouchés en quinconce, les gaz traversent la paroi. Généralisé avec Euro 6d (présence variable selon le modèle), Ø 120 à 170 mm. Modèle représenté : GPF sous plancher, après le catalyseur, avec deux prises de pression",
+   "precision": "Céramique cordiérite à parois filtrantes : canaux bouchés en quinconce, les gaz traversent la paroi. Généralisé avec Euro 6d (présence variable selon le modèle), Ø 120 à 145 mm environ sur les exemples publiés. Modèle représenté : GPF sous plancher, enveloppe Ø 140 mm, après le catalyseur, avec deux prises de pression",
    "qte": "1",
    "position": "Sous le plancher, derrière le catalyseur",
    "conseil": "En général après le catalyseur trois voies ; sur certains montages, le filtre est lui-même catalytique et placé près du moteur ; rechercher la cause du colmatage (trajets courts en hiver, consommation d'huile) avant remplacement ; réinitialiser l'apprentissage du capteur à la valise.",
@@ -504,7 +504,7 @@
     "Catalyseur couplé (proche moteur ou au turbo)",
     "Précatalyseur"
    ],
-   "precision": "Catalyseur trois voies (CO, HC, NOx), monolithe céramique en nid d'abeille tenu par une nappe fibreuse, volume courant 0,8 à 1,6 L, brides 2 trous. Modèle représenté : principal sous plancher, corps ovale ; les canaux sont dessinés plus gros qu'en réalité",
+   "precision": "Catalyseur trois voies (CO, HC, NOx), monolithe céramique en nid d'abeille tenu par une nappe fibreuse, volume selon le moteur, brides 2 trous. Modèle représenté : principal sous plancher, corps ovale ; les canaux sont dessinés plus gros qu'en réalité",
    "qte": "1",
    "position": "Sous le plancher, après le flexible",
    "conseil": "Laisser refroidir le moteur et la ligne avant d'intervenir : risque de brûlure. Un catalyseur détruit est une conséquence (ratés d'allumage, consommation d'huile) : traiter la cause. Joints et kit de montage neufs. Respecter la flèche de sens des gaz frappée sur le corps.",
@@ -770,7 +770,7 @@
     "Tresse à souder / à collier",
     "Avec liner intérieur"
    ],
-   "precision": "Inox tressé, Ø 45 à 60 × 150 à 250 mm. Modèle représenté : soufflet inox sous tresse, bride à ressorts côté moteur, bride plate côté catalyseur",
+   "precision": "Inox tressé ; diamètre et longueur selon la ligne. Modèle représenté : Ø 52 mm, soufflet inox de 100 mm sous tresse, bride à ressorts côté moteur, bride plate côté catalyseur",
    "qte": "1",
    "position": "Entre tube de descente et catalyseur",
    "conseil": "Ne jamais vriller ni plier le flexible au montage ; un flexible fuyard fausse la sonde lambda amont.",

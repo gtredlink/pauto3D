@@ -1,0 +1,1579 @@
+{
+ "id": "double_embrayage_sec",
+ "titre": "Double embrayage à sec",
+ "scad": "double_embrayage_sec.scad",
+ "camera": [
+  0.42,
+  -0.86,
+  0.3
+ ],
+ "materiaux": {
+  "double_embrayage_sec_k1": {
+   "color": [
+    0.86,
+    0.5,
+    0.16
+   ],
+   "metalness": 0.55,
+   "roughness": 0.4
+  },
+  "double_embrayage_sec_k1_clair": {
+   "color": [
+    0.93,
+    0.66,
+    0.36
+   ],
+   "metalness": 0.6,
+   "roughness": 0.36
+  },
+  "double_embrayage_sec_k2": {
+   "color": [
+    0.74,
+    0.2,
+    0.29
+   ],
+   "metalness": 0.5,
+   "roughness": 0.4
+  },
+  "double_embrayage_sec_k2_clair": {
+   "color": [
+    0.86,
+    0.42,
+    0.48
+   ],
+   "metalness": 0.6,
+   "roughness": 0.36
+  },
+  "double_embrayage_sec_garniture": {
+   "color": [
+    0.2,
+    0.165,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "double_embrayage_sec_tole": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 1,
+   "roughness": 0.27
+  },
+  "double_embrayage_sec_central": {
+   "color": [
+    0.7,
+    0.71,
+    0.74
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "double_embrayage_sec_volant": {
+   "color": [
+    0.42,
+    0.43,
+    0.46
+   ],
+   "metalness": 1,
+   "roughness": 0.42
+  },
+  "double_embrayage_sec_ressort": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "double_embrayage_sec_rattrapage": {
+   "color": [
+    0.16,
+    0.58,
+    0.6
+   ],
+   "metalness": 0.55,
+   "roughness": 0.38
+  },
+  "double_embrayage_sec_cale": {
+   "color": [
+    0.95,
+    0.8,
+    0.2
+   ],
+   "metalness": 0.6,
+   "roughness": 0.35
+  },
+  "double_embrayage_sec_cloche": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.17
+  },
+  "double_embrayage_sec_vis": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0.54,
+   "roughness": 0.34
+  },
+  "double_embrayage_sec_levre": {
+   "color": [
+    0.35,
+    0.18,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "double_embrayage_sec_plastique": {
+   "color": [
+    0.05,
+    0.052,
+    0.058
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "double_embrayage_sec_alu": {
+   "color": [
+    0.74,
+    0.74,
+    0.73
+   ],
+   "metalness": 1,
+   "roughness": 0.49
+  },
+  "double_embrayage_sec_cage": {
+   "color": [
+    0.8,
+    0.56,
+    0.24
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "double_embrayage_sec_outil": {
+   "color": [
+    0.92,
+    0.5,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "double_embrayage_sec_outil_acier": {
+   "color": [
+    0.5,
+    0.52,
+    0.56
+   ],
+   "metalness": 1,
+   "roughness": 0.32
+  },
+  "double_embrayage_sec_fond": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "double_embrayage_sec_neutre": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0.2,
+   "roughness": 0.55
+  },
+  "double_embrayage_sec_force": {
+   "color": [
+    1,
+    0.83,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "double_embrayage_sec_texte": {
+   "color": [
+    0.08,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  }
+ },
+ "sources": [
+  {
+   "titre": "Brochure de réparation d'équipementier, double embrayage à sec sept rapports : dépose, réglage par cales, pose, outillage",
+   "url": "https://lott.de/media/documents/tecdoc_broschuere/16747335_broschuere_15463424902958.pdf"
+  },
+  {
+   "titre": "Brochure technique d'équipementier, double embrayage à sec : pages 8, 10, 15 et 20 regardées en image (coupe, leviers, actionneur électrique, volant)",
+   "url": "https://lott.de/media/documents/tecdoc_broschuere/16747332_broschuere_15463424787086.pdf"
+  },
+  {
+   "titre": "Brochure d'équipementier, double embrayage à sec à actionneurs électriques",
+   "url": "https://www.der-ersatzteile-profi.de/images/products/tecdoc/0006_DOC/602_FORD_BR_VERB_EN.PDF"
+  },
+  {
+   "titre": "Notice d'équipementier, double embrayage à sec à récepteur hydraulique central",
+   "url": "https://billswebspace.com/LUKTCTservice.pdf"
+  },
+  {
+   "titre": "Notice de formation constructeur, boîte à sept rapports à double embrayage à sec",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2012/MC-10156073-9999.pdf"
+  },
+  {
+   "titre": "Bulletin constructeur, remplacement d'un double embrayage à sec et mise à jour du calculateur",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10154675-9999.pdf"
+  },
+  {
+   "titre": "Bulletin constructeur, mesure du broutement d'un double embrayage",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10200551-0001.pdf"
+  },
+  {
+   "titre": "Notice d'utilisation constructeur, boîte à double embrayage : surchauffe et maintien en côte",
+   "url": "https://ownersmanual.kia.com/full_webhelp/SP2/2022/en_US/topics/chapter6_8_2.html"
+  },
+  {
+   "titre": "Article d'équipementier, double embrayage à sec ou à bain d'huile",
+   "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/09_Double_clutch.pdf"
+  },
+  {
+   "titre": "Article d'équipementier, doubles embrayages à sec de 150 à 350 N·m",
+   "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/Schaeffler_Kolloquium_2010_10_en.pdf"
+  },
+  {
+   "titre": "Texte officiel, poussières de freins et d'embrayage",
+   "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1001AppF"
+  },
+  {
+   "titre": "Brochure officielle, bonnes pratiques contre les poussières de freins et d'embrayage",
+   "url": "https://www.epa.gov/sites/production/files/documents/brakebrochure-paginated.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "reperes",
+   "num": 1,
+   "libelle": "Trajet de la force, K1 et K2 (repère de lecture)",
+   "vendable": false,
+   "precision": "Ligne jaune = trajet de la force. À GAUCHE, K1 est fermé : son disque (orange), serré contre le plateau central, entraîne l'arbre plein ; ce sont les rapports impairs. AU MILIEU, le passage : le rapport suivant est déjà engagé, K1 lâche pendant que K2 serre, sans coupure sensible. À DROITE, K2 est fermé : son disque (carmin) entraîne l'arbre creux ; ce sont les rapports pairs et la marche arrière",
+   "qte": "2 trajets et 1 passage",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Un défaut sur les seuls rapports impairs désigne K1, sa butée, son levier ou son actionneur ; sur les seuls rapports pairs, K2. Sur les deux moitiés : volant, réglage, commande ou calculateur. Pour la suite de la boîte (pignons, synchroniseurs, fourchettes), voir la vue Boîte à double embrayage.",
+   "associees": [
+    "double_embrayage",
+    "butees",
+    "actionneur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_q_fond(0);",
+     "mat": "double_embrayage_sec_fond",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_neutre(0);",
+     "mat": "double_embrayage_sec_neutre",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k1(0);",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k2(0);",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_garn(0);",
+     "mat": "double_embrayage_sec_garniture",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_force(0);",
+     "mat": "double_embrayage_sec_force",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_texte(0);",
+     "mat": "double_embrayage_sec_texte",
+     "label": "Rapports impairs : K1 fermé, K2 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_fond(1);",
+     "mat": "double_embrayage_sec_fond",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_neutre(1);",
+     "mat": "double_embrayage_sec_neutre",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k1(1);",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k2(1);",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_garn(1);",
+     "mat": "double_embrayage_sec_garniture",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_force(1);",
+     "mat": "double_embrayage_sec_force",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_texte(1);",
+     "mat": "double_embrayage_sec_texte",
+     "label": "Passage : K1 lâche pendant que K2 serre",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_fond(2);",
+     "mat": "double_embrayage_sec_fond",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_neutre(2);",
+     "mat": "double_embrayage_sec_neutre",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k1(2);",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_k2(2);",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_garn(2);",
+     "mat": "double_embrayage_sec_garniture",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_force(2);",
+     "mat": "double_embrayage_sec_force",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_q_texte(2);",
+     "mat": "double_embrayage_sec_texte",
+     "label": "Rapports pairs : K2 fermé, K1 ouvert",
+     "explode": [
+      250,
+      -20,
+      300
+     ],
+     "variante": true
+    }
+   ],
+   "ancre": [
+    214,
+    -20,
+    0
+   ]
+  },
+  {
+   "id": "volant_bimasse",
+   "num": 2,
+   "libelle": "Volant moteur bimasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec l'embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Volant moteur bimasse pour double embrayage",
+    "Kit double embrayage et volant bimasse",
+    "Vis de volant moteur (à remplacer)"
+   ],
+   "precision": "Il amortit les à-coups du moteur avant la boîte. Pour double embrayage à sec, il n'a pas de face de friction : une denture intérieure entraîne la couronne dentée de l'embrayage, et un anneau de rattrapage de jeu, tendu par des ressorts, empêche les deux dentures de claquer. Modèle représenté : deux ressorts en arc, couronne de démarreur. Selon le modèle, volant rigide et disques à ressorts",
+   "qte": "1",
+   "position": "Sur le vilebrequin, côté moteur ; il reste sur le moteur quand la boîte descend",
+   "conseil": "À contrôler à chaque dépose de boîte : denture intérieure, anneau de rattrapage de jeu (ergots cassés, ressort mou), couronne de démarreur, graisse projetée. Un anneau cassé claque au ralenti : remplacer le volant, et le double embrayage si des morceaux y sont tombés. Selon le modèle, l'anneau se réarme à l'outil avant d'accoupler la boîte. L'éclaté l'ouvre pour montrer l'intérieur : il se vend assemblé et ne se répare pas. Vis neuves, au couple et à l'angle du constructeur.",
+   "associees": [
+    "double_embrayage",
+    "roulement_pilote"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_volant_primaire();",
+     "mat": "double_embrayage_sec_volant",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      -328,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_couronne();",
+     "mat": "acier",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      -328,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_ressorts();",
+     "mat": "double_embrayage_sec_ressort",
+     "label": "Masse primaire et couronne de démarreur",
+     "explode": [
+      -328,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_flasque();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Flasque à denture intérieure",
+     "explode": [
+      -265,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_anneau();",
+     "mat": "double_embrayage_sec_rattrapage",
+     "label": "Anneau de rattrapage de jeu et ses ressorts",
+     "explode": [
+      -217,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_anneau_ressorts();",
+     "mat": "double_embrayage_sec_ressort",
+     "label": "Anneau de rattrapage de jeu et ses ressorts",
+     "explode": [
+      -217,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_couvercle();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Couvercle",
+     "explode": [
+      -174,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_volant_vis();",
+     "mat": "double_embrayage_sec_vis",
+     "label": "Vis de volant (neuves)",
+     "explode": [
+      -78,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roulement_pilote",
+   "num": 3,
+   "libelle": "Roulement pilote",
+   "vendable": true,
+   "canal": "Rechange indépendante (souvent dans le kit) ou réseau constructeur",
+   "sous_familles": [
+    "Roulement pilote à aiguilles",
+    "Bague pilote"
+   ],
+   "precision": "Il guide le bout de l'arbre plein dans le vilebrequin. Présent ou non selon le modèle ; représenté ici à aiguilles",
+   "qte": "1, selon le modèle",
+   "position": "Au centre du vilebrequin",
+   "conseil": "À contrôler avec le double embrayage et à remplacer au besoin : la boîte est déjà déposée. Rouillé ou grippé, il ronfle embrayage ouvert et use l'arbre. Extraire à l'outil, poser sans frapper sur les aiguilles.",
+   "associees": [
+    "volant_bimasse",
+    "arbres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_pilote();",
+     "mat": "acier_poli",
+     "explode": [
+      -358,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arret_moyeu",
+   "num": 4,
+   "libelle": "Moyeu de disque K1 et anneaux d'arrêt",
+   "vendable": true,
+   "canal": "Rechange indépendante (dans le kit de double embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Anneau d'arrêt d'arbre creux (à remplacer)",
+    "Segment de moyeu K1",
+    "Moyeu de disque K1"
+   ],
+   "precision": "Le moyeu cannelé de K1 coulisse sur l'arbre plein et s'emboîte dans le disque ; un segment l'y retient. Derrière lui, l'anneau d'arrêt tient tout le double embrayage sur l'arbre creux",
+   "qte": "1 moyeu, 1 segment, 1 anneau",
+   "position": "Au centre du double embrayage, face moteur",
+   "conseil": "Premières pièces à déposer, boîte au sol et cloche vers le haut : segment, moyeu, puis anneau d'arrêt à la pince. L'anneau se déforme à la dépose : toujours neuf. À la pose, la gorge de l'arbre doit être entièrement dégagée avant de le mettre ; vérifier qu'il est au fond et qu'il tourne. Repérer le sens du moyeu : une dent large le détrompe sur certains modèles.",
+   "associees": [
+    "double_embrayage",
+    "arbres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_segment_moyeu();",
+     "mat": "double_embrayage_sec_vis",
+     "label": "Segment de moyeu K1",
+     "explode": [
+      -56,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_moyeu_k1();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Moyeu cannelé de K1",
+     "explode": [
+      -15,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "ds_circlip();",
+     "mat": "double_embrayage_sec_vis",
+     "label": "Anneau d'arrêt sur l'arbre creux (neuf)",
+     "explode": [
+      16,
+      0,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "double_embrayage",
+   "num": 5,
+   "libelle": "Double embrayage à sec (K1 et K2)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit de double embrayage, équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Kit double embrayage à sec, avec fourchettes et butées",
+    "Double embrayage seul (selon modèle)",
+    "Kit double embrayage et volant bimasse"
+   ],
+   "precision": "Deux disques garnis de part et d'autre d'un plateau central, qui tourne avec le moteur. La butée K1 pousse son ressort, qui tire le plateau K1 vers le plateau central par les tirants ; la butée K2 pousse directement le plateau K2. Sans commande, les deux sont ouverts ; sur certains modèles, K1 est au contraire fermé au repos. À sec, aucune pompe ne refroidit les garnitures : bon rendement, mais peu de réserve de chaleur, donc réservé aux couples modérés, 250 N·m sur un modèle courant à sept rapports, davantage sur d'autres. Ouvert d'un secteur sur la vue",
+   "qte": "1 ensemble : 2 embrayages",
+   "position": "Sur l'arbre creux, entre le volant bimasse et la boîte",
+   "conseil": "Signes d'usure : vibration en démarrant ou en rampant (broutement), à-coups, régime qui monte sans que la voiture accélère (patinage), odeur de brûlé, message de surchauffe ou d'usure. D'abord : batterie, codes défaut, valeurs d'adaptation, mise à jour du calculateur. Garnitures grasses : trouver la fuite, puis remplacer. On remplace le kit complet, sans mélanger pièces neuves et anciennes ; l'éclaté ne l'ouvre que pour l'expliquer. Ne jamais le laisser tomber : le rattrapage d'usure se dérègle. Poussière : jamais de soufflette ni de brossage à sec, mais un aspirateur à filtre absolu ou un nettoyage humide. Au client : en côte, tenir la voiture au frein, jamais à l'accélérateur.",
+   "associees": [
+    "volant_bimasse",
+    "butees",
+    "cales",
+    "outillage",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_entraineur();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Couronne dentée d'entraînement",
+     "explode": [
+      -445,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_plateau_k1();",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Plateau de pression K1 et ses tirants",
+     "explode": [
+      -379,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_tirants();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Plateau de pression K1 et ses tirants",
+     "explode": [
+      -379,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_disque_k1_tole();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Disque K1 (arbre plein, rapports impairs)",
+     "explode": [
+      -272,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_disque_k1_garnitures();",
+     "mat": "double_embrayage_sec_garniture",
+     "label": "Disque K1 (arbre plein, rapports impairs)",
+     "explode": [
+      -272,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_plateau_central();",
+     "mat": "double_embrayage_sec_central",
+     "label": "Plateau central, une face pour chaque disque",
+     "explode": [
+      -166,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_fixations();",
+     "mat": "double_embrayage_sec_vis",
+     "label": "Rivets d'assemblage",
+     "explode": [
+      -220,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_roulement_central();",
+     "mat": "acier_poli",
+     "label": "Roulement d'appui sur l'arbre creux",
+     "explode": [
+      -102,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_disque_k2_tole();",
+     "mat": "double_embrayage_sec_k2_clair",
+     "label": "Disque K2 (arbre creux, rapports pairs)",
+     "explode": [
+      -39,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_disque_k2_garnitures();",
+     "mat": "double_embrayage_sec_garniture",
+     "label": "Disque K2 (arbre creux, rapports pairs)",
+     "explode": [
+      -39,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_plateau_k2();",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Plateau de pression K2",
+     "explode": [
+      21,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_languettes_k2();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Plateau de pression K2",
+     "explode": [
+      21,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_rampe_k2();",
+     "mat": "double_embrayage_sec_rattrapage",
+     "label": "Rattrapage d'usure K2 (bague à rampes)",
+     "explode": [
+      65,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_ressort_k2();",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Ressort à doigts K2",
+     "explode": [
+      111,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_couvercle();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Couvercle",
+     "explode": [
+      197,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_rampe_k1();",
+     "mat": "double_embrayage_sec_rattrapage",
+     "label": "Rattrapage d'usure K1 (bague à rampes)",
+     "explode": [
+      244,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_ressort_k1();",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Ressort à doigts K1",
+     "explode": [
+      288,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ds_anneau_k1();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Anneau de traction des tirants K1",
+     "explode": [
+      348,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "butees",
+   "num": 6,
+   "libelle": "Butées d'engagement K1 et K2",
+   "vendable": true,
+   "canal": "Rechange indépendante (dans le kit de double embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Butée d'engagement K1",
+    "Butée d'engagement K2",
+    "Butée hydraulique centrale (selon modèle)"
+   ],
+   "precision": "Deux roulements l'un dans l'autre : le grand pousse les doigts de K1, le petit ceux de K2. Ici, pousser ferme l'embrayage ; sur une boîte manuelle, pousser l'ouvre. Selon le modèle, la grande butée est montée sur son levier, ou les butées sont poussées par un récepteur hydraulique central",
+   "qte": "2",
+   "position": "Autour du tube-guide, derrière le double embrayage",
+   "conseil": "Toujours neuves avec le double embrayage. Bruit de roulement qui change quand un embrayage se ferme : butée. Ne pas graisser ni huiler butées et leviers, sauf demande du constructeur : la graisse finit sur les garnitures. Engager les ergots dans les encoches de la cale.",
+   "associees": [
+    "cales",
+    "leviers",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_butee_k1();",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Butée K1",
+     "explode": [
+      -459,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_butee_k1_joint();",
+     "mat": "double_embrayage_sec_plastique",
+     "label": "Butée K1",
+     "explode": [
+      -459,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_butee_k2();",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Butée K2",
+     "explode": [
+      -538,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_butee_k2_joint();",
+     "mat": "double_embrayage_sec_plastique",
+     "label": "Butée K2",
+     "explode": [
+      -538,
+      0,
+      -300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cales",
+   "num": 7,
+   "libelle": "Cales de réglage des butées",
+   "vendable": true,
+   "canal": "Rechange indépendante (assortiment dans le kit de double embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Cales K1",
+    "Calottes graduées K1 (selon modèle)",
+    "Cales K2",
+    "Assortiment de cales"
+   ],
+   "precision": "Rondelles d'épaisseurs graduées, une par embrayage, choisies à la pose. Elles rattrapent les tolérances du carter, des leviers et de l'embrayage neuf. Selon le modèle : cale plate, calotte sphérique, ou réglage de la longueur de la commande sans cale",
+   "qte": "1 par embrayage",
+   "position": "Contre chaque butée d'engagement",
+   "conseil": "Réglage obligatoire à chaque remplacement : trop épaisse, l'embrayage reste serré, frotte et chauffe ; trop mince, il patine ou l'apprentissage échoue. Mesurer avec la jauge et la masse du coffret, puis ajouter ou retrancher la tolérance gravée sur l'embrayage neuf, K1 et K2 séparément. Ensuite contrôler le jeu de chaque disque au comparateur, en trois points. Hors cote : recommencer. Ne jamais reprendre l'ancienne cale sans mesurer.",
+   "associees": [
+    "butees",
+    "outillage",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_cale_k1();",
+     "mat": "double_embrayage_sec_cale",
+     "label": "Cale K1",
+     "explode": [
+      -419,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_cale_k2();",
+     "mat": "double_embrayage_sec_cale",
+     "label": "Cale K2",
+     "explode": [
+      -504,
+      0,
+      -300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leviers",
+   "num": 8,
+   "libelle": "Leviers d'engagement et tube-guide",
+   "vendable": true,
+   "canal": "Rechange indépendante (dans le kit de double embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Grand levier d'engagement K1",
+    "Petit levier d'engagement K2",
+    "Tube-guide",
+    "Rotules d'appui",
+    "Vis (à remplacer)"
+   ],
+   "precision": "Chaque levier s'appuie sur une rotule d'un côté, reçoit le poussoir de l'autre et porte sa butée au milieu. Le petit passe dans le grand. Selon l'année, ils sont forgés ou en tôle : les deux générations ne se mélangent pas",
+   "qte": "2 leviers, 1 tube-guide, 2 rotules",
+   "position": "Dans la cloche, autour des arbres",
+   "conseil": "Relever la date de fabrication de la boîte avant de commander. Remplacer leviers, rotules et tube-guide avec l'embrayage. Vis du tube-guide neuves, au couple et à l'angle du constructeur. Vérifier que chaque levier est bien assis sur sa rotule et sur son poussoir avant de mesurer les cales.",
+   "associees": [
+    "butees",
+    "actionneur",
+    "cales"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_levier_k1();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Grand levier K1",
+     "explode": [
+      -366,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_levier_k2();",
+     "mat": "double_embrayage_sec_k2_clair",
+     "label": "Petit levier K2 et son coulisseau",
+     "explode": [
+      -284,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_guide();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Tube-guide et ses vis",
+     "explode": [
+      -136,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_guide_vis();",
+     "mat": "double_embrayage_sec_vis",
+     "label": "Tube-guide et ses vis",
+     "explode": [
+      -224,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_rotule(0);",
+     "mat": "acier_poli",
+     "label": "Rotules d'appui",
+     "explode": [
+      26,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_rotule(1);",
+     "mat": "acier_poli",
+     "label": "Rotules d'appui",
+     "explode": [
+      26,
+      0,
+      -300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 9,
+   "libelle": "Joints d'arbres primaires",
+   "vendable": true,
+   "canal": "Rechange indépendante (bagues, pochettes de joints) ou réseau constructeur",
+   "sous_familles": [
+    "Bague d'étanchéité d'arbre creux",
+    "Bague d'étanchéité d'arbre plein"
+   ],
+   "precision": "Ils retiennent l'huile des pignons dans la boîte : la cloche doit rester sèche. L'un ferme le passage entre carter et arbre creux, l'autre entre les deux arbres",
+   "qte": "2",
+   "position": "Fond de cloche et bout de l'arbre creux",
+   "conseil": "À contrôler dès que l'embrayage est déposé. La moindre fuite condamne les garnitures : remplacer la bague avant de poser l'embrayage neuf. Poser à l'outil, sans marquer la portée. Boucher les reniflards avant de coucher la boîte, puis remettre leurs capuchons.",
+   "associees": [
+    "arbres",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_joint_carter();",
+     "mat": "double_embrayage_sec_levre",
+     "label": "Bague d'arbre creux",
+     "explode": [
+      16,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_joint_arbres();",
+     "mat": "double_embrayage_sec_levre",
+     "label": "Bague entre les deux arbres",
+     "explode": [
+      50,
+      0,
+      -300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "actionneur",
+   "num": 10,
+   "libelle": "Actionneurs d'embrayage, boîte à double embrayage à sec",
+   "vendable": true,
+   "canal": "Réseau constructeur ; échange standard ou reconditionneurs spécialisés",
+   "sous_familles": [
+    "Mécatronique complète (commande électrohydraulique)",
+    "Actionneur à moteur électrique (commande électromécanique)",
+    "Récepteur hydraulique central (selon modèle)"
+   ],
+   "precision": "Deux conceptions. Montée ici, électrohydraulique : deux vérins poussent les leviers ; bloc hydraulique et calculateur forment la mécatronique, avec sa propre huile. Variante B, électromécanique : pour chaque embrayage, un moteur électrique tourne une vis ; des galets avancent sous le levier et déplacent son appui, des ressorts aident à serrer. Aucune huile de commande",
+   "qte": "1 mécatronique, ou 2 actionneurs électriques",
+   "position": "Sur le carter de boîte ; vérins ou leviers dans la cloche",
+   "conseil": "Avant de condamner l'embrayage : codes défaut, tension de batterie, pression ou courant de commande. Une fuite d'huile de mécatronique ne se complète pas toujours : suivre la règle du constructeur. Actionneur électrique : le ramener à sa longueur ou à sa position de départ avant de poser un embrayage neuf, retirer les brides de transport. Après remplacement : codage et apprentissage.",
+   "associees": [
+    "leviers",
+    "boite",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_poussoir(0);",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Vérins et poussoirs (électrohydraulique)",
+     "explode": [
+      186,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_poussoir(1);",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Vérins et poussoirs (électrohydraulique)",
+     "explode": [
+      186,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_verins();",
+     "mat": "acier",
+     "label": "Vérins et poussoirs (électrohydraulique)",
+     "explode": [
+      186,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_soufflets();",
+     "mat": "double_embrayage_sec_plastique",
+     "label": "Vérins et poussoirs (électrohydraulique)",
+     "explode": [
+      186,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_bloc();",
+     "mat": "double_embrayage_sec_alu",
+     "label": "Bloc hydraulique et calculateur (simplifié)",
+     "explode": [
+      231,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_bloc_carte();",
+     "mat": "double_embrayage_sec_plastique",
+     "label": "Bloc hydraulique et calculateur (simplifié)",
+     "explode": [
+      231,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_elec_moteur();",
+     "mat": "double_embrayage_sec_plastique",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_elec_vis();",
+     "mat": "acier_poli",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_elec_base();",
+     "mat": "double_embrayage_sec_tole",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_elec_galets();",
+     "mat": "double_embrayage_sec_cage",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_elec_levier();",
+     "mat": "double_embrayage_sec_k1_clair",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_elec_ressorts();",
+     "mat": "double_embrayage_sec_ressort",
+     "label": "Variante B : actionneur électromécanique",
+     "explode": [
+      610,
+      -40,
+      -300
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "arbres",
+   "num": 11,
+   "libelle": "Arbres primaires et roulement à aiguilles",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les roulements, réemploi pour les arbres",
+   "sous_familles": [
+    "Arbre primaire plein",
+    "Arbre primaire creux",
+    "Roulement à aiguilles"
+   ],
+   "precision": "Deux arbres l'un dans l'autre. Le plein (orange) dépasse vers le moteur et reçoit le disque K1 ; le creux (carmin) reçoit le disque K2 et porte tout le double embrayage par le roulement du plateau central",
+   "qte": "2",
+   "position": "Dans l'axe du vilebrequin, à l'entrée de la boîte",
+   "conseil": "Nettoyer et contrôler cannelures et portée de roulement : une portée oxydée fait monter l'effort de pose et abîme les roulements de la boîte. Très peu de graisse, seulement sur les cannelures et du type prescrit : l'excès part sur les garnitures.",
+   "associees": [
+    "joints",
+    "arret_moyeu",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_arbre1();",
+     "mat": "double_embrayage_sec_k1",
+     "label": "Arbre plein : K1, rapports impairs",
+     "explode": [
+      76,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_arbre2();",
+     "mat": "double_embrayage_sec_k2",
+     "label": "Arbre creux : K2, rapports pairs et marche arrière",
+     "explode": [
+      76,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "ds_aiguilles();",
+     "mat": "acier_poli",
+     "label": "Roulement à aiguilles",
+     "explode": [
+      76,
+      0,
+      -300
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outillage",
+   "num": 12,
+   "libelle": "Outillage de double embrayage à sec",
+   "vendable": true,
+   "canal": "Rechange indépendante (outillage spécialisé, coffret de base et coffret par modèle)",
+   "sous_familles": [
+    "Coffret de base",
+    "Coffret propre au modèle",
+    "Jauges de réglage et masse",
+    "Outil de réarmement de volant bimasse"
+   ],
+   "precision": "Traverse à vis et trois griffes pour sortir l'embrayage de l'arbre creux et le remettre ; jauge et masse pour choisir les cales ; comparateur pour contrôler le jeu des disques. Un coffret de base se complète par un coffret propre à chaque modèle",
+   "qte": "1 coffret de base et 1 coffret par modèle",
+   "position": "Accessoires d'atelier",
+   "conseil": "Sans coffret adapté, ne pas commencer. Tirer sur les griffes, pousser sur la bague intérieure du roulement : jamais au marteau. À la pose, tourner la vis à la clé dynamométrique sans dépasser la limite de la notice ; arrêter dès que la gorge de l'anneau d'arrêt est dégagée, sinon le roulement de l'arbre creux est abîmé.",
+   "associees": [
+    "cales",
+    "arret_moyeu",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_outil_traverse();",
+     "mat": "double_embrayage_sec_outil",
+     "label": "Traverse, vis et griffes d'extraction",
+     "explode": [
+      -330,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_vis();",
+     "mat": "double_embrayage_sec_outil_acier",
+     "label": "Traverse, vis et griffes d'extraction",
+     "explode": [
+      -330,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_griffes();",
+     "mat": "double_embrayage_sec_outil_acier",
+     "label": "Traverse, vis et griffes d'extraction",
+     "explode": [
+      -330,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_jauge();",
+     "mat": "double_embrayage_sec_outil",
+     "label": "Jauge de réglage et masse",
+     "explode": [
+      -60,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_masse();",
+     "mat": "double_embrayage_sec_outil_acier",
+     "label": "Jauge de réglage et masse",
+     "explode": [
+      -60,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_cales();",
+     "mat": "double_embrayage_sec_cale",
+     "label": "Assortiment de cales",
+     "explode": [
+      180,
+      0,
+      -550
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_comparateur();",
+     "mat": "double_embrayage_sec_outil_acier",
+     "label": "Comparateur",
+     "explode": [
+      380,
+      -20,
+      -540
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_cadran();",
+     "mat": "double_embrayage_sec_fond",
+     "label": "Comparateur",
+     "explode": [
+      380,
+      -20,
+      -540
+     ],
+     "variante": true
+    },
+    {
+     "call": "ds_outil_traits();",
+     "mat": "double_embrayage_sec_texte",
+     "label": "Comparateur",
+     "explode": [
+      380,
+      -20,
+      -540
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 13,
+   "libelle": "Boîte à double embrayage : dépose, pose et apprentissage",
+   "vendable": false,
+   "precision": "La cloche travaille à sec, mais la boîte garde son huile de pignons. Chaque embrayage de la vue Boîte à double embrayage, à bain d'huile, est un paquet de disques refroidi par l'huile ; ici, un seul disque garni par embrayage, refroidi par l'air",
+   "qte": "1 boîte",
+   "position": "Contre le moteur ; cloche représentée translucide",
+   "conseil": "Dépose : boîte au sol, embrayage encore sur ses arbres, le volant reste sur le moteur. Pose : amener la boîte jusqu'au contact des plans de joint avant de serrer ; ne jamais la tirer avec les vis. Huile de boîte perdue : refaire le niveau selon le constructeur. Finir par le réglage de base et l'apprentissage des embrayages à l'outil de diagnostic, puis l'essai routier : sans eux, l'embrayage neuf broute ou la boîte passe en défaut.",
+   "associees": [
+    "double_embrayage",
+    "actionneur",
+    "outillage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ds_cloche();",
+     "mat": "double_embrayage_sec_cloche",
+     "label": "Cloche de boîte",
+     "explode": [
+      76,
+      0,
+      -300
+     ]
+    },
+    {
+     "call": "embr_ctx_vilebrequin();",
+     "mat": "acier_forge",
+     "label": "Bout de vilebrequin",
+     "explode": [
+      -396,
+      0,
+      300
+     ]
+    }
+   ],
+   "ancre": [
+    70,
+    -110,
+    -110
+   ]
+  }
+ ]
+}

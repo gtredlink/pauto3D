@@ -731,7 +731,7 @@
     "Chevilles mécaniques",
     "Scellement chimique"
    ],
-   "precision": "Répartit la charge sur la dalle. Ordre de grandeur demandé par une notice : béton de 150 mm au moins, sol plan à 5 mm près. Modèle représenté : huit chevilles M16 par chemin",
+   "precision": "Répartit la charge sur la dalle. Ordre de grandeur : béton de 150 mm au moins, davantage sur certains ponts ; une notice demande un sol plan à 5 mm près. Modèle représenté : huit chevilles M16 par chemin",
    "qte": "1 par chemin",
    "position": "Au sol",
    "conseil": "Suivre l'épaisseur, la qualité de béton et le couple donnés par le fabricant. Contrôler le serrage des chevilles à chaque vérification. Cheville qui tourne ou béton fissuré : pont arrêté.",

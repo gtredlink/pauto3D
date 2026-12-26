@@ -589,7 +589,7 @@
     "Joint seul",
     "Joint avec siège de ressort intégré"
    ],
-   "precision": "Élastomère sur armature métallique, au diamètre de tige (5 à 7 mm courant). Modèle représenté : jeu de 16, tige de 6 mm",
+   "precision": "Élastomère sur armature métallique, au diamètre de tige (tiges de voiture : 5 mm et plus). Modèle représenté : jeu de 16, tige de 6 mm",
    "qte": "16",
    "position": "Guides de soupape",
    "conseil": "À remplacer en cas de consommation d'huile ou de fumée bleue au démarrage.",
@@ -899,7 +899,7 @@
     "Soupape d'échappement creuse refroidie au sodium",
     "Cote réparation (tige majorée)"
    ],
-   "precision": "Diamètres propres au moteur, tige de 5 à 7 mm courante. Modèle représenté : têtes de 27 mm (admission) et 23 mm (échappement), rangées en V, tige de 6 mm",
+   "precision": "Diamètres propres au moteur, tige de 5 mm et plus. Modèle représenté : têtes de 27 mm (admission) et 23 mm (échappement), rangées en V, tige de 6 mm",
    "qte": "16 (8 + 8)",
    "position": "Culasse",
    "conseil": "Roder les sièges et contrôler l'étanchéité après remplacement. Se pose et se dépose par le dessous, côté chambre ; à l'éclaté, le groupe complet du premier cylindre est présenté devant la culasse, dans l'ordre de montage.",
