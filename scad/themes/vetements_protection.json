@@ -1,0 +1,2096 @@
+{
+ "id": "vetements_protection",
+ "titre": "Vêtements de travail et protection",
+ "scad": "vetements_protection.scad",
+ "camera": [
+  0.62,
+  0.02,
+  0.78
+ ],
+ "materiaux": {
+  "vetements_protection_bleu": {
+   "color": [
+    0.04,
+    0.09,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "vetements_protection_marine": {
+   "color": [
+    0.012,
+    0.02,
+    0.045
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "vetements_protection_bleu_clair": {
+   "color": [
+    0.07,
+    0.15,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "vetements_protection_bleu_vif": {
+   "color": [
+    0.01,
+    0.12,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vetements_protection_noir": {
+   "color": [
+    0.03,
+    0.032,
+    0.036
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "vetements_protection_gris": {
+   "color": [
+    0.18,
+    0.19,
+    0.21
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "vetements_protection_gris_clair": {
+   "color": [
+    0.72,
+    0.74,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vetements_protection_gris_fonce": {
+   "color": [
+    0.12,
+    0.125,
+    0.135
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "vetements_protection_gris_chine": {
+   "color": [
+    0.28,
+    0.3,
+    0.32
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "vetements_protection_reflet": {
+   "color": [
+    0.8,
+    0.82,
+    0.84
+   ],
+   "metalness": 0.25,
+   "roughness": 0.28
+  },
+  "vetements_protection_fluo": {
+   "color": [
+    0.5,
+    0.8,
+    0.0
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "vetements_protection_fluo_ombre": {
+   "color": [
+    0.28,
+    0.42,
+    0.0
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "vetements_protection_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "vetements_protection_boite": {
+   "color": [
+    0.9,
+    0.91,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vetements_protection_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vetements_protection_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vetements_protection_violet": {
+   "color": [
+    0.05,
+    0.07,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vetements_protection_jaune": {
+   "color": [
+    0.9,
+    0.5,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vetements_protection_vert": {
+   "color": [
+    0.01,
+    0.2,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vetements_protection_cuir": {
+   "color": [
+    0.14,
+    0.075,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "vetements_protection_semelle": {
+   "color": [
+    0.045,
+    0.045,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "vetements_protection_orange": {
+   "color": [
+    0.85,
+    0.16,
+    0.01
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "vetements_protection_visiere": {
+   "color": [
+    0.72,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.32
+  },
+  "vetements_protection_visiere_bleue": {
+   "color": [
+    0.45,
+    0.68,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.38
+  },
+  "vetements_protection_mousse": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "vetements_protection_rouge": {
+   "color": [
+    0.58,
+    0.015,
+    0.012
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "vetements_protection_caoutchouc": {
+   "color": [
+    0.16,
+    0.18,
+    0.21
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "vetements_protection_marron": {
+   "color": [
+    0.17,
+    0.055,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "vetements_protection_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "vetements_protection_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  }
+ },
+ "pieces": [
+  {
+   "id": "vetements_travail",
+   "libelle": "Veste et pantalon de travail",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Veste et pantalon, polyester et coton",
+    "Combinaison ou cotte à bretelles",
+    "Combinaison jetable pour la peinture",
+    "Pantalon avec poches pour plaques de genou"
+   ],
+   "precision": "Protègent la peau et les habits des salissures et des petites éraflures. Fermeture sous patte et boutons couverts évitent de rayer une carrosserie. Représentés à la moitié de leur taille",
+   "qte": "1 tenue portée et 1 de rechange par personne",
+   "position": "Corps, bras et jambes",
+   "conseil": "Porter des vêtements ajustés, manches serrées, cheveux attachés : un tissu ample se prend dans une pièce qui tourne. Changer une tenue imbibée d'huile ou de carburant. Remplacer un vêtement déchiré.",
+   "associees": [
+    "genouilleres",
+    "gilet_haute_visibilite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "vp_veste_corps();",
+     "mat": "vetements_protection_bleu",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Veste de travail"
+    },
+    {
+     "call": "vp_veste_col();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Veste de travail"
+    },
+    {
+     "call": "vp_veste_empiece();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Veste de travail"
+    },
+    {
+     "call": "vp_veste_poches();",
+     "mat": "vetements_protection_bleu_clair",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poches à rabat"
+    },
+    {
+     "call": "vp_veste_rabats();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poches à rabat"
+    },
+    {
+     "call": "vp_veste_lisere();",
+     "mat": "vetements_protection_reflet",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Veste de travail"
+    },
+    {
+     "call": "vp_veste_glissiere();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fermeture à glissière sous patte"
+    },
+    {
+     "call": "vp_veste_tirette();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fermeture à glissière sous patte"
+    },
+    {
+     "call": "vp_pantalon_p_corps();",
+     "mat": "vetements_protection_bleu",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    },
+    {
+     "call": "vp_pantalon_p_genou();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poche pour plaque de genou"
+    },
+    {
+     "call": "vp_pantalon_p_poches();",
+     "mat": "vetements_protection_bleu_clair",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    },
+    {
+     "call": "vp_pantalon_p_rabats();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    },
+    {
+     "call": "vp_pantalon_p_ceinture();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    },
+    {
+     "call": "vp_pantalon_p_passants();",
+     "mat": "vetements_protection_bleu",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    },
+    {
+     "call": "vp_pantalon_p_bouton();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      -67.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pantalon de travail"
+    }
+   ],
+   "ancre": [
+    -411,
+    -498,
+    17
+   ]
+  },
+  {
+   "id": "gilet_haute_visibilite",
+   "libelle": "Gilet haute visibilité",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Classe 1, 2 ou 3 selon les surfaces visibles",
+    "Jaune, orange ou rouge fluorescent",
+    "Gilet, veste ou pantalon"
+   ],
+   "precision": "Rend visible de jour par le tissu fluorescent, et de nuit par les bandes qui renvoient la lumière des phares. Norme EN ISO 20471. Surfaces minimales de tissu fluorescent et de bandes : classe 1, 0,14 et 0,10 m² ; classe 2, 0,50 et 0,13 m² ; classe 3, 0,80 et 0,20 m². Représenté à la moitié de sa taille",
+   "qte": "1 par personne, dans le véhicule de dépannage",
+   "position": "Par-dessus les vêtements",
+   "conseil": "Le porter fermé, sans rien par-dessus. Le garder propre : une bande sale renvoie moins la lumière. Le remplacer s'il est déchiré, terni ou taché.",
+   "associees": [
+    "vetements_travail"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "vp_gilet_dos();",
+     "mat": "vetements_protection_fluo_ombre",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gilet haute visibilité"
+    },
+    {
+     "call": "vp_gilet_devant();",
+     "mat": "vetements_protection_fluo",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tissu fluorescent"
+    },
+    {
+     "call": "vp_gilet_bandes();",
+     "mat": "vetements_protection_reflet",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bandes rétroréfléchissantes"
+    },
+    {
+     "call": "vp_gilet_galon();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gilet haute visibilité"
+    },
+    {
+     "call": "vp_gilet_attaches();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      -80.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fermeture"
+    }
+   ],
+   "ancre": [
+    -445,
+    99,
+    10
+   ]
+  },
+  {
+   "id": "chaussures_securite",
+   "libelle": "Chaussures de sécurité",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "S1 : talon fermé, antistatique",
+    "S2 : S1 et tige qui résiste à l'eau",
+    "S3 : S2, semelle antiperforation et crampons",
+    "Insert P en métal, PL ou PS sans métal",
+    "Semelle intérieure de rechange"
+   ],
+   "precision": "Protègent les orteils d'une pièce qui tombe. Norme EN ISO 20345 : embout prévu pour un choc de 200 J et un écrasement de 15 kN. L'insert antiperforation, en option selon le modèle, arrête un clou ou un copeau. Sur la paire, une chaussure se sépare pour montrer ses couches",
+   "qte": "1 paire par personne",
+   "position": "Pieds",
+   "conseil": "Regarder l'état avant de les porter. Remplacer la paire si la semelle est fendue, décollée ou lisse, si l'embout se voit, ou après un choc fort : le dommage peut rester caché. La semelle intérieure se change seule, par le modèle prévu par le fabricant.",
+   "associees": [
+    "vetements_travail"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "vp_chaussures_semelle_g();",
+     "mat": "vetements_protection_semelle",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Semelle d'usure à crampons"
+    },
+    {
+     "call": "vp_chaussures_insert_g();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Insert antiperforation"
+    },
+    {
+     "call": "vp_chaussures_premiere_g();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Semelle intérieure amovible"
+    },
+    {
+     "call": "vp_chaussures_embout_g();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Embout de protection"
+    },
+    {
+     "call": "vp_chaussures_tige_g();",
+     "mat": "vetements_protection_cuir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_bout_g();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_col_g();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_langue_g();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_lacets_g();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_semelle_d();",
+     "mat": "vetements_protection_semelle",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Semelle d'usure à crampons"
+    },
+    {
+     "call": "vp_chaussures_insert_d();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      0.0,
+      0.0,
+      50.0
+     ],
+     "label": "Insert antiperforation"
+    },
+    {
+     "call": "vp_chaussures_premiere_d();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      100.0
+     ],
+     "label": "Semelle intérieure amovible"
+    },
+    {
+     "call": "vp_chaussures_embout_d();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      80.0,
+      0.0,
+      118.0
+     ],
+     "label": "Embout de protection"
+    },
+    {
+     "call": "vp_chaussures_tige_d();",
+     "mat": "vetements_protection_cuir",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_bout_d();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_col_d();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_langue_d();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Tige"
+    },
+    {
+     "call": "vp_chaussures_lacets_d();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      168.0
+     ],
+     "label": "Tige"
+    }
+   ],
+   "ancre": [
+    -44,
+    -557,
+    102
+   ]
+  },
+  {
+   "id": "gants_jetables",
+   "libelle": "Gants jetables en nitrile",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Boîte distributrice, par taille",
+    "Nitrile fin ou épais",
+    "Surface lisse ou texturée"
+   ],
+   "precision": "Gardent les mains propres pendant une vidange ou un travail salissant. Le nitrile résiste bien aux huiles, aux graisses et aux produits pétroliers, mais mal aux cétones comme l'acétone. Il ne contient pas de latex naturel",
+   "qte": "1 boîte par taille au poste",
+   "position": "Mains",
+   "conseil": "Changer le gant dès qu'il est percé ou qu'un produit l'a touché. Il n'est pas fait pour tremper la main dans un solvant : prendre alors un gant pour produits chimiques. Jamais de gants près d'une pièce qui tourne : le gant accroché entraîne la main.",
+   "associees": [
+    "gants_chimiques",
+    "gants_manutention"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "vp_nitrile_boite();",
+     "mat": "vetements_protection_boite",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîte distributrice"
+    },
+    {
+     "call": "vp_nitrile_etiquette();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîte distributrice"
+    },
+    {
+     "call": "vp_nitrile_encre();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîte distributrice"
+    },
+    {
+     "call": "vp_nitrile_bandeau();",
+     "mat": "vetements_protection_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Boîte distributrice"
+    },
+    {
+     "call": "vp_nitrile_touffe();",
+     "mat": "vetements_protection_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gants fins à usage unique"
+    },
+    {
+     "call": "vp_nitrile_gant();",
+     "mat": "vetements_protection_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gants fins à usage unique"
+    }
+   ],
+   "ancre": [
+    254,
+    -591,
+    60
+   ]
+  },
+  {
+   "id": "gants_manutention",
+   "libelle": "Gants de manutention et anticoupure",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Manutention, paume enduite",
+    "Anticoupure, lettre A à F",
+    "Renfort contre les chocs, marqué P"
+   ],
+   "precision": "Protègent des arêtes vives et améliorent la prise. Norme EN 388 : quatre repères pour l'abrasion, la coupure, la déchirure et la perforation, puis une lettre de A à F pour la coupure à la lame droite. F résiste le plus. X veut dire non testé, ou essai non applicable. Marquage représenté : exemple 4X43D",
+   "qte": "1 paire par personne, à sa taille",
+   "position": "Mains",
+   "conseil": "Pour la tôle, le verre et les pièces coupantes. Jamais de gants près d'une perceuse, d'un tour ou d'une autre pièce qui tourne : le gant accroché entraîne la main. Un gant anticoupure n'arrête pas forcément une aiguille ou une pointe. Le remplacer s'il est coupé, troué ou durci.",
+   "associees": [
+    "gants_jetables",
+    "gants_chimiques"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "vp_manutention_tricot_d();",
+     "mat": "vetements_protection_gris_chine",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tricot anticoupure"
+    },
+    {
+     "call": "vp_manutention_paume();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Enduction de la paume"
+    },
+    {
+     "call": "vp_manutention_bord_d();",
+     "mat": "vetements_protection_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tricot anticoupure"
+    },
+    {
+     "call": "vp_manutention_tricot_g();",
+     "mat": "vetements_protection_gris_chine",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tricot anticoupure"
+    },
+    {
+     "call": "vp_manutention_bouts();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Enduction de la paume"
+    },
+    {
+     "call": "vp_manutention_bord_g();",
+     "mat": "vetements_protection_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tricot anticoupure"
+    },
+    {
+     "call": "vp_manutention_marque();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : norme et niveaux"
+    },
+    {
+     "call": "vp_manutention_marque_encre();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : norme et niveaux"
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_fond();",
+     "mat": "vetements_protection_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_c_violet();",
+     "mat": "vetements_protection_violet",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_c_gris_chine();",
+     "mat": "vetements_protection_gris_chine",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_c_vert();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_c_orange();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_c_rouge();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_alerte();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_gants_g_gant_texte();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel gant pour quel travail",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -13,
+    -143,
+    24
+   ]
+  },
+  {
+   "id": "gants_chimiques",
+   "libelle": "Gants pour produits chimiques",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Nitrile épais : huiles, carburants",
+    "Butyle : cétones, acides forts",
+    "Néoprène : acides et bases",
+    "PVC : acides, bases, alcools"
+   ],
+   "precision": "Couvrent la main et le poignet face aux solvants, acides et bases. Norme EN ISO 374-1 : le type A résiste plus de 30 min à au moins 6 produits de la liste d'essai, le type B plus de 30 min à au moins 3, le type C plus de 10 min à au moins 1. Les lettres sous le pictogramme désignent ces produits",
+   "qte": "1 paire par personne et par type de produit",
+   "position": "Mains et avant-bras",
+   "conseil": "Choisir la matière selon la fiche de données de sécurité du produit et la notice du gant. Le temps d'essai n'est pas une durée de protection garantie. Chercher un trou avant usage. Jeter un gant gonflé, durci, collant ou percé. Pour la haute tension, prendre des gants isolants : voir la vue Intervention haute tension et protection.",
+   "associees": [
+    "gants_jetables",
+    "lunettes_protection"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "vp_chimiques_gant_d();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant long à manchette"
+    },
+    {
+     "call": "vp_chimiques_bord_d();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant long à manchette"
+    },
+    {
+     "call": "vp_chimiques_etiq_d();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : type et lettres"
+    },
+    {
+     "call": "vp_chimiques_encre_d();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : type et lettres"
+    },
+    {
+     "call": "vp_chimiques_gant_g();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant long à manchette"
+    },
+    {
+     "call": "vp_chimiques_bord_g();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gant long à manchette"
+    },
+    {
+     "call": "vp_chimiques_etiq_g();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : type et lettres"
+    },
+    {
+     "call": "vp_chimiques_encre_g();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      -12.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marquage : type et lettres"
+    }
+   ],
+   "ancre": [
+    -89,
+    495,
+    34
+   ]
+  },
+  {
+   "id": "protection_respiratoire",
+   "libelle": "Demi-masque à cartouches et masque FFP",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Demi-masque réutilisable",
+    "Cartouche antigaz A, B, E, K ou AX",
+    "Filtre à particules P1, P2 ou P3",
+    "Cartouche combinée gaz et particules",
+    "Masque jetable FFP1, FFP2 ou FFP3"
+   ],
+   "precision": "Filtrent l'air respiré. Un filtre à particules arrête poussières et brouillards, jamais les gaz ni les vapeurs. Une cartouche antigaz arrête les gaz de sa lettre : A, marron, vapeurs organiques ; B, gris, gaz inorganiques ; E, jaune, gaz acides ; K, vert, ammoniac. Classes 1 à 3 : capacité croissante. Masques jetables, norme EN 149 : FFP1 arrête au moins 80 % des particules d'essai, FFP2 94 %, FFP3 99 %",
+   "qte": "1 demi-masque par personne ; cartouches et filtres par paire",
+   "position": "Nez et bouche",
+   "conseil": "Peinture à isocyanates au pistolet : une cartouche ne suffit pas, il faut un appareil à arrivée d'air respirable. Une cartouche se sature et laisse alors tout passer : la changer selon la notice, avant sa date limite, et sans attendre si une odeur passe. Aucun masque filtrant ne convient quand l'oxygène manque. La barbe empêche l'étanchéité. Contrôler l'ajustement à chaque port.",
+   "associees": [
+    "lunettes_protection"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "vp_masque_jupe();",
+     "mat": "vetements_protection_caoutchouc",
+     "explode": [
+      -40.0,
+      35.0,
+      0.0
+     ],
+     "label": "Pièce faciale souple"
+    },
+    {
+     "call": "vp_masque_soupape();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      -14.0,
+      35.0,
+      0.0
+     ],
+     "label": "Soupape d'expiration"
+    },
+    {
+     "call": "vp_masque_soupape_grille();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      -14.0,
+      35.0,
+      0.0
+     ],
+     "label": "Soupape d'expiration"
+    },
+    {
+     "call": "vp_masque_cartouche_d();",
+     "mat": "vetements_protection_gris_clair",
+     "explode": [
+      -23.0,
+      64.2,
+      3.4
+     ],
+     "label": "Cartouche antigaz"
+    },
+    {
+     "call": "vp_masque_couleur_d();",
+     "mat": "vetements_protection_marron",
+     "explode": [
+      -23.0,
+      64.2,
+      3.4
+     ],
+     "label": "Bague de couleur : type A, marron"
+    },
+    {
+     "call": "vp_masque_prefiltre_d();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      -6.0,
+      93.5,
+      6.8
+     ],
+     "label": "Filtre à particules"
+    },
+    {
+     "call": "vp_masque_couvercle_d();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      8.0,
+      117.6,
+      9.6
+     ],
+     "label": "Couvercle du filtre"
+    },
+    {
+     "call": "vp_masque_cartouche_g();",
+     "mat": "vetements_protection_gris_clair",
+     "explode": [
+      -23.0,
+      5.8,
+      3.4
+     ],
+     "label": "Cartouche antigaz"
+    },
+    {
+     "call": "vp_masque_couleur_g();",
+     "mat": "vetements_protection_marron",
+     "explode": [
+      -23.0,
+      5.8,
+      3.4
+     ],
+     "label": "Bague de couleur : type A, marron"
+    },
+    {
+     "call": "vp_masque_prefiltre_g();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      -6.0,
+      -23.5,
+      6.8
+     ],
+     "label": "Filtre à particules"
+    },
+    {
+     "call": "vp_masque_couvercle_g();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      8.0,
+      -47.6,
+      9.6
+     ],
+     "label": "Couvercle du filtre"
+    },
+    {
+     "call": "vp_masque_sangles();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      -40.0,
+      35.0,
+      0.0
+     ],
+     "label": "Sangles de tête"
+    },
+    {
+     "call": "vp_masque_calotte();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      -40.0,
+      35.0,
+      0.0
+     ],
+     "label": "Sangles de tête"
+    },
+    {
+     "call": "vp_masque_ffp_coque();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      -10.0,
+      35.0,
+      0.0
+     ],
+     "label": "Masque jetable à particules (FFP)"
+    },
+    {
+     "call": "vp_masque_ffp_barrette();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      -10.0,
+      35.0,
+      0.0
+     ],
+     "label": "Masque jetable à particules (FFP)"
+    },
+    {
+     "call": "vp_masque_ffp_valve();",
+     "mat": "vetements_protection_jaune",
+     "explode": [
+      -10.0,
+      35.0,
+      0.0
+     ],
+     "label": "Masque jetable à particules (FFP)"
+    },
+    {
+     "call": "vp_masque_ffp_elastiques();",
+     "mat": "vetements_protection_jaune",
+     "explode": [
+      -10.0,
+      35.0,
+      0.0
+     ],
+     "label": "Masque jetable à particules (FFP)"
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_fond();",
+     "mat": "vetements_protection_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_c_blanc();",
+     "mat": "vetements_protection_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_c_marron();",
+     "mat": "vetements_protection_marron",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_c_jaune();",
+     "mat": "vetements_protection_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_c_vert();",
+     "mat": "vetements_protection_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_c_rouge();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_alerte();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    },
+    {
+     "call": "vp_panneau_filtres_g_filtre_texte();",
+     "mat": "vetements_protection_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Panneau : quel filtre pour quel polluant",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -442,
+    607,
+    118
+   ]
+  },
+  {
+   "id": "ecran_facial",
+   "libelle": "Écran facial de meulage",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Visière transparente en polycarbonate",
+    "Visière de rechange",
+    "Écran grillagé",
+    "Serre-tête ou montage sur casque"
+   ],
+   "precision": "Couvre tout le visage contre les éclats et les projections. Il se relève sur le front. On trouve encore des modèles marqués EN 166 ; la norme EN ISO 16321 la remplace depuis fin 2025",
+   "qte": "1 par poste de meulage",
+   "position": "Devant le visage",
+   "conseil": "L'écran n'est pas étanche : garder des lunettes de protection dessous contre les poussières. Vérifier que le marquage de la visière couvre le travail prévu. Remplacer une visière rayée, fendue ou jaunie, par le modèle prévu pour le serre-tête. Un écran de meulage ne protège ni de l'arc de soudage ni de l'arc électrique : voir les vues Établi et Intervention haute tension.",
+   "associees": [
+    "lunettes_protection",
+    "protection_auditive"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "vp_ecran_visiere();",
+     "mat": "vetements_protection_visiere",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Visière remplaçable"
+    },
+    {
+     "call": "vp_ecran_bord();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      -28.0,
+      0.0,
+      0.0
+     ],
+     "label": "Visière remplaçable"
+    },
+    {
+     "call": "vp_ecran_front();",
+     "mat": "vetements_protection_gris_fonce",
+     "explode": [
+      -90.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-visière"
+    },
+    {
+     "call": "vp_ecran_serre();",
+     "mat": "vetements_protection_gris_fonce",
+     "explode": [
+      -104.0,
+      0.0,
+      52.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "vp_ecran_mousse();",
+     "mat": "vetements_protection_mousse",
+     "explode": [
+      -104.0,
+      0.0,
+      52.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "vp_ecran_arceau();",
+     "mat": "vetements_protection_gris_fonce",
+     "explode": [
+      -104.0,
+      0.0,
+      52.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "vp_ecran_molette();",
+     "mat": "vetements_protection_bleu_vif",
+     "explode": [
+      -104.0,
+      0.0,
+      52.0
+     ],
+     "label": "Serre-tête réglable"
+    },
+    {
+     "call": "vp_ecran_pivots();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      -104.0,
+      0.0,
+      52.0
+     ],
+     "label": "Serre-tête réglable"
+    }
+   ],
+   "ancre": [
+    -343,
+    274,
+    207
+   ]
+  },
+  {
+   "id": "protection_auditive",
+   "libelle": "Casque antibruit et bouchons",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Casque à arceau",
+    "Bouchons en mousse, à usage unique",
+    "Bouchons réutilisables, avec cordon",
+    "Coussinets et mousses de rechange"
+   ],
+   "precision": "Réduisent le bruit qui arrive à l'oreille. Norme EN 352. Pour une journée de 8 h : à partir de 80 dB(A), l'employeur met des protections à disposition ; à partir de 85 dB(A), leur port est obligatoire ; 87 dB(A) sous la protection ne doivent jamais être dépassés",
+   "qte": "1 casque par personne ; bouchons en boîte",
+   "position": "Sur les oreilles ; dans le conduit de l'oreille",
+   "conseil": "Régler l'arceau pour que les coussinets touchent la peau tout autour. Une branche de lunettes épaisse ou des cheveux créent une fuite. Garder la protection pendant tout le bruit. Changer coussinets et mousses fendus, durcis ou écrasés, avec le kit du même modèle.",
+   "associees": [
+    "ecran_facial",
+    "lunettes_protection"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "vp_casque_coquille_d();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      34.0,
+      0.0
+     ],
+     "label": "Coquille"
+    },
+    {
+     "call": "vp_casque_etrier_d();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      0.0,
+      34.0,
+      0.0
+     ],
+     "label": "Coquille"
+    },
+    {
+     "call": "vp_casque_mousse_d();",
+     "mat": "vetements_protection_mousse",
+     "explode": [
+      0.0,
+      8.0,
+      0.0
+     ],
+     "label": "Mousse intérieure"
+    },
+    {
+     "call": "vp_casque_coussinet_d();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      -18.0,
+      0.0
+     ],
+     "label": "Coussinet d'étanchéité"
+    },
+    {
+     "call": "vp_casque_coquille_g();",
+     "mat": "vetements_protection_rouge",
+     "explode": [
+      0.0,
+      -34.0,
+      0.0
+     ],
+     "label": "Coquille"
+    },
+    {
+     "call": "vp_casque_etrier_g();",
+     "mat": "vetements_protection_acier",
+     "explode": [
+      0.0,
+      -34.0,
+      0.0
+     ],
+     "label": "Coquille"
+    },
+    {
+     "call": "vp_casque_mousse_g();",
+     "mat": "vetements_protection_mousse",
+     "explode": [
+      0.0,
+      -8.0,
+      0.0
+     ],
+     "label": "Mousse intérieure"
+    },
+    {
+     "call": "vp_casque_coussinet_g();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      18.0,
+      0.0
+     ],
+     "label": "Coussinet d'étanchéité"
+    },
+    {
+     "call": "vp_casque_arceau();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Arceau"
+    },
+    {
+     "call": "vp_casque_glissieres();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Arceau"
+    },
+    {
+     "call": "vp_casque_confort();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      0.0,
+      0.0,
+      46.0
+     ],
+     "label": "Arceau"
+    },
+    {
+     "call": "vp_casque_bouchons();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bouchons d'oreilles en mousse"
+    },
+    {
+     "call": "vp_casque_etui();",
+     "mat": "vetements_protection_visiere_bleue",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bouchons d'oreilles en mousse"
+    },
+    {
+     "call": "vp_casque_bouchons_etui();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bouchons d'oreilles en mousse"
+    }
+   ],
+   "ancre": [
+    -85,
+    187,
+    100
+   ]
+  },
+  {
+   "id": "lunettes_protection",
+   "libelle": "Lunettes et surlunettes de protection",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Lunettes à branches",
+    "Surlunettes, par-dessus des lunettes de vue",
+    "Lunettes-masque étanches aux gouttelettes",
+    "Lunettes à verres correcteurs"
+   ],
+   "precision": "Protègent les yeux des éclats et des poussières, de face et sur les côtés. Marquage EN 166 sur les anciens modèles, EN ISO 16321 sur les nouveaux. Des lunettes de vue ordinaires ne protègent pas",
+   "qte": "1 paire par personne",
+   "position": "Devant les yeux",
+   "conseil": "Pour un liquide qui peut gicler (acide de batterie, liquide de frein, solvant), prendre des lunettes-masque. Ajouter un écran facial si la projection est forte. Nettoyer à l'eau, sans frotter à sec. Remplacer un verre rayé ou fendu : il gêne la vue et résiste moins.",
+   "associees": [
+    "ecran_facial"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "vp_lunettes_verre();",
+     "mat": "vetements_protection_visiere",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "vp_lunettes_monture();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "vp_lunettes_branches();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "vp_lunettes_nez();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lunettes à branches"
+    },
+    {
+     "call": "vp_lunettes_sur_verre();",
+     "mat": "vetements_protection_visiere",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surlunettes, par-dessus des lunettes de vue"
+    },
+    {
+     "call": "vp_lunettes_sur_coques();",
+     "mat": "vetements_protection_visiere_bleue",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surlunettes, par-dessus des lunettes de vue"
+    },
+    {
+     "call": "vp_lunettes_sur_vis();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Surlunettes, par-dessus des lunettes de vue"
+    }
+   ],
+   "ancre": [
+    320,
+    -281,
+    49
+   ]
+  },
+  {
+   "id": "casquette_antiheurt",
+   "libelle": "Casquette anti-heurt",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Visière longue ou courte",
+    "Coque intérieure de rechange",
+    "Tissu aéré ou plein"
+   ],
+   "precision": "Protège la tête quand on se cogne contre un bras de pont, un capot ou un dessous de caisse. Une coque rigide se cache sous le tissu. Norme EN 812",
+   "qte": "1 par personne",
+   "position": "Tête",
+   "conseil": "Elle ne remplace pas un casque : elle ne protège pas d'un objet qui tombe. Remplacer la coque ou la casquette après un choc fort, ou si la coque est fendue. Sortir la coque avant de laver le tissu.",
+   "associees": [
+    "vetements_travail"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "vp_casquette_coque();",
+     "mat": "vetements_protection_gris_clair",
+     "explode": [
+      115.0,
+      190,
+      12.0
+     ],
+     "label": "Coque rigide intérieure"
+    },
+    {
+     "call": "vp_casquette_mousse();",
+     "mat": "vetements_protection_mousse",
+     "explode": [
+      115.0,
+      190,
+      -32.0
+     ],
+     "label": "Mousse de confort"
+    },
+    {
+     "call": "vp_casquette_toile();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -60.0,
+      190,
+      142.0
+     ],
+     "label": "Casquette en tissu"
+    },
+    {
+     "call": "vp_casquette_visiere();",
+     "mat": "vetements_protection_marine",
+     "explode": [
+      -60.0,
+      190,
+      142.0
+     ],
+     "label": "Casquette en tissu"
+    },
+    {
+     "call": "vp_casquette_coutures();",
+     "mat": "vetements_protection_bleu_clair",
+     "explode": [
+      -60.0,
+      190,
+      142.0
+     ],
+     "label": "Casquette en tissu"
+    },
+    {
+     "call": "vp_casquette_bouton();",
+     "mat": "vetements_protection_bleu_clair",
+     "explode": [
+      -60.0,
+      190,
+      142.0
+     ],
+     "label": "Casquette en tissu"
+    },
+    {
+     "call": "vp_casquette_galon();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      -60.0,
+      190,
+      142.0
+     ],
+     "label": "Casquette en tissu"
+    }
+   ],
+   "ancre": [
+    230,
+    420,
+    130
+   ]
+  },
+  {
+   "id": "genouilleres",
+   "libelle": "Genouillères",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Type 1 : à sangles autour de la jambe",
+    "Type 2 : plaque dans la poche du pantalon",
+    "Type 3 : tapis de genoux",
+    "Niveau 0, 1 ou 2 selon le sol"
+   ],
+   "precision": "Répartissent l'appui quand on travaille à genoux. Norme EN 14404 : le niveau 1 résiste à une pointe poussée à 100 N, le niveau 2 à 250 N, le niveau 0 n'est pas prévu contre la perforation",
+   "qte": "1 paire par personne",
+   "position": "Genoux ; poche du pantalon de travail",
+   "conseil": "Pour une plaque de type 2, prendre le pantalon prévu par le fabricant : la poche la garde devant le genou. Serrer les sangles sans couper la circulation. Remplacer une mousse tassée ou une coque fendue.",
+   "associees": [
+    "vetements_travail"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "vp_genou_coque();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      52.0
+     ],
+     "label": "Coque dure"
+    },
+    {
+     "call": "vp_genou_mousse();",
+     "mat": "vetements_protection_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Genouillère à sangles (type 1)"
+    },
+    {
+     "call": "vp_genou_sangles();",
+     "mat": "vetements_protection_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangles élastiques"
+    },
+    {
+     "call": "vp_genou_boucles();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Sangles élastiques"
+    },
+    {
+     "call": "vp_genou_plaque();",
+     "mat": "vetements_protection_orange",
+     "explode": [
+      0.0,
+      14.0,
+      0.0
+     ],
+     "label": "Plaque pour poche de pantalon (type 2)"
+    }
+   ],
+   "ancre": [
+    267,
+    97,
+    40
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan de travail (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "contexte": true,
+   "num": 13,
+   "geo": [
+    {
+     "call": "vp_plan_plan();",
+     "mat": "vetements_protection_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Perceuse : porter des vêtements ajustés, attention aux manches et aux cheveux longs. : https://inrs.fr/dam/jcr:1a19d34c-39ba-4dec-9459-5518aa4169b5/ed875.pdf",
+  "Pas de vêtements amples ; attacher les cheveux longs ; les manches peuvent être accrochées par les pièces tournantes. : https://www.cchst.ca/oshanswers/safety_haz/metalworking/drillpresses.html",
+  "Tableau des surfaces minimales : 0,14 et 0,10 ; 0,50 et 0,13 ; 0,80 et 0,20 m². : https://sip-protection.com/fr/technique/normes/en-iso-20471",
+  "Notice : mêmes surfaces minimales pour les classes 1, 2 et 3. : https://fr.elis.com/sites/fr.elis.com/files/ppe/UI_Vis%C3%A9o_FR_Veste_Pantalon.pdf",
+  "Garder le vêtement propre ; un matériau sale est moins visible ; remplacer un vêtement usé, déchiré ou souillé. : https://www.cchst.ca/oshanswers/prevention/ppe/high_visibility.html",
+  "EN ISO 20345 : embout résistant à au moins 200 J et 15 kN. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6509.pdf",
+  "Embout essayé à 200 joules et à 15 kilonewtons. : https://www.uvex-safety.com/en/knowledge/safety-standards/safety-footwear/",
+  "Embout : au moins 200 J. : https://www.suva.ch/fr-ch/prevention/regles-vitales-et-dispositions/bien-protege-avec-un-equipement-de-protection-individuelle/protection-des-pieds/chaussures-de-securite-types-marquage",
+  "Vérifier fissures et embouts exposés ; remplacer après un incident, même sans dommage visible. : https://www.cchst.ca/oshanswers/prevention/ppe/footwear.html",
+  "Le port de gants peut être dangereux s'il existe un risque de happement ou d'entraînement par un élément mobile, comme un outil tournant. : https://inrs.fr/dam/jcr:cd912671-9252-4bc0-a941-21efbc69ab58/ed6499.pdf",
+  "Nitrile : résistance large (huiles, graisses, produits pétroliers), faible résistance aux cétones. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-112.pdf",
+  "Nitrile : adapté aux huiles, graisses et alcools ; déconseillé avec les cétones. : https://safety.fsu.edu/safety_manual/OSHA%20Glove%20Selection%20Chart.pdf",
+  "Ne pas porter de gants usés ou déchirés. : https://www.cchst.ca/oshanswers/prevention/ppe/gloves.html",
+  "EN 388 : abrasion, coupure, déchirure, perforation, puis coupure ISO de A à F. : https://www.ejendals.com/globalassets/new-structure/pdf/en-standards/standards-safety-glove/standards-safety-glove_fr.pdf",
+  "Classes A à F, de 2 à 30 newtons, essai à la lame droite. : https://www.uvex-safety.com/en/knowledge/safety-standards/safety-gloves/",
+  "Un gant conforme à l'EN 388 ne protège pas forcément des objets pointus comme les aiguilles. : https://www.suva.ch/fr-ch/prevention/regles-vitales-et-dispositions/bien-protege-avec-un-equipement-de-protection-individuelle/protection-de-la-peau-protection-des-mains-protection-des-bras/gants-de-protection-risques-mecaniques",
+  "Les filtres P1, P2 et P3 protègent seulement des poussières et aérosols. : https://www.suva.ch/de-ch/praevention/lebenswichtige-regeln-und-bestimmungen/gut-geschuetzt-mit-persoenlicher-schutzausruestung/atemschutzmasken-bei-der-arbeit/auswahlhilfe-fuer-partikelfilter-und-gasfilter",
+  "Le masque à poussières n'offre pas de protection contre les vapeurs et les gaz. : https://ec.europa.eu/taxation_customs/dds2/SAMANCTA/FR/Safety/RespiratoryProtection_FR.htm",
+  "Tableau des types et couleurs : A marron, B gris, E jaune, K vert. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-98.pdf",
+  "Efficacité de filtration d'au moins 80, 94 et 99 %. : https://www.uvex-safety.com/en/knowledge/safety-standards/respiratory-protection/",
+  "FFP1 arrête au moins 80 % de l'aérosol d'essai, FFP2 94 %, FFP3 99 %. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-146.pdf",
+  "Pulvérisation d'isocyanates : appareil alimenté en air, porté aussi pendant le temps de purge de la cabine. : https://www.hse.gov.uk/pubns/indg388.pdf",
+  "Les personnes présentes portent un masque à adduction d'air pendant la pulvérisation et ensuite. : https://reptox.cnesst.gouv.qc.ca/asthme/prevention-intervention/Documents/GuideCarrosserie.pdf",
+  "Les cartouches peuvent atteindre leur limite d'absorption et se saturer. : https://www.cchst.ca/oshanswers/prevention/ppe/respslct.html",
+  "Changer le filtre avant de sentir l'odeur ou le goût du produit. : https://www.hse.gov.uk/pubns/priced/hsg53.pdf",
+  "EN ISO 16321-1 remplace l'EN 166 en novembre 2025. : https://www.bsigroup.com/en-GB/insights-and-media/insights/blogs/a-new-era-in-eye-protection-understanding-en-iso-16321/",
+  "L'EN ISO 16321 remplace l'EN 166 ; fin de transition fin 2025. : https://www.fishersci.be/be/en/lab-reporter/2025/issue-4/en-iso-16321.html",
+  "L'EN 166 est remplacée par l'EN ISO 16321. : https://www.uvex-safety.com/en/knowledge/safety-standards/safety-glasses/",
+  "Les écrans faciaux n'assurent pas l'étanchéité vis-à-vis du milieu ambiant. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-798.pdf",
+  "Lunettes étanches à ventilation indirecte : éclaboussures de produits chimiques. : https://www.cchst.ca/oshanswers/prevention/ppe/glasses.html",
+  "Seuils de 80, 85 et 87 dB(A) sur 8 heures. : https://www.inrs.fr/risques/bruit/reglementation.html",
+  "Directive : 80 et 85 dB(A) déclenchent l'action, 87 dB(A) est la limite. : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32003L0010",
+  "L'arceau doit être bien ajusté pour garder une bonne étanchéité. : https://www.cchst.ca/oshanswers/prevention/ppe/ear_prot.html",
+  "Coussinets en contact étroit, sur tout le tour. : https://ec.europa.eu/taxation_customs/dds2/SAMANCTA/FR/Safety/HearingProtection_FR.htm",
+  "EN 812 : pas conçue contre les chutes ou projections d'objets. : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-993.pdf",
+  "La casquette anti-heurt ne peut pas remplacer un casque. : https://www.suva.ch/fr-ch/prevention/regles-vitales-et-dispositions/bien-protege-avec-un-equipement-de-protection-individuelle/protection-de-la-tete/quels-sont-les-differents-types-de-casques-de-protection",
+  "Niveau 1 : au moins 100 N ; niveau 2 : au moins 250 N. : https://www.fristads.com/en/en-14404",
+  "Niveau 1 : 100 N ; niveau 2 : 250 N. : https://fr.elis.com/en/workwear/personal-protective-equipment/knee-protection-en-14404"
+ ]
+}
