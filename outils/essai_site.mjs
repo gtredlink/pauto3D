@@ -43,6 +43,10 @@ try {
   await va("#/"); await dors(500); await attend(pret); await dors(1500);
   await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Pont élévateur").click()`); dit("le pont ouvre sa vue", await attend(`location.hash === "#/t/pont_deux_colonnes"`)); await dors(500); await attend(pret);
   await va("#/"); await dors(500); await attend(pret); await dors(1500);
+  await js(`[...document.querySelectorAll(".hs-dot")].find((e) => e.title === "Vêtements de travail et protection").click()`); dit("les vêtements ouvrent leur vue", await attend(`location.hash === "#/t/vetements_protection"`)); await dors(500); await attend(pret);
+  await va("#/"); await dors(500); await attend(pret); await dors(1500);
+  await js(`[...document.querySelectorAll("#legend .rub-row")].find((e) => e.querySelector(".lib").firstChild.textContent === "Outillage d'atelier").click()`); dit("la ligne outillage du menu ouvre sa rubrique", await attend(`location.hash === "#/r/outillage"`));
+  await va("#/"); await dors(500); await attend(pret); await dors(1500);
   let a, b; for (const f = Date.now() + 45000; Date.now() < f;) { a = await js("__img"); await dors(1500); b = await js("__img"); if (a === b) break; } dit("aucun calcul au repos", a === b, `${b - a} dessins`);
   await js(`document.querySelector('#motor [data-m="essence"]').click()`);
   await va("#/t/culasse"); dit("vue culasse chargée", await attend(pret)); await dors(3000); await photo("vue");

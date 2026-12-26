@@ -1421,16 +1421,50 @@
      "mat": "conso_blanc"
     },
     {
+     "call": "conso_papier();",
+     "mat": "conso_blanc"
+    },
+    {
+     "call": "conso_bac();",
+     "mat": "conso_bleu"
+    },
+    {
+     "call": "conso_bac_contenu();",
+     "mat": "conso_ambre"
+    }
+   ],
+   "ancre": [
+    -1015,
+    -2830,
+    1060
+   ]
+  },
+  {
+   "id": "vetements",
+   "num": 92,
+   "libelle": "Vêtements de travail et protection",
+   "vendable": true,
+   "rubrique": "consommables",
+   "vue": "vetements_protection",
+   "horsCadre": true,
+   "explode": [
+    -300,
+    -1500,
+    0
+   ],
+   "ancre": [
+    -400,
+    -3050,
+    1330
+   ],
+   "geo": [
+    {
      "call": "conso_gants_boites();",
      "mat": "conso_bleu"
     },
     {
      "call": "conso_gants();",
      "mat": "conso_gant"
-    },
-    {
-     "call": "conso_papier();",
-     "mat": "conso_blanc"
     },
     {
      "call": "conso_vetements();",
@@ -1447,20 +1481,7 @@
     {
      "call": "conso_semelles();",
      "mat": "vehicule_pneu"
-    },
-    {
-     "call": "conso_bac();",
-     "mat": "conso_bleu"
-    },
-    {
-     "call": "conso_bac_contenu();",
-     "mat": "conso_ambre"
     }
-   ],
-   "ancre": [
-    -1260,
-    -2850,
-    1590
    ]
   },
   {

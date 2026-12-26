@@ -451,7 +451,7 @@ function buildLegend() {
     $("#panelEyebrow").textContent = "Rubriques";
     const all = rubriquesMotor().flatMap(themesMotor);
     $("#panelCount").textContent = `${all.filter((t) => themeById.has(t.id)).length} vues disponibles sur ${all.length}`;
-    const zoneOf = new Map(interactiveParts().map((p) => [p.rubrique, p]));
+    const zoneOf = new Map(interactiveParts().filter((p) => !p.vue).map((p) => [p.rubrique, p]));      // le pont et les vêtements mènent droit à leur vue : la ligne du menu garde sa rubrique
     let domaine = null;
     rubriquesMotor().forEach((r, i) => {
       const d = site.domaines?.find((x) => x.rubriques.includes(r.id))?.titre;      // intertitre au premier élément de chaque domaine
@@ -459,7 +459,7 @@ function buildLegend() {
       const p = zoneOf.get(r.id);                       // zone cliquable sur le véhicule, s'il y en a une
       const li = document.createElement("li");
       li.className = "rub";
-      if (p) p.homeNum = i + 1;                          // même numéro dans le menu et sur la pastille de la zone
+      for (const q of interactiveParts()) if (q.rubrique === r.id) q.homeNum = i + 1;                          // même numéro dans le menu et sur la pastille de la zone
       li.innerHTML = `<div class="rub-row"><span class="num">${i + 1}</span><span class="lib">${esc(rTitre(r))}<span class="sub">${esc(rResume(r))}</span></span>` +
         `<button class="chev" aria-label="Voir les thèmes"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>` +
         `<ul class="sub-themes">${themesMotor(r).map((t) => `<li><a href="#/t/${esc(t.id)}" class="${themeById.has(t.id) ? "" : "off"}">${esc(t.titre)}</a></li>`).join("")}</ul>`;
