@@ -485,7 +485,7 @@
     "Lecture sur le volant moteur",
     "Lecture sur une cible derrière la poulie ou sur le vilebrequin"
    ],
-   "precision": "Lit une couronne cible à dent manquante (60-2 courante) ; entrefer de l'ordre de 0,5 à 1,5 mm, à la valeur du constructeur ; modèle représenté : capteur radial au-dessus de la couronne cible du volant, en variante sur une cible derrière la poulie",
+   "precision": "Lit une couronne cible à dent manquante (60-2 courante) ; entrefer de l'ordre de 0,3 à 1,8 mm selon le capteur, à la valeur du constructeur ; modèle représenté : capteur radial au-dessus de la couronne cible du volant, en variante sur une cible derrière la poulie",
    "qte": "1",
    "position": "Carter d'embrayage face au volant moteur, ou carter de distribution face à la cible de poulie",
    "conseil": "Symptômes : moteur qui ne démarre pas, parfois sans voyant, calages, compte-tours immobile au démarreur ; codes P0335 à P0339. Contrôle : capteur inductif, résistance de l'ordre de 200 à 1 000 Ω et signal sinusoïdal à l'oscilloscope ; capteur à effet Hall, alimentation puis signal carré, jamais d'ohmmètre. Respecter l'entrefer et nettoyer la limaille de la tête.",

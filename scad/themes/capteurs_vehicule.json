@@ -259,7 +259,7 @@
    "precision": "Capteur optique clipsé dans un support collé au pare-brise, couplé au verre par un coussinet de gel transparent ; modèle représenté : capteur pluie et luminosité derrière le rétroviseur",
    "qte": "1",
    "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
-   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; vérifier le coussinet (bulles, décollement). Au remplacement du pare-brise : coussinet de gel neuf posé sans bulle sur verre propre et sec, puis adaptation au diagnostic si le constructeur la demande.",
+   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; vérifier le coussinet (bulles, décollement). Au remplacement du pare-brise : coussinet de gel intact ou neuf, posé sur verre propre, sec et dégraissé, sans bulle visible, puis initialisation du capteur au diagnostic selon le constructeur. Contrôle simple : essuyage automatique enclenché, arroser la zone du capteur, les balais doivent partir.",
    "associees": [
     "camera"
    ],
@@ -409,7 +409,7 @@
    "precision": "Fixé sur le support de pédalier, poussoir en appui sur le bras de pédale ; souvent double contact (feux stop et calculateur moteur ou ESP) ; modèle représenté : contacteur à poussoir 4 broches",
    "qte": "1",
    "position": "Habitacle, support de la pédale de frein",
-   "conseil": "Symptômes : feux stop allumés en permanence ou éteints, régulateur de vitesse qui se coupe ou refuse de s'enclencher, levier de boîte automatique bloqué en P, voyant ; code P0571 ou code de cohérence des contacts. Contrôle : continuité ou valeur au diagnostic, pédale relâchée puis appuyée. Régler la course selon le constructeur (contacteur à verrouillage par quart de tour souvent à usage unique).",
+   "conseil": "Symptômes : feux stop allumés en permanence ou éteints, régulateur de vitesse qui se coupe ou refuse de s'enclencher, levier de boîte automatique bloqué en P, voyant ; code P0571 ou code de cohérence des contacts. Contrôle : continuité ou valeur au diagnostic, pédale relâchée puis appuyée. Poser selon la procédure du constructeur : contacteur verrouillé par rotation, souvent à usage unique ; ne pas bouger la pédale pendant la pose, sauf si la procédure le demande. Contrôler ensuite les feux stop.",
    "associees": [
     "niveau_lf"
    ],

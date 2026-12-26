@@ -104,7 +104,7 @@
    "precision": "Filetage M14 × 1,25 le plus courant (aussi M12 × 1,25 et M10 × 1), siège plat à joint ou conique ; modèle représenté : M14 à joint plat",
    "qte": "4 (jeu)",
    "position": "Culasse, au fond des puits",
-   "conseil": "Remplacer le jeu complet, moteur froid ; visser à la main jusqu'au contact du joint, puis serrer de l'angle indiqué sur l'emballage (≈ 1/2 à 2/3 de tour pour une bougie neuve à joint plat) ou au couple constructeur (ordre de grandeur en culasse alu, bougie à joint plat : 25 à 30 N·m en M14, 15 à 20 N·m en M12) ; ne pas graisser le filetage, souffler le puits avant dépose.",
+   "conseil": "Remplacer le jeu complet, moteur froid ; visser à la main jusqu'au contact du joint, puis serrer de l'angle indiqué sur l'emballage (de 1/4 à 2/3 de tour selon le fabricant pour une bougie neuve à joint plat) ou au couple constructeur (ordre de grandeur en culasse alu, bougie à joint plat : 20 à 30 N·m en M14, 15 à 25 N·m en M12 selon le fabricant) ; ne pas graisser le filetage, souffler le puits avant dépose.",
    "associees": [
     "bobines"
    ],
@@ -192,7 +192,7 @@
    "libelle": "Capteur de position de vilebrequin (PMH)",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
-   "precision": "Lecture d'une cible 60-2 dents, entrefer de l'ordre de 0,5 à 1,5 mm ; modèle représenté : capteur inductif radial",
+   "precision": "Lecture d'une cible 60-2 dents, entrefer de l'ordre de 0,3 à 1,8 mm selon le capteur ; modèle représenté : capteur inductif radial",
    "qte": "1",
    "position": "Bloc-cylindres, côté distribution, face à la roue d'impulsions",
    "conseil": "Respecter l'entrefer (cale fournie le cas échéant) ; un capteur défaillant donne un moteur qui ne démarre pas sans voyant.",

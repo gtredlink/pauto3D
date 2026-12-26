@@ -294,7 +294,7 @@
    "precision": "Basculeurs à 2 crans (manuel, impulsionnel), connecteur multibroche ; modèle représenté : pavé 4 vitres de l'accoudoir conducteur",
    "qte": "1 pavé conducteur, 1 par porte passager",
    "position": "Accoudoir de la porte conducteur",
-   "conseil": "Symptômes : vitre inopérante d'une seule commande, contacts oxydés (eau, boisson). Contrôle : continuité ou état lu au diagnostic ; vérifier ensuite le moteur et le mécanisme. Après remplacement ou débranchement de la batterie : réinitialiser les butées des vitres impulsionnelles (anti-pincement).",
+   "conseil": "Symptômes : vitre inopérante d'une seule commande, contacts oxydés (eau, boisson). Contrôle : continuité ou état lu au diagnostic ; vérifier ensuite le moteur et le mécanisme. Après remplacement ou débranchement de la batterie : réinitialiser les vitres impulsionnelles, sinon la montée et la descente automatiques ne fonctionnent plus ; la procédure se fait à la commande de vitre et dépend du constructeur.",
    "associees": [
     "retroviseur_inter"
    ],
@@ -468,7 +468,7 @@
    "precision": "Avertisseur électromagnétique 12 V, un ton grave et un ton aigu en version double ; modèle représenté : paire d'avertisseurs en escargot, pavillons vers l'avant",
    "qte": "1 ou 2",
    "position": "Derrière le bouclier avant, sur la traverse",
-   "conseil": "Symptôme : avertisseur muet ou faible. Contrôle : alimentation en direct sur la batterie, puis relais, fusible, contacteur tournant et contact du volant. Respecter l'orientation d'origine du pavillon (évacuation de l'eau) ; remplacer par paire en double ton.",
+   "conseil": "Symptôme : avertisseur muet ou faible. Contrôle : alimentation en direct sur la batterie, puis relais, fusible, contacteur tournant et contact du volant. Garder le support et la position de montage d'origine, ouverture du pavillon vers le bas pour que l'eau n'y entre pas ; ne pas toucher à la vis de réglage. Remplacer par paire en double ton.",
    "associees": [
     "contacteur_tournant",
     "relais"
