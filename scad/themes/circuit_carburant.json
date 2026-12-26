@@ -139,12 +139,12 @@
   },
   "circuit_carburant_flotteur": {
    "color": [
-    0.12,
-    0.12,
-    0.13
+    0.86,
+    0.34,
+    0.08
    ],
    "metalness": 0,
-   "roughness": 0.9
+   "roughness": 0.7
   },
   "circuit_carburant_piste": {
    "color": [
@@ -504,17 +504,17 @@
    "num": 3,
    "libelle": "Unité d'alimentation en carburant",
    "vendable": true,
-   "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
+   "canal": "Rechange indépendante (équipementiers : module complet ou pompe seule) ou réseau constructeur",
    "sous_familles": [
     "Module de jauge complet (essence, sans retour)",
-    "Pompe seule",
-    "Jauge seule"
+    "Pompe seule"
    ],
    "precision": "Pompe électrique : quelques bars en marche, jusqu'à 6 bar environ selon le système. Le puits garde du carburant autour de la pompe ; un éjecteur y ramène celui du second lobe. Régulateur et filtre fin souvent intégrés. Modèle représenté : module complet sans retour, puits transparent pour montrer la pompe",
    "qte": "1",
    "position": "Lobe droit du réservoir, sous la banquette arrière",
    "conseil": "Avant d'ouvrir : local ventilé, ni flamme ni étincelle, extincteur classe B à portée de main, bouchon ouvert, circuit dépressurisé, batterie débranchée, réservoir au quart plein au plus. Se décharger de l'électricité statique en touchant la caisse. Pas de baladeuse à incandescence. Sortir le module en l'inclinant, sans plier le bras de jauge. Joint et bague neufs ; aligner les repères. La saleté est la première cause de panne : nettoyer le dessus du réservoir avant d'ouvrir, et ne jamais faire tourner la pompe à sec.",
    "associees": [
+    "jauge",
     "bague",
     "joint_module",
     "reservoir",
@@ -675,46 +675,6 @@
      "label": "Fils de la pompe"
     },
     {
-     "call": "cc_jauge();",
-     "mat": "circuit_carburant_pom",
-     "explode": [
-      0,
-      0,
-      235
-     ],
-     "label": "Jauge à flotteur"
-    },
-    {
-     "call": "cc_jauge_piste();",
-     "mat": "circuit_carburant_piste",
-     "explode": [
-      0,
-      0,
-      235
-     ],
-     "label": "Jauge à flotteur"
-    },
-    {
-     "call": "cc_jauge_levier();",
-     "mat": "acier",
-     "explode": [
-      0,
-      0,
-      235
-     ],
-     "label": "Jauge à flotteur"
-    },
-    {
-     "call": "cc_flotteur();",
-     "mat": "circuit_carburant_flotteur",
-     "explode": [
-      0,
-      0,
-      235
-     ],
-     "label": "Jauge à flotteur"
-    },
-    {
      "call": "cc_transfert();",
      "mat": "circuit_carburant_annele",
      "explode": [
@@ -740,8 +700,7 @@
      "sous_familles": [
       "Module de jauge diesel (avec retour)",
       "Module de puisage sans pompe",
-      "Pompe seule",
-      "Jauge seule"
+      "Pompe seule"
      ],
      "precision": "Pompe de gavage électrique : quelques bars en marche. Sur d'autres diesels, le module n'a qu'un tube de puisage et le gazole est aspiré par la pompe montée sur le moteur. Le gazole en trop revient au puits par le second embout. Modèle représenté : module à pompe électrique, puits transparent",
      "conseil": "Avant d'ouvrir : local ventilé, ni flamme ni étincelle, extincteur classe B à portée de main, bouchon ouvert, circuit sans pression, batterie débranchée, réservoir au quart plein au plus. Gants nitrile et lunettes : le contact répété du gazole abîme la peau. Sortir le module en l'inclinant, sans plier le bras de jauge. Joint et bague neufs ; aligner les repères. Au remontage, purger l'air selon la méthode du constructeur, jamais en insistant au démarreur."
@@ -749,8 +708,76 @@
    }
   },
   {
-   "id": "bague",
+   "id": "jauge",
    "num": 4,
+   "libelle": "Capteur, niveau de carburant (jauge à flotteur)",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul sur une partie du parc, sinon avec le module) ou réseau constructeur",
+   "sous_familles": [
+    "Capteur à flotteur seul",
+    "Capteur vendu avec le module",
+    "Second capteur (réservoir à deux lobes)"
+   ],
+   "precision": "Le flotteur suit le niveau et fait pivoter un bras. Au bout du bras, un contact glisse sur une piste résistive : la résistance change et donne le niveau au combiné. Certains modèles augmentent la résistance quand le réservoir se remplit, d'autres la diminuent. Modèle représenté : jauge clipsée sur le côté du puits",
+   "qte": "1 (parfois 2)",
+   "position": "Dans le réservoir, sur le côté du module de pompe",
+   "conseil": "Aiguille à zéro, bloquée ou qui saute : contrôler d'abord connecteur, masse et câblage. Ensuite, capteur déposé, mesurer sa résistance en déplaçant doucement le bras de vide à plein, plusieurs fois : elle doit varier sans coupure et rester dans les valeurs du constructeur. Si elle est bonne, chercher du côté du câblage ou du combiné. Ne pas plier le bras ni forcer le flotteur : l'affichage serait faux. Au remontage, vérifier que le bras bouge librement. Joint du module neuf.",
+   "associees": [
+    "module",
+    "joint_module",
+    "reservoir"
+   ],
+   "explode": [
+    -190,
+    0,
+    500
+   ],
+   "geo": [
+    {
+     "call": "cc_jauge();",
+     "mat": "circuit_carburant_pom",
+     "explode": [
+      -190,
+      0,
+      500
+     ],
+     "label": "Boîtier de la jauge"
+    },
+    {
+     "call": "cc_jauge_piste();",
+     "mat": "circuit_carburant_piste",
+     "explode": [
+      -190,
+      0,
+      500
+     ],
+     "label": "Piste résistive"
+    },
+    {
+     "call": "cc_jauge_levier();",
+     "mat": "acier",
+     "explode": [
+      -190,
+      0,
+      500
+     ],
+     "label": "Bras"
+    },
+    {
+     "call": "cc_flotteur();",
+     "mat": "circuit_carburant_flotteur",
+     "explode": [
+      -190,
+      0,
+      500
+     ],
+     "label": "Flotteur"
+    }
+   ]
+  },
+  {
+   "id": "bague",
+   "num": 5,
    "libelle": "Bague de serrage, unité d'alimentation",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc, parfois avec le module",
@@ -781,7 +808,7 @@
   },
   {
    "id": "joint_module",
-   "num": 5,
+   "num": 6,
    "libelle": "Joint, unité d'alimentation en carburant",
    "vendable": true,
    "canal": "Rechange indépendante (seul ou avec le module) ou réseau constructeur",
@@ -813,7 +840,7 @@
   },
   {
    "id": "soupape_ventilation",
-   "num": 6,
+   "num": 7,
    "libelle": "Soupape de ventilation, réservoir de carburant",
    "vendable": true,
    "canal": "Réseau constructeur, parfois intégrée au réservoir ; rechange indépendante pour une partie du parc",
@@ -859,7 +886,7 @@
   },
   {
    "id": "capteur_pression_reservoir",
-   "num": 7,
+   "num": 8,
    "libelle": "Capteur, pression du réservoir de carburant",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
@@ -893,7 +920,7 @@
   },
   {
    "id": "electrovanne_isolement",
-   "num": 8,
+   "num": 9,
    "libelle": "Électrovanne d'isolement, réservoir de carburant",
    "vendable": true,
    "canal": "Réseau constructeur",
@@ -938,7 +965,7 @@
   },
   {
    "id": "durites_vapeur",
-   "num": 9,
+   "num": 10,
    "libelle": "Durite, aération du réservoir",
    "vendable": true,
    "canal": "Réseau constructeur (durites formées) ; tuyau au mètre en rechange indépendante",
@@ -1015,7 +1042,7 @@
   },
   {
    "id": "canister",
-   "num": 10,
+   "num": 11,
    "libelle": "Filtre à charbon actif, aération du réservoir",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
@@ -1079,7 +1106,7 @@
   },
   {
    "id": "module_fuite",
-   "num": 11,
+   "num": 12,
    "libelle": "Module de contrôle d'étanchéité, circuit de vapeurs",
    "vendable": true,
    "canal": "Réseau constructeur",
@@ -1119,7 +1146,7 @@
   },
   {
    "id": "electrovanne_purge",
-   "num": 12,
+   "num": 13,
    "libelle": "Valve, filtre à charbon actif",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
@@ -1178,7 +1205,7 @@
   },
   {
    "id": "filtre_carburant",
-   "num": 13,
+   "num": 14,
    "libelle": "Filtre à carburant",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
@@ -1229,7 +1256,7 @@
   },
   {
    "id": "boitier_filtre",
-   "num": 14,
+   "num": 15,
    "libelle": "Boîtier, filtre à carburant",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
@@ -1295,7 +1322,7 @@
   },
   {
    "id": "rechauffeur",
-   "num": 15,
+   "num": 16,
    "libelle": "Réchauffeur de carburant",
    "vendable": true,
    "canal": "Rechange indépendante ou réseau constructeur, parfois avec le boîtier de filtre",
@@ -1344,7 +1371,7 @@
   },
   {
    "id": "capteur_eau",
-   "num": 16,
+   "num": 17,
    "libelle": "Capteur de présence d'eau, filtre à gazole",
    "vendable": true,
    "canal": "Rechange indépendante ou réseau constructeur, parfois avec le filtre",
@@ -1393,7 +1420,7 @@
   },
   {
    "id": "conduites",
-   "num": 17,
+   "num": 18,
    "libelle": "Conduite de carburant",
    "vendable": true,
    "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
@@ -1552,7 +1579,7 @@
   },
   {
    "id": "refroidisseur",
-   "num": 18,
+   "num": 19,
    "libelle": "Refroidisseur, retour de carburant",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
@@ -1601,7 +1628,7 @@
   },
   {
    "id": "sangles",
-   "num": 19,
+   "num": 20,
    "libelle": "Sangle de réservoir",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
@@ -1653,7 +1680,7 @@
   },
   {
    "id": "reservoir",
-   "num": 20,
+   "num": 21,
    "libelle": "Réservoir de carburant",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
@@ -1734,7 +1761,7 @@
   },
   {
    "id": "contexte",
-   "num": 21,
+   "num": 22,
    "libelle": "Traverses, longerons et tablier (contexte)",
    "vendable": false,
    "contexte": true,
