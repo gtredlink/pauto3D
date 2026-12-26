@@ -12,7 +12,11 @@
         },
         {
           "id": "culasse",
-          "titre": "Culasse"
+          "titre": "Culasse essence",
+          "motorisations": [
+            "essence",
+            "hybride"
+          ]
         },
         {
           "id": "culasse_diesel",
@@ -20,7 +24,6 @@
           "motorisations": [
             "diesel"
           ],
-          "a_venir": true,
           "mots": "préchauffage soupapes"
         },
         {

@@ -1,6 +1,6 @@
 {
  "id": "culasse",
- "titre": "Culasse",
+ "titre": "Culasse essence",
  "scad": "culasse.scad",
  "camera": [
   -0.86,
@@ -968,7 +968,7 @@
    "precision": "Multicouche acier sur les moteurs récents, épaisseur propre au moteur. Modèle représenté : trois tôles, 1,5 mm au total, nervures autour des cylindres et des passages",
    "qte": "1",
    "position": "Entre bloc et culasse",
-   "conseil": "Toujours avec des vis neuves, plans de joint propres et secs. Diesel : épaisseur choisie d'après le dépassement des pistons mesuré (repères par trous ou encoches). Essence : épaisseur d'origine, ou joint plus épais prévu par le fabricant si la culasse a été surfacée.",
+   "conseil": "Toujours avec des vis neuves, plans de joint propres et secs. Épaisseur d'origine, ou joint plus épais prévu par le fabricant si la culasse a été surfacée.",
    "associees": [
     "vis_culasse"
    ],

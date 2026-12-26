@@ -1,0 +1,1229 @@
+{
+ "id": "culasse_diesel",
+ "titre": "Culasse diesel",
+ "scad": "culasse_diesel.scad",
+ "camera": [
+  -0.5,
+  0.85,
+  0.42
+ ],
+ "materiaux": {
+  "culasse_diesel_decanteur": {
+   "color": [
+    0.2,
+    0.22,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "culasse_diesel_joint": {
+   "color": [
+    0.62,
+    0.2,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "culasse_diesel_cadre": {
+   "color": [
+    0.6,
+    0.62,
+    0.65
+   ],
+   "metalness": 0.85,
+   "roughness": 0.45
+  },
+  "culasse_diesel_panneau": {
+   "color": [
+    0.13,
+    0.17,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "culasse_diesel_texte": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "culasse_diesel_piston": {
+   "color": [
+    0.8,
+    0.77,
+    0.7
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "culasse_diesel_rouge": {
+   "color": [
+    0.85,
+    0.12,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "injecteurs",
+   "num": 1,
+   "libelle": "Injecteur",
+   "vendable": true,
+   "canal": "Échange standard (injecteur reconditionné contre l'ancien) ou neuf, en rechange indépendante et au réseau constructeur ; codage au diagnostic",
+   "sous_familles": [
+    "Électromagnétique",
+    "Piézoélectrique",
+    "Neuf ou échange standard (reconditionné)",
+    "Bride et vis",
+    "Rondelle d'étanchéité"
+   ],
+   "precision": "Placé debout au centre du cylindre, il pulvérise le gazole dans la chambre creusée dans le piston. Une bride le plaque sur la culasse ; une rondelle de cuivre fait l'étanchéité aux gaz. Modèle représenté : électromagnétique, 4 brides à fourche",
+   "qte": "4",
+   "position": "Centre de chaque cylindre",
+   "conseil": "Haute pression : le jet de gazole traverse la peau. Moteur arrêté, attendre la chute de pression et la contrôler à l'outil de diagnostic avant d'ouvrir un raccord. Lunettes et gants. À chaque dépose, rondelle neuve et une seule, siège propre, sans rayure. Un souffle au ralenti ou un dépôt noir au pied de l'injecteur signale une fuite de gaz : si le siège est creusé, une rondelle neuve peut ne pas suffire. Reporter le code de l'injecteur neuf dans le calculateur.",
+   "associees": [
+    "puits",
+    "culasse_nue"
+   ],
+   "explode": [
+    405,
+    0,
+    150
+   ],
+   "geo": [
+    {
+     "call": "injecteurs();",
+     "mat": "acier",
+     "label": "Injecteur"
+    },
+    {
+     "call": "injecteurs_nez();",
+     "mat": "acier_poli",
+     "label": "Injecteur"
+    },
+    {
+     "call": "injecteurs_tete();",
+     "mat": "culasse_plastique",
+     "label": "Injecteur"
+    },
+    {
+     "call": "brides();",
+     "mat": "acier",
+     "label": "Bride",
+     "explode": [
+      405,
+      0,
+      222
+     ]
+    },
+    {
+     "call": "brides_vis();",
+     "mat": "culasse_zingue",
+     "label": "Vis de bride",
+     "explode": [
+      405,
+      0,
+      292
+     ]
+    },
+    {
+     "call": "rondelles();",
+     "mat": "injection_diesel_cuivre",
+     "label": "Rondelle d'étanchéité",
+     "explode": [
+      405,
+      0,
+      113
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couvre_culasse",
+   "num": 2,
+   "libelle": "Couvre-culasse",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les moteurs courants",
+   "sous_familles": [
+    "Plastique, avec décanteur d'huile intégré",
+    "Aluminium",
+    "Livré avec joint et vis",
+    "Joint de couvre-culasse seul",
+    "Bouchon de remplissage"
+   ],
+   "precision": "Ferme le haut du moteur. Le décanteur retient l'huile des gaz du carter avant leur retour à l'admission. Modèle représenté : plastique, décanteur rapporté sur le dessus, traversé par les 4 injecteurs",
+   "qte": "1",
+   "position": "Dessus moteur",
+   "conseil": "Ici, les injecteurs se déposent avant lui. Joint neuf à chaque dépose, plans propres ; serrage dans l'ordre et au couple du constructeur. Décanteur bouché ou membrane percée : fuites d'huile, sifflement ou consommation d'huile.",
+   "associees": [
+    "arbres_a_cames",
+    "puits"
+   ],
+   "explode": [
+    0,
+    0,
+    262
+   ],
+   "geo": [
+    {
+     "call": "couvre_culasse();",
+     "mat": "culasse_plastique",
+     "label": "Couvre-culasse"
+    },
+    {
+     "call": "decanteur();",
+     "mat": "culasse_diesel_decanteur",
+     "label": "Décanteur d'huile"
+    },
+    {
+     "call": "bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bouchon de remplissage",
+     "explode": [
+      0,
+      0,
+      290
+     ]
+    },
+    {
+     "call": "vis_couvre();",
+     "mat": "culasse_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      308
+     ]
+    },
+    {
+     "call": "joint_couvre();",
+     "mat": "culasse_diesel_joint",
+     "label": "Joint de couvre-culasse",
+     "explode": [
+      0,
+      0,
+      240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbres_a_cames",
+   "num": 3,
+   "libelle": "Arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit) ou réseau constructeur",
+   "sous_familles": [
+    "Arbre d'admission",
+    "Arbre d'échappement",
+    "Kit avec linguets et butées",
+    "Arbre avec module de paliers ou couvre-culasse"
+   ],
+   "precision": "Les cames ouvrent les soupapes en appuyant sur les rouleaux des linguets. Modèle représenté : deux arbres, une came par soupape, cadre de paliers et chapeaux vissés",
+   "qte": "2",
+   "position": "Dessus de culasse",
+   "conseil": "Caler la distribution avec les outils prévus avant toute dépose. Desserrer les paliers par passes, dans l'ordre du constructeur, pour que l'arbre ne se mette pas de travers. Cadre et chapeaux restent avec leur culasse et ne se mélangent pas. Arbre neuf : monter des linguets neufs.",
+   "associees": [
+    "linguets",
+    "vis_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    166
+   ],
+   "geo": [
+    {
+     "call": "arbre_cames(1);",
+     "mat": "acier_poli",
+     "label": "Arbre d'admission"
+    },
+    {
+     "call": "arbre_fut(1);",
+     "mat": "culasse_fonte",
+     "label": "Arbre d'admission"
+    },
+    {
+     "call": "arbre_cames(-1);",
+     "mat": "acier_poli",
+     "label": "Arbre d'échappement"
+    },
+    {
+     "call": "arbre_fut(-1);",
+     "mat": "culasse_fonte",
+     "label": "Arbre d'échappement"
+    },
+    {
+     "call": "chapeaux();",
+     "mat": "culasse_alu",
+     "label": "Chapeaux de paliers",
+     "explode": [
+      0,
+      0,
+      200
+     ]
+    },
+    {
+     "call": "vis_chapeaux();",
+     "mat": "culasse_phosphate",
+     "label": "Vis de chapeaux",
+     "explode": [
+      0,
+      0,
+      216
+     ]
+    },
+    {
+     "call": "cadre();",
+     "mat": "culasse_diesel_cadre",
+     "label": "Cadre de paliers",
+     "explode": [
+      0,
+      0,
+      126
+     ]
+    },
+    {
+     "call": "joints_arbres();",
+     "mat": "culasse_diesel_joint",
+     "label": "Joints d'arbres",
+     "explode": [
+      -22,
+      0,
+      166
+     ]
+    }
+   ]
+  },
+  {
+   "id": "linguets",
+   "num": 4,
+   "libelle": "Linguet à rouleau et butée hydraulique",
+   "vendable": true,
+   "canal": "Rechange indépendante (à l'unité ou en jeu) ou réseau constructeur",
+   "sous_familles": [
+    "Linguet seul",
+    "Butée hydraulique seule",
+    "Kit linguets et butées"
+   ],
+   "precision": "Le linguet bascule sur la butée et pousse la soupape ; le rouleau réduit le frottement. La butée, remplie d'huile, rattrape le jeu : aucun réglage. Modèle représenté : 16 linguets, 16 butées",
+   "qte": "16 + 16",
+   "position": "Entre came et soupape",
+   "conseil": "Repérer et remonter chaque pièce à sa place. Rouleau qui accroche ou marqué : remplacer, et contrôler la came. Butées gardées debout dans l'huile propre. Un claquement bref au premier démarrage est courant ; s'il dure, chercher une butée usée ou un manque de pression d'huile.",
+   "associees": [
+    "arbres_a_cames",
+    "soupapes"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "linguets(1);",
+     "mat": "acier",
+     "label": "Groupe détaillé, soupape 1",
+     "explode": [
+      -165,
+      0,
+      140
+     ]
+    },
+    {
+     "call": "rouleaux(1);",
+     "mat": "acier_poli",
+     "label": "Groupe détaillé, soupape 1",
+     "explode": [
+      -165,
+      0,
+      140
+     ]
+    },
+    {
+     "call": "butees(1);",
+     "mat": "acier_poli",
+     "label": "Groupe détaillé, soupape 1",
+     "explode": [
+      -165,
+      0,
+      60
+     ]
+    },
+    {
+     "call": "linguets(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "rouleaux(0);",
+     "mat": "acier_poli",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "butees(0);",
+     "mat": "acier_poli",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soupapes",
+   "num": 5,
+   "libelle": "Soupape d'admission / d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Soupape d'admission",
+    "Soupape d'échappement",
+    "Ressort de soupape",
+    "Coupelle et demi-lunes",
+    "Siège de ressort"
+   ],
+   "precision": "Soupapes droites et parallèles, tête à fleur de la face plate. Ressort, coupelle et deux demi-lunes les tiennent fermées. Modèle représenté : 8 soupapes d'admission, 8 d'échappement, tige de 6 mm",
+   "qte": "16 (8 + 8)",
+   "position": "Culasse",
+   "conseil": "Repérer chaque soupape. Comprimer le ressort au lève-soupape, retirer les demi-lunes, puis sortir la soupape côté chambre. Contrôler le retrait de la tête sous le plan de joint : trop enfoncée, elle change la chambre ; trop sortie, elle peut toucher le piston. Vérifier l'étanchéité après rodage. À l'éclaté, un groupe complet est présenté devant la culasse, dans l'ordre de montage.",
+   "associees": [
+    "joints_queue",
+    "guides_sieges",
+    "linguets"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "soupapes(1);",
+     "mat": "culasse_soupape",
+     "label": "Soupape, groupe détaillé",
+     "explode": [
+      -165,
+      0,
+      -118
+     ]
+    },
+    {
+     "call": "ressorts(1);",
+     "mat": "culasse_ressort",
+     "label": "Ressort",
+     "explode": [
+      -165,
+      0,
+      50
+     ]
+    },
+    {
+     "call": "coupelles(1);",
+     "mat": "acier",
+     "label": "Coupelle",
+     "explode": [
+      -165,
+      0,
+      70
+     ]
+    },
+    {
+     "call": "clavettes(1);",
+     "mat": "culasse_zingue",
+     "label": "Demi-lunes",
+     "explode": [
+      -165,
+      0,
+      91
+     ]
+    },
+    {
+     "call": "sieges_ressort(1);",
+     "mat": "acier",
+     "label": "Siège de ressort",
+     "explode": [
+      -165,
+      0,
+      27
+     ]
+    },
+    {
+     "call": "soupapes(0);",
+     "mat": "culasse_soupape",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ressorts(0);",
+     "mat": "culasse_ressort",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "coupelles(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "clavettes(0);",
+     "mat": "culasse_zingue",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sieges_ressort(0);",
+     "mat": "acier",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints_queue",
+   "num": 6,
+   "libelle": "Joint de queue de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu par moteur, aussi dans la pochette de culasse)",
+   "sous_familles": [
+    "Jeu complet admission et échappement",
+    "Joint seul",
+    "Joint avec siège de ressort intégré"
+   ],
+   "precision": "Posé sur le guide, il empêche l'huile de descendre le long de la queue. Modèle représenté : jeu de 16",
+   "qte": "16",
+   "position": "Guides de soupape",
+   "conseil": "Remplacer à chaque dépose des soupapes. Huiler la queue et protéger la lèvre des gorges au montage. Fumée bleue au démarrage ou huile consommée : contrôler aussi les guides et le turbocompresseur.",
+   "associees": [
+    "soupapes",
+    "guides_sieges"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "joints_queue(1);",
+     "mat": "culasse_joint_queue",
+     "label": "Joint, groupe détaillé",
+     "explode": [
+      -165,
+      0,
+      12
+     ]
+    },
+    {
+     "call": "joints_queue(0);",
+     "mat": "culasse_joint_queue",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guides_sieges",
+   "num": 7,
+   "libelle": "Guide et siège de soupape",
+   "vendable": true,
+   "canal": "Rechange indépendante (pièces de rectification)",
+   "sous_familles": [
+    "Guide de soupape",
+    "Siège d'admission",
+    "Siège d'échappement",
+    "Cote réparation (diamètre extérieur majoré)"
+   ],
+   "precision": "Le guide tient la soupape droite ; le siège, une bague dure, reçoit sa portée. Les deux sont emmanchés serrés dans l'aluminium. Modèle représenté : 16 guides, 16 sièges",
+   "qte": "16 + 16",
+   "position": "Culasse",
+   "conseil": "Travail de rectifieur : guide posé et alésé, puis siège usiné dans l'axe du guide. Contrôler le jeu entre queue et guide, et chercher les fissures entre les sièges et vers le puits d'injecteur.",
+   "associees": [
+    "soupapes",
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "guides(1);",
+     "mat": "bronze",
+     "label": "Guide, groupe détaillé",
+     "explode": [
+      -165,
+      0,
+      -14
+     ]
+    },
+    {
+     "call": "sieges(1);",
+     "mat": "culasse_fritte",
+     "label": "Siège, groupe détaillé",
+     "explode": [
+      -165,
+      0,
+      4
+     ]
+    },
+    {
+     "call": "guides(0);",
+     "mat": "bronze",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sieges(0);",
+     "mat": "culasse_fritte",
+     "label": "Autres exemplaires, en place",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vis_culasse",
+   "num": 8,
+   "libelle": "Jeu de vis de culasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (jeu complet, aussi avec la pochette) ou réseau constructeur",
+   "sous_familles": [
+    "Jeu de vis à serrage angulaire, usage unique",
+    "Jeu fourni avec la pochette de joints"
+   ],
+   "precision": "Serrées au couple puis à l'angle, elles s'allongent et gardent le joint pressé. Modèle représenté : 10 vis placées sous les arbres à cames",
+   "qte": "10",
+   "position": "Culasse",
+   "conseil": "Ici, les arbres à cames se déposent d'abord. Moteur froid, desserrer dans l'ordre inverse du serrage. Vis à allongement : toujours neuves. Trous borgnes vidés de l'huile et de l'eau. Filets et dessous de tête à peine huilés, sauf consigne contraire. Serrer dans l'ordre du constructeur, au couple puis à l'angle, avec un rapporteur. L'ordre et les valeurs changent d'un moteur à l'autre.",
+   "associees": [
+    "joint_culasse",
+    "arbres_a_cames"
+   ],
+   "explode": [
+    0,
+    0,
+    140
+   ],
+   "geo": [
+    {
+     "call": "vis_culasse();",
+     "mat": "culasse_phosphate"
+    }
+   ]
+  },
+  {
+   "id": "puits",
+   "num": 9,
+   "libelle": "Puits d'injecteur et joints",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Puits seul",
+    "Jeu de joints de puits",
+    "Joints fournis avec le joint de couvre-culasse"
+   ],
+   "precision": "Tube qui isole l'injecteur de l'huile du haut moteur, avec un joint en bas et un en haut. Sur d'autres moteurs, le puits est moulé dans la culasse ou dans le couvre-culasse. Modèle représenté : 4 tubes, 8 joints",
+   "qte": "4",
+   "position": "Autour de chaque injecteur",
+   "conseil": "Joints neufs, posés sans les rouler. Huile autour de l'injecteur : joint de puits ou de couvre-culasse à remplacer. Boucher le puits pendant le nettoyage, pour que rien ne tombe dans le cylindre.",
+   "associees": [
+    "injecteurs",
+    "couvre_culasse"
+   ],
+   "explode": [
+    405,
+    0,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "puits();",
+     "mat": "acier",
+     "label": "Puits"
+    },
+    {
+     "call": "joints_puits();",
+     "mat": "culasse_diesel_joint",
+     "label": "Joints de puits",
+     "explode": [
+      405,
+      0,
+      -20
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bougies_prechauffage",
+   "num": 10,
+   "libelle": "Bougie de préchauffage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers, à l'unité ou en jeu) ou réseau constructeur",
+   "sous_familles": [
+    "Bougie métallique (11 V ou 4,4 à 5 V)",
+    "Bougie céramique (7 V ou 11 V)",
+    "Bougie avec capteur de pression"
+   ],
+   "precision": "Inclinée à côté de l'injecteur, elle chauffe la chambre pour le démarrage à froid. Modèle représenté : bougie longue, filetage M10",
+   "qte": "4",
+   "position": "Côté admission, entre les conduits",
+   "conseil": "Souvent grippée. Déposer moteur chaud, sans forcer et sans dépasser le couple de desserrage donné par le fabricant. À cette limite, arrêter : huile pénétrante, moteur chaud, nouvel essai. Une bougie cassée peut obliger à déposer la culasse. Nettoyer le puits à l'alésoir, visser à la main, puis serrer : 10 N·m en M8 et 15 N·m en M10 au plus. Respecter la tension de la bougie d'origine.",
+   "associees": [
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    89,
+    80
+   ],
+   "geo": [
+    {
+     "call": "bougies_corps();",
+     "mat": "acier",
+     "label": "Bougie"
+    },
+    {
+     "call": "bougies_crayon();",
+     "mat": "acier_poli",
+     "label": "Bougie"
+    }
+   ]
+  },
+  {
+   "id": "culasse_nue",
+   "num": 11,
+   "libelle": "Culasse",
+   "vendable": true,
+   "canal": "Échange standard (culasse reconditionnée contre l'ancienne), ou neuve en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Culasse nue",
+    "Culasse équipée de ses soupapes",
+    "Culasse complète avec arbres à cames",
+    "Neuve ou en échange standard"
+   ],
+   "precision": "Aluminium, face de chambre plate : la chambre de combustion est dans le piston. Modèle représenté : culasse nue, 16 soupapes",
+   "qte": "1",
+   "position": "Haut moteur",
+   "conseil": "Contrôler la planéité à la règle et aux cales, en long, en travers et en diagonale. Voilage de 0,1 mm au plus sur certains moteurs, moins sur d'autres : suivre le constructeur. Rectification interdite sur certaines culasses diesel, limitée sur d'autres. Après une surchauffe, faire éprouver la culasse sous pression et chercher les fissures entre les sièges : selon leur place et leur longueur, elle est à remplacer. Nettoyer au grattoir plastique et au solvant. Pas d'éponge ni de disque abrasif : ils creusent les plans et leurs grains usent les coussinets.",
+   "associees": [
+    "joint_culasse",
+    "vis_culasse",
+    "guides_sieges"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "culasse_nue();",
+     "mat": "culasse_alu"
+    }
+   ]
+  },
+  {
+   "id": "joint_culasse",
+   "num": 12,
+   "libelle": "Joint de culasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en pochette) ou réseau constructeur",
+   "sous_familles": [
+    "Multicouche acier (MLS)",
+    "Plusieurs épaisseurs pour un même moteur",
+    "Pochette haute (joint de culasse et joints associés)"
+   ],
+   "precision": "Multicouche acier. Son épaisseur règle l'écart entre piston et culasse ; des trous ou des encoches l'indiquent. Modèle représenté : trois tôles, deux trous de repère sur la languette. Panneau : principe de la mesure, écart exagéré",
+   "qte": "1",
+   "position": "Entre bloc et culasse",
+   "conseil": "Mesurer le dépassement après toute intervention sur les pistons, les bielles ou le plan du bloc. Plan propre, comparateur à zéro sur le bloc, puis lecture sur le piston au point mort haut (PMH), de chaque côté de l'axe. Mesurer tous les pistons : le plus haut décide. Le tableau du constructeur donne le joint, par classes d'environ 0,1 mm sur beaucoup de moteurs. Joint trop mince : le piston touche la culasse. Si seul le joint est changé, reprendre le même repère. Le poser à sec, sans pâte, sauf consigne contraire.",
+   "associees": [
+    "vis_culasse",
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "joint_tole(0);",
+     "mat": "joint_metal",
+     "label": "Tôle supérieure",
+     "explode": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "call": "joint_tole(1);",
+     "mat": "acier",
+     "label": "Tôle intermédiaire",
+     "explode": [
+      0,
+      0,
+      -42
+     ]
+    },
+    {
+     "call": "joint_tole(2);",
+     "mat": "joint_metal",
+     "label": "Tôle inférieure",
+     "explode": [
+      0,
+      0,
+      -54
+     ]
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_fond();",
+     "mat": "culasse_diesel_panneau",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_textes();",
+     "mat": "culasse_diesel_texte",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_bloc();",
+     "mat": "culasse_alu",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_piston();",
+     "mat": "culasse_diesel_piston",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_comparateur();",
+     "mat": "acier",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_cadran();",
+     "mat": "culasse_diesel_texte",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_aiguille();",
+     "mat": "culasse_diesel_rouge",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([-500,0,-60]) rotate([0,0,208]) pan_joints();",
+     "mat": "joint_metal",
+     "label": "Panneau : mesurer le dépassement, choisir le joint",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "collecteur_admission",
+   "num": 13,
+   "libelle": "Collecteur d'admission",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Plastique à volets",
+    "Aluminium",
+    "Joint de collecteur d'admission",
+    "Commande de volets"
+   ],
+   "precision": "Deux conduits par cylindre. À bas régime ou à faible charge, un volet en ferme un : l'air tourbillonne et se mélange mieux au gazole. Modèle représenté : plastique, 4 volets sur un axe commun, commande électrique",
+   "qte": "1",
+   "position": "Face admission",
+   "conseil": "Joints neufs à chaque dépose. Suie et huile bloquent les volets : contrôler leur course et le jeu de l'axe. Boucher les conduits de la culasse pendant le nettoyage.",
+   "associees": [
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    175,
+    0
+   ],
+   "geo": [
+    {
+     "call": "collecteur_admission();",
+     "mat": "culasse_plastique",
+     "label": "Collecteur"
+    },
+    {
+     "call": "volets();",
+     "mat": "culasse_zingue",
+     "label": "Volets et axe",
+     "explode": [
+      0,
+      175,
+      0
+     ]
+    },
+    {
+     "call": "volets_moteur();",
+     "mat": "culasse_diesel_decanteur",
+     "label": "Commande de volets",
+     "explode": [
+      0,
+      175,
+      0
+     ]
+    },
+    {
+     "call": "joint_admission();",
+     "mat": "culasse_diesel_joint",
+     "label": "Joints",
+     "explode": [
+      0,
+      80,
+      0
+     ]
+    },
+    {
+     "call": "vis_admission();",
+     "mat": "culasse_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      222,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collecteur_echappement",
+   "num": 14,
+   "libelle": "Collecteur d'échappement",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Fonte",
+    "Tôle inox",
+    "Avec turbocompresseur intégré",
+    "Joint, collecteur d'échappement",
+    "Goujons et écrous"
+   ],
+   "precision": "Réunit les gaz des quatre cylindres et porte le turbocompresseur. Modèle représenté : fonte, bride de turbocompresseur sur le dessus",
+   "qte": "1",
+   "position": "Face échappement",
+   "conseil": "Joints neufs ; goujons et écrous à remplacer s'ils sont corrodés. Contrôler les fissures et la planéité des brides. Traces de suie autour d'une bride : fuite de gaz.",
+   "associees": [
+    "culasse_nue"
+   ],
+   "explode": [
+    0,
+    -190,
+    0
+   ],
+   "geo": [
+    {
+     "call": "collecteur_echappement();",
+     "mat": "culasse_fonte",
+     "label": "Collecteur"
+    },
+    {
+     "call": "joint_echappement();",
+     "mat": "joint_metal",
+     "label": "Joints",
+     "explode": [
+      0,
+      -90,
+      0
+     ]
+    },
+    {
+     "call": "goujons_echappement();",
+     "mat": "acier",
+     "label": "Goujons et écrous",
+     "explode": [
+      0,
+      -45,
+      0
+     ]
+    },
+    {
+     "call": "ecrous_echappement();",
+     "mat": "bronze",
+     "label": "Goujons et écrous",
+     "explode": [
+      0,
+      -215,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "num": 15,
+   "libelle": "Bloc-cylindres et pistons (contexte)",
+   "vendable": false,
+   "precision": "Montrés pour situer le plan de joint. La chambre de combustion est creusée dans la tête des pistons",
+   "qte": "1",
+   "position": "Sous la culasse",
+   "conseil": "Avant de poser la culasse, mettre les pistons dans la position demandée par le constructeur : une soupape ouverte peut toucher un piston.",
+   "associees": [
+    "joint_culasse"
+   ],
+   "explode": [
+    0,
+    0,
+    -95
+   ],
+   "geo": [
+    {
+     "call": "ctx_bloc();",
+     "mat": "culasse_bloc",
+     "label": "Bloc"
+    },
+    {
+     "call": "pistons();",
+     "mat": "culasse_diesel_piston",
+     "label": "Pistons"
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Guide des garages",
+   "url": "https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6282.pdf",
+   "confirme": "un fluide sous pression peut être injecté dans le corps ; ne jamais desserrer un raccord sous pression."
+  },
+  {
+   "titre": "Notice d'un motoriste diesel",
+   "url": "https://www.manualslib.com/manual/2776428/Perkins-1104d.html?page=16",
+   "confirme": "attendre après l'arrêt que la pression tombe ; le jet pénètre la peau."
+  },
+  {
+   "titre": "Équipementier",
+   "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/best-practice-advice-for-servicing-common-rail-injectors",
+   "confirme": "vérifier à l'outil de diagnostic l'absence de pression résiduelle ; rondelle de nez absente ou mal posée : les gaz passent ; noter le code de correction."
+  },
+  {
+   "titre": "Manuel constructeur",
+   "url": "https://workshop-manuals.com/seat/leon-mk2/power_unit/4-cylinder_diesel_engine_(2.0_l_4v_tdi_common-rail)/fuel_preparation_system_diesel_injection/injectors/removing_and_installing_injectors/",
+   "confirme": "rondelle de cuivre et joints remplacés à chaque dépose d'injecteur ; nettoyer le siège sans abîmer la portée."
+  },
+  {
+   "titre": "Fabricant d'outils",
+   "url": "https://www.lasertools.co.uk/items/PDF/Products/4702_Instructions.pdf",
+   "confirme": "souffle moteur tournant et dépôt noir autour de l'injecteur signalent une fuite ; siège rongé par les gaz : une rondelle neuve peut ne pas suffire toujours."
+  },
+  {
+   "titre": "Manuel constructeur, diesel 2,0 L",
+   "url": "https://workshop-manuals.com/vauxhall/astra-j/engine/engine_mechanics_2.0l_diesel_(lcd_lbs_lbx_lby)/repair_instructions_off_vehicle/valve_lifter_roller_installation/",
+   "confirme": "linguets réutilisés remis à leur place ; arbre à cames neuf : linguets neufs."
+  },
+  {
+   "titre": "Équipementier",
+   "url": "https://www.mahle-aftermarket.com/na/en/support/installation-tips/camshaft-installation.jsp",
+   "confirme": "avec un arbre à cames neuf, monter des poussoirs ou linguets neufs et huiler avant le premier démarrage."
+  },
+  {
+   "titre": "Fabricant de joints",
+   "url": "https://www.victorreinz.com/EN/Service-Downloads/Practical-Information/Cylinder-head-Bolts-and-Cylinder-Head-Installation.aspx",
+   "confirme": "pré-couple puis angle ; la vis s'allonge de façon permanente et ne sert qu'une fois."
+  },
+  {
+   "titre": "Manuel constructeur, diesel à rampe commune",
+   "url": "https://workshop-manuals.com/audi/a4_mk3/power_unit/4-cylinder_tdi_engine_(2.0_ltr._4-valve_common_rail_generation_ii)_mechanics/engine_cylinder_head_valve_gear/cylinder_head/cylinder_head_exploded_view/",
+   "confirme": "vis à renouveler, 30 puis 50 N·m puis deux fois 90° ; voilage de 0,1 mm au plus ; usinage interdit."
+  },
+  {
+   "titre": "Manuel constructeur, diesel 1,3 L",
+   "url": "https://workshop-manuals.com/vauxhall/astra-j/engine/engine_mechanics_1.3l_diesel/repair_instructions/cylinder_head_installation/",
+   "confirme": "mesurer tous les pistons, le plus haut décide ; classes 0,028-0,127 mm sans trou, 0,128-0,227 un trou, 0,228-0,327 deux trous ; vis neuves, couple puis deux fois 90°."
+  },
+  {
+   "titre": "Fabricant de joints",
+   "url": "https://www.elwis.com/instructions/",
+   "confirme": "desserrer dans l'ordre inverse du serrage, nettoyer et dégraisser les plans, contrôler la planéité, vis neuves légèrement huilées, serrer selon la méthode prescrite, pas de pâte sauf prescription."
+  },
+  {
+   "titre": "Guide d'un fabricant de joints",
+   "url": "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000007202401/316668/1718894958222_2381198553.pdf",
+   "confirme": "plans propres, règle en long et en travers (0,05 mm sur 400 mm), trous de vis vidés de l'huile et de l'eau, vis neuves légèrement huilées, joint posé sans pâte ni graisse, ordre du constructeur."
+  },
+  {
+   "titre": "Fabricant de bougies",
+   "url": "https://www.techtips.ie/BERU/all-about-glow-plugs.pdf",
+   "confirme": "desserrage 20 N·m au plus en M8 et 35 en M10 ; serrage 10 N·m en M8 et 15 en M10 ; moteur chaud, huile pénétrante, alésoir pour le puits."
+  },
+  {
+   "titre": "Fabricant de bougies",
+   "url": "https://www.boschaftermarket.com/xrm/media/images/country_specific/sg/services_and_support_6/downloads_18/glow_plugs.pdf",
+   "confirme": "visser à la main puis serrer, M8 6 à 10 N·m, M10 10 à 15 N·m ; une bougie cassée peut imposer la dépose de la culasse."
+  },
+  {
+   "titre": "Revue technique",
+   "url": "https://www.vehicleservicepros.com/service-repair/article/55138116/cylinder-head-inspection-and-service",
+   "confirme": "contrôler la planéité en long, en travers et en diagonale à la règle et aux cales ; 0,05 mm en long sur aluminium, valeur générale ; fissures cherchées par épreuve sous pression ou ressuage."
+  },
+  {
+   "titre": "Manuel militaire, moteur diesel",
+   "url": "https://trucktractor6x4.tpub.com/TM-9-2320-363-34-2/css/TM-9-2320-363-34-2_32.htm",
+   "confirme": "planéité limitée à 0,12 mm en long ; surfaçage plafonné, au-delà culasse à remplacer."
+  },
+  {
+   "titre": "Manuel constructeur",
+   "url": "https://workshop-manuals.com/volkswagen/golf-mk5/power_unit/4-cylinder_diesel_engine_(1.9_l_engine)/engine_cylinder_head_valve_gear/cylinder_head/assembly_overview_cylinder_head/",
+   "confirme": "voilage de 0,1 mm au plus, reprise des culasses diesel non permise ; joint neuf de même repère que l'ancien."
+  },
+  {
+   "titre": "Manuel de réparation, diesel 1,9 L",
+   "url": "https://www.vwmanual.ru/en/passat/b5/power/engine/snyatie-i-ustanovka-golovki-bloka-cilindrov-dizelnogo-dvigatelya",
+   "confirme": "la culasse diesel ne doit pas être usinée ; pistons neufs : mesurer le dépassement et choisir l'épaisseur du joint, repérée par des trous."
+  },
+  {
+   "titre": "Revue technique",
+   "url": "https://motor.com/magazine/pdfs/082000_04.pdf",
+   "confirme": "l'épreuve à l'air sous pression révèle les fissures qui fuient, mieux que le ressuage ; à faire avant de réutiliser une culasse surchauffée."
+  },
+  {
+   "titre": "Guide de contrôle d'un motoriste diesel",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2015/MC-10115411-9999.pdf",
+   "confirme": "fissure entre conduits acceptée ou refusée selon sa place et sa longueur ; refusée si elle va d'un conduit à l'autre ou suit l'étanchéité de chambre."
+  },
+  {
+   "titre": "Manuel militaire, moteur diesel",
+   "url": "https://constructiongrader.tpub.com/TM-5-3805-261-34/css/TM-5-3805-261-34_839.htm",
+   "confirme": "culasse à remplacer si une fissure apparaît entre les sièges ou entre siège et logement d'injecteur."
+  },
+  {
+   "titre": "Bulletin constructeur",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006670-0001.pdf",
+   "confirme": "pas d'éponge, de disque ni de brosse abrasive sur les plans de joint ; ils enlèvent du métal et l'oxyde d'aluminium détruit les coussinets ; nettoyer au solvant et au grattoir."
+  },
+  {
+   "titre": "Manuel constructeur",
+   "url": "https://workshop-manuals.com/volkswagen/golf-mk6/power_unit/4-cylinder_diesel_engine_(2.0_l_engine_common_rail)/engine_cylinder_head_valve_gear/cylinder_head/removing_and_installing_cylinder_head/",
+   "confirme": "ni rayure ni strie sur les plans ; papier abrasif fin seulement, tout reste d'abrasif à éliminer avec soin."
+  },
+  {
+   "titre": "Fabricant de pistons",
+   "url": "https://www.ms-motorservice.com/sg/en/technipedia/measurement-of-piston-protrusion-1136",
+   "confirme": "bloc propre, comparateur mis à zéro sur le bloc puis lecture sur le piston au point mort haut, des deux côtés, sur chaque piston ; à faire après pistons neufs, embiellage modifié ou bloc usiné ; dépassement trop grand : le piston touche la culasse."
+  },
+  {
+   "titre": "Manuel constructeur, diesel",
+   "url": "https://cdn.shoplightspeed.com/shops/642549/files/60239333/1pz-1hz-1hdt-piston-protrusion.pdf",
+   "confirme": "bloc propre, comparateur à zéro sur le bloc, deux points de mesure par piston, point le plus haut cherché autour du point mort haut, puis choix du joint par nombre de trous ou d'encoches, épaisseurs échelonnées de 1,16 à 1,44 mm ; le piston le plus haut décide."
+  },
+  {
+   "titre": "Équipementier",
+   "url": "https://www.techtips.ie/Pierburg/swirl-flaps-and-tumble-flaps.pdf",
+   "confirme": "sur un diesel, un des deux conduits de chaque cylindre est fermé par un volet à bas régime pour créer un tourbillon ; encrassement par les gaz recyclés."
+  },
+  {
+   "titre": "Brevet, admission diesel à deux conduits par cylindre",
+   "url": "https://patents.google.com/patent/US6772729B2/en",
+   "confirme": "un conduit reste ouvert, l'autre se ferme par un volet à faible charge et l'air entre en tourbillon."
+  }
+ ]
+}

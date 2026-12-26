@@ -602,7 +602,7 @@
    "qte": "1",
    "position": "Sous le plancher, à la jonction des deux tronçons",
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
-   "conseil": "Grondement qui monte avec la vitesse : roulement. Vibration ou coups sous le plancher : caoutchouc déchiré ou affaissé, support desserré. Au remontage, approcher les vis, aligner l'arbre, donner la précontrainte prescrite vers l'avant ou vers l'arrière, puis serrer au couple.",
+   "conseil": "Grondement qui monte avec la vitesse : roulement. Vibration ou coups sous le plancher : caoutchouc déchiré ou affaissé, support desserré. Au remontage, approcher les vis, aligner l'arbre, régler la position du palier comme le demande le constructeur : sans contrainte sur certains modèles, décalé de la valeur prescrite dans le sens de la marche sur d'autres, puis serrer au couple.",
    "associees": [
     "arbre",
     "croisillon"
@@ -1171,7 +1171,7 @@
    "qte": "1 couple",
    "position": "Dans le carter de pont",
    "canal": "Réseau constructeur ; rechange indépendante pour les ponts courants",
-   "conseil": "Couronne et pignon se remplacent toujours ensemble. Régler dans l'ordre : position du pignon, puis jeu entre dents, et recontrôler. Jeu d'un pont de voiture : de 0,10 à 0,23 mm selon le modèle, la valeur du constructeur fait foi. Vérifier ensuite la portée au bleu ou à la pâte : trace centrée entre le sommet et le pied de la dent. Sifflement à l'accélération ou au lever de pied : portée, jeu ou roulements.",
+   "conseil": "Couronne et pignon se remplacent toujours ensemble. Régler dans l'ordre : position du pignon, précharge de ses roulements, puis jeu entre dents, et recontrôler. Jeu d'un pont de voiture : le plus souvent de 0,10 à 0,25 mm, parfois plus selon le modèle, la valeur du constructeur fait foi. Vérifier ensuite la portée au bleu ou à la pâte : trace centrée entre le sommet et le pied de la dent. Sifflement à l'accélération ou au lever de pied : portée, jeu ou roulements.",
    "associees": [
     "pont",
     "differentiel",

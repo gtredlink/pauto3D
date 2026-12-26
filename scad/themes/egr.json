@@ -510,7 +510,7 @@
     "Capsule à dépression (avec électrovanne de commande)",
     "Actionneur électrique"
    ],
-   "precision": "Capsule à dépression, tige et levier sur l'axe du volet de by-pass. Modèle représenté : pneumatique",
+   "precision": "Capsule à dépression, tige et levier sur l'axe du volet de by-pass. Moteur froid, le volet fait passer les gaz à côté du faisceau : le moteur et le catalyseur chauffent plus vite. Modèle représenté : pneumatique",
    "qte": "1",
    "position": "Sur le boîtier du volet, à l'entrée du refroidisseur EGR",
    "conseil": "Volet bloqué = défaut de température de gaz EGR : contrôler la dépression et la liberté de l'axe avant de changer le refroidisseur.",
@@ -579,7 +579,7 @@
    "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : haute pression avec by-pass, ouvert par des coupes",
    "qte": "1",
    "position": "Bout de moteur côté boîte, entre collecteur d'échappement et vanne",
-   "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Purger le circuit de refroidissement après remplacement.",
+   "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Purger le circuit de refroidissement après remplacement : une bulle d'air crée un point chaud qui peut fissurer le refroidisseur neuf. Contrôler aussi la pompe à eau et l'absence de fuite.",
    "associees": [
     "actionneur_bypass",
     "tubes",
