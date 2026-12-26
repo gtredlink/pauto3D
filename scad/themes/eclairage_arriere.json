@@ -88,7 +88,7 @@
    "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés à 150°)",
    "qte": "2 à l'arrière (et 2 à l'avant)",
    "position": "Clignotants arrière",
-   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement rapide signale une ampoule grillée.",
+   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement plus rapide, ou un témoin qui reste fixe ou éteint, signale une ampoule grillée.",
    "associees": [
     "feu_arriere"
    ],
@@ -297,7 +297,7 @@
    "precision": "C5W, 12 V, 5 W, navette SV8.5-8. Modèle représenté : 36 mm",
    "qte": "2",
    "position": "Feu de plaque",
-   "conseil": "Vérifier la longueur (31, 36 ou 41 mm). Resserrer les lames de contact si l'ampoule a du jeu.",
+   "conseil": "Vérifier la longueur : 35 à 36 mm environ pour la C5W ; d'autres navettes au même culot sont plus courtes ou plus longues. Resserrer les lames de contact si l'ampoule a du jeu.",
    "associees": [
     "feu_plaque"
    ],

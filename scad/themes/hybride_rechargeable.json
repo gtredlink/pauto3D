@@ -1493,7 +1493,7 @@
     "Chargeur et DC/DC réunis",
     "Intégré à l'onduleur"
    ],
-   "precision": "Il remplace l'alternateur : il abaisse la haute tension à 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V. Il travaille aussi pendant la recharge. Puissance de l'ordre de 2 à 3 kW, à vérifier dans la documentation du constructeur. Représenté séparé ; souvent réuni au chargeur ou à l'onduleur",
+   "precision": "Il remplace l'alternateur : il abaisse la haute tension à 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V. Il travaille aussi pendant la recharge. Puissance de l'ordre de 1 à 4 kW selon le véhicule, à vérifier dans la documentation du constructeur. Représenté séparé ; souvent réuni au chargeur ou à l'onduleur",
    "qte": "1",
    "position": "Compartiment avant ou sous le plancher",
    "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",

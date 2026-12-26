@@ -97,7 +97,7 @@
    "libelle": "Relais / boîtier de préchauffage",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
-   "precision": "Diesel : un canal par bougie, pilotage du préchauffage et de la post-chauffe ; ≈ 60 A au démarrage pour 4 bougies ; modèle représenté : boîtier électronique 4 voies",
+   "precision": "Diesel : un canal par bougie, pilotage du préchauffage et de la post-chauffe ; courant fort au début du préchauffage, qui baisse quand les bougies chauffent ; modèle représenté : boîtier électronique 4 voies",
    "qte": "1",
    "position": "Compartiment moteur, près du tablier",
    "conseil": "Diagnostiquer à la valise avant remplacement ; contrôler les fiches de bougies (oxydation).",

@@ -466,7 +466,7 @@
     "Boîtier électronique, une sortie par bougie",
     "Relais simple ou temporisé"
    ],
-   "precision": "Diesel seulement. Alimente les bougies de préchauffage sur ordre du calculateur moteur ; environ 60 A au démarrage pour 4 bougies. Modèle représenté : boîtier électronique à semelle aluminium, une sortie par bougie",
+   "precision": "Diesel seulement. Alimente les bougies de préchauffage sur ordre du calculateur moteur ; courant fort au début du préchauffage, qui baisse quand les bougies chauffent. Modèle représenté : boîtier électronique à semelle aluminium, une sortie par bougie",
    "qte": "1 (diesel)",
    "position": "Compartiment moteur, près du tablier ou du moteur",
    "conseil": "Contrôle : lire les défauts, puis mesurer la tension à chaque sortie. Sortie sans tension : boîtier en cause ; sortie correcte et bougie froide : bougie en cause. Aucune bougie ne chauffe : suspecter le boîtier. Codage : sur certains moteurs seulement, des données du calculateur moteur sont à recopier dans le boîtier neuf ; une pièce réparée évite cette étape. Dépose : borne négative débranchée, connecteurs déverrouillés, deux vis. Voir aussi la vue Préchauffage.",
@@ -636,7 +636,7 @@
     "Fusible à cartouche de forte intensité",
     "Fusible principal boulonné"
    ],
-   "precision": "Fusibles à lames mini de 2 à 30 A, maxi de 20 à 120 A (plages courantes) ; le calibre est imprimé sur le dessus",
+   "precision": "Fusibles à lames mini de 2 à 30 A, maxi de 20 à 80 A, jusqu'à 120 A chez certains fabricants (plages courantes) ; le calibre est imprimé sur le dessus",
    "qte": "Selon la boîte",
    "position": "Platine de la boîte à fusibles et relais",
    "conseil": "Remplacer à calibre identique après avoir trouvé la cause. Les fusibles principaux posés sur la borne de la batterie sont, chez certains constructeurs, à faire remplacer en atelier.",

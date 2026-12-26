@@ -567,7 +567,7 @@
    "precision": "Système direct : un capteur de pression et de température par roue, pile intégrée non remplaçable, émetteur radio vers le calculateur. Obligatoire sur les voitures particulières neuves dans l'UE depuis le 1er novembre 2014 (règlement CE 661/2009), système direct ou indirect. Modèle représenté : capteur direct à valve métallique vissée, boîtier ouvert pour montrer le circuit et la pile (le boîtier réel est scellé)",
    "qte": "4 (1 par roue ; parfois 1 sur la roue de secours)",
    "position": "Dans le creux de la jante, côté pneu, tenu par la tige de valve",
-   "conseil": "Au démontage du pneu, décoller le talon à l'opposé de la valve pour ne pas casser le capteur ; après remplacement ou permutation, faire l'apprentissage au véhicule (outil TPMS ou procédure du constructeur).",
+   "conseil": "Au démontage du pneu, décoller le talon à l'opposé de la valve pour ne pas casser le capteur ; après remplacement, faire l'apprentissage au véhicule (outil TPMS ou procédure du constructeur) ; après permutation, suivre la consigne du constructeur : sur certains systèmes, l'apprentissage ne sert qu'à afficher la bonne position de roue.",
    "associees": [
     "kit_tpms",
     "jante"
@@ -721,7 +721,7 @@
     "À frapper avec agrafe (jantes tôle, rebords adaptés)",
     "Zinc ou acier, revêtues"
    ],
-   "precision": "Barrettes de 5 et 10 g ou masses à agrafe de 5 à 60 g ; plomb interdit pour les masses d'équilibrage dans l'UE depuis juillet 2005 (directive 2000/53/CE). Modèle représenté : barrette adhésive de 6 × 5 g",
+   "precision": "Barrettes de 5 et 10 g ou masses à agrafe de 5 à 60 g ; le plomb des masses d'équilibrage est encadré dans l'UE par la directive 2000/53/CE. Modèle représenté : barrette adhésive de 6 × 5 g",
    "qte": "Selon l'équilibrage",
    "position": "Intérieur du fût, derrière les branches (adhésives) ou rebords de jante (à frapper)",
    "conseil": "Équilibrer à chaque montage de pneu ; dégraisser et sécher la jante avant de coller ; masse à frapper adaptée au profil du rebord, jamais sur une jante alliage non prévue pour.",

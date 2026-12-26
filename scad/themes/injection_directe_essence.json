@@ -245,7 +245,7 @@
     "Rampe forgée",
     "Rampe soudée"
    ],
-   "precision": "Acier, 4 coupelles d'injecteur, entrée haute pression filetée, fixée sur la culasse ; pression de service typiquement 150 à 350 bar",
+   "precision": "Acier, 4 coupelles d'injecteur, entrée haute pression filetée, fixée sur la culasse ; pression réglée par le calculateur selon la charge, de 50 à 350 bar environ selon la génération",
    "qte": "1",
    "position": "Face avant de la culasse, sous le collecteur d'admission",
    "conseil": "Ne jamais réutiliser les joints des injecteurs après dépose de la rampe ; serrer les vis en plusieurs passes pour engager les injecteurs droits.",
@@ -322,7 +322,7 @@
     "Piézoélectrique",
     "Neuf ou reconditionné"
    ],
-   "precision": "Injecteur haute pression multitrou, 150 à 350 bar selon génération, position latérale ou centrale selon moteur. Modèle représenté : électromagnétique en position latérale",
+   "precision": "Injecteur haute pression multitrou, jusqu'à 350 bar selon génération, position latérale ou centrale selon moteur. Modèle représenté : électromagnétique en position latérale",
    "qte": "4",
    "position": "Culasse, face avant, sous les conduits d'admission, nez débouchant dans la chambre entre les deux soupapes d'admission",
    "conseil": "Bague PTFE de chambre toujours neuve, posée avec l'outil de calibrage ; reposer l'injecteur rapidement après calibrage de la bague. Codage des injecteurs à la valise si le constructeur l'exige.",
@@ -499,7 +499,7 @@
    "sous_familles": [
     "Monopiston entraînée par came"
    ],
-   "precision": "150 à 350 bar selon génération (typiquement 200 bar), limiteur de pression et amortisseur de pulsations intégrés. Modèle représenté : monopiston entraînée par came",
+   "precision": "jusqu'à 250 ou 350 bar selon génération, limiteur de pression et amortisseur de pulsations intégrés. Modèle représenté : monopiston entraînée par came",
    "qte": "1",
    "position": "Sur la culasse, côté boîte, entraînée par l'arbre à cames d'admission",
    "conseil": "Contrôler la basse pression (3 à 6 bar selon système) et l'usure du poussoir avant remplacement ; joint torique et vis neufs, poussoir sur le cercle de base de la came au serrage.",
@@ -752,7 +752,7 @@
    "precision": "Pompe de gavage électrique (3 à 6 bar) avec bol, régulateur intégré, jauge à flotteur et crépine ; bague de serrage. Modèle représenté : module de jauge complet",
    "qte": "1",
    "position": "Dans le réservoir, sous la banquette arrière (ramené près du moteur dans la vue)",
-   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans source d'ignition.",
+   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans flamme ni étincelle, extincteur à portée de main.",
    "associees": [
     "regulateur_bp",
     "filtre",

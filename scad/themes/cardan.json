@@ -422,7 +422,7 @@
    "libelle": "Couronne ABS",
    "vendable": true,
    "canal": "Rechange indépendante (seule) ou livrée avec le joint côté roue",
-   "precision": "De 29 à 48 dents selon le véhicule (souvent 44 à 48), frettée sur le bol ; modèle représenté : 48 dents",
+   "precision": "Nombre de dents propre au véhicule (26 ou 44 par exemple), frettée sur le bol ; modèle représenté : 48 dents",
    "qte": "1 (par côté)",
    "position": "Sur le bol du joint côté roue",
    "conseil": "Monter à la presse sans frapper ; une dent cassée ou rouillée fausse le signal (voyant ABS allumé).",
@@ -459,7 +459,7 @@
    "precision": "Thermoplastique ou caoutchouc, livré avec 2 colliers et graisse ; collets adaptés au joint ; modèle représenté : thermoplastique à plis coniques",
    "qte": "1 (par côté)",
    "position": "Côté roue, sur le joint homocinétique",
-   "conseil": "Un soufflet fendu se remplace sans attendre : graisse perdue et eau détruisent le joint en quelques semaines.",
+   "conseil": "Un soufflet fendu se remplace sans attendre : le joint perd sa graisse, prend l'eau et la poussière, et s'use vite.",
    "associees": [
     "joint_roue",
     "arbre"
@@ -516,7 +516,7 @@
    "precision": "Joint à galets côté boîte : tulipe à tige ou à emboîtement selon la transmission ; modèle représenté : tulipe à tige avec tripode à 3 galets",
    "qte": "1 (par côté)",
    "position": "Côté boîte, avant le palier relais",
-   "conseil": "Vibrations à l'accélération : contrôler galets et pistes ; repérer la position du tripode sur l'arbre avant dépose.",
+   "conseil": "Vibrations à l'accélération : contrôler galets et pistes, après avoir écarté les supports du moteur ; repérer la position du tripode sur l'arbre avant dépose.",
    "associees": [
     "soufflet_boite",
     "joint_spi",

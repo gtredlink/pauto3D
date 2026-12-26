@@ -1723,7 +1723,7 @@
     "POE (compresseurs électriques haute tension : isolante)",
     "Traceur UV de recherche de fuite"
    ],
-   "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de PAG 46",
+   "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard n'est pas assez isolant : il ne doit jamais être mélangé à cette huile, sous peine d'endommager le compresseur. Modèle représenté : flacon métallique de 250 ml de PAG 46",
    "qte": "Quantité retirée à la récupération, ou selon le constructeur",
    "position": "Circuit de climatisation (compresseur)",
    "conseil": "Réinjecter la quantité d'huile retirée ; sur compresseur électrique, station dédiée ou rincée (pas de PAG résiduel) et huile du constructeur uniquement.",
@@ -1839,10 +1839,10 @@
    "num": 11,
    "selon": {
     "electrique": {
-     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
+     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard n'est pas assez isolant : il ne doit jamais être mélangé à cette huile, sous peine d'endommager le compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
     },
     "hybride": {
-     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard est conducteur, et environ 1 % de PAG suffit à dégrader l'isolement du moteur du compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
+     "precision": "POE pour les compresseurs électriques (hybrides et électriques) : le PAG standard n'est pas assez isolant : il ne doit jamais être mélangé à cette huile, sous peine d'endommager le compresseur. Modèle représenté : flacon métallique de 250 ml de POE"
     }
    }
   },

@@ -91,7 +91,7 @@
    "precision": "Halogène, xénon ou LED ; jamais interchangeables sans modification. Modèle représenté : halogène H7 et H1, clignotant PY21W, feu de position W5W",
    "qte": "1 par côté (gauche et droit distincts)",
    "position": "Avant droit",
-   "conseil": "Vérifier côté, technologie (halogène, xénon, LED) et type de correcteur. Après pose, régler la portée au régloscope. Glace et capots arrière existent aussi seuls.",
+   "conseil": "Vérifier côté, technologie (halogène, xénon, LED) et type de correcteur. Après pose, régler la portée au régloscope. Projecteur au xénon : la lampe s'allume sous haute tension, des dizaines de milliers de volts. Avant de débrancher la lampe ou le ballast, éteindre l'éclairage, couper le contact, retirer la clé et le fusible du projecteur. Glace et capots arrière existent aussi seuls.",
    "associees": [
     "ampoule_h7",
     "ampoule_h1",
@@ -152,7 +152,7 @@
    "precision": "H7, 12 V, 55 W, culot PX26d",
    "qte": "2 (1 par projecteur)",
    "position": "Feu de croisement",
-   "conseil": "Remplacer par paire pour garder un éclairage homogène. Ne pas toucher le verre de quartz avec les doigts. Contrôler le réglage des projecteurs après remplacement. Une H7 à LED n'est admise sur route que si elle est homologuée et si le véhicule figure dans la liste du fabricant.",
+   "conseil": "Remplacer par paire pour garder un éclairage homogène. Ne pas toucher le verre de quartz avec les doigts. Contrôler le réglage des projecteurs après remplacement. Une H7 à LED n'est admise sur route que si elle est homologuée et si le véhicule figure dans la liste du fabricant. Garder à bord le justificatif d'homologation, ou coller près du projecteur l'autocollant fourni : le contrôle technique les demande.",
    "associees": [
     "projecteur",
     "ampoule_h1"
@@ -264,7 +264,7 @@
    "precision": "PY21W, 12 V, 21 W, lumière orange, culot BAU15s (ergots décalés à 150°)",
    "qte": "2 à l'avant (et 2 à l'arrière)",
    "position": "Clignotants avant",
-   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement rapide signale une ampoule grillée.",
+   "conseil": "Ne pas confondre avec la P21W (ergots alignés, verre clair) : le culot BAU15s ne rentre que dans sa douille. Un clignotement plus rapide, ou un témoin qui reste fixe ou éteint, signale une ampoule grillée.",
    "associees": [
     "projecteur"
    ],

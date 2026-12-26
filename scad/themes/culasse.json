@@ -343,7 +343,7 @@
    "precision": "Jeu complet, usage unique dans la plupart des cas. Modèle représenté : 10 vis M10 à empreinte intérieure, placées entre les deux arbres à cames",
    "qte": "10",
    "position": "Culasse",
-   "conseil": "Remplacer à chaque dépose ; serrage du centre vers l'extérieur, au couple puis à l'angle. Ici, les arbres à cames se déposent d'abord.",
+   "conseil": "Remplacer à chaque dépose ; serrage dans l'ordre prescrit par le constructeur, en général du centre vers l'extérieur, au couple puis à l'angle. Ici, les arbres à cames se déposent d'abord.",
    "associees": [
     "joint_culasse"
    ],

@@ -866,7 +866,7 @@
     "Compresseur mural ou sur pied",
     "Compresseur hydraulique"
    ],
-   "precision": "Comprime le ressort pour libérer la coupelle avant d'ôter l'écrou de tige. Deux compresseurs face à face, à 180°, prennent le même nombre de spires, les plus écartées possible. Tourner la vis rapproche les griffes ; la tête appuie sur la rondelle de butée. Le ressort est assez comprimé quand il a du jeu dans sa coupelle, avant que les spires se touchent. Charge admise : celle de l'outil, 900 kg environ pour un modèle courant, 17 500 N pour un modèle professionnel",
+   "precision": "Comprime le ressort pour libérer la coupelle avant d'ôter l'écrou de tige. Deux compresseurs face à face, à 180°, prennent le même nombre de spires, les plus écartées possible. Tourner la vis rapproche les griffes ; la tête appuie sur la rondelle de butée. Le ressort est assez comprimé quand il a du jeu dans sa coupelle, avant que les spires se touchent. Charge admise : celle de l'outil, 900 kg environ pour un modèle courant, davantage pour une station d'atelier",
    "qte": "1 jeu de 2",
    "position": "Sur le ressort, jambe de force déposée",
    "conseil": "Danger mortel : un ressort comprimé qui s'échappe part comme un projectile. Jamais de clé à chocs. Griffes bien assises et goupilles en place ; serrer par quelques tours, un côté puis l'autre. Rester hors de l'axe du ressort, lunettes portées. Ne pas dévisser l'écrou de tige tant que le ressort pousse encore. Filetage graissé, outil fêlé ou tordu au rebut. Détendre aussi lentement qu'on a comprimé.",
@@ -1459,7 +1459,7 @@
     "Pied magnétique à bras articulé",
     "Pince-support pour jambe de force"
    ],
-   "precision": "Mesure le voile du disque de frein. Le pied magnétique tient sur une partie qui ne tourne pas ; la touche porte sur la piste, d'équerre, à 10 à 15 mm du bord. On tourne le disque : l'écart entre les deux extrêmes de l'aiguille est le voile. Repère courant : 0,07 mm au plus ; de 0,05 à 0,10 mm selon le véhicule. La valeur du constructeur prime. Zone verte du cadran : jusqu'à 0,07 mm",
+   "precision": "Mesure le voile du disque de frein. Le pied magnétique tient sur une partie qui ne tourne pas ; la touche porte sur la piste, d'équerre, à 10 à 15 mm du bord. On tourne le disque : l'écart entre les deux extrêmes de l'aiguille est le voile. Repère courant : 0,07 mm au plus. La valeur du constructeur prime. Zone verte du cadran : jusqu'à 0,07 mm",
    "qte": "1 par atelier",
    "position": "Pied sur la jambe de force ou la fusée, touche sur la piste",
    "conseil": "Fixer le disque avec toutes les vis de roue et des rondelles, sinon la mesure est fausse. Enfoncer la touche d'un tour environ avant de régler le zéro. Voile trop fort : nettoyer la portée du moyeu, décaler le disque d'un trou, puis mesurer le moyeu et le jeu du roulement avant d'accuser le disque. Un voile excessif crée des écarts d'épaisseur, donc des vibrations au freinage.",

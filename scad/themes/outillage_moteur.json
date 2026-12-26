@@ -392,7 +392,7 @@
     "À enregistreur sur carte (compressiographe)",
     "Électronique, à capteur de pression"
    ],
-   "precision": "Mesure la pression maximale atteinte dans chaque cylindre quand le démarreur entraîne le moteur. Cadran de 20 à 25 bar. Un clapet de retenue, logé au bout du flexible côté cylindre, laisse entrer la pression et l'empêche de ressortir : l'aiguille reste sur le maximum jusqu'à l'appui sur le bouton de purge. Exemples de deux constructeurs : 10 à 14 bar à neuf, 7 à 9 bar en limite d'usure, 3 bar d'écart au plus entre cylindres ; la valeur du moteur contrôlé fait foi",
+   "precision": "Mesure la pression maximale atteinte dans chaque cylindre quand le démarreur entraîne le moteur. Cadran de 20 à 25 bar. Un clapet de retenue, logé au bout du flexible côté cylindre, laisse entrer la pression et l'empêche de ressortir : l'aiguille reste sur le maximum jusqu'à l'appui sur le bouton de purge. Exemples de deux moteurs d'un même groupe : 10 à 14 bar à neuf, 7 à 9 bar en limite d'usure, 3 bar d'écart au plus entre cylindres ; la valeur du moteur contrôlé fait foi",
    "qte": "1 par atelier",
    "position": "À la place de la bougie d'allumage",
    "conseil": "Moteur chaud, batterie bien chargée, allumage et injection neutralisés, toutes les bougies déposées, accélérateur à fond. Noter la première compression puis le maximum. Pression basse qui monte coup après coup : segments ; basse dès le départ et qui reste basse : soupape ou joint de culasse ; deux cylindres voisins faibles : joint de culasse entre les deux. Refaire l'essai avec un peu d'huile dans le cylindre : si la pression remonte, segments ou cylindre usés. L'aiguille redescend seule : clapet ou joint à remplacer. Ne pas monter une valve de pneu à la place du clapet d'origine : son ressort fausse la mesure.",
@@ -2415,7 +2415,7 @@
    "precision": "Débloque un filtre à huile vissé ou le couvercle d'une cartouche. La cloche épouse les pans du filtre et ne l'écrase pas : c'est le meilleur choix quand la place manque. Les griffes et la sangle s'adaptent à plusieurs diamètres. L'exemple montre une cloche de 74 mm à 14 pans, entraînée par un carré 3/8 pouce",
    "qte": "1 jeu de cloches et 1 clé universelle par atelier",
    "position": "En bout ou autour du filtre à huile",
-   "conseil": "Mesurer le filtre sur plats et compter les pans avant de choisir la cloche. La clé sert au desserrage : un filtre vissé se pose à la main, joint huilé, puis environ 3/4 de tour après le contact, ou selon l'indication imprimée sur le filtre. Vérifier que l'ancien joint n'est pas resté collé sur le support. Couvercle de cartouche : serrer au couple du constructeur, souvent gravé dessus. Une cloche ouverte ou aux pans arrondis glisse et abîme le couvercle en plastique.",
+   "conseil": "Mesurer le filtre sur plats et compter les pans avant de choisir la cloche. La clé sert au desserrage : un filtre vissé se pose à la main, joint huilé, puis de 3/4 de tour à 1 tour après le contact, selon l'indication imprimée sur le filtre. Vérifier que l'ancien joint n'est pas resté collé sur le support. Couvercle de cartouche : serrer au couple du constructeur, souvent gravé dessus. Une cloche ouverte ou aux pans arrondis glisse et abîme le couvercle en plastique.",
    "associees": [],
    "explode": [
     0,

@@ -394,7 +394,7 @@
    "precision": "Céramique cordiérite à parois filtrantes : canaux bouchés en quinconce, les gaz traversent la paroi. Généralisé avec Euro 6d (présence variable selon le modèle), Ø 120 à 170 mm. Modèle représenté : GPF sous plancher, après le catalyseur, avec deux prises de pression",
    "qte": "1",
    "position": "Sous le plancher, derrière le catalyseur",
-   "conseil": "Toujours après le catalyseur trois voies ; rechercher la cause du colmatage (trajets courts en hiver, consommation d'huile) avant remplacement ; réinitialiser l'apprentissage du capteur à la valise.",
+   "conseil": "En général après le catalyseur trois voies ; sur certains montages, le filtre est lui-même catalytique et placé près du moteur ; rechercher la cause du colmatage (trajets courts en hiver, consommation d'huile) avant remplacement ; réinitialiser l'apprentissage du capteur à la valise.",
    "associees": [
     "capteur_pression",
     "joints_bride",

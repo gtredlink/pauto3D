@@ -275,7 +275,7 @@
    ],
    "position": "À côté de l'injecteur-pompe ; son talon entre dans l'encoche latérale du corps",
    "precision": "Bloc de serrage en L, plaqué par une vis parallèle à l'axe de l'injecteur-pompe.",
-   "conseil": "Vis neuve. Serrage au couple puis à l'angle (exemple d'un 2,0 l : 12 N·m puis 270°) ; prendre la valeur du moteur concerné.",
+   "conseil": "Vis neuve. Serrage au couple puis à l'angle (exemple des 1,9 l et 2,0 l à 2 soupapes par cylindre : 12 N·m puis 270° ; un autre 2,0 l demande 3 N·m puis 270° d'un seul geste) ; prendre la valeur du moteur concerné.",
    "associees": [
     "pompes_injecteurs"
    ],

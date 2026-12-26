@@ -2581,7 +2581,7 @@
     "Chargeur d'atelier avec mode maintien",
     "Chargeur d'entretien de faible courant"
    ],
-   "precision": "Fournit une tension stable au réseau de 12 V pendant la programmation d'un calculateur ou un long diagnostic contact mis : le courant s'adapte à la consommation du véhicule. Écran représenté : 13,6 V et 42 A. Tension à régler selon le constructeur, en général de 13,5 à 14,4 V ; prévoir environ 60 A disponibles, 100 A et plus pour certains véhicules très équipés",
+   "precision": "Fournit une tension stable au réseau de 12 V pendant la programmation d'un calculateur ou un long diagnostic contact mis : le courant s'adapte à la consommation du véhicule. Écran représenté : 13,6 V et 42 A. Tension à régler selon le constructeur, de 13,2 à 14,5 V selon les marques ; certaines interdisent de dépasser 13,5 ou 14 V ; prévoir un appareil de forte intensité, à la valeur demandée par le constructeur",
    "qte": "1 par poste de programmation",
    "position": "Bornes de la batterie de 12 V ou points de charge du compartiment moteur",
    "conseil": "Une chute de tension pendant l'écriture peut rendre un calculateur inutilisable : installer le mainteneur avant de commencer et ne rien débrancher avant la fin. Un chargeur ordinaire ou un booster ne convient pas, faute de tension stable. Pince noire sur la masse prévue, pour ne pas fausser le capteur de batterie. Sur un électrique, il alimente seulement le réseau de 12 V.",

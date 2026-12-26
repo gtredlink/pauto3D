@@ -561,7 +561,7 @@
    "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : haute pression avec by-pass, ouvert par des coupes",
    "qte": "1",
    "position": "Bout de moteur côté boîte, entre collecteur d'échappement et vanne",
-   "conseil": "Perte de liquide sans fuite visible et fumée blanche : tester l'étanchéité du refroidisseur. Purger le circuit de refroidissement après remplacement.",
+   "conseil": "Perte lente de liquide sans fuite visible : tester l'étanchéité du refroidisseur avant de soupçonner le joint de culasse. Purger le circuit de refroidissement après remplacement.",
    "associees": [
     "actionneur_bypass",
     "tubes",

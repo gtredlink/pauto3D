@@ -560,7 +560,7 @@
    "precision": "12 V, à vis sans fin, 3 vis ; entraîne le tambour à travers la doublure ; prise 2 à 6 voies (avec ou sans module anti-pincement)",
    "qte": "1 par porte",
    "position": "Sur la doublure, face au tambour du lève-vitre",
-   "conseil": "Vitre calée avant de dévisser le moteur (le tambour se libère). Après pose, apprentissage des fins de course : vitre en butée haute, maintenir l'interrupteur quelques secondes.",
+   "conseil": "Vitre calée avant de dévisser le moteur (le tambour se libère). Après pose, apprentissage des fins de course selon la procédure du constructeur ; souvent, vitre en butée haute, interrupteur maintenu ou actionné plusieurs fois. Sans cet apprentissage, l'anti-pincement ne fonctionne pas.",
    "associees": [
     "leve_vitre"
    ],

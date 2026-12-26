@@ -234,7 +234,7 @@
    "precision": "Modèle représenté : couvercle de coffre, corps Ø 18, tige Ø 8, rotules Ø 10. Hayon : longueur déployée 400 à 600 mm, effort 300 à 700 N (ordres de grandeur)",
    "qte": "2 (par paire)",
    "position": "Entre la gouttière de la baie et le chant du hayon ou du couvercle de coffre, un de chaque côté",
-   "conseil": "Remplacer de préférence par paire : un vérin neuf face à un usé charge le hayon et ses charnières de travers. Hayon ou couvercle calé ouvert ; soulever l'agrafe et dégager la rotule. Tige vers le bas, ouvrant fermé, pour lubrifier le joint. Ne jamais percer ni chauffer un vérin usagé.",
+   "conseil": "Remplacer de préférence par paire : un vérin neuf face à un usé charge le hayon et ses charnières de travers. Hayon ou couvercle calé ouvert ; soulever l'agrafe et dégager la rotule. Tige vers le bas, ouvrant fermé, pour lubrifier le joint. Ne jamais percer, ouvrir ni chauffer un vérin, même usagé : il contient un gaz sous forte pression.",
    "associees": [
     "charniere_hayon"
    ],

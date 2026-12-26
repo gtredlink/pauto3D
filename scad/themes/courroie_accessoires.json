@@ -73,7 +73,7 @@
    "precision": "Désignation : nombre de nervures, profil PK, longueur en mm ; pas de 3,56 mm. Modèle représenté : 6PK1080 (6 nervures, 1 080 mm)",
    "qte": "1",
    "position": "Façade accessoires, côté distribution",
-   "conseil": "Courroie, galet tendeur et galet enrouleur s'usent ensemble : les remplacer ensemble (kit courroie d'accessoires, avec vis ; certains kits ajoutent la poulie roue libre d'alternateur). Relever le trajet et le sens de marche avant la dépose, détendre au carré du tendeur. Vérifier que les six nervures sont bien dans les gorges. Remplacer si la courroie est craquelée, si des nervures manquent ou si elle siffle.",
+   "conseil": "Courroie, galet tendeur et galet enrouleur s'usent ensemble : les remplacer ensemble (kit courroie d'accessoires, avec vis ; certains kits ajoutent la poulie roue libre d'alternateur). Relever le trajet et le sens de marche avant la dépose, détendre au carré du tendeur. Vérifier que toutes les nervures sont bien dans les gorges. Remplacer si la courroie est craquelée, si des nervures manquent ou si elle siffle.",
    "associees": [
     "galet_tendeur",
     "galet_enrouleur",

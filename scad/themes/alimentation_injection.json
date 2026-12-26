@@ -687,7 +687,7 @@
    "precision": "Pompe électrique 3 à 6 bar avec bol, régulateur intégré, jauge à flotteur et crépine, un seul embout de départ, bague de serrage. Modèle représenté : module complet sans retour",
    "qte": "1",
    "position": "Dans le réservoir, sous la banquette arrière",
-   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans source d'ignition.",
+   "conseil": "Joint de platine et bague neufs ; travailler réservoir au quart plein au plus, batterie débranchée, local ventilé, sans flamme ni étincelle, extincteur à portée de main.",
    "associees": [
     "filtre_carburant",
     "durites",

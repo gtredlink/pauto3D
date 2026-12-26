@@ -158,7 +158,7 @@
    "precision": "Pompe électrique 3 à 6 bar, bol, jauge à flotteur et crépine ; filtre parfois intégré. Modèle représenté : module complet essence",
    "qte": "1",
    "position": "Lobe droit du réservoir, sous la banquette arrière",
-   "conseil": "Accès par la trappe sous la banquette sur beaucoup de modèles ; bague et joint neufs, réservoir au quart plein au plus, batterie débranchée, sans source d'ignition.",
+   "conseil": "Accès par la trappe sous la banquette sur beaucoup de modèles ; bague et joint neufs, réservoir au quart plein au plus, batterie débranchée, local ventilé, sans flamme ni étincelle, extincteur à portée de main. Faire tomber la pression du circuit avant d'ouvrir.",
    "associees": [
     "bague",
     "joint_module",
@@ -472,7 +472,7 @@
    "precision": "PEHD multicouche, 40 à 55 L selon modèle, forme à selle au-dessus du tunnel. Modèle représenté : PEHD à selle",
    "qte": "1",
    "position": "Sous la banquette arrière, devant l'essieu arrière",
-   "conseil": "Vidanger avant dépose ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir.",
+   "conseil": "Vidanger avant dépose avec une pompe prévue pour l'essence, dans un récipient homologué ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir.",
    "associees": [
     "sangles",
     "module",

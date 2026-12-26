@@ -400,7 +400,7 @@
    "qte": "1",
    "position": "Haut de la platine",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",
-   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Les points de recharge installés ou rénovés à partir du 1er janvier 2027 devront dialoguer avec le véhicule selon l'ISO 15118-20 (règlement européen AFIR) : vérifier que la borne commandée y est préparée. Supervision obligatoire pour un point ouvert au public, sauf station isolée ≤ 36 kVA.",
+   "conseil": "Une borne compatible OCPP peut changer d'opérateur de supervision sans changer de matériel si la version d'OCPP est la même. Les points de recharge installés ou rénovés à partir du 1er janvier 2027 devront dialoguer avec le véhicule selon l'ISO 15118-20 (règlement européen AFIR) : vérifier que la borne commandée y est préparée. Supervision obligatoire pour un point ouvert au public, sauf station unique de 36 kVA et de 5 points au plus, hors réseau.",
    "associees": [
     "rfid",
     "contacteurs",

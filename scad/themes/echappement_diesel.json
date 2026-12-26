@@ -769,7 +769,7 @@
    "precision": "PEHD, 10 à 20 L selon modèle, goulotte vers une trappe proche du bouchon de gazole (ou sous le capot selon modèle), bouchon bleu",
    "qte": "1",
    "position": "Arrière du véhicule, près du réservoir de gazole",
-   "conseil": "AdBlue conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets.",
+   "conseil": "AdBlue conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets. L'AdBlue gèle vers −11 °C et se dilate ; dégelé, il reste utilisable. Stocker les bidons à l'abri du gel et du soleil.",
    "associees": [
     "unite_adblue",
     "conduite_adblue"
@@ -1085,7 +1085,7 @@
    "precision": "Monolithe à parois filtrantes Ø 140 à 170 mm, régénération passive 350 à 500 °C et active vers 600 à 650 °C. Modèle représenté : FAP séparable du DOC par collier en V",
    "qte": "1",
    "position": "Module rapproché sous le turbo, côté tablier",
-   "conseil": "Traiter la cause du colmatage (trajets courts, injecteurs, EGR, capteur) ; cendres d'huile non éliminables ; réinitialiser la charge à la valise après remplacement.",
+   "conseil": "Traiter la cause du colmatage (trajets courts, injecteurs, EGR, capteur) ; cendres d'huile non éliminables ; réinitialiser la charge à la valise après remplacement. Ne pas souffler ni brosser un filtre déposé : suies et cendres sont dangereuses à respirer. Le filtre dépasse 600 °C en régénération : laisser refroidir la ligne avant d'y toucher.",
    "associees": [
     "doc",
     "capteur_pression",

@@ -565,7 +565,7 @@
    ],
    "precision": "Prise normalisée en forme de D, 2 rangées de 8 voies, type A pour les véhicules 12 V ; modèle représenté : prise encliquetée dans une patte",
    "qte": "1",
-   "position": "À moins de 61 cm du volant, en général sous la planche de bord côté conducteur",
+   "position": "Habitacle, côté conducteur, en général sous la planche de bord ; parfois vers la console centrale",
    "conseil": "Contrôles, codage, échange standard et réparation : à vérifier dans la documentation du constructeur. Sur les véhicules récents, un outil peut devoir s'authentifier auprès du véhicule.",
    "associees": [
     "passerelle"

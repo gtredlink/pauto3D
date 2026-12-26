@@ -133,7 +133,7 @@
    "precision": "Modèle représenté : charnière simple gauche en tôle de 3,5 mm, axe riveté, trous oblongs de réglage, vis M8",
    "qte": "2 (gauche et droite distinctes)",
    "position": "À l'arrière du capot, sur le haut des doublures d'aile",
-   "conseil": "À deux personnes, capot soutenu. Tracer le contour des platines avant de dévisser, puis régler les jeux avec les ailes. Après un choc avant, contrôler l'axe : une charnière pliée empêche tout réglage. Capot actif : suivre la procédure du constructeur (élément pyrotechnique).",
+   "conseil": "À deux personnes, capot soutenu. Tracer le contour des platines avant de dévisser, puis régler les jeux avec les ailes. Après un choc avant, contrôler l'axe : une charnière pliée empêche tout réglage. Capot actif : ses actionneurs sont pyrotechniques, comme un airbag. Avant d'y toucher, suivre la mise hors service du constructeur : batterie 12 V débranchée et temps d'attente respecté. Après un déclenchement, remplacer les actionneurs et les pièces que le constructeur désigne, souvent les charnières.",
    "associees": [
     "verin_capot",
     "bequille_capot",
@@ -191,7 +191,7 @@
    "precision": "Modèle représenté : corps Ø 18, tige Ø 8, rotules Ø 10 ; longueur déployée 400 à 700 mm, effort 150 à 450 N (ordres de grandeur)",
    "qte": "1 à 2",
    "position": "Entre le haut de la doublure d'aile et le capot ; remplace la béquille sur certains modèles",
-   "conseil": "Capot soutenu avant de dégager les agrafes de rotule. Remplacer si le capot redescend seul, surtout à froid. Tige vers le bas, capot fermé, pour garder le joint lubrifié. Ne jamais percer ni chauffer un vérin usagé.",
+   "conseil": "Capot soutenu avant de dégager les agrafes de rotule. Remplacer si le capot redescend seul, surtout à froid. Tige vers le bas, capot fermé, pour garder le joint lubrifié. Ne jamais percer, ouvrir ni chauffer un vérin, même usagé : il contient un gaz sous forte pression.",
    "associees": [
     "charniere_capot",
     "bequille_capot"

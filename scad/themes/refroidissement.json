@@ -199,7 +199,7 @@
    "precision": "Pression de tarage gravée sur le bouchon (1 à 1,5 bar courant). Modèle représenté : vissé, soupapes de pression et de dépression dans le corps central, joint torique, Ø 57 mm",
    "qte": "1",
    "position": "Sur le vase d'expansion",
-   "conseil": "Ne jamais l'ouvrir moteur chaud. Une soupape qui fuit fait baisser le niveau et chauffer le moteur : se contrôle au testeur de pression, se remplace au moindre doute.",
+   "conseil": "Ne jamais l'ouvrir moteur chaud : le circuit est sous pression et le liquide brûlant jaillit. Attendre que le moteur soit froid. Une soupape qui fuit fait baisser le niveau et chauffer le moteur : se contrôle au testeur de pression, se remplace au moindre doute.",
    "associees": [
     "vase_expansion"
    ],

@@ -807,7 +807,7 @@
    ],
    "precision": "Solvant à évaporation rapide et sans résidu pour disques, tambours, étriers et pièces mécaniques. Étiquetage courant : pictogrammes flamme et point d'exclamation, parfois environnement ; il dépend de la formule. Modèle représenté : aérosol de 500 ml",
    "position": "Freins et pièces mécaniques à dégraisser",
-   "conseil": "Très inflammable : jamais sur un moteur chaud ni près d'une étincelle ; protéger peintures, caoutchoucs et plastiques ; ne pas souffler la poussière de frein à l'air comprimé.",
+   "conseil": "Aérosol extrêmement inflammable : jamais sur un moteur chaud, une surface chaude ni près d'une flamme ou d'une étincelle ; local ventilé ; protéger peintures, caoutchoucs et plastiques ; ne pas souffler la poussière de frein à l'air comprimé.",
    "explode": [
     0,
     0,
@@ -1833,7 +1833,7 @@
    ],
    "precision": "Anti-grippage et anti-corrosion à haute température : appuis de plaquettes, centrage de moyeu, bougies de préchauffage, colliers d'échappement. Modèles représentés : pot de pâte cuivre de 250 g, pinceau fixé sous le bouchon, et tube de pâte céramique sans métal de 100 ml",
    "position": "Assemblages exposés à la chaleur et à la corrosion",
-   "conseil": "Sur les véhicules à ABS / ESP et au contact de l'aluminium, préférer une pâte sans métal : le cuivre peut perturber les capteurs et provoque une corrosion électrolytique avec l'aluminium. Jamais sur les surfaces de friction des plaquettes et des disques.",
+   "conseil": "Sur les véhicules à ABS / ESP et au contact de l'aluminium, préférer une pâte sans métal : le cuivre peut perturber les capteurs et favorise la corrosion de l'aluminium. Jamais sur les surfaces de friction des plaquettes et des disques.",
    "explode": [
     0,
     0,
@@ -2141,7 +2141,7 @@
    ],
    "precision": "Le nitrile résiste bien aux huiles et aux carburants, moins à certains solvants : vérifier les codes chimiques de la norme sur l'emballage. Modèles représentés : boîte distributrice de 100 gants et rouleau d'essuyage 2 plis d'environ 19 cm de diamètre",
    "position": "Poste de travail",
-   "conseil": "Changer de gants dès qu'ils sont percés ou imprégnés ; pour les solvants puissants, des gants adaptés à ces produits.",
+   "conseil": "Les gants jetables ne protègent que des éclaboussures : en changer dès qu'ils sont percés ou touchés par un produit ; pour les solvants puissants, des gants adaptés à ces produits.",
    "explode": [
     0,
     0,

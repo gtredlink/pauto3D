@@ -158,7 +158,7 @@
    "precision": "Automatique, manuel ou hydraulique, avec vis ou écrou. Modèle représenté : automatique à excentrique, Ø 60 × 26 mm, vis M8, réglage par six pans creux de 6 mm",
    "qte": "1",
    "position": "Brin mou, côté admission, entre pompe à eau et arbre à cames",
-   "conseil": "Toujours fourni dans le kit, avec sa vis. Régler l'index dans sa fenêtre moteur froid, faire deux tours de vilebrequin dans le sens de rotation, puis recontrôler l'index et le passage des piges. Vis neuve, serrage au couple constructeur.",
+   "conseil": "Toujours fourni dans le kit, avec sa vis. Régler l'index dans sa fenêtre moteur froid, faire deux tours de vilebrequin à la clé, lentement, dans le sens de rotation, puis recontrôler l'index et le passage des piges. Vis neuve, serrage au couple constructeur.",
    "associees": [
     "courroie_distribution",
     "galet_enrouleur"
@@ -348,7 +348,7 @@
    "precision": "Lèvre élastomère ou PTFE, dimensions gravées sur la bague. Modèle représenté : Ø 24 × 35 × 7 mm, lèvre FKM",
    "qte": "2",
    "position": "Façade de culasse, derrière les pignons",
-   "conseil": "Les fabricants de kits recommandent de remplacer les joints spi pendant le kit : une courroie touchée par l'huile doit être changée. Monter le joint au tampon, avant le pignon : à sec pour une lèvre PTFE ; pour une lèvre élastomère, suivre la notice du fabricant (lèvre en général huilée).",
+   "conseil": "Contrôler les joints spi pendant le kit et remplacer ceux qui suintent : la courroie doit rester sèche, et une courroie touchée par l'huile doit être changée. Monter le joint au tampon, avant le pignon : à sec pour une lèvre PTFE ; pour une lèvre élastomère, suivre la notice du fabricant (lèvre en général huilée).",
    "associees": [
     "pignons_aac",
     "courroie_distribution"
@@ -383,7 +383,7 @@
    "precision": "Entraînée par la distribution ou par les accessoires selon le moteur. Modèle représenté : entraînée par la courroie de distribution, poulie 20 dents, turbine composite, 5 vis M6",
    "qte": "1",
    "position": "Façade du bloc, côté admission, sur le brin mou",
-   "conseil": "Se remplace avec le kit de distribution (kit + pompe à eau). Joint neuf monté à sec. Remplir et purger le circuit de refroidissement avec le liquide préconisé.",
+   "conseil": "Se remplace avec le kit de distribution (kit + pompe à eau). Joint neuf, sans pâte d'étanchéité : la pâte ne sert que si la pompe est livrée sans joint ou si le constructeur la demande. Ne jamais faire tourner la pompe à sec. Remplir et purger le circuit de refroidissement avec le liquide préconisé.",
    "associees": [
     "courroie_distribution",
     "galet_tendeur",
@@ -451,7 +451,7 @@
    "precision": "À clavette ou à moyeu lisse. Modèle représenté : 22 dents, Ø 55 × 25 mm, avec collerette, claveté",
    "qte": "1",
    "position": "Nez de vilebrequin",
-   "conseil": "Contrôler les dents et la clavette ; le pignon est fourni dans certains kits. La vis de poulie de vilebrequin se remplace à chaque dépose.",
+   "conseil": "Contrôler les dents et la clavette ; le pignon est fourni dans certains kits. La vis de poulie de vilebrequin se remplace quand elle est serrée à l'angle ou quand le constructeur le demande.",
    "associees": [
     "courroie_distribution"
    ],
