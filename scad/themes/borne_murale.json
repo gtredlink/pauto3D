@@ -419,7 +419,7 @@
    "qte": "1 différentiel par point de recharge",
    "position": "Rail DIN de la borne (variante A) ou tableau (variante B)",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
-   "conseil": "Le type de différentiel dépend de la borne : lire sa notice avant de commander. La grille du Consuel (NF C 15-100 section 722) contrôle un différentiel individuel par point de recharge AC, sans réenclenchement automatique. Deux pratiques existent : type B au tableau, ou type F avec une borne qui détecte elle-même le courant continu de 6 mA.",
+   "conseil": "Le type de différentiel dépend de la borne : lire sa notice avant de commander. La grille du Consuel (NF C 15-100, partie 7-722) contrôle un différentiel individuel par point de recharge AC, sans réenclenchement automatique. Deux pratiques existent : type B au tableau, ou type F avec une borne qui détecte elle-même le courant continu de 6 mA.",
    "associees": [
     "contacteur",
     "borne"
@@ -716,7 +716,7 @@
    "qte": "1 par point de recharge",
    "position": "Mur ; prise entre 0,90 et 1,20 m du sol, pour rester accessible",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
-   "conseil": "Installation par une entreprise qualifiée IRVE (code de l'énergie, art. D. 353-2) ; seule exception : 3,7 kW au plus dans une habitation privée. Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100 section 722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou quand une augmentation de puissance fait dépasser 36 kW ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Toute infrastructure de recharge doit permettre de piloter la recharge (contacts secs, capteur ou compteur).",
+   "conseil": "Installation par une entreprise qualifiée IRVE (code de l'énergie, art. D. 353-2) ; seule exception : 3,7 kW au plus dans une habitation privée. Circuit spécialisé et différentiel ≤ 30 mA dédiés à chaque point (NF C 15-100, partie 7-722) ; socle ou fiche Type 2 (IEC 62196), dialogue avec le véhicule selon IEC 61851-1. Attestation Consuel : obligatoire pour toute nouvelle borne en immeuble collectif d'habitation ; ailleurs au-delà de 36 kW ou quand une augmentation de puissance fait dépasser 36 kW ; non obligatoire en maison individuelle en raccordement indirect ≤ 36 kW. Aides ADVENIR : résidentiel collectif (50 %, plafonné par point), voirie et poids lourds ; aucune prime affichée pour un parking privé d'entreprise en véhicules légers. Toute infrastructure de recharge doit permettre de piloter la recharge (contacts secs, capteur ou compteur).",
    "associees": [
     "protection",
     "fixation",

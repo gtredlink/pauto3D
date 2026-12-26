@@ -611,7 +611,7 @@
     "Purgeur pneumatique par aspiration",
     "Bouchons adaptateurs de bocal"
    ],
-   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,4 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
+   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,5 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
    "qte": "1 par atelier",
    "position": "Sur le bocal de liquide de frein",
    "conseil": "Ordre des roues : celui du constructeur. Sans indication, l'usage est de commencer par la roue la plus éloignée du maître-cylindre. Air entré dans le bloc ABS : purge pilotée à l'outil de diagnostic. Liquide neuf, de la norme inscrite sur le bouchon (DOT 4, DOT 5.1…). Faire tomber la pression à zéro avant de dévisser l'adaptateur. Le liquide attaque la peinture : rincer à l'eau.",
@@ -1459,7 +1459,7 @@
     "Pied magnétique à bras articulé",
     "Pince-support pour jambe de force"
    ],
-   "precision": "Mesure le voile du disque de frein. Le pied magnétique tient sur une partie qui ne tourne pas ; la touche porte sur la piste, d'équerre, à 10 à 15 mm du bord. On tourne le disque : l'écart entre les deux extrêmes de l'aiguille est le voile. Repère courant : 0,07 mm au plus. La valeur du constructeur prime. Zone verte du cadran : jusqu'à 0,07 mm",
+   "precision": "Mesure le voile du disque de frein. Le pied magnétique tient sur une partie qui ne tourne pas ; la touche porte sur la piste, d'équerre, à 10 à 15 mm du bord. On tourne le disque : l'écart entre les deux extrêmes de l'aiguille est le voile. Repère courant : 0,07 mm au plus. La valeur du constructeur prime. Modèle représenté : zone verte du cadran jusqu'à 0,07 mm",
    "qte": "1 par atelier",
    "position": "Pied sur la jambe de force ou la fusée, touche sur la piste",
    "conseil": "Fixer le disque avec toutes les vis de roue et des rondelles, sinon la mesure est fausse. Enfoncer la touche d'un tour environ avant de régler le zéro. Voile trop fort : nettoyer la portée du moyeu, décaler le disque d'un trou, puis mesurer le moyeu et le jeu du roulement avant d'accuser le disque. Un voile excessif crée des écarts d'épaisseur, donc des vibrations au freinage.",

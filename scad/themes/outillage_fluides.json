@@ -731,7 +731,7 @@
    "precision": "Vide l'huile moteur par le haut : la pompe crée une dépression dans le réservoir et l'huile remonte par une sonde fine passée dans le puits de jauge jusqu'au fond du carter. Utile quand le carter est caché par un carénage, si le constructeur admet cette méthode. Représenté à l'échelle 1/3",
    "qte": "1 par atelier",
    "position": "Puits de jauge d'huile",
-   "conseil": "Faire tourner le moteur environ 5 minutes pour fluidifier l'huile, puis l'arrêter avant d'aspirer. Prendre la plus grosse sonde qui passe et la descendre jusqu'au contact du fond, sans forcer. Comparer le volume aspiré à la capacité indiquée : un écart signale une sonde mal placée. Les dépôts et les particules du fond restent en partie dans le carter. Ne jamais aspirer d'essence. Aspiration faible : joint de couvercle ou flexible à remplacer.",
+   "conseil": "Faire tourner le moteur quelques minutes pour tiédir l'huile, vers 40 à 50 °C, jamais brûlante, puis l'arrêter avant d'aspirer. Prendre la plus grosse sonde qui passe et la descendre jusqu'au contact du fond, sans forcer. Comparer le volume aspiré à la capacité indiquée : un écart signale une sonde mal placée. Les dépôts et les particules du fond restent en partie dans le carter. Ne jamais aspirer d'essence. Aspiration faible : joint de couvercle ou flexible à remplacer.",
    "associees": [
     "recuperateur_huile"
    ],
@@ -1051,7 +1051,7 @@
     "Purgeur pneumatique par aspiration",
     "Bouchons adaptateurs de bocal"
    ],
-   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,4 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
+   "precision": "Pousse du liquide neuf dans tout le circuit depuis le bocal : une seule personne suffit, sans pomper à la pédale. Le bouchon adaptateur remplace celui du bocal et doit être étanche. Pression de travail courante : 1,5 à 2 bar ; elle ne dépasse pas la limite fixée par le constructeur du véhicule. Le liquide entre par le bocal et ressort, avec l'air, par la vis de purge de chaque roue",
    "qte": "1 par atelier",
    "position": "Sur le bocal de liquide de frein",
    "conseil": "Ordre des roues : celui du constructeur. Sans indication, l'usage est de commencer par la roue la plus éloignée du maître-cylindre. Air entré dans le bloc ABS : purge pilotée à l'outil de diagnostic. Liquide neuf, de la norme inscrite sur le bouchon (DOT 4, DOT 5.1…). Faire tomber la pression à zéro avant de dévisser l'adaptateur. Le liquide attaque la peinture : rincer à l'eau. Le liquide récupéré est un déchet dangereux, à stocker à part de l'huile.",
@@ -1552,7 +1552,7 @@
    "precision": "Une goutte sur le prisme dévie la lumière selon sa concentration : la limite entre zone bleue et zone claire se lit sur l'échelle du produit. Antigel : température de protection, avec une échelle pour l'éthylène glycol et une pour le propylène glycol. Batterie ouverte au plomb : densité de l'électrolyte. Solution d'urée AUS 32 des diesels : 32,5 % attendus, soit 31,8 à 33,2 % en tolérance",
    "qte": "1 par atelier",
    "position": "Goutte prélevée à la pipette",
-   "conseil": "Étalonner à l'eau distillée, à 20 °C environ : la limite doit tomber sur la ligne d'eau, sinon tourner la vis d'étalonnage. Appareil et liquide à la même température. Essuyer le prisme au chiffon doux entre deux produits. L'électrolyte est de l'acide sulfurique : gants et lunettes. Ne convient pas à une batterie étanche. Prisme rayé ou image floue après réglage : appareil à remplacer.",
+   "conseil": "Étalonner à l'eau distillée : la limite doit tomber sur la ligne d'eau, sinon tourner la vis d'étalonnage. Appareil et liquide à la même température. Essuyer le prisme au chiffon doux entre deux produits. L'électrolyte est de l'acide sulfurique : gants et lunettes. Ne convient pas à une batterie étanche. Prisme rayé ou image floue après réglage : appareil à remplacer.",
    "associees": [
     "entonnoirs",
     "testeur_refroidissement"

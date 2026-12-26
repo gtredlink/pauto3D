@@ -265,7 +265,7 @@
     "5G de 2,5 à 16 mm² (triphasé)",
     "Colliers et attaches de fixation"
    ],
-   "precision": "Section selon la note de calcul. Minimums courants : 2,5 mm² pour 3,7 kW ; 6 à 10 mm² pour 7,4 kW ; 2,5 à 6 mm² pour 11 kW ; 10 à 16 mm² pour 22 kW selon la longueur",
+   "precision": "Section selon la note de calcul. Minimums donnés par les fabricants : 2,5 mm² pour une borne de 16 A (3,7 kW en monophasé, 11 kW en triphasé) ; 10 mm² pour une borne de 32 A (7,4 kW en monophasé, 22 kW en triphasé). Section plus forte si la ligne est longue",
    "qte": "1 par point de recharge",
    "position": "Du coffret à la borne : le long du mur, puis en fourreau enterré",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
@@ -397,7 +397,7 @@
    "qte": "1 par point de recharge",
    "position": "Coffret de protection, en amont du disjoncteur",
    "canal": "Distribution de matériel électrique et d'après-vente, vente B2B ; pose par un installateur qualifié IRVE (sauf 3,7 kW au plus en habitation privée)",
-   "conseil": "Grille du Consuel, NF C 15-100 section 722 : mode 2 monophasé type A ou F, mode 2 triphasé type B, mode 3 type B ou équivalent (A ou F avec détection DC IEC 62955). Installations extérieures (NF C 17-200) : monophasé type A, triphasé type B ou équivalent. Lire la notice de la borne avant de commander.",
+   "conseil": "Grille du Consuel, NF C 15-100, partie 7-722 : mode 2 monophasé type A ou F, mode 2 triphasé type B, mode 3 type B ou équivalent (A ou F avec détection DC IEC 62955). Installations extérieures (NF C 17-200) : monophasé type A, triphasé type B ou équivalent. Lire la notice de la borne avant de commander.",
    "associees": [
     "mx",
     "disjoncteur"

@@ -1234,7 +1234,7 @@
     "À ultrasons, pour plastique et composite",
     "Plaque et feuilles étalons"
    ],
-   "precision": "Mesure sans abîmer l'épaisseur totale entre la surface et le métal, en micromètres (µm). Peinture d'origine : 80 à 130 µm le plus souvent, parfois plus selon le constructeur. Au-delà de 200 µm environ, penser à une peinture refaite ; au-delà de 300 à 500 µm, à plusieurs couches ou à du mastic. À l'éclaté, le panneau montre les couches d'une réparation",
+   "precision": "Mesure sans abîmer l'épaisseur totale entre la surface et le métal, en micromètres (µm). Peinture d'origine : 80 à 130 µm le plus souvent, parfois plus selon le constructeur. Nettement au-dessus, penser à une peinture refaite ; au-delà de 300 à 500 µm, à plusieurs couches ou à du mastic. À l'éclaté, le panneau montre les couches d'une réparation",
    "qte": "1 par atelier",
    "position": "Contrôle avant et après travaux",
    "conseil": "Régler l'appareil sur la plaque nue et sur une feuille étalon proche de la valeur attendue. Poser la sonde bien droite, sur une surface propre, loin des bords et des plis. Comparer plusieurs points et le panneau symétrique : c'est l'écart qui parle, pas une valeur isolée. Une retouche faite en usine peut dépasser 300 µm. Le modèle magnétique ne lit rien sur aluminium ni sur plastique. DEVANT UN RADAR : limite fixée par le constructeur, très variable. Certains interdisent toute réparation dans la zone du radar, d'autres limitent l'épaisseur de la couche de base ou de la peinture totale ; un pare-chocs en plastique demande une jauge à ultrasons. Sonde rayée ou valeur instable sur l'étalon : faire contrôler l'appareil.",
