@@ -304,7 +304,25 @@
      ],
      "label": "Vis de fixation de la vanne"
     }
-   ]
+   ],
+   "selon": {
+    "essence": {
+     "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Sur un moteur à essence, la recirculation réduit aussi la consommation à charge partielle. Montage représenté : disposition d'un diesel",
+     "sous_familles": [
+      "Électrique (moteur à courant continu)",
+      "Pneumatique (à dépression)",
+      "Essence (non refroidie ou refroidie)"
+     ]
+    },
+    "hybride": {
+     "precision": "Clapet ou papillon commandé, bride 2 à 4 trous, corps parfois refroidi par liquide. Sur un hybride à essence, les gaz sont prélevés après le catalyseur, refroidis, puis dosés par la vanne. Montage représenté : disposition d'un diesel",
+     "sous_familles": [
+      "Électrique (moteur à courant continu)",
+      "Pneumatique (à dépression)",
+      "Essence (non refroidie ou refroidie)"
+     ]
+    }
+   }
   },
   {
    "id": "tubes",
@@ -664,7 +682,15 @@
      ],
      "label": "Vis de fixation"
     }
-   ]
+   ],
+   "selon": {
+    "essence": {
+     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : refroidisseur de diesel avec by-pass, ouvert par des coupes"
+    },
+    "hybride": {
+     "precision": "Échangeur gaz / liquide en inox, à tubes plats ; 2 tubulures d'eau ; volet de by-pass en entrée, qui envoie les gaz dans le faisceau ou dans le canal direct. Modèle représenté : refroidisseur de diesel avec by-pass, ouvert par des coupes"
+    }
+   }
   },
   {
    "id": "durites",

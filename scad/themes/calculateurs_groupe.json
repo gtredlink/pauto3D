@@ -677,7 +677,7 @@
    "num": 9,
    "libelle": "Câble de batterie (positif, vers la boîte à fusibles)",
    "vendable": true,
-   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "canal": "Réseau constructeur",
    "sous_familles": [
     "Câble complet",
     "Câble avec fusible principal intégré",

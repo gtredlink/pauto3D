@@ -411,7 +411,7 @@
    "num": 5,
    "libelle": "Antenne d'antidémarrage (lecteur de transpondeur)",
    "vendable": true,
-   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "canal": "Réseau constructeur",
    "sous_familles": [
     "Anneau autour du barillet",
     "Antenne intégrée au bouton de démarrage"
@@ -558,7 +558,7 @@
    "num": 7,
    "libelle": "Prise de diagnostic (16 voies)",
    "vendable": true,
-   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "canal": "Réseau constructeur",
    "sous_familles": [
     "Type A (12 V)",
     "Type B (24 V, utilitaires lourds)"
@@ -807,7 +807,7 @@
    "num": 11,
    "libelle": "Soufflet de passage de faisceau, porte",
    "vendable": true,
-   "canal": "Réseau constructeur ; offre indépendante à vérifier",
+   "canal": "Réseau constructeur",
    "sous_familles": [
     "Soufflet seul",
     "Soufflet avec faisceau de réparation"

@@ -1,0 +1,1825 @@
+{
+ "id": "transmission_integrale",
+ "titre": "Propulsion et quatre roues motrices",
+ "scad": "transmission_integrale.scad",
+ "motorisations": [
+  "essence",
+  "diesel"
+ ],
+ "camera": [
+  -0.38,
+  0.8,
+  0.42
+ ],
+ "materiaux": {
+  "transmission_integrale_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.26
+  },
+  "transmission_integrale_coupleur": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.28
+  },
+  "transmission_integrale_garniture": {
+   "color": [
+    0.34,
+    0.2,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "transmission_integrale_disque": {
+   "color": [
+    0.72,
+    0.73,
+    0.76
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  },
+  "transmission_integrale_peinture": {
+   "color": [
+    0.98,
+    0.8,
+    0.05
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_tube": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0.6,
+   "roughness": 0.42
+  },
+  "transmission_integrale_boitier": {
+   "color": [
+    0.5,
+    0.51,
+    0.54
+   ],
+   "metalness": 1,
+   "roughness": 0.42
+  },
+  "transmission_integrale_filtre": {
+   "color": [
+    0.86,
+    0.78,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "transmission_integrale_bidon1": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_bidon2": {
+   "color": [
+    0.12,
+    0.4,
+    0.3
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "transmission_integrale_panneau": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "transmission_integrale_caisse": {
+   "color": [
+    0.72,
+    0.77,
+    0.83
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "transmission_integrale_moteur": {
+   "color": [
+    0.36,
+    0.4,
+    0.46
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "transmission_integrale_bv": {
+   "color": [
+    0.55,
+    0.6,
+    0.66
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "transmission_integrale_force": {
+   "color": [
+    0.9,
+    0.45,
+    0.1
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_mene": {
+   "color": [
+    0.2,
+    0.55,
+    0.3
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_libre": {
+   "color": [
+    0.6,
+    0.6,
+    0.62
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_organe": {
+   "color": [
+    0.12,
+    0.4,
+    0.78
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  },
+  "transmission_integrale_texte": {
+   "color": [
+    0.1,
+    0.12,
+    0.15
+   ],
+   "metalness": 0.0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  {
+   "titre": "Équipementier : huile et filtre de coupleur tous les 48 000 km ou 3 ans ; filtre saturé, pompe qui lâche.",
+   "url": "https://cdn.partsfinder.bilsteingroup.com/pf-document/Highlight181848_GB.PDF"
+  },
+  {
+   "titre": "Plan d'entretien constructeur : huile de coupleur tous les 3 ans, quel que soit le kilométrage.",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10242449-9999.pdf"
+  },
+  {
+   "titre": "Revue technique : jeu de couple conique 0,007 à 0,009 pouce (0,18 à 0,23 mm) ; additif pour glissement limité.",
+   "url": "https://www.motor.com/magazine-summary/performance-perspectives-october2015/"
+  },
+  {
+   "titre": "Notice constructeur : quatre pneus identiques, quatre roues décollées au remorquage, les quatre roues doivent tourner sur un pont, pas de banc à deux roues sans procédure.",
+   "url": "https://ownersmanual.kia.com/docview/webhelp/doc/0d3abe0b-c156-4cae-8b6d-eef4bf8f3524/topics/chapter5_7_2.html"
+  },
+  {
+   "titre": "Notice constructeur : quatre roues motrices remorquées avec les quatre roues décollées du sol.",
+   "url": "https://owners-manual.mazda.com/gen/en/cx-30/cx-30_8jr4eo20f/contents/08060101.html"
+  },
+  {
+   "titre": "Méthode constructeur : jeu entre dents de 0,10 à 0,20 mm, mesuré en quatre points.",
+   "url": "https://workshop-manuals.com/vauxhall/omega-b/f__rear_axle_and_rear_wheel_suspension/rear_axle_rear_wheel_drive/repair_instructions/rear_differential_assemble/"
+  },
+  {
+   "titre": "Méthode d'un autre constructeur : flèches du flector alignées avec les vis de fixation.",
+   "url": "https://workshop-manuals.com/landrover/discovery-ii/propeller_shafts/repairs/flexible_coupling/"
+  },
+  {
+   "titre": "Constructeur : ponts avant et arrière bloqués ensemble, contraintes et bruits sur sol sec.",
+   "url": "https://www.jeep.com/4x4/faq-and-glossary.html"
+  },
+  {
+   "titre": "Notice constructeur : voiture levée, les quatre roues tournent ensemble.",
+   "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2022/en_GB/topics/chapter6_8_5.html"
+  },
+  {
+   "titre": "Bulletin constructeur : circonférences des quatre pneus à moins de 10 mm d'écart.",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10242913-0001.pdf"
+  },
+  {
+   "titre": "Club automobile : plus d'un quart de pouce (6 mm) d'écart de circonférence peut casser la transmission de certaines voitures.",
+   "url": "https://www.aaa.com/autorepair/articles/4WD-and-AWD-Tire-Concerns"
+  },
+  {
+   "titre": "Certains véhicules ne peuvent pas être contrôlés sur un banc de freinage et le sont sur piste, au décéléromètre.",
+   "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE78569.pdf"
+  },
+  {
+   "titre": "Méthode constructeur : flèches du flector vers les branches de bride, écrous neufs, serrage à l'écrou.",
+   "url": "https://workshop-manuals.com/bmw/3_series_e46/325i_m54_sal/2_repair_instructions/26__propeller_shaft/11__propeller_shaft_assembly/3_ra__replacing_flexible_disk_for_propeller_shaft/"
+  },
+  {
+   "titre": "Méthode constructeur : écrous neufs, palier central précontraint dans le sens de la marche.",
+   "url": "https://www.princeton.edu/~sdepasqu/bmw/Gas.Tank/RA.Removing.and.installing.complete.propeller.shaft.pdf"
+  },
+  {
+   "titre": "Bulletin constructeur : masse d'équilibrage absente ou arbre décalé de ses repères de peinture, vibration liée à la vitesse.",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11024577-0001.pdf"
+  },
+  {
+   "titre": "Bulletin constructeur : contrôle du palier central, de son caoutchouc et de ses vis, marquage des joints et des brides.",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11025998-0001.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier : marques avant dépose de l'arbre, à reprendre au remontage ; vibration d'arbre bosselé.",
+   "url": "https://www.teambuick.com/reference/library/68_chassis/files/40-c.pdf"
+  },
+  {
+   "titre": "Norme de lubrifiant : niveau API GL-5 et au-delà, pour engrenages hypoïdes.",
+   "url": "https://saemobilus.sae.org/content/J2360_202205"
+  },
+  {
+   "titre": "Fabricant d'huile : additif pour différentiel à glissement limité, contre le broutement.",
+   "url": "https://cdn.shopify.com/s/files/1/0018/3671/2013/files/Limited_Slip_Additive.pdf"
+  },
+  {
+   "titre": "Méthode constructeur : cales, jeu entre dents mesuré sur huit points, lecture de la portée.",
+   "url": "https://s3.amazonaws.com/jeepwranglerjk2010/7c038d59.html"
+  },
+  {
+   "titre": "Notice de montage : portée centrée entre sommet et pied de dent, jeu réglé par la position de la couronne.",
+   "url": "https://documents.holley.com/hurst_engineering_kit_install_manual_complete1.pdf"
+  },
+  {
+   "titre": "Constructeur : coupleur à disques dans l'huile au bout de l'arbre, devant le différentiel arrière, serré par pression hydraulique.",
+   "url": "https://www.audi-technology-portal.de/en/drivetrain/quattro_en/hydraulic-multi-plate-clutch"
+  },
+  {
+   "titre": "Description technique : coupleur électromécanique, disques, renvoi d'angle et pont arrière (coupes).",
+   "url": "https://toyota-club.net/files/faq/19-01-30_faq_dtv_4wd_eng.htm"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "arbre",
+   "num": 1,
+   "libelle": "Arbre de transmission longitudinal",
+   "vendable": true,
+   "sous_familles": [
+    "Arbre longitudinal complet",
+    "Tronçon avant",
+    "Tronçon arrière",
+    "Joint homocinétique d'arbre longitudinal",
+    "Soufflet et colliers",
+    "Vis de bride"
+   ],
+   "precision": "Relie le renvoi d'angle, à l'avant, au pont arrière. Deux tronçons : un arbre trop long d'un seul tenant fléchirait et vibrerait à grande vitesse. Arbre équilibré d'usine. Longueur raccourcie sur la vue, pour garder des pièces lisibles",
+   "qte": "1",
+   "position": "Sous le plancher, dans le tunnel, de l'avant vers le pont arrière",
+   "canal": "Rechange indépendante (neuf ou en échange standard selon la référence) ou réseau constructeur",
+   "conseil": "Avant dépose, repérer à la peinture la position de chaque bride et celle des deux tronçons l'un par rapport à l'autre : un arbre remonté décalé peut vibrer. Vibration liée à la vitesse de la voiture, quel que soit le rapport engagé : contrôler les repères, une masse d'équilibrage perdue, un tube bosselé, les joints et le palier central. Soutenir l'arbre pendant la dépose, ne jamais le laisser pendre sur un joint. Travailler contact coupé, boîte au point mort, voiture levée d'aplomb : sur une quatre roues motrices, une roue entraînée peut faire tourner les trois autres.",
+   "associees": [
+    "flector",
+    "croisillon",
+    "palier",
+    "coupleur",
+    "renvoi"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_tube_av();",
+     "mat": "transmission_integrale_tube",
+     "label": "Tronçon avant",
+     "explode": [
+      330,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_repere(2);",
+     "mat": "transmission_integrale_peinture",
+     "label": "Repère de peinture avant dépose",
+     "explode": [
+      330,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_fourche_av();",
+     "mat": "acier_forge",
+     "label": "Fourche et bout cannelé",
+     "explode": [
+      140,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_arbre_ar();",
+     "mat": "transmission_integrale_tube",
+     "label": "Tronçon arrière",
+     "explode": [
+      20,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_noix();",
+     "mat": "acier_forge",
+     "label": "Joint homocinétique",
+     "explode": [
+      -70,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_billes();",
+     "mat": "acier_poli",
+     "label": "Joint homocinétique",
+     "explode": [
+      -70,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_bol();",
+     "mat": "acier",
+     "label": "Joint homocinétique : bol à bride",
+     "explode": [
+      -150,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_repere(1);",
+     "mat": "transmission_integrale_peinture",
+     "label": "Repère de peinture avant dépose",
+     "explode": [
+      -150,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de bride",
+     "explode": [
+      -120,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_soufflet();",
+     "mat": "caoutchouc",
+     "label": "Soufflet et colliers",
+     "explode": [
+      -15,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_homo_colliers();",
+     "mat": "acier_poli",
+     "label": "Soufflet et colliers",
+     "explode": [
+      -15,
+      0,
+      -330
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flector",
+   "num": 2,
+   "libelle": "Flector d'arbre de transmission",
+   "vendable": true,
+   "sous_familles": [
+    "Flector seul",
+    "Kit flector avec vis et écrous",
+    "Bague de centrage"
+   ],
+   "precision": "Disque de caoutchouc armé, serré entre deux brides à trois branches : il amortit les à-coups et accepte un petit défaut d'alignement. Six trous, vissés en alternance sur une bride puis sur l'autre",
+   "qte": "1 ou 2 selon le véhicule",
+   "position": "Entre le renvoi d'angle et l'arbre longitudinal ; sur d'autres voitures, en sortie de boîte ou à l'entrée du pont",
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "conseil": "Claquement au démarrage, à-coup à l'inversion de charge ou vibration : chercher des fissures autour des bagues, du caoutchouc décollé ou gonflé par l'huile. Sens de montage : les flèches moulées sur la tranche pointent vers les branches des brides. Écrous neufs ; tenir la vis et serrer à l'écrou, sauf consigne contraire, pour ne pas vriller le caoutchouc. Serrage au couple du constructeur.",
+   "associees": [
+    "arbre",
+    "palier",
+    "renvoi"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_flector();",
+     "mat": "caoutchouc",
+     "label": "Flector",
+     "explode": [
+      390,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_flector_bagues();",
+     "mat": "acier_poli",
+     "label": "Flector",
+     "explode": [
+      390,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_flector_fleches();",
+     "mat": "transmission_integrale_peinture",
+     "label": "Flèches de sens de montage",
+     "explode": [
+      390,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_flector_vis(0);",
+     "mat": "acier_noir",
+     "label": "Vis et écrous, côté arbre",
+     "explode": [
+      275,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_flector_vis(1);",
+     "mat": "acier_noir",
+     "label": "Vis et écrous, côté renvoi d'angle",
+     "explode": [
+      500,
+      0,
+      -330
+     ]
+    }
+   ]
+  },
+  {
+   "id": "croisillon",
+   "num": 3,
+   "libelle": "Croisillon de joint de cardan",
+   "vendable": true,
+   "sous_familles": [
+    "Croisillon avec coupelles et circlips",
+    "Circlips de calage",
+    "Arbre complet si le croisillon est serti"
+   ],
+   "precision": "Croix d'acier à quatre tourillons, portés par des aiguilles dans des coupelles : elle transmet la rotation entre deux arbres en angle. Les circlips ou le sertissage des coupelles ne sont pas représentés",
+   "qte": "1 par joint",
+   "position": "Au milieu de l'arbre longitudinal, entre les deux fourches",
+   "canal": "Rechange indépendante (croisillon seul s'il est démontable) ; arbre complet au réseau constructeur",
+   "conseil": "Poussière de rouille aux coupelles, claquement à l'inversion de charge, point dur ou jeu à la main : remplacer. Marquer les deux fourches avant dépose et les remonter dans la même position. Garder toutes les aiguilles en place à l'emmanchement ; la croix doit tourner librement après la pose des circlips. Croisillon serti : l'arbre se remplace en général complet.",
+   "associees": [
+    "arbre",
+    "palier"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_croisillon();",
+     "mat": "acier_poli",
+     "label": "Croisillon",
+     "explode": [
+      80,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_croisillon_coupelle(0);",
+     "mat": "acier",
+     "label": "Coupelles à aiguilles",
+     "explode": [
+      80,
+      0,
+      -292
+     ]
+    },
+    {
+     "call": "ti_croisillon_coupelle(1);",
+     "mat": "acier",
+     "label": "Coupelles à aiguilles",
+     "explode": [
+      80,
+      -38,
+      -330
+     ]
+    },
+    {
+     "call": "ti_croisillon_coupelle(2);",
+     "mat": "acier",
+     "label": "Coupelles à aiguilles",
+     "explode": [
+      80,
+      0,
+      -368
+     ]
+    },
+    {
+     "call": "ti_croisillon_coupelle(3);",
+     "mat": "acier",
+     "label": "Coupelles à aiguilles",
+     "explode": [
+      80,
+      38,
+      -330
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palier",
+   "num": 4,
+   "libelle": "Palier central d'arbre de transmission",
+   "vendable": true,
+   "sous_familles": [
+    "Palier complet (roulement, caoutchouc, support)",
+    "Roulement seul",
+    "Vis de palier"
+   ],
+   "precision": "Roulement à billes tenu dans un anneau de caoutchouc : il porte le milieu de l'arbre et empêche les vibrations d'atteindre la caisse",
+   "qte": "1",
+   "position": "Sous le plancher, à la jonction des deux tronçons",
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "conseil": "Grondement qui monte avec la vitesse : roulement. Vibration ou coups sous le plancher : caoutchouc déchiré ou affaissé, support desserré. Au remontage, approcher les vis, aligner l'arbre, donner la précontrainte prescrite vers l'avant ou vers l'arrière, puis serrer au couple.",
+   "associees": [
+    "arbre",
+    "croisillon"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_palier_roul();",
+     "mat": "acier_poli",
+     "label": "Roulement",
+     "explode": [
+      200,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_palier_caout();",
+     "mat": "caoutchouc",
+     "label": "Anneau de caoutchouc et support",
+     "explode": [
+      255,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_palier_support();",
+     "mat": "acier",
+     "label": "Anneau de caoutchouc et support",
+     "explode": [
+      255,
+      0,
+      -330
+     ]
+    },
+    {
+     "call": "ti_palier_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de palier",
+     "explode": [
+      255,
+      0,
+      -380
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renvoi",
+   "num": 5,
+   "libelle": "Renvoi d'angle de transmission intégrale",
+   "vendable": true,
+   "sous_familles": [
+    "Renvoi d'angle complet",
+    "Joints spi et joint de carter",
+    "Roulements",
+    "Huile de renvoi d'angle"
+   ],
+   "precision": "Boîtier accolé à la boîte de vitesses : un couple conique tourne le mouvement d'un quart de tour, vers l'arbre longitudinal. Carter représenté translucide",
+   "qte": "1",
+   "position": "À l'avant, contre la boîte de vitesses, autour de la sortie de l'arbre de roue",
+   "canal": "Réseau constructeur, échange standard ou réemploi contrôlé",
+   "conseil": "Il a souvent sa propre huile, séparée de celle de la boîte : à contrôler et à compter à part. Sifflement ou grondement qui suit la vitesse, trace d'huile à la jonction : contrôler le niveau avant toute dépose. Cannelures rouillées ou usées vers la boîte : plus de mouvement vers l'arrière. Joints neufs à chaque dépose.",
+   "associees": [
+    "arbre",
+    "flector",
+    "huiles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_renvoi_carter();",
+     "mat": "transmission_integrale_carter",
+     "label": "Carter",
+     "explode": [
+      260,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_pignon();",
+     "mat": "acier",
+     "label": "Pignon et roulements",
+     "explode": [
+      260,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_roul();",
+     "mat": "acier_poli",
+     "label": "Pignon et roulements",
+     "explode": [
+      260,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_couronne();",
+     "mat": "acier_forge",
+     "label": "Couronne sur arbre creux",
+     "explode": [
+      260,
+      200,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_couvercle();",
+     "mat": "transmission_integrale_carter",
+     "label": "Couvercle et vis",
+     "explode": [
+      260,
+      330,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_vis();",
+     "mat": "acier_noir",
+     "label": "Couvercle et vis",
+     "explode": [
+      260,
+      370,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_spi();",
+     "mat": "caoutchouc",
+     "label": "Joint spi de sortie",
+     "explode": [
+      225,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_renvoi_bride();",
+     "mat": "acier",
+     "label": "Bride de sortie",
+     "explode": [
+      190,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_repere(3);",
+     "mat": "transmission_integrale_peinture",
+     "label": "Bride de sortie",
+     "explode": [
+      190,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coupleur",
+   "num": 6,
+   "libelle": "Coupleur piloté de transmission intégrale",
+   "vendable": true,
+   "sous_familles": [
+    "Coupleur complet",
+    "Pompe électrique de coupleur",
+    "Filtre de coupleur",
+    "Calculateur de coupleur",
+    "Jeu de disques",
+    "Joints de coupleur"
+   ],
+   "precision": "Embrayage à disques multiples dans l'huile. Une pompe pousse un piston qui serre les disques : plus il serre, plus l'arrière reçoit de couple. D'autres modèles utilisent un électroaimant ou un moteur électrique. Sans pression, la voiture reste presque une traction",
+   "qte": "1",
+   "position": "Entre l'arbre longitudinal et le pont arrière, fixé au nez du pont",
+   "canal": "Réseau constructeur ; rechange indépendante pour la pompe, le filtre et l'huile",
+   "conseil": "Entretien oublié : les disques s'usent dans leur huile, le filtre se charge et la pompe finit par lâcher. Vidange : tous les 3 ans chez un grand constructeur, filtre compris s'il est accessible ; suivre le plan d'entretien du véhicule. Plus de motricité arrière, voyant allumé : lire les défauts, puis contrôler la pompe, le filtre et l'huile. Broutement en virage serré : contrôler les pneus, puis l'huile. Après remplacement : purge ou réglage de base au diagnostic si le constructeur le demande.",
+   "associees": [
+    "huiles",
+    "arbre",
+    "pont"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_coup_carter();",
+     "mat": "transmission_integrale_coupleur",
+     "label": "Carter de coupleur",
+     "explode": [
+      680,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de coupleur",
+     "explode": [
+      -45,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_piston();",
+     "mat": "transmission_integrale_boitier",
+     "label": "Piston et butée à aiguilles",
+     "explode": [
+      130,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_moyeu();",
+     "mat": "acier",
+     "label": "Moyeu cannelé, vers le pont",
+     "explode": [
+      195,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(0);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      275,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(0);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      284,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(1);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      293,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(1);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      302,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(2);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      311,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(2);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      320,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(3);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      329,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(3);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      338,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(4);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      347,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(4);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      356,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(5);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      365,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(5);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      374,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_lisse(6);",
+     "mat": "transmission_integrale_disque",
+     "label": "Disques lisses",
+     "explode": [
+      383,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_garni(6);",
+     "mat": "transmission_integrale_garniture",
+     "label": "Disques garnis",
+     "explode": [
+      392,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_cloche();",
+     "mat": "acier_forge",
+     "label": "Cloche et bride d'entrée",
+     "explode": [
+      475,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_repere(0);",
+     "mat": "transmission_integrale_peinture",
+     "label": "Cloche et bride d'entrée",
+     "explode": [
+      475,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_roul();",
+     "mat": "acier_poli",
+     "label": "Roulement et joint d'entrée",
+     "explode": [
+      535,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_spi();",
+     "mat": "caoutchouc",
+     "label": "Roulement et joint d'entrée",
+     "explode": [
+      715,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_pompe();",
+     "mat": "alu_fonderie",
+     "label": "Pompe électrique",
+     "explode": [
+      785,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_coup_filtre();",
+     "mat": "transmission_integrale_filtre",
+     "label": "Filtre et bouchon",
+     "explode": [
+      680,
+      0,
+      -55
+     ]
+    },
+    {
+     "call": "ti_coup_filtre_bouchon();",
+     "mat": "acier",
+     "label": "Filtre et bouchon",
+     "explode": [
+      680,
+      0,
+      -85
+     ]
+    },
+    {
+     "call": "ti_coup_calc();",
+     "mat": "plastique_noir",
+     "label": "Calculateur de coupleur",
+     "explode": [
+      680,
+      90,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pont",
+   "num": 7,
+   "libelle": "Carter de pont arrière",
+   "vendable": true,
+   "sous_familles": [
+    "Pont arrière complet",
+    "Couvercle de pont",
+    "Joint de couvercle ou pâte d'étanchéité",
+    "Vis de couvercle",
+    "Bouchons et joints de bouchon"
+   ],
+   "precision": "Boîtier en aluminium ou en fonte qui tient le couple conique et le différentiel dans leur bain d'huile. Représenté translucide, avec un couvercle latéral ; sur d'autres ponts, le couvercle est à l'arrière",
+   "qte": "1",
+   "position": "Entre les roues arrière, fixé au berceau",
+   "canal": "Réseau constructeur, échange standard ou réemploi contrôlé",
+   "conseil": "Dépose : arbre longitudinal repéré et désaccouplé, arbres de roue sortis, puis pont soutenu au vérin. Avant de l'ouvrir, relever le jeu entre dents et marquer les pièces. Reniflard bouché : la pression chasse l'huile par les joints. Plans propres et secs, joint neuf, vis serrées en croix au couple. Pont d'occasion : même rapport de démultiplication que l'origine, sinon le coupleur force en permanence.",
+   "associees": [
+    "couple",
+    "differentiel",
+    "roulements",
+    "silentblocs",
+    "huiles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_carter_pont();",
+     "mat": "transmission_integrale_carter",
+     "label": "Carter",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_couvercle_pont();",
+     "mat": "transmission_integrale_carter",
+     "label": "Couvercle et vis",
+     "explode": [
+      -690,
+      170,
+      0
+     ]
+    },
+    {
+     "call": "ti_vis_couvercle();",
+     "mat": "acier_noir",
+     "label": "Couvercle et vis",
+     "explode": [
+      -690,
+      225,
+      0
+     ]
+    },
+    {
+     "call": "ti_joint_couvercle();",
+     "mat": "joint_metal",
+     "label": "Joint de couvercle",
+     "explode": [
+      -690,
+      100,
+      0
+     ]
+    },
+    {
+     "call": "ti_bouchon_vidange();",
+     "mat": "acier",
+     "label": "Bouchon de vidange",
+     "explode": [
+      -30,
+      0,
+      -43
+     ]
+    },
+    {
+     "call": "ti_bouchon_niveau();",
+     "mat": "acier",
+     "label": "Bouchon de remplissage et de niveau",
+     "explode": [
+      -55,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "couple",
+   "num": 8,
+   "libelle": "Couple conique de pont",
+   "vendable": true,
+   "sous_familles": [
+    "Couronne et pignon appariés",
+    "Vis de couronne",
+    "Douille de précharge et écrou de pignon"
+   ],
+   "precision": "Le pignon d'attaque entraîne la grande couronne et tourne le mouvement vers les roues. Denture en spirale. Sur un pont hypoïde, l'axe du pignon est en plus décalé par rapport à celui de la couronne : engrenage silencieux, mais dents qui glissent beaucoup",
+   "qte": "1 couple",
+   "position": "Dans le carter de pont",
+   "canal": "Réseau constructeur ; rechange indépendante pour les ponts courants",
+   "conseil": "Couronne et pignon se remplacent toujours ensemble. Régler dans l'ordre : position du pignon, puis jeu entre dents, et recontrôler. Jeu d'un pont de voiture : de 0,10 à 0,23 mm selon le modèle, la valeur du constructeur fait foi. Vérifier ensuite la portée au bleu ou à la pâte : trace centrée entre le sommet et le pied de la dent. Sifflement à l'accélération ou au lever de pied : portée, jeu ou roulements.",
+   "associees": [
+    "pont",
+    "differentiel",
+    "roulements",
+    "huiles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_pignon();",
+     "mat": "acier_forge",
+     "label": "Pignon d'attaque",
+     "explode": [
+      -540,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_couronne_dent();",
+     "mat": "acier",
+     "label": "Couronne",
+     "explode": [
+      -690,
+      -190,
+      0
+     ]
+    },
+    {
+     "call": "ti_vis_couronne();",
+     "mat": "acier_noir",
+     "label": "Vis de couronne",
+     "explode": [
+      -690,
+      -10,
+      0
+     ]
+    },
+    {
+     "call": "ti_douille();",
+     "mat": "acier",
+     "label": "Douille de précharge",
+     "explode": [
+      -345,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_ecrou_pignon();",
+     "mat": "acier_noir",
+     "label": "Écrou de pignon",
+     "explode": [
+      120,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "differentiel",
+   "num": 9,
+   "libelle": "Différentiel de pont arrière",
+   "vendable": true,
+   "sous_familles": [
+    "Différentiel complet",
+    "Satellites, planétaires et axe",
+    "Rondelles de friction",
+    "Différentiel à glissement limité",
+    "Boîtier nu"
+   ],
+   "precision": "Répartit le mouvement entre les deux roues et les laisse tourner à des vitesses différentes en virage. Deux planétaires, deux satellites sur leur axe. Un modèle à glissement limité ajoute des disques qui freinent la roue qui patine",
+   "qte": "1",
+   "position": "Dans le carter de pont, vissé à la couronne",
+   "canal": "Réseau constructeur ; rechange indépendante pour les ponts courants",
+   "conseil": "Claquement en virage ou à la reprise : jeu des satellites, de leur axe ou des rondelles. Glissement limité : huile avec additif modificateur de frottement si le constructeur le demande, sinon broutement en virage serré.",
+   "associees": [
+    "couple",
+    "roulements",
+    "pont",
+    "huiles"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_diff_boitier();",
+     "mat": "transmission_integrale_boitier",
+     "label": "Boîtier de différentiel",
+     "explode": [
+      -690,
+      -70,
+      0
+     ]
+    },
+    {
+     "call": "ti_planetaires();",
+     "mat": "acier",
+     "label": "Satellites, planétaires et axe",
+     "explode": [
+      -690,
+      -70,
+      175
+     ]
+    },
+    {
+     "call": "ti_satellites();",
+     "mat": "coussinet",
+     "label": "Satellites, planétaires et axe",
+     "explode": [
+      -690,
+      -70,
+      175
+     ]
+    },
+    {
+     "call": "ti_axe_satellites();",
+     "mat": "acier_poli",
+     "label": "Satellites, planétaires et axe",
+     "explode": [
+      -690,
+      -70,
+      175
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roulements",
+   "num": 10,
+   "libelle": "Roulements et joints de pont",
+   "vendable": true,
+   "sous_familles": [
+    "Roulements de pignon",
+    "Roulements de différentiel",
+    "Joint spi de pignon",
+    "Joints spi de sortie",
+    "Kit de réfection de pont"
+   ],
+   "precision": "Rouleaux coniques, montés par paires et légèrement serrés l'un contre l'autre : c'est la précharge. Les joints spi gardent l'huile autour des arbres qui tournent",
+   "qte": "4 roulements, 3 joints spi",
+   "position": "Nez de pont, paliers du différentiel, sorties vers les roues",
+   "canal": "Rechange indépendante (roulements seuls ou kit de réfection) ou réseau constructeur",
+   "conseil": "Grondement continu qui suit la vitesse : roulements. Remplacer bague intérieure et bague extérieure ensemble. Régler la précharge au couple de rotation du constructeur ; douille déformable neuve. Joint spi neuf à chaque dépose d'arbre, lèvre huilée, bague posée droite à l'outil.",
+   "associees": [
+    "pont",
+    "couple",
+    "differentiel",
+    "arbres_roue"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_roul_pignon(0);",
+     "mat": "acier_poli",
+     "label": "Roulements de pignon",
+     "explode": [
+      -425,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_roul_pignon(1);",
+     "mat": "acier_poli",
+     "label": "Roulements de pignon",
+     "explode": [
+      55,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_roul_diff(0);",
+     "mat": "acier_poli",
+     "label": "Roulements de différentiel",
+     "explode": [
+      -690,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "ti_roul_diff(1);",
+     "mat": "acier_poli",
+     "label": "Roulements de différentiel",
+     "explode": [
+      -690,
+      5,
+      0
+     ]
+    },
+    {
+     "call": "ti_spi_pignon();",
+     "mat": "caoutchouc",
+     "label": "Joint spi de pignon",
+     "explode": [
+      80,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "ti_spi_sortie(0);",
+     "mat": "caoutchouc",
+     "label": "Joints spi de sortie",
+     "explode": [
+      0,
+      -40,
+      0
+     ]
+    },
+    {
+     "call": "ti_spi_sortie(1);",
+     "mat": "caoutchouc",
+     "label": "Joints spi de sortie",
+     "explode": [
+      -690,
+      260,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbres_roue",
+   "num": 11,
+   "libelle": "Arbre de transmission",
+   "vendable": true,
+   "sous_familles": [
+    "Arbre arrière gauche",
+    "Arbre arrière droit",
+    "Arbre de transmission en échange standard",
+    "Kit de soufflet"
+   ],
+   "precision": "Un arbre par roue, avec un joint homocinétique à chaque bout : il suit les mouvements de la suspension. Longueur raccourcie sur la vue",
+   "qte": "2",
+   "position": "Entre le pont arrière et les roues",
+   "canal": "Rechange indépendante (neuf ou en échange standard selon la référence) ou réseau constructeur",
+   "conseil": "Soufflet fendu, graisse projetée : remplacer le soufflet tout de suite, avant que le joint ne s'use. Claquement en virage : joint côté roue. Dépose : ne pas tirer sur le joint côté pont, soutenir l'arbre, protéger le joint spi. Écrou de roue neuf, serré au couple selon la méthode du constructeur.",
+   "associees": [
+    "roulements",
+    "pont"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_arbre_acier(1);",
+     "mat": "acier",
+     "label": "Arbre arrière gauche",
+     "explode": [
+      0,
+      40,
+      -330
+     ]
+    },
+    {
+     "call": "ti_arbre_soufflets(1);",
+     "mat": "caoutchouc",
+     "label": "Arbre arrière gauche",
+     "explode": [
+      0,
+      40,
+      -330
+     ]
+    },
+    {
+     "call": "ti_arbre_colliers(1);",
+     "mat": "acier_poli",
+     "label": "Arbre arrière gauche",
+     "explode": [
+      0,
+      40,
+      -330
+     ]
+    },
+    {
+     "call": "ti_arbre_acier(0);",
+     "mat": "acier",
+     "label": "Arbre arrière droit",
+     "explode": [
+      60,
+      -60,
+      -400
+     ]
+    },
+    {
+     "call": "ti_arbre_soufflets(0);",
+     "mat": "caoutchouc",
+     "label": "Arbre arrière droit",
+     "explode": [
+      60,
+      -60,
+      -400
+     ]
+    },
+    {
+     "call": "ti_arbre_colliers(0);",
+     "mat": "acier_poli",
+     "label": "Arbre arrière droit",
+     "explode": [
+      60,
+      -60,
+      -400
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silentblocs",
+   "num": 12,
+   "libelle": "Silent-bloc de pont arrière",
+   "vendable": true,
+   "sous_familles": [
+    "Silent-bloc avant",
+    "Silent-bloc arrière",
+    "Vis de pont"
+   ],
+   "precision": "Bague de caoutchouc collée entre deux douilles d'acier : elle tient le pont au berceau et filtre les vibrations et le sifflement des dents. Trois points représentés ; nombre et forme propres au modèle",
+   "qte": "3",
+   "position": "Oreilles du carter de pont, vers le berceau arrière",
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "conseil": "Coup sourd au démarrage ou au lever de pied : contrôler le caoutchouc fendu ou décollé et le serrage des vis. Pose à la presse ou à l'extracteur, dans l'orientation d'origine. Serrage final au couple, pont en position normale, sans contrainte dans le caoutchouc.",
+   "associees": [
+    "pont"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_silent_caout();",
+     "mat": "caoutchouc",
+     "label": "Silent-blocs",
+     "explode": [
+      0,
+      0,
+      105
+     ]
+    },
+    {
+     "call": "ti_silent_acier();",
+     "mat": "acier",
+     "label": "Silent-blocs",
+     "explode": [
+      0,
+      0,
+      105
+     ]
+    },
+    {
+     "call": "ti_silent_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de pont",
+     "explode": [
+      0,
+      0,
+      -60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huiles",
+   "num": 13,
+   "libelle": "Huile de pont et huile de coupleur",
+   "vendable": true,
+   "sous_familles": [
+    "Huile de pont API GL-5",
+    "Huile de pont pour glissement limité",
+    "Additif pour glissement limité",
+    "Huile de coupleur",
+    "Kit de vidange de coupleur avec filtre"
+   ],
+   "precision": "Deux réserves séparées, deux huiles différentes. Pont hypoïde : huile API GL-5, qui protège des dents très chargées et glissantes. Coupleur : huile spéciale, à la référence du constructeur",
+   "qte": "1 bidon de chaque",
+   "position": "Dans le pont et dans le coupleur ; le renvoi d'angle a souvent la sienne",
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "conseil": "Ne jamais mélanger ni intervertir : une huile de pont dans le coupleur change le frottement des disques. Glissement limité : huile déjà additivée, ou additif ajouté selon le constructeur. Ouvrir le bouchon de remplissage avant celui de vidange. Voiture à plat, remplir jusqu'au bord de l'orifice, bouchons munis de joints neufs. Limaille en paquets ou éclats au bouchon : ouvrir le pont.",
+   "associees": [
+    "pont",
+    "coupleur",
+    "couple",
+    "renvoi"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_huile_corps();",
+     "mat": "transmission_integrale_bidon1",
+     "label": "Bidons d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_huile_bouchons();",
+     "mat": "plastique_noir",
+     "label": "Bidons d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_huile_etiquettes();",
+     "mat": "transmission_integrale_etiquette",
+     "label": "Bidons d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_huile_textes();",
+     "mat": "transmission_integrale_texte",
+     "label": "Bidons d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "architectures",
+   "num": 14,
+   "libelle": "Propulsion, quatre roues motrices et tout-terrain (autres conceptions)",
+   "vendable": true,
+   "sous_familles": [
+    "Boîte de transfert complète",
+    "Chaîne de boîte de transfert",
+    "Moteur de commande",
+    "Joints spi et huile de boîte de transfert"
+   ],
+   "precision": "Propulsion : moteur en long, le même pont, entraîné sans coupleur par une simple bride. Quatre roues motrices à moteur transversal : renvoi d'angle à l'avant, coupleur à l'arrière. Tout-terrain : une boîte de transfert, derrière la boîte de vitesses, envoie le mouvement vers les deux ponts, souvent avec une gamme courte",
+   "qte": "1 selon le véhicule",
+   "position": "Boîte de transfert : derrière la boîte de vitesses, sous le plancher",
+   "canal": "Réseau constructeur, échange standard ou réemploi contrôlé",
+   "conseil": "Quatre pneus identiques et d'usure proche : un pneu plus petit tourne plus vite et fait travailler le coupleur sans arrêt. Écart de circonférence admis entre les quatre : 6 à 10 mm selon le constructeur. Remorquage : les quatre roues décollées du sol, sur plateau de préférence. Banc de freinage à rouleaux : suivre la procédure du constructeur ; une transmission intégrale permanente se contrôle sur un banc adapté ou sur piste, au décéléromètre. Voiture levée : les quatre roues libres, personne à proximité quand la transmission tourne. Tout-terrain à enclenchement manuel, sans différentiel central : pas de mode quatre roues motrices sur route sèche.",
+   "associees": [
+    "coupleur",
+    "pont",
+    "renvoi"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ti_bt_carter();",
+     "mat": "transmission_integrale_carter",
+     "label": "Boîte de transfert",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_bt_arbres();",
+     "mat": "acier",
+     "label": "Boîte de transfert",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_bt_chaine();",
+     "mat": "acier_forge",
+     "label": "Boîte de transfert",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_bt_moteur();",
+     "mat": "plastique_noir",
+     "label": "Boîte de transfert",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_bride_propulsion();",
+     "mat": "acier",
+     "label": "Bride de pignon, propulsion sans coupleur",
+     "explode": [
+      -900,
+      0,
+      -30
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_fond();",
+     "mat": "transmission_integrale_panneau",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_caisse();",
+     "mat": "transmission_integrale_caisse",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_roues(true);",
+     "mat": "transmission_integrale_mene",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_roues(false);",
+     "mat": "transmission_integrale_libre",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_moteur();",
+     "mat": "transmission_integrale_moteur",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_boite();",
+     "mat": "transmission_integrale_bv",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_arbres();",
+     "mat": "transmission_integrale_force",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_ponts();",
+     "mat": "transmission_integrale_mene",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_organe();",
+     "mat": "transmission_integrale_organe",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "ti_pan_textes();",
+     "mat": "transmission_integrale_texte",
+     "label": "Panneau : trois architectures vues de dessus",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  }
+ ]
+}

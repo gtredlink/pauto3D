@@ -715,7 +715,17 @@
     "Filtre en ligne essence",
     "Filtre diesel à cartouche / élément avec décanteur",
     "Filtre intégré au module de pompe (réservoir)"
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "precision": "Le filtre à gazole arrête les poussières et sépare l'eau, qui se rassemble au fond. Selon le montage, il reçoit un réchauffeur pour le froid et un capteur de présence d'eau. Modèle représenté : filtre en ligne d'une version essence, ouvert en coupe",
+     "conseil": "La plus grande propreté est exigée : une poussière ou de l'eau suffit à abîmer la pompe haute pression et les injecteurs. Purger l'eau quand le filtre a une vis de purge. Après remplacement, chasser l'air par la méthode du constructeur.",
+     "sous_familles": [
+      "Filtre diesel à cartouche / élément avec décanteur",
+      "Filtre complet à visser ou encliqueter"
+     ]
+    }
+   }
   },
   {
    "id": "raccords_carburant",

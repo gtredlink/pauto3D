@@ -187,7 +187,17 @@
      "call": "crb_module_crepine();",
      "mat": "circuit_carburant_crepine"
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "precision": "Bol, jauge à flotteur et crépine ; pompe électrique d'alimentation selon le montage, sinon le gazole est aspiré par la pompe montée sur le moteur. Une conduite de retour ramène au réservoir le gazole non injecté. Modèle représenté : module d'une version essence",
+     "sous_familles": [
+      "Module de jauge diesel (avec retour)",
+      "Pompe seule",
+      "Jauge seule"
+     ]
+    }
+   }
   },
   {
    "id": "bague",
@@ -388,14 +398,32 @@
     {
      "call": "crb_conduites();",
      "mat": "plastique_noir",
-     "label": "Conduites d'alimentation et de purge"
+     "label": "Conduites d'alimentation et de purge",
+     "selon": {
+      "diesel": {
+       "label": "Conduites d'alimentation et de retour"
+      }
+     }
     },
     {
      "call": "crb_raccords();",
      "mat": "circuit_carburant_raccord",
-     "label": "Conduites d'alimentation et de purge"
+     "label": "Conduites d'alimentation et de purge",
+     "selon": {
+      "diesel": {
+       "label": "Conduites d'alimentation et de retour"
+      }
+     }
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "sous_familles": [
+      "Conduite d'alimentation",
+      "Conduite de retour (diesel)"
+     ]
+    }
+   }
   },
   {
    "id": "electrovanne_purge",
@@ -510,7 +538,12 @@
      "call": "crb_reservoir_details();",
      "mat": "circuit_carburant_pehd"
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "conseil": "Vidanger avant dépose avec une pompe prévue pour le gazole, dans un récipient homologué ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir."
+    }
+   }
   },
   {
    "id": "contexte",

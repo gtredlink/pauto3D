@@ -259,7 +259,7 @@
    "num": 2,
    "libelle": "Capteur de choc (capteur d'accélération, airbag)",
    "vendable": true,
-   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
    "sous_familles": [
     "Capteur frontal",
     "Capteur latéral (accélération)",
@@ -765,7 +765,7 @@
    "num": 7,
    "libelle": "Ceinture de sécurité avec enrouleur prétensionneur",
    "vendable": true,
-   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
    "sous_familles": [
     "Prétensionneur sur l'enrouleur",
     "Prétensionneur électrique réversible (en complément)",
@@ -953,7 +953,7 @@
    "num": 8,
    "libelle": "Boucle de ceinture avec prétensionneur",
    "vendable": true,
-   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur (offre indépendante à vérifier)",
+   "canal": "Réservé : personnel formé ; pièce neuve du réseau constructeur",
    "sous_familles": [
     "Boucle avec prétensionneur pyrotechnique",
     "Boucle simple avec contacteur"
