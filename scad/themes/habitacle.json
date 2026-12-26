@@ -414,7 +414,7 @@
    "precision": "Mousse de polyuréthane moulée ; rainures pour les tirants de housse, bourrelets plus fermes que le centre",
    "qte": "1 d'assise et 1 de dossier par siège",
    "position": "Entre l'armature et la housse",
-   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Affaissement côté porte : contrôler aussi les ressorts de l'armature, sinon la mousse neuve s'affaisse à son tour. Côté passager, le capteur d'occupation peut être solidaire de la mousse : calibrage à vérifier dans la documentation du constructeur.",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Après déclenchement d'un airbag latéral de siège, la mousse de dossier se remplace quand le constructeur le demande. Affaissement côté porte : contrôler aussi les ressorts de l'armature, sinon la mousse neuve s'affaisse à son tour. Côté passager, le capteur d'occupation peut être solidaire de la mousse : calibrage à vérifier dans la documentation du constructeur.",
    "associees": [
     "housse",
     "nappe",
@@ -548,7 +548,7 @@
     "Barre de déverrouillage",
     "Vis de fixation au plancher"
    ],
-   "precision": "Profils d'acier emboîtés, verrouillés par crans ; course courante de 200 à 260 mm (ordre de grandeur)",
+   "precision": "Profils d'acier emboîtés, verrouillés par crans ; course pouvant atteindre 300 mm selon le modèle (ordre de grandeur)",
    "qte": "2 par siège",
    "position": "Entre le plancher et l'armature d'assise",
    "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Vis de fixation à remplacer si le constructeur le demande, serrées au couple. Contrôler le verrouillage des deux côtés après repose. Nettoyer avant de graisser : une pièce de monnaie suffit à bloquer la course.",

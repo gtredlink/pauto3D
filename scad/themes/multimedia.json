@@ -1452,7 +1452,7 @@
    "precision": "Fiches à languette pour l'alimentation et les réseaux ; fiches coaxiales à détrompage de couleur pour les antennes et les images",
    "qte": "Selon l'équipement",
    "position": "Sur chaque appareil",
-   "conseil": "Câble coaxial : remplacer le cordon, ou utiliser le kit de réparation prévu. Autres circuits : raccord neuf, épissures à plus de 100 mm du connecteur, jamais dans une zone qui bouge. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
+   "conseil": "Câble coaxial : remplacer le cordon, ou utiliser le kit de réparation prévu. Autres circuits : raccord neuf, épissures à distance du connecteur (40 mm au moins chez un constructeur, 100 mm chez un autre), jamais dans une zone qui bouge. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "cables"
    ],

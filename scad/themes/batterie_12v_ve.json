@@ -93,7 +93,7 @@
     "Fusible enfichable (lame)"
    ],
    "precision": "Fusibles de puissance à visser (type MEGA ou MIDI), calibre propre à chaque circuit, inscrit sur le fusible",
-   "qte": "2 à 4",
+   "qte": "3 représentés ; nombre variable selon le véhicule",
    "position": "Dans le boîtier de fusibles fixé sur la borne +",
    "canal": "Rechange indépendante",
    "conseil": "Remplacer par un fusible de même calibre ; un fusible de tête qui fond signale un court-circuit à rechercher avant de rebrancher.",
@@ -122,7 +122,7 @@
     "Boîtier de fusibles sur borne",
     "Couvercle seul"
    ],
-   "precision": "Boîtier de fusibles de puissance serré sur la borne positive, goujons de sortie M6 à M8, couvercle à clips",
+   "precision": "Boîtier de fusibles de puissance serré sur la borne positive ; modèle représenté : 3 goujons de sortie M6, couvercle à clips",
    "qte": "1",
    "position": "Borne positive de la batterie 12 V",
    "canal": "Réseau constructeur ; quelques références en rechange indépendante",
@@ -196,7 +196,7 @@
     "Cache de borne"
    ],
    "precision": "Câbles positifs de forte section vers le convertisseur DC/DC et la boîte à fusibles avant, tresse de masse vers la caisse",
-   "qte": "2 câbles + 1 tresse",
+   "qte": "2 câbles et 1 tresse représentés ; nombre variable selon le véhicule",
    "position": "Entre batterie, convertisseur DC/DC, boîte à fusibles et caisse",
    "canal": "Rechange indépendante ou réseau constructeur",
    "conseil": "Contrôler la chute de tension des câbles sous charge : une mauvaise masse ressemble à une batterie faible.",
@@ -251,7 +251,7 @@
     "Bride de pied (rebord du bac)",
     "Barre supérieure à tiges filetées"
    ],
-   "precision": "Bride de pied serrée sur le rebord du bac de la batterie, vis M8",
+   "precision": "Bride de pied serrée sur le rebord du bac de la batterie ; modèle représenté : une vis M8",
    "qte": "1",
    "position": "Pied de la batterie, côté gauche",
    "canal": "Rechange indépendante ou réseau constructeur",

@@ -650,7 +650,7 @@
    ],
    "precision": "Aérosol de 300 à 500 ml, souvent avec un tube prolongateur à emboîter dans le poussoir pour atteindre un filetage. Aérosol le plus souvent classé extrêmement inflammable (pictogramme flamme) : lire l'étiquette du produit employé. Modèle représenté : aérosol de 500 ml",
    "position": "Vis, écrous et assemblages grippés",
-   "conseil": "Laisser agir plusieurs minutes et renouveler si besoin ; ne jamais en mettre sur les freins, les courroies ni les embrayages.",
+   "conseil": "Laisser agir le temps indiqué sur l'aérosol et renouveler sur une pièce très grippée ; ne jamais en mettre sur les freins, les courroies ni les embrayages.",
    "explode": [
     0,
     0,
@@ -942,7 +942,7 @@
     "Nettoyant sec, sans résidu",
     "Protecteur de contacts (film hydrofuge)"
    ],
-   "precision": "Aérosol de 200 à 400 ml avec tube prolongateur, compatible avec les plastiques des connecteurs. Modèle représenté : aérosol de 200 ml, valve et tube plongeur sortis pour montrer le principe : le gaz pousse le produit dans le tube plongeur quand on appuie sur le poussoir. Un aérosol ne se démonte jamais",
+   "precision": "Aérosol de 200 à 400 ml avec tube prolongateur, compatible avec la plupart des plastiques des connecteurs. Modèle représenté : aérosol de 200 ml, valve et tube plongeur sortis pour montrer le principe : le gaz pousse le produit dans le tube plongeur quand on appuie sur le poussoir. Un aérosol ne se démonte jamais",
    "position": "Connecteurs, cosses, contacteurs",
    "conseil": "Travailler hors tension (batterie débranchée) et laisser sécher avant de rebrancher ; sur un véhicule électrique ou hybride, jamais sur le circuit haute tension sans consignation par une personne habilitée.",
    "explode": [
@@ -1346,7 +1346,7 @@
    ],
    "precision": "Joint formé en place, en tube de 50 à 200 ml ou en cartouche ; canule à couper au diamètre du cordon et clé d'enroulement souvent fournies avec les tubes de silicone. Modèles représentés : silicone neutre de 70 ml, avec un cordon posé sur une bride, et pâte anaérobie de 50 ml",
    "position": "Carters, couvercles, pompes, plans de joint sans joint solide",
-   "conseil": "Surfaces propres, sèches et dégraissées ; cordon continu autour des trous de fixation ; remonter dans le temps indiqué par le fabricant ; près d'une sonde lambda ou d'un capteur, uniquement une silicone neutre déclarée compatible.",
+   "conseil": "Surfaces propres, sèches et dégraissées ; cordon continu autour des trous de fixation ; remonter dans le temps indiqué par le fabricant, souvent quelques minutes après la pose pour une silicone ; près d'une sonde lambda ou d'un capteur, uniquement une silicone neutre déclarée compatible.",
    "explode": [
     0,
     0,
@@ -1535,7 +1535,7 @@
    ],
    "precision": "Résine anaérobie qui durcit entre deux pièces métalliques à l'abri de l'air ; flacons de 5 à 50 ml. La couleur aide à s'y retrouver mais n'est pas normalisée : c'est la résistance écrite sur le flacon qui compte. Modèles représentés : trois flacons de 50 ml et trois vis enduites sur la longueur en prise",
    "position": "Vis et goujons soumis aux vibrations",
-   "conseil": "Filetages propres et dégraissés ; respecter le temps de prise avant de solliciter l'assemblage ; une vis montée au frein-filet fort se démonte après chauffage localisé.",
+   "conseil": "Filetages propres et dégraissés ; respecter le temps de prise avant de solliciter l'assemblage : la pleine résistance demande environ 24 heures à température ambiante ; une vis montée au frein-filet fort se démonte à chaud, après chauffage localisé vers 250 °C (valeur à lire sur la fiche du produit).",
    "explode": [
     0,
     0,

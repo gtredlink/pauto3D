@@ -251,6 +251,15 @@
           "mots": "Ligne d'échappement et post-traitement diesel (FAP, SCR)"
         },
         {
+          "id": "additif_fap",
+          "titre": "Additif de filtre à particules",
+          "motorisations": [
+            "diesel"
+          ],
+          "mots": "cérine additif FAP réservoir poche pompe doseuse remplissage",
+          "a_venir": true
+        },
+        {
           "id": "egr",
           "titre": "Recirculation des gaz d'échappement (EGR)",
           "motorisations": [
@@ -331,6 +340,16 @@
             "essence",
             "diesel"
           ]
+        },
+        {
+          "id": "boite_robotisee",
+          "titre": "Boîte manuelle robotisée",
+          "motorisations": [
+            "essence",
+            "diesel"
+          ],
+          "mots": "boîte pilotée robotisée actionneur d'embrayage actionneur de passage simple embrayage automatisé",
+          "a_venir": true
         },
         {
           "id": "boite_double_embrayage",
@@ -442,6 +461,12 @@
         {
           "id": "suspension_arriere_bras_tires",
           "titre": "Suspension arrière à bras tirés et barres de torsion"
+        },
+        {
+          "id": "suspension_pilotee",
+          "titre": "Suspension pneumatique et amortissement piloté",
+          "mots": "ressort pneumatique coussin d'air compresseur bloc de valves capteur de hauteur amortisseur piloté",
+          "a_venir": true
         }
       ],
       "motorisations": [
@@ -878,6 +903,12 @@
           "id": "attelage",
           "titre": "Attelage de remorque",
           "mots": "attelage crochet rotule faisceau 7 broches 13 broches remorque caravane"
+        },
+        {
+          "id": "portage",
+          "titre": "Barres de toit, coffre et porte-vélos",
+          "mots": "barres de toit coffre de toit porte-vélos portage galerie",
+          "a_venir": true
         }
       ],
       "motorisations": [
@@ -977,6 +1008,11 @@
         {
           "id": "vetements_protection",
           "titre": "Vêtements de travail et protection"
+        },
+        {
+          "id": "equipement_securite",
+          "titre": "Équipements de sécurité à bord",
+          "mots": "triangle de présignalisation gilet extincteur trousse de secours brise-vitre coupe-ceinture ampoules"
         },
         {
           "id": "petites_fournitures",

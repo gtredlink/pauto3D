@@ -1,0 +1,1406 @@
+{
+ "id": "equipement_securite",
+ "titre": "Équipements de sécurité à bord",
+ "scad": "equipement_securite.scad",
+ "camera": [
+  0.9,
+  0.08,
+  0.42
+ ],
+ "sources": [
+  "Vérifié le 2 novembre 2026 : gilet marqué CE à portée de main, triangle homologué, posé à 30 m ou plus, dispense si la vie est en danger, amende jusqu'à 750 €, forfaitaire 135 € ; éthylotest non obligatoire ; ampoules recommandées. : https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+  "Texte de R. 416-19 ; normes EN 471 et EN 1150 ; marquage E 27R ; 30 m au moins, en amont du virage ; 4e classe, 135 €. : https://www.mayotte.gouv.fr/contenu/telechargement/1098/7259/file/gilet_triangle_tout_vehicule.pdf",
+  "Pas d'obligation de triangle sur la bande d'arrêt d'urgence ; dispense en cas de mise en danger manifeste (arrêté du 30 septembre 2008, art. 2) ; feux de détresse, gilet, abri derrière les barrières. : https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE48312.pdf",
+  "Contravention de la 4e classe, amende forfaitaire de 135 euros. : https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE28744.pdf",
+  "Arrêté du 29 septembre 2008 : gilet à portée de main, marquage CE. : https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/arrete__29_septembre_2008_gilet_visibilte.pdf",
+  "Sept consignes : feux de détresse, gilet avant de sortir, sortie à droite, abri derrière la glissière, pas de triangle sur autoroute, bornes tous les 2 km, sinon 112. : https://mobiliteclub.fr/wp-content/uploads/2026/03/MCF_Snacki_ASFA_Panne_2025.pdf",
+  "Marquage CE du gilet, E (27 R) du triangle ; extincteur, brise-vitre, trousse et un gilet par passager recommandés. : https://www.maif.fr/conseils-prevention/la-route/ma-securite/kit-securite.html",
+  "Règlement ONU n° 150, qui reprend le n° 27 : figure A5-VIII, côté 500 ± 50 mm, bande rouge rétroréfléchissante et bande fluorescente. : https://www.marklines.com/statics/unece/pdf_202004/R150e.pdf",
+  "Réponse du 1er septembre 2026 : extincteur non obligatoire dans les voitures particulières ; il doit être solidement accroché pour ne pas devenir un projectile. : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5215.pdf",
+  "Extincteur et boîte d'ampoules non imposés aux voitures particulières ; trousse exigée en Allemagne. : https://www.groupama.fr/assurance-auto/conseils/equipement-obligatoire/",
+  "Extincteur non obligatoire ; sur autoroute ne pas tenter d'éteindre soi-même ; bornes tous les 2 km ; 18 ou 112 ; s'éloigner derrière la glissière. : https://www.vinci-autoroutes.com/fr/conseils/securite/que-faire-en-cas-dincendie-de-vehicule-sur-autoroute/",
+  "Classes A, B, C ; maintenance annuelle ; extincteurs portatifs ni prévus ni adaptés pour les batteries de véhicules électriques et hybrides ; reprise possible après plusieurs heures voire plusieurs jours. : https://www.inrs.fr/dms/inrs/CataloguePapier/ED/TI-ED-6054/ed6054.pdf",
+  "Notice : classes A, B, C ; -30 à +60 °C ; vérification au moins annuelle ; goupille, base des flammes, gâchette ; support spécial en véhicule, monté verticalement ; recharge après usage même partiel. : https://chubbfs.com/fr-fr/wp-content/uploads/sites/3/2024/10/927376-05-IN-PP-1-2-4-ABC.pdf",
+  "Extincteur 1 kg poudre ABC, -30 à +60 °C, feux de solides, liquides et gaz, support de transport. : https://forankra.bynder.com/m/a8b3b6695e1b9f7/original/Forankra-FIP-extincteur-poudre-1kg-pdf.pdf",
+  "Fumée ou doute : s'éloigner aussitôt et attendre les secours ; feu naissant seulement, sans danger ; reprise possible. : https://www.tcs.ch/fr/tests-conseils/conseils/mobilite-electrique/incendie-vehicule-electrique.php",
+  "Pas d'obligation de trousse pour les véhicules particuliers ; contenu : gants, compresses, pansements, désinfectant, ciseaux, couverture de survie. : https://questions.assemblee-nationale.fr/dyn/17/textes/l17b1316_proposition-loi.pdf",
+  "§ 35h : matériel de premiers secours au moins équivalent à la norme DIN 13164 dans les véhicules. : https://www.gesetze-im-internet.de/stvzo_2012/__35h.html",
+  "Contenu de la DIN 13164:2022 : pansements, bandes, compresses, écharpe triangulaire, ciseaux, gants, couverture de survie, masques. : https://bvmed.de/download/bvmed-infoflyer-kfz-verbandkasten-din-13164",
+  "Passé la date, la stérilité du matériel n'est plus garantie. : https://www.apotheken.de/krankheiten/krankheiten-und-therapie/orthopaedie-und-unfallmedizin/9815-gut-geruestet-in-den-urlaub",
+  "Le matériel stérile a sa propre date ; les gants deviennent poreux ; à remplacer. : https://www.ruv.de/kfz-versicherung/magazin/rund-ums-auto/verbandskasten-vorgeschriebener-helfer-fuer-den-notfall",
+  "Essais de six outils : verre trempé brisé par la plupart, aucun n'a traversé le verre feuilleté. : https://www.bea-tt.developpement-durable.gouv.fr/IMG/pdf/beatt_etude-immersion_rapport_final.pdf",
+  "Marteau et poinçon efficaces sur verre trempé, inefficaces sur double vitrage ; les fixer à portée de main ; détacher la ceinture, ouvrir la vitre, aider les enfants, sortir. : https://www.tcs.ch/fr/tests-conseils/conseils/tous-les-themes/voiture-dans-eau.php",
+  "V16 connectée, seul moyen légal en Espagne à partir du 1er janvier 2026 ; à poser au point le plus haut. : https://www.dgt.es/comunicacion/notas-de-prensa/20251125-dgt-recuerda-la-obligacion-de-disponer-de-la-baliza-v-16-para-senalizar-averias-y-accidentes-en-carretera/index.html",
+  "Même administration : signal orange clignotant, transmet sa position, obligatoire au 1er janvier 2026. : https://www.DGT.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/tecnologia-e-innovacion/certificados-v16/2311_SENAL-V-16_v11-FR.pdf",
+  "EN ISO 20471 : vêtements à haute visibilité (déjà lu pour la vue des vêtements de protection). : https://sip-protection.com/fr/technique/normes/en-iso-20471",
+  "À porter fermé, sans le recouvrir ; remplacer un vêtement usé (déjà lu). : https://fr.elis.com/sites/fr.elis.com/files/ppe/UI_Vis%C3%A9o_FR_Veste_Pantalon.pdf",
+  "Un vêtement sale est moins visible ; remplacer un vêtement usé ou déchiré (déjà lu). : https://www.cchst.ca/oshanswers/prevention/ppe/high_visibility.html"
+ ],
+ "materiaux": {
+  "equipement_securite_rouge": {
+   "color": [
+    0.72,
+    0.02,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "clearcoat": 0.5
+  },
+  "equipement_securite_rouge_clair": {
+   "color": [
+    0.85,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.25,
+   "opacity": 0.42
+  },
+  "equipement_securite_retro": {
+   "color": [
+    0.86,
+    0.03,
+    0.03
+   ],
+   "metalness": 0.1,
+   "roughness": 0.22,
+   "clearcoat": 0.7
+  },
+  "equipement_securite_orange": {
+   "color": [
+    1,
+    0.27,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_securite_gris": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_securite_bac": {
+   "color": [
+    0.16,
+    0.17,
+    0.19
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "equipement_securite_jonc": {
+   "color": [
+    0.45,
+    0.47,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_securite_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0,
+   "roughness": 0.6,
+   "opacity": 0.3
+  },
+  "equipement_securite_sol": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "equipement_securite_fluo": {
+   "color": [
+    0.5,
+    0.8,
+    0
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "equipement_securite_fluo_ombre": {
+   "color": [
+    0.28,
+    0.42,
+    0
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "equipement_securite_reflet": {
+   "color": [
+    0.8,
+    0.82,
+    0.84
+   ],
+   "metalness": 0.25,
+   "roughness": 0.28
+  },
+  "equipement_securite_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_securite_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_securite_vert": {
+   "color": [
+    0.02,
+    0.42,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_securite_vert_vif": {
+   "color": [
+    0.05,
+    0.65,
+    0.18
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_securite_bleu": {
+   "color": [
+    0.12,
+    0.36,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_securite_or": {
+   "color": [
+    0.86,
+    0.66,
+    0.22
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "equipement_securite_creme": {
+   "color": [
+    0.88,
+    0.83,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "equipement_securite_nitrile": {
+   "color": [
+    0.16,
+    0.4,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "equipement_securite_zingue": {
+   "color": [
+    0.75,
+    0.76,
+    0.75
+   ],
+   "metalness": 1,
+   "roughness": 0.35
+  },
+  "equipement_securite_laiton": {
+   "color": [
+    0.83,
+    0.64,
+    0.28
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "equipement_securite_verre": {
+   "color": [
+    0.85,
+    0.92,
+    0.97
+   ],
+   "metalness": 0.1,
+   "roughness": 0.08,
+   "opacity": 0.45
+  },
+  "equipement_securite_clair": {
+   "color": [
+    0.85,
+    0.9,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.26
+  },
+  "equipement_securite_mousse": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "equipement_securite_dome": {
+   "color": [
+    1,
+    0.48,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.18,
+   "opacity": 0.55
+  },
+  "equipement_securite_carte": {
+   "color": [
+    0.03,
+    0.3,
+    0.14
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "equipement_securite_led": {
+   "color": [
+    1,
+    0.86,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "equipement_securite_f10": {
+   "color": [
+    0.8,
+    0.04,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "equipement_securite_f15": {
+   "color": [
+    0.05,
+    0.3,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "equipement_securite_f20": {
+   "color": [
+    0.95,
+    0.78,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "equipement_securite_f25": {
+   "color": [
+    0.9,
+    0.92,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "equipement_securite_f30": {
+   "color": [
+    0.05,
+    0.6,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  }
+ },
+ "pieces": [
+  {
+   "id": "triangle",
+   "num": 1,
+   "libelle": "Triangle de présignalisation",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Triangle pliant avec étui",
+    "Triangle et gilet en kit"
+   ],
+   "precision": "Obligatoire en France dans une voiture. Il signale un véhicule arrêté sur la chaussée. Le rouge rétroréfléchissant se voit dans les phares, la bande fluorescente se voit le jour. Il doit être homologué : marque E et mention 27R, du règlement ONU n° 27. Côté de 500 mm, à 50 mm près",
+   "qte": "1 par véhicule",
+   "position": "Dans le véhicule, facile à sortir sans vider le coffre",
+   "conseil": "Allumer les feux de détresse et mettre le gilet avant de sortir. Poser le triangle à 30 m ou plus du véhicule, et avant le virage s'il cache la voiture. Ne pas le poser si c'est dangereux : la règle l'admet. Sur autoroute, ne pas le poser : se mettre à l'abri derrière la glissière. Ne pas l'utiliser alors qu'il le faut : amende forfaitaire de 135 €, 750 € au plus. Contrôler les pieds, les articulations et la propreté des bandes ; remplacer un triangle cassé ou terni.",
+   "associees": [
+    "gilet_haute_visibilite",
+    "lampe_detresse",
+    "conduite_a_tenir"
+   ],
+   "vendable": true,
+   "explode": [
+    0,
+    0,
+    225
+   ],
+   "geo": [
+    {
+     "call": "es_etui();",
+     "mat": "equipement_securite_rouge",
+     "label": "Étui",
+     "explode": [
+      0,
+      0,
+      225
+     ]
+    },
+    {
+     "call": "es_etui_fond();",
+     "mat": "equipement_securite_rouge",
+     "label": "Étui",
+     "explode": [
+      0,
+      0,
+      225
+     ]
+    },
+    {
+     "call": "es_etui_couvercle();",
+     "mat": "equipement_securite_rouge_clair",
+     "label": "Couvercle de l'étui",
+     "explode": [
+      250,
+      0,
+      105
+     ]
+    },
+    {
+     "call": "es_etui_marque();",
+     "mat": "equipement_securite_blanc",
+     "label": "Couvercle de l'étui",
+     "explode": [
+      250,
+      0,
+      105
+     ]
+    },
+    {
+     "call": "es_plie_cadres();",
+     "mat": "equipement_securite_gris",
+     "label": "Triangle replié",
+     "explode": [
+      130,
+      0,
+      165
+     ]
+    },
+    {
+     "call": "es_plie_rouge();",
+     "mat": "equipement_securite_retro",
+     "label": "Triangle replié",
+     "explode": [
+      130,
+      0,
+      165
+     ]
+    },
+    {
+     "call": "es_plie_orange();",
+     "mat": "equipement_securite_orange",
+     "label": "Triangle replié",
+     "explode": [
+      130,
+      0,
+      165
+     ]
+    },
+    {
+     "call": "es_plie_pieds();",
+     "mat": "acier",
+     "label": "Triangle replié",
+     "explode": [
+      130,
+      0,
+      165
+     ]
+    },
+    {
+     "call": "es_deplie_cadre();",
+     "mat": "equipement_securite_gris",
+     "label": "Triangle déplié sur ses pieds",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_deplie_rouge();",
+     "mat": "equipement_securite_retro",
+     "label": "Bande rouge rétroréfléchissante (nuit)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_deplie_orange();",
+     "mat": "equipement_securite_orange",
+     "label": "Bande fluorescente (jour)",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_deplie_pieds();",
+     "mat": "acier",
+     "label": "Triangle déplié sur ses pieds",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_deplie_patins();",
+     "mat": "caoutchouc",
+     "label": "Triangle déplié sur ses pieds",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "gilet_haute_visibilite",
+   "num": 2,
+   "libelle": "Gilet haute visibilité",
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Classe 1, 2 ou 3 selon les surfaces visibles",
+    "Jaune, orange ou rouge fluorescent",
+    "Gilet, veste ou pantalon"
+   ],
+   "precision": "Obligatoire en France, à portée de main du conducteur : le prendre sans sortir de la voiture, donc jamais dans le coffre. Marquage CE exigé. Normes : EN ISO 20471 pour un usage professionnel, qui remplace l'EN 471 ; EN 1150 pour un gilet non professionnel plus ancien. Gilet déplié représenté à la moitié de sa taille",
+   "qte": "1 obligatoire pour le conducteur ; 1 par passager conseillé",
+   "position": "Vide-poches de portière ou boîte à gants",
+   "conseil": "L'enfiler avant de sortir, de jour comme de nuit. Le porter fermé, sans rien par-dessus. Ne pas le porter lors d'un arrêt d'urgence : amende forfaitaire de 135 €, 750 € au plus. Le garder propre : une bande sale renvoie moins la lumière. Le remplacer s'il est déchiré, terni ou taché.",
+   "associees": [
+    "triangle",
+    "conduite_a_tenir"
+   ],
+   "vendable": true,
+   "explode": [
+    120,
+    0,
+    215
+   ],
+   "geo": [
+    {
+     "call": "es_gilet_plis();",
+     "mat": "equipement_securite_fluo",
+     "label": "Gilet plié, à portée de main"
+    },
+    {
+     "call": "es_gilet_bande();",
+     "mat": "equipement_securite_reflet",
+     "label": "Gilet plié, à portée de main"
+    },
+    {
+     "call": "es_dd_dos();",
+     "mat": "equipement_securite_fluo_ombre",
+     "label": "Gilet déplié",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_dd_devant();",
+     "mat": "equipement_securite_fluo",
+     "label": "Tissu fluorescent",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_dd_bandes();",
+     "mat": "equipement_securite_reflet",
+     "label": "Bandes rétroréfléchissantes",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_dd_galon();",
+     "mat": "equipement_securite_gris",
+     "label": "Gilet déplié",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_dd_attaches();",
+     "mat": "equipement_securite_gris",
+     "label": "Fermeture",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "brise_vitre",
+   "num": 3,
+   "libelle": "Brise-vitre et coupe-ceinture",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Marteau avec coupe-ceinture",
+    "Poinçon à ressort avec coupe-ceinture"
+   ],
+   "precision": "Pour sortir d'une voiture bloquée ou tombée à l'eau. La pointe casse une vitre latérale en verre trempé. Elle ne perce pas un verre feuilleté : c'est celui du pare-brise et de certaines vitres latérales. La lame, protégée au fond de l'encoche, coupe la sangle de ceinture. Pas obligatoire en France",
+   "qte": "1, à portée du conducteur",
+   "position": "Dans l'habitacle, solidement fixé, jamais dans le coffre",
+   "conseil": "Repérer dès maintenant les vitres trempées : le marquage est gravé dans un coin de chaque vitre. Dans l'eau : détacher la ceinture, ouvrir ou casser une vitre latérale, faire sortir les enfants, sortir. Remplacer un outil dont la pointe est émoussée ou la lame rouillée.",
+   "associees": [
+    "gilet_haute_visibilite"
+   ],
+   "vendable": true,
+   "explode": [
+    330,
+    -165,
+    60
+   ],
+   "geo": [
+    {
+     "call": "es_bv_corps();",
+     "mat": "equipement_securite_orange",
+     "label": "Marteau"
+    },
+    {
+     "call": "es_bv_grip();",
+     "mat": "caoutchouc",
+     "label": "Marteau"
+    },
+    {
+     "call": "es_bv_pointes();",
+     "mat": "acier_poli",
+     "label": "Pointes en acier"
+    },
+    {
+     "call": "es_bv_lame();",
+     "mat": "acier_poli",
+     "label": "Lame du coupe-ceinture"
+    }
+   ]
+  },
+  {
+   "id": "extincteur",
+   "num": 4,
+   "libelle": "Extincteur à poudre pour voiture",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Poudre ABC, 1 kg",
+    "Poudre ABC, 2 kg",
+    "Avec support de transport pour véhicule"
+   ],
+   "precision": "Pas obligatoire en France dans une voiture particulière. Il ne sert que sur un feu qui débute. Poudre ABC : A pour les solides, B pour les liquides comme l'essence, C pour les gaz. La poudre est poussée par un gaz sous pression, que surveille le manomètre. Modèle représenté : 1 kg, à pression permanente",
+   "qte": "1, facultatif",
+   "position": "Sur son support, accessible en permanence",
+   "conseil": "D'abord la vie : s'arrêter, couper le contact, faire sortir tout le monde, s'éloigner, appeler le 18 ou le 112. N'agir que sur un feu naissant, sans danger : tirer la goupille, viser la base des flammes, presser. Feu déjà développé : ne pas insister. Sur autoroute, ne pas tenter d'éteindre. Contrôle au moins une fois par an : scellé intact, aiguille dans le vert, date de fabrication. Même peu utilisé, il se recharge ou se remplace. Tenue courante : de -30 à +60 °C.",
+   "associees": [
+    "support_extincteur",
+    "conduite_a_tenir"
+   ],
+   "selon": {
+    "electrique": {
+     "precision": "Pas obligatoire en France dans une voiture particulière. Il ne sert que sur un feu qui débute, hors batterie haute tension : siège, garniture, faisceau d'éclairage. Il n'est ni prévu ni adapté pour la batterie de traction : la poudre n'atteint pas le cœur des cellules. Poudre ABC : A pour les solides, B pour les liquides, C pour les gaz. Modèle représenté : 1 kg, à pression permanente",
+     "conseil": "Fumée ou feu venant de la batterie : ne pas tenter d'éteindre. Faire sortir tout le monde, s'éloigner aussitôt, ne pas respirer les fumées, appeler le 18 ou le 112 et dire que le véhicule est électrique. Le feu peut reprendre des heures, voire des jours après. Autre feu naissant, sans danger : tirer la goupille, viser la base des flammes, presser. Contrôle au moins une fois par an : scellé intact, aiguille dans le vert, date de fabrication. Même peu utilisé, il se recharge ou se remplace."
+    },
+    "hybride": {
+     "precision": "Pas obligatoire en France dans une voiture particulière. Il ne sert que sur un feu qui débute, hors batterie haute tension : siège, garniture, faisceau d'éclairage. Il n'est ni prévu ni adapté pour la batterie de traction : la poudre n'atteint pas le cœur des cellules. Poudre ABC : A pour les solides, B pour les liquides, C pour les gaz. Modèle représenté : 1 kg, à pression permanente",
+     "conseil": "Fumée ou feu venant de la batterie : ne pas tenter d'éteindre. Faire sortir tout le monde, s'éloigner aussitôt, ne pas respirer les fumées, appeler le 18 ou le 112 et dire que le véhicule est hybride. Le feu peut reprendre des heures, voire des jours après. Autre feu naissant, sans danger : tirer la goupille, viser la base des flammes, presser. Contrôle au moins une fois par an : scellé intact, aiguille dans le vert, date de fabrication. Même peu utilisé, il se recharge ou se remplace."
+    }
+   },
+   "vendable": true,
+   "explode": [
+    330,
+    105,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_ex_corps();",
+     "mat": "equipement_securite_rouge",
+     "label": "Corps (réservoir de poudre)",
+     "explode": [
+      330,
+      105,
+      0
+     ]
+    },
+    {
+     "call": "es_ex_etiquette();",
+     "mat": "equipement_securite_blanc",
+     "label": "Corps (réservoir de poudre)",
+     "explode": [
+      330,
+      105,
+      0
+     ]
+    },
+    {
+     "call": "es_ex_encre();",
+     "mat": "equipement_securite_encre",
+     "label": "Corps (réservoir de poudre)",
+     "explode": [
+      330,
+      105,
+      0
+     ]
+    },
+    {
+     "call": "es_ex_vanne();",
+     "mat": "equipement_securite_laiton",
+     "label": "Vanne et tube plongeur",
+     "explode": [
+      330,
+      105,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_diffuseur();",
+     "mat": "plastique_noir",
+     "label": "Diffuseur",
+     "explode": [
+      330,
+      165,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_leviers();",
+     "mat": "plastique_noir",
+     "label": "Poignée et levier",
+     "explode": [
+      330,
+      105,
+      285
+     ]
+    },
+    {
+     "call": "es_ex_goupille();",
+     "mat": "equipement_securite_zingue",
+     "label": "Goupille de sécurité et scellé",
+     "explode": [
+      400,
+      105,
+      285
+     ]
+    },
+    {
+     "call": "es_ex_scelle();",
+     "mat": "equipement_securite_f20",
+     "label": "Goupille de sécurité et scellé",
+     "explode": [
+      400,
+      65,
+      285
+     ]
+    },
+    {
+     "call": "es_ex_mano_corps();",
+     "mat": "equipement_securite_laiton",
+     "label": "Manomètre",
+     "explode": [
+      400,
+      105,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_mano_cadran();",
+     "mat": "equipement_securite_blanc",
+     "label": "Manomètre",
+     "explode": [
+      400,
+      105,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_mano_vert();",
+     "mat": "equipement_securite_vert_vif",
+     "label": "Manomètre",
+     "explode": [
+      400,
+      105,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_mano_rouge();",
+     "mat": "equipement_securite_f10",
+     "label": "Manomètre",
+     "explode": [
+      400,
+      105,
+      235
+     ]
+    },
+    {
+     "call": "es_ex_mano_aiguille();",
+     "mat": "equipement_securite_encre",
+     "label": "Manomètre",
+     "explode": [
+      400,
+      105,
+      235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "support_extincteur",
+   "num": 5,
+   "libelle": "Support d'extincteur pour véhicule",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Support de transport à colliers",
+    "Support mural (ne convient pas à un véhicule)"
+   ],
+   "precision": "Il tient l'extincteur malgré les vibrations et les chocs. Sans lui, l'appareil devient un projectile dans un accident",
+   "qte": "1 par extincteur",
+   "position": "Vissé sur une partie rigide, extincteur debout de préférence",
+   "conseil": "Choisir le support prévu pour l'appareil et son diamètre. Avant de percer : repérer les faisceaux, le réservoir et les conduites. Ne pas gêner une ceinture ni un airbag. Vérifier que les colliers serrent et s'ouvrent d'un geste.",
+   "associees": [
+    "extincteur"
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Choisir le support prévu pour l'appareil et son diamètre. Ne jamais percer le plancher sans connaître l'emplacement de la batterie et des câbles orange haute tension : demander l'emplacement au réseau du constructeur. Ne pas gêner une ceinture ni un airbag. Vérifier que les colliers serrent et s'ouvrent d'un geste."
+    },
+    "hybride": {
+     "conseil": "Choisir le support prévu pour l'appareil et son diamètre. Ne jamais percer le plancher sans connaître l'emplacement de la batterie et des câbles orange haute tension : demander l'emplacement au réseau du constructeur. Ne pas gêner une ceinture ni un airbag. Vérifier que les colliers serrent et s'ouvrent d'un geste."
+    }
+   },
+   "vendable": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_sup_platine();",
+     "mat": "acier_noir",
+     "label": "Platine et berceau"
+    },
+    {
+     "call": "es_sup_sangles();",
+     "mat": "acier",
+     "label": "Colliers à ouverture rapide",
+     "explode": [
+      110,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "es_sup_vis();",
+     "mat": "equipement_securite_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      45,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trousse_secours",
+   "num": 6,
+   "libelle": "Trousse de secours",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Trousse souple",
+    "Boîte rigide",
+    "Contenu selon DIN 13164 (Allemagne)",
+    "Recharge de pansements et compresses"
+   ],
+   "precision": "Pas obligatoire en France dans une voiture particulière, mais conseillée. Contenu utile : gants, compresses stériles, bandes, pansements, écharpe triangulaire, ciseaux, couverture de survie. Obligatoire dans certains pays : en Allemagne, avec au moins le contenu de la norme DIN 13164",
+   "qte": "1 par véhicule",
+   "position": "Facile à atteindre, à l'abri de la chaleur et de l'humidité",
+   "conseil": "Contrôler les dates une fois par an et avant un long trajet : passé sa date, un pansement stérile n'est plus garanti stérile. Remplacer tout sachet ouvert, humide ou périmé, et les gants devenus cassants. Protéger, alerter le 15 ou le 112, puis secourir. Ne pas mettre de médicaments.",
+   "associees": [
+    "conduite_a_tenir"
+   ],
+   "vendable": true,
+   "explode": [
+    300,
+    -185,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_tr_fond();",
+     "mat": "equipement_securite_vert",
+     "label": "Boîte",
+     "explode": [
+      300,
+      -185,
+      0
+     ]
+    },
+    {
+     "call": "es_tr_fermoirs();",
+     "mat": "plastique_noir",
+     "label": "Boîte",
+     "explode": [
+      340,
+      -185,
+      0
+     ]
+    },
+    {
+     "call": "es_tr_couvercle();",
+     "mat": "equipement_securite_vert",
+     "label": "Couvercle",
+     "explode": [
+      300,
+      -185,
+      190
+     ]
+    },
+    {
+     "call": "es_tr_croix();",
+     "mat": "equipement_securite_blanc",
+     "label": "Couvercle",
+     "explode": [
+      300,
+      -185,
+      190
+     ]
+    },
+    {
+     "call": "es_tr_bandes();",
+     "mat": "equipement_securite_creme",
+     "label": "Bandes",
+     "explode": [
+      300,
+      -185,
+      62
+     ]
+    },
+    {
+     "call": "es_tr_ciseaux();",
+     "mat": "acier_poli",
+     "label": "Ciseaux",
+     "explode": [
+      480,
+      -108,
+      -40
+     ]
+    },
+    {
+     "call": "es_tr_anneaux();",
+     "mat": "plastique_noir",
+     "label": "Ciseaux",
+     "explode": [
+      480,
+      -108,
+      -40
+     ]
+    },
+    {
+     "call": "es_tr_compresses();",
+     "mat": "equipement_securite_blanc",
+     "label": "Compresses stériles",
+     "explode": [
+      300,
+      -185,
+      62
+     ]
+    },
+    {
+     "call": "es_tr_compresses_txt();",
+     "mat": "equipement_securite_bleu",
+     "label": "Compresses stériles",
+     "explode": [
+      300,
+      -185,
+      62
+     ]
+    },
+    {
+     "call": "es_tr_pansements();",
+     "mat": "equipement_securite_creme",
+     "label": "Pansements",
+     "explode": [
+      450,
+      -335,
+      -8
+     ]
+    },
+    {
+     "call": "es_tr_pansements_motif();",
+     "mat": "equipement_securite_orange",
+     "label": "Pansements",
+     "explode": [
+      450,
+      -335,
+      -8
+     ]
+    },
+    {
+     "call": "es_tr_couverture();",
+     "mat": "equipement_securite_or",
+     "label": "Couverture de survie",
+     "explode": [
+      530,
+      -45,
+      -28
+     ]
+    },
+    {
+     "call": "es_tr_echarpe();",
+     "mat": "equipement_securite_creme",
+     "label": "Écharpe triangulaire",
+     "explode": [
+      530,
+      60,
+      -45
+     ]
+    },
+    {
+     "call": "es_tr_gants();",
+     "mat": "equipement_securite_nitrile",
+     "label": "Gants à usage unique",
+     "explode": [
+      530,
+      165,
+      -58
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coffret_ampoules",
+   "num": 7,
+   "libelle": "Coffret d'ampoules et de fusibles de secours",
+   "canal": "Rechange indépendante, centres auto",
+   "sous_familles": [
+    "Coffret H7",
+    "Coffret H4",
+    "Coffret H1",
+    "Coffret universel"
+   ],
+   "precision": "Pas obligatoire en France, mais conseillé : rouler avec un feu défaillant est puni, et l'ampoule doit être changée tout de suite. Le coffret doit contenir les types montés sur la voiture. Inutile pour un feu à LED scellé. Modèle représenté : H7, H4, P21W, W5W, navette et cinq fusibles",
+   "qte": "1 par véhicule",
+   "position": "Bac de rangement ou boîte à gants",
+   "conseil": "Lire le repère sur le culot de l'ampoule en place : il doit être identique. Feux éteints, ampoule froide. Ne pas toucher le verre d'une halogène avec les doigts. Fusible : toujours le même calibre, jamais plus fort. S'il grille encore, chercher le défaut. Compléter le coffret après chaque remplacement.",
+   "associees": [],
+   "vendable": true,
+   "explode": [
+    300,
+    60,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_co_fond();",
+     "mat": "equipement_securite_gris",
+     "label": "Coffret",
+     "explode": [
+      300,
+      60,
+      0
+     ]
+    },
+    {
+     "call": "es_co_mousse();",
+     "mat": "equipement_securite_mousse",
+     "label": "Coffret",
+     "explode": [
+      300,
+      60,
+      42
+     ]
+    },
+    {
+     "call": "es_co_couvercle();",
+     "mat": "equipement_securite_clair",
+     "label": "Couvercle transparent",
+     "explode": [
+      300,
+      60,
+      150
+     ]
+    },
+    {
+     "call": "es_co_verre();",
+     "mat": "equipement_securite_verre",
+     "label": "Ampoules de rechange",
+     "explode": [
+      300,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_co_culots();",
+     "mat": "equipement_securite_zingue",
+     "label": "Ampoules de rechange",
+     "explode": [
+      300,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_10();",
+     "mat": "equipement_securite_f10",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_15();",
+     "mat": "equipement_securite_f15",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_20();",
+     "mat": "equipement_securite_f20",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_25();",
+     "mat": "equipement_securite_f25",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_30();",
+     "mat": "equipement_securite_f30",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    },
+    {
+     "call": "es_fus_lames();",
+     "mat": "acier_poli",
+     "label": "Fusibles à lame",
+     "explode": [
+      330,
+      60,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lampe_detresse",
+   "num": 8,
+   "libelle": "Lampe de détresse à LED",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Lampe clignotante à aimant",
+    "Balise V16 connectée (Espagne)"
+   ],
+   "precision": "Lumière orange clignotante, posée sur le toit. En France, elle ne remplace pas le triangle : c'est un complément. En Espagne, une balise V16 connectée est obligatoire depuis le 1er janvier 2026 pour les voitures immatriculées dans ce pays ; elle transmet la position du véhicule arrêté",
+   "qte": "1, facultative",
+   "position": "Dans l'habitacle, à portée de main",
+   "conseil": "Essayer la lampe avant un long trajet et contrôler les piles ou la charge. Retirer des piles qui coulent. Pour l'Espagne, une lampe simple, non connectée, ne suffit pas. Toit en aluminium, en verre ou en composite : l'aimant ne tient pas, poser la lampe au point le plus haut possible.",
+   "associees": [
+    "triangle"
+   ],
+   "vendable": true,
+   "explode": [
+    300,
+    90,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_la_aimant();",
+     "mat": "acier",
+     "label": "Aimant",
+     "explode": [
+      300,
+      90,
+      0
+     ]
+    },
+    {
+     "call": "es_la_base();",
+     "mat": "plastique_noir",
+     "label": "Boîtier et piles",
+     "explode": [
+      300,
+      90,
+      48
+     ]
+    },
+    {
+     "call": "es_la_pile();",
+     "mat": "equipement_securite_bleu",
+     "label": "Boîtier et piles",
+     "explode": [
+      300,
+      90,
+      92
+     ]
+    },
+    {
+     "call": "es_la_carte();",
+     "mat": "equipement_securite_carte",
+     "label": "Carte et LED",
+     "explode": [
+      300,
+      90,
+      132
+     ]
+    },
+    {
+     "call": "es_la_led();",
+     "mat": "equipement_securite_led",
+     "label": "Carte et LED",
+     "explode": [
+      300,
+      90,
+      132
+     ]
+    },
+    {
+     "call": "es_la_dome();",
+     "mat": "equipement_securite_dome",
+     "label": "Dôme orange",
+     "explode": [
+      300,
+      90,
+      172
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conduite_a_tenir",
+   "num": 9,
+   "libelle": "Conduite à tenir en cas de panne ou d'accident",
+   "vendable": false,
+   "precision": "Cinq gestes : 1. allumer les feux de détresse ; 2. mettre le gilet avant de sortir ; 3. faire sortir les passagers à l'abri, derrière la glissière s'il y en a une ; 4. poser le triangle à 30 m ou plus, sauf sur autoroute ou si c'est dangereux ; 5. appeler le 112",
+   "position": "Panneau d'aide",
+   "conseil": "Sur autoroute : sortir par le côté droit, passer derrière la glissière, ne jamais traverser les voies. Pas de triangle. Rejoindre à pied, derrière la glissière, la borne d'appel la plus proche : il y en a une tous les 2 km. Elle donne votre position. Sinon, appeler le 112. Attendre les secours à l'abri, jamais dans la voiture ni sur la bande d'arrêt d'urgence.",
+   "associees": [
+    "gilet_haute_visibilite",
+    "triangle"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_pn_fond();",
+     "mat": "equipement_securite_blanc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_pn_num();",
+     "mat": "equipement_securite_bleu",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_pn_noir();",
+     "mat": "equipement_securite_encre",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_pn_rouge();",
+     "mat": "equipement_securite_rouge",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_pn_fluo();",
+     "mat": "equipement_securite_fluo",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "es_pn_gris();",
+     "mat": "equipement_securite_reflet",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "bac_rangement",
+   "num": 10,
+   "libelle": "Bac de rangement de coffre",
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Bac souple à cases",
+    "Bac rigide",
+    "Filet ou sangle de coffre"
+   ],
+   "precision": "Il garde le matériel groupé et visible, et l'empêche de rouler sous les bagages",
+   "qte": "1",
+   "position": "Dans le coffre",
+   "conseil": "Le bloquer contre le dossier et l'attacher aux anneaux d'arrimage. Placer le lourd en bas. Ne pas y ranger le gilet : il doit rester dans l'habitacle.",
+   "associees": [
+    "triangle",
+    "trousse_secours",
+    "coffret_ampoules"
+   ],
+   "vendable": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_bac();",
+     "mat": "equipement_securite_bac"
+    },
+    {
+     "call": "es_bac_jonc();",
+     "mat": "equipement_securite_jonc"
+    }
+   ]
+  },
+  {
+   "id": "contexte",
+   "num": 11,
+   "libelle": "Coffre et portière (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "À gauche, le vide-poches d'une portière : ce qui doit être pris sans sortir. À droite, le coffre et son dossier",
+   "position": "Véhicule",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "es_plancher();",
+     "mat": "equipement_securite_sol"
+    },
+    {
+     "call": "es_reperes();",
+     "mat": "equipement_securite_encre"
+    },
+    {
+     "call": "es_dossier();",
+     "mat": "equipement_securite_contexte"
+    },
+    {
+     "call": "es_portiere();",
+     "mat": "equipement_securite_contexte"
+    }
+   ]
+  }
+ ]
+}

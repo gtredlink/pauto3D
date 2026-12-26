@@ -669,7 +669,7 @@
    "precision": "Boîtiers de fiche à languette ; chaque fiche n'entre que dans son embase",
    "qte": "Selon le véhicule",
    "position": "Extrémités du faisceau d'habitacle",
-   "conseil": "Repérer ou photographier les fiches avant la dépose. Réparation : raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
+   "conseil": "Repérer ou photographier les fiches avant la dépose. Réparation : raccord neuf, épissures à distance du connecteur (40 mm au moins chez un constructeur, 100 mm chez un autre) et décalées entre elles. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "faisceau"
    ],

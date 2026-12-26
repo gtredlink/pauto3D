@@ -849,7 +849,7 @@
    "precision": "Lit et efface les codes défaut, affiche les paramètres en direct, commande les actionneurs et lance les apprentissages. Écran représenté : P0301, raté d'allumage détecté sur le cylindre 1, et P0420, efficacité du catalyseur sous le seuil sur la rangée 1 (codes SAE J2012, ISO 15031-6) ; les ratés se concentrent bien sur le cylindre 1, et du carburant imbrûlé peut endommager le catalyseur. Écran de 8 à 13 pouces selon les modèles",
    "qte": "1 par poste de diagnostic, avec les mises à jour du logiciel",
    "position": "Poste de travail, reliée à l'interface de diagnostic",
-   "conseil": "Un code défaut désigne un circuit ou un symptôme, pas forcément la pièce à remplacer : contrôler avant de commander. Enregistrer les codes et les valeurs figées avant tout effacement. L'accès à certains calculateurs récents demande une authentification auprès du constructeur.",
+   "conseil": "Un code défaut désigne un circuit ou un symptôme, pas forcément la pièce à remplacer : contrôler avant de commander. Enregistrer les codes et les valeurs figées avant tout effacement. Sur certains véhicules récents, effacer les codes ou commander un actionneur demande un outil enregistré et une authentification auprès du constructeur.",
    "associees": [
     "interface_obd",
     "oscilloscope"
@@ -1051,7 +1051,7 @@
    "precision": "Mesure tensions, courants, résistances et continuité. Écran représenté : 12,64 V continus, batterie au repos bien chargée. Repères du boîtier : CAT III 1000 V (circuits de distribution du bâtiment) et CAT IV 600 V (origine de l'installation), catégories de la série IEC 61010 ; elles disent la surtension supportée, pas seulement la tension affichable. Deux fusibles à haut pouvoir de coupure protègent les entrées de courant",
    "qte": "1 par technicien",
    "position": "Établi ou servante",
-   "conseil": "Un multimètre ordinaire ne suffit pas sur la haute tension d'un véhicule électrique : il faut un appareil et des cordons au moins CAT III 1000 V, des gants isolants, l'habilitation NF C 18-550, et un vérificateur d'absence de tension conforme à l'EN 61243-3 pour la mise en sécurité. Ne jamais mesurer une tension avec le cordon sur une entrée de courant : c'est un court-circuit. Remplacer un fusible par le même type et la même tension.",
+   "conseil": "Un multimètre ordinaire ne suffit pas sur la haute tension d'un véhicule électrique : il faut un appareil et des cordons au moins CAT III 1000 V, des gants isolants, l'habilitation NF C 18-550, et un vérificateur d'absence de tension conforme à l'EN 61243-3 pour la mise en sécurité. Ne jamais mesurer une tension avec le cordon sur une entrée de courant : c'est un court-circuit. Remplacer un fusible par le même type, le même calibre et la même tension.",
    "associees": [
     "cordons",
     "pince_amperemetrique"
@@ -1386,7 +1386,7 @@
    "precision": "Mesure un courant sans ouvrir le circuit. Le noyau feuilleté des mâchoires canalise le champ magnétique du conducteur vers un capteur à effet Hall logé dans l'entrefer, ce qui permet la mesure en continu. Écran représenté : 0,03 A, soit 30 mA de consommation en veille ; quelques dizaines de milliampères au plus sont un ordre de grandeur courant une fois tous les calculateurs endormis",
    "qte": "1 par atelier",
    "position": "Autour d'un seul câble (câble de batterie, démarreur, alternateur)",
-   "conseil": "Entourer un seul conducteur : l'aller et le retour ensemble s'annulent. Faire le zéro mâchoires fermées, près du point de mesure, et respecter le sens de la flèche. Choisir une pince pour courant continu : un modèle à transformateur ne lit que l'alternatif. Pour une consommation de veille, attendre l'endormissement des calculateurs.",
+   "conseil": "Entourer un seul conducteur : l'aller et le retour ensemble s'annulent. Faire le zéro mâchoires fermées, près du point de mesure, et respecter le sens de la flèche. Choisir une pince pour courant continu : un modèle à transformateur ne lit que l'alternatif. Pour une consommation de veille, attendre l'endormissement des calculateurs : de quelques dizaines de minutes à deux heures selon le véhicule, sans rien ouvrir ni déverrouiller entre-temps.",
    "associees": [
     "multimetre",
     "testeur_batterie"
@@ -1608,7 +1608,7 @@
    "precision": "Montre la forme d'un signal dans le temps, là où un multimètre n'affiche qu'une moyenne : capteurs, injecteurs, bobines, bus CAN. Écran représenté, à 2 ms par division : capteur de régime inductif sur couronne 60 - 2 dents (trou des deux dents manquantes) et capteur d'arbre à cames à effet Hall en créneaux. Entrées BNC isolées ou à masse commune selon les modèles",
    "qte": "1 par atelier",
    "position": "Sur le circuit à contrôler, masse du véhicule et sortie du capteur",
-   "conseil": "Vérifier la tension maximale d'entrée : l'allumage et les injecteurs produisent des pointes de plusieurs centaines de volts ou plus, d'où une sonde atténuatrice ou une pince capacitive. Ne jamais brancher une sonde ordinaire sur la haute tension d'un véhicule électrique : il faut une sonde différentielle de catégorie adaptée.",
+   "conseil": "Vérifier la tension maximale d'entrée : le primaire d'une bobine produit des pointes de plusieurs centaines de volts, un injecteur de plusieurs dizaines de volts et les fils de bougie des milliers de volts, d'où une sonde atténuatrice ou une pince capacitive. Ne jamais brancher une sonde ordinaire sur la haute tension d'un véhicule électrique : il faut une sonde différentielle de catégorie adaptée.",
    "associees": [
     "tablette",
     "pince_amperemetrique"
@@ -2130,7 +2130,7 @@
     "Testeur à LED à faible courant",
     "Testeur de circuit alimenté, avec injection de tension"
    ],
-   "precision": "Contrôle rapide de la présence d'un positif ou d'une masse : la pince va à la masse, la pointe touche le point à vérifier et l'ampoule s'allume. L'ampoule tire de l'ordre de 0,1 à 0,3 A : elle charge vraiment le circuit et révèle un mauvais contact qu'un multimètre peut laisser passer",
+   "precision": "Contrôle rapide de la présence d'un positif ou d'une masse : la pince va à la masse, la pointe touche le point à vérifier et l'ampoule s'allume. L'ampoule à filament tire un vrai courant, bien plus qu'un multimètre : elle charge le circuit et révèle un mauvais contact qu'un multimètre peut laisser passer",
    "qte": "1 par technicien",
    "position": "Fusibles, relais, faisceaux de 12 V",
    "conseil": "Réserver l'ampoule aux circuits de puissance simples : son courant peut endommager la sortie d'un calculateur, à contrôler plutôt au multimètre ou au testeur à LED. Jamais sur un circuit d'airbag ou de prétensionneur (risque de déclenchement), ni sur la haute tension.",
@@ -2584,7 +2584,7 @@
    "precision": "Fournit une tension stable au réseau de 12 V pendant la programmation d'un calculateur ou un long diagnostic contact mis : le courant s'adapte à la consommation du véhicule. Écran représenté : 13,6 V et 42 A. Tension à régler selon le constructeur, de 13,2 à 14,5 V selon les marques ; certaines interdisent de dépasser 13,5 ou 14 V ; prévoir un appareil de forte intensité, à la valeur demandée par le constructeur",
    "qte": "1 par poste de programmation",
    "position": "Bornes de la batterie de 12 V ou points de charge du compartiment moteur",
-   "conseil": "Une chute de tension pendant l'écriture peut rendre un calculateur inutilisable : installer le mainteneur avant de commencer et ne rien débrancher avant la fin. Un chargeur ordinaire ou un booster ne convient pas, faute de tension stable. Pince noire sur la masse prévue, pour ne pas fausser le capteur de batterie. Sur un électrique, il alimente seulement le réseau de 12 V.",
+   "conseil": "Une chute de tension pendant l'écriture peut rendre un calculateur inutilisable : installer le mainteneur avant de commencer et ne rien débrancher avant la fin. Un chargeur ordinaire ne convient pas, faute de tension stable ; une batterie d'appoint n'est qu'un dépannage, si le constructeur l'admet. Pince noire sur la masse prévue, pour ne pas fausser le capteur de batterie. Sur un électrique, il alimente seulement le réseau de 12 V.",
    "associees": [
     "interface_obd",
     "tablette",

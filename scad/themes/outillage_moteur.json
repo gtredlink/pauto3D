@@ -392,7 +392,7 @@
     "À enregistreur sur carte (compressiographe)",
     "Électronique, à capteur de pression"
    ],
-   "precision": "Mesure la pression maximale atteinte dans chaque cylindre quand le démarreur entraîne le moteur. Cadran de 20 à 25 bar. Un clapet de retenue, logé au bout du flexible côté cylindre, laisse entrer la pression et l'empêche de ressortir : l'aiguille reste sur le maximum jusqu'à l'appui sur le bouton de purge. Exemples de deux moteurs d'un même groupe : 10 à 14 bar à neuf, 7 à 9 bar en limite d'usure, 3 bar d'écart au plus entre cylindres ; la valeur du moteur contrôlé fait foi",
+   "precision": "Mesure la pression maximale atteinte dans chaque cylindre quand le démarreur entraîne le moteur. Cadran de 20 à 25 bar. Un clapet de retenue, logé au bout du flexible côté cylindre, laisse entrer la pression et l'empêche de ressortir : l'aiguille reste sur le maximum jusqu'à l'appui sur le bouton de purge. Exemples de deux moteurs d'un même groupe : 10 à 14 bar à neuf, 7 à 9 bar en limite d'usure, 3 bar d'écart au plus entre cylindres. Un autre constructeur demande au moins 6,9 bar et pas plus de 25 % d'écart ; la valeur du moteur contrôlé fait foi",
    "qte": "1 par atelier",
    "position": "À la place de la bougie d'allumage",
    "conseil": "Moteur chaud, batterie bien chargée, allumage et injection neutralisés, toutes les bougies déposées, accélérateur à fond. Noter la première compression puis le maximum. Pression basse qui monte coup après coup : segments ; basse dès le départ et qui reste basse : soupape ou joint de culasse ; deux cylindres voisins faibles : joint de culasse entre les deux. Refaire l'essai avec un peu d'huile dans le cylindre : si la pression remonte, segments ou cylindre usés. L'aiguille redescend seule : clapet ou joint à remplacer. Ne pas monter une valve de pneu à la place du clapet d'origine : son ressort fausse la mesure.",
@@ -2279,9 +2279,9 @@
     "Jauge mécanique à flexion du brin",
     "Application de téléphone, pour un premier contrôle"
    ],
-   "precision": "Mesure la tension de pose d'une courroie sans la toucher. On pince le brin comme une corde, le capteur lit sa fréquence en hertz ; plus la courroie est tendue, plus la fréquence monte. L'appareil peut calculer la force à partir de la longueur libre et de la masse de la courroie : force = 4 × masse au mètre × longueur² × fréquence². Plage courante : de 10 Hz à plusieurs centaines de hertz",
+   "precision": "Mesure la tension de pose d'une courroie sans la toucher. On pince le brin comme une corde, le capteur lit sa fréquence en hertz ; plus la courroie est tendue, plus la fréquence monte. L'appareil peut calculer la force à partir de la longueur libre et de la masse de la courroie : force = 4 × masse au mètre × longueur² × fréquence². Plage de mesure courante des appareils : de 10 à 5 000 Hz",
    "qte": "1 par atelier",
-   "position": "Capteur à 1 cm environ du milieu du brin, sans contact",
+   "position": "Capteur au milieu du brin, à 1 cm environ de la courroie, sans la toucher",
    "conseil": "Moteur froid et arrêté. Faire deux tours de vilebrequin à la main, puis mesurer plusieurs fois au brin indiqué par le constructeur, dans un endroit calme. Une valeur en hertz ne vaut que pour ce brin, cette courroie et cette longueur. Avec un galet tendeur automatique, on contrôle le repère du galet, pas la fréquence. Trop tendue : roulements et pompe à eau souffrent, courroie qui siffle ; trop lâche : saut de dent. Ne pas plier le col près du capteur ; changer la pile dès l'alerte.",
    "associees": [
     "calage_distribution"

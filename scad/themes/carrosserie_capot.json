@@ -188,7 +188,7 @@
     "Agrafe ou rotule de vérin",
     "Vérin de capot actif"
    ],
-   "precision": "Modèle représenté : corps Ø 18, tige Ø 8, rotules Ø 10 ; longueur déployée 400 à 700 mm, effort 150 à 450 N (ordres de grandeur)",
+   "precision": "Modèle représenté : corps Ø 18, tige Ø 8, rotules Ø 10 ; longueur déployée de 250 à 550 mm environ, effort de 80 à 750 N selon le capot (ordres de grandeur pour cette taille de vérin)",
    "qte": "1 à 2",
    "position": "Entre le haut de la doublure d'aile et le capot ; remplace la béquille sur certains modèles",
    "conseil": "Capot soutenu avant de dégager les agrafes de rotule. Remplacer si le capot redescend seul, surtout à froid. Tige vers le bas, capot fermé, pour garder le joint lubrifié. Ne jamais percer, ouvrir ni chauffer un vérin, même usagé : il contient un gaz sous forte pression.",
@@ -394,7 +394,7 @@
    "precision": "Fil d'acier d'environ 9 mm soudé sur platine ; crochet à ressort de rappel, avec doigt de déverrouillage",
    "qte": "1",
    "position": "Sous le bord avant du capot, en face de la serrure",
-   "conseil": "Le crochet retient le capot si la serrure s'ouvre en roulant : il doit revenir seul et s'engager franchement. Remplacer s'il est tordu, ne pas le redresser. Contrôler l'alignement avec la serrure après tout réglage du capot.",
+   "conseil": "Le crochet retient le capot si la serrure s'ouvre en roulant : il doit revenir seul et s'engager franchement. Remplacer s'il est tordu, ne pas le redresser. Après toute intervention, poser le capot sans verrouiller la serrure et tenter de le soulever : le crochet doit le retenir. Contrôler l'alignement avec la serrure après tout réglage du capot.",
    "associees": [
     "serrure_capot"
    ],

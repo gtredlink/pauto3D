@@ -722,7 +722,7 @@
    "precision": "Boîtiers de fiche avec languette de verrouillage ou levier ; chaque fiche n'entre que dans son embase",
    "qte": "Selon le véhicule",
    "position": "Extrémités du faisceau",
-   "conseil": "Déverrouiller le levier ou la languette, ne jamais tirer sur les fils. Réparation : poser un raccord neuf, épissures à plus de 100 mm du connecteur et décalées entre elles, deux réparations au plus sur un circuit de sécurité. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
+   "conseil": "Déverrouiller le levier ou la languette, ne jamais tirer sur les fils. Réparation : poser un raccord neuf, épissures à distance du connecteur (40 mm au moins chez un constructeur, 100 mm chez un autre) et décalées entre elles, deux réparations au plus sur un circuit de sécurité. Ces règles changent d'un constructeur à l'autre : suivre celles du véhicule.",
    "associees": [
     "faisceau"
    ],
