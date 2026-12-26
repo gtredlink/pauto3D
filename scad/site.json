@@ -896,6 +896,12 @@
           "titre": "Coffre et hayon"
         },
         {
+          "id": "peinture_couches",
+          "titre": "Peinture : couches et réparation",
+          "mots": "peinture carrosserie, apprêt, base, vernis, teinte, raccord, ponçage, polissage, coulure, peau d'orange, cratères, rayure, retouche",
+          "a_venir": true
+        },
+        {
           "id": "poste_conduite",
           "titre": "Poste de conduite",
           "mots": "Poste de conduite : volant, instruments, commandes"
@@ -1009,6 +1015,12 @@
         {
           "id": "produits_atelier",
           "titre": "Graisses, nettoyants et produits d'atelier"
+        },
+        {
+          "id": "peinture_produits",
+          "titre": "Peinture : produits et matériel",
+          "mots": "apprêt, base, vernis, durcisseur, diluant, dégraissant, bombe, stylo de retouche, masquage, nuancier, code couleur, isocyanates, cartouche de masque",
+          "a_venir": true
         },
         {
           "id": "entretien_vehicule",

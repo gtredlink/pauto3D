@@ -347,7 +347,7 @@
     "Pyrofusible seul",
     "Intégré à la boîte de jonction"
    ],
-   "precision": "Coupure pyrotechnique irréversible d'une barre de puissance, en quelques millisecondes, déclenchée par le calculateur d'airbag ou le BMS ; de l'ordre de 300 A permanents sur un pack 400 V",
+   "precision": "Coupure pyrotechnique irréversible d'une barre de puissance, en quelques millisecondes, déclenchée par le calculateur d'airbag ou le BMS ; de l'ordre de 300 à 400 A permanents selon le modèle",
    "qte": "1",
    "position": "Dans le pack, près de la boîte de jonction",
    "canal": "Réseau constructeur seulement",
@@ -463,7 +463,7 @@
     "Batterie → chargeur",
     "Batterie → compresseur / chauffage"
    ],
-   "precision": "Paire de câbles orange blindés de forte section, de l'ordre de 50 mm² ; les catalogues vont jusqu'à 95 mm² en cuivre, connecteur principal verrouillé avec boucle de détection d'ouverture ; connecteur basse tension du BMS. Modèle représenté : batterie → onduleur",
+   "precision": "Paire de câbles orange blindés de forte section, de l'ordre de 50 mm² ; les catalogues vont jusqu'à 95 ou 120 mm² en cuivre, connecteur principal verrouillé avec boucle de détection d'ouverture ; connecteur basse tension du BMS. Modèle représenté : batterie → onduleur",
    "qte": "1",
    "position": "Face avant du pack, puis sous le plancher vers le compartiment avant",
    "canal": "Réseau constructeur seulement",

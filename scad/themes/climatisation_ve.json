@@ -433,7 +433,7 @@
     "Chiller avec détendeur électronique",
     "Chiller avec détendeur thermostatique"
    ],
-   "precision": "Échangeur à plaques brasées liquide / fluide frigorigène, partagé avec la gestion thermique ; maintient la batterie vers 15 à 30 °C",
+   "precision": "Échangeur à plaques brasées liquide / fluide frigorigène, partagé avec la gestion thermique ; maintient la batterie vers 15 à 35 °C",
    "qte": "1",
    "position": "Compartiment avant, bas, près du tablier",
    "canal": "Rechange indépendante (équipementiers de la thermique), gamme en extension",
