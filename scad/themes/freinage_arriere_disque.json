@@ -1,0 +1,1170 @@
+{
+ "id": "freinage_arriere_disque",
+ "titre": "Freinage arrière à disque et frein électrique",
+ "scad": "freinage_arriere_disque.scad",
+ "camera": [
+  0.86,
+  0.46,
+  0.3
+ ],
+ "materiaux": {
+  "freinage_arriere_disque_revetement": {
+   "color": [
+    0.42,
+    0.43,
+    0.44
+   ],
+   "metalness": 0.45,
+   "roughness": 0.46
+  },
+  "freinage_arriere_disque_garniture": {
+   "color": [
+    0.17,
+    0.155,
+    0.145
+   ],
+   "metalness": 0.1,
+   "roughness": 0.92
+  },
+  "freinage_arriere_disque_cuivre": {
+   "color": [
+    0.85,
+    0.48,
+    0.32
+   ],
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "freinage_arriere_disque_zingue": {
+   "color": [
+    0.75,
+    0.76,
+    0.75
+   ],
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "freinage_arriere_disque_piste": {
+   "color": [
+    0.82,
+    0.82,
+    0.83
+   ],
+   "metalness": 0.8,
+   "roughness": 0.25
+  },
+  "freinage_arriere_disque_etrier": {
+   "color": [
+    0.55,
+    0.04,
+    0.03
+   ],
+   "metalness": 0.0,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
+  "freinage_arriere_disque_support": {
+   "color": [
+    0.25,
+    0.255,
+    0.265
+   ],
+   "metalness": 0.34,
+   "roughness": 0.5
+  },
+  "freinage_arriere_disque_tole": {
+   "color": [
+    0.5,
+    0.505,
+    0.49
+   ],
+   "metalness": 0.54,
+   "roughness": 0.46
+  },
+  "freinage_arriere_disque_chrome": {
+   "color": [
+    0.8,
+    0.8,
+    0.81
+   ],
+   "metalness": 0.88,
+   "roughness": 0.2
+  },
+  "freinage_arriere_disque_cale": {
+   "color": [
+    0.62,
+    0.62,
+    0.6
+   ],
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "freinage_arriere_disque_inox": {
+   "color": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "freinage_arriere_disque_contexte": {
+   "color": [
+    0.72,
+    0.74,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.3
+  },
+  "freinage_arriere_disque_joint": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "freinage_arriere_disque_moteur": {
+   "color": [
+    0.1,
+    0.105,
+    0.115
+   ],
+   "metalness": 0.15,
+   "roughness": 0.5
+  },
+  "freinage_arriere_disque_connecteur": {
+   "color": [
+    0.02,
+    0.22,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "clearcoat": 0.4
+  },
+  "freinage_arriere_disque_laiton": {
+   "color": [
+    0.83,
+    0.64,
+    0.28
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "freinage_arriere_disque_fleche": {
+   "color": [
+    0.12,
+    0.78,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "freinage_arriere_disque_symbole": {
+   "color": [
+    0.98,
+    0.62,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "freinage_arriere_disque_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "freinage_arriere_disque_bobinage": {
+   "color": [
+    0.72,
+    0.4,
+    0.22
+   ],
+   "metalness": 0.9,
+   "roughness": 0.38
+  }
+ },
+ "pieces": [
+  {
+   "id": "moteur_frein",
+   "num": 1,
+   "libelle": "Moteur de frein de stationnement électrique",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Moteur avec joint et vis (kit de réparation)",
+    "Étrier complet avec moteur",
+    "Moteur à câble intégré",
+    "Moteur à prise sur le boîtier",
+    "Moteur central qui tire deux câbles (autre conception)"
+   ],
+   "precision": "Moteur électrique à courroie et réducteur. Il fait tourner une vis ; l'écrou avance dans le piston et pousse les plaquettes contre le disque. Modèle représenté : moteur parallèle à la vis, 2 vis de fixation, joint torique",
+   "qte": "2 (1 par roue arrière)",
+   "position": "Vissé au dos de l'étrier arrière, côté intérieur",
+   "conseil": "Avant de le démonter : véhicule calé, contact coupé. Joint et vis neufs, portée propre et sans rayure : l'eau ou la saleté qui entre met le frein en panne. Calibrer le frein à l'outil de diagnostic après la pose.",
+   "associees": [
+    "etrier",
+    "piston",
+    "commande_frein_electrique"
+   ],
+   "explode": [
+    0,
+    -262,
+    245
+   ],
+   "geo": [
+    {
+     "call": "fd_moteur();",
+     "mat": "freinage_arriere_disque_moteur",
+     "label": "Moteur et réducteur"
+    },
+    {
+     "call": "fd_moteur_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint torique du moteur",
+     "explode": [
+      0,
+      -208,
+      245
+     ]
+    },
+    {
+     "call": "fd_moteur_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis de fixation du moteur (2)",
+     "explode": [
+      0,
+      -335,
+      245
+     ]
+    },
+    {
+     "call": "fd_moteur_connecteur();",
+     "mat": "freinage_arriere_disque_connecteur",
+     "label": "Prise du faisceau",
+     "explode": [
+      -14,
+      -262,
+      209
+     ]
+    },
+    {
+     "call": "fd_moteur_cable();",
+     "mat": "caoutchouc",
+     "label": "Prise du faisceau",
+     "explode": [
+      -14,
+      -262,
+      209
+     ]
+    },
+    {
+     "call": "fd_pan_etrier();",
+     "mat": "freinage_arriere_disque_etrier",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_disque();",
+     "mat": "freinage_arriere_disque_piste",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_garnitures();",
+     "mat": "freinage_arriere_disque_garniture",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_plaques();",
+     "mat": "acier_noir",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_piston();",
+     "mat": "freinage_arriere_disque_chrome",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_joints();",
+     "mat": "caoutchouc",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_ecrou();",
+     "mat": "freinage_arriere_disque_laiton",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_vis();",
+     "mat": "acier",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_carter();",
+     "mat": "freinage_arriere_disque_moteur",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_moteur();",
+     "mat": "freinage_arriere_disque_bobinage",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_roues();",
+     "mat": "freinage_arriere_disque_blanc",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_courroie();",
+     "mat": "caoutchouc",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_pan_fleches();",
+     "mat": "freinage_arriere_disque_fleche",
+     "label": "Le moteur serre les plaquettes : panneau en coupe",
+     "explode": [
+      0,
+      395,
+      70
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "etrier",
+   "num": 2,
+   "libelle": "Étrier de frein",
+   "vendable": true,
+   "canal": "Échange standard (remanufacturé, majoritaire) ou neuf, en rechange indépendante et au réseau constructeur",
+   "sous_familles": [
+    "Flottant, avec moteur de frein de stationnement",
+    "Flottant, à levier et câble (piston à visser)",
+    "Flottant ou fixe, sans frein de stationnement (disque à tambour intégré)",
+    "Avec ou sans support",
+    "Neuf ou en échange standard"
+   ],
+   "precision": "Un seul piston : la pédale le pousse par le liquide, le frein de stationnement par la vis ou le levier. Modèle représenté : flottant, 1 piston Ø 38 mm, moteur électrique",
+   "qte": "2 (gauche et droite, non interchangeables)",
+   "position": "Essieu arrière",
+   "conseil": "Avant de démonter : véhicule calé, frein électrique mis en position d'entretien à l'outil de diagnostic, ou par la procédure du constructeur. Le frein peut se serrer sans prévenir : risque de doigts écrasés. Ne pas laisser l'étrier pendre au flexible. Circuit ouvert : purger, puis calibrer le frein électrique. Étrier à câble : le piston se repousse en le tournant, à droite ou à gauche selon l'étrier.",
+   "associees": [
+    "moteur_frein",
+    "plaquettes",
+    "piston",
+    "support_etrier",
+    "flexible"
+   ],
+   "explode": [
+    0,
+    -150,
+    245
+   ],
+   "geo": [
+    {
+     "call": "fd_etrier();",
+     "mat": "freinage_arriere_disque_etrier",
+     "label": "Étrier avec logement du moteur"
+    },
+    {
+     "call": "fd_vis_purge();",
+     "mat": "acier",
+     "label": "Vis de purge et capuchon",
+     "explode": [
+      0,
+      -150,
+      273
+     ]
+    },
+    {
+     "call": "fd_vis_purge_capuchon();",
+     "mat": "caoutchouc",
+     "label": "Vis de purge et capuchon",
+     "explode": [
+      0,
+      -150,
+      287
+     ]
+    },
+    {
+     "call": "fd_c_etrier();",
+     "mat": "freinage_arriere_disque_etrier",
+     "label": "Variante : étrier à levier et câble, piston à visser",
+     "explode": [
+      -110,
+      412,
+      -85
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_c_levier();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Variante : étrier à levier et câble, piston à visser",
+     "explode": [
+      -110,
+      412,
+      -85
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_c_ressort();",
+     "mat": "acier",
+     "label": "Variante : étrier à levier et câble, piston à visser",
+     "explode": [
+      -110,
+      412,
+      -85
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_c_cable();",
+     "mat": "caoutchouc",
+     "label": "Variante : étrier à levier et câble, piston à visser",
+     "explode": [
+      -110,
+      412,
+      -85
+     ],
+     "variante": true
+    },
+    {
+     "call": "fd_c_piston();",
+     "mat": "freinage_arriere_disque_chrome",
+     "label": "Variante : étrier à levier et câble, piston à visser",
+     "explode": [
+      -110,
+      412,
+      -85
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "piston",
+   "num": 3,
+   "libelle": "Piston d'étrier / kit de réparation",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Kit joints (joint carré et cache-poussière)",
+    "Kit joints et piston",
+    "Piston avec vis et écrou de poussée",
+    "Piston à visser (étrier à câble)"
+   ],
+   "precision": "Kit au diamètre du piston. Sur un étrier électrique, le piston est creux et ses méplats empêchent l'écrou de tourner. Modèle représenté : acier chromé, Ø 38 mm",
+   "qte": "1 par étrier",
+   "position": "Dans l'étrier, côté intérieur",
+   "conseil": "Étrier électrique : repousser le piston tout droit, à l'outil, seulement une fois le frein en position d'entretien. Ne jamais le visser : la vis et l'écrou s'abîment. Étrier à câble : c'est l'inverse, le piston se tourne en même temps qu'on le repousse. Contrôler le cache-poussière et le coulissement du piston.",
+   "associees": [
+    "etrier",
+    "moteur_frein"
+   ],
+   "explode": [
+    0,
+    125,
+    245
+   ],
+   "geo": [
+    {
+     "call": "fd_joint_carre();",
+     "mat": "freinage_arriere_disque_joint",
+     "label": "Joint carré et cache-poussière",
+     "explode": [
+      0,
+      -50,
+      245
+     ]
+    },
+    {
+     "call": "fd_vis_poussee();",
+     "mat": "acier",
+     "label": "Vis et écrou de poussée",
+     "explode": [
+      0,
+      25,
+      245
+     ]
+    },
+    {
+     "call": "fd_ecrou_poussee();",
+     "mat": "freinage_arriere_disque_laiton",
+     "label": "Vis et écrou de poussée",
+     "explode": [
+      0,
+      70,
+      245
+     ]
+    },
+    {
+     "call": "fd_piston();",
+     "mat": "freinage_arriere_disque_chrome",
+     "label": "Piston creux"
+    },
+    {
+     "call": "fd_soufflet_piston();",
+     "mat": "caoutchouc",
+     "label": "Joint carré et cache-poussière",
+     "explode": [
+      0,
+      152,
+      245
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flexible",
+   "num": 4,
+   "libelle": "Flexible de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Raccord banjo et embout femelle",
+    "Raccords mâle et femelle",
+    "Caoutchouc",
+    "Tressé inox",
+    "Arrière gauche / arrière droit si différents"
+   ],
+   "precision": "Longueur et raccords propres au véhicule. Modèle représenté : banjo Ø 10 mm côté étrier, embout femelle côté caisse",
+   "qte": "2 (1 par roue)",
+   "position": "Essieu arrière, entre étrier et conduite rigide",
+   "conseil": "Rondelles cuivre neuves à chaque démontage, flexible posé sans torsion. Remplacer un flexible fendu, gonflé ou qui frotte. Purger ensuite avec le liquide préconisé.",
+   "associees": [
+    "etrier"
+   ],
+   "explode": [
+    45,
+    -150,
+    290
+   ],
+   "geo": [
+    {
+     "call": "fd_flexible_gaine();",
+     "mat": "caoutchouc",
+     "label": "Flexible serti (banjo et embout)"
+    },
+    {
+     "call": "fd_flexible_raccords();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Flexible serti (banjo et embout)"
+    },
+    {
+     "call": "fd_flexible_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis banjo et rondelles cuivre",
+     "explode": [
+      78,
+      -150,
+      290
+     ]
+    },
+    {
+     "call": "fd_flexible_rondelles();",
+     "mat": "freinage_arriere_disque_cuivre",
+     "label": "Vis banjo et rondelles cuivre",
+     "explode": [
+      22,
+      -150,
+      267
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plaquettes",
+   "num": 5,
+   "libelle": "Jeu de plaquettes de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), plaquettes d'origine au réseau constructeur",
+   "sous_familles": [
+    "Avec ou sans accessoires",
+    "Avec ou sans témoin d'usure",
+    "Pour étrier à frein de stationnement électrique",
+    "Kit d'accessoires seul (agrafes et ressorts)"
+   ],
+   "precision": "Forme et épaisseur propres à l'étrier. Modèle représenté : 104 mm de large, 15,5 mm d'épaisseur hors cale antibruit, 4 agrafes et 2 ressorts",
+   "qte": "1 jeu (4 plaquettes) par essieu",
+   "position": "Essieu arrière",
+   "conseil": "Toujours par essieu, avec contrôle des disques. À remplacer entre 4 et 2 mm de garniture restante selon le constructeur, jamais en dessous de 2 mm. Frein électrique : le mettre en position d'entretien avant de repousser le piston. Agrafes et ressorts neufs. Avant de rouler, pomper à la pédale jusqu'à ce qu'elle soit ferme, contrôler le niveau du liquide, puis calibrer le frein électrique.",
+   "associees": [
+    "disque",
+    "etrier",
+    "support_etrier"
+   ],
+   "explode": [
+    0,
+    346,
+    245
+   ],
+   "geo": [
+    {
+     "call": "fd_garniture(1);",
+     "mat": "freinage_arriere_disque_garniture",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      346,
+      245
+     ]
+    },
+    {
+     "call": "fd_plaque(1);",
+     "mat": "acier_noir",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      346,
+      245
+     ]
+    },
+    {
+     "call": "fd_cale(1);",
+     "mat": "freinage_arriere_disque_cale",
+     "label": "Plaquette extérieure (côté doigts d'étrier)",
+     "explode": [
+      0,
+      346,
+      245
+     ]
+    },
+    {
+     "call": "fd_garniture(-1);",
+     "mat": "freinage_arriere_disque_garniture",
+     "label": "Plaquette intérieure (côté piston)",
+     "explode": [
+      0,
+      302,
+      245
+     ]
+    },
+    {
+     "call": "fd_plaque(-1);",
+     "mat": "acier_noir",
+     "label": "Plaquette intérieure (côté piston)",
+     "explode": [
+      0,
+      302,
+      245
+     ]
+    },
+    {
+     "call": "fd_cale(-1);",
+     "mat": "freinage_arriere_disque_cale",
+     "label": "Plaquette intérieure (côté piston)",
+     "explode": [
+      0,
+      302,
+      245
+     ]
+    },
+    {
+     "call": "fd_agrafes();",
+     "mat": "freinage_arriere_disque_inox",
+     "label": "Agrafes de glissière du support (4)",
+     "explode": [
+      0,
+      254,
+      245
+     ]
+    },
+    {
+     "call": "fd_ressorts();",
+     "mat": "freinage_arriere_disque_inox",
+     "label": "Ressorts de rappel des plaquettes (2)",
+     "explode": [
+      0,
+      324,
+      279
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Toujours par essieu, avec contrôle des disques. À remplacer entre 4 et 2 mm de garniture restante selon le constructeur, jamais en dessous de 2 mm. Elles s'usent peu, car le moteur ralentit la voiture, mais peuvent se bloquer par la rouille : contrôler leur coulissement. Mettre le frein électrique en position d'entretien avant de repousser le piston. Agrafes et ressorts neufs. Avant de rouler, pomper à la pédale jusqu'à ce qu'elle soit ferme, puis calibrer le frein électrique."
+    },
+    "hybride": {
+     "conseil": "Toujours par essieu, avec contrôle des disques. À remplacer entre 4 et 2 mm de garniture restante selon le constructeur, jamais en dessous de 2 mm. Elles s'usent peu, car le moteur ralentit la voiture, mais peuvent se bloquer par la rouille : contrôler leur coulissement. Mettre le frein électrique en position d'entretien avant de repousser le piston. Agrafes et ressorts neufs. Avant de rouler, pomper à la pédale jusqu'à ce qu'elle soit ferme, puis calibrer le frein électrique."
+    }
+   }
+  },
+  {
+   "id": "support_etrier",
+   "num": 6,
+   "libelle": "Support d'étrier de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou avec l'étrier) ou réseau constructeur",
+   "sous_familles": [
+    "Support seul",
+    "Support avec colonnettes et soufflets",
+    "Kit de guidage (colonnettes et soufflets)",
+    "Soufflets seuls"
+   ],
+   "precision": "Il porte les plaquettes ; l'étrier coulisse sur ses deux colonnettes. Modèle représenté : fonte, entraxe de fixation 104 mm, colonnettes Ø 11 mm",
+   "qte": "2 (gauche et droite)",
+   "position": "Fixé sur le porte-fusée, côté intérieur",
+   "conseil": "Nettoyer les appuis des plaquettes sans les meuler. Les colonnettes doivent coulisser librement : bloquées, elles usent une plaquette plus que l'autre. Remplacer tout soufflet fendu.",
+   "associees": [
+    "etrier",
+    "plaquettes",
+    "visserie"
+   ],
+   "explode": [
+    0,
+    212,
+    245
+   ],
+   "geo": [
+    {
+     "call": "fd_support_etrier();",
+     "mat": "freinage_arriere_disque_support",
+     "label": "Support d'étrier"
+    },
+    {
+     "call": "fd_colonnettes();",
+     "mat": "acier",
+     "label": "Colonnettes de guidage (2)",
+     "explode": [
+      0,
+      118,
+      245
+     ]
+    },
+    {
+     "call": "fd_soufflets();",
+     "mat": "caoutchouc",
+     "label": "Soufflets de colonnettes (2)",
+     "explode": [
+      0,
+      176,
+      245
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disque",
+   "num": 7,
+   "libelle": "Disque de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire ; disque d'origine au réseau constructeur",
+   "sous_familles": [
+    "Plein",
+    "Ventilé (véhicules lourds ou puissants)",
+    "Revêtu anticorrosion",
+    "À tambour intégré (petites mâchoires de stationnement)",
+    "Avec roulement intégré (certains essieux arrière)"
+   ],
+   "precision": "Souvent plein à l'arrière. Modèle représenté : plein, Ø 272 × 10 mm, 5 trous",
+   "qte": "2 (par essieu)",
+   "position": "Essieu arrière",
+   "conseil": "Se remplace par paire, avec des plaquettes neuves. Épaisseur minimale gravée sur le disque : en dessous, il se remplace. Nettoyer la portée du moyeu. Disque à tambour intégré : contrôler aussi les petites mâchoires et régler leur jeu à la molette.",
+   "associees": [
+    "plaquettes",
+    "visserie",
+    "moyeu_ar"
+   ],
+   "explode": [
+    0,
+    115,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fd_disque();",
+     "mat": "freinage_arriere_disque_revetement"
+    },
+    {
+     "call": "fd_disque_pistes();",
+     "mat": "freinage_arriere_disque_piste"
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Se remplace par paire, avec des plaquettes neuves. Le moteur ralentit la voiture à la place des freins : le disque sert peu, il rouille et se pique. Contrôler les deux faces à chaque révision, même si la garniture est épaisse. Épaisseur minimale gravée sur le disque : en dessous, il se remplace. Nettoyer la portée du moyeu."
+    },
+    "hybride": {
+     "conseil": "Se remplace par paire, avec des plaquettes neuves. Le moteur ralentit la voiture à la place des freins : le disque sert peu, il rouille et se pique. Contrôler les deux faces à chaque révision, même si la garniture est épaisse. Épaisseur minimale gravée sur le disque : en dessous, il se remplace. Nettoyer la portée du moyeu."
+    }
+   }
+  },
+  {
+   "id": "visserie",
+   "num": 8,
+   "libelle": "Vis d'étrier et vis de disque",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent livrées avec l'étrier ou le disque ; sinon réseau constructeur",
+   "sous_familles": [
+    "Vis de colonnettes",
+    "Vis de support d'étrier",
+    "Vis de disque",
+    "Kit de visserie"
+   ],
+   "precision": "Modèle représenté : 2 vis de colonnettes, 2 vis de support, 2 vis de disque à tête fraisée",
+   "qte": "1 jeu par roue",
+   "position": "Étrier, support et bol du disque",
+   "conseil": "Vis d'étrier et de support neuves si le constructeur le demande, sinon nettoyées ; serrage au couple du constructeur, sans clé à chocs. La vis de disque ne sert qu'au maintien : c'est la roue qui serre le disque.",
+   "associees": [
+    "etrier",
+    "support_etrier",
+    "disque"
+   ],
+   "explode": [
+    0,
+    180,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fd_guidage_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis de colonnettes (2)",
+     "explode": [
+      0,
+      -212,
+      245
+     ]
+    },
+    {
+     "call": "fd_support_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis de support d'étrier (2)",
+     "explode": [
+      0,
+      150,
+      245
+     ]
+    },
+    {
+     "call": "fd_vis_disque();",
+     "mat": "acier_noir",
+     "label": "Vis de disque (2)"
+    }
+   ]
+  },
+  {
+   "id": "moyeu_ar",
+   "num": 9,
+   "libelle": "Kit de roulement de roue",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "Moyeu-roulement à brides, bague magnétique intégrée",
+    "Roulement à emmancher",
+    "Kit avec visserie"
+   ],
+   "precision": "Moyeu et roulement d'un bloc. Une bague magnétique tourne devant le capteur de vitesse. Modèle représenté : 5 trous de roue sur Ø 108 mm, fixé par 4 vis",
+   "qte": "2 (1 par roue)",
+   "position": "Entre porte-fusée et disque",
+   "conseil": "Tenir la bague magnétique loin des aimants, des chocs et de la limaille. Vis de fixation neuves si le constructeur le demande. Nettoyer la face d'appui du disque : une saleté le fait voiler.",
+   "associees": [
+    "disque",
+    "capteur_abs"
+   ],
+   "explode": [
+    0,
+    -5,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fd_moyeu_bride();",
+     "mat": "acier",
+     "label": "Moyeu-roulement"
+    },
+    {
+     "call": "fd_moyeu_fixe();",
+     "mat": "acier_forge",
+     "label": "Moyeu-roulement"
+    },
+    {
+     "call": "fd_moyeu_joints();",
+     "mat": "caoutchouc",
+     "label": "Moyeu-roulement"
+    },
+    {
+     "call": "fd_moyeu_codeur();",
+     "mat": "freinage_arriere_disque_joint",
+     "label": "Bague magnétique du capteur"
+    },
+    {
+     "call": "fd_moyeu_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis de fixation du moyeu (4)",
+     "explode": [
+      0,
+      -250,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteur_abs",
+   "num": 10,
+   "libelle": "Capteur ABS (vitesse de roue)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Actif, lecture d'une bague magnétique de roulement",
+    "Actif, lecture d'une couronne dentée",
+    "Passif (inductif, 2 fils)"
+   ],
+   "precision": "Il sert à l'ABS et à l'ESP. Modèle représenté : actif, 2 broches, câble court",
+   "qte": "2 (gauche et droite)",
+   "position": "Porte-fusée arrière, face à la bague magnétique",
+   "conseil": "Contrôler au diagnostic avant de remplacer. Capteur actif : vérifier son alimentation et son signal. Nettoyer le logement : la saleté et la limaille faussent le signal. Monter sans frapper.",
+   "associees": [
+    "moyeu_ar"
+   ],
+   "explode": [
+    -52,
+    -168,
+    -74
+   ],
+   "geo": [
+    {
+     "call": "fd_capteur();",
+     "mat": "plastique_noir",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fd_capteur_cable();",
+     "mat": "caoutchouc",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fd_capteur_joint();",
+     "mat": "caoutchouc",
+     "label": "Capteur avec câble"
+    },
+    {
+     "call": "fd_capteur_vis();",
+     "mat": "freinage_arriere_disque_zingue",
+     "label": "Vis de fixation",
+     "explode": [
+      -68,
+      -168,
+      -97
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deflecteur",
+   "num": 11,
+   "libelle": "Déflecteur, disque de frein",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Côté gauche",
+    "Côté droit",
+    "Tôle zinguée ou aluminium"
+   ],
+   "precision": "Tôle qui protège le disque de l'eau et de la boue. Modèle représenté : acier zingué, pied pincé entre moyeu et porte-fusée",
+   "qte": "2 (gauche et droite)",
+   "position": "Derrière le disque, sur le porte-fusée",
+   "conseil": "Redresser ou remplacer une tôle qui frotte sur le disque. Selon le montage, il faut déposer le moyeu pour la sortir.",
+   "associees": [
+    "disque",
+    "moyeu_ar"
+   ],
+   "explode": [
+    0,
+    -92,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fd_tole();",
+     "mat": "freinage_arriere_disque_tole",
+     "label": "Tôle de protection"
+    },
+    {
+     "call": "fd_tole_pied();",
+     "mat": "freinage_arriere_disque_tole",
+     "label": "Tôle de protection"
+    }
+   ]
+  },
+  {
+   "id": "commande_frein_electrique",
+   "num": 12,
+   "libelle": "Interrupteur, frein de stationnement",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Interrupteur seul",
+    "Interrupteur avec maintien à l'arrêt",
+    "Calculateur séparé",
+    "Calculateur intégré au bloc ABS / ESP"
+   ],
+   "precision": "Tirer pour serrer, appuyer pour desserrer sur beaucoup de voitures. Un calculateur commande les deux moteurs",
+   "qte": "1 par véhicule",
+   "position": "Console centrale ou planche de bord",
+   "conseil": "Lire les défauts à l'outil de diagnostic avant de remplacer l'interrupteur ou un moteur. Avant tout travail sur les freins arrière, mettre le système en position d'entretien.",
+   "associees": [
+    "moteur_frein"
+   ],
+   "explode": [
+    0,
+    240,
+    -145
+   ],
+   "geo": [
+    {
+     "call": "fd_inter_platine();",
+     "mat": "plastique_noir",
+     "label": "Interrupteur de console",
+     "variante": true
+    },
+    {
+     "call": "fd_inter_bouton();",
+     "mat": "freinage_arriere_disque_support",
+     "label": "Interrupteur de console",
+     "variante": true
+    },
+    {
+     "call": "fd_inter_symbole();",
+     "mat": "freinage_arriere_disque_symbole",
+     "label": "Interrupteur de console",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "porte_fusee",
+   "num": 13,
+   "libelle": "Porte-fusée arrière (contexte)",
+   "vendable": false,
+   "precision": "Fonte ou aluminium",
+   "qte": "Contexte",
+   "position": "Essieu arrière",
+   "conseil": "Il est traité dans la vue Suspension arrière multibras.",
+   "associees": [],
+   "explode": [
+    0,
+    -168,
+    0
+   ],
+   "geo": [
+    {
+     "call": "fd_fusee();",
+     "mat": "freinage_arriere_disque_contexte",
+     "label": "Porte-fusée"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://aftermarket.zf.com/jp/media/master/downloads/xzm200.pdf",
+  "https://aftermarket.zf.com/app/controller/ti/download/Binary/2e8c44e1-db37-11ec-a2ea-00505690da53.pdf",
+  "https://www.hella.com/techworld/uk/technical/brakes/electric-parking-brake/",
+  "https://www.hella.com/techworld/ae-ar/ti/pdf/maintenance-information-for-brake-caliper-pushing-the-brake-pistons-back/maintenance-information-for-brake-caliper-pushing-the-brake-pistons-back.pdf",
+  "https://www.hella.com/techworld/uk/technical/brakes/changing-brake-pads-brake-discs-and-brake-calipers/",
+  "https://www.hella.com/techworld/uk/technical/sensors-and-actuators/check-and-change-abs-and-wheel-speed-sensors/",
+  "https://www.boschaftermarket.com/xrm/media/images/services/news_3/23_2_bosch_brakes/bosch_disc_brakes_tips_tests_repair.pdf",
+  "https://www.bremboparts.com/europe/en/support/assembly-instructions/CarAM_Pad",
+  "https://www.bremboparts.com/europe/en/support/fitting-and-maintenance/minimum-brake-disc-thickness-212337",
+  "https://static.nhtsa.gov/odi/tsbs/2016/MC-10127337-9999.pdf",
+  "https://www.mightyautoparts.com/wp-content/uploads/2019/10/otl-0819-electronic-parking-brakes.pdf",
+  "https://www.vehicleservicepros.com/service-repair/undercar/article/21290213/push-button-parking-electronic-parking-brake-operation-and-diagnosis",
+  "https://service.tesla.com/docs/ModelY/ServiceManual/en-us/GUID-C039ADBE-F3D8-4FFA-BC8E-9D7B9F241978.html",
+  "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-C6B6362A-5550-4727-9157-981A06AA8387.html",
+  "https://www.delphiautoparts.com/en-gb/products-and-technologies/braking-steering-suspension/braking/brake-discs/regenerative-braking-explained",
+  "https://eprints.whiterose.ac.uk/193394/1/Ishmaeel_SAE_paper.pdf",
+  "https://wiki.ross-tech.com/wiki/index.php/Working_on_the_Electro-Mechanical_Parking_Brake_%28EPB%29",
+  "https://s3.amazonaws.com/jeepwranglerjk2010/7c02491e.html",
+  "https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacement-of-brake-disc-278446",
+  "https://www.bremboparts.com/america/en/support/car/car-fitting/instructions-for-replacing-the-brake-calipers-on-cars-and-light-commercial-vehicles-280504",
+  "https://www.nsk.com/eu-fr/products/automotive/automotive-aftermarket/wheel-bearing-replacement/how-to-replace-a-wheel-bearing-with-magnetic-encoder-for-abs-cars/",
+  "https://s3.amazonaws.com/jeepwranglerjk2010/7c0332df.html",
+  "https://shop.wilwood.com/blogs/news/how-to-adjust-the-wilwood-internal-parking-brake",
+  "https://www.techtips.ie/FAI/update-on-abs-sensors-on-wheel-bearings.pdf",
+  "https://www.motor.com/wp-content/uploads/2016/04/8_BrakeShop_0416.pdf",
+  "https://owners-manual.mazda.com/gen/en/cx-5/cx-5_8hy2ee19l/contents/05050107.html"
+ ]
+}
