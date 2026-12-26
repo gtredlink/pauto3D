@@ -495,8 +495,7 @@
         {
           "id": "equipement_hiver",
           "titre": "Chaînes et équipements d'hiver",
-          "mots": "chaînes à neige chaussettes hiver loi Montagne",
-          "a_venir": true
+          "mots": "chaînes à neige chaussettes hiver loi Montagne"
         }
       ]
     },
@@ -878,8 +877,7 @@
         {
           "id": "attelage",
           "titre": "Attelage de remorque",
-          "mots": "attelage crochet rotule faisceau 7 broches 13 broches remorque caravane",
-          "a_venir": true
+          "mots": "attelage crochet rotule faisceau 7 broches 13 broches remorque caravane"
         }
       ],
       "motorisations": [

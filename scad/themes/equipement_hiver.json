@@ -1,0 +1,1162 @@
+{
+ "id": "equipement_hiver",
+ "titre": "Chaînes et équipements d'hiver",
+ "scad": "equipement_hiver.scad",
+ "camera": [
+  0.16,
+  1,
+  0.2
+ ],
+ "materiaux": {
+  "equipement_hiver_maillon": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  },
+  "equipement_hiver_tension": {
+   "color": [
+    0.62,
+    0.03,
+    0.03
+   ],
+   "metalness": 0.35,
+   "roughness": 0.38
+  },
+  "equipement_hiver_rouge": {
+   "color": [
+    0.72,
+    0.03,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "equipement_hiver_cable": {
+   "color": [
+    0.95,
+    0.62,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "equipement_hiver_boule": {
+   "color": [
+    0.1,
+    0.3,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "equipement_hiver_crochet": {
+   "color": [
+    0.95,
+    0.62,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "equipement_hiver_pneu": {
+   "color": [
+    0.075,
+    0.075,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.78,
+   "matiere": "pneu"
+  },
+  "equipement_hiver_marque": {
+   "color": [
+    0.42,
+    0.42,
+    0.43
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "equipement_hiver_contexte": {
+   "color": [
+    0.6,
+    0.62,
+    0.65
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_hiver_pneu_ctx": {
+   "color": [
+    0.12,
+    0.12,
+    0.125
+   ],
+   "metalness": 0,
+   "roughness": 0.85,
+   "matiere": "pneu"
+  },
+  "equipement_hiver_tissu": {
+   "color": [
+    0.9,
+    0.91,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "equipement_hiver_tissu_flanc": {
+   "color": [
+    0.16,
+    0.19,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "equipement_hiver_cotes": {
+   "color": [
+    0.72,
+    0.74,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "equipement_hiver_elastique": {
+   "color": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "equipement_hiver_sangle": {
+   "color": [
+    0.95,
+    0.38,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "equipement_hiver_bras": {
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "equipement_hiver_moyeu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "equipement_hiver_cliquet": {
+   "color": [
+    0.95,
+    0.38,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "equipement_hiver_coupe": {
+   "color": [
+    0.86,
+    0.68,
+    0.4
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  },
+  "equipement_hiver_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_hiver_blanc": {
+   "color": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_hiver_encre": {
+   "color": [
+    0.06,
+    0.065,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_hiver_bleu": {
+   "color": [
+    0.03,
+    0.19,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_hiver_gris": {
+   "color": [
+    0.5,
+    0.52,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "equipement_hiver_orange": {
+   "color": [
+    0.93,
+    0.4,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "equipement_hiver_etiquette": {
+   "color": [
+    0.03,
+    0.36,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "equipement_hiver_gant": {
+   "color": [
+    0.93,
+    0.4,
+    0.03
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "equipement_hiver_manche": {
+   "color": [
+    0.05,
+    0.24,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "equipement_hiver_lame": {
+   "color": [
+    0.72,
+    0.87,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.2
+  },
+  "equipement_hiver_gomme": {
+   "color": [
+    0.03,
+    0.03,
+    0.032
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  }
+ },
+ "pieces": [
+  {
+   "id": "tendeur",
+   "num": 1,
+   "libelle": "Tendeur en caoutchouc de chaîne à neige",
+   "vendable": false,
+   "precision": "Il garde la chaîne serrée pendant que les maillons se mettent en place dans la sculpture. Certaines chaînes le remplacent par un tendeur automatique à enrouleur.",
+   "qte": "1 par chaîne",
+   "position": "Au bout de la chaîne de tension, sur la face extérieure de la roue",
+   "conseil": "C'est la première pièce à décrocher à la dépose. Caoutchouc fendu, crochet ouvert : ne pas reprendre la route avec. Un tendeur qui lâche laisse battre la chaîne contre le passage de roue.",
+   "associees": [
+    "chaine_tension",
+    "chaine_neige"
+   ],
+   "explode": [
+    0,
+    330,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_tendeur();",
+     "mat": "equipement_hiver_gomme"
+    },
+    {
+     "call": "eh_tendeur_crochets();",
+     "mat": "acier_poli"
+    }
+   ]
+  },
+  {
+   "id": "chaine_tension",
+   "num": 2,
+   "libelle": "Chaîne de tension et crochets de renvoi",
+   "vendable": false,
+   "precision": "Elle passe par les crochets de renvoi, en travers de la roue, et tire la chaîne extérieure vers le centre. Le filet se plaque alors sur la bande de roulement. Le nombre de renvois et leur ordre changent d'un modèle à l'autre.",
+   "qte": "1 par chaîne",
+   "position": "Face extérieure de la roue",
+   "conseil": "Suivre l'ordre de passage de la notice. Le bout libre s'accroche toujours : un bout qui pend fouette la carrosserie, le flexible de frein ou le câble du capteur de roue.",
+   "associees": [
+    "tendeur",
+    "crochet_exterieur"
+   ],
+   "explode": [
+    0,
+    215,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_tension();",
+     "mat": "equipement_hiver_tension",
+     "label": "Chaîne de tension"
+    },
+    {
+     "call": "eh_renvois();",
+     "mat": "equipement_hiver_rouge",
+     "label": "Crochets de renvoi"
+    }
+   ]
+  },
+  {
+   "id": "crochet_exterieur",
+   "num": 3,
+   "libelle": "Crochet de fermeture extérieur",
+   "vendable": false,
+   "precision": "Il ferme la chaîne extérieure en haut de la roue, une fois le câble intérieur fermé. Il est souvent de couleur vive, pour être repéré avec des gants et de nuit.",
+   "qte": "1 par chaîne",
+   "position": "Sommet de la roue, face extérieure",
+   "conseil": "Ordre de pose : câble intérieur d'abord, crochet extérieur ensuite, tension en dernier. L'ordre s'inverse à la dépose.",
+   "associees": [
+    "cable_interieur",
+    "chaine_tension"
+   ],
+   "explode": [
+    0,
+    110,
+    60
+   ],
+   "geo": [
+    {
+     "call": "eh_verrou_chaine();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Chaîne extérieure, partie haute"
+    },
+    {
+     "call": "eh_verrou();",
+     "mat": "equipement_hiver_crochet",
+     "label": "Crochet"
+    }
+   ]
+  },
+  {
+   "id": "cable_interieur",
+   "num": 4,
+   "libelle": "Câble intérieur et sa fermeture",
+   "vendable": false,
+   "precision": "Câble ou arceau semi-rigide qui tient le filet derrière la roue. Il se ferme en haut par une boule et un crochet, puis disparaît derrière le pneu.",
+   "qte": "1 par chaîne",
+   "position": "Contre le flanc intérieur du pneu, entre la roue et la suspension",
+   "conseil": "C'est la partie la plus proche du ressort, de l'amortisseur et du flexible de frein : contrôler à la main qu'il reste du jeu partout. Quand la notice du véhicule n'admet que des chaînes d'un seul côté, choisir un montage frontal. Câble effiloché ou plié : remplacer la chaîne.",
+   "associees": [
+    "chaine_neige",
+    "chaine_frontale"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_jonction();",
+     "mat": "equipement_hiver_boule",
+     "label": "Fermeture du câble : boule et crochet",
+     "explode": [
+      0,
+      -60,
+      105
+     ]
+    },
+    {
+     "call": "eh_cable_av();",
+     "mat": "equipement_hiver_cable",
+     "label": "Câble intérieur, côté avant",
+     "explode": [
+      150,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "eh_cable_ar();",
+     "mat": "equipement_hiver_cable",
+     "label": "Câble intérieur, côté arrière",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chaine_neige",
+   "num": 5,
+   "libelle": "Chaînes à neige métalliques",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto, grossistes et grande distribution)",
+   "sous_familles": [
+    "À câble intérieur et tension manuelle",
+    "À tension automatique",
+    "À montage frontal",
+    "Maillons fins, pour passage de roue étroit",
+    "Renforcées, pour utilitaire et tout-terrain",
+    "Maillons et crochets de réparation"
+   ],
+   "precision": "Des croisillons de maillons en acier mordent la neige et la glace tassée sur toute la largeur du pneu. Norme actuelle des voitures et utilitaires légers : EN 16662-1 (2020), pour les chaînes, les chaussettes et les modèles mixtes. Le marquage autrichien ÖNORM V 5117, propre aux chaînes, se rencontre aussi. Modèle représenté : filet en losanges, en une seule pièce ; l'éclaté l'ouvre en deux pour montrer comment il se rabat devant et derrière la roue",
+   "qte": "1 paire, pour les 2 roues d'un même essieu moteur",
+   "position": "Autour du pneu, sur les roues motrices",
+   "conseil": "Choix : dimension exacte du pneu, lue sur le flanc, puis notice du véhicule. Elle peut interdire certaines dimensions de pneu, limiter l'épaisseur (moins de 12 mm chez un constructeur) ou n'admettre que des chaînes d'un seul côté. Roues à équiper : les roues motrices, sauf consigne contraire. Quatre roues motrices : la notice du véhicule décide ; un seul essieu est parfois autorisé, alors qu'un fabricant de chaînes conseille deux jeux. Vitesse : 50 km/h au plus, moins si la notice le demande. Retendre après une centaine de mètres, puis contrôler de nouveau après 0,5 à 1 km. Déposer dès que la route est dégagée : la chaussée nue use la chaîne et le pneu. Entretien : laver à l'eau chaude pour ôter le sel, sécher, ranger. Maillon usé de près de moitié : remplacer.",
+   "selon": {
+    "electrique": {
+     "conseil": "Choix : dimension exacte du pneu, lue sur le flanc, puis notice du véhicule. Elle peut interdire certaines dimensions de roue ou n'admettre que des chaînes d'un seul côté. Roues à équiper : suivre la notice, même avec deux moteurs. Certains modèles à quatre roues motrices n'admettent les chaînes qu'à l'arrière, d'autres voitures qu'à l'avant. Masse élevée : vérifier l'indice de charge du pneu et la charge admise par la chaîne. Le contrôle de pression des pneus peut signaler un défaut pendant l'usage des chaînes. Vitesse : 50 km/h au plus, moins si la notice le demande. Retendre après une centaine de mètres, puis contrôler de nouveau après 0,5 à 1 km. Déposer dès que la route est dégagée. Entretien : laver à l'eau chaude pour ôter le sel, sécher, ranger."
+    },
+    "hybride": {
+     "conseil": "Choix : dimension exacte du pneu, lue sur le flanc, puis notice du véhicule. Elle peut interdire certaines dimensions de pneu, limiter l'épaisseur ou n'admettre que des chaînes d'un seul côté. Roues à équiper : suivre la notice. Sur un hybride à moteur électrique arrière, les deux essieux peuvent être moteurs, mais un seul peut être autorisé pour les chaînes. Masse plus élevée : vérifier l'indice de charge du pneu et la charge admise par la chaîne. Vitesse : 50 km/h au plus, moins si la notice le demande. Retendre après une centaine de mètres, puis contrôler de nouveau après 0,5 à 1 km. Déposer dès que la route est dégagée. Entretien : laver à l'eau chaude pour ôter le sel, sécher, ranger."
+    }
+   },
+   "associees": [
+    "cable_interieur",
+    "crochet_exterieur",
+    "chaine_tension",
+    "tendeur",
+    "etapes_pose"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_filet_av();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Filet de maillons, côté avant",
+     "explode": [
+      150,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "eh_filet_ar();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Filet de maillons, côté arrière",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "eh_laterale_av();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Chaîne extérieure, côté avant",
+     "explode": [
+      150,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "eh_laterale_ar();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Chaîne extérieure, côté arrière",
+     "explode": [
+      -150,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roue",
+   "num": 6,
+   "libelle": "Roue motrice (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Pneu 205/55 R16 marqué 3PMSF sur jante alliage. Le détail du pneu et de la jante se trouve dans les vues des pneumatiques et des jantes",
+   "position": "Essieu moteur",
+   "associees": [
+    "chaine_neige",
+    "pneu_hiver"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_pneu();",
+     "mat": "equipement_hiver_pneu"
+    },
+    {
+     "call": "eh_marquage();",
+     "mat": "equipement_hiver_marque"
+    },
+    {
+     "call": "eh_jante();",
+     "mat": "roues_alliage"
+    },
+    {
+     "call": "eh_jante_polie();",
+     "mat": "roues_polie"
+    },
+    {
+     "call": "eh_jante_cache();",
+     "mat": "roues_cache"
+    }
+   ]
+  },
+  {
+   "id": "chaussette",
+   "num": 7,
+   "libelle": "Chaussettes à neige textiles",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto, grossistes et grande distribution)",
+   "sous_familles": [
+    "Par taille, selon la dimension du pneu",
+    "Textile seul",
+    "Mixte : textile et anneaux ou maillons"
+   ],
+   "precision": "Housse en fibres de polyester, tenue par des bords élastiques. Elle s'enfile sur le haut du pneu, puis la voiture avance un peu pour finir. Elle se centre seule en roulant. La loi Montagne l'admet au même titre que les chaînes métalliques. Même norme : EN 16662-1",
+   "qte": "1 paire, pour les 2 roues d'un même essieu moteur",
+   "position": "Sur les roues motrices",
+   "conseil": "Bonne réponse quand le passage de roue est trop étroit pour des maillons. Réservée à la neige et à la glace : le bitume nu l'use très vite, la retirer aussitôt. Vitesse : suivre la notice, 50 km/h au plus. Tissu troué ou aminci : la remplacer. Laver et sécher selon la notice avant de ranger.",
+   "associees": [
+    "chaine_neige",
+    "chaine_frontale"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_ch_pneu();",
+     "mat": "equipement_hiver_pneu_ctx",
+     "label": "Pneu (contexte)",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_jante();",
+     "mat": "equipement_hiver_contexte",
+     "label": "Jante (contexte)",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_bande();",
+     "mat": "equipement_hiver_tissu",
+     "label": "Bande textile",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_nervures();",
+     "mat": "equipement_hiver_cotes",
+     "label": "Tissage à côtes",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_flanc();",
+     "mat": "equipement_hiver_tissu_flanc",
+     "label": "Flancs",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_elastique();",
+     "mat": "equipement_hiver_elastique",
+     "label": "Bords élastiques",
+     "variante": true
+    },
+    {
+     "call": "eh_ch_sangles();",
+     "mat": "equipement_hiver_sangle",
+     "label": "Sangles de prise",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "chaine_frontale",
+   "num": 8,
+   "libelle": "Chaînes à neige à montage frontal",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto, grossistes et grande distribution)",
+   "sous_familles": [
+    "À platine centrale et cliquet",
+    "À bras élastiques",
+    "Adaptateur de vis de roue, selon le modèle"
+   ],
+   "precision": "Tout se pose et se serre par la face extérieure : rien ne se ferme derrière la roue. Des bras tiennent le filet, la molette centrale le tend. Modèle représenté : platine centrale à six bras",
+   "qte": "1 paire, pour les 2 roues d'un même essieu moteur",
+   "position": "Sur les roues motrices",
+   "conseil": "À proposer quand la place manque entre le pneu et la suspension, ou quand la notice du véhicule n'admet que des chaînes d'un seul côté. Vérifier la compatibilité avec la dimension du pneu, la forme de la jante et les vis de roue. Mêmes règles de vitesse, de retension et de dépose que les chaînes classiques.",
+   "associees": [
+    "chaine_neige",
+    "chaussette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_fr_pneu();",
+     "mat": "equipement_hiver_pneu_ctx",
+     "label": "Pneu (contexte)",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_jante();",
+     "mat": "equipement_hiver_contexte",
+     "label": "Jante (contexte)",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_filet();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Filet de maillons",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_laterale();",
+     "mat": "equipement_hiver_maillon",
+     "label": "Chaîne extérieure",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_bras();",
+     "mat": "equipement_hiver_bras",
+     "label": "Bras de maintien",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_moyeu();",
+     "mat": "equipement_hiver_moyeu",
+     "label": "Platine centrale",
+     "variante": true
+    },
+    {
+     "call": "eh_fr_cliquet();",
+     "mat": "equipement_hiver_cliquet",
+     "label": "Molette à cliquet",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "pneu_hiver",
+   "num": 9,
+   "libelle": "Pneumatique hiver (3PMSF)",
+   "vendable": true,
+   "canal": "Rechange indépendante (manufacturiers, grossistes et centres de montage) ; montage, équilibrage et réinitialisation des capteurs de pression en atelier",
+   "sous_familles": [
+    "Hiver tourisme",
+    "Hiver renforcé XL",
+    "Hiver pour véhicule électrique (charge HL ou XL)",
+    "Hiver utilitaire (marquage C)",
+    "À clous : règles d'usage propres"
+   ],
+   "precision": "Gomme qui reste souple au froid, rainures larges et nombreuses lamelles. Seul le symbole 3PMSF, une montagne à trois pics avec un flocon, compte pour la loi Montagne ; M+S seul ne suffit plus depuis le 1er novembre 2024. Tranche représentée : sculpture en V",
+   "qte": "4",
+   "position": "Sur les quatre roues",
+   "conseil": "Monter par quatre : deux pneus hiver seulement déséquilibrent la voiture. Limite légale : 1,6 mm de sculpture. Conseil : remplacer sous 4 mm, car l'efficacité sur neige chute. L'indice de vitesse d'un pneu hiver peut être plus bas que celui d'origine : ne jamais dépasser la vitesse du pneu et placer un rappel visible du conducteur. Indice de charge au moins égal à celui d'origine.",
+   "associees": [
+    "pneu_toutes_saisons",
+    "panneaux_hiver"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_hiver_corps();",
+     "mat": "equipement_hiver_pneu",
+     "variante": true
+    },
+    {
+     "call": "eh_hiver_sculpture();",
+     "mat": "equipement_hiver_pneu",
+     "variante": true
+    },
+    {
+     "call": "eh_hiver_coupe();",
+     "mat": "equipement_hiver_coupe",
+     "label": "Ceintures et carcasse, dans la coupe",
+     "variante": true
+    },
+    {
+     "call": "eh_hiver_marque();",
+     "mat": "equipement_hiver_marque",
+     "label": "Marquage du flanc",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "pneu_toutes_saisons",
+   "num": 10,
+   "libelle": "Pneumatique toutes saisons",
+   "vendable": true,
+   "canal": "Rechange indépendante (manufacturiers, grossistes et centres de montage) ; montage, équilibrage et réinitialisation des capteurs de pression en atelier",
+   "sous_familles": [
+    "Toutes saisons 3PMSF",
+    "Toutes saisons renforcé XL",
+    "Toutes saisons utilitaire (marquage C)"
+   ],
+   "precision": "Compromis entre été et hiver : moins de lamelles et des pavés plus fermes qu'un pneu hiver. Il ne vaut équipement hiver que s'il porte le symbole 3PMSF",
+   "qte": "4 (au minimum par paire sur un même essieu)",
+   "position": "Sur les quatre roues",
+   "conseil": "Lire le flanc avant de vendre : avec M+S seul, le client doit garder des chaînes ou des chaussettes à bord en zone de montagne. Limite légale : 1,6 mm ; conseil en hiver : 4 mm au moins. Pour la loi Montagne, les quatre pneus doivent être marqués 3PMSF.",
+   "associees": [
+    "pneu_hiver",
+    "panneaux_hiver"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_saisons_corps();",
+     "mat": "equipement_hiver_pneu",
+     "variante": true
+    },
+    {
+     "call": "eh_saisons_sculpture();",
+     "mat": "equipement_hiver_pneu",
+     "variante": true
+    },
+    {
+     "call": "eh_saisons_coupe();",
+     "mat": "equipement_hiver_coupe",
+     "label": "Ceintures et carcasse, dans la coupe",
+     "variante": true
+    },
+    {
+     "call": "eh_saisons_marque();",
+     "mat": "equipement_hiver_marque",
+     "label": "Marquage du flanc",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "lave_glace",
+   "num": 11,
+   "libelle": "Liquide de lave-glace",
+   "vendable": true,
+   "canal": "Rechange indépendante (grande distribution et distributeurs)",
+   "sous_familles": [
+    "Été (anti-insectes)",
+    "Hiver (antigel, protection indiquée sur l'emballage)",
+    "Concentré ou prêt à l'emploi"
+   ],
+   "precision": "Toutes motorisations. Modèle représenté : bidon translucide de 5 L, prêt à l'emploi pour l'hiver",
+   "qte": "Réservoir de 2 à 5 L",
+   "position": "Réservoir de lave-glace",
+   "conseil": "En hiver, ne pas compléter avec de l'eau : le mélange perd sa protection contre le gel et peut geler gicleurs et pompe.",
+   "associees": [
+    "degivrant",
+    "raclette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_lave_corps();",
+     "mat": "huiles_fluides_translucide",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_liquide();",
+     "mat": "huiles_fluides_l_lave_glace",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_couleur();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_texte();",
+     "mat": "huiles_fluides_encre",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_bague();",
+     "mat": "huiles_fluides_bague",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_opercule();",
+     "mat": "huiles_fluides_opercule",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_bouchon();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "variante": true
+    },
+    {
+     "call": "eh_lave_anse();",
+     "mat": "huiles_fluides_et_lave_glace",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "degivrant",
+   "num": 12,
+   "libelle": "Dégivrant de pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Aérosol",
+    "Pulvérisateur à gâchette",
+    "Dégivrant de serrure"
+   ],
+   "precision": "Liquide à base d'alcool, qui fait fondre le givre sur le vitrage. Modèle représenté : aérosol",
+   "qte": "1 par véhicule",
+   "position": "Pare-brise, vitres et rétroviseurs",
+   "conseil": "Pulvériser, laisser agir, puis racler. Jamais d'eau chaude : le choc thermique peut fendre le pare-brise. Produit inflammable : lire l'étiquette, tenir loin d'une flamme et ne pas pulvériser dans l'habitacle.",
+   "associees": [
+    "grattoir",
+    "lave_glace"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_degivrant_corps();",
+     "mat": "produits_atelier_fer_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_dome();",
+     "mat": "produits_atelier_fer_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_valve();",
+     "mat": "produits_atelier_alu",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_poussoir();",
+     "mat": "produits_atelier_plastique_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_gicleur();",
+     "mat": "produits_atelier_rouge",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_fond();",
+     "mat": "equipement_hiver_etiquette",
+     "variante": true
+    },
+    {
+     "call": "eh_degivrant_clair();",
+     "mat": "equipement_hiver_blanc",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "grattoir",
+   "num": 13,
+   "libelle": "Grattoir à givre",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Simple",
+    "Avec balai à neige",
+    "Avec gant isolant"
+   ],
+   "precision": "Lame en plastique dur pour le givre du vitrage, dents au dos pour la glace épaisse",
+   "qte": "1 par véhicule",
+   "position": "Vitrages extérieurs",
+   "conseil": "Lame plastique propre et sans éclat, tenue inclinée : une lame ébréchée ou du sable rayent le verre. Ne pas gratter les rétroviseurs chauffants ni les capteurs. Dégager tout le vitrage, les feux et le toit avant de partir. Décoller les balais d'essuie-glace avant de les faire marcher.",
+   "associees": [
+    "degivrant",
+    "raclette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_grattoir_manche();",
+     "mat": "equipement_hiver_manche",
+     "variante": true
+    },
+    {
+     "call": "eh_grattoir_lame();",
+     "mat": "equipement_hiver_lame",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "raclette",
+   "num": 14,
+   "libelle": "Raclette à vitre",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Manche court",
+    "Manche télescopique",
+    "Avec éponge"
+   ],
+   "precision": "Lame de caoutchouc souple, pour chasser l'eau, la buée et la neige fondue. Elle ne remplace pas le grattoir sur du givre",
+   "qte": "1 par véhicule",
+   "position": "Vitrages",
+   "conseil": "Essuyer la lame avant usage. Lame durcie ou entaillée : elle laisse des traces, la remplacer.",
+   "associees": [
+    "grattoir",
+    "degivrant"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_raclette_manche();",
+     "mat": "equipement_hiver_manche",
+     "variante": true
+    },
+    {
+     "call": "eh_raclette_bagues();",
+     "mat": "equipement_hiver_gomme",
+     "variante": true
+    },
+    {
+     "call": "eh_raclette_monture();",
+     "mat": "equipement_hiver_gris",
+     "variante": true
+    },
+    {
+     "call": "eh_raclette_lame();",
+     "mat": "equipement_hiver_gomme",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "gants",
+   "num": 15,
+   "libelle": "Gants imperméables pour la pose des chaînes",
+   "vendable": true,
+   "canal": "Rechange indépendante (centres auto et grande distribution)",
+   "sous_familles": [
+    "Caoutchouc ou PVC",
+    "Doublés contre le froid"
+   ],
+   "precision": "Ils gardent les mains sèches et les protègent des maillons. À ranger avec les chaînes, à portée de main",
+   "qte": "1 paire",
+   "position": "Dans la valise des chaînes",
+   "conseil": "Ajouter une lampe frontale, un chiffon et un tapis pour s'agenouiller. Doubler les gants d'une paire en laine ou en polaire par grand froid.",
+   "associees": [
+    "chaine_neige",
+    "etapes_pose"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_gants();",
+     "mat": "equipement_hiver_gant",
+     "variante": true
+    },
+    {
+     "call": "eh_gants_bord();",
+     "mat": "equipement_hiver_elastique",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "panneaux_hiver",
+   "num": 16,
+   "libelle": "Panneaux B26 et B58 : loi Montagne",
+   "vendable": false,
+   "precision": "B58 : entrée d'une zone où l'équipement hiver est obligatoire du 1er novembre au 31 mars. Les communes sont fixées par arrêté préfectoral, dans 34 départements des Alpes, de Corse, du Massif central, du Jura, des Pyrénées et des Vosges. B59 marque la sortie. B26 : route enneigée où l'équipement doit être monté, toute l'année",
+   "position": "Bord de route",
+   "conseil": "Zone B58 : quatre pneus 3PMSF montés, ou des chaînes ou chaussettes à bord pour au moins deux roues motrices. Pneus à clous : dispensés. L'obligation est en vigueur, mais aucune amende propre ne s'applique tant que le décret qui la fixe n'est pas paru. B26 : les pneus 3PMSF sont admis, sauf mention « chaînes à neige obligatoires ». Le non-respect du B26 est une contravention de 2e classe, 150 € au maximum.",
+   "associees": [
+    "pneu_hiver",
+    "chaine_neige",
+    "chaussette"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_signaux_fond();",
+     "mat": "equipement_hiver_panneau",
+     "variante": true
+    },
+    {
+     "call": "eh_signaux_bleu();",
+     "mat": "equipement_hiver_bleu",
+     "variante": true
+    },
+    {
+     "call": "eh_signaux_blanc();",
+     "mat": "equipement_hiver_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_signaux_rouge();",
+     "mat": "equipement_hiver_rouge",
+     "variante": true
+    },
+    {
+     "call": "eh_signaux_noir();",
+     "mat": "equipement_hiver_encre",
+     "variante": true
+    },
+    {
+     "call": "eh_signaux_gris();",
+     "mat": "equipement_hiver_gris",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "etapes_pose",
+   "num": 17,
+   "libelle": "Étapes de pose d'une chaîne",
+   "vendable": false,
+   "precision": "Six étapes : étaler, glisser le câble, le fermer derrière la roue, fermer le crochet extérieur, tendre, puis rouler une centaine de mètres et retendre. La dépose suit l'ordre inverse",
+   "position": "Panneau d'aide à la pose",
+   "conseil": "S'exercer une fois à sec avant l'hiver. Se garer à l'écart, sur un sol plat, frein de stationnement serré et moteur coupé. Jamais sur la bande d'arrêt d'urgence. Porter le gilet rétroréfléchissant. Contrôler que rien ne touche la carrosserie, la suspension ni les freins, et que le bout libre est accroché.",
+   "associees": [
+    "chaine_neige",
+    "gants"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "eh_etapes_fond();",
+     "mat": "equipement_hiver_panneau",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_case();",
+     "mat": "equipement_hiver_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_noir();",
+     "mat": "equipement_hiver_encre",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_rouge();",
+     "mat": "equipement_hiver_rouge",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_bleu();",
+     "mat": "equipement_hiver_bleu",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_clair();",
+     "mat": "equipement_hiver_blanc",
+     "variante": true
+    },
+    {
+     "call": "eh_etapes_gris();",
+     "mat": "equipement_hiver_gris",
+     "variante": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Obligation d'équipement 2026-2027 : https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+  "Réponse ministérielle du 17 février 2026 : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10745",
+  "Réponse ministérielle du 21 mars 2023 : https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE3489.pdf",
+  "Arrêté du 23 juin 2021 (B26, B58, B59) : https://www.fntr.fr/sites/default/files/2021-07/Arrete-relatif-modification-signalisation-routiere-230621.pdf",
+  "Dépliant de la sécurité routière : https://www.lozere.gouv.fr/content/download/27192/194906/file/depliant_equipementshivernaux.pdf.pdf",
+  "Figures de pose et de dépose d'une chaîne à câble (pages 1 à 4) : https://www.roofbox.co.uk/fitting/TUCB_fitting.pdf",
+  "NF EN 16662-1 : https://www.boutique.afnor.org/fr-fr/norme/nf-en-166621/vehicules-routiers-dispositifs-dadherence-supplementaires-pour-pneumatiques-de-v/fa190915/85745",
+  "ÖNORM V 5117 : https://austrian-standards.at/en/shop/onorm-v-5117-2021-05-01~p2575564"
+ ]
+}

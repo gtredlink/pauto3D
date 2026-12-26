@@ -1,0 +1,1397 @@
+{
+ "id": "attelage",
+ "titre": "Attelage de remorque",
+ "scad": "attelage.scad",
+ "camera": [
+  -0.666,
+  0.746,
+  0.43
+ ],
+ "materiaux": {
+  "attelage_noir": {
+   "color": [
+    0.15,
+    0.165,
+    0.19
+   ],
+   "metalness": 0.5,
+   "roughness": 0.38
+  },
+  "attelage_ferrure": {
+   "color": [
+    0.3,
+    0.33,
+    0.37
+   ],
+   "metalness": 0.55,
+   "roughness": 0.42
+  },
+  "attelage_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 0.9,
+   "roughness": 0.32
+  },
+  "attelage_boule": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 1,
+   "roughness": 0.17
+  },
+  "attelage_molette": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_vert": {
+   "color": [
+    0.1,
+    0.62,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "attelage_rouge": {
+   "color": [
+    0.8,
+    0.07,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "attelage_plaque": {
+   "color": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "metalness": 0.25,
+   "roughness": 0.4
+  },
+  "attelage_encre": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "attelage_plastique": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_laiton": {
+   "color": [
+    0.84,
+    0.66,
+    0.3
+   ],
+   "metalness": 1,
+   "roughness": 0.28
+  },
+  "attelage_module": {
+   "color": [
+    0.1,
+    0.12,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fiche": {
+   "color": [
+    0.72,
+    0.73,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fusible": {
+   "color": [
+    0.95,
+    0.8,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "attelage_range": {
+   "color": [
+    0.95,
+    0.5,
+    0.1
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.4
+  },
+  "attelage_blanc": {
+   "color": [
+    0.93,
+    0.93,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "attelage_fil_jaune": {
+   "color": [
+    0.97,
+    0.85,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_bleu": {
+   "color": [
+    0.05,
+    0.3,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_vert": {
+   "color": [
+    0.1,
+    0.55,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_marron": {
+   "color": [
+    0.38,
+    0.2,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "attelage_fil_rouge": {
+   "color": [
+    0.82,
+    0.1,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_noir": {
+   "color": [
+    0.02,
+    0.02,
+    0.022
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_rose": {
+   "color": [
+    0.95,
+    0.55,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_orange": {
+   "color": [
+    0.95,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_fil_gris": {
+   "color": [
+    0.5,
+    0.52,
+    0.54
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "attelage_disque": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "attelage_panneau": {
+   "color": [
+    0.17,
+    0.19,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "attelage_c_tole": {
+   "color": [
+    0.6,
+    0.64,
+    0.7
+   ],
+   "metalness": 0.2,
+   "roughness": 0.5,
+   "opacity": 0.22
+  },
+  "attelage_c_peau": {
+   "color": [
+    0.62,
+    0.68,
+    0.78
+   ],
+   "metalness": 0.2,
+   "roughness": 0.3,
+   "opacity": 0.2
+  },
+  "attelage_c_longeron": {
+   "color": [
+    0.55,
+    0.6,
+    0.68
+   ],
+   "metalness": 0.3,
+   "roughness": 0.45,
+   "opacity": 0.34
+  },
+  "attelage_c_pneu": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.9,
+   "opacity": 0.3
+  },
+  "attelage_c_feu": {
+   "color": [
+    0.8,
+    0.12,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.4
+  },
+  "attelage_c_plaque": {
+   "color": [
+    0.93,
+    0.93,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.5,
+   "opacity": 0.75
+  }
+ },
+ "pieces": [
+  {
+   "id": "traverse_attelage",
+   "num": 1,
+   "libelle": "Traverse d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; vendue en attelage complet, propre au véhicule",
+   "sous_familles": [
+    "Attelage à rotule fixe (col de cygne)",
+    "Attelage à rotule démontable sans outil",
+    "Attelage à rotule escamotable",
+    "Avec ou sans découpe du pare-chocs"
+   ],
+   "precision": "Poutre qui transmet l'effort de la remorque à la caisse. L'attelage est homologué selon le règlement R55. Sa plaque porte le numéro d'homologation, la classe, la valeur D et la charge verticale S. La valeur D (en kN) se calcule : 9,81 × T × R ÷ (T + R), avec T la masse maximale de la voiture et R celle de la remorque, en tonnes. Exemple : 1,9 t et 1,5 t donnent 8,2 kN ; la plaque doit indiquer au moins cette valeur. Modèle représenté : D 10,5 kN, S 80 kg",
+   "qte": "1",
+   "position": "À l'arrière, entre les bouts de longerons, derrière le pare-chocs",
+   "conseil": "Choisir l'attelage d'après le véhicule exact. Le poids tractable se lit sur le certificat d'immatriculation : en général F.3 moins F.2. Sans valeur en F.3, la voiture n'est pas homologuée pour tracter. La plus petite limite commande : voiture, attelage ou remorque. Ne jamais percer, souder ni modifier l'attelage : l'homologation tombe. Garder la notice de montage avec les papiers. Remplacer une traverse tordue ou fissurée ; traiter tout début de rouille.",
+   "associees": [
+    "ferrures",
+    "boulonnerie",
+    "rotule_demontable",
+    "attache_cable"
+   ],
+   "explode": [
+    -520,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_traverse();",
+     "mat": "attelage_noir",
+     "label": "Traverse et tube de logement"
+    },
+    {
+     "call": "at_plaque();",
+     "mat": "attelage_plaque",
+     "label": "Plaque de l'attelage : homologation, D et S",
+     "explode": [
+      -620,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "at_plaque_texte();",
+     "mat": "attelage_encre",
+     "label": "Plaque de l'attelage : homologation, D et S",
+     "explode": [
+      -620,
+      0,
+      0
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Attelage permis seulement si le constructeur l'autorise pour ce modèle : toutes les voitures électriques ne sont pas homologuées pour tracter. Lire le certificat d'immatriculation (en général F.3 moins F.2 ; sans valeur en F.3, la voiture n'est pas homologuée pour tracter) et la notice d'utilisation. Vérifier si l'autorisation vaut pour une remorque ou seulement pour un porte-vélos. L'autonomie baisse nettement avec une remorque. Ne pas percer près de la batterie de traction ni de ses câbles orange. La plus petite limite commande : voiture, attelage ou remorque. Ne jamais percer, souder ni modifier l'attelage : l'homologation tombe."
+    },
+    "hybride": {
+     "conseil": "Attelage permis seulement si le constructeur l'autorise pour cette version : le poids tractable d'un hybride peut différer de celui du même modèle essence ou diesel. Lire le certificat d'immatriculation : en général F.3 moins F.2. Sans valeur en F.3, la voiture n'est pas homologuée pour tracter. Batterie ou câbles orange proches de la zone de pose : suivre la méthode du constructeur avant de percer. La plus petite limite commande : voiture, attelage ou remorque. Ne jamais percer, souder ni modifier l'attelage : l'homologation tombe."
+    }
+   }
+  },
+  {
+   "id": "ferrures",
+   "num": 2,
+   "libelle": "Ferrures latérales d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; livrées avec l'attelage",
+   "sous_familles": [
+    "Glissées dans les longerons",
+    "Plaquées contre les longerons ou sous le plancher",
+    "Côté gauche et côté droit"
+   ],
+   "precision": "Bras d'acier qui répartissent l'effort dans les longerons. Modèle représenté : profil en U glissé dans le longeron, bride de 8 mm prise entre la caisse et la traverse",
+   "qte": "2 (gauche et droite)",
+   "position": "Dans les longerons arrière",
+   "conseil": "Ordre de pose : déposer le pare-chocs et sa poutre de choc, glisser les ferrures, présenter la traverse, puis poser toutes les vis à la main. Enlever mastic, cire et protection de soubassement sous les surfaces d'appui. Percer seulement là où la notice le demande, ébavurer et protéger le trou contre la rouille. Longeron corrodé ou déformé : pas de pose avant réparation.",
+   "associees": [
+    "traverse_attelage",
+    "boulonnerie"
+   ],
+   "explode": [
+    -400,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_ferrures();",
+     "mat": "attelage_ferrure",
+     "label": "Ferrures gauche et droite"
+    }
+   ]
+  },
+  {
+   "id": "boulonnerie",
+   "num": 3,
+   "libelle": "Boulonnerie d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; kit de fixation propre à l'attelage",
+   "sous_familles": [
+    "Vis de classe 8.8",
+    "Vis de classe 10.9",
+    "Écrous, rondelles et plaquettes",
+    "Kit de fixation complet"
+   ],
+   "precision": "Vis à haute résistance, livrées avec l'attelage ; la classe est marquée sur la tête. Modèle représenté : 8 vis M12 en bout de longeron et 4 vis M10 par-dessous",
+   "qte": "1 kit",
+   "position": "Platines de la traverse et dessous des longerons",
+   "conseil": "Tout approcher à la main, aligner l'attelage, puis serrer à la clé dynamométrique. Le couple est celui de la notice : pour une vis M12 de classe 8.8, il va de 65 à 100 N·m selon le fabricant. Resserrer au même couple après environ 1 000 km. Ne jamais remplacer une vis par une classe inférieure ; vis ou écrou marqué : remplacer.",
+   "associees": [
+    "traverse_attelage",
+    "ferrures"
+   ],
+   "explode": [
+    -660,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_vis_platines();",
+     "mat": "attelage_zingue",
+     "label": "Vis et rondelles des platines"
+    },
+    {
+     "call": "at_rond_platines();",
+     "mat": "attelage_zingue",
+     "label": "Vis et rondelles des platines",
+     "explode": [
+      -625,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "at_ecrous();",
+     "mat": "attelage_zingue",
+     "label": "Écrous, côté caisse",
+     "explode": [
+      85,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "at_vis_longerons();",
+     "mat": "attelage_zingue",
+     "label": "Vis sous longerons",
+     "explode": [
+      0,
+      0,
+      -150
+     ]
+    },
+    {
+     "call": "at_rond_longerons();",
+     "mat": "attelage_zingue",
+     "label": "Vis sous longerons",
+     "explode": [
+      0,
+      0,
+      -115
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rotule_demontable",
+   "num": 4,
+   "libelle": "Rotule d'attelage démontable sans outil",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; référence liée au tube de logement",
+   "sous_familles": [
+    "Verticale, par-dessous",
+    "Horizontale ou oblique",
+    "Obturateur de logement",
+    "Clé de verrou (selon numéro)"
+   ],
+   "precision": "Boule de 50 mm sur un bras qui se verrouille à la main dans la traverse. Une molette libère les billes de verrouillage, une serrure à clé la bloque. Le centre de la boule doit être entre 350 et 420 mm du sol, voiture chargée",
+   "qte": "1",
+   "position": "Sous le pare-chocs, au milieu",
+   "conseil": "Avant de tracter : repères verts en face, molette plaquée, serrure fermée, clé retirée, aucun jeu en secouant la rotule. Une clé qui ne sort pas signale un mauvais verrouillage. Démonter la rotule quand elle ne sert pas : c'est obligatoire si elle masque la plaque d'immatriculation. Poser alors l'obturateur. Garder logement et mécanisme propres, graissés sans résine ; graphite dans la serrure ; pas de jet à haute pression. Mécanisme usé : échange, pas de réparation.",
+   "associees": [
+    "traverse_attelage",
+    "cache_boule",
+    "rotule_fixe",
+    "rotule_escamotable"
+   ],
+   "explode": [
+    -520,
+    0,
+    -230
+   ],
+   "geo": [
+    {
+     "call": "at_demontable_cou();",
+     "mat": "attelage_noir",
+     "label": "Rotule à verrouillage par billes"
+    },
+    {
+     "call": "at_boule();",
+     "mat": "attelage_boule",
+     "label": "Rotule à verrouillage par billes"
+    },
+    {
+     "call": "at_molette();",
+     "mat": "attelage_molette",
+     "label": "Molette, serrure et clé",
+     "explode": [
+      -520,
+      75,
+      -230
+     ]
+    },
+    {
+     "call": "at_reperes(true);",
+     "mat": "attelage_vert",
+     "label": "Molette, serrure et clé",
+     "explode": [
+      -520,
+      75,
+      -230
+     ]
+    },
+    {
+     "call": "at_reperes(false);",
+     "mat": "attelage_rouge",
+     "label": "Molette, serrure et clé",
+     "explode": [
+      -520,
+      75,
+      -230
+     ]
+    },
+    {
+     "call": "at_cle();",
+     "mat": "acier",
+     "label": "Molette, serrure et clé",
+     "explode": [
+      -520,
+      75,
+      -230
+     ]
+    },
+    {
+     "call": "at_cle2();",
+     "mat": "acier",
+     "label": "Molette, serrure et clé",
+     "explode": [
+      -520,
+      120,
+      -230
+     ]
+    },
+    {
+     "call": "at_obturateur();",
+     "mat": "attelage_plastique",
+     "label": "Obturateur, quand la rotule est rangée",
+     "explode": [
+      -520,
+      -190,
+      -110
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "rotule_fixe",
+   "num": 5,
+   "libelle": "Rotule d'attelage fixe",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; vissée ou d'une pièce avec la traverse",
+   "sous_familles": [
+    "Col de cygne (bras courbe d'une pièce)",
+    "Boule à bride, 2 ou 4 trous",
+    "Boule vissée sur une ferrure"
+   ],
+   "precision": "Boule de 50 mm toujours en place. Simple et moins chère, elle reste visible et dépasse du pare-chocs. Modèle représenté : col de cygne tenu par 2 vis",
+   "qte": "1",
+   "position": "Au milieu de la traverse",
+   "conseil": "Mesurer la boule au pied à coulisse en plusieurs points : à 49 mm ou moins, elle est usée, remplacer la rotule. Avec un stabilisateur à garnitures, la limite est plus stricte : 49,6 mm. Elle doit être graissée légèrement avec une tête de remorque ordinaire, mais propre et sans graisse avec un stabilisateur à garnitures. Une boule fixe ne doit pas masquer la plaque d'immatriculation : sinon, choisir une rotule démontable ou escamotable. Prévoir un réglage de l'aide au stationnement, qui peut détecter la boule.",
+   "associees": [
+    "traverse_attelage",
+    "rotule_demontable",
+    "cache_boule"
+   ],
+   "explode": [
+    42,
+    734,
+    -430
+   ],
+   "geo": [
+    {
+     "call": "at_fixe_support();",
+     "mat": "attelage_ferrure",
+     "label": "Variante : col de cygne fixe, boulonné",
+     "variante": true
+    },
+    {
+     "call": "at_fixe_cou();",
+     "mat": "attelage_noir",
+     "label": "Variante : col de cygne fixe, boulonné",
+     "variante": true
+    },
+    {
+     "call": "at_boule();",
+     "mat": "attelage_boule",
+     "label": "Variante : col de cygne fixe, boulonné",
+     "variante": true
+    },
+    {
+     "call": "at_fixe_vis();",
+     "mat": "attelage_zingue",
+     "label": "Variante : col de cygne fixe, boulonné",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "rotule_escamotable",
+   "num": 6,
+   "libelle": "Rotule d'attelage escamotable",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante (fabricants d'attelages) pour une partie du parc",
+   "sous_familles": [
+    "À déverrouillage manuel (poignée ou câble)",
+    "À déverrouillage électrique",
+    "À rotation électrique"
+   ],
+   "precision": "Boule de 50 mm sur un bras pivotant : il se range derrière le pare-chocs sans être démonté. Position rangée montrée en orange",
+   "qte": "1",
+   "position": "Sous la traverse, derrière le pare-chocs",
+   "conseil": "Avant de tracter : bras enclenché, témoin éteint ou repère vert selon le modèle, aucun jeu à la main. Suivre la notice pour le geste de verrouillage. Bras qui ne se verrouille pas : nettoyer, contrôler le câble ou le moteur, lire les défauts. Ne pas utiliser l'attelage tant que le défaut demeure.",
+   "associees": [
+    "traverse_attelage",
+    "rotule_demontable"
+   ],
+   "explode": [
+    270,
+    960,
+    -430
+   ],
+   "geo": [
+    {
+     "call": "at_esc_support();",
+     "mat": "attelage_ferrure",
+     "label": "Variante : rotule escamotable",
+     "variante": true
+    },
+    {
+     "call": "at_esc_cou();",
+     "mat": "attelage_noir",
+     "label": "Variante : rotule escamotable",
+     "variante": true
+    },
+    {
+     "call": "at_boule();",
+     "mat": "attelage_boule",
+     "label": "Variante : rotule escamotable",
+     "variante": true
+    },
+    {
+     "call": "at_esc_range();",
+     "mat": "attelage_range",
+     "label": "Variante : rotule escamotable",
+     "variante": true
+    },
+    {
+     "call": "at_esc_poignee();",
+     "mat": "attelage_molette",
+     "label": "Variante : rotule escamotable",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "cache_boule",
+   "num": 7,
+   "libelle": "Cache-boule d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoires d'attelage)",
+   "sous_familles": [
+    "Caoutchouc ou plastique souple",
+    "Avec cordon",
+    "Chromé ou de couleur"
+   ],
+   "precision": "Capuchon pour boule de 50 mm. Il protège la boule de la rouille et les vêtements de la graisse",
+   "qte": "1",
+   "position": "Sur la boule, hors remorquage",
+   "conseil": "L'ôter avant d'atteler, le remettre après. Fendu, il garde l'eau et la boule rouille : le remplacer. Vérifier la boule en même temps : surface lisse, sans arrachement, diamètre supérieur à 49 mm.",
+   "associees": [
+    "rotule_demontable",
+    "rotule_fixe"
+   ],
+   "explode": [
+    -520,
+    0,
+    -120
+   ],
+   "geo": [
+    {
+     "call": "at_cache_boule();",
+     "mat": "caoutchouc",
+     "label": "Cache-boule"
+    }
+   ]
+  },
+  {
+   "id": "attache_cable",
+   "num": 8,
+   "libelle": "Attache de câble de rupture",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; œillet compris dans l'attelage",
+   "sous_familles": [
+    "Œillet de la traverse",
+    "Collier à œillet pour attelage ancien",
+    "Câble de rupture (côté remorque)"
+   ],
+   "precision": "Œillet de l'attelage où l'on accroche le câble de rupture. Si une remorque freinée se détache, le câble tire son frein à main, puis casse. Le câble rouge et son mousqueton font partie de la remorque",
+   "qte": "1",
+   "position": "À côté du logement de la rotule",
+   "conseil": "Passer le câble dans l'œillet et refermer le mousqueton sur le câble. Accrochage direct à l'œillet : seulement avec un mousqueton prévu pour cela. Avec une rotule démontable, suivre la notice de l'attelage. Laisser assez de longueur pour les virages, sans que le câble traîne au sol. Remplacer un câble effiloché ou un mousqueton déformé. Permis : le B suffit pour une remorque de 750 kg de PTAC au plus, ou plus lourde si la somme des PTAC ne dépasse pas 3 500 kg. De 3 500 à 4 250 kg : B avec mention 96, formation de 7 heures. Au-delà de 4 250 kg : permis BE. Remorque de plus de 500 kg de PTAC : certificat d'immatriculation et plaque propres. Jusqu'à 500 kg : plaque au numéro de la voiture.",
+   "associees": [
+    "traverse_attelage"
+   ],
+   "explode": [
+    -520,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_oeillet();",
+     "mat": "attelage_noir",
+     "label": "Œillet de l'attelage"
+    },
+    {
+     "call": "at_cable_rupture();",
+     "mat": "attelage_rouge",
+     "label": "Câble de rupture accroché",
+     "variante": true
+    },
+    {
+     "call": "at_cable_mousqueton();",
+     "mat": "acier",
+     "label": "Câble de rupture accroché",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "prise_attelage",
+   "num": 9,
+   "libelle": "Prise d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers)",
+   "sous_familles": [
+    "13 broches (ISO 11446)",
+    "7 broches (ISO 1724)",
+    "Avec contact de coupure de l'antibrouillard",
+    "Joint et capuchon d'étanchéité"
+   ],
+   "precision": "Prise 12 V qui alimente les feux de la remorque. La 7 broches porte clignotants, position, stop et antibrouillard. La 13 broches ajoute le feu de recul, un plus permanent et un plus après contact. Le panneau donne le numéro et la fonction de chaque contact, avec la couleur de fil courante",
+   "qte": "1",
+   "position": "Sur son support, près de la rotule",
+   "conseil": "Feu de remorque faible ou qui en allume un autre : contrôler d'abord la masse, contact 3. Rechercher eau, vert-de-gris et contacts enfoncés. Contrôler chaque fonction avec un boîtier d'essai ou une remorque, pas avec le seul tableau de bord. Repérer les fils par le numéro du contact : la couleur peut changer. Joint en place, volet qui ferme bien.",
+   "associees": [
+    "support_prise",
+    "faisceau_attelage",
+    "adaptateur_prise"
+   ],
+   "explode": [
+    -630,
+    150,
+    -110
+   ],
+   "geo": [
+    {
+     "call": "at_prise_pos() at_prise_corps(13);",
+     "mat": "attelage_plastique",
+     "label": "Prise 13 broches"
+    },
+    {
+     "call": "at_prise_pos() at_prise_contacts(13);",
+     "mat": "attelage_laiton",
+     "label": "Prise 13 broches"
+    },
+    {
+     "call": "at_prise_pos() at_prise_volet(0);",
+     "mat": "attelage_plastique",
+     "label": "Prise 13 broches"
+    },
+    {
+     "call": "at_prise_pos() at_prise_axe();",
+     "mat": "acier",
+     "label": "Prise 13 broches"
+    },
+    {
+     "call": "at_prise_pos() at_prise_vis();",
+     "mat": "attelage_zingue",
+     "label": "Vis de la prise (3)",
+     "explode": [
+      -710,
+      150,
+      -110
+     ]
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) translate([-20,-165,-203]) at_prise_pos() at_prise_corps(7);",
+     "mat": "attelage_plastique",
+     "label": "Variante : prise 7 broches (agrandie)",
+     "explode": [
+      -70,
+      326,
+      -223
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) translate([-20,-165,-203]) at_prise_pos() at_prise_contacts(7);",
+     "mat": "attelage_laiton",
+     "label": "Variante : prise 7 broches (agrandie)",
+     "explode": [
+      -70,
+      326,
+      -223
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) translate([-20,-165,-203]) at_prise_pos() at_prise_volet(110);",
+     "mat": "attelage_plastique",
+     "label": "Variante : prise 7 broches (agrandie)",
+     "explode": [
+      -70,
+      326,
+      -223
+     ],
+     "variante": true
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) translate([-20,-165,-203]) at_prise_pos() at_prise_axe();",
+     "mat": "acier",
+     "label": "Variante : prise 7 broches (agrandie)",
+     "explode": [
+      -70,
+      326,
+      -223
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_fond();",
+     "mat": "attelage_panneau",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_prises();",
+     "mat": "attelage_disque",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"j\");",
+     "mat": "attelage_fil_jaune",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"b\");",
+     "mat": "attelage_fil_bleu",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"w\");",
+     "mat": "attelage_blanc",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"v\");",
+     "mat": "attelage_fil_vert",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"m\");",
+     "mat": "attelage_fil_marron",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"r\");",
+     "mat": "attelage_fil_rouge",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"n\");",
+     "mat": "attelage_fil_noir",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"p\");",
+     "mat": "attelage_fil_rose",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"o\");",
+     "mat": "attelage_fil_orange",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"g\");",
+     "mat": "attelage_fil_gris",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_contacts(\"x\");",
+     "mat": "attelage_panneau",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_chiffres(true);",
+     "mat": "attelage_encre",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_chiffres(false);",
+     "mat": "attelage_blanc",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    },
+    {
+     "call": "at_pan_textes();",
+     "mat": "attelage_blanc",
+     "label": "Brochage des prises 7 et 13 broches",
+     "explode": [
+      -960,
+      -700,
+      520
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "support_prise",
+   "num": 10,
+   "libelle": "Support de prise d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (fabricants d'attelages) ou réseau constructeur ; souvent livré avec l'attelage",
+   "sous_familles": [
+    "Fixe",
+    "Pivotant (se range derrière le pare-chocs)",
+    "Platine universelle"
+   ],
+   "precision": "Tôle qui tient la prise à portée de la remorque, sans dépasser sous la voiture",
+   "qte": "1",
+   "position": "Vissé sous la traverse",
+   "conseil": "Support plié ou bas : la prise frotte au sol et s'arrache. Le redresser ou le remplacer. Laisser du mou au faisceau si le support pivote. Après la pose, vérifier que la fiche entre et que le volet s'ouvre sans toucher le pare-chocs.",
+   "associees": [
+    "prise_attelage",
+    "traverse_attelage"
+   ],
+   "explode": [
+    -520,
+    150,
+    -110
+   ],
+   "geo": [
+    {
+     "call": "at_support();",
+     "mat": "attelage_zingue",
+     "label": "Support de prise"
+    },
+    {
+     "call": "at_support_vis();",
+     "mat": "attelage_zingue",
+     "label": "Vis du support",
+     "explode": [
+      -520,
+      150,
+      -150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faisceau_attelage",
+   "num": 11,
+   "libelle": "Faisceau d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Spécifique au véhicule, avec module",
+    "Universel, avec module",
+    "7 broches",
+    "13 broches",
+    "Complément d'alimentation permanente"
+   ],
+   "precision": "Câblage entre la prise, le module et la voiture. Le faisceau spécifique se branche sur les fiches d'origine",
+   "qte": "1",
+   "position": "De la prise au coffre, puis aux feux et à l'alimentation",
+   "conseil": "Le montrer au client avec l'attelage : il est souvent vendu à part. Débrancher la batterie 12 V avant de poser, selon la méthode du constructeur. Fixer le faisceau loin de l'échappement et des arêtes. Ne pas repiquer sur les fils de feux d'une voiture multiplexée : le calculateur peut signaler un défaut ou être endommagé. Fusible du calibre prévu par la notice.",
+   "associees": [
+    "module_attelage",
+    "prise_attelage",
+    "passe_fil"
+   ],
+   "explode": [
+    -60,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "at_faisceau();",
+     "mat": "caoutchouc",
+     "label": "Faisceau et capuchon de prise"
+    },
+    {
+     "call": "at_faisceau_prise();",
+     "mat": "caoutchouc",
+     "label": "Faisceau et capuchon de prise"
+    },
+    {
+     "call": "at_faisceau_vehicule();",
+     "mat": "caoutchouc",
+     "label": "Branchements du véhicule et fusible"
+    },
+    {
+     "call": "at_faisceau_fiches();",
+     "mat": "attelage_fiche",
+     "label": "Branchements du véhicule et fusible"
+    },
+    {
+     "call": "at_faisceau_fusible();",
+     "mat": "attelage_fusible",
+     "label": "Branchements du véhicule et fusible"
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Le montrer au client avec l'attelage : il est souvent vendu à part. Débrancher la batterie 12 V avant de poser, selon la méthode du constructeur. Fixer le faisceau loin des arêtes et des câbles orange. Ne pas repiquer sur les fils de feux d'une voiture multiplexée : le calculateur peut signaler un défaut ou être endommagé. Fusible du calibre prévu par la notice."
+    }
+   }
+  },
+  {
+   "id": "module_attelage",
+   "num": 12,
+   "libelle": "Module électronique d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (avec le faisceau) ou réseau constructeur ; codage selon le véhicule",
+   "sous_familles": [
+    "Module universel",
+    "Module spécifique relié au réseau de bord",
+    "Livré avec le faisceau"
+   ],
+   "precision": "Boîtier qui lit les commandes de feux et alimente ceux de la remorque sans charger le circuit d'origine. Il signale aussi la remorque aux autres calculateurs",
+   "qte": "1",
+   "position": "Dans le coffre, derrière une garniture",
+   "conseil": "Après la pose, coder l'attelage si le constructeur le demande : certaines voitures n'alimentent pas les feux de remorque avant ce codage. Il peut activer la stabilité de remorque, couper les radars de recul et éteindre l'antibrouillard de la voiture au profit de celui de la remorque. Sans mise à jour du véhicule, l'aide à la stabilité de la remorque peut rester absente. Essayer toutes les fonctions remorque attelée, puis lire les défauts. Module noyé ou chaud : chercher l'eau et le court-circuit avant de le remplacer.",
+   "associees": [
+    "faisceau_attelage",
+    "prise_attelage"
+   ],
+   "explode": [
+    -60,
+    0,
+    410
+   ],
+   "geo": [
+    {
+     "call": "at_module();",
+     "mat": "attelage_module",
+     "label": "Module d'attelage"
+    },
+    {
+     "call": "at_module_vis();",
+     "mat": "attelage_zingue",
+     "label": "Vis du module",
+     "explode": [
+      -60,
+      0,
+      465
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adaptateur_prise",
+   "num": 13,
+   "libelle": "Adaptateur de prise d'attelage, 13 vers 7 broches",
+   "vendable": true,
+   "canal": "Rechange indépendante (accessoires d'attelage)",
+   "sous_familles": [
+    "Voiture 13 broches, remorque 7 broches",
+    "Voiture 7 broches, remorque 13 broches",
+    "Monobloc ou à câble court"
+   ],
+   "precision": "Relie une remorque à fiche 7 broches à une voiture à prise 13 broches. Le feu de recul et les alimentations ne passent pas",
+   "qte": "1",
+   "position": "Entre la prise de la voiture et la fiche de la remorque",
+   "conseil": "Le retirer dès que la remorque est dételée : il prend l'eau et peut faire croire à la voiture qu'une remorque est attelée. Avant de l'acheter, compter les broches des deux côtés. Contacts oxydés ou verrou cassé : remplacer.",
+   "associees": [
+    "prise_attelage"
+   ],
+   "explode": [
+    -261,
+    540,
+    -263
+   ],
+   "geo": [
+    {
+     "call": "translate([20,165,203]) scale(1.7) rotate([0,90,0]) rotate([0,0,90]) at_adapt_corps();",
+     "mat": "attelage_plastique",
+     "label": "Adaptateur 13 vers 7 broches (agrandi)",
+     "variante": true
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) rotate([0,90,0]) rotate([0,0,90]) at_adapt_contacts();",
+     "mat": "attelage_laiton",
+     "label": "Adaptateur 13 vers 7 broches (agrandi)",
+     "variante": true
+    },
+    {
+     "call": "translate([20,165,203]) scale(1.7) rotate([0,90,0]) rotate([0,0,90]) at_adapt_volet();",
+     "mat": "attelage_plastique",
+     "label": "Adaptateur 13 vers 7 broches (agrandi)",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "passe_fil",
+   "num": 14,
+   "libelle": "Passe-fil de faisceau d'attelage",
+   "vendable": true,
+   "canal": "Rechange indépendante (avec le faisceau) ou réseau constructeur",
+   "sous_familles": [
+    "Livré avec le faisceau",
+    "Passe-fil d'origine à percer",
+    "Passe-fil fendu"
+   ],
+   "precision": "Joint de caoutchouc qui rend étanche le passage du faisceau et l'écarte de la tôle",
+   "qte": "1",
+   "position": "Panneau arrière, à l'entrée du coffre",
+   "conseil": "Ébavurer et peindre le trou avant de poser le joint. Lèvre bien assise des deux côtés de la tôle, boucle du faisceau vers le bas pour que l'eau goutte dehors. Coffre humide après une pose d'attelage : regarder d'abord ce joint, puis les obturateurs déposés.",
+   "associees": [
+    "faisceau_attelage"
+   ],
+   "explode": [
+    -60,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "at_passe_fil();",
+     "mat": "caoutchouc",
+     "label": "Passe-fil"
+    }
+   ]
+  },
+  {
+   "id": "contexte_caisse",
+   "num": 101,
+   "libelle": "Longerons et bas de caisse",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_c_longerons();",
+     "mat": "attelage_c_longeron"
+    },
+    {
+     "call": "at_c_panneau();",
+     "mat": "attelage_c_tole"
+    },
+    {
+     "call": "at_c_plancher();",
+     "mat": "attelage_c_tole"
+    }
+   ]
+  },
+  {
+   "id": "contexte_parechocs",
+   "num": 102,
+   "libelle": "Pare-chocs arrière",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    -1680,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_c_parechocs();",
+     "mat": "attelage_c_peau"
+    }
+   ]
+  },
+  {
+   "id": "contexte_hayon",
+   "num": 103,
+   "libelle": "Bas de hayon, plaque et feux",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_c_hayon();",
+     "mat": "attelage_c_peau"
+    },
+    {
+     "call": "at_c_feux();",
+     "mat": "attelage_c_feu"
+    },
+    {
+     "call": "at_c_plaque();",
+     "mat": "attelage_c_plaque"
+    },
+    {
+     "call": "at_c_plaque_texte();",
+     "mat": "attelage_encre"
+    }
+   ]
+  },
+  {
+   "id": "contexte_roues",
+   "num": 104,
+   "libelle": "Roues arrière",
+   "vendable": false,
+   "contexte": true,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "at_c_pneus();",
+     "mat": "attelage_c_pneu"
+    },
+    {
+     "call": "at_c_jantes();",
+     "mat": "attelage_c_tole"
+    },
+    {
+     "call": "at_c_essieu();",
+     "mat": "attelage_c_tole"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://treaties.un.org/doc/Publication/CN/2001/CN.176.2001-Eng.pdf",
+  "https://www.westfalia-automotive.com/fileadmin/pdf/ahv/314-opel/a314257691111%20ab%2012.02.08%20war-101.pdf",
+  "https://assets.volkswagen.com/is/content/cso/0acffa653f32f15bda15a8bd60d8cba3_20240609165348021pdf",
+  "https://www.westfalia-automotive.com/fileadmin/pdf/SIARR/303329600001%20=%201432.pdf",
+  "https://www.manualslib.com/manual/1939346/Brink-3615.html?page=5",
+  "https://tow-trust.co.uk/content/201/PageBuilderImage/Towbar%20Service%20Guide%20%26%20Schedule.pdf",
+  "https://westfalia-automotive.com/de/en/service-and-support/glossary/glossary-towbars",
+  "https://www.erich-jaeger.com/en/products/standards/iso-11446/iso-11446-scope-and-application",
+  "https://www.erich-jaeger.com/en/products/standards/iso-1724-type-n/iso-1724-type-n-scope-and-application",
+  "https://cdn.shopify.com/s/files/1/0274/4103/7384/files/PE08413MU_C5_3008_5008_Grandland_web.pdf",
+  "https://rightconnections.co.uk/wp-content/uploads/2024/12/VW28713M-VW-ID3-ID4-ID5-SKODA-Enyaq-iV-Elroq-web.pdf",
+  "https://www.maif.fr/conseils-prevention/la-route/reglementation/remorques",
+  "https://www.actiroute.com/guide-actiroute/conseils-pratiques/poids-tractable-d-une-voiture/",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F2827",
+  "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE13486.pdf",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F21112",
+  "https://content.preventionbtp.fr/pdf/droit_de_la_prevention/article-r317-8-du-code-de-la-route-plaques-et-inscriptions.pdf",
+  "https://topix.landrover.jlrext.com/topix/service/procedure/432098/PDF/ad571cd9-6b71-43e3-8bc3-2213616fbe59/fr_FR?page=1",
+  "https://www.polestar.com/fr-ca/manual/polestar-2/2024/article/9ff9351803d7292cc0a8015169e9989b/",
+  "https://www.polestar.com/fr-ca/manual/polestar-2/2024/article/3a13072603bca0d3c0a801516b3233ec/",
+  "https://cdn.shopify.com/s/files/1/0274/4103/7384/files/1467206897AKS3004HandbookWhiteDigital.pdf",
+  "https://www.manualslib.com/manual/1657466/Al-Ko-Aks3004.html",
+  "https://westfalia-automotive.com/en/service-and-support/towbars/how-is-a-trailer-safety-cable-correctly-attached-to-the-towbar",
+  "https://www.caravanclub.co.uk/advice-and-training/technical-advice/breakaway-cables/",
+  "https://service.tesla.com/docs/Public/diy/modely/fr_fr/GUID-53C87689-A094-453A-87DC-50CCE1DAD010.html",
+  "https://ownersmanual.hyundai.com/full_webhelp/NE1a/2025/en_US/id5d08700f556.html"
+ ]
+}
