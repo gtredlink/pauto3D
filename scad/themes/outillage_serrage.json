@@ -324,7 +324,7 @@
    "precision": "Prévient par un clic et une petite secousse quand le couple réglé est atteint. Modèle représenté : carré 1/2 pouce, 40 à 200 N·m, environ 490 mm. Pour régler : déverrouiller le bouton rouge, tourner la poignée jusqu'à la graduation du tube, compléter avec la bague graduée, reverrouiller. Tolérance de la norme ISO 6789 : ± 4 % au-dessus de 10 N·m, ± 6 % jusqu'à 10 N·m",
    "qte": "1 petite et 1 moyenne par atelier au minimum",
    "position": "Dans son coffret, à plat, ressort détendu",
-   "conseil": "Tirer lentement, main au milieu de la poignée, et s'arrêter au premier clic : un deuxième clic serre plus que prévu. Choisir une clé dont la plage encadre le couple demandé, sans travailler tout en bas de l'échelle. Ne pas s'en servir pour débloquer. Après usage, revenir à la plus petite graduation, jamais en dessous. Étalonnage : au plus tard après 12 mois ou 5 000 serrages, et après une chute ou une surcharge.",
+   "conseil": "Tirer lentement, main au milieu de la poignée, et s'arrêter au premier clic : un deuxième clic serre plus que prévu. Choisir une clé dont la plage encadre le couple demandé, sans travailler tout en bas de l'échelle. Ne pas s'en servir pour débloquer. Après usage, revenir à la plus petite graduation, jamais en dessous. Étalonnage : en général tous les 12 mois ou 5 000 serrages, et après une chute ou une surcharge.",
    "associees": [
     "mecanisme_declenchement",
     "mesure_angle",
@@ -1055,7 +1055,7 @@
    "precision": "Débloque les vis serrées fort sans effort sur le poignet : la masse frappe le carré à petits coups, la main ne reçoit pas le couple. Modèle représenté : 18 V, moteur sans balais, carré 1/2 pouce. Ordres de grandeur : 2 000 à 3 500 chocs par minute, 1,5 à 3,5 kg. Le couple de desserrage annoncé est toujours plus élevé que le couple de serrage",
    "qte": "1 par mécanicien",
    "position": "En main ; sur son chargeur au repos",
-   "conseil": "Réservée au desserrage et à l'approche : finir à la clé dynamométrique, roues comprises. Vibrations déclarées : environ 7 à 12 m/s² ; bruit : environ 95 à 100 dB(A). Porter une protection auditive et des lunettes, et limiter la durée : la réglementation demande d'agir dès 2,5 m/s² ramenés à 8 heures. À contrôler : carré usé, jeu du nez, anneau de retenue, chocs irréguliers.",
+   "conseil": "Réservée au desserrage et à l'approche : finir à la clé dynamométrique, roues comprises. Vibrations et bruit élevés : lire les valeurs déclarées dans la notice de l'outil. Porter une protection auditive et des lunettes, et limiter la durée : la réglementation demande d'agir dès 2,5 m/s² ramenés à 8 heures. À contrôler : carré usé, jeu du nez, anneau de retenue, chocs irréguliers.",
    "associees": [
     "mecanisme_chocs",
     "moteur_reducteur",
@@ -2162,7 +2162,7 @@
     "Rapport 15 : 1 ou 25 : 1, à plusieurs étages",
     "Bras de réaction droit ou coudé"
    ],
-   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 4 à 5 % selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
+   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 5 % environ, selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
    "qte": "1 par atelier, selon les travaux",
    "position": "Entre la clé et la douille, bras en appui sur un point solide",
    "conseil": "Le bras reçoit une force très élevée : ne jamais placer la main entre lui et son appui. Pour un serrage contrôlé, diviser le couple demandé par le rapport indiqué sur la notice et régler la clé à cette valeur. Ne pas l'entraîner avec une clé à chocs. Ne pas dépasser le couple maximal gravé : les pignons cassent d'un coup.",

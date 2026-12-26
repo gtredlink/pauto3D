@@ -620,7 +620,7 @@
    "precision": "Alimentation sous pression Ø intérieur 3 à 5 mm, par le haut ; retour par gravité Ø 14 à 20 mm, par le bas",
    "qte": "1 alimentation et 1 retour",
    "position": "Du moteur à la cartouche, puis retour vers le carter d'huile",
-   "conseil": "Toujours neuves avec un turbo neuf (calamine et limaille) ; pas de pâte à joint sur le retour ; remplir le palier d'huile avant le premier démarrage.",
+   "conseil": "Toujours neuves avec un turbo neuf (calamine et limaille) ; pas de pâte à joint sur le retour ; remplir le palier d'huile avant le premier démarrage. Au premier démarrage, laisser tourner au ralenti sans accélérer, le temps de contrôler les fuites d'huile, d'air et de gaz.",
    "associees": [
     "turbo",
     "cartouche",

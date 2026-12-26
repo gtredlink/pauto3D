@@ -214,7 +214,7 @@
    "precision": "Plage de mesure 0 à 200, jusqu'à 350 bar selon génération ; filetage M12 à M14, connecteur 3 broches",
    "qte": "1",
    "position": "Extrémité droite de la rampe haute pression",
-   "conseil": "Dépressuriser le circuit HP (moteur arrêté, attendre la chute de pression) avant de le dévisser ; couple constructeur, joint ou siège neuf selon modèle.",
+   "conseil": "Dépressuriser le circuit HP (moteur arrêté, attendre la chute de pression) avant de le dévisser, lunettes de protection portées ; couple constructeur, joint ou siège neuf selon modèle.",
    "associees": [
     "rampe",
     "pompe_hp"

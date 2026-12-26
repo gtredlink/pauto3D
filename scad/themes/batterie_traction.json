@@ -285,7 +285,7 @@
     "Module neuf",
     "Module reconditionné (selon constructeur)"
    ],
-   "precision": "Module de cellules lithium-ion (prismatiques, poches ou cylindriques selon le pack) avec plaques d'extrémité et sangles ; 8 à 16 modules selon le pack. Une batterie dite 400 V compte 96 à 108 cellules en série. Modèle simplifié : 12 modules de 12 cellules prismatiques, sans représenter le couplage réel",
+   "precision": "Module de cellules lithium-ion (prismatiques, poches ou cylindriques selon le pack) avec plaques d'extrémité et sangles ; 8 à 48 modules selon le pack. Une batterie dite 400 V compte une centaine de cellules en série. Modèle simplifié : 12 modules de 12 cellules prismatiques, sans représenter le couplage réel",
    "qte": "12",
    "position": "Sur la plaque de refroidissement, en deux rangées",
    "canal": "Réseau constructeur, neuf ou en échange standard ; réparation par module en centre agréé",
@@ -347,7 +347,7 @@
     "Pyrofusible seul",
     "Intégré à la boîte de jonction"
    ],
-   "precision": "Coupure pyrotechnique irréversible d'une barre de puissance, en quelques millisecondes, déclenchée par le calculateur d'airbag ou le BMS ; typiquement jusqu'à 400 V et 300 A permanents pour une compacte",
+   "precision": "Coupure pyrotechnique irréversible d'une barre de puissance, en quelques millisecondes, déclenchée par le calculateur d'airbag ou le BMS ; de l'ordre de 300 A permanents sur un pack 400 V",
    "qte": "1",
    "position": "Dans le pack, près de la boîte de jonction",
    "canal": "Réseau constructeur seulement",
@@ -463,7 +463,7 @@
     "Batterie → chargeur",
     "Batterie → compresseur / chauffage"
    ],
-   "precision": "Paire de câbles orange blindés 35 à 70 mm², connecteur principal verrouillé avec boucle de détection d'ouverture ; connecteur basse tension du BMS. Modèle représenté : batterie → onduleur",
+   "precision": "Paire de câbles orange blindés de forte section, de l'ordre de 50 mm² ; les catalogues vont jusqu'à 95 mm² en cuivre, connecteur principal verrouillé avec boucle de détection d'ouverture ; connecteur basse tension du BMS. Modèle représenté : batterie → onduleur",
    "qte": "1",
    "position": "Face avant du pack, puis sous le plancher vers le compartiment avant",
    "canal": "Réseau constructeur seulement",
@@ -573,7 +573,7 @@
     "Vis périphériques",
     "Vis centrales"
    ],
-   "precision": "Vis M10 à M12 périphériques dans les brides latérales et vis centrales dans les douilles du pack, 20 à 30 vis selon le pack",
+   "precision": "Vis périphériques dans les brides latérales et vis centrales dans les douilles du pack ; nombre et diamètre selon le pack",
    "qte": "14 périphériques + 3 centrales (ici)",
    "position": "Sous le pack, dans le bas de caisse et les traverses",
    "canal": "Réseau constructeur",
@@ -637,11 +637,11 @@
     "Pack neuf",
     "Pack reconditionné en échange standard"
    ],
-   "precision": "Pack complet 40 à 65 kWh, 300 à 420 V, 300 à 400 kg ; vendu complet, neuf ou reconditionné. Représenté : bac inférieur de structure (non vendu seul), avec brides de fixation au bas de caisse",
+   "precision": "Pack complet 40 à 65 kWh, 350 à 400 V nominal, 270 à 400 kg. Sur une architecture dite 800 V, la tension nominale du pack est souvent plus basse que ce nom : par exemple 653 V pour un pack de 72 kWh ; vendu complet, neuf ou reconditionné. Représenté : bac inférieur de structure (non vendu seul), avec brides de fixation au bas de caisse",
    "qte": "1",
    "position": "Sous le plancher, des roues avant à l'essieu arrière",
    "canal": "Réseau constructeur, neuf ou en échange standard",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Diagnostic de l'état de santé avant toute décision ; passeport batterie à partir de 2027. Pack endommagé : stockage en zone isolée, risque de réinflammation.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Diagnostic de l'état de santé avant toute décision ; passeport batterie à partir de 2027. Pack ou véhicule gravement endommagé : stockage dehors, à 15 m au moins de tout bâtiment, véhicule ou matière combustible. Un feu peut se déclarer ou reprendre plus tard.",
    "associees": [
     "couvercle",
     "modules",

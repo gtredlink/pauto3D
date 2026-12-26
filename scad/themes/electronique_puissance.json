@@ -330,11 +330,11 @@
     "Chargeur et DC/DC réunis",
     "Intégré à l'onduleur"
    ],
-   "precision": "Abaisse la haute tension en 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V : 2 à 4 kW, jusqu'à 200 à 250 A ; refroidi par liquide (ou par air). Modèle représenté : convertisseur séparé refroidi par liquide",
+   "precision": "Abaisse la haute tension à environ 13,5 à 14,5 V pour le réseau de bord et la batterie 12 V : 2 à 4 kW, jusqu'à 200 à 250 A ; refroidi par liquide (ou par air). Modèle représenté : convertisseur séparé refroidi par liquide",
    "qte": "1",
    "position": "Compartiment avant, à côté de l'onduleur",
    "canal": "Réseau constructeur, neuf ou en échange standard ; ou réparation de la pièce du client",
-   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se décharge véhicule en marche : contrôler la tension de sortie du convertisseur (13,5 à 14,5 V) avant de condamner la batterie.",
+   "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension. Batterie 12 V qui se décharge véhicule en marche : contrôler la tension de sortie du convertisseur (de l'ordre de 13,5 à 14,5 V, selon la valeur du constructeur) avant de condamner la batterie.",
    "associees": [
     "cables_ht",
     "durites",
@@ -414,7 +414,7 @@
     "Durite moulée",
     "Collier à ressort"
    ],
-   "precision": "Durites EPDM Ø 20 à 25 mm entre convertisseur et onduleur, colliers à ressort",
+   "precision": "Durites EPDM entre convertisseur et onduleur, colliers à ressort",
    "qte": "2 durites + colliers",
    "position": "Face avant des boîtiers",
    "canal": "Réseau constructeur",

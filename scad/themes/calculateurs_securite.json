@@ -384,7 +384,7 @@
    "precision": "Module complet : couvercle à lignes de déchirure, coussin, platine, générateur de gaz ; modèle représenté : module encliqueté dans le moyeu. Les éléments sont séparés pour la compréhension seulement : ne jamais ouvrir un module",
    "qte": "1",
    "position": "Moyeu du volant",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace complet et neuf, jamais réparé ni ouvert. Porter le module couvercle vers l'extérieur, le poser couvercle vers le haut ; pas de multimètre sur l'allumeur. Après déclenchement : module usagé brûlant pendant 30 minutes au moins ; contrôler ou remplacer le volant et le contacteur tournant selon le constructeur. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf, jamais réparé ni ouvert. Porter le module couvercle vers l'extérieur, le poser couvercle vers le haut ; pas de multimètre sur l'allumeur. Stockage : armoire fermée réservée à ces pièces, module posé couvercle vers le haut. Après déclenchement : module usagé brûlant pendant 30 minutes au moins ; contrôler ou remplacer le volant et le contacteur tournant selon le constructeur. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "calculateur_airbag",
     "connecteurs",
@@ -471,7 +471,7 @@
    "precision": "Module plus grand que celui du conducteur : caisson acier, générateur cylindrique, coussin ; modèle représenté : module vissé sur la traverse, volet séparé",
    "qte": "1",
    "position": "Planche de bord, côté passager",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace complet et neuf. Après déclenchement : remplacer la planche de bord ou le volet, qui ne resservent pas, et les supports déformés ; contrôler la traverse. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf. Après déclenchement : remplacer la planche de bord ou le volet, qui ne resservent pas, et les supports déformés ; contrôler la traverse. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "calculateur_airbag",
     "connecteurs",
@@ -558,7 +558,7 @@
    "precision": "Module dans le flanc extérieur du dossier : se gonfle entre l'occupant et la porte, protège le thorax et le bassin ; modèle représenté : module à deux goujons",
    "qte": "2 (sièges avant)",
    "position": "Flanc extérieur du dossier",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace neuf et complet. Après déclenchement : selon le constructeur, remplacer aussi la housse et la mousse, ou le siège entier, ainsi que les capteurs du côté touché. Voyant allumé : contrôler d'abord le connecteur sous le siège, batterie débranchée. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet. Après déclenchement : selon le constructeur, remplacer aussi la housse et la mousse, ou le siège entier, ainsi que les capteurs du côté touché. Voyant allumé : contrôler d'abord le connecteur sous le siège, batterie débranchée. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "capteur_choc",
     "calculateur_airbag",
@@ -686,7 +686,7 @@
    "precision": "Coussin plié en long sous le brancard de toit, générateur à l'arrière ; protège la tête le long des vitres. Modèle représenté : rideau à cinq pattes vissées",
    "qte": "2",
    "position": "Sous la garniture de toit, de chaque côté",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Se remplace neuf et complet ; visserie neuve chez certains constructeurs. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet ; visserie neuve chez certains constructeurs. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "capteur_choc",
     "calculateur_airbag",
@@ -774,7 +774,7 @@
    "precision": "L'enrouleur retend la sangle au début du choc par une charge pyrotechnique, puis un limiteur d'effort relâche la tension ; modèle représenté : ceinture avant à trois points, prétensionneur sur l'enrouleur",
    "qte": "2 à l'avant ; à l'arrière selon le véhicule",
    "position": "Pied milieu, de chaque côté",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Le prétensionneur ne sert qu'une fois : après déclenchement, la sangle est bloquée et la ceinture se remplace complète (enrouleur, sangle, boucle). Remplacer aussi toute ceinture portée pendant le choc si le constructeur le demande, et les vis. Ne pas graisser, ne pas diriger le tube vers quelqu'un. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Le prétensionneur ne sert qu'une fois : après déclenchement, la sangle est bloquée et la ceinture se remplace complète (enrouleur, sangle, boucle). Remplacer aussi toute ceinture portée pendant le choc si le constructeur le demande, et les vis. Ne pas graisser, ne pas diriger le tube vers quelqu'un. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "boucle",
     "calculateur_airbag",
@@ -961,7 +961,7 @@
    "precision": "Tire la boucle vers le bas au moment du choc. Modèle représenté : prétensionneur horizontal fixé au siège",
    "qte": "2 à l'avant",
    "position": "Côté tunnel de chaque siège avant",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à 3 minutes selon les véhicules) avant de toucher aux connecteurs. Après déclenchement, remplacer la boucle avec la ceinture du même siège. Voyant d'airbag allumé : contrôler le connecteur sous le siège, desserré ou oxydé, avant de remplacer la pièce. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Après déclenchement, remplacer la boucle avec la ceinture du même siège. Voyant d'airbag allumé : contrôler le connecteur sous le siège, desserré ou oxydé, avant de remplacer la pièce. Codage : à vérifier dans la documentation du constructeur.",
    "associees": [
     "ceinture",
     "faisceau_airbag"

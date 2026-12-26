@@ -634,7 +634,7 @@
    "precision": "Lèvre PTFE ou élastomère, dimensions gravées sur la bague. Modèle représenté : Ø 48 × 70 × 7 mm, lèvre PTFE portant sur le moyeu de poulie",
    "qte": "1",
    "position": "Carter de distribution",
-   "conseil": "Lèvre PTFE : monter à sec avec son fourreau de protection, sans huiler la lèvre. Autre type de lèvre : suivre la notice du fabricant.",
+   "conseil": "Lèvre PTFE : monter à sec avec son fourreau de protection, sans huiler la lèvre, puis attendre quatre heures avant de démarrer le moteur. Autre type de lèvre : suivre la notice du fabricant.",
    "associees": [
     "poulie_damper"
    ],

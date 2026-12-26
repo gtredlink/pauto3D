@@ -718,7 +718,7 @@
    "precision": "Cordon continu de section triangulaire, environ 8 mm de large et 13 mm de haut, déposé avec une canule entaillée en V ; le verre l'écrase à peu près de moitié. Une fois prise, la colle fait travailler le vitrage avec la caisse et retient l'airbag passager.",
    "qte": "1 à 2 cartouches de 300 ml (à vérifier selon le périmètre)",
    "position": "Entre la sérigraphie du verre et la feuillure de la baie",
-   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Lire ce temps sur la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter.",
+   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Lire ce temps sur la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Ordre de grandeur : de 30 minutes à 4 heures selon la colle. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter.",
    "associees": [
     "primaire",
     "cales",
@@ -945,7 +945,7 @@
     "Plots d'écartement adhésifs",
     "Ergots de centrage collés au verre"
    ],
-   "precision": "Les cales portent le poids du verre tant que la colle est fraîche ; les plots fixent l'épaisseur du cordon, environ 5 à 7 mm ; les ergots donnent la position. Couleur orange choisie pour les repérer.",
+   "precision": "Les cales portent le poids du verre tant que la colle est fraîche ; les plots fixent l'épaisseur du cordon une fois écrasé ; les ergots donnent la position. Couleur orange choisie pour les repérer.",
    "qte": "2 cales d'appui, 4 à 8 plots, 2 ergots selon le véhicule",
    "position": "Sous le bord bas du verre et autour du cordon",
    "conseil": "Un pare-brise qui descend laisse un jour en haut et décale la caméra. Présenter le verre à blanc, repérer sa position au ruban, puis coller. Plot plus dur que la colle ou mal placé : point de contrainte, risque de fissure. Remplacer les ergots cassés au lieu de poser sans repère.",
@@ -1112,10 +1112,10 @@
     "Pluie et luminosité",
     "Pluie, luminosité et humidité / buée (capteur combiné)"
    ],
-   "precision": "Des diodes infrarouges éclairent le verre à environ 45 degrés : sec, il renvoie presque toute la lumière ; mouillé, il en laisse sortir, et le capteur commande l'essuyage. Le gel transparent chasse l'air entre capteur et verre.",
+   "precision": "Des diodes infrarouges éclairent le verre en biais, à travers un prisme : sec, il renvoie presque toute la lumière ; mouillé, il en laisse sortir, et le capteur commande l'essuyage. Le gel transparent chasse l'air entre capteur et verre.",
    "qte": "1",
    "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
-   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; chercher des bulles ou un décollement du gel à travers le verre. Au remplacement du pare-brise : coussinet de gel neuf posé sans bulle sur verre propre et sec, puis adaptation au diagnostic si le constructeur la demande.",
+   "conseil": "Symptômes : essuie-glace automatique inopérant ou intempestif, allumage automatique des feux défaillant. Contrôle : codes défaut et valeurs au diagnostic ; chercher des bulles ou un décollement du gel à travers le verre. Au remplacement du pare-brise : coussinet de gel intact ou neuf, posé sur verre propre, dégraissé et sec ; de très petites bulles partent seules après la pose, puis adaptation au diagnostic si le constructeur la demande.",
    "associees": [
     "parebrise",
     "cache_capteurs"
@@ -1226,7 +1226,7 @@
    "precision": "Lit marquages, panneaux, véhicules et piétons à travers une fenêtre claire de la sérigraphie : maintien de voie, freinage d'urgence, feux de route automatiques. Modèle représenté : caméra à un objectif, sur tourillons.",
    "qte": "1",
    "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
-   "conseil": "CALIBRAGE après tout remplacement du pare-brise ou dépose de la caméra, une fois la colle prise. Statique : mire placée devant le véhicule, sol plan, en atelier. Dynamique : roulage avec l'outil de diagnostic, sur route bien marquée. Le constructeur impose la méthode, parfois les deux ; elles ne se remplacent pas. Avant de commencer : pression des pneus, hauteur de caisse et géométrie correctes, pare-brise propre devant l'objectif. Ne jamais réparer un impact dans le champ de la caméra : remplacer le vitrage. Remettre le compte rendu de calibrage au client.",
+   "conseil": "CALIBRAGE après tout remplacement du pare-brise ou dépose de la caméra. Le véhicule ne bouge pas avant le temps minimal de la colle : le calibrage par roulage vient après. Statique : mire placée devant le véhicule, sol plan, en atelier. Dynamique : roulage avec l'outil de diagnostic, sur route bien marquée. Le constructeur impose la méthode, parfois les deux ; elles ne se remplacent pas. Avant de commencer : pression des pneus, hauteur de caisse et géométrie correctes, pare-brise propre devant l'objectif. Ne jamais réparer un impact dans le champ de la caméra : remplacer le vitrage. Remettre le compte rendu de calibrage au client.",
    "associees": [
     "parebrise",
     "cache_capteurs"

@@ -1998,7 +1998,7 @@
     "Double fluide, à circuits séparés",
     "Avec analyseur de fluide intégré"
    ],
-   "precision": "Récupère le fluide frigorigène, le filtre, fait le vide, contrôle la tenue du vide, puis charge la masse exacte de l'étiquette sous capot. Le vide évacue l'air et l'humidité : au moins 15 à 30 minutes, davantage si le circuit est resté ouvert. R134a et R1234yf ont chacun leurs raccords et leur station, sauf station double conçue pour les deux ; le R1234yf est légèrement inflammable et demande une station prévue pour lui. Représentée à l'échelle 1/3",
+   "precision": "Récupère le fluide frigorigène, le filtre, fait le vide, contrôle la tenue du vide, puis charge la masse exacte de l'étiquette sous capot. Le vide évacue l'air et l'humidité : au moins 15 minutes sur les stations récentes, puis environ 5 minutes de contrôle de tenue ; davantage si le circuit est resté ouvert. R134a et R1234yf ont chacun leurs raccords et leur station, sauf station double conçue pour les deux ; le R1234yf est légèrement inflammable et demande une station prévue pour lui. Représentée à l'échelle 1/3",
    "qte": "1 par fluide",
    "position": "Valves de service haute et basse pression du véhicule",
    "conseil": "Entreprise titulaire de l'attestation de capacité (catégorie V pour les véhicules) et intervenant titulaire de l'attestation d'aptitude : les deux sont obligatoires. Dégazage à l'air libre interdit : tout le fluide se récupère. Identifier le fluide avant de brancher. Local ventilé, sans flamme ni étincelle, gants et lunettes. Ne jamais recharger un circuit qui fuit. Remettre la quantité d'huile récupérée, de l'huile prescrite. Entretien : huile de pompe à vide, filtre déshydrateur, étalonnage de la balance.",

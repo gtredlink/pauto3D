@@ -1279,7 +1279,7 @@
    "precision": "La même colle que pour le pare-brise sert à la lunette et à la custode. Cordon continu de section triangulaire, environ 8 mm de large et 13 mm de haut, déposé avec une canule entaillée en V ; le verre l'écrase à peu près de moitié.",
    "qte": "1 cartouche de 300 ml pour une custode, 1 à 2 pour une lunette (à vérifier selon le périmètre)",
    "position": "Entre la sérigraphie du verre et la feuillure",
-   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Lire ce temps sur la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter. Lunette avec antenne : employer une colle non conductrice si le constructeur le demande.",
+   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Lire ce temps sur la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Ordre de grandeur : de 30 minutes à 4 heures selon la colle. Sur la feuillure, araser l'ancien cordon à environ 1 mm au lieu de le retirer entièrement, sauf s'il se décolle. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Ensuite : pas de portière claquée vitres fermées, pas de lavage à haute pression avant le délai du fabricant. Cartouche périmée : à jeter. Lunette avec antenne : employer une colle non conductrice si le constructeur le demande.",
    "associees": [
     "primaire",
     "lunette",
@@ -1501,7 +1501,7 @@
    "num": 11,
    "libelle": "Verre trempé et verre feuilleté, échantillons cassés",
    "vendable": false,
-   "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est 3 à 5 fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande au moins 40 fragments dans tout carré de 5 cm de côté, et aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
+   "precision": "Le verre trempé est chauffé vers 650 °C puis refroidi d'un coup par des jets d'air : ses peaux restent comprimées, son cœur tendu. Il est environ quatre fois plus résistant, mais une entaille qui atteint le cœur le fait éclater tout entier. Le règlement ONU n° 43 demande au moins 40 fragments dans tout carré de 5 cm de côté, et aucun au-dessus de 3 cm² ; l'échantillon en montre 64. Le feuilleté retient ses morceaux, filtre environ 95 % des ultraviolets, réduit le bruit et résiste mieux à l'effraction : un brise-vitre le fend sans dégager l'ouverture.",
    "position": "Échantillons de 20 cm, agrandis",
    "associees": [
     "vitre_porte",

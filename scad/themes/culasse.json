@@ -803,7 +803,7 @@
    "precision": "Aluminium, nue ou équipée. Modèle représenté : culasse nue, 16 soupapes",
    "qte": "1",
    "position": "Haut moteur",
-   "conseil": "Contrôler la planéité avant remontage ; défaut admissible et surfaçage possible selon le constructeur.",
+   "conseil": "Contrôler la planéité avant remontage ; défaut admissible et surfaçage possible selon le constructeur (ordre de grandeur sur une voiture : moins de 0,03 mm sur 100 mm et moins de 0,05 mm sur 400 mm).",
    "associees": [
     "joint_culasse",
     "vis_culasse"

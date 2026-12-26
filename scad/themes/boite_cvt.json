@@ -846,7 +846,7 @@
     "Roulements de poulie",
     "Segments d'étanchéité"
    ],
-   "precision": "Chaque poulie a un flasque fixe, taillé avec l'arbre, et un flasque mobile poussé par l'huile. Faces coniques à 11° en général, 9° sur des modèles récents. La poulie menante règle le rapport, la poulie menée serre la courroie ; son ressort garde un serrage minimal à l'arrêt. Course du flasque mobile : environ 17 mm sur le modèle représenté, pour un entraxe de 170 mm (143 ou 156 mm sur de petites boîtes)",
+   "precision": "Chaque poulie a un flasque fixe, taillé avec l'arbre, et un flasque mobile poussé par l'huile. Faces coniques à 11° en général, 9° sur des modèles récents. La poulie menante règle le rapport, la poulie menée serre la courroie ; son ressort garde un serrage minimal à l'arrêt. Course du flasque mobile : environ 17 mm sur le modèle représenté, pour un entraxe de 170 mm (de 143 mm sur une petite boîte à 180 mm sur une plus grosse)",
    "qte": "2",
    "position": "Au cœur de la boîte, sur deux arbres parallèles",
    "canal": "Réseau constructeur (souvent en jeu avec la courroie) ; échange standard chez les reconditionneurs spécialisés",
@@ -1409,11 +1409,11 @@
     "Bouchon de vidange",
     "Rondelle de bouchon (à remplacer)"
    ],
-   "precision": "Fluide propre aux CVT : il doit graisser et, en même temps, faire adhérer la courroie sur l'acier des poulies. Une huile de boîte automatique ordinaire (ATF) ne convient pas, sauf si le constructeur la prescrit. Une vidange simple ne renouvelle qu'une partie de l'huile : environ 3 L sur une boîte courante. Quantité exacte à vérifier dans la documentation du constructeur",
-   "qte": "Selon la boîte : voir la documentation du constructeur",
+   "precision": "Fluide propre aux CVT : il doit graisser et, en même temps, faire adhérer la courroie sur l'acier des poulies. Une huile de boîte automatique ordinaire (ATF) ne convient pas, sauf si le constructeur la prescrit. Une vidange simple ne renouvelle qu'une partie de l'huile : 3 à 4,5 L, pour une contenance totale de 7 à 8 L environ sur des boîtes courantes. Quantité exacte à vérifier dans la documentation du constructeur",
+   "qte": "3 à 5 bidons de 1 L pour une vidange simple, selon la boîte",
    "position": "Dans la boîte ; vidange par le carter d'huile",
    "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
-   "conseil": "Vidange à l'intervalle du plan d'entretien du véhicule, plus tôt en usage sévère (ville, montagne, remorque, chaleur) ; certains constructeurs ne prévoient qu'un contrôle régulier. Référence exacte du constructeur, jamais de mélange. Niveau à faire moteur tournant, à la température prescrite, lue au diagnostic. Remettre à zéro le compteur de vieillissement d'huile s'il existe. Odeur de brûlé ou huile noire : diagnostiquer avant de vidanger.",
+   "conseil": "Vidange à l'intervalle du plan d'entretien du véhicule, plus tôt en usage sévère (ville, montagne, remorque, chaleur). Ordre de grandeur quand une vidange est prévue : 100 000 km au plus. Certains constructeurs ne prévoient qu'un contrôle régulier. Référence exacte du constructeur, jamais de mélange. Niveau à faire moteur tournant, à la température prescrite, lue au diagnostic. Remettre à zéro le compteur de vieillissement d'huile s'il existe. Odeur de brûlé ou huile noire : diagnostiquer avant de vidanger.",
    "associees": [
     "crepine",
     "joints",
@@ -1491,7 +1491,7 @@
     "Boîte d'occasion contrôlée",
     "Carter d'huile"
    ],
-   "precision": "Boîte entière, avec ou sans convertisseur selon l'offre. Carters représentés translucides : cloche, carter principal, couvercle arrière, carter d'huile. Masse : de l'ordre de 80 kg avec l'huile pour une petite boîte, davantage pour les plus grosses, à déposer avec un vérin de boîte",
+   "precision": "Boîte entière, avec ou sans convertisseur selon l'offre. Carters représentés translucides : cloche, carter principal, couvercle arrière, carter d'huile. Masse : de 75 à 100 kg environ avec l'huile, selon la taille de la boîte, à déposer avec un vérin de boîte",
    "qte": "1",
    "position": "Sous le capot, accolée au moteur, en général transversale",
    "canal": "Échange standard (boîte reconditionnée contre l'ancienne) ou réseau constructeur, neuve",

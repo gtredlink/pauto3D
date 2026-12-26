@@ -190,10 +190,10 @@
     "Bras symétriques ou asymétriques",
     "Capacité renforcée pour utilitaire"
    ],
-   "precision": "Le pont le plus courant en mécanique générale : il prend le véhicule par le bas de caisse, les roues pendent et tout le dessous reste libre. Ordre de grandeur en 3 à 3,5 t : levée de 1,9 à 2 m en 40 s environ, 2,4 à 2,5 m de passage entre colonnes. Norme de construction : EN 1493. Modèle représenté : 3,2 t, colonnes de 2 839 mm",
+   "precision": "Le pont le plus courant en mécanique générale : il prend le véhicule par le bas de caisse, les roues pendent et tout le dessous reste libre. Ordre de grandeur en 3 à 3,5 t : levée de 1,9 à 2 m en 40 s environ, 2,3 à 2,5 m de passage entre colonnes. Norme de construction : EN 1493. Modèle représenté : 3,2 t, colonnes de 2 839 mm",
    "qte": "1",
    "position": "Travée d'atelier, bras rentrés pour laisser passer le véhicule",
-   "conseil": "Avant de lever : poids sous la capacité, répartition avant-arrière dans les limites du pont, portières fermées. Régler les quatre tampons sous les points de levage du constructeur, lever de quelques centimètres, secouer le véhicule, contrôler l'assise, puis monter. Personne dessous pendant le mouvement. Déposer un moteur ou un pont arrière déplace le centre de gravité : ajouter une chandelle haute. Vérification générale périodique tous les 12 mois (arrêté du 1er mars 2004), rapport conservé.",
+   "conseil": "Avant de lever : poids sous la capacité, répartition avant-arrière dans les limites du pont, portières fermées. Régler les quatre tampons sous les points de levage du constructeur, lever de quelques centimètres, secouer le véhicule, contrôler l'assise, puis monter. Personne dessous pendant le mouvement. Conduite du pont réservée au personnel formé. Déposer un moteur ou un pont arrière déplace le centre de gravité : ajouter une chandelle haute. Vérification générale périodique tous les 12 mois (arrêté du 1er mars 2004), rapport conservé.",
    "associees": [
     "tampons",
     "bras",
@@ -525,7 +525,7 @@
    "precision": "L'écrou porteur supporte le chariot : plus tendre que la vis, il s'use à sa place. L'écrou de sécurité le suit sans charge, quelques millimètres plus bas. Si le filet du premier cède, le second retient la charge et permet seulement de descendre",
    "qte": "1 jeu par colonne",
    "position": "Sur la vis, sous la platine du chariot",
-   "conseil": "L'usure rapproche les deux écrous : c'est ce jeu que l'on mesure, tous les six à douze mois. Limite selon le pont, de 1 à 3 mm d'usure : prendre celle de la notice. Limite atteinte : pont arrêté, remplacement par jeu. Si l'écrou de sécurité a porté, ne plus relever. Régler le jeu d'origine au montage, sinon l'usure suivante est invisible.",
+   "conseil": "L'usure rapproche les deux écrous : c'est ce jeu que l'on contrôle, au moins une fois par an. La limite dépend du pont : prendre celle de la notice. Limite atteinte : pont arrêté, remplacement par jeu. Si l'écrou de sécurité a porté, ne plus relever. Régler le jeu d'origine au montage, sinon l'usure suivante est invisible.",
    "associees": [
     "vis",
     "chariot"
@@ -582,7 +582,7 @@
    "precision": "Il monte dans la colonne et porte les deux bras. Le poids le fait basculer vers le véhicule : les patins du haut appuient d'un côté, ceux du bas de l'autre, et guident sans contact entre métaux",
    "qte": "1 par colonne",
    "position": "Dans la colonne",
-   "conseil": "Jeu excessif, bras qui pique du nez ou colonne marquée : remplacer les patins, par jeu complet. Ordre de grandeur sur une notice : 0,5 mm de jeu d'usure. Contrôler les soudures de la chape des bras.",
+   "conseil": "Jeu excessif, bras qui pique du nez ou colonne marquée : remplacer les patins, par jeu complet. Limite d'usure : celle de la notice. Contrôler les soudures de la chape des bras.",
    "associees": [
     "bras",
     "ecrous",
@@ -791,7 +791,7 @@
    "precision": "Quatre points d'appui réglables en hauteur par une vis : le véhicule reste horizontal même si ses points de levage ne le sont pas. Ordre de grandeur : 85 à 160 mm du sol en position basse",
    "qte": "4",
    "position": "Au bout de chaque bras",
-   "conseil": "Contrôler le caoutchouc chaque semaine : coupé, gras ou durci, il se remplace. Vis propre, légèrement huilée, jamais dévissée au-delà de son repère. Rehausses prévues par le fabricant seulement. Véhicule électrique : appui sur les seuls points du constructeur, jamais sous la batterie.",
+   "conseil": "Contrôler le caoutchouc chaque jour : coupé, gras ou durci, il se remplace. Vis propre, légèrement huilée, jamais dévissée au-delà de son repère. Rehausses prévues par le fabricant seulement. Véhicule électrique : appui sur les seuls points du constructeur, jamais sous la batterie.",
    "associees": [
     "bras",
     "pont"
@@ -982,10 +982,10 @@
     "Tige et scellement chimique",
     "Cales de mise à niveau"
    ],
-   "precision": "Les chevilles empêchent la colonne de basculer vers le véhicule. Ordre de grandeur : 8 à 12 chevilles pour le pont, diamètre 12 à 20 mm, béton C20/25 au moins ; l'épaisseur de dalle demandée va jusqu'à 200 ou 300 mm selon le pont",
+   "precision": "Les chevilles empêchent la colonne de basculer vers le véhicule. Ordre de grandeur : 8 à 12 chevilles pour le pont, diamètre 12 à 20 mm, béton de la classe demandée par la notice, C20/25 le plus souvent ; l'épaisseur de dalle demandée va jusqu'à 200 ou 300 mm selon le pont",
    "qte": "1 par colonne",
    "position": "Au pied des colonnes",
-   "conseil": "Suivre la notice du pont pour le béton, l'épaisseur et le couple (exemple : 100 à 120 Nm pour des chevilles M20). Resserrer à la clé dynamométrique tous les six mois. Béton neuf : attendre trois à quatre semaines. Cheville qui tourne ou béton fissuré : pont arrêté.",
+   "conseil": "Suivre la notice du pont pour le béton, l'épaisseur et le couple (exemple : 100 à 120 Nm pour des chevilles M20). Contrôler le serrage à la clé dynamométrique à l'intervalle de la notice, de deux à six mois selon le pont. Béton neuf : attendre trois à quatre semaines. Cheville qui tourne ou béton fissuré : pont arrêté.",
    "associees": [
     "colonne"
    ],

@@ -205,7 +205,7 @@
    "precision": "Tube acier Ø 6 × 1,5 à 2,25 cintré, cônes refoulés et écrous (six-pans 17 courant) ; 4 conduites de même longueur vers les injecteurs",
    "qte": "4 + 1",
    "position": "Entre rampe et injecteurs ; entre pompe HP et rampe",
-   "conseil": "Conduite neuve recommandée à chaque dépose, et imposée par certains constructeurs ; d'autres admettent le réemploi si le cône n'est ni déformé ni fissuré. Boucher les orifices aussitôt, serrer au couple ; une fuite haute pression est un risque d'incendie et de blessure.",
+   "conseil": "Conduite neuve recommandée à chaque dépose, et imposée par certains constructeurs ; d'autres admettent le réemploi si le cône n'est ni déformé ni fissuré. Boucher les orifices aussitôt, serrer au couple ; une fuite haute pression est un risque d'incendie et de blessure. Ne jamais desserrer un raccord haute pression moteur tournant, ni dans les minutes qui suivent l'arrêt : attendre la chute de pression, le temps indiqué par le constructeur. Ne jamais chercher une fuite à la main, même avec un chiffon : le jet de gazole traverse la peau. Porter des lunettes de protection.",
    "associees": [
     "rampe",
     "injecteurs",
@@ -271,7 +271,7 @@
    "precision": "Capteur piézorésistif, plage de mesure jusqu'à 1 800 à 2 500 bar selon système, connecteur 3 broches",
    "qte": "1",
    "position": "Extrémité droite de la rampe commune, côté distribution",
-   "conseil": "Souvent indissociable de la rampe chez le constructeur : vérifier la disponibilité seule. Dépressuriser avant dépose.",
+   "conseil": "Souvent indissociable de la rampe chez le constructeur : vérifier la disponibilité seule. Avant dépose : moteur arrêté, attendre la chute de pression de la rampe, le temps indiqué par le constructeur.",
    "associees": [
     "rampe",
     "regulateur_rampe"

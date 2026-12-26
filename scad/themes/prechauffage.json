@@ -54,10 +54,10 @@
    "libelle": "Bougie de préchauffage",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers, à l'unité ou en jeu) ou réseau constructeur",
-   "precision": "Filetage M8 × 1, M10 × 1, M10 × 1,25 ou M12 × 1,25 ; métal : préchauffage jusqu'à 11,5 V puis post-chauffage à 4,4 V effectifs ; céramique jusqu'à 1350 °C ; modèle représenté : bougie métallique M10 × 1",
+   "precision": "Filetage M8 × 1, M10 × 1, M10 × 1,25 ou M12 × 1,25 ; métal : bougie classique de 11 V, ou bougie basse tension (4,4 à 5 V) qui reçoit un court instant la pleine tension de bord puis une tension réduite ; céramique jusqu'à 1350 °C ; modèle représenté : bougie métallique M10 × 1",
    "qte": "4 (jeu)",
    "position": "Culasse diesel, une par cylindre",
-   "conseil": "Déposer moteur chaud, sans forcer ; couples très bas, à suivre strictement (par exemple : desserrage à 20 N·m au plus, serrage à 12 N·m), sinon risque de casse et dépose de la culasse. Reposer à la main jusqu'au siège conique, puits nettoyé. Respecter la tension de la bougie d'origine.",
+   "conseil": "Déposer moteur chaud, sans forcer ; couples très bas, à suivre strictement (ordre de grandeur : desserrage à 20 N·m au plus en M8 et 35 N·m en M10 ; serrage de 6 à 10 N·m en M8, de 10 à 15 N·m en M10). Si la limite de desserrage est atteinte, arrêter : huile pénétrante, moteur remis à température, puis nouvel essai, sinon risque de casse et dépose de la culasse. Reposer à la main jusqu'au siège conique, puits nettoyé. Respecter la tension de la bougie d'origine.",
    "associees": [
     "faisceau_prechauffage",
     "relais_prechauffage"

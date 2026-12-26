@@ -264,8 +264,7 @@
           "motorisations": [
             "essence",
             "diesel"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "boite_cvt",

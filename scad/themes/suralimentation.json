@@ -606,7 +606,7 @@
    "precision": "Alimentation sous pression Ø intérieur 3 à 5 mm, arrivée par le haut ; retour par gravité Ø 14 à 20 mm, par le bas",
    "qte": "1 alimentation + 1 retour",
    "position": "Du moteur à la cartouche centrale ; retour vers le carter moteur",
-   "conseil": "Remplacer l'alimentation à chaque échange de turbo (dépôts de calamine). Pas de pâte à joint sur le retour. Remplir le palier d'huile avant le premier démarrage.",
+   "conseil": "Remplacer l'alimentation à chaque échange de turbo (dépôts de calamine). Pas de pâte à joint sur le retour. Remplir le palier d'huile avant le premier démarrage. Au premier démarrage, laisser tourner au ralenti sans accélérer, le temps de contrôler les fuites d'huile, d'air et de gaz.",
    "associees": [
     "kit_montage",
     "turbo",

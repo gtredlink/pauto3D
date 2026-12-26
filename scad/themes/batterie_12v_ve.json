@@ -92,7 +92,7 @@
     "Fusible MIDI / ANL",
     "Fusible enfichable (lame)"
    ],
-   "precision": "Fusibles de puissance à visser (type MEGA ou MIDI), 40 à 300 A selon le circuit protégé",
+   "precision": "Fusibles de puissance à visser (type MEGA ou MIDI), calibre propre à chaque circuit, inscrit sur le fusible",
    "qte": "2 à 4",
    "position": "Dans le boîtier de fusibles fixé sur la borne +",
    "canal": "Rechange indépendante",
@@ -195,7 +195,7 @@
     "Câble ou tresse de masse",
     "Cache de borne"
    ],
-   "precision": "Câbles positifs 16 à 35 mm² vers le convertisseur DC/DC et la boîte à fusibles avant, tresse de masse vers la caisse",
+   "precision": "Câbles positifs de forte section vers le convertisseur DC/DC et la boîte à fusibles avant, tresse de masse vers la caisse",
    "qte": "2 câbles + 1 tresse",
    "position": "Entre batterie, convertisseur DC/DC, boîte à fusibles et caisse",
    "canal": "Rechange indépendante ou réseau constructeur",
@@ -362,7 +362,7 @@
    "num": 8,
    "libelle": "Convertisseur DC/DC (contexte)",
    "vendable": false,
-   "precision": "Recharge la batterie 12 V à partir de la haute tension (13,5 à 14,5 V) ; détaillé dans le thème « Onduleur et convertisseur DC/DC »",
+   "precision": "Recharge la batterie 12 V à partir de la haute tension (de l'ordre de 13,5 à 14,5 V) ; détaillé dans le thème « Onduleur et convertisseur DC/DC »",
    "position": "Sous la batterie 12 V",
    "conseil": "Pièce haute tension : intervention réservée aux techniciens habilités (B1L ou B2L selon NF C18-550, B1VL ou B2VL en voisinage renforcé ; consignation par un BCL), après consignation du véhicule et vérification d'absence de tension.",
    "explode": [

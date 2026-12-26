@@ -1,0 +1,1742 @@
+{
+ "id": "boite_automatique",
+ "titre": "Boîte automatique à convertisseur de couple",
+ "scad": "boite_automatique.scad",
+ "camera": [
+  0.92,
+  -0.38,
+  0.25
+ ],
+ "materiaux": {
+  "boite_automatique_bloque": {
+   "color": [
+    0.72,
+    0.13,
+    0.1
+   ],
+   "metalness": 0.5,
+   "roughness": 0.4
+  },
+  "boite_automatique_texte_entree": {
+   "color": [
+    0.98,
+    0.62,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "boite_automatique_texte_sortie": {
+   "color": [
+    0.45,
+    0.85,
+    0.5
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "boite_automatique_texte_bloque": {
+   "color": [
+    0.96,
+    0.36,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "boite_automatique_texte_libre": {
+   "color": [
+    0.93,
+    0.8,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  }
+ },
+ "pieces": [
+  {
+   "id": "reperes",
+   "num": 1,
+   "libelle": "Train épicycloïdal en trois états et tableau d'enclenchement (repère de lecture)",
+   "vendable": false,
+   "precision": "Un train a trois éléments : soleil, porte-satellites, couronne. On en fait entrer un, on en bloque un, le troisième sort. Train représenté : RÉDUCTION : 1,56 tour pour 1. PRISE DIRECTE : 1 pour 1. MARCHE ARRIÈRE : 1,8 pour 1, à l'envers. Dents représentées : 50, 20 et 90. Le tableau donne les organes serrés à chaque rapport et le nombre de tours du convertisseur pour 1 tour du pignon de sortie : 4,15 en 1re, 0,69 en 6e, 3,39 en marche arrière",
+   "qte": "3 états, 1 tableau",
+   "position": "Repère de lecture, hors de la boîte",
+   "conseil": "Orange = entre, vert = sort, rouge = bloqué. Tableau : E1, E2, E3 = embrayages ; F1, F2 = freins ; RL = roue libre. Changer de rapport revient à lâcher un organe et à en serrer un autre. Le tableau sert au diagnostic : 2e et 6e absentes désignent le frein F1 ; 4e, 5e et 6e absentes, l'embrayage E2 ; 3e, 5e et marche arrière absentes, l'embrayage E3. En 1re forcée au levier, F2 se serre aussi pour donner du frein moteur.",
+   "associees": [
+    "trains",
+    "embrayages"
+   ],
+   "ancre": [
+    140,
+    -385,
+    -420
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_r_couronne(0);",
+     "mat": "boite_cvt_moteur",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_soleil(0);",
+     "mat": "boite_automatique_bloque",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_satellites(0);",
+     "mat": "acier_poli",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_porte(0);",
+     "mat": "boite_cvt_roues",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_plaque(0);",
+     "mat": "plastique_noir",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(0, 0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(0, 1);",
+     "mat": "boite_automatique_texte_entree",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(0, 2);",
+     "mat": "boite_automatique_texte_sortie",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(0, 3);",
+     "mat": "boite_automatique_texte_bloque",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(0, 4);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_couronne(0, 1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_porte(0, 1);",
+     "mat": "boite_cvt_roues",
+     "label": "Réduction : la couronne entre, le soleil est bloqué, le porte-satellites sort plus lentement",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_couronne(1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_soleil(1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_satellites(1);",
+     "mat": "acier_poli",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_porte(1);",
+     "mat": "boite_cvt_roues",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(1, 0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(1, 1);",
+     "mat": "boite_automatique_texte_entree",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(1, 2);",
+     "mat": "boite_automatique_texte_sortie",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(1, 3);",
+     "mat": "boite_automatique_texte_bloque",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(1, 4);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_couronne(1, 1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_porte(1, 1);",
+     "mat": "boite_cvt_roues",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_soleil(1, 1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Prise directe : deux éléments entrent ensemble, tout tourne d'un bloc",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_couronne(2);",
+     "mat": "boite_cvt_roues",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_soleil(2);",
+     "mat": "boite_cvt_moteur",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_satellites(2);",
+     "mat": "acier_poli",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_porte(2);",
+     "mat": "boite_automatique_bloque",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(2, 0);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(2, 1);",
+     "mat": "boite_automatique_texte_entree",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(2, 2);",
+     "mat": "boite_automatique_texte_sortie",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(2, 3);",
+     "mat": "boite_automatique_texte_bloque",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_ligne(2, 4);",
+     "mat": "boite_cvt_etiquette",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_soleil(2, 1);",
+     "mat": "boite_cvt_moteur",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_r_fl_couronne(2, -1);",
+     "mat": "boite_cvt_roues",
+     "label": "Marche arrière : le porte-satellites est bloqué, la couronne sort à l'envers",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_tab_plaque();",
+     "mat": "plastique_noir",
+     "label": "Tableau d'enclenchement : deux organes serrés par rapport",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_tab_texte();",
+     "mat": "boite_cvt_etiquette",
+     "label": "Tableau d'enclenchement : deux organes serrés par rapport",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_tab_points(0);",
+     "mat": "boite_automatique_texte_entree",
+     "label": "Tableau d'enclenchement : deux organes serrés par rapport",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_tab_points(1);",
+     "mat": "boite_automatique_texte_bloque",
+     "label": "Tableau d'enclenchement : deux organes serrés par rapport",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_tab_points(2);",
+     "mat": "boite_automatique_texte_libre",
+     "label": "Tableau d'enclenchement : deux organes serrés par rapport",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "convertisseur",
+   "num": 2,
+   "libelle": "Convertisseur de couple",
+   "vendable": true,
+   "sous_familles": [
+    "Convertisseur neuf",
+    "Convertisseur en échange standard",
+    "Plateau d'entraînement et vis"
+   ],
+   "precision": "Transmet le couple par l'huile et le multiplie au départ, puis se verrouille : l'embrayage de pontage supprime le glissement. Diamètre et cote d'enfoncement propres à la boîte. Représenté ouvert pour montrer l'intérieur ; la pièce vendue est soudée",
+   "qte": "1",
+   "position": "Dans la cloche, entre le moteur et la boîte",
+   "canal": "Échange standard (convertisseur reconditionné) ou réseau constructeur, neuf",
+   "conseil": "Broutement ou vibration à vitesse stabilisée : contrôler d'abord l'huile, puis l'embrayage de pontage. Après une casse interne, il garde de la limaille et ne se rince pas bien : le remplacer. À la pose, le remplir d'huile, l'engager jusqu'au fond des cannelures et de la pompe, contrôler la cote d'enfoncement : mal engagé, il détruit la pompe au serrage de la cloche.",
+   "associees": [
+    "pompe",
+    "joints",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_cv_couvercle();",
+     "mat": "boite_cvt_moteur",
+     "label": "Couvercle avant du convertisseur, côté moteur",
+     "explode": [
+      0,
+      -500,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_garniture();",
+     "mat": "graphite",
+     "label": "Garniture de pontage",
+     "explode": [
+      0,
+      -450,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_pontage();",
+     "mat": "acier",
+     "label": "Embrayage de pontage et ses ressorts",
+     "explode": [
+      0,
+      -440,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_turbine();",
+     "mat": "acier_poli",
+     "label": "Turbine, reliée à la boîte",
+     "explode": [
+      0,
+      -400,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_stator();",
+     "mat": "alu_fonderie",
+     "label": "Réacteur et sa roue libre",
+     "explode": [
+      0,
+      -355,
+      0
+     ]
+    },
+    {
+     "call": "bcv_cv_pompe();",
+     "mat": "boite_cvt_moteur",
+     "label": "Impulseur, qui entraîne aussi la pompe à huile",
+     "explode": [
+      0,
+      -320,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pompe",
+   "num": 3,
+   "libelle": "Pompe à huile, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Pompe complète",
+    "Jeu de pignons",
+    "Bague et joint de pompe"
+   ],
+   "precision": "Entraînée par le moteur à travers le moyeu du convertisseur, elle alimente le convertisseur, serre les embrayages et les freins, et graisse la boîte. Représentée : à engrenage intérieur. D'autres sont à palettes, ou déportées et menées par chaîne. Une pompe électrique d'appoint s'ajoute souvent avec l'arrêt automatique du moteur",
+   "qte": "1",
+   "position": "Derrière le convertisseur, sur la cloison de cloche",
+   "canal": "Réseau constructeur ; rechange indépendante chez les spécialistes de la boîte automatique",
+   "conseil": "Sifflement, prise lente à froid, patinage sur tous les rapports : contrôler niveau et crépine, puis mesurer la pression. Moteur arrêté, la pompe ne graisse plus : remorquage roues motrices levées. Bague et joint neufs au remontage. Contrôler que les deux ergots du convertisseur entrent bien dans les pignons.",
+   "associees": [
+    "convertisseur",
+    "crepine",
+    "bloc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Corps de pompe",
+     "explode": [
+      0,
+      -245,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_anneau();",
+     "mat": "acier",
+     "label": "Pignons intérieur et extérieur",
+     "explode": [
+      0,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_rotor();",
+     "mat": "acier_poli",
+     "label": "Pignons intérieur et extérieur",
+     "explode": [
+      0,
+      -205,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_couvercle();",
+     "mat": "boite_cvt_fonte",
+     "label": "Couvercle et tube fixe du réacteur",
+     "explode": [
+      0,
+      -110,
+      0
+     ]
+    },
+    {
+     "call": "bcv_pompe_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de pompe",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trains",
+   "num": 4,
+   "libelle": "Trains épicycloïdaux et réducteur, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Train épicycloïdal complet",
+    "Porte-satellites",
+    "Pignon de sortie et son roulement",
+    "Différentiel"
+   ],
+   "precision": "Six rapports avant avec deux trains. Le train simple réduit une fois pour toutes la vitesse d'entrée de 1,56. Le train double a deux soleils, des satellites courts et longs et une seule couronne : c'est elle qui sort. Dents représentées : 50, 20 et 90 ; 36 et 44, 20 et 26, 96. Rapports représentés : 4,15 / 2,37 / 1,56 / 1,15 / 0,86 / 0,69, marche arrière 3,39. L'arbre intermédiaire et le différentiel réduisent encore de 3,3 à 4,3 selon la voiture",
+   "qte": "2 trains, 1 arbre intermédiaire, 1 différentiel",
+   "position": "Au cœur de la boîte, sur l'axe du moteur ; réducteur et différentiel à l'arrière",
+   "canal": "Réseau constructeur ; pièces neuves ou de réemploi chez les spécialistes de la boîte automatique",
+   "conseil": "Sifflement qui change avec le rapport engagé : train épicycloïdal. Bruit qui suit la vitesse de la voiture dans tous les rapports : roulement du pignon de sortie, arbre intermédiaire ou différentiel. Contrôler le jeu des satellites et leurs axes, les butées à aiguilles, les bagues. Un porte-satellites se remplace complet. Des paillettes dans le carter d'huile imposent de tout nettoyer, refroidisseur compris.",
+   "associees": [
+    "embrayages",
+    "reperes",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_t1_soleil();",
+     "mat": "boite_cvt_fonte",
+     "label": "Train simple : soleil, toujours fixe",
+     "explode": [
+      0,
+      -62,
+      0
+     ]
+    },
+    {
+     "call": "bau_t1_satellites();",
+     "mat": "acier_poli",
+     "label": "Train simple : 5 satellites",
+     "explode": [
+      0,
+      -26,
+      0
+     ]
+    },
+    {
+     "call": "bau_t1_porte();",
+     "mat": "boite_cvt_mobile",
+     "label": "Train simple : porte-satellites",
+     "explode": [
+      0,
+      13,
+      0
+     ]
+    },
+    {
+     "call": "bau_t1_entree();",
+     "mat": "boite_cvt_moteur",
+     "label": "Train simple : couronne et arbre d'entrée",
+     "explode": [
+      0,
+      195,
+      0
+     ]
+    },
+    {
+     "call": "bau_t2_petit_soleil();",
+     "mat": "acier",
+     "label": "Train double : petit soleil, mené par E1",
+     "explode": [
+      0,
+      280,
+      0
+     ]
+    },
+    {
+     "call": "bau_t2_grand_soleil();",
+     "mat": "acier",
+     "label": "Train double : grand soleil et son tambour, mené par E3 ou bloqué par F1",
+     "explode": [
+      0,
+      495,
+      0
+     ]
+    },
+    {
+     "call": "bau_t2_roulement();",
+     "mat": "acier_poli",
+     "label": "Roulement du pignon de sortie",
+     "explode": [
+      0,
+      65,
+      -240
+     ]
+    },
+    {
+     "call": "bau_t2_sortie();",
+     "mat": "boite_cvt_roues",
+     "label": "Train double : couronne et pignon de sortie",
+     "explode": [
+      0,
+      100,
+      -240
+     ]
+    },
+    {
+     "call": "bau_t2_satellites_longs();",
+     "mat": "acier_poli",
+     "label": "Train double : 4 satellites longs et 4 courts",
+     "explode": [
+      0,
+      140,
+      -240
+     ]
+    },
+    {
+     "call": "bau_t2_satellites_courts();",
+     "mat": "bronze",
+     "label": "Train double : 4 satellites longs et 4 courts",
+     "explode": [
+      0,
+      140,
+      -240
+     ]
+    },
+    {
+     "call": "bau_t2_porte();",
+     "mat": "boite_cvt_mobile",
+     "label": "Train double : porte-satellites",
+     "explode": [
+      0,
+      198,
+      -240
+     ]
+    },
+    {
+     "call": "bau_rd_inter();",
+     "mat": "boite_cvt_roues",
+     "label": "Arbre intermédiaire",
+     "explode": [
+      0,
+      40,
+      209
+     ]
+    },
+    {
+     "call": "bau_rd_roulements();",
+     "mat": "acier_poli",
+     "label": "Arbre intermédiaire",
+     "explode": [
+      0,
+      40,
+      209
+     ]
+    },
+    {
+     "call": "bcv_rd_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de couronne",
+     "explode": [
+      0,
+      -425,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_boitier();",
+     "mat": "boite_cvt_fonte",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bcv_rd_pignons();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bau_rd_diff_roulements();",
+     "mat": "acier_poli",
+     "label": "Différentiel",
+     "explode": [
+      0,
+      -350,
+      310
+     ]
+    },
+    {
+     "call": "bau_rd_couronne();",
+     "mat": "boite_cvt_roues",
+     "label": "Couronne de différentiel",
+     "explode": [
+      0,
+      -235,
+      310
+     ]
+    }
+   ]
+  },
+  {
+   "id": "embrayages",
+   "num": 5,
+   "libelle": "Embrayages, freins multidisques et roue libre, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Kit de disques garnis",
+    "Kit de disques lisses",
+    "Pistons et joints de piston",
+    "Kit de réfection complet",
+    "Roue libre"
+   ],
+   "precision": "Un embrayage relie deux pièces qui tournent, un frein bloque une pièce sur le carter. Même principe : l'huile pousse un piston qui serre des disques garnis entre des disques lisses. La roue libre bloque seule le porte-satellites du train double en 1re, puis le laisse tourner dès la 2e, sans à-coup. Représentés : 3 ou 4 disques garnis par organe ; le nombre dépend du couple. Certaines boîtes remplacent un frein à disques par une bande",
+   "qte": "3 embrayages, 2 freins, 1 roue libre",
+   "position": "Autour des trains épicycloïdaux",
+   "canal": "Rechange indépendante (kits de réfection, spécialistes de la boîte automatique) ou réseau constructeur",
+   "conseil": "Régime qui monte au passage d'un rapport, choc, prise lente : contrôler huile, niveau et adaptations avant d'ouvrir. Comparer les rapports défaillants au tableau d'enclenchement pour trouver l'organe. Pas de départ en D, mais départ correct en 1re forcée : roue libre. Disques neufs à tremper dans l'huile de la boîte avant montage ; jeu du paquet à la cote du constructeur, avec le disque de réglage ; joints de piston neufs ; sens de montage de la roue libre à repérer.",
+   "associees": [
+    "trains",
+    "bloc",
+    "reperes"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_e1_piston();",
+     "mat": "alu_piston",
+     "label": "Embrayage E1 (1re à 4e) : piston",
+     "explode": [
+      0,
+      225,
+      0
+     ]
+    },
+    {
+     "call": "bau_e1_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Embrayage E1 (1re à 4e) : disques",
+     "explode": [
+      0,
+      240,
+      0
+     ]
+    },
+    {
+     "call": "bau_e1_lisses();",
+     "mat": "acier",
+     "label": "Embrayage E1 (1re à 4e) : disques",
+     "explode": [
+      0,
+      240,
+      0
+     ]
+    },
+    {
+     "call": "bau_e3_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Embrayage E3 (3e, 5e, marche arrière) : disques",
+     "explode": [
+      0,
+      430,
+      0
+     ]
+    },
+    {
+     "call": "bau_e3_lisses();",
+     "mat": "acier",
+     "label": "Embrayage E3 (3e, 5e, marche arrière) : disques",
+     "explode": [
+      0,
+      430,
+      0
+     ]
+    },
+    {
+     "call": "bau_e3_piston();",
+     "mat": "alu_piston",
+     "label": "Embrayage E3 (3e, 5e, marche arrière) : piston",
+     "explode": [
+      0,
+      445,
+      0
+     ]
+    },
+    {
+     "call": "bau_f1_cylindre();",
+     "mat": "boite_cvt_tole",
+     "label": "Frein F1 (2e et 6e) : cylindre et piston",
+     "explode": [
+      0,
+      630,
+      0
+     ]
+    },
+    {
+     "call": "bau_f1_piston();",
+     "mat": "alu_piston",
+     "label": "Frein F1 (2e et 6e) : cylindre et piston",
+     "explode": [
+      0,
+      642,
+      0
+     ]
+    },
+    {
+     "call": "bau_f1_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Frein F1 (2e et 6e) : disques",
+     "explode": [
+      0,
+      658,
+      0
+     ]
+    },
+    {
+     "call": "bau_f1_lisses();",
+     "mat": "acier",
+     "label": "Frein F1 (2e et 6e) : disques",
+     "explode": [
+      0,
+      658,
+      0
+     ]
+    },
+    {
+     "call": "bau_rl();",
+     "mat": "bronze",
+     "label": "Roue libre (1re)",
+     "explode": [
+      0,
+      280,
+      -240
+     ]
+    },
+    {
+     "call": "bau_f2_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Frein F2 (marche arrière, frein moteur en 1re) : disques",
+     "explode": [
+      0,
+      294,
+      -240
+     ]
+    },
+    {
+     "call": "bau_f2_lisses();",
+     "mat": "acier",
+     "label": "Frein F2 (marche arrière, frein moteur en 1re) : disques",
+     "explode": [
+      0,
+      294,
+      -240
+     ]
+    },
+    {
+     "call": "bau_f2_piston();",
+     "mat": "alu_piston",
+     "label": "Frein F2 (marche arrière, frein moteur en 1re) : piston",
+     "explode": [
+      0,
+      308,
+      -240
+     ]
+    },
+    {
+     "call": "bau_e2_garnis();",
+     "mat": "boite_cvt_garniture",
+     "label": "Embrayage E2 (4e, 5e, 6e) : disques",
+     "explode": [
+      0,
+      322,
+      -240
+     ]
+    },
+    {
+     "call": "bau_e2_lisses();",
+     "mat": "acier",
+     "label": "Embrayage E2 (4e, 5e, 6e) : disques",
+     "explode": [
+      0,
+      322,
+      -240
+     ]
+    },
+    {
+     "call": "bau_e2_piston();",
+     "mat": "alu_piston",
+     "label": "Embrayage E2 (4e, 5e, 6e) : piston",
+     "explode": [
+      0,
+      335,
+      -240
+     ]
+    },
+    {
+     "call": "bau_e2_arbre();",
+     "mat": "boite_cvt_moteur",
+     "label": "Embrayage E2 (4e, 5e, 6e) : cloche et arbre d'entrée arrière",
+     "explode": [
+      0,
+      510,
+      -240
+     ]
+    },
+    {
+     "call": "bau_e2_roulement();",
+     "mat": "acier_poli",
+     "label": "Embrayage E2 (4e, 5e, 6e) : cloche et arbre d'entrée arrière",
+     "explode": [
+      0,
+      536,
+      -240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bloc",
+   "num": 6,
+   "libelle": "Bloc hydraulique et électrovannes, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Bloc hydraulique complet",
+    "Mécatronique (bloc et calculateur réunis)",
+    "Jeu d'électrovannes",
+    "Faisceau interne"
+   ],
+   "precision": "Dose la pression de chaque embrayage et de chaque frein, celle de la pompe et le pontage du convertisseur. Représenté : deux demi-blocs, tôle de séparation, 5 électrovannes visibles, sur les 8 que compte ce type de boîte. Selon la boîte, le calculateur est à part ou fixé sur le bloc : l'ensemble s'appelle alors mécatronique",
+   "qte": "1",
+   "position": "Sous les trains, dans le carter d'huile",
+   "canal": "Réseau constructeur, neuf ou en échange standard ; reconditionneurs spécialisés",
+   "conseil": "Lire les défauts et les valeurs d'adaptation avant de déposer. À-coups à chaud : électrovanne usée ou alésage de tiroir marqué. Propreté absolue, repérer billes et ressorts, serrage au couple dans l'ordre du constructeur. Une mécatronique neuve ou échangée se code au véhicule. Ensuite : remise à zéro des adaptations, puis apprentissage au diagnostic et essai sur route, huile à la température prescrite.",
+   "associees": [
+    "crepine",
+    "huile",
+    "capteurs",
+    "embrayages"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_bh_corps();",
+     "mat": "alu_fonderie",
+     "label": "Demi-blocs",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_tole();",
+     "mat": "boite_cvt_tole",
+     "label": "Tôle de séparation",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_vannes();",
+     "mat": "acier",
+     "label": "Électrovannes",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    },
+    {
+     "call": "bcv_bh_prises();",
+     "mat": "plastique_noir",
+     "label": "Électrovannes",
+     "explode": [
+      0,
+      -130,
+      -30
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crepine",
+   "num": 7,
+   "libelle": "Crépine et carter d'huile, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Kit de vidange (crépine, joint, vis, huile)",
+    "Crépine seule",
+    "Carter d'huile avec filtre intégré",
+    "Joint de carter d'huile",
+    "Bouchon et rondelle"
+   ],
+   "precision": "La crépine retient les particules avant la pompe, les aimants captent la limaille. Le kit de vidange réunit crépine, joint de carter, bouchon ou rondelle, souvent les vis et l'huile. Sur certaines boîtes, carter en plastique et filtre forment une seule pièce ; sur d'autres, la crépine n'est accessible que boîte ouverte",
+   "qte": "1 crépine, 1 carter, 2 aimants",
+   "position": "Sous la boîte ; crépine sous le bloc hydraulique",
+   "canal": "Rechange indépendante (kit de vidange) ou réseau constructeur",
+   "conseil": "À changer avec l'huile quand la boîte s'ouvre par le dessous. Dépôt gris fin sur les aimants : usure normale ; copeaux ou paillettes : boîte à diagnostiquer. Portées propres et sèches, joint et vis neufs si prescrits, serrage en croix au couple. Joint de crépine huilé, l'ancien ne doit pas rester dans le bloc.",
+   "associees": [
+    "huile",
+    "bloc",
+    "pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_crepine_joint();",
+     "mat": "caoutchouc",
+     "label": "Crépine et son joint",
+     "explode": [
+      0,
+      -130,
+      -60
+     ]
+    },
+    {
+     "call": "bcv_crepine();",
+     "mat": "plastique_noir",
+     "label": "Crépine et son joint",
+     "explode": [
+      0,
+      -130,
+      -85
+     ]
+    },
+    {
+     "call": "bcv_crepine_toile();",
+     "mat": "acier_poli",
+     "label": "Toile de la crépine",
+     "explode": [
+      0,
+      -130,
+      -125
+     ]
+    },
+    {
+     "call": "bcv_pan_aimants();",
+     "mat": "boite_cvt_aimant",
+     "label": "Aimants du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -150
+     ]
+    },
+    {
+     "call": "bcv_joint_pan();",
+     "mat": "boite_cvt_liege",
+     "label": "Joint du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -175
+     ]
+    },
+    {
+     "call": "bcv_pan();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -215
+     ]
+    },
+    {
+     "call": "bcv_pan_vis();",
+     "mat": "acier",
+     "label": "Vis du carter d'huile",
+     "explode": [
+      0,
+      -130,
+      -255
+     ]
+    },
+    {
+     "call": "bcv_pan_bouchon();",
+     "mat": "acier",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      -130,
+      -250
+     ]
+    },
+    {
+     "call": "bcv_pan_rondelle();",
+     "mat": "bronze",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      -130,
+      -235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "refroidisseur",
+   "num": 8,
+   "libelle": "Refroidisseur d'huile de boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Échangeur eau et huile bridé sur la boîte",
+    "Échangeur intégré au radiateur",
+    "Radiateur d'huile à air",
+    "Joints et canalisations"
+   ],
+   "precision": "Refroidit l'huile, chauffée surtout par le glissement du convertisseur. Représenté : échangeur à plaques bridé sur le carter et traversé par le liquide de refroidissement. Sur d'autres voitures, il est dans la boîte à eau du radiateur ou devant celui-ci, avec des canalisations et parfois un thermostat",
+   "qte": "1",
+   "position": "Sur le flanc du carter, ou au radiateur",
+   "canal": "Rechange indépendante (équipementiers de la thermique) ou réseau constructeur",
+   "conseil": "Après une casse interne ou un échange de boîte : le remplacer, ou le rincer avec ses canalisations selon la méthode du constructeur ; la limaille restée dedans détruit la boîte neuve. Huile rosée et laiteuse, ou huile dans le vase d'expansion : échangeur percé, ne plus rouler et traiter les deux circuits. Joints neufs, puis purge du circuit de refroidissement.",
+   "associees": [
+    "huile",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_ech_joints();",
+     "mat": "caoutchouc",
+     "label": "Joints de l'échangeur",
+     "explode": [
+      -30,
+      370,
+      270
+     ]
+    },
+    {
+     "call": "bau_ech_plaques();",
+     "mat": "alu_fonderie",
+     "label": "Échangeur eau et huile",
+     "explode": [
+      0,
+      370,
+      270
+     ]
+    },
+    {
+     "call": "bau_ech_tubulures();",
+     "mat": "alu_piston",
+     "label": "Échangeur eau et huile",
+     "explode": [
+      0,
+      370,
+      270
+     ]
+    },
+    {
+     "call": "bau_ech_vis();",
+     "mat": "acier_noir",
+     "label": "Vis de l'échangeur",
+     "explode": [
+      70,
+      370,
+      270
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capteurs",
+   "num": 9,
+   "libelle": "Capteurs de vitesse et contacteur de position, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Capteur de vitesse d'entrée",
+    "Capteur de vitesse de sortie",
+    "Contacteur de position (P, R, N, D)",
+    "Capteur de température d'huile"
+   ],
+   "precision": "Le calculateur compare la vitesse d'entrée et la vitesse de sortie : il en déduit le rapport réel et le moindre patinage. Le contacteur de position indique P, R, N ou D, autorise le démarrage et allume les feux de recul. La sonde de température règle les pressions et sert à faire le niveau. Selon la boîte, une partie de ces capteurs est dans la mécatronique",
+   "qte": "2 capteurs de vitesse, 1 contacteur, 1 sonde de température",
+   "position": "Sur le carter, sur l'axe de sélection et sur le bloc hydraulique",
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "conseil": "Boîte bloquée sur un rapport, voyant allumé : lire les défauts, puis comparer les deux vitesses au diagnostic avant de remplacer. Contrôler connecteur et faisceau : l'huile y remonte parfois. Pas de démarrage en P ou voyant de rapport faux : réglage du contacteur, levier en N, avec le calibre ou le repère prévu. Joint torique neuf et huilé.",
+   "associees": [
+    "bloc",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_capteur_entree();",
+     "mat": "plastique_noir",
+     "label": "Capteur de vitesse d'entrée",
+     "explode": [
+      0,
+      430,
+      190
+     ]
+    },
+    {
+     "call": "bau_capteur_sortie();",
+     "mat": "plastique_noir",
+     "label": "Capteur de vitesse de sortie",
+     "explode": [
+      0,
+      390,
+      125
+     ]
+    },
+    {
+     "call": "bau_position_boitier();",
+     "mat": "plastique_noir",
+     "label": "Contacteur de position du sélecteur",
+     "explode": [
+      0,
+      640,
+      120
+     ]
+    },
+    {
+     "call": "bau_position_axe();",
+     "mat": "acier",
+     "label": "Axe et levier de sélection",
+     "explode": [
+      0,
+      640,
+      165
+     ]
+    },
+    {
+     "call": "bcv_bh_capteurs();",
+     "mat": "bronze",
+     "label": "Capteurs de pression et de température, sur le bloc",
+     "explode": [
+      0,
+      -130,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 10,
+   "libelle": "Joints, boîte automatique",
+   "vendable": true,
+   "sous_familles": [
+    "Bague d'étanchéité de convertisseur",
+    "Bague de sortie de roue",
+    "Pochette de joints",
+    "Segments et joints de piston"
+   ],
+   "precision": "Bague à lèvre du convertisseur, deux bagues de sortie de roue, joint du couvercle arrière (souvent remplacé par de la pâte d'étanchéité). La pochette de réfection ajoute les joints de piston, les segments d'arbre et les joints toriques. Dimensions propres à la boîte",
+   "qte": "3 bagues, 1 joint de couvercle",
+   "position": "Convertisseur, sorties de roue, couvercle arrière",
+   "canal": "Rechange indépendante (bagues, pochettes de joints) ou réseau constructeur",
+   "conseil": "Huile dans la cloche : bague du convertisseur, à changer boîte déposée, en contrôlant la portée du moyeu. Bague de sortie neuve à chaque dépose d'arbre de transmission, posée à l'outil et graissée. Contrôler le reniflard : bouché, il fait sortir l'huile par les lèvres. Toute fuite se traite vite : un manque d'huile fait patiner les embrayages.",
+   "associees": [
+    "convertisseur",
+    "boite",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_joint_convertisseur();",
+     "mat": "caoutchouc",
+     "label": "Bague du convertisseur",
+     "explode": [
+      0,
+      -265,
+      0
+     ]
+    },
+    {
+     "call": "bcv_joint_droit();",
+     "mat": "caoutchouc",
+     "label": "Bague de sortie de roue droite",
+     "explode": [
+      0,
+      -440,
+      310
+     ]
+    },
+    {
+     "call": "bcv_joint_gauche();",
+     "mat": "caoutchouc",
+     "label": "Bague de sortie de roue gauche",
+     "explode": [
+      0,
+      -215,
+      310
+     ]
+    },
+    {
+     "call": "bau_joint_couvercle();",
+     "mat": "joint_metal",
+     "label": "Joint du couvercle arrière",
+     "explode": [
+      0,
+      -440,
+      -360
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 11,
+   "libelle": "Huile de boîte automatique (ATF) et de boîte à double embrayage",
+   "vendable": true,
+   "sous_familles": [
+    "ATF pour boîte automatique à convertisseur",
+    "Fluide de boîte à variation continue (CVT)",
+    "Huile de boîte à double embrayage à bain d'huile (DCT)"
+   ],
+   "precision": "Elle transmet le couple, commande, graisse et refroidit. Le frottement des disques dépend d'elle : seule la référence exacte du constructeur convient, et deux générations d'une même boîte peuvent demander deux huiles différentes. La couleur ne prouve rien. Contenance totale : 7 L environ pour une boîte transversale à 6 rapports ; une vidange simple n'en renouvelle qu'une partie, car le convertisseur reste plein",
+   "qte": "Selon la boîte : mesurer ce qui sort, puis faire le niveau",
+   "position": "Dans la boîte ; vidange et niveau par le dessous, souvent sans jauge",
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "conseil": "Huile dite « à vie » : des constructeurs automobiles ne prévoient aucun remplacement, mais des fabricants de boîtes et d'huiles conseillent une vidange, en général entre 80 000 et 160 000 km, plus tôt avec remorque, conduite sportive ou forte chaleur. Le plan d'entretien du véhicule fait foi. Niveau : voiture horizontale, moteur au ralenti, levier passé dans chaque position, huile à la température prescrite, lue au diagnostic (de 30 à 55 °C environ selon la boîte), jusqu'au mince filet d'huile au trop-plein. Trop froide, on remplit trop ; trop chaude, pas assez. Remettre à zéro le compteur de vieillissement s'il existe.",
+   "associees": [
+    "crepine",
+    "refroidisseur",
+    "convertisseur"
+   ],
+   "ancre": [
+    139,
+    850,
+    -345
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bau_huile();",
+     "mat": "boite_cvt_bidon",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "bau_huile_etiquette();",
+     "mat": "boite_cvt_etiquette",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 12,
+   "libelle": "Boîte automatique complète",
+   "vendable": true,
+   "sous_familles": [
+    "Boîte en échange standard",
+    "Boîte neuve",
+    "Boîte d'occasion contrôlée"
+   ],
+   "precision": "Boîte entière, avec ou sans convertisseur et mécatronique selon l'offre. Représentée : boîte transversale à 6 rapports pour voiture à traction, carters translucides. Masse : 80 à 95 kg environ, à déposer avec un vérin de boîte. Les boîtes à 8 rapports et plus gardent les mêmes organes, avec un train ou deux de plus",
+   "qte": "1",
+   "position": "Sous le capot, accolée au moteur, transversale ou en long selon la voiture",
+   "canal": "Échange standard (boîte reconditionnée contre l'ancienne) ou réseau constructeur, neuve",
+   "conseil": "Avant d'échanger : défauts, niveau et aspect de l'huile, tension de batterie, faisceau et masses. Relever la référence sur la plaque de la boîte. Demander si le convertisseur est compris ; sinon, le remplacer aussi après une casse. Rincer ou remplacer le refroidisseur : c'est souvent une condition de la garantie. Après la pose : codage, huile au niveau à la bonne température, remise à zéro des adaptations, apprentissage et essai progressif.",
+   "associees": [
+    "convertisseur",
+    "refroidisseur",
+    "huile",
+    "bloc"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "bcv_cloche();",
+     "mat": "boite_cvt_carter",
+     "label": "Cloche du convertisseur",
+     "explode": [
+      0,
+      -500,
+      -360
+     ]
+    },
+    {
+     "call": "bau_carter();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      -460,
+      -360
+     ]
+    },
+    {
+     "call": "bau_carter_palier();",
+     "mat": "boite_cvt_carter",
+     "label": "Carter principal",
+     "explode": [
+      0,
+      -460,
+      -360
+     ]
+    },
+    {
+     "call": "bau_couvercle();",
+     "mat": "boite_cvt_carter",
+     "label": "Couvercle arrière",
+     "explode": [
+      0,
+      -420,
+      -360
+     ]
+    },
+    {
+     "call": "bau_couvercle_vis();",
+     "mat": "acier",
+     "label": "Vis du couvercle arrière",
+     "explode": [
+      0,
+      -350,
+      -360
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Fascicule de formation, boîte automatique transversale à 6 rapports : coupe page 6, organes pages 27 à 29, tableau d'enclenchement page 32 ; figures regardées en image",
+   "url": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_291_6speed_Automatic_Gearbox_09d.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier, boîte transversale à 6 rapports de même architecture : rapports, 8 électrovannes, 7 litres, 94 kg",
+   "url": "https://workshop-manuals.com/ford/mondeo_2007.5_02.2007/mechanical_repairs/3_powertrain/307_automatic_transmission-transaxle/307-01_automatic_transmission-transaxle_vehicles_with_6-speed_automatic_transmission_(awf21)/description_and_operation/automatic_transmission/"
+  },
+  {
+   "titre": "Manuel d'atelier : niveau à 55 °C au trop-plein",
+   "url": "https://workshop-manuals.com/ford/mondeo_2007.5_02.2007/mechanical_repairs/3_powertrain/307_automatic_transmission-transaxle/307-01_automatic_transmission-transaxle_vehicles_with_6-speed_automatic_transmission_(awf21)/description_and_operation/diagnosis_and_testing/general_procedures/transmission_fluid_level_check/"
+  },
+  {
+   "titre": "Manuel d'atelier : calculateur et contacteur de position, réglage et configuration",
+   "url": "https://workshop-manuals.com/ford/mondeo_2007.5_02.2007/mechanical_repairs/3_powertrain/307_automatic_transmission-transaxle/307-01_automatic_transmission-transaxle_vehicles_with_6-speed_automatic_transmission_(awf21)/description_and_operation/diagnosis_and_testing/general_procedures/removal_and_installation/transmission_control_module_(tcm)/"
+  },
+  {
+   "titre": "Manuel d'atelier : contrôle du niveau d'huile, effet de la température",
+   "url": "https://workshop-manuals.com/skoda/octavia-mk2/power_transmission/gearbox_09g/automatic_gearbox_control_assembly_housing/checking_and_topping_up_atf_level/checking_and_topping_up_atf_level/"
+  },
+  {
+   "titre": "Conseils de vidange d'un fabricant de boîtes : niveau entre 30 et 40 °C",
+   "url": "https://aftermarket.zf.com/sg/aftermarket-portal/for-workshops/useful-tips/transmission-oil-change-pc/"
+  },
+  {
+   "titre": "Fabricant de boîtes : vidange conseillée après 80 000 à 120 000 km ou huit ans",
+   "url": "https://www.automotiveworld.com/?p=245761"
+  },
+  {
+   "titre": "Fabricant d'huile : intervalles et part d'huile renouvelée",
+   "url": "https://shop.valvolineglobal.com/blog/how-to-check-and-change-your-transmission-fluid"
+  },
+  {
+   "titre": "Notice de pose d'une boîte : rinçage du refroidisseur, apprentissage",
+   "url": "https://documents.holley.com/118001bm_instruction.pdf"
+  },
+  {
+   "titre": "Notice de pose d'une boîte reconditionnée : refroidisseur rincé à chaud ou remplacé, convertisseur rempli",
+   "url": "https://cdn.shopify.com/s/files/1/0618/5694/0187/files/68REF_instal.pdf"
+  },
+  {
+   "titre": "Vidange conseillée entre 80 000 et 120 000 km ou huit ans",
+   "url": "https://j2rauto.com/reseaux/les-boites-auto-ca-sentretient"
+  },
+  {
+   "titre": "Huile dite à vie : limites",
+   "url": "https://www.aaa.com/autorepair/articles/automatic-transmission-fluid-service"
+  }
+ ]
+}

@@ -363,7 +363,7 @@
     "Kit courroie et galets",
     "Kit courroie, tendeur double effet et galets"
    ],
-   "precision": "Transmet le couple dans les deux sens : elle est tirée par le vilebrequin en charge, puis par la machine à la relance. Version renforcée, 6 à 8 nervures (profil PK) selon moteur ; pas de 3,56 mm. Modèle représenté : 6 nervures, environ 1 080 mm",
+   "precision": "Transmet le couple dans les deux sens : elle est tirée par le vilebrequin en charge, puis par la machine à la relance. Version renforcée, nervures au profil PK (pas de 3,56 mm), en nombre variable selon le moteur. Modèle représenté : 6 nervures, environ 1 080 mm",
    "qte": "1",
    "position": "Façade accessoires, côté distribution",
    "conseil": "Ne jamais monter une courroie d'accessoires ordinaire de même longueur : suivre la référence prévue pour l'alterno-démarreur. Courroie neuve conseillée à chaque dépose de la machine. La remplacer avec son tendeur si elle est craquelée, lustrée ou bruyante à la relance. Couper le contact et neutraliser le 48 V avant d'approcher les mains : le moteur peut se relancer seul.",
@@ -789,7 +789,7 @@
     "Batterie 48 V seule",
     "Bloc batterie 48 V et convertisseur réunis"
    ],
-   "precision": "Petite réserve tampon, de l'ordre de 10 Ah et d'un demi-kilowattheure, à vérifier dans la documentation du constructeur ; 12 à 14 éléments en série selon la chimie. Tension de service : 36 à 52 V, 54 V au plus pendant une récupération. Elle contient sa carte de gestion, un contacteur, un fusible et un capteur de courant. Modèle représenté : 12 éléments, 8 Ah",
+   "precision": "Petite réserve tampon, de 8 à 18 Ah environ et d'un demi-kilowattheure à 0,8 kWh selon le modèle ; par exemple 14 éléments en série sur un modèle de 8 Ah. Tension de service : 36 à 52 V, 54 V au plus pendant une récupération. Elle contient sa carte de gestion, un contacteur, un fusible et un capteur de courant. Modèle représenté : 12 éléments, 8 Ah",
    "qte": "1",
    "position": "Sous un siège, dans le coffre ou sous le plancher ; rapprochée du moteur sur cette vue",
    "conseil": "Ne jamais l'ouvrir, la court-circuiter ni la charger avec un chargeur 12 V. Habilitation : les seuils généraux de l'INRS sont 60 V continu et 180 Ah, et le 48 V reste au-dessous ; mais l'INRS la demande aussi à qui travaille sur l'équipement électrique d'un véhicule. L'employeur évalue le risque, forme et habilite selon l'opération et la NF C18-550. Arc et court-circuit restent dangereux : outils isolés, lunettes, bagues et montre retirées. Remplacement : référence d'origine et adaptation au diagnostic. Bac gonflé ou choqué : isoler dehors et suivre la procédure lithium.",
@@ -1126,7 +1126,7 @@
     "Batterie EFB (Start & Stop)",
     "Batterie AGM (Start & Stop, freinage récupératif)"
    ],
-   "precision": "12 V : alimente le réseau de bord, réveille les calculateurs et lance le démarreur à froid. Typiquement 40 à 95 Ah et 360 à 850 A (EN) en voiture particulière. Modèle représenté : AGM format L2 (242 × 175 × 190 mm)",
+   "precision": "12 V : alimente le réseau de bord, réveille les calculateurs et lance le démarreur à froid. Typiquement 40 à 110 Ah en voiture particulière, pour un courant de démarrage à froid de 350 à 950 A environ (norme EN), inscrit sur l'étiquette. Modèle représenté : AGM format L2 (242 × 175 × 190 mm)",
    "qte": "1",
    "position": "Compartiment moteur ou coffre",
    "conseil": "Garder technologie, capacité, format et polarité d'origine, puis la déclarer au diagnostic si le véhicule le demande. Débrancher le − en premier, le rebrancher en dernier. La débrancher ne coupe pas le 48 V. Démarrage de secours : seulement sur les points 12 V prévus, jamais sur le 48 V.",
@@ -1227,10 +1227,10 @@
     "Câble ou tresse de masse",
     "Câble de charge convertisseur"
    ],
-   "precision": "Sections courantes 16 à 50 mm² selon cylindrée, cosses à œillet M6 à M10. Le câble de charge part du convertisseur, et non plus d'un alternateur",
+   "precision": "Forte section, propre au véhicule : le démarreur appelle plusieurs centaines d'ampères, cosses à œillet M6 à M10. Le câble de charge part du convertisseur, et non plus d'un alternateur",
    "qte": "3 (1 de chaque)",
    "position": "Batterie 12 V, convertisseur, démarreur, caisse",
-   "conseil": "Contrôler la chute de tension au démarrage (< 0,5 V par câble) ; remplacer tout câble oxydé ou à gaine fendue. Ne jamais relier une masse 12 V et une masse 48 V sur la même vis.",
+   "conseil": "Contrôler la chute de tension au démarrage (moins de 0,5 V sur le câble positif, 0,3 V au plus côté masse) ; remplacer tout câble oxydé ou à gaine fendue. Ne jamais relier une masse 12 V et une masse 48 V sur la même vis.",
    "associees": [
     "batterie",
     "dcdc",
@@ -1301,12 +1301,12 @@
     "Démarreur à réducteur",
     "Démarreur renforcé Start & Stop"
    ],
-   "precision": "12 V ; typiquement 0,8 à 2,2 kW en voiture particulière. Souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur. Certains modèles n'en ont pas",
+   "precision": "12 V ; le plus souvent 1,2 à 2 kW en voiture particulière, un peu moins sur les petits moteurs. Souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur. Certains modèles n'en ont pas",
    "qte": "1, selon modèle",
    "position": "Carter d'embrayage, arrière moteur",
    "selon": {
     "hybride": {
-     "precision": "Propre à l'hybride léger 48 V : les hybrides à train épicycloïdal n'ont pas de démarreur. 12 V, typiquement 0,8 à 2,2 kW, souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur"
+     "precision": "Propre à l'hybride léger 48 V : les hybrides à train épicycloïdal n'ont pas de démarreur. 12 V, le plus souvent 1,2 à 2 kW, souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur"
     }
    },
    "conseil": "Si le moteur démarre à froid mais ne se relance pas à chaud, chercher côté 48 V, courroie et tendeur. S'il ne démarre qu'à chaud, contrôler la batterie 12 V, ses câbles et le démarreur. Contrôler la couronne de volant.",

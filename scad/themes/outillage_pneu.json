@@ -771,7 +771,7 @@
    "precision": "Gonfle, mesure et dégonfle avec la même gâchette : à fond pour gonfler, à mi-course pour purger, relâchée pour lire. L'embout à agrafe tient seul sur la valve et permet de rester à distance. Représenté à 80 % de sa taille, avec un flexible raccourci",
    "qte": "1 par atelier",
    "position": "Poste pneumatique",
-   "conseil": "MISE EN PLACE DU TALON, étape dangereuse : pneu bien fixé, embout à agrafe et flexible long (3 m pour les gros pneus), jamais la tête ni les mains au-dessus de la roue, jamais face au flanc ; rester hors de la trajectoire d'un éclatement. PRESSION MAXIMALE : si les talons ne sont pas en place à 2,75 bar (40 psi), dégonfler, relubrifier et recommencer. Talons en place, monter à 3 bar pour finir de les asseoir. Suivre la plus basse des limites écrites sur le pneu, la jante et la machine. Le talon ne se place pas : dégonfler, relubrifier, recommencer, ne jamais monter plus haut. Pneu de camionnette, gros pneu ou pneu qui a roulé à plat : cage de gonflage. Ensuite, remettre l'obus et régler à froid la pression du véhicule. Faire contrôler le manomètre régulièrement.",
+   "conseil": "MISE EN PLACE DU TALON, étape dangereuse : pneu bien fixé, embout à agrafe et flexible long (3 m pour les gros pneus), jamais la tête ni les mains au-dessus de la roue, jamais face au flanc ; rester hors de la trajectoire d'un éclatement. PRESSION MAXIMALE : si les talons ne sont pas en place à 2,75 bar (40 psi), dégonfler, relubrifier et recommencer. Talons en place, monter à 3 bar pour finir de les asseoir. Suivre la plus basse des limites écrites sur le pneu, la jante et la machine. Le talon ne se place pas : dégonfler, relubrifier, recommencer, ne jamais monter plus haut. Pneu de camionnette, gros pneu, pneu qui a roulé à plat ou machine qui ne bloque pas la roue : cage de gonflage. Ensuite, remettre l'obus et régler à froid la pression du véhicule. Faire contrôler le manomètre régulièrement.",
    "associees": [
     "outil_valve",
     "demonte_pneu"
@@ -1737,7 +1737,7 @@
    "precision": "Répare une perforation de la bande de roulement. Le champignon se pose par l'intérieur : sa tige bouche le trou, sa coupelle rend l'étanchéité. La mèche se pousse de l'extérieur, à l'aiguille, et ne sert que de dépannage. Champignon représenté près de 2 fois plus grand que nature",
    "qte": "1 assortiment par atelier",
    "position": "Poste pneumatique",
-   "conseil": "RÉPARER SEULEMENT dans la bande de roulement, trou de 6 mm au plus. JAMAIS au flanc ni à l'épaule, ni sur un pneu usé à 1,6 mm, qui a roulé à plat ou dont on voit les câbles. Toujours démonter le pneu et regarder l'intérieur. ORDRE : repérer, fraiser le trou dans le sens de la perforation, râper la gomme intérieure sans toucher les câbles, dissolution, séchage, tirer le champignon, passer la roulette du centre vers les bords, couper la tige à ras. Deux réparations ne se chevauchent pas. Pneu à roulage à plat ou à indice de vitesse élevé : accord du manufacturier à vérifier. Dissolution inflammable, à garder à l'abri d'une flamme et à utiliser avant sa date limite.",
+   "conseil": "RÉPARER SEULEMENT dans la bande de roulement, trou de moins de 6 mm. JAMAIS au flanc ni à l'épaule, ni sur un pneu usé à 1,6 mm, qui a roulé à plat ou dont on voit les câbles. Toujours démonter le pneu et regarder l'intérieur. ORDRE : repérer, fraiser le trou dans le sens de la perforation, râper la gomme intérieure sans toucher les câbles, dissolution, séchage, tirer le champignon, passer la roulette du centre vers les bords, couper la tige à ras. Deux réparations ne se chevauchent pas. Pneu à roulage à plat ou à indice de vitesse élevé : accord du manufacturier à vérifier. Dissolution inflammable, à garder à l'abri d'une flamme et à utiliser avant sa date limite.",
    "associees": [
     "demonte_pneu"
    ],
@@ -1906,7 +1906,7 @@
     "À cadran",
     "Lecteur laser ou plaque de mesure au sol"
    ],
-   "precision": "Mesure la hauteur de gomme restante au fond d'une rainure principale. Minimum légal : 1,6 mm ; un pneu neuf a 7 à 9 mm. Représentée 1,6 fois plus grande que nature, sur un morceau de bande de roulement avec son témoin d'usure",
+   "precision": "Mesure la hauteur de gomme restante au fond d'une rainure principale. Minimum légal : 1,6 mm ; un pneu neuf a 8 mm environ. Représentée 1,6 fois plus grande que nature, sur un morceau de bande de roulement avec son témoin d'usure",
    "qte": "1 par atelier",
    "position": "Poste pneumatique",
    "conseil": "Remettre à zéro sur une surface plane. Poser la semelle à plat et la pointe au fond de la rainure, jamais sur le témoin d'usure. Mesurer à l'intérieur, au centre et à l'extérieur, en plusieurs points du tour. Bords usés : pression trop basse ; centre usé : pression trop haute ; un seul bord usé : géométrie à contrôler. Pneu hiver : peu efficace sur neige sous 4 mm environ.",

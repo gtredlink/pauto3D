@@ -140,7 +140,7 @@
     "Capteur intégré à la vanne (non vendu seul)",
     "Capteur rapporté vissé"
    ],
-   "precision": "Capteur sans contact (effet Hall), 3 à 5 broches ; mesure l'angle de la roue de sortie, donc l'ouverture du clapet. Modèle représenté : capteur rapporté sur le couvercle de la vanne",
+   "precision": "Potentiomètre ou capteur sans contact (effet Hall) selon la vanne, 3 à 5 broches ; mesure l'angle de la roue de sortie, donc l'ouverture du clapet. Modèle représenté : capteur rapporté sur le couvercle de la vanne",
    "qte": "1",
    "position": "Sur le couvercle de la vanne EGR, dans l'axe de la tige",
    "conseil": "Sur beaucoup de vannes le capteur n'est pas vendu seul : remplacer la vanne. Apprentissage des butées à la valise après montage.",

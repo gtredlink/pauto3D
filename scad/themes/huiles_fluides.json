@@ -910,7 +910,7 @@
     "Huile spécifique constructeur"
    ],
    "precision": "Classification API et grade de viscosité ; essence et diesel (pas de boîte de vitesses sur un électrique, voir huile de réducteur). Modèle représenté : bidon de 1 L (75W-80, API GL-4) avec bec verseur souple",
-   "qte": "Souvent 1,5 à 2,5 L",
+   "qte": "Selon la boîte : par exemple 2,4 L, 2,9 L ou 4,2 L",
    "position": "Carter de boîte de vitesses",
    "conseil": "GL-5 seulement si le constructeur l'autorise (additifs extrême pression agressifs pour certains synchroniseurs) ; remplir jusqu'au bord de l'orifice de remplissage, véhicule à plat ; bouchons et joints neufs.",
    "explode": [

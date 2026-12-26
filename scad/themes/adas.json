@@ -283,7 +283,7 @@
    "precision": "Lit marquages, panneaux, véhicules et piétons : maintien de voie, freinage d'urgence, feux de route automatiques ; modèle représenté : caméra à un objectif, montée sur tourillons",
    "qte": "1",
    "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
-   "conseil": "CALIBRAGE : après remplacement de la caméra ou du pare-brise, après sa dépose, et souvent après un réglage de géométrie ou un changement de hauteur de caisse. Statique (mire devant le véhicule), dynamique (roulage de 5 à 30 minutes sur route bien marquée, sans pluie ni neige) ou les deux : le constructeur impose la méthode, elles ne se remplacent pas. Conditions : pneus à la bonne pression, caisse à hauteur, direction droite, pare-brise propre. Compter de 15 minutes à plus d'une heure. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : après remplacement de la caméra ou du pare-brise, après sa dépose, et souvent après un réglage de géométrie ou un changement de hauteur de caisse. Statique (mire devant le véhicule), dynamique (roulage sur route bien marquée, sans pluie ni neige, à la vitesse et pendant la durée demandées par l'outil) ou les deux : le constructeur impose la méthode, elles ne se remplacent pas. Conditions : pneus à la bonne pression, caisse à hauteur, direction droite, pare-brise propre. La durée varie beaucoup selon le véhicule et la méthode. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
    "associees": [
     "pare_brise",
     "calculateur_adas",
@@ -980,7 +980,7 @@
    "precision": "Fiches étanches à languette dans les pare-chocs, fiches de données pour les caméras",
    "qte": "1 par capteur",
    "position": "Sur chaque capteur",
-   "conseil": "Réparation : raccord neuf, épissures à plus de 100 mm du connecteur, deux au plus sur un circuit de sécurité. Ces règles varient selon le constructeur : vérifier celles du véhicule.",
+   "conseil": "Réparation : seulement si le constructeur l'autorise, avec le raccord neuf qu'il prévoit et à la distance du connecteur qu'il fixe. Sur les circuits d'airbag et de ceinture, certains constructeurs réservent toute réparation de câblage à leur réseau.",
    "associees": [
     "faisceau"
    ],

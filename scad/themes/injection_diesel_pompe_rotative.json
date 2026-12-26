@@ -91,7 +91,7 @@
    "precision": "Tubes acier Ø 6 × 2 environ, de même longueur pour chaque cylindre, écrous à cône M12 à M14",
    "qte": "4",
    "position": "Sorties de la pompe → porte-injecteurs",
-   "conseil": "Ne pas tordre ni intervertir les conduites ; purger en desserrant les écrous côté injecteurs au démarreur.",
+   "conseil": "Ne pas tordre ni intervertir les conduites ; purger selon la méthode du constructeur. Si elle demande de desserrer les écrous côté injecteurs, le faire moteur arrêté, puis actionner le démarreur les mains loin des raccords, avec des lunettes de protection : le jet de gazole sous pression traverse la peau.",
    "associees": [
     "pompe",
     "porte_injecteurs"

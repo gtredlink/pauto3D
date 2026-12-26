@@ -101,7 +101,7 @@
     "Bouchon à soupape",
     "Bouchon sans soupape"
    ],
-   "precision": "Bouchon à soupape de surpression, tarage typiquement 1,4 à 1,6 bar ; bouchon non taré sur certains circuits à basse pression",
+   "precision": "Bouchon à soupape de surpression, tarage propre au circuit, inscrit sur le bouchon ; bouchon non taré sur certains circuits à basse pression",
    "qte": "1",
    "position": "Sur le vase d'expansion",
    "canal": "Rechange indépendante ou réseau constructeur",
@@ -163,7 +163,7 @@
     "Durite de vase / de dégazage",
     "Raccord rapide seul"
    ],
-   "precision": "Durites EPDM moulées Ø 16 à 25 mm intérieur, raccords rapides à verrou ; tracés propres à chaque boucle",
+   "precision": "Durites EPDM moulées, raccords rapides à verrou ; tracés propres à chaque boucle",
    "qte": "1 jeu",
    "position": "Entre radiateur, pompes, vanne, chiller, chauffage, électronique, moteur et batterie",
    "canal": "Réseau constructeur",
@@ -260,7 +260,7 @@
     "Moteur seul",
     "Module de commande"
    ],
-   "precision": "Motoventilateur électrique à vitesse variable (commande intégrée), Ø 300 à 400 mm, buse plastique. Modèle représenté : un seul ventilateur",
+   "precision": "Motoventilateur électrique à vitesse variable (commande intégrée), buse plastique. Modèle représenté : un seul ventilateur",
    "qte": "1",
    "position": "Derrière le radiateur basse température et le condenseur, en façade",
    "canal": "Rechange indépendante",
@@ -310,11 +310,11 @@
     "Radiateur basse température (électronique et moteur)",
     "Module radiateur + condenseur"
    ],
-   "precision": "Radiateur basse température aluminium brasé, faisceau 600 à 700 × 350 à 450 mm, boîtes plastique ; souvent assemblé avec le condenseur. Modèle représenté : radiateur seul",
+   "precision": "Radiateur basse température aluminium brasé, boîtes plastique ; souvent assemblé avec le condenseur. Modèle représenté : radiateur seul",
    "qte": "1",
    "position": "Façade avant, devant le motoventilateur",
    "canal": "Rechange indépendante (équipementiers de la thermique) ou réseau constructeur",
-   "conseil": "Liquide de la boucle électronique maintenu sous environ 60 °C : un faisceau colmaté (insectes, feuilles) dégrade la puissance disponible.",
+   "conseil": "La boucle de l'électronique travaille plus froid qu'un circuit de moteur thermique : un faisceau colmaté (insectes, feuilles) dégrade la puissance disponible.",
    "associees": [
     "motoventilateur",
     "durites"
@@ -347,7 +347,7 @@
     "Pompe de boucle batterie",
     "Pompe de chauffage"
    ],
-   "precision": "Pompe centrifuge 12 V à moteur sans balais et électronique intégrée, 20 à 150 W selon boucle, commande PWM ou LIN",
+   "precision": "Pompe centrifuge 12 V à moteur sans balais et électronique intégrée, 15 à 100 W environ selon boucle, commande PWM ou LIN",
    "qte": "2 à 3",
    "position": "Compartiment avant, en partie basse (point bas des boucles)",
    "canal": "Rechange indépendante (équipementiers de la thermique)",
@@ -498,7 +498,7 @@
     "Chauffage haute tension sur liquide",
     "Chauffage haute tension sur air (bloc de climatisation)"
    ],
-   "precision": "Résistances CTP alimentées en haute tension, 3 à 7 kW, sur la boucle de liquide (batterie et habitacle) ou dans le bloc de climatisation (sur l'air). Absent sur certains véhicules à pompe à chaleur. Modèle représenté : sur l'eau",
+   "precision": "Résistances CTP alimentées en haute tension, 2 à 10 kW selon le véhicule, souvent 5 à 7 kW, sur la boucle de liquide (batterie et habitacle) ou dans le bloc de climatisation (sur l'air). Absent sur certains véhicules à pompe à chaleur. Modèle représenté : sur l'eau",
    "qte": "0 à 1",
    "position": "Compartiment avant, sur la boucle batterie / chauffage",
    "canal": "Rechange indépendante pour une partie du parc, sinon réseau constructeur ; pose réservée aux ateliers habilités",
