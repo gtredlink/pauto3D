@@ -21,6 +21,7 @@ for f in sorted(glob.glob(f"{R}/scad/themes/*.json")):
         for c, t in textes(p):
             for m in NB.finditer(t):
                 if re.search(r"représenté", t[max(0, m.start() - 160):m.start()], re.I): continue      # cote de notre modèle : rien à sourcer
+                if re.fullmatch(r"(12|48)\s*V", m.group().strip()): continue      # nom de réseau : rien à sourcer
                 n += 1; best = 0
                 for x in faits:
                     if x["piece"] != p["id"] or x["champ"] != c or x["verdict"] == "non_verifie": continue

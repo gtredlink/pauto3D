@@ -1306,7 +1306,7 @@
    "precision": "L'extrémité doit remplir l'empreinte. PH : croix simple, à flancs inclinés. PZ : même croix, plus quatre petites nervures à 45°, visibles sur la vis par quatre traits fins. T : six lobes, sans tendance à ressortir ; T25 mesure 4,50 mm de pointe à pointe, T30 5,60 mm. Représentés : fente 0,6 × 3,5 et 1 × 5,5, PH1, PH2, PZ2 et T25. Codes de couleur propres à chaque fabricant",
    "qte": "1 jeu par mécanicien",
    "position": "Module « tournevis et embouts » de la servante",
-   "conseil": "Ne pas mélanger PH et PZ : l'outil ressort et abîme la vis. Pousser dans l'axe en tournant. Un tournevis n'est ni un levier ni un burin, sauf modèle à frapper. Un tournevis ordinaire n'est pas isolé, même avec un manche en plastique : voir la vue « Haute tension » pour les outils 1 000 V. À remplacer : pointe arrondie, vrillée ou ébréchée.",
+   "conseil": "Ne pas mélanger PH et PZ : l'outil ressort et abîme la vis. Pousser dans l'axe en tournant. Un tournevis n'est ni un levier ni un burin, sauf modèle à frapper. Un tournevis ordinaire n'est pas isolé, même avec un manche en plastique : voir la vue « Haute tension » pour les outils isolés 1 000 V, marqués du double triangle. À remplacer : pointe arrondie, vrillée ou ébréchée.",
    "associees": [
     "embouts"
    ],
@@ -1680,7 +1680,7 @@
     "Pince à colliers",
     "Pince isolée 1 000 V (véhicules électriques)"
    ],
-   "precision": "Universelle de 180 mm : mors plats, zone creuse pour les pièces rondes, tranchants pour le fil. Coupante diagonale de 160 mm : coupe les fils et les colliers en plastique au ras. Multiprise de 240 mm : l'écartement se règle cran par cran, les mâchoires dentées tiennent les formes rondes. Tranchants durcis, de l'ordre de 60 HRC",
+   "precision": "Modèles représentés : 180, 160 et 240 mm. Universelle de 180 mm : mors plats, zone creuse pour les pièces rondes, tranchants pour le fil. Coupante diagonale de 160 mm : coupe les fils et les colliers en plastique au ras. Multiprise de 240 mm : l'écartement se règle cran par cran, les mâchoires dentées tiennent les formes rondes. Tranchants durcis, de l'ordre de 60 HRC",
    "qte": "1 de chaque par mécanicien",
    "position": "Module « pinces » de la servante",
    "conseil": "Ne pas serrer un écrou à la pince : elle arrondit les pans. La pince coupante ordinaire s'ébrèche sur la corde à piano et les tiges trempées. Tenir l'extrémité coupée, elle peut partir vers les yeux. Une goutte d'huile sur l'axe. À remplacer : tranchants marqués, mors qui ne ferment plus, gaine fendue.",
@@ -1989,7 +1989,7 @@
     "Bédane",
     "Jet de laiton ou de bronze"
    ],
-   "precision": "Le chasse-goupille pousse une goupille hors de son trou : 3, 4, 5, 6 et 8 mm représentés, longueur 150 mm (DIN 6450). Le pointeau marque le centre d'un trou avant perçage. Le burin coupe une tête de vis ou un écrou grippé",
+   "precision": "Le chasse-goupille pousse une goupille hors de son trou. Modèles représentés : 3, 4, 5, 6 et 8 mm, longueur 150 mm (DIN 6450). Le pointeau marque le centre d'un trou avant perçage. Le burin coupe une tête de vis ou un écrou grippé",
    "qte": "1 jeu de 3 à 8 mm",
    "position": "Module « frappe et chasse-goupilles » de la servante",
    "conseil": "Prendre un diamètre juste inférieur à celui de la goupille ; commencer avec un outil court et rigide, finir avec le chasse-goupille long. Chercher le sens de sortie : une goupille conique ne sort que d'un côté. Lunettes obligatoires. Meuler la tête dès qu'elle s'écrase en champignon : les éclats partent à la frappe.",
@@ -2084,7 +2084,7 @@
    "id": "etabli",
    "libelle": "Plan d'établi (contexte)",
    "vendable": false,
-   "precision": "Plan de travail d'atelier, 1 200 × 700 mm",
+   "precision": "Modèle représenté : plan de travail d'atelier de 1 200 × 700 mm",
    "position": "Atelier",
    "explode": [
     0,

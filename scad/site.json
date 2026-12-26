@@ -348,8 +348,7 @@
             "essence",
             "diesel"
           ],
-          "mots": "boîte pilotée robotisée actionneur d'embrayage actionneur de passage simple embrayage automatisé",
-          "a_venir": true
+          "mots": "boîte pilotée robotisée actionneur d'embrayage actionneur de passage simple embrayage automatisé"
         },
         {
           "id": "boite_double_embrayage",
@@ -465,8 +464,7 @@
         {
           "id": "suspension_pilotee",
           "titre": "Suspension pneumatique et amortissement piloté",
-          "mots": "ressort pneumatique coussin d'air compresseur bloc de valves capteur de hauteur amortisseur piloté",
-          "a_venir": true
+          "mots": "ressort pneumatique coussin d'air compresseur bloc de valves capteur de hauteur amortisseur piloté"
         }
       ],
       "motorisations": [
@@ -1004,6 +1002,12 @@
         {
           "id": "produits_atelier",
           "titre": "Graisses, nettoyants et produits d'atelier"
+        },
+        {
+          "id": "entretien_vehicule",
+          "titre": "Lavage et entretien du véhicule",
+          "mots": "lavage shampooing polish cire rénovateur nettoyant jantes habitacle microfibre désodorisant",
+          "a_venir": true
         },
         {
           "id": "vetements_protection",

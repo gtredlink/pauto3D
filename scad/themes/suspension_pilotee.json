@@ -1,0 +1,2050 @@
+{
+ "id": "suspension_pilotee",
+ "titre": "Suspension pneumatique et amortissement piloté",
+ "scad": "suspension_pilotee.scad",
+ "camera": [
+  0.53,
+  0.85,
+  0.46
+ ],
+ "materiaux": {
+  "suspension_pilotee_contexte": {
+   "color": [
+    0.7,
+    0.73,
+    0.77
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.26
+  },
+  "suspension_pilotee_pneu": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.85,
+   "opacity": 0.3
+  },
+  "suspension_pilotee_alu": {
+   "color": [
+    0.78,
+    0.79,
+    0.8
+   ],
+   "metalness": 0.75,
+   "roughness": 0.36
+  },
+  "suspension_pilotee_fonderie": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "suspension_pilotee_corps": {
+   "color": [
+    0.12,
+    0.13,
+    0.15
+   ],
+   "metalness": 0.4,
+   "roughness": 0.38,
+   "clearcoat": 0.4
+  },
+  "suspension_pilotee_chrome": {
+   "color": [
+    0.86,
+    0.86,
+    0.88
+   ],
+   "metalness": 1,
+   "roughness": 0.12
+  },
+  "suspension_pilotee_soufflet": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "suspension_pilotee_cache": {
+   "color": [
+    0.13,
+    0.13,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "suspension_pilotee_piston": {
+   "color": [
+    0.3,
+    0.32,
+    0.35
+   ],
+   "metalness": 0.05,
+   "roughness": 0.5
+  },
+  "suspension_pilotee_zingue": {
+   "color": [
+    0.76,
+    0.75,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "suspension_pilotee_bague": {
+   "color": [
+    0.82,
+    0.83,
+    0.84
+   ],
+   "metalness": 1,
+   "roughness": 0.24
+  },
+  "suspension_pilotee_laiton": {
+   "color": [
+    0.83,
+    0.64,
+    0.28
+   ],
+   "metalness": 1,
+   "roughness": 0.3
+  },
+  "suspension_pilotee_valve": {
+   "color": [
+    0.93,
+    0.45,
+    0.06
+   ],
+   "metalness": 0.1,
+   "roughness": 0.42,
+   "clearcoat": 0.4
+  },
+  "suspension_pilotee_prise": {
+   "color": [
+    0.03,
+    0.03,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_pu": {
+   "color": [
+    0.88,
+    0.72,
+    0.36
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "suspension_pilotee_moteur": {
+   "color": [
+    0.17,
+    0.18,
+    0.2
+   ],
+   "metalness": 0.55,
+   "roughness": 0.4,
+   "clearcoat": 0.3
+  },
+  "suspension_pilotee_billes": {
+   "color": [
+    0.95,
+    0.6,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "suspension_pilotee_secheur": {
+   "color": [
+    0.75,
+    0.85,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.38
+  },
+  "suspension_pilotee_filtre": {
+   "color": [
+    0.1,
+    0.1,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "suspension_pilotee_bloc": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "suspension_pilotee_reservoir": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "suspension_pilotee_relais": {
+   "color": [
+    0.06,
+    0.16,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "clearcoat": 0.4
+  },
+  "suspension_pilotee_blanc": {
+   "color": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_capteur": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "suspension_pilotee_calculateur": {
+   "color": [
+    0.7,
+    0.71,
+    0.73
+   ],
+   "metalness": 0.75,
+   "roughness": 0.42
+  },
+  "suspension_pilotee_fond": {
+   "color": [
+    0.9,
+    0.92,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "suspension_pilotee_texte": {
+   "color": [
+    0.07,
+    0.1,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "suspension_pilotee_ressort": {
+   "color": [
+    0.06,
+    0.065,
+    0.075
+   ],
+   "metalness": 0.3,
+   "roughness": 0.36,
+   "clearcoat": 0.5
+  },
+  "suspension_pilotee_vert": {
+   "color": [
+    0.08,
+    0.62,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_rouge": {
+   "color": [
+    0.82,
+    0.09,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_bleu": {
+   "color": [
+    0.08,
+    0.32,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_jaune": {
+   "color": [
+    0.95,
+    0.74,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_violet": {
+   "color": [
+    0.5,
+    0.2,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "suspension_pilotee_gris": {
+   "color": [
+    0.42,
+    0.44,
+    0.47
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "pieces": [
+  {
+   "id": "jambe_pneumatique",
+   "num": 1,
+   "libelle": "Jambe de force pneumatique",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (neuve ou rénovée)",
+   "sous_familles": [
+    "Jambe complète neuve",
+    "Jambe complète rénovée",
+    "Ressort pneumatique seul (si vendu séparément)",
+    "Côté gauche / côté droit",
+    "Avec ou sans amortisseur piloté"
+   ],
+   "precision": "Un ressort à air entoure l'amortisseur : l'air porte la voiture, l'amortisseur freine les mouvements. Modèle représenté : jambe à fourche, soufflet guidé Ø 126 mm, amortisseur piloté",
+   "qte": "2 (gauche et droite)",
+   "position": "Essieu avant, entre le bras inférieur et la tour d'amortisseur",
+   "conseil": "Avant de lever la voiture, activer le mode cric. Mettre ensuite la jambe hors pression à l'outil de diagnostic, puis desserrer le raccord lentement. Ne jamais reposer la voiture sur un soufflet sans pression, ni rouler ainsi : il se pince et se détruit. Regonfler avant de redescendre. Serrer les articulations en position de marche.",
+   "associees": [
+    "soufflet_av",
+    "amortisseur",
+    "coupelle",
+    "conduites"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sp_dr() sp_av() sp_a_amortisseur();",
+     "mat": "suspension_pilotee_corps",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_noir();",
+     "mat": "suspension_pilotee_soufflet",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_piston();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_guide();",
+     "mat": "suspension_pilotee_alu",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_cloche();",
+     "mat": "suspension_pilotee_alu",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_bagues();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_acier();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_valve();",
+     "mat": "suspension_pilotee_valve",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_valve_fil();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_dr() sp_av() sp_a_butee();",
+     "mat": "suspension_pilotee_pu",
+     "label": "Jambe complète (avant droite)"
+    },
+    {
+     "call": "sp_av() sp_a_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis inférieure et écrou",
+     "explode": [
+      530,
+      240,
+      -60
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_ecrous_dome();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Écrous de tour (3)",
+     "explode": [
+      750,
+      60,
+      330
+     ]
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Avant de lever la voiture, activer le mode cric. Mettre ensuite la jambe hors pression à l'outil de diagnostic, puis desserrer le raccord lentement. Ne jamais reposer la voiture sur un soufflet sans pression, ni rouler ainsi : il se pince et se détruit. Regonfler avant de redescendre. Serrer les articulations en position de marche. Véhicule électrique : la batterie est sous le plancher ; lever uniquement aux points prévus par le constructeur."
+    }
+   },
+   "ancre": [
+    650,
+    -296,
+    670
+   ]
+  },
+  {
+   "id": "soufflet_av",
+   "num": 2,
+   "libelle": "Ressort pneumatique avant",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur ; souvent vendu seulement avec la jambe complète",
+   "sous_familles": [
+    "Ressort pneumatique seul, avec joints",
+    "Avec tube de guidage",
+    "Sans tube de guidage",
+    "Dans la jambe complète, neuve ou rénovée"
+   ],
+   "precision": "Le soufflet en caoutchouc se déroule sur un piston. Il est serti : il ne se répare pas, l'ensemble se remplace. Modèle représenté : soufflet, tube de guidage, piston et cloche, sertis par bagues",
+   "qte": "2 (1 par jambe)",
+   "position": "Autour de l'amortisseur avant",
+   "conseil": "Signes de fuite : voiture basse d'un côté après une nuit, compresseur qui tourne souvent. Contrôle : circuit en pression, eau savonneuse sur les plis, les bagues et le raccord ; des bulles montrent la fuite. Vérifier d'abord que la conduite est enfoncée à fond. Caoutchouc craquelé, sec ou gras d'huile : remplacer. Chercher aussi l'amortisseur qui fuit : son huile attaque le soufflet.",
+   "associees": [
+    "jambe_pneumatique",
+    "amortisseur",
+    "conduites"
+   ],
+   "explode": [
+    750,
+    60,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "sp_av() sp_a_soufflet();",
+     "mat": "suspension_pilotee_soufflet",
+     "label": "Soufflet",
+     "explode": [
+      750,
+      60,
+      -10
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_guide();",
+     "mat": "suspension_pilotee_alu",
+     "label": "Tube de guidage",
+     "explode": [
+      750,
+      60,
+      110
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_bagues();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Bagues serties",
+     "explode": [
+      750,
+      60,
+      -10
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_piston();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Piston de déroulement",
+     "explode": [
+      750,
+      60,
+      -80
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_joints();",
+     "mat": "suspension_pilotee_jaune",
+     "label": "Joints toriques (à changer)",
+     "explode": [
+      750,
+      60,
+      -182
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_cloche();",
+     "mat": "suspension_pilotee_alu",
+     "label": "Cloche, fermeture haute",
+     "explode": [
+      750,
+      60,
+      175
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Raccord d'air",
+     "explode": [
+      750,
+      -10,
+      175
+     ]
+    }
+   ],
+   "ancre": [
+    650,
+    420,
+    500
+   ]
+  },
+  {
+   "id": "coupelle",
+   "num": 3,
+   "libelle": "Coupelle d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou en kit, de préférence par paire)",
+   "sous_familles": [
+    "Coupelle seule",
+    "Kit coupelle et visserie",
+    "Avec la jambe complète",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Fixe la jambe sous la tour et filtre les bruits de route. Modèle représenté : caoutchouc-métal, 3 goujons M8",
+   "qte": "2 par essieu",
+   "position": "En haut de l'amortisseur, sous la caisse",
+   "conseil": "Contrôler le caoutchouc : fissures, décollement, jeu, claquements. Écrou de tige neuf au remontage. Repérer la position de la coupelle avant de déposer la jambe : le raccord d'air et la fourche doivent retrouver leur orientation.",
+   "associees": [
+    "amortisseur",
+    "jambe_pneumatique"
+   ],
+   "explode": [
+    750,
+    60,
+    255
+   ],
+   "geo": [
+    {
+     "call": "sp_av() sp_a_coupelle_tole();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Coupelle avant",
+     "explode": [
+      750,
+      60,
+      255
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_coupelle_gomme();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Coupelle avant",
+     "explode": [
+      750,
+      60,
+      240
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_ecrou();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Écrou de tige",
+     "explode": [
+      750,
+      60,
+      290
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_coupelle_tole();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Coupelle arrière",
+     "explode": [
+      -60,
+      330,
+      105
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_coupelle_gomme();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Coupelle arrière",
+     "explode": [
+      -60,
+      330,
+      105
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_ecrou();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Écrou de tige",
+     "explode": [
+      -60,
+      330,
+      140
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_vis_haut();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis de coupelle arrière (2)",
+     "explode": [
+      -60,
+      330,
+      70
+     ]
+    }
+   ],
+   "ancre": [
+    650,
+    400,
+    736
+   ]
+  },
+  {
+   "id": "amortisseur",
+   "num": 4,
+   "libelle": "Amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), par paire",
+   "sous_familles": [
+    "Piloté électroniquement, électrovanne extérieure",
+    "Piloté électroniquement, électrovanne dans le piston",
+    "Bitube à gaz",
+    "Monotube à gaz",
+    "Jambe complète prémontée"
+   ],
+   "precision": "Le calculateur règle la dureté en faisant varier le courant de l'électrovanne. Existe avec un ressort à air ou un ressort hélicoïdal. Modèle représenté : avant tube Ø 54 mm, arrière tube Ø 46 mm séparé du ressort",
+   "qte": "4 (à changer par paire)",
+   "position": "À l'avant dans la jambe pneumatique, à l'arrière à côté du ressort",
+   "conseil": "Toujours par paire sur un essieu, avec le même type d'amortisseur. Chercher les traces d'huile, le jeu et les bruits. Contact coupé avant de débrancher la prise de l'électrovanne. Un amortisseur piloté se remplace par un amortisseur piloté prévu pour le véhicule. Suspension pneumatique : mettre hors pression avant la dépose.",
+   "associees": [
+    "electrovanne",
+    "kit_protection",
+    "coupelle",
+    "ressort_ar"
+   ],
+   "explode": [
+    530,
+    120,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "sp_av() sp_a_amortisseur();",
+     "mat": "suspension_pilotee_corps",
+     "label": "Amortisseur avant",
+     "explode": [
+      530,
+      120,
+      -60
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_corps();",
+     "mat": "suspension_pilotee_corps",
+     "label": "Amortisseur arrière",
+     "explode": [
+      -60,
+      330,
+      -130
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_bague();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Amortisseur arrière",
+     "explode": [
+      -60,
+      330,
+      -130
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis inférieure arrière",
+     "explode": [
+      -60,
+      430,
+      -130
+     ]
+    },
+    {
+     "call": "sp_dr() sp_ra() sp_d_corps();",
+     "mat": "suspension_pilotee_corps",
+     "label": "Amortisseur arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_ra() sp_d_noir();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Amortisseur arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_ra() { sp_d_vis(); sp_d_coupelle_tole(); sp_d_ecrou(); sp_d_vis_haut(); }",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Amortisseur arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_ra() sp_d_valve();",
+     "mat": "suspension_pilotee_valve",
+     "label": "Amortisseur arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_ra() sp_d_valve_fil();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Amortisseur arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_he() sp_he_corps();",
+     "mat": "suspension_pilotee_corps",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_he_ressort();",
+     "mat": "suspension_pilotee_ressort",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_he_coupelle();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_he_noir();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_a_ecrou();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_a_valve();",
+     "mat": "suspension_pilotee_valve",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_he() sp_a_valve_fil();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Variante : amortisseur piloté sur ressort hélicoïdal",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "ancre": [
+    650,
+    396,
+    315
+   ]
+  },
+  {
+   "id": "electrovanne",
+   "num": 5,
+   "libelle": "Électrovanne d'amortissement",
+   "vendable": true,
+   "canal": "Le plus souvent livrée avec l'amortisseur ; réseau constructeur ou rechange indépendante",
+   "sous_familles": [
+    "Extérieure, sur le côté du tube",
+    "Intérieure, dans le piston",
+    "Avec l'amortisseur complet"
+   ],
+   "precision": "Une bobine déplace un clapet qui freine plus ou moins le passage de l'huile. Sans courant, un ressort place le clapet dans une position de secours : l'amortisseur garde un réglage fixe. Modèle représenté : vanne extérieure",
+   "qte": "1 par amortisseur",
+   "position": "Sur le tube de l'amortisseur",
+   "conseil": "Voyant allumé, voiture trop ferme ou trop souple : lire les défauts, puis contrôler la prise et le fil avant l'amortisseur. Un fil tiré ou coupé se voit près des attaches. Résistance et courant : à vérifier dans la documentation du constructeur.",
+   "associees": [
+    "amortisseur",
+    "calculateur"
+   ],
+   "explode": [
+    575,
+    198,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "sp_av() sp_a_valve();",
+     "mat": "suspension_pilotee_valve",
+     "label": "Électrovanne avant"
+    },
+    {
+     "call": "sp_av() sp_a_valve_fil();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Fil et prise",
+     "explode": [
+      610,
+      258,
+      -60
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_valve();",
+     "mat": "suspension_pilotee_valve",
+     "label": "Électrovanne arrière",
+     "explode": [
+      -120,
+      380,
+      -130
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_valve_fil();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Fil et prise",
+     "explode": [
+      -150,
+      405,
+      -130
+     ]
+    }
+   ],
+   "ancre": [
+    683,
+    417,
+    362
+   ]
+  },
+  {
+   "id": "kit_protection",
+   "num": 6,
+   "libelle": "Kit de protection d'amortisseur",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent pour deux amortisseurs)",
+   "sous_familles": [
+    "Butée et soufflet",
+    "Butée seule",
+    "Soufflet seul",
+    "Avec la jambe pneumatique complète"
+   ],
+   "precision": "La butée arrête la suspension en fin de course, le cache arrête l'eau et les gravillons. Modèle représenté : butées en polyuréthane, caches plissés",
+   "qte": "1 par amortisseur (souvent vendu par essieu)",
+   "position": "Sur la tige de l'amortisseur ; à l'avant, le cache est sous le ressort à air",
+   "conseil": "Cache déchiré : la saleté attaque la tige, le joint et le soufflet d'air ; le remplacer. Butée écrasée ou émiettée : la remplacer et chercher pourquoi la voiture est restée basse.",
+   "associees": [
+    "amortisseur",
+    "soufflet_av"
+   ],
+   "explode": [
+    530,
+    120,
+    20
+   ],
+   "geo": [
+    {
+     "call": "sp_av() sp_a_cache();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Cache plissé avant",
+     "explode": [
+      530,
+      120,
+      75
+     ]
+    },
+    {
+     "call": "sp_av() sp_a_butee();",
+     "mat": "suspension_pilotee_pu",
+     "label": "Butée avant",
+     "explode": [
+      530,
+      120,
+      75
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_cache();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Cache plissé arrière",
+     "explode": [
+      -60,
+      330,
+      80
+     ]
+    },
+    {
+     "call": "sp_ra() sp_d_butee();",
+     "mat": "suspension_pilotee_pu",
+     "label": "Butée arrière",
+     "explode": [
+      -60,
+      330,
+      -110
+     ]
+    }
+   ],
+   "ancre": [
+    650,
+    425,
+    480
+   ]
+  },
+  {
+   "id": "ressort_ar",
+   "num": 7,
+   "libelle": "Ressort pneumatique arrière",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur ; versions rénovées selon le véhicule",
+   "sous_familles": [
+    "Neuf",
+    "Rénové",
+    "Avec ou sans raccord",
+    "Côté gauche / côté droit si différents"
+   ],
+   "precision": "Il remplace le ressort hélicoïdal ; l'amortisseur est à côté. Son caoutchouc roule sur le piston quand la caisse monte ou descend. Modèle représenté : soufflet apparent Ø 140 mm",
+   "qte": "2 (gauche et droite)",
+   "position": "Entre le bras arrière et la caisse",
+   "conseil": "Mode cric activé, ressort mis hors pression à l'outil de diagnostic, bras soutenu. Conduite, agrafe et vis enlevées, le ressort sort sur le côté. Au remontage, poser les plis bien ronds, sans torsion. Regonfler avant de reposer la voiture sur ses roues : sans pression, le soufflet se pince. Remplacer de préférence par paire.",
+   "associees": [
+    "amortisseur",
+    "conduites",
+    "bloc_valves"
+   ],
+   "explode": [
+    0,
+    330,
+    -20
+   ],
+   "geo": [
+    {
+     "call": "sp_rs() sp_r_soufflet();",
+     "mat": "suspension_pilotee_soufflet",
+     "label": "Soufflet",
+     "explode": [
+      0,
+      330,
+      -10
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_bagues();",
+     "mat": "suspension_pilotee_bague",
+     "label": "Bagues serties",
+     "explode": [
+      0,
+      330,
+      -10
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_piston();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Piston de déroulement",
+     "explode": [
+      0,
+      330,
+      -85
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_tete();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Tête",
+     "explode": [
+      0,
+      330,
+      65
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_clip();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Agrafe",
+     "explode": [
+      0,
+      330,
+      100
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Raccord d'air",
+     "explode": [
+      0,
+      330,
+      120
+     ]
+    },
+    {
+     "call": "sp_rs() sp_r_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis inférieure",
+     "explode": [
+      0,
+      330,
+      -120
+     ]
+    },
+    {
+     "call": "sp_dr() sp_rs() sp_r_soufflet();",
+     "mat": "suspension_pilotee_soufflet",
+     "label": "Ressort arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_rs() { sp_r_piston(); sp_r_tete(); }",
+     "mat": "suspension_pilotee_piston",
+     "label": "Ressort arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_rs() { sp_r_bagues(); sp_r_clip(); sp_r_vis(); }",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Ressort arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_dr() sp_rs() sp_r_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Ressort arrière droit",
+     "explode": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "call": "sp_pan() sp_p_fond();",
+     "mat": "suspension_pilotee_fond",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_soufflet();",
+     "mat": "suspension_pilotee_soufflet",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_piston();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_tete();",
+     "mat": "suspension_pilotee_alu",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_butee();",
+     "mat": "suspension_pilotee_pu",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_tuyau();",
+     "mat": "suspension_pilotee_gris",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_valve_o();",
+     "mat": "suspension_pilotee_vert",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_valve_f();",
+     "mat": "suspension_pilotee_rouge",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_fleche_m();",
+     "mat": "suspension_pilotee_vert",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_fleche_d();",
+     "mat": "suspension_pilotee_bleu",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "sp_pan() sp_p_texte();",
+     "mat": "suspension_pilotee_texte",
+     "label": "Ressort pneumatique en coupe : montée, maintien, descente",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Mode cric activé, ressort mis hors pression à l'outil de diagnostic, bras soutenu. Conduite, agrafe et vis enlevées, le ressort sort sur le côté. Au remontage, poser les plis bien ronds, sans torsion. Regonfler avant de reposer la voiture sur ses roues : sans pression, le soufflet se pince. Remplacer de préférence par paire. Véhicule électrique : la batterie est sous le plancher ; lever uniquement aux points prévus par le constructeur."
+    }
+   },
+   "ancre": [
+    -650,
+    414,
+    347
+   ]
+  },
+  {
+   "id": "compresseur",
+   "num": 8,
+   "libelle": "Compresseur de suspension pneumatique",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (neuf ou rénové)",
+   "sous_familles": [
+    "Avec sécheur",
+    "Avec support et silentblocs",
+    "Avec relais",
+    "Neuf",
+    "Rénové",
+    "Groupe complet avec bloc de valves"
+   ],
+   "precision": "Il fournit l'air sous pression. Circuit ouvert : il aspire l'air extérieur et le rejette à la descente. Circuit fermé : il fait circuler l'air entre réservoir et ressorts. Modèle représenté : 1 cylindre, moteur 12 V",
+   "qte": "1",
+   "position": "Selon le véhicule : sous le capot, sous le plancher ou dans le coffre",
+   "conseil": "Il tourne longtemps ou se coupe parce qu'il chauffe : chercher d'abord une fuite. Une fuite non réparée use et surchauffe aussi le compresseur neuf. Remplacer le relais en même temps que le compresseur, s'il en a un. Contrôler le filtre et la durite d'aspiration. Contact coupé et circuit hors pression avant la dépose.",
+   "associees": [
+    "secheur",
+    "relais",
+    "filtre",
+    "bloc_valves"
+   ],
+   "explode": [
+    0,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "sp_cp() sp_c_moteur();",
+     "mat": "suspension_pilotee_moteur",
+     "label": "Moteur électrique"
+    },
+    {
+     "call": "sp_cp() sp_c_tete();",
+     "mat": "suspension_pilotee_fonderie",
+     "label": "Cylindre et culasse"
+    },
+    {
+     "call": "sp_cp() sp_c_prise();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Prise électrique"
+    },
+    {
+     "call": "sp_cp() sp_c_support();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Support",
+     "explode": [
+      0,
+      0,
+      255
+     ]
+    },
+    {
+     "call": "sp_cp() sp_c_silent();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Silentblocs (4)",
+     "explode": [
+      0,
+      0,
+      162
+     ]
+    },
+    {
+     "call": "sp_cp() sp_c_silent_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis de support (4)",
+     "explode": [
+      0,
+      0,
+      285
+     ]
+    }
+   ],
+   "ancre": [
+    -60,
+    106,
+    410
+   ]
+  },
+  {
+   "id": "secheur",
+   "num": 9,
+   "libelle": "Sécheur d'air de suspension",
+   "vendable": true,
+   "canal": "Le plus souvent avec le compresseur ; vendu seul selon le modèle, en rechange indépendante",
+   "sous_familles": [
+    "Sécheur complet",
+    "Granulés et joints (kit de réparation)",
+    "Avec le compresseur"
+   ],
+   "precision": "Ses granulés retiennent l'humidité de l'air. À la descente, l'air sec qui repart les sèche à son tour. Modèle représenté : cartouche translucide pour montrer les granulés, avec électrovanne de mise à l'air",
+   "qte": "1",
+   "position": "Sur le compresseur",
+   "conseil": "Eau dans une conduite : sécheur saturé, à remplacer ou à régénérer selon la méthode du constructeur. L'humidité provoque corrosion et gel des vannes en hiver. Une longue fuite le sature : le compresseur aspire sans cesse de l'air humide. Boucher les raccords ouverts pendant les travaux.",
+   "associees": [
+    "compresseur",
+    "filtre"
+   ],
+   "explode": [
+    -120,
+    0,
+    330
+   ],
+   "geo": [
+    {
+     "call": "sp_cp() sp_s_corps();",
+     "mat": "suspension_pilotee_secheur",
+     "label": "Cartouche"
+    },
+    {
+     "call": "sp_cp() sp_s_billes();",
+     "mat": "suspension_pilotee_billes",
+     "label": "Granulés",
+     "explode": [
+      -120,
+      0,
+      330
+     ]
+    },
+    {
+     "call": "sp_cp() sp_s_centre();",
+     "mat": "suspension_pilotee_blanc",
+     "label": "Granulés",
+     "explode": [
+      -120,
+      0,
+      330
+     ]
+    },
+    {
+     "call": "sp_cp() sp_s_sortie();",
+     "mat": "suspension_pilotee_bloc",
+     "label": "Électrovanne de mise à l'air",
+     "explode": [
+      -170,
+      0,
+      330
+     ]
+    },
+    {
+     "call": "sp_cp() sp_s_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Raccord de sortie",
+     "explode": [
+      -170,
+      0,
+      365
+     ]
+    }
+   ],
+   "ancre": [
+    -100,
+    90,
+    500
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 10,
+   "libelle": "Filtre et silencieux d'aspiration, suspension",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante, parfois avec le compresseur",
+   "sous_familles": [
+    "Filtre seul",
+    "Filtre-silencieux",
+    "Durite d'aspiration"
+   ],
+   "precision": "Il nettoie l'air aspiré et étouffe le bruit d'aspiration et de rejet. Modèle représenté : boîtier unique, deux durites",
+   "qte": "1",
+   "position": "Sur l'aspiration du compresseur, dans un endroit sec",
+   "conseil": "À contrôler à chaque remplacement de compresseur : un filtre sale ou mouillé abîme le neuf. Durite poreuse, fendue ou débranchée : la remplacer, elle laisse entrer l'eau et la poussière.",
+   "associees": [
+    "compresseur",
+    "secheur"
+   ],
+   "explode": [
+    0,
+    -60,
+    170
+   ],
+   "geo": [
+    {
+     "call": "sp_fs() sp_f_boite();",
+     "mat": "suspension_pilotee_filtre",
+     "label": "Boîtier"
+    },
+    {
+     "call": "sp_fs() sp_f_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis (4)",
+     "explode": [
+      0,
+      -60,
+      200
+     ]
+    },
+    {
+     "call": "sp_f_durites();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Durites",
+     "explode": [
+      0,
+      -40,
+      225
+     ]
+    }
+   ],
+   "ancre": [
+    0,
+    -118,
+    427
+   ]
+  },
+  {
+   "id": "relais",
+   "num": 11,
+   "libelle": "Relais de compresseur de suspension",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur ; souvent livré avec le compresseur neuf",
+   "sous_familles": [
+    "Relais seul",
+    "Avec le compresseur",
+    "Embase de relais"
+   ],
+   "precision": "Le calculateur le ferme pour alimenter le moteur du compresseur. Modèle représenté : relais 4 broches dans son embase",
+   "qte": "1 (certains véhicules n'en ont pas)",
+   "position": "Boîte à fusibles ou près du compresseur",
+   "conseil": "Relais collé : ses contacts restent fermés, le compresseur tourne sans arrêt, même contact coupé, et se détruit. Le remplacer avec le compresseur, avec l'intensité prévue par le constructeur. Vérifier aussi l'embase : trace de chaleur, broche desserrée.",
+   "associees": [
+    "compresseur",
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    130
+   ],
+   "geo": [
+    {
+     "call": "sp_relais();",
+     "mat": "suspension_pilotee_relais",
+     "label": "Relais"
+    },
+    {
+     "call": "sp_relais_symbole();",
+     "mat": "suspension_pilotee_blanc",
+     "label": "Relais",
+     "explode": [
+      0,
+      0,
+      130
+     ]
+    },
+    {
+     "call": "sp_relais_embase();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Embase",
+     "explode": [
+      0,
+      0,
+      55
+     ]
+    }
+   ],
+   "ancre": [
+    160,
+    -150,
+    401
+   ]
+  },
+  {
+   "id": "bloc_valves",
+   "num": 12,
+   "libelle": "Bloc de valves de suspension",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante",
+   "sous_familles": [
+    "Bloc complet avec capteur de pression",
+    "Avec raccords",
+    "Intégré au groupe compresseur"
+   ],
+   "precision": "Une électrovanne par ressort et une pour le réservoir. Fermées, elles gardent l'air : la voiture reste à hauteur sans que le compresseur tourne. Un capteur mesure la pression. Modèle représenté : 6 raccords",
+   "qte": "1",
+   "position": "Près du compresseur ou du réservoir",
+   "conseil": "Une valve qui fuit fait descendre un coin, ou les deux coins d'un essieu, alors que le soufflet est bon : la contrôler à l'eau savonneuse. Repérer les conduites avant de les débrancher : deux conduites inversées commandent la mauvaise roue. Propreté absolue autour des raccords.",
+   "associees": [
+    "conduites",
+    "reservoir",
+    "compresseur"
+   ],
+   "explode": [
+    0,
+    0,
+    200
+   ],
+   "geo": [
+    {
+     "call": "sp_bv() sp_b_corps();",
+     "mat": "suspension_pilotee_bloc",
+     "label": "Bloc et capteur de pression"
+    },
+    {
+     "call": "sp_bv() sp_b_bobines();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Bobines des électrovannes",
+     "explode": [
+      0,
+      0,
+      140
+     ]
+    },
+    {
+     "call": "sp_bv() sp_b_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis",
+     "explode": [
+      0,
+      0,
+      240
+     ]
+    }
+   ],
+   "ancre": [
+    250,
+    40,
+    401
+   ]
+  },
+  {
+   "id": "reservoir",
+   "num": 13,
+   "libelle": "Réservoir d'air de suspension",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Aluminium",
+    "Acier",
+    "Avec raccord et sangles"
+   ],
+   "precision": "Il garde de l'air sous pression pour lever la voiture vite et sans bruit. Pression maximale : environ 16 à 18 bar selon le véhicule. Modèle représenté : aluminium, environ 4 litres",
+   "qte": "1 ou 2 (absent sur certains véhicules)",
+   "position": "Sous le plancher, dans le coffre ou derrière un passage de roue",
+   "conseil": "Il reste sous pression moteur arrêté : le vider par la fonction de l'outil de diagnostic avant de toucher un raccord, lunettes de protection. Il fuit rarement ; contrôler surtout le raccord. Corps piqué par la rouille ou cabossé : le remplacer.",
+   "associees": [
+    "bloc_valves",
+    "conduites"
+   ],
+   "explode": [
+    -90,
+    0,
+    230
+   ],
+   "geo": [
+    {
+     "call": "sp_v_corps();",
+     "mat": "suspension_pilotee_reservoir",
+     "label": "Réservoir"
+    },
+    {
+     "call": "sp_v_raccord();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Raccord",
+     "explode": [
+      -90,
+      60,
+      230
+     ]
+    },
+    {
+     "call": "sp_v_sangles();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Sangles et vis",
+     "explode": [
+      -90,
+      0,
+      310
+     ]
+    },
+    {
+     "call": "sp_v_patins();",
+     "mat": "suspension_pilotee_cache",
+     "label": "Patins",
+     "explode": [
+      -90,
+      0,
+      130
+     ]
+    }
+   ],
+   "ancre": [
+    -400,
+    60,
+    490
+   ]
+  },
+  {
+   "id": "conduites",
+   "num": 14,
+   "libelle": "Conduites d'air et raccords, suspension",
+   "vendable": true,
+   "canal": "Réseau constructeur ou rechange indépendante (tube au mètre, raccords, kit de réparation)",
+   "sous_familles": [
+    "Conduite préformée",
+    "Tube au mètre",
+    "Raccord instantané",
+    "Bague et joint de raccord",
+    "Manchon de réparation"
+   ],
+   "precision": "Tube en matière plastique, un par ressort, souvent repéré par une couleur. Modèle représenté : tube Ø 6 mm, couleurs choisies pour suivre chaque circuit",
+   "qte": "1 par ressort, plus réservoir et compresseur",
+   "position": "Le long du châssis, du bloc de valves aux ressorts",
+   "conseil": "Enfoncer le tube bien droit jusqu'au fond, puis tirer légèrement pour vérifier la tenue. Raccord ou bague neufs quand le constructeur le demande. Ne pas plier ni tordre le tube. Contrôler à l'eau savonneuse circuit en pression, puis relever la hauteur des quatre coins et la comparer après une nuit.",
+   "associees": [
+    "bloc_valves",
+    "ressort_ar",
+    "jambe_pneumatique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sp_l_avg();",
+     "mat": "suspension_pilotee_rouge",
+     "label": "Vers avant gauche"
+    },
+    {
+     "call": "sp_l_avd();",
+     "mat": "suspension_pilotee_vert",
+     "label": "Vers avant droit"
+    },
+    {
+     "call": "sp_l_arg();",
+     "mat": "suspension_pilotee_jaune",
+     "label": "Vers arrière gauche"
+    },
+    {
+     "call": "sp_l_ard();",
+     "mat": "suspension_pilotee_bleu",
+     "label": "Vers arrière droit"
+    },
+    {
+     "call": "sp_l_comp();",
+     "mat": "suspension_pilotee_gris",
+     "label": "Du compresseur"
+    },
+    {
+     "call": "sp_l_res();",
+     "mat": "suspension_pilotee_violet",
+     "label": "Vers réservoir"
+    },
+    {
+     "call": "sp_l_agrafes();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Agrafes"
+    },
+    {
+     "call": "sp_bv() sp_b_raccords();",
+     "mat": "suspension_pilotee_laiton",
+     "label": "Raccords du bloc",
+     "explode": [
+      0,
+      0,
+      285
+     ]
+    }
+   ],
+   "ancre": [
+    420,
+    206,
+    363
+   ]
+  },
+  {
+   "id": "hauteur_caisse",
+   "num": 15,
+   "libelle": "Capteur, niveau de phare (hauteur de caisse)",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur ; initialisation au diagnostic après remplacement",
+   "sous_familles": [
+    "Capteur à levier et biellette (correcteur de projecteurs)",
+    "Capteur avant et arrière (suspension pilotée)",
+    "Biellette seule"
+   ],
+   "precision": "Un levier relié au bras par une biellette donne la hauteur de chaque coin. Le calculateur de suspension et le correcteur de projecteurs utilisent cette mesure. Modèle représenté : capteurs avant gauche et arrière gauche",
+   "qte": "Souvent 4 (1 par roue)",
+   "position": "Sur la caisse, près de chaque bras de suspension",
+   "conseil": "Symptômes : voiture de travers ou à une mauvaise hauteur, voyant, projecteurs mal réglés. Contrôler le levier, la biellette et la prise, puis comparer les valeurs gauche et droite au diagnostic. Après remplacement du capteur ou d'un ressort : calibrer les hauteurs, puis contrôler les projecteurs. Un changement de hauteur peut imposer l'étalonnage des caméras et radars : voir la documentation du constructeur.",
+   "associees": [
+    "calculateur",
+    "jambe_pneumatique"
+   ],
+   "explode": [
+    -130,
+    130,
+    -60
+   ],
+   "geo": [
+    {
+     "call": "sp_h_av() sp_h_corps();",
+     "mat": "suspension_pilotee_capteur",
+     "label": "Capteur avant",
+     "explode": [
+      -130,
+      150,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_av() sp_h_levier();",
+     "mat": "suspension_pilotee_blanc",
+     "label": "Levier",
+     "explode": [
+      -130,
+      185,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_av() sp_h_tole();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Support et vis",
+     "explode": [
+      -130,
+      95,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_av() sp_h_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Support et vis",
+     "explode": [
+      -130,
+      215,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_av() sp_h_biellette();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Biellette à rotules",
+     "explode": [
+      -130,
+      185,
+      -105
+     ]
+    },
+    {
+     "call": "sp_h_ar() sp_h_corps();",
+     "mat": "suspension_pilotee_capteur",
+     "label": "Capteur arrière",
+     "explode": [
+      130,
+      150,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_ar() sp_h_levier();",
+     "mat": "suspension_pilotee_blanc",
+     "label": "Levier",
+     "explode": [
+      130,
+      185,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_ar() sp_h_tole();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Support et vis",
+     "explode": [
+      130,
+      95,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_ar() sp_h_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Support et vis",
+     "explode": [
+      130,
+      215,
+      -60
+     ]
+    },
+    {
+     "call": "sp_h_ar() sp_h_biellette();",
+     "mat": "suspension_pilotee_piston",
+     "label": "Biellette à rotules",
+     "explode": [
+      130,
+      185,
+      -105
+     ]
+    }
+   ],
+   "ancre": [
+    500,
+    290,
+    330
+   ]
+  },
+  {
+   "id": "acceleration_caisse",
+   "num": 16,
+   "libelle": "Capteur d'accélération de caisse",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Capteur de caisse",
+    "Capteur de roue",
+    "Intégré au calculateur"
+   ],
+   "precision": "Il mesure les mouvements verticaux de la caisse. Le calculateur s'en sert pour régler les amortisseurs. Ce n'est pas le capteur de choc des airbags. Modèle représenté : 2 capteurs avant, 1 arrière",
+   "qte": "Selon le véhicule",
+   "position": "Sur la caisse, près des roues avant et à l'arrière",
+   "conseil": "Le remonter dans le bon sens et bien serré : desserré ou retourné, il donne une fausse mesure et l'amortissement devient incohérent. Contrôler la prise et la lecture au diagnostic.",
+   "associees": [
+    "calculateur",
+    "amortisseur"
+   ],
+   "explode": [
+    0,
+    0,
+    110
+   ],
+   "geo": [
+    {
+     "call": "{ sp_acc(0); sp_acc(1); sp_acc(2); }",
+     "mat": "suspension_pilotee_capteur",
+     "label": "Capteurs"
+    },
+    {
+     "call": "{ sp_acc_vis(0); sp_acc_vis(1); sp_acc_vis(2); }",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis",
+     "explode": [
+      0,
+      0,
+      150
+     ]
+    }
+   ],
+   "ancre": [
+    800,
+    240,
+    386
+   ]
+  },
+  {
+   "id": "calculateur",
+   "num": 17,
+   "libelle": "Calculateur de suspension pilotée",
+   "vendable": true,
+   "canal": "Réseau constructeur ; réparation ou échange par des spécialistes",
+   "sous_familles": [
+    "Suspension pneumatique et amortissement",
+    "Amortissement seul",
+    "Intégré à un calculateur de châssis"
+   ],
+   "precision": "Il lit les hauteurs et les accélérations, puis commande compresseur, valves et électrovannes d'amortissement. Modèle représenté : boîtier aluminium, 2 prises",
+   "qte": "1",
+   "position": "Dans l'habitacle, le coffre ou sous un siège, selon le véhicule",
+   "conseil": "Voyant allumé ou message : lire les défauts avant de remplacer une pièce. Contrôler l'alimentation, les masses et les prises. Calculateur neuf : codage, puis calibrage des hauteurs, voiture à vide sur sol plat, pneus à la bonne pression. Il peut corriger la hauteur contact coupé : garder les mains et les pieds hors des passages de roue.",
+   "associees": [
+    "hauteur_caisse",
+    "acceleration_caisse",
+    "bloc_valves",
+    "electrovanne"
+   ],
+   "explode": [
+    0,
+    0,
+    190
+   ],
+   "geo": [
+    {
+     "call": "sp_k_boite();",
+     "mat": "suspension_pilotee_calculateur",
+     "label": "Boîtier"
+    },
+    {
+     "call": "sp_k_prises();",
+     "mat": "suspension_pilotee_prise",
+     "label": "Prises du faisceau",
+     "explode": [
+      70,
+      0,
+      190
+     ]
+    },
+    {
+     "call": "sp_k_vis();",
+     "mat": "suspension_pilotee_zingue",
+     "label": "Vis (4)",
+     "explode": [
+      0,
+      0,
+      225
+     ]
+    }
+   ],
+   "ancre": [
+    440,
+    0,
+    380
+   ]
+  },
+  {
+   "id": "chassis",
+   "num": 18,
+   "libelle": "Châssis, bras et roues (contexte)",
+   "vendable": false,
+   "precision": "Simplifiés et raccourcis pour rapprocher les pièces ; roues gauches enlevées pour voir la suspension",
+   "qte": "Contexte",
+   "position": "Sous la caisse",
+   "conseil": "Les bras, silentblocs et moyeux sont traités dans les vues de trains et de suspension.",
+   "associees": [],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "sp_ch_gauche();",
+     "mat": "suspension_pilotee_contexte",
+     "label": "Châssis simplifié"
+    },
+    {
+     "call": "sp_ch_droit();",
+     "mat": "suspension_pilotee_contexte",
+     "label": "Châssis simplifié"
+    },
+    {
+     "call": "sp_ch_centre();",
+     "mat": "suspension_pilotee_contexte",
+     "label": "Châssis simplifié"
+    },
+    {
+     "call": "sp_pneus();",
+     "mat": "suspension_pilotee_pneu",
+     "label": "Roues droites"
+    },
+    {
+     "call": "sp_jantes();",
+     "mat": "suspension_pilotee_contexte",
+     "label": "Roues droites"
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "sources": [
+  "http://www.volkspage.net/technik/ssp/ssp/SSP_275_d1.pdf",
+  "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251706-9999.pdf",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-AF620029-B98F-48C6-97FD-99028532B6FF.html",
+  "https://static.nhtsa.gov/odi/tsbs/2019/MC-10153795-9999.pdf",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-B16933F5-8ADF-4356-97CC-C66B4FADADB7.html",
+  "https://images.carid.com/bilstein/items/pdf/40-240732-installation-instructions.pdf",
+  "https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-A0CF7C9C-B57C-42B3-B8ED-A95758D026E9.html",
+  "https://static.nhtsa.gov/odi/tsbs/2021/MC-10188074-0001.pdf",
+  "https://pmmonline.co.uk/technical/how-air-suspension-systems-can-go-wrong/",
+  "https://images.carid.com/bilstein/items/pdf/44-239992-installation-instructions.pdf",
+  "https://patents.google.com/patent/US12313144B2/en",
+  "https://patents.google.com/patent/US10132378B2/en",
+  "https://patents.google.com/patent/US6698778B2/en",
+  "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-8137CB16-F525-4AF6-84FE-EEE186D19D2E.html",
+  "https://www.moderntiredealer.com/industry-news/service/article/11520217/tips-on-servicing-air-suspension-systems-2017-05-17",
+  "https://shop.autoandel.cz/images/TD/6558/KOMPRESSOR%20DUNLOP%20ENG.PDF",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-9818E53F-F02F-4FE9-BFE3-AB26C99BCDAE.html",
+  "https://static.nhtsa.gov/odi/tsbs/2016/MC-10083572-0699.pdf",
+  "https://www.volkspage.net/technik/ssp/ssp/SSP_292.pdf",
+  "https://www.hella.com/techworld/us/technical/sensors-and-actuators/vehicle-level-sensor/",
+  "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-46AB88CF-0A41-4A55-89C2-705AA0980877.html",
+  "https://www.hella.com/techworld/uk/technical/automotive-lighting/headlamp-levelling-system/",
+  "https://www.fiev.fr/media/2023/11/ADAS-Bonnes_pratiques_EGEA-VF.pdf",
+  "https://a.storyblok.com/f/332646/x/ebb81abb2d/adas-raisons-de-calibrage.pdf"
+ ]
+}

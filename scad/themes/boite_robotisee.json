@@ -1,0 +1,1525 @@
+{
+ "id": "boite_robotisee",
+ "titre": "Boîte manuelle robotisée",
+ "scad": "boite_robotisee.scad",
+ "camera": [
+  0.88,
+  0.12,
+  0.42
+ ],
+ "materiaux": {
+  "boite_manuelle_primaire": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "boite_manuelle_secondaire": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "boite_manuelle_baladeur": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "boite_manuelle_fou": {
+   "color": [
+    0.66,
+    0.67,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_manuelle_moyeu": {
+   "color": [
+    0.45,
+    0.46,
+    0.49
+   ],
+   "metalness": 1,
+   "roughness": 0.4
+  },
+  "boite_manuelle_bague": {
+   "color": [
+    0.8,
+    0.56,
+    0.24
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_manuelle_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.17
+  },
+  "boite_manuelle_fourchette": {
+   "color": [
+    0.62,
+    0.56,
+    0.47
+   ],
+   "metalness": 0.75,
+   "roughness": 0.45
+  },
+  "boite_manuelle_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "boite_manuelle_inverseur": {
+   "color": [
+    0.62,
+    0.36,
+    0.62
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "boite_manuelle_levre": {
+   "color": [
+    0.35,
+    0.18,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "embrayage_garniture": {
+   "color": [
+    0.3,
+    0.265,
+    0.225
+   ],
+   "metalness": 0,
+   "roughness": 0.92
+  },
+  "embrayage_alu": {
+   "color": [
+    0.74,
+    0.74,
+    0.73
+   ],
+   "metalness": 1.0,
+   "roughness": 0.49
+  },
+  "embrayage_tole": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "embrayage_ressort": {
+   "color": [
+    0.76,
+    0.72,
+    0.64
+   ],
+   "metalness": 1.0,
+   "roughness": 0.27
+  },
+  "embrayage_diaphragme": {
+   "color": [
+    0.33,
+    0.34,
+    0.37
+   ],
+   "metalness": 0.5,
+   "roughness": 0.34
+  },
+  "embrayage_fonte": {
+   "color": [
+    0.38,
+    0.385,
+    0.4
+   ],
+   "metalness": 0.85,
+   "roughness": 0.46
+  },
+  "embrayage_cuivre": {
+   "color": [
+    0.85,
+    0.55,
+    0.34
+   ],
+   "metalness": 1.0,
+   "roughness": 0.32
+  },
+  "embrayage_polyamide": {
+   "color": [
+    0.8,
+    0.78,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.39
+  },
+  "embrayage_vis": {
+   "color": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metalness": 0.54,
+   "roughness": 0.34
+  },
+  "embrayage_friction": {
+   "color": [
+    0.8,
+    0.8,
+    0.81
+   ],
+   "metalness": 0.7,
+   "roughness": 0.24
+  },
+  "boite_robotisee_alu": {
+   "color": [
+    0.8,
+    0.8,
+    0.79
+   ],
+   "metalness": 0.75,
+   "roughness": 0.42
+  },
+  "boite_robotisee_moteur": {
+   "color": [
+    0.34,
+    0.36,
+    0.39
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "boite_robotisee_fiche": {
+   "color": [
+    0.12,
+    0.125,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_robotisee_verrou": {
+   "color": [
+    0.75,
+    0.16,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_robotisee_capteur": {
+   "color": [
+    0.1,
+    0.22,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "boite_robotisee_cylindre": {
+   "color": [
+    0.13,
+    0.14,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.36
+  },
+  "boite_robotisee_verin": {
+   "color": [
+    0.6,
+    0.62,
+    0.66
+   ],
+   "metalness": 0.85,
+   "roughness": 0.35
+  },
+  "boite_robotisee_accu": {
+   "color": [
+    0.16,
+    0.4,
+    0.28
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4
+  },
+  "boite_robotisee_reservoir": {
+   "color": [
+    0.93,
+    0.88,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.62
+  },
+  "boite_robotisee_bidon": {
+   "color": [
+    0.2,
+    0.42,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "boite_robotisee_joint": {
+   "color": [
+    0.72,
+    0.2,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  }
+ },
+ "sources": [
+  {
+   "titre": "Dossier ressource de maquette, boîte robotisée électro-hydraulique : pages 7, 9 et 12, figures regardées",
+   "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9100/9100-dossier-techniquedidac-bdh.pdf"
+  },
+  {
+   "titre": "Dossier technique BTS maintenance des véhicules, boîte mécanique pilotée",
+   "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/8899/8899-8899-sujet-0-bts-mv-2017-dossier-technique.docx"
+  },
+  {
+   "titre": "Schaeffler LuK, automated shift gearbox, actionneurs électriques d'embrayage et de boîte",
+   "url": "https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/5_AMT_1.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier, unité hydraulique et capteurs d'une boîte séquentielle",
+   "url": "https://workshop-manuals.com/bmw/3_series_e46/m3_s54_coupe/7_si_techniques/23__manual_transmission_(mech)/2_sbt__sequential_manual_transmission_smg_based_on_gs6-_37bz_e46/page_3899/"
+  },
+  {
+   "titre": "Manuel d'atelier, réduction de pression de l'unité hydraulique",
+   "url": "https://workshop-manuals.com/bmw/3_series_e46/m3_s54_coupe/2_repair_instructions/21__clutch/52__clutch_operation_(hydraulic)/1_ra__pressure_reduction_in_hydraulic_unit_(s6s_420g_smg)/page_1003/"
+  },
+  {
+   "titre": "Fabricant d'outils de diagnostic, vidange du réservoir de pression",
+   "url": "https://www.snapon.com/EN/UK/Diagnostics/News-Centre/technical-focus/releasing-DSG-system-pressure-on-VAG-vehicles"
+  },
+  {
+   "titre": "Bulletin de service, remise à zéro et apprentissage de l'embrayage",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10164095-9999.pdf"
+  },
+  {
+   "titre": "Notice d'une boîte robotisée",
+   "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/9174/9174-fonctionnement-quickshift.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "faisceau",
+   "num": 1,
+   "libelle": "Faisceau de câbles, boîte manuelle robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur ; réparation par kits en rechange indépendante",
+   "precision": "Il relie le calculateur de boîte aux moteurs des actionneurs, ou à la pompe et aux électrovannes, et à tous les capteurs. Une partie des informations (régime du moteur, frein, vitesse du véhicule) arrive par le réseau de bord",
+   "qte": "1",
+   "position": "Sur la boîte, entre le calculateur, les actionneurs et les capteurs",
+   "conseil": "Avant de condamner un actionneur : contrôler les prises (eau, broches tordues, verrous), l'alimentation, les masses et l'état de la batterie. Contact coupé avant de débrancher. Refaire le cheminement d'origine, loin de l'échappement et des pièces mobiles.",
+   "associees": [
+    "calculateur",
+    "actionneur_passage",
+    "actionneur_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    400
+   ],
+   "geo": [
+    {
+     "call": "brb_faisceau_gaine();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "brb_faisceau_fiches();",
+     "mat": "boite_robotisee_fiche"
+    },
+    {
+     "call": "brb_faisceau_calc();",
+     "mat": "boite_robotisee_fiche"
+    },
+    {
+     "call": "brb_faisceau_levier();",
+     "mat": "boite_robotisee_verrou"
+    },
+    {
+     "call": "brb_faisceau_rubans();",
+     "mat": "caoutchouc"
+    }
+   ],
+   "sous_familles": [
+    "Faisceau de boîte",
+    "Connecteurs et kits de réparation",
+    "Agrafes et gaines"
+   ]
+  },
+  {
+   "id": "calculateur",
+   "num": 2,
+   "libelle": "Calculateur de boîte, boîte manuelle robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ; réparation ou échange par reconditionneurs spécialisés",
+   "precision": "Il lit la demande du conducteur et les capteurs, choisit le moment du passage, ouvre l'embrayage, change le rapport et referme l'embrayage. Pendant le passage, il demande au moteur de réduire son couple : le conducteur n'a pas à lâcher l'accélérateur. Selon le modèle, il est séparé, comme représenté, ou intégré à l'actionneur d'embrayage",
+   "qte": "1",
+   "position": "Près de la boîte, sous le capot, ou sur l'actionneur d'embrayage selon le modèle",
+   "conseil": "Voyant allumé et neutre imposé : lire les codes, puis contrôler batterie, masses, prises et capteurs avant de le remplacer. Après remplacement : codage au véhicule, puis apprentissage de l'embrayage et des positions de rapport avec l'outil de diagnostic. Relever les valeurs apprises avant de déposer l'ancien, si l'outil le permet.",
+   "associees": [
+    "faisceau",
+    "capteur_embrayage",
+    "capteur_regime"
+   ],
+   "explode": [
+    0,
+    40,
+    150
+   ],
+   "geo": [
+    {
+     "call": "brb_calc_boitier();",
+     "mat": "boite_robotisee_alu"
+    },
+    {
+     "call": "brb_calc_prise();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "brb_calc_support();",
+     "mat": "acier_noir",
+     "label": "Patte de support",
+     "explode": [
+      0,
+      40,
+      75
+     ]
+    },
+    {
+     "call": "brb_calc_vis();",
+     "mat": "embrayage_vis",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      40,
+      185
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Calculateur de boîte neuf, à coder",
+    "Calculateur réparé ou reconditionné",
+    "Support de calculateur"
+   ]
+  },
+  {
+   "id": "capteur_passage",
+   "num": 3,
+   "libelle": "Capteur de position de passage et de sélection, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, seul ou avec l'actionneur selon le modèle",
+   "precision": "Il suit les deux mouvements de l'arbre de commande : la sélection (quelle fourchette) et le passage (quel rapport). Le calculateur sait ainsi où est le doigt et si le rapport est vraiment engagé",
+   "qte": "1",
+   "position": "Sur l'actionneur de sélection et de passage",
+   "conseil": "Refus de rapport ou neutre imposé : comparer la position demandée et la position lue à l'outil de diagnostic. Position lue fixe ou qui saute : prise et câblage d'abord, capteur ensuite. Position lue juste mais rapport non engagé : chercher un point dur dans l'actionneur ou dans la boîte. Après remplacement : apprentissage des positions de rapport.",
+   "associees": [
+    "actionneur_passage",
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    175
+   ],
+   "geo": [
+    {
+     "call": "brb_cap_passage();",
+     "mat": "boite_robotisee_capteur"
+    },
+    {
+     "call": "brb_cap_passage_vis();",
+     "mat": "embrayage_vis",
+     "label": "Vis de capteur",
+     "explode": [
+      0,
+      0,
+      195
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Capteur de position de passage",
+    "Capteur de position de sélection",
+    "Capteur intégré à l'actionneur"
+   ]
+  },
+  {
+   "id": "actionneur_passage",
+   "num": 4,
+   "libelle": "Actionneur de sélection et de passage, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ; échange standard ou rénové chez des reconditionneurs spécialisés",
+   "precision": "Il remplace la main du conducteur et les câbles du levier. Modèle représenté, électromécanique : un moteur électrique fait monter ou descendre l'arbre de commande pour choisir la fourchette, l'autre le fait tourner pour engager le rapport. Dans la conception électro-hydraulique, deux vérins à huile font ce travail",
+   "qte": "1",
+   "position": "Sur la boîte, à la place de la commande à câbles",
+   "conseil": "Se dépose boîte en place. Boîte au neutre avant dépose, si l'outil de diagnostic le permet. Refus de rapport : lire les codes et les positions, contrôler prises et tension, puis vérifier à la main, actionneur déposé, que l'arbre de commande de la boîte bouge sans point dur. S'il est dur, la panne est dans la boîte. Joint ou plan de joint propre, vis au couple du constructeur. Après remontage : apprentissage des positions de rapport.",
+   "associees": [
+    "capteur_passage",
+    "calculateur",
+    "fourchettes"
+   ],
+   "explode": [
+    0,
+    0,
+    100
+   ],
+   "geo": [
+    {
+     "call": "brb_act_corps();",
+     "mat": "boite_robotisee_alu"
+    },
+    {
+     "call": "brb_act_moteurs();",
+     "mat": "boite_robotisee_moteur"
+    },
+    {
+     "call": "brb_act_prises();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "brb_act_palier();",
+     "mat": "bronze"
+    },
+    {
+     "call": "brb_cap_passage_oreilles();",
+     "mat": "boite_robotisee_alu"
+    },
+    {
+     "call": "brb_act_visserie();",
+     "mat": "acier"
+    },
+    {
+     "call": "bma_tour_vis();",
+     "mat": "embrayage_vis",
+     "label": "Vis de fixation sur la boîte",
+     "explode": [
+      0,
+      0,
+      120
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Actionneur complet avec moteurs",
+    "Moteur d'actionneur seul (selon modèle)",
+    "Actionneur rénové",
+    "Joint d'actionneur"
+   ]
+  },
+  {
+   "id": "capteur_embrayage",
+   "num": 5,
+   "libelle": "Capteur de position d'embrayage, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, le plus souvent avec l'actionneur d'embrayage",
+   "precision": "Il mesure la course de l'actionneur, donc la position de la butée. C'est lui qui permet de retrouver le point de patinage et de suivre l'usure du disque",
+   "qte": "1",
+   "position": "Sur l'actionneur d'embrayage",
+   "conseil": "À-coups au démarrage ou embrayage qui patine : lire la position au repos, la position du point de patinage et leur dérive avant de déposer la boîte. Certains capteurs sont appairés à leur actionneur : ils ne se remplacent pas seuls. Après intervention : apprentissage de l'embrayage.",
+   "associees": [
+    "actionneur_embrayage",
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    360
+   ],
+   "geo": [
+    {
+     "call": "brb_cap_emb();",
+     "mat": "boite_robotisee_capteur",
+     "explode": [
+      0,
+      0,
+      360
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Capteur de position d'embrayage",
+    "Capteur appairé à l'actionneur (vendu avec)"
+   ]
+  },
+  {
+   "id": "actionneur_embrayage",
+   "num": 6,
+   "libelle": "Actionneur d'embrayage, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ; échange standard ou rénové chez des reconditionneurs spécialisés",
+   "precision": "Il remplace le pied du conducteur : il n'y a pas de pédale d'embrayage. Modèle représenté, électromécanique : un moteur électrique, une vis sans fin et une roue poussent la tige d'un émetteur hydraulique, qui commande la butée. Dans la conception électro-hydraulique, c'est un vérin alimenté par une électrovanne",
+   "qte": "1",
+   "position": "Sur la boîte ou dans le compartiment moteur, selon le modèle",
+   "conseil": "Se dépose boîte en place. Avant de le condamner : batterie, masses, prises, fuite et air dans le circuit de la butée. Le circuit de la butée se purge avec la méthode du constructeur, souvent avec l'outil de diagnostic. Ne jamais faire bouger l'actionneur à l'outil avec les mains près de la tige. Après remplacement ou purge : apprentissage du point de patinage, obligatoire.",
+   "associees": [
+    "capteur_embrayage",
+    "tube",
+    "butee"
+   ],
+   "explode": [
+    0,
+    0,
+    270
+   ],
+   "geo": [
+    {
+     "call": "brb_emb_corps();",
+     "mat": "boite_robotisee_alu"
+    },
+    {
+     "call": "brb_emb_moteur();",
+     "mat": "boite_robotisee_moteur"
+    },
+    {
+     "call": "brb_emb_prise();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "brb_emb_cyl();",
+     "mat": "boite_robotisee_cylindre"
+    },
+    {
+     "call": "brb_emb_tige();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "brb_emb_vis();",
+     "mat": "embrayage_vis",
+     "label": "Vis de fixation",
+     "explode": [
+      0,
+      0,
+      300
+     ]
+    },
+    {
+     "call": "brb_emb_support();",
+     "mat": "acier_noir",
+     "label": "Support",
+     "explode": [
+      0,
+      0,
+      225
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Actionneur électromécanique complet",
+    "Actionneur hydraulique avec son capteur",
+    "Actionneur rénové",
+    "Support et vis"
+   ]
+  },
+  {
+   "id": "tube",
+   "num": 7,
+   "libelle": "Conduite d'embrayage, boîte robotisée",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "precision": "Elle relie l'actionneur à la butée hydraulique. Elle est courte, puisque l'actionneur est près de la boîte. Le liquide est celui prescrit pour la commande d'embrayage, souvent un liquide de frein",
+   "qte": "1",
+   "position": "Entre l'actionneur d'embrayage et le raccord de la butée",
+   "conseil": "Liquide de la classe prescrite par le constructeur ; ne pas le confondre avec l'huile du groupe hydraulique ni avec l'huile de boîte. Après toute ouverture : purge complète, puis apprentissage du point de patinage.",
+   "associees": [
+    "actionneur_embrayage",
+    "butee"
+   ],
+   "explode": [
+    0,
+    0,
+    225
+   ],
+   "geo": [
+    {
+     "call": "brb_tube();",
+     "mat": "acier"
+    },
+    {
+     "call": "brb_tube_ecrous();",
+     "mat": "embrayage_tole"
+    }
+   ],
+   "sous_familles": [
+    "Conduite d'embrayage rigide",
+    "Flexible d'embrayage",
+    "Raccords et joints"
+   ]
+  },
+  {
+   "id": "capteur_regime",
+   "num": 8,
+   "libelle": "Capteur de régime d'arbre primaire, boîte robotisée",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "precision": "Il lit la vitesse de rotation de l'arbre primaire devant une denture. Le calculateur la compare au régime du moteur : l'écart est le patinage de l'embrayage. Il sert aussi à trouver le point de patinage et à synchroniser les passages",
+   "qte": "1",
+   "position": "Vissé sur le carter de boîte, devant un pignon",
+   "conseil": "À-coups, passages lents ou voyant : contrôler la prise, le câblage, puis le signal à l'outil de diagnostic. Nettoyer la limaille sur le bout du capteur et chercher d'où elle vient. Joint torique neuf et huilé ; compléter l'huile de boîte si elle a coulé.",
+   "associees": [
+    "calculateur",
+    "boite"
+   ],
+   "explode": [
+    -40,
+    0,
+    90
+   ],
+   "geo": [
+    {
+     "call": "brb_cap_regime();",
+     "mat": "boite_robotisee_capteur"
+    },
+    {
+     "call": "brb_cap_regime_joint();",
+     "mat": "boite_robotisee_joint"
+    },
+    {
+     "call": "brb_cap_regime_vis();",
+     "mat": "embrayage_vis",
+     "label": "Vis de capteur",
+     "explode": [
+      -40,
+      0,
+      115
+     ]
+    }
+   ],
+   "sous_familles": [
+    "Capteur de régime d'entrée de boîte",
+    "Joint torique de capteur"
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 9,
+   "libelle": "Boîte de vitesses manuelle robotisée",
+   "vendable": true,
+   "canal": "Échange standard (boîte révisée contre l'ancienne) ; aussi neuve en réseau constructeur ou en réemploi contrôlé",
+   "precision": "À l'intérieur, c'est une boîte manuelle : mêmes pignons, mêmes synchroniseurs, un seul embrayage à sec. Seule la commande change. Différences : une boîte à double embrayage a deux embrayages et prépare le rapport suivant, sans coupure de couple ; une boîte automatique a un convertisseur et des trains épicycloïdaux ; une boîte à variation continue (CVT) n'a pas de rapports fixes. Ici, le couple est coupé à chaque passage : la légère pause ressentie est normale. Modèle représenté : boîte transversale à 5 rapports, carter translucide",
+   "qte": "1",
+   "position": "Contre le moteur, côté embrayage",
+   "conseil": "Le moteur démarre au neutre, pied sur le frein. Véhicule arrêté : serrer le frein de stationnement ; ne pas tenir la voiture en côte avec l'accélérateur, l'embrayage chauffe et la boîte se protège. Craquement ou rapport refusé, actionneurs contrôlés : synchroniseurs et fourchettes, comme sur une boîte manuelle. Après échange de la boîte : apprentissage complet. Pour remorquer : suivre la notice, surtout si la boîte est restée sur un rapport.",
+   "associees": [
+    "actionneur_passage",
+    "butee",
+    "huile_boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_carter();",
+     "mat": "boite_manuelle_carter"
+    },
+    {
+     "call": "brb_cloche();",
+     "mat": "boite_manuelle_carter"
+    },
+    {
+     "call": "bma_fond();",
+     "mat": "boite_manuelle_carter"
+    },
+    {
+     "call": "bma_primaire();",
+     "mat": "boite_manuelle_primaire"
+    },
+    {
+     "call": "brb_pignons_verts();",
+     "mat": "boite_manuelle_secondaire"
+    },
+    {
+     "call": "brb_pignons_fous();",
+     "mat": "boite_manuelle_fou"
+    },
+    {
+     "call": "brb_moyeux();",
+     "mat": "boite_manuelle_moyeu"
+    },
+    {
+     "call": "brb_baladeurs();",
+     "mat": "boite_manuelle_baladeur"
+    },
+    {
+     "call": "brb_bagues();",
+     "mat": "boite_manuelle_bague"
+    },
+    {
+     "call": "brb_roulements();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "brb_boitier();",
+     "mat": "fonte"
+    },
+    {
+     "call": "brb_couronne();",
+     "mat": "boite_manuelle_secondaire"
+    },
+    {
+     "call": "bma_inverseur();",
+     "mat": "boite_manuelle_inverseur"
+    },
+    {
+     "call": "brb_vis_carters();",
+     "mat": "embrayage_vis"
+    },
+    {
+     "call": "bma_rondelles(0);",
+     "mat": "embrayage_cuivre"
+    },
+    {
+     "call": "bma_rondelles(1);",
+     "mat": "embrayage_cuivre"
+    },
+    {
+     "call": "bma_recul_corps();",
+     "mat": "boite_robotisee_moteur"
+    },
+    {
+     "call": "bma_joint_s(0);",
+     "mat": "boite_manuelle_levre"
+    },
+    {
+     "call": "bma_joint_s(1);",
+     "mat": "boite_manuelle_levre"
+    },
+    {
+     "call": "bma_joint_p();",
+     "mat": "boite_manuelle_levre"
+    }
+   ],
+   "sous_familles": [
+    "Boîte révisée en échange standard",
+    "Boîte neuve",
+    "Boîte de réemploi contrôlée"
+   ]
+  },
+  {
+   "id": "fourchettes",
+   "num": 10,
+   "libelle": "Fourchettes et axes de fourchettes, boîte manuelle",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les boîtes courantes",
+   "precision": "Les mêmes que sur une boîte manuelle. Le doigt de l'arbre de commande, mû par l'actionneur, entre dans le crabot d'un axe et pousse sa fourchette ; la fourchette pousse le baladeur, qui verrouille le pignon",
+   "qte": "1",
+   "position": "Dans la boîte, le long des arbres",
+   "conseil": "Refus de rapport avec un actionneur en bon état : contrôler les patins, les crans et les crabots, boîte ouverte. Patin usé : remplacer aussi le baladeur si sa gorge est marquée. Apprentissage des positions de rapport après remontage.",
+   "associees": [
+    "actionneur_passage",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_fourchettes();",
+     "mat": "boite_manuelle_fourchette"
+    },
+    {
+     "call": "brb_axes();",
+     "mat": "acier"
+    },
+    {
+     "call": "bma_arbre_sel();",
+     "mat": "acier_poli"
+    }
+   ],
+   "sous_familles": [
+    "Fourchette seule",
+    "Axe de fourchette",
+    "Patins de fourchette",
+    "Billes et ressorts de verrouillage",
+    "Jeu de fourchettes"
+   ]
+  },
+  {
+   "id": "butee",
+   "num": 11,
+   "libelle": "Butée d'embrayage hydraulique",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans le kit d'embrayage) ou réseau constructeur",
+   "precision": "Modèle représenté : récepteur concentrique à corps en aluminium, soufflet, roulement et vis de purge sur le raccord, fixé par 3 vis",
+   "qte": "1",
+   "position": "Dans la cloche, autour de l'arbre primaire, en appui sur les doigts du diaphragme",
+   "conseil": "Demande la dépose de la boîte. Se remplace avec le kit d'embrayage. Ne pas commander l'actionneur butée déposée : le piston sortirait. Serrer les vis à la main puis au couple du constructeur. Purger le circuit, puis faire l'apprentissage du point de patinage.",
+   "associees": [
+    "mecanisme",
+    "disque",
+    "tube",
+    "fourche_embrayage"
+   ],
+   "explode": [
+    0,
+    -200,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_e() embr_butee_corps();",
+     "mat": "embrayage_alu"
+    },
+    {
+     "call": "brb_e() embr_butee_roulement();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "brb_e() embr_butee_soufflet();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "brb_e() embr_butee_joint();",
+     "mat": "plastique_noir"
+    },
+    {
+     "call": "brb_butee_vis();",
+     "mat": "embrayage_vis"
+    },
+    {
+     "call": "brb_e() embr_butee_purge();",
+     "mat": "acier"
+    },
+    {
+     "call": "brb_e() embr_butee_agrafe();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Butée hydraulique concentrique (récepteur intégré)",
+    "Butée à roulement mécanique (commande par câble ou récepteur externe)"
+   ]
+  },
+  {
+   "id": "vis_mecanisme",
+   "num": 12,
+   "libelle": "Vis de mécanisme d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante, souvent fournies dans le kit d'embrayage",
+   "precision": "Vis à embase à haute résistance, en nombre variable selon le mécanisme. Modèle représenté : 6 vis M8 à empreinte six lobes",
+   "qte": "6",
+   "position": "Couvercle du mécanisme sur le volant",
+   "conseil": "Souvent fournies dans le kit. Serrer en croix et progressivement pour comprimer le diaphragme sans voiler le couvercle ; couple constructeur.",
+   "associees": [
+    "mecanisme",
+    "volant_bimasse"
+   ],
+   "explode": [
+    0,
+    -275,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_e() embr_vis_mecanisme();",
+     "mat": "embrayage_vis"
+    }
+   ],
+   "sous_familles": [
+    "Jeu de vis de mécanisme",
+    "Vis fournies dans le kit d'embrayage"
+   ]
+  },
+  {
+   "id": "mecanisme",
+   "num": 13,
+   "libelle": "Mécanisme d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit d'embrayage, équipementiers), kit d'origine au réseau constructeur",
+   "precision": "Ø 180 à 240 mm le plus souvent, selon le moteur ; modèle représenté : couvercle en tôle emboutie, diaphragme à 18 doigts, plateau de pression en fonte relié par 3 paquets de languettes",
+   "qte": "1",
+   "position": "Sur le volant moteur",
+   "conseil": "Vendu en kit 3 pièces (mécanisme, disque, butée hydraulique) ou en kit complet avec volant bimasse et vis : remplacer l'ensemble. Certaines boîtes robotisées ont un mécanisme à rattrapage d'usure : le poser avec l'outillage prévu. Engager le couvercle sur les pions de centrage du volant avant de serrer. Avant remontage de la boîte : actionneur en position de pose, donnée par l'outil de diagnostic.",
+   "associees": [
+    "disque",
+    "butee",
+    "volant_bimasse",
+    "vis_mecanisme"
+   ],
+   "explode": [
+    0,
+    -325,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_e() embr_mecanisme_couvercle();",
+     "mat": "embrayage_tole"
+    },
+    {
+     "call": "brb_plateau();",
+     "mat": "embrayage_friction"
+    },
+    {
+     "call": "brb_dia();",
+     "mat": "embrayage_diaphragme"
+    },
+    {
+     "call": "brb_e() embr_mecanisme_rivets();",
+     "mat": "acier"
+    },
+    {
+     "call": "brb_e() embr_mecanisme_languettes();",
+     "mat": "acier"
+    }
+   ],
+   "sous_familles": [
+    "Mécanisme à diaphragme",
+    "Mécanisme à rattrapage d'usure automatique"
+   ]
+  },
+  {
+   "id": "disque",
+   "num": 14,
+   "libelle": "Disque d'embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (le plus souvent dans le kit d'embrayage)",
+   "precision": "Ø 180 à 240 mm et 18 à 24 cannelures le plus souvent, selon le moteur et la boîte. Modèle représenté : Ø 215 mm, 22 cannelures, 6 ressorts amortisseurs, long bout du moyeu côté boîte. Avec un volant bimasse, le disque est souvent rigide, sans ressorts",
+   "qte": "1",
+   "position": "Entre volant et mécanisme",
+   "conseil": "L'usure se lit au diagnostic avant toute dépose : position du point de patinage, course de l'actionneur, écart entre régime du moteur et régime d'arbre primaire. Respecter le marquage près du moyeu (« côté volant » / « côté boîte ») ; sans marquage, reproduire le sens de l'ancien disque. Graisser légèrement les cannelures. Disque neuf : apprentissage du point de patinage obligatoire, sinon à-coups et patinage.",
+   "associees": [
+    "mecanisme",
+    "butee"
+   ],
+   "explode": [
+    0,
+    -430,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_e() embr_disque_garnitures();",
+     "mat": "embrayage_garniture"
+    },
+    {
+     "call": "brb_dq_toles();",
+     "mat": "embrayage_tole"
+    },
+    {
+     "call": "brb_e() embr_disque_moyeu();",
+     "mat": "acier_forge"
+    },
+    {
+     "call": "brb_dq_ressorts();",
+     "mat": "embrayage_ressort"
+    },
+    {
+     "call": "brb_e() embr_disque_rivets();",
+     "mat": "embrayage_cuivre"
+    },
+    {
+     "call": "brb_e() embr_disque_bague();",
+     "mat": "embrayage_polyamide"
+    }
+   ],
+   "sous_familles": [
+    "Disque à amortisseur de torsion (ressorts)",
+    "Disque rigide pour volant bimasse"
+   ]
+  },
+  {
+   "id": "volant_bimasse",
+   "num": 15,
+   "libelle": "Volant moteur bimasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec l'embrayage) ou réseau constructeur",
+   "precision": "Pour embrayage Ø 200 à 240 mm le plus souvent, couronne de démarreur intégrée. Il porte l'embrayage et amortit les vibrations du moteur. Représenté assemblé ; l'intérieur est ouvert dans la vue embrayage",
+   "qte": "1",
+   "position": "Sortie de vilebrequin, côté boîte",
+   "conseil": "Ne se répare pas et ne se réusine pas. Contrôler le jeu angulaire et, si le fabricant donne une valeur, le basculement de la masse secondaire. Remplacer l'ensemble s'il est hors tolérance, fissuré, ou bleui jusque sur le flanc ou le dos. Une face de friction seulement bleuie n'impose pas le remplacement.",
+   "associees": [
+    "mecanisme",
+    "disque"
+   ],
+   "explode": [
+    0,
+    -520,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_volant_corps();",
+     "mat": "acier_forge"
+    },
+    {
+     "call": "brb_e() embr_couronne();",
+     "mat": "acier"
+    },
+    {
+     "call": "brb_volant_second();",
+     "mat": "embrayage_fonte"
+    },
+    {
+     "call": "brb_e() embr_volant_face();",
+     "mat": "embrayage_friction"
+    }
+   ],
+   "sous_familles": [
+    "Volant moteur bimasse",
+    "Volant moteur rigide (monomasse)",
+    "Kit de conversion volant rigide et embrayage"
+   ]
+  },
+  {
+   "id": "pompe_hydraulique",
+   "num": 16,
+   "libelle": "Groupe électropompe et accumulateur, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante ou rénové pour les modèles courants",
+   "precision": "Autre conception, électro-hydraulique. Un moteur électrique entraîne une pompe à engrenage. L'accumulateur, chargé d'azote, garde l'huile sous pression : la pompe ne tourne que par moments, et quelques passages restent possibles si elle s'arrête. Pression de travail : 35 à 55 bar selon le modèle",
+   "qte": "1",
+   "position": "Sur la boîte ou à côté, dans le compartiment moteur",
+   "conseil": "DANGER : l'accumulateur garde la pression moteur arrêté. Avant d'ouvrir un raccord ou de déposer un élément, vider la pression avec la fonction de l'outil de diagnostic ou la méthode du constructeur, puis contrôler la pression lue. Lunettes et gants. Pompe qui repart souvent, voiture arrêtée : la pression ne tient pas ; contrôler l'accumulateur, les fuites et les électrovannes selon la méthode du constructeur ; pompe qui ne tourne plus : relais, fusible, moteur. Une pompe qui tourne trop finit par s'user.",
+   "associees": [
+    "bloc_electrovannes",
+    "huile_commande"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_h_moteur();",
+     "mat": "boite_robotisee_moteur",
+     "label": "Moteur et pompe",
+     "explode": [
+      0,
+      -60,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_accu();",
+     "mat": "boite_robotisee_accu",
+     "label": "Accumulateur",
+     "explode": [
+      0,
+      20,
+      55
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_reservoir();",
+     "mat": "boite_robotisee_reservoir",
+     "label": "Réservoir",
+     "explode": [
+      0,
+      -20,
+      35
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_res_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bouchon de réservoir",
+     "explode": [
+      0,
+      -20,
+      65
+     ],
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Groupe électropompe",
+    "Accumulateur de pression",
+    "Moteur de pompe seul (selon modèle)",
+    "Relais de pompe",
+    "Réservoir et bouchon"
+   ]
+  },
+  {
+   "id": "bloc_electrovannes",
+   "num": 17,
+   "libelle": "Bloc d'électrovannes et vérins, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur, neuf ; échange standard ou rénové chez des reconditionneurs spécialisés",
+   "precision": "Autre conception, électro-hydraulique. Le bloc distribue l'huile sous pression aux vérins : un pour l'embrayage, un pour la sélection, un pour le passage, chacun suivi par un capteur de position. Il porte 4 ou 5 électrovannes selon le modèle ; 5 sont représentées. Un capteur de pression commande la marche de la pompe",
+   "qte": "1",
+   "position": "Sur la boîte, à la place de la commande à câbles",
+   "conseil": "Vider la pression avant toute dépose. À-coups ou refus de rapport : lire la pression, puis comparer positions demandées et positions lues. Une électrovanne se contrôle en résistance et en commande à l'outil de diagnostic. Propreté absolue : une poussière bloque une électrovanne. Joints neufs, huile prescrite, purge, puis apprentissage de l'embrayage et des rapports.",
+   "associees": [
+    "pompe_hydraulique",
+    "huile_commande"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_h_bloc();",
+     "mat": "boite_robotisee_alu",
+     "label": "Bloc hydraulique",
+     "variante": true
+    },
+    {
+     "call": "brb_h_bouchons();",
+     "mat": "acier",
+     "label": "Bloc hydraulique",
+     "variante": true
+    },
+    {
+     "call": "brb_h_verins();",
+     "mat": "boite_robotisee_verin",
+     "label": "Vérins d'embrayage, de sélection et de passage",
+     "variante": true
+    },
+    {
+     "call": "brb_h_tiges();",
+     "mat": "acier_poli",
+     "label": "Vérins d'embrayage, de sélection et de passage",
+     "variante": true
+    },
+    {
+     "call": "brb_h_ev_corps();",
+     "mat": "acier",
+     "label": "Électrovannes",
+     "explode": [
+      55,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_ev_bobines();",
+     "mat": "plastique_noir",
+     "label": "Électrovannes",
+     "explode": [
+      55,
+      0,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_cap_pression();",
+     "mat": "acier",
+     "label": "Capteur de pression",
+     "explode": [
+      0,
+      35,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_h_cap_prises();",
+     "mat": "boite_robotisee_capteur",
+     "label": "Capteurs de pression et de position d'embrayage",
+     "explode": [
+      0,
+      35,
+      0
+     ],
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Bloc complet avec vérins et capteurs",
+    "Électrovannes seules (selon modèle)",
+    "Capteur de pression",
+    "Kit de joints",
+    "Bloc rénové"
+   ]
+  },
+  {
+   "id": "huile_commande",
+   "num": 18,
+   "libelle": "Huile de commande hydraulique, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les fluides homologués",
+   "precision": "Seulement sur les commandes électro-hydrauliques : elle transmet la pression aux vérins. Elle est séparée de l'huile de boîte, qui graisse les pignons, et du liquide de la butée d'embrayage. Ces liquides ne se mélangent pas et ne se remplacent pas l'un par l'autre. Une commande électromécanique n'en a pas",
+   "qte": "Selon le circuit",
+   "position": "Réservoir du groupe hydraulique",
+   "conseil": "Fluide exactement à la référence du constructeur. Le niveau du réservoir varie avec la pression de l'accumulateur : le lire dans l'état prescrit, sinon on remplit trop. Ne pas compléter sans méthode : un niveau bas veut dire une fuite. Vider la pression avant d'ouvrir le circuit.",
+   "associees": [
+    "pompe_hydraulique",
+    "huile_boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_bidon_corps();",
+     "mat": "boite_robotisee_bidon",
+     "variante": true
+    },
+    {
+     "call": "brb_bidon_bouchon();",
+     "mat": "plastique_noir",
+     "variante": true
+    },
+    {
+     "call": "brb_bidon_etiquette();",
+     "mat": "boite_manuelle_etiquette",
+     "variante": true
+    },
+    {
+     "call": "brb_bidon_texte();",
+     "mat": "plastique_noir",
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Fluide de commande à la référence du constructeur"
+   ]
+  },
+  {
+   "id": "huile_boite",
+   "num": 19,
+   "libelle": "Huile de boîte de vitesses manuelle",
+   "vendable": true,
+   "canal": "Rechange indépendante (bidons de 1 L à bec, bidons d'atelier), huile d'origine au réseau constructeur",
+   "precision": "La même huile que sur une boîte manuelle : elle graisse les dentures et les roulements, et laisse frotter les bagues de synchroniseur. Grade 75W-80 ou 75W-90 selon la boîte. Elle ne sert jamais à la commande hydraulique",
+   "qte": "Selon la boîte : par exemple 2,4 L, 2,9 L ou 4,2 L",
+   "position": "Carter de boîte et de différentiel",
+   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage au couple du constructeur, par exemple 40 à 60 N·m, selon le filetage et le carter. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
+   "associees": [
+    "boite",
+    "huile_commande"
+   ],
+   "explode": [
+    0,
+    1010,
+    30
+   ],
+   "geo": [
+    {
+     "call": "bma_bidon_corps();",
+     "mat": "huiles_fluides_graphite",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_fond();",
+     "mat": "huiles_fluides_etiquette",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_couleur();",
+     "mat": "huiles_fluides_et_boite",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_clair();",
+     "mat": "huiles_fluides_encre_claire",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_texte();",
+     "mat": "huiles_fluides_encre",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_bague();",
+     "mat": "huiles_fluides_bague",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_bouchon();",
+     "mat": "huiles_fluides_noir",
+     "variante": true
+    },
+    {
+     "call": "bma_bidon_pointe();",
+     "mat": "huiles_fluides_et_boite",
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "API GL-4 (boîtes à synchroniseurs)",
+    "Grades SAE J306 : 75W, 75W-80, 75W-90",
+    "Huile spécifique constructeur",
+    "Bouchons",
+    "Rondelles de bouchons"
+   ]
+  },
+  {
+   "id": "fourche_embrayage",
+   "num": 20,
+   "libelle": "Fourchette et butée d'embrayage à roulement",
+   "vendable": true,
+   "canal": "Rechange indépendante (butée souvent dans le kit d'embrayage) ou réseau constructeur",
+   "precision": "Autre conception : l'actionneur, placé hors de la cloche, pousse le bout d'une fourchette. Elle pivote sur une rotule et pousse la butée à roulement contre le diaphragme. Aucun liquide n'entre alors dans la cloche",
+   "qte": "1",
+   "position": "Dans la cloche, autour de l'arbre primaire",
+   "conseil": "Demande la dépose de la boîte. Contrôler les appuis de la fourchette, la rotule et le tube-guide ; graisser légèrement les points prescrits. Une fourchette usée ou tordue fausse la course lue par le calculateur. Après remontage : apprentissage du point de patinage.",
+   "associees": [
+    "butee",
+    "actionneur_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_fourche_emb();",
+     "mat": "embrayage_tole",
+     "label": "Fourchette",
+     "variante": true
+    },
+    {
+     "call": "brb_fourche_rotule();",
+     "mat": "acier_poli",
+     "label": "Rotule",
+     "explode": [
+      -38,
+      24,
+      0
+     ],
+     "variante": true
+    },
+    {
+     "call": "brb_butee_meca();",
+     "mat": "acier",
+     "label": "Butée à roulement",
+     "variante": true
+    },
+    {
+     "call": "brb_butee_meca_bague();",
+     "mat": "acier_poli",
+     "label": "Butée à roulement",
+     "variante": true
+    },
+    {
+     "call": "brb_butee_meca_oreilles();",
+     "mat": "plastique_noir",
+     "label": "Butée à roulement",
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Butée à roulement mécanique",
+    "Fourchette d'embrayage",
+    "Rotule de fourchette"
+   ]
+  },
+  {
+   "id": "selecteur",
+   "num": 21,
+   "libelle": "Sélecteur et palettes, boîte robotisée",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "precision": "Il n'y a aucune liaison mécanique avec la boîte : le sélecteur et les palettes n'envoient qu'une demande électrique. R marche arrière, N neutre, A passage automatique, M passage au choix du conducteur, + et - pour monter ou descendre un rapport. En général, pas de position P",
+   "qte": "1",
+   "position": "Console centrale et volant de direction",
+   "conseil": "Demande ignorée : contrôler d'abord le contacteur de feux stop, car la boîte attend le pied sur le frein. Lire ensuite la position du sélecteur à l'outil de diagnostic. Palettes : passer par la dépose du volant seulement si la méthode le demande, airbag neutralisé comme le prescrit le constructeur.",
+   "associees": [
+    "calculateur"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "brb_sel_socle();",
+     "mat": "plastique_noir",
+     "label": "Sélecteur",
+     "variante": true
+    },
+    {
+     "call": "brb_sel_levier();",
+     "mat": "acier_poli",
+     "label": "Sélecteur",
+     "variante": true
+    },
+    {
+     "call": "brb_sel_pommeau();",
+     "mat": "boite_robotisee_fiche",
+     "label": "Sélecteur",
+     "variante": true
+    },
+    {
+     "call": "brb_sel_texte();",
+     "mat": "boite_manuelle_etiquette",
+     "label": "Sélecteur",
+     "variante": true
+    },
+    {
+     "call": "brb_pal_module();",
+     "mat": "plastique_noir",
+     "label": "Palettes",
+     "variante": true
+    },
+    {
+     "call": "brb_pal(1);",
+     "mat": "boite_robotisee_alu",
+     "label": "Palettes",
+     "variante": true
+    },
+    {
+     "call": "brb_pal(-1);",
+     "mat": "boite_robotisee_alu",
+     "label": "Palettes",
+     "variante": true
+    },
+    {
+     "call": "brb_pal_texte();",
+     "mat": "plastique_noir",
+     "label": "Palettes",
+     "variante": true
+    }
+   ],
+   "sous_familles": [
+    "Sélecteur complet",
+    "Pommeau et soufflet",
+    "Palettes au volant"
+   ]
+  }
+ ]
+}

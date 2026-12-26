@@ -507,7 +507,7 @@
    "precision": "Catalyseur trois voies (CO, HC, NOx), monolithe céramique en nid d'abeille tenu par une nappe fibreuse, volume courant 0,8 à 1,6 L, brides 2 trous. Modèle représenté : principal sous plancher, corps ovale ; les canaux sont dessinés plus gros qu'en réalité",
    "qte": "1",
    "position": "Sous le plancher, après le flexible",
-   "conseil": "Un catalyseur détruit est une conséquence (ratés d'allumage, consommation d'huile) : traiter la cause. Joints et kit de montage neufs. Respecter la flèche de sens des gaz frappée sur le corps.",
+   "conseil": "Laisser refroidir le moteur et la ligne avant d'intervenir : risque de brûlure. Un catalyseur détruit est une conséquence (ratés d'allumage, consommation d'huile) : traiter la cause. Joints et kit de montage neufs. Respecter la flèche de sens des gaz frappée sur le corps.",
    "associees": [
     "sonde_aval",
     "joints_bride",
@@ -881,7 +881,7 @@
    "precision": "4 en 1, fonte ou tubes inox soudés, bride côté culasse à 5 à 10 goujons M8. Modèle représenté : tubulaire inox, bride à 8 goujons, moteur atmosphérique",
    "qte": "1",
    "position": "Culasse, côté tablier",
-   "conseil": "Contrôler la planéité de la bride (fissures entre cylindres) ; joint et écrous neufs, serrage du centre vers l'extérieur.",
+   "conseil": "Laisser refroidir le moteur et la ligne avant d'intervenir : risque de brûlure. Contrôler la planéité de la bride (fissures entre cylindres) ; joint et écrous neufs, serrage du centre vers l'extérieur.",
    "associees": [
     "joint_collecteur",
     "joints_bride",

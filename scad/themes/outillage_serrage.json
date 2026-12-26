@@ -1827,7 +1827,7 @@
     "Douille 3/4 pouce",
     "Goupille et anneau de retenue"
    ],
-   "precision": "Acier au chrome-molybdène, noir, plus souple et à paroi plus épaisse que celle d'une douille chromée, d'ordinaire en chrome-vanadium et plus dure. Elle encaisse le choc sans éclater. Les deux écorchés comparent la même cote de 19 mm. Représentées : 17, 19 et 21 mm longues à manchon pour les roues, 13, 15 et 24 mm courtes, embout six pans de 8 mm",
+   "precision": "Acier au chrome-molybdène, noir, plus souple et à paroi plus épaisse que celle d'une douille chromée, d'ordinaire en chrome-vanadium et plus dure. Elle encaisse le choc sans éclater. Modèles représentés : deux écorchés à la même cote de 19 mm ; 17, 19 et 21 mm longues à manchon pour les roues, 13, 15 et 24 mm courtes, embout six pans de 8 mm",
    "qte": "1 coffret par carré",
    "position": "Sur le carré de la clé à chocs",
    "conseil": "Jamais de douille chromée sur une clé à chocs : dure et mince, elle peut se fendre et projeter des éclats. Mettre la goupille et l'anneau dès que le trou du carré le permet. Manchon plastique abîmé : le remplacer, la jante se raye. À jeter : fissure, pans arrondis, carré femelle évasé. Une douille à chocs peut servir à la main ; l'inverse est interdit.",
@@ -2039,7 +2039,7 @@
     "Rallonge à carré mâle",
     "Rallonge à douille intégrée 17, 19 ou 21 mm"
    ],
-   "precision": "Barre fine montée entre la clé à chocs et l'écrou de roue. À chaque coup elle se tord comme un ressort ; arrivée à sa valeur, elle absorbe le choc et l'écrou ne tourne presque plus. Plus la tige est épaisse, plus la valeur est élevée : 80, 110 et 140 N·m représentés. La précision dépend beaucoup des conditions : elle varie avec la puissance de la clé et la pression d'air",
+   "precision": "Barre fine montée entre la clé à chocs et l'écrou de roue. À chaque coup elle se tord comme un ressort ; arrivée à sa valeur, elle absorbe le choc et l'écrou ne tourne presque plus. Plus la tige est épaisse, plus la valeur est élevée. Modèles représentés : 80, 110 et 140 N·m. La précision dépend beaucoup des conditions : elle varie avec la puissance de la clé et la pression d'air",
    "qte": "1 jeu par poste de montage de roues",
    "position": "Entre la clé à chocs et l'écrou ou la vis de roue",
    "conseil": "Elle évite de trop serrer, elle ne remplace pas la clé dynamométrique. Une clé à batterie puissante peut dépasser la valeur de la rallonge : prendre une valeur inférieure au couple demandé, puis finir à la clé. Les couleurs ne sont pas normalisées, lire la valeur gravée. Ne pas l'allonger avec une autre rallonge. Tige marquée, vrillée ou rouillée : la jeter.",
@@ -2162,7 +2162,7 @@
     "Rapport 15 : 1 ou 25 : 1, à plusieurs étages",
     "Bras de réaction droit ou coudé"
    ],
-   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 4 à 5 %, selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
+   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Modèle représenté : un pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5 ; d'autres modèles ont un autre rapport, lire celui gravé sur l'outil. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 4 à 5 %, selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
    "qte": "1 par atelier, selon les travaux",
    "position": "Entre la clé et la douille, bras en appui sur un point solide",
    "conseil": "Le bras reçoit une force très élevée : ne jamais placer la main entre lui et son appui. Pour un serrage contrôlé, diviser le couple demandé par le rapport indiqué sur la notice et régler la clé à cette valeur. Ne pas l'entraîner avec une clé à chocs. Ne pas dépasser le couple maximal gravé : les pignons cassent d'un coup.",
@@ -2258,7 +2258,7 @@
    "id": "etabli",
    "libelle": "Plan d'établi (contexte)",
    "vendable": false,
-   "precision": "Plan de travail d'atelier, 1 200 × 700 mm",
+   "precision": "Modèle représenté : plan de travail d'atelier de 1 200 × 700 mm",
    "position": "Atelier",
    "explode": [
     0,

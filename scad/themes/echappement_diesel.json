@@ -178,7 +178,7 @@
    "precision": "Sonde céramique et boîtier électronique réunis par un câble qui ne se sépare pas, filetage M20 × 1,5 courant ; amont avant l'injection d'urée, aval après le SCR",
    "qte": "2 (amont, aval)",
    "position": "Sortie du filtre à particules (amont) et sortie du catalyseur SCR (aval)",
-   "conseil": "Ne pas inverser amont et aval (références et longueurs de câble différentes) ; graisse haute température sur le filetage seulement, calculateur fixé loin de la ligne.",
+   "conseil": "Ne pas inverser amont et aval (références et longueurs de câble différentes) ; ne pas ajouter de pâte sur le filetage d'un capteur neuf quand son fabricant l'interdit, serrer au couple indiqué, boîtier électronique fixé loin de la ligne.",
    "associees": [
     "scr",
     "injecteur_adblue"

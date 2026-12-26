@@ -352,10 +352,10 @@
     "MAP seul",
     "MAP avec sonde de température d'air"
    ],
-   "precision": "Pression absolue du collecteur (plage courante 0,1 à 1,1 bar en atmosphérique, jusqu'à 2,5 à 3 bar en suralimenté), fixation par vis et joint torique. Modèle représenté : MAP avec sonde de température",
+   "precision": "Pression absolue du collecteur (plage courante 0,1 à 1,15 bar en atmosphérique, jusqu'à 2,5 à 3 bar en suralimenté), fixation par vis et joint torique. Modèle représenté : MAP avec sonde de température",
    "qte": "1",
    "position": "Sur le plénum du collecteur d'admission",
-   "conseil": "Contrôler la valeur au ralenti (≈ 0,3 bar abs.) et l'encrassement de la sonde par les vapeurs d'huile ; joint torique neuf.",
+   "conseil": "Contrôler la valeur à la valise : contact mis, moteur arrêté, le capteur lit la pression atmosphérique ; au ralenti, la valeur est nettement plus basse. Contrôler aussi l'encrassement de la sonde par les vapeurs d'huile ; joint torique neuf.",
    "associees": [
     "boitier_papillon"
    ],
@@ -644,7 +644,7 @@
     "En ligne",
     "Intégré au module de pompe"
    ],
-   "precision": "Filtration 8 à 15 µm, raccords encliquetables Ø 8 à 10. Modèle représenté : en ligne",
+   "precision": "Élément filtrant en papier plissé, raccords encliquetables Ø 8 à 10. Modèle représenté : en ligne",
    "qte": "1",
    "position": "Sous la caisse, conduite d'alimentation (ramené près du moteur dans la vue)",
    "conseil": "Respecter la flèche de sens ; dépressuriser avant dépose. Remplacer selon le plan d'entretien (sur beaucoup d'essence, filtre intégré au module de pompe).",

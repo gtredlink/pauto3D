@@ -830,7 +830,7 @@
    "precision": "Diamètre 14 à 20 pouces, largeur 5,5 à 8 J, 4 ou 5 trous, déport (ET) et alésage propres au véhicule. Modèle représenté : alliage 16 × 6,5 J à cinq branches doubles, 5 × 108, ET 40, alésage 72,6 mm",
    "qte": "4",
    "position": "Sur le moyeu, à chaque roue",
-   "conseil": "Respecter dimension, entraxe, déport et alésage homologués (certificat d'immatriculation ou notice) ; contrôler le voile et le faux-rond après un choc ; nettoyer la portée sur le moyeu avant remontage.",
+   "conseil": "Respecter dimension, entraxe, déport et alésage homologués (notice du véhicule ou étiquette de portière ; le certificat d'immatriculation n'a pas de rubrique pour les dimensions de roues ou de pneus) ; contrôler le voile et le faux-rond après un choc ; nettoyer la portée sur le moyeu avant remontage.",
    "associees": [
     "vis",
     "bague",
@@ -1039,7 +1039,7 @@
    "id": "moyeu",
    "libelle": "Moyeu et frein à disque (contexte)",
    "vendable": false,
-   "precision": "Simplifiés : moyeu 5 × 108, centrage Ø 65,1 mm, disque ventilé et étrier",
+   "precision": "Modèle représenté, simplifié : moyeu 5 × 108, centrage Ø 65,1 mm, disque ventilé et étrier",
    "position": "Fusée de roue",
    "explode": [
     0.0,

@@ -268,7 +268,7 @@
    "sous_familles": [
     "Capteur de pression de rampe (haute pression)"
    ],
-   "precision": "Capteur piézorésistif, plage de mesure jusqu'à 1 800 à 2 500 bar selon système, connecteur 3 broches",
+   "precision": "Capteur piézorésistif, plage de mesure adaptée à la pression maximale du système, connecteur 3 broches",
    "qte": "1",
    "position": "Extrémité droite de la rampe commune, côté distribution",
    "conseil": "Souvent indissociable de la rampe chez le constructeur : vérifier la disponibilité seule. Avant dépose : moteur arrêté, attendre la chute de pression de la rampe, le temps indiqué par le constructeur.",
@@ -338,7 +338,7 @@
     "Rampe forgée",
     "Rampe soudée"
    ],
-   "precision": "Acier forgé, 4 sorties injecteurs + 1 entrée pompe ; pression de service 1 600 à 2 700 bar selon génération",
+   "precision": "Acier forgé, 4 sorties injecteurs + 1 entrée pompe ; pression de service 1 200 à 2 700 bar selon génération",
    "qte": "1",
    "position": "Au-dessus de la face avant de la culasse",
    "conseil": "Bouchonner chaque orifice dès le démontage : la moindre impureté détruit pompe et injecteurs.",
@@ -428,7 +428,7 @@
     "Piézoélectrique",
     "Neuf ou échange standard (reconditionné)"
    ],
-   "precision": "Injecteur rampe commune multitrou, 1 600 à 2 700 bar selon génération. Modèle représenté : électromagnétique, entrée latérale",
+   "precision": "Injecteur rampe commune multitrou, 1 200 à 2 700 bar selon génération. Modèle représenté : électromagnétique, entrée latérale",
    "qte": "4",
    "position": "Verticaux dans la culasse, entre les arbres à cames",
    "conseil": "Codage (IMA / classes) à la valise après remplacement ; rondelle cuivre neuve, puits nettoyé ; débits de retour mesurés avant de condamner un injecteur.",
@@ -539,10 +539,10 @@
     "Radiale 3 pistons",
     "En ligne 1 à 2 pistons"
    ],
-   "precision": "1 600 à 2 700 bar selon génération, entraînée par la distribution. Modèle représenté : radiale à 3 pistons à 120°, une seule sortie haute pression, vanne de dosage à l’aspiration",
+   "precision": "1 200 à 2 700 bar selon génération, entraînée par la distribution. Modèle représenté : radiale à 3 pistons à 120°, une seule sortie haute pression, vanne de dosage à l’aspiration",
    "qte": "1",
    "position": "À l'avant du bloc, côté distribution",
-   "conseil": "Limaille dans le filtre = rinçage complet du circuit (rampe, conduites, injecteurs) obligatoire ; calage et poulie selon méthode constructeur.",
+   "conseil": "Limaille dans le filtre ou sur la vanne de dosage : tout le circuit est pollué. Un rinçage ne suffit pas toujours : suivre la méthode du constructeur, qui impose souvent de remplacer pompe, rampe, conduites haute pression et injecteurs, de nettoyer le réservoir et de changer les filtres ; calage et poulie selon méthode constructeur.",
    "associees": [
     "vanne_dosage",
     "conduites_hp",

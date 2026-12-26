@@ -368,7 +368,7 @@
     "Conditionnements 1 L, 4 à 5 L, fût d'atelier"
    ],
    "precision": "Essence et diesel uniquement : pas d'huile moteur sur un véhicule électrique. Trois critères à respecter ensemble : grade SAE (viscosité à froid « W », puis à chaud), séquence ACEA et homologation du constructeur. Modèles représentés : bidon de 5 L (5W-30, ACEA C3) et bidon de 1 L (0W-20, ACEA C5), donnés en exemple",
-   "qte": "Capacité du moteur, souvent 4 à 5 L avec le filtre",
+   "qte": "Capacité du moteur, souvent 3,5 à 6,5 L avec le filtre",
    "position": "Moteur (remplissage par le bouchon du couvre-culasse)",
    "conseil": "Choisir d'abord l'homologation exigée par le constructeur, puis le grade ; vidange avec filtre à huile et joint de bouchon neufs ; ne pas mettre une huile ACEA A/B dans un moteur à filtre à particules qui exige une ACEA C.",
    "explode": [
@@ -574,7 +574,7 @@
     "Prêt à l'emploi (protection indiquée sur l'emballage)"
    ],
    "precision": "Glycol et inhibiteurs de corrosion ; c'est la technologie d'inhibiteurs, et non la couleur, qui fixe la compatibilité. Toutes motorisations : sur un électrique, circuits de la batterie et de l'électronique de puissance avec le liquide du constructeur. Modèle représenté : bidon translucide de 5 L, niveau visible",
-   "qte": "Capacité du circuit (5 à 8 L sur une compacte thermique, souvent plus sur un électrique)",
+   "qte": "Capacité du circuit (souvent 4,5 à 6 L sur une voiture thermique courante, environ 12 L sur un gros diesel, 17 à 20 L sur une grande berline électrique)",
    "position": "Vase d'expansion",
    "conseil": "Respecter la norme du constructeur et ne pas mélanger deux technologies ; diluer un concentré à l'eau déminéralisée (à 50 %, protection de l'ordre de -35 à -38 °C) ; purger l'air du circuit après remplissage.",
    "explode": [
@@ -1043,7 +1043,7 @@
     "Huile de boîte à double embrayage à bain d'huile (DCT)"
    ],
    "precision": "Fluide propre à chaque type de boîte (frottement des embrayages et des freins internes) : seule la spécification du constructeur fait foi ; essence, diesel et hybrides. Souvent teintée en rouge, mais la couleur n'indique pas la compatibilité. Modèle représenté : bidon de 1 L",
-   "qte": "Vidange partielle 3 à 4 L, plus en vidange complète par machine",
+   "qte": "Selon la boîte : environ 7 L au total sur des boîtes automatiques courantes ; une vidange simple n'en renouvelle qu'une partie, volume selon le constructeur",
    "position": "Boîte automatique ou à double embrayage",
    "conseil": "Vidange avec filtre et joint de carter quand la boîte en a ; contrôle du niveau à chaud selon la procédure du constructeur (température souvent lue à l'outil de diagnostic).",
    "explode": [
@@ -1169,7 +1169,7 @@
     "Fluide de réducteur à faible viscosité",
     "Fluide de transmission électrifiée en contact avec le moteur (propriétés diélectriques)"
    ],
-   "precision": "Électrique uniquement. Faible viscosité (environ 5 à 6 mm²/s à 100 °C pour les fluides courants), propriétés diélectriques et compatibilité avec le cuivre quand le fluide refroidit aussi le moteur. Modèle représenté : bidon de 1 L",
+   "precision": "Électrique uniquement. Faible viscosité (environ 4 à 6 mm²/s à 100 °C pour les fluides courants), propriétés diélectriques et compatibilité avec le cuivre quand le fluide refroidit aussi le moteur. Modèle représenté : bidon de 1 L",
    "position": "Réducteur ou ensemble moteur-réducteur",
    "qte": "Selon le constructeur",
    "conseil": "Uniquement le fluide préconisé par le constructeur ; vidange selon le plan d'entretien, parfois prévue « à vie » ; consignation haute tension avant toute intervention sur l'ensemble moteur-réducteur.",
@@ -1271,7 +1271,7 @@
     "ATF utilisé en direction assistée (selon constructeur)"
    ],
    "precision": "Seulement sur les directions à assistance hydraulique ou électro-hydraulique ; beaucoup de véhicules récents, et les électriques, ont une assistance électrique sans fluide. Modèle représenté : bidon de 1 L",
-   "qte": "Environ 1 L",
+   "qte": "Environ 1 à 1,5 L, selon le véhicule",
    "position": "Réservoir de direction assistée",
    "conseil": "Ne jamais mélanger un fluide minéral et un fluide synthétique (les joints n'y résistent pas) ; contrôler le niveau selon le repère du réservoir (à froid ou à chaud).",
    "explode": [
@@ -1489,7 +1489,7 @@
     "Concentré ou prêt à l'emploi"
    ],
    "precision": "Toutes motorisations. Modèle représenté : bidon translucide de 5 L, prêt à l'emploi pour l'hiver",
-   "qte": "Réservoir de 2 à 5 L",
+   "qte": "Réservoir de 3 à 6 L environ",
    "position": "Réservoir de lave-glace",
    "conseil": "En hiver, ne pas compléter avec de l'eau : le mélange perd sa protection contre le gel et peut geler gicleurs et pompe.",
    "explode": [
@@ -1850,7 +1850,7 @@
    "id": "presentoir",
    "libelle": "Présentoir d'atelier (contexte)",
    "vendable": false,
-   "precision": "Deux niveaux : grands bidons et bouteille en haut, flacons devant ; le bidon de 10 L reste au sol",
+   "precision": "Deux niveaux : grands bidons et bouteille en haut, flacons devant ; le bidon de 10 L du modèle représenté reste au sol",
    "position": "Magasin ou atelier",
    "explode": [
     0,

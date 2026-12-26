@@ -445,7 +445,7 @@
    "id": "marquage",
    "libelle": "Marquage du flanc (lecture)",
    "vendable": false,
-   "precision": "205 = largeur de section (mm) ; 55 = hauteur du flanc en % de la largeur (environ 113 mm) ; R = structure radiale ; 16 = diamètre de jante (pouces) ; 91 = indice de charge (615 kg par pneu) ; H = indice de vitesse (210 km/h ; V = 240 km/h) ; XL = charge renforcée ; HL = charge haute (véhicules électriques lourds) ; DOT … 2526 = fabriqué la 25e semaine de 2026",
+   "precision": "205 = largeur de section (mm) ; 55 = hauteur du flanc en % de la largeur (205 × 0,55, soit environ 113 mm) ; R = structure radiale ; 16 = diamètre de jante (pouces) ; 91 = indice de charge (615 kg par pneu) ; H = indice de vitesse (210 km/h ; V = 240 km/h) ; XL = charge renforcée ; HL = charge haute (véhicules électriques lourds) ; DOT … 2526 = fabriqué la 25e semaine de 2026",
    "position": "Flancs du pneu",
    "conseil": "Loi Montagne (France) : du 1er novembre au 31 mars, dans les communes fixées par arrêté préfectoral (34 départements), pneus hiver sur les 4 roues ou chaînes ou chaussettes à neige à bord pour 2 roues motrices. Depuis le 1er novembre 2024, seul le symbole 3PMSF (montagne à trois pics et flocon) vaut équipement hiver : M+S seul ne suffit plus ; l'obligation est en vigueur, mais aucune amende ne s'applique tant que le décret qui la fixe n'est pas paru. Âge du pneu : 4 derniers chiffres du code DOT (semaine puis année).",
    "associees": [
@@ -569,7 +569,7 @@
    "id": "ceintures",
    "libelle": "Ceintures acier (nappes sommet)",
    "vendable": false,
-   "precision": "2 nappes de câbles d'acier laitonnés noyés dans la gomme, inclinés de 20 à 30° environ par rapport au sens de roulement et croisés d'une nappe à l'autre ; rigidifient le sommet (stabilité de trajectoire, résistance au roulement)",
+   "precision": "2 nappes de câbles d'acier laitonnés noyés dans la gomme, posés en biais par rapport au sens de roulement et croisés d'une nappe à l'autre ; rigidifient le sommet (stabilité de trajectoire, résistance au roulement)",
    "position": "Sommet, entre la carcasse et la nappe de recouvrement",
    "conseil": "Hernie, déformation ou vibration apparue après un choc : ceinture ou carcasse endommagée, pneu à remplacer (non réparable).",
    "associees": [
