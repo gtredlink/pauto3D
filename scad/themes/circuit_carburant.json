@@ -3,66 +3,293 @@
  "titre": "Réservoir et circuit de carburant",
  "scad": "circuit_carburant.scad",
  "camera": [
-  -0.45,
-  -0.8,
+  -0.47,
+  -0.77,
   0.55
  ],
  "materiaux": {
   "circuit_carburant_pehd": {
    "color": [
-    0.18,
-    0.18,
-    0.19
+    0.4,
+    0.42,
+    0.46
    ],
-   "metalness": 0.0,
-   "roughness": 0.75,
-   "opacity": 0.65
+   "metalness": 0,
+   "roughness": 0.55,
+   "opacity": 0.34
+  },
+  "circuit_carburant_pehd_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.145
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "circuit_carburant_carburant": {
+   "color": [
+    0.86,
+    0.62,
+    0.16
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.42
+  },
+  "circuit_carburant_chicane": {
+   "color": [
+    0.8,
+    0.79,
+    0.72
+   ],
+   "metalness": 0,
+   "roughness": 0.6
   },
   "circuit_carburant_metal": {
    "color": [
-    0.62,
-    0.63,
-    0.64
+    0.7,
+    0.71,
+    0.72
    ],
-   "metalness": 0.9,
-   "roughness": 0.45
+   "metalness": 0.85,
+   "roughness": 0.4
   },
-  "circuit_carburant_pom": {
+  "circuit_carburant_zingue": {
    "color": [
     0.8,
-    0.78,
-    0.7
+    0.77,
+    0.66
    ],
-   "metalness": 0.0,
-   "roughness": 0.5
+   "metalness": 0.85,
+   "roughness": 0.36
   },
-  "circuit_carburant_crepine": {
+  "circuit_carburant_pom": {
    "color": [
     0.9,
     0.89,
     0.84
    ],
-   "metalness": 0.0,
-   "roughness": 0.95
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "circuit_carburant_puits": {
+   "color": [
+    0.9,
+    0.9,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "opacity": 0.36
+  },
+  "circuit_carburant_platine": {
+   "color": [
+    0.17,
+    0.18,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "circuit_carburant_pompe": {
+   "color": [
+    0.74,
+    0.75,
+    0.77
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "circuit_carburant_crepine": {
+   "color": [
+    0.93,
+    0.92,
+    0.86
+   ],
+   "metalness": 0,
+   "roughness": 0.92
+  },
+  "circuit_carburant_filtre_fin": {
+   "color": [
+    0.22,
+    0.42,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "circuit_carburant_annele": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "circuit_carburant_fils": {
+   "color": [
+    0.72,
+    0.1,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "circuit_carburant_flotteur": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "circuit_carburant_piste": {
+   "color": [
+    0.82,
+    0.6,
+    0.2
+   ],
+   "metalness": 0.8,
+   "roughness": 0.35
+  },
+  "circuit_carburant_joint": {
+   "color": [
+    0.1,
+    0.34,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.65
+  },
+  "circuit_carburant_tube": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "circuit_carburant_vapeur": {
+   "color": [
+    0.24,
+    0.33,
+    0.44
+   ],
+   "metalness": 0,
+   "roughness": 0.45
   },
   "circuit_carburant_raccord": {
    "color": [
-    0.84,
-    0.84,
-    0.8
+    0.86,
+    0.86,
+    0.82
    ],
-   "metalness": 0.0,
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "circuit_carburant_verrou": {
+   "color": [
+    0.12,
+    0.45,
+    0.7
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "circuit_carburant_verrou_vapeur": {
+   "color": [
+    0.85,
+    0.46,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "circuit_carburant_laiton": {
+   "color": [
+    0.8,
+    0.63,
+    0.3
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "circuit_carburant_papier": {
+   "color": [
+    0.9,
+    0.78,
+    0.48
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "circuit_carburant_boitier_filtre": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metalness": 0.8,
+   "roughness": 0.38
+  },
+  "circuit_carburant_aluminium": {
+   "color": [
+    0.82,
+    0.83,
+    0.84
+   ],
+   "metalness": 0.85,
+   "roughness": 0.4
+  },
+  "circuit_carburant_marque": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "circuit_carburant_essence_detrompeur": {
+   "color": [
+    0.12,
+    0.5,
+    0.26
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "circuit_carburant_diesel_detrompeur": {
+   "color": [
+    0.88,
+    0.62,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "circuit_carburant_isolement": {
+   "color": [
+    0.2,
+    0.22,
+    0.26
+   ],
+   "metalness": 0,
    "roughness": 0.45
   },
   "circuit_carburant_contexte": {
    "color": [
-    0.3,
-    0.31,
-    0.33
+    0.72,
+    0.75,
+    0.78
    ],
-   "metalness": 0.2,
-   "roughness": 0.6,
-   "opacity": 0.35
+   "metalness": 0,
+   "roughness": 0.65,
+   "opacity": 0.2
   }
  },
  "pieces": [
@@ -77,24 +304,52 @@
     "Bouchon sans clé avec cordon",
     "Goulotte sans bouchon (clapet intégré)"
    ],
-   "precision": "Bouchon quart de tour à soupape de dépression / surpression, cordon de retenue. Modèle représenté : sans clé avec cordon",
+   "precision": "Ferme la goulotte et rend le circuit étanche aux vapeurs. Modèle représenté : sans clé, à cran, avec cordon",
    "qte": "1",
    "position": "Trappe à carburant, aile arrière droite",
-   "conseil": "Un bouchon dont le joint est durci provoque un défaut d'étanchéité du système d'évaporation (voyant moteur) : contrôler le joint en premier.",
+   "conseil": "L'ouvrir doucement, laisser finir le sifflement, puis l'ôter : le réservoir peut être sous pression. Au remontage, tourner jusqu'au déclic. Voyant moteur avec un défaut de fuite de vapeurs : contrôler d'abord le serrage et le joint du bouchon. N'employer qu'un bouchon prévu pour le véhicule.",
    "associees": [
     "goulotte"
    ],
    "explode": [
-    -60,
-    -120,
-    120
+    -170,
+    -93,
+    118
    ],
    "geo": [
     {
-     "call": "crb_bouchon();",
-     "mat": "plastique_noir"
+     "call": "cc_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bouchon"
+    },
+    {
+     "call": "cc_bouchon_joint();",
+     "mat": "circuit_carburant_joint",
+     "explode": [
+      -170,
+      -68,
+      86
+     ],
+     "label": "Joint de bouchon"
+    },
+    {
+     "call": "cc_bouchon_cordon();",
+     "mat": "circuit_carburant_annele",
+     "label": "Cordon"
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "sous_familles": [
+      "Bouchon à clé",
+      "Bouchon sans clé avec cordon",
+      "Bouchon avec aimant (système additivé)",
+      "Goulotte sans bouchon (clapet intégré)"
+     ],
+     "precision": "Ferme la goulotte. Sur certains diesels à additif de filtre à particules, il porte un aimant qui signale son ouverture. Modèle représenté : sans clé, à cran, avec cordon",
+     "conseil": "L'ouvrir doucement et laisser finir le sifflement. Au remontage, tourner jusqu'au déclic. Contrôler le joint. Système à additif : un bouchon sans aimant ferme bien, mais le plein n'est plus détecté."
+    }
+   }
   },
   {
    "id": "goulotte",
@@ -105,43 +360,144 @@
    "sous_familles": [
     "Goulotte avec tube de mise à l'air",
     "Goulotte sans bouchon (clapet intégré)",
-    "Manchon de raccordement"
+    "Manchon de raccordement",
+    "Colliers"
    ],
-   "precision": "Tube acier ou PEHD Ø 50 à 60 avec tube de mise à l'air, tête de remplissage ; manchon caoutchouc et colliers côté réservoir. Modèle représenté : goulotte avec mise à l'air",
+   "precision": "Conduit le carburant de la trappe au réservoir ; un tube plus fin laisse remonter l'air pendant le plein. En essence, un passage étroit et un volet n'acceptent que le petit pistolet (environ 21 mm). Modèle représenté : tube métallique, manchon en caoutchouc et deux colliers",
    "qte": "1",
-   "position": "Du réservoir à la trappe arrière droite, au-dessus de l'essieu arrière",
-   "conseil": "Remplacer le manchon et ses colliers en même temps ; une goulotte corrodée fuit au plein (odeur d'essence).",
+   "position": "Du réservoir à la trappe, derrière la roue arrière droite",
+   "conseil": "Réservoir plus qu'à moitié plein : vidanger avant de débrancher le manchon. Odeur ou fuite au moment du plein : chercher la corrosion du tube, puis un manchon fendu ou un collier desserré. Manchon durci : le remplacer avec ses colliers.",
    "associees": [
     "bouchon",
     "reservoir"
    ],
    "explode": [
-    0,
+    -170,
     0,
     0
    ],
    "geo": [
     {
-     "call": "crb_goulotte();",
+     "call": "cc_goulotte();",
      "mat": "circuit_carburant_metal",
-     "explode": [
-      -60,
-      -90,
-      60
-     ],
-     "label": "Goulotte et tube de mise à l'air"
+     "label": "Tuyau de remplissage"
     },
     {
-     "call": "crb_manchon();",
+     "call": "cc_goulotte_air();",
+     "mat": "circuit_carburant_tube",
+     "label": "Tube de mise à l'air"
+    },
+    {
+     "call": "cc_goulotte_raccord();",
+     "mat": "circuit_carburant_raccord",
+     "label": "Tube de mise à l'air"
+    },
+    {
+     "call": "cc_goulotte_verrou();",
+     "mat": "circuit_carburant_verrou",
+     "label": "Tube de mise à l'air"
+    },
+    {
+     "call": "cc_detr_ess();",
+     "mat": "circuit_carburant_essence_detrompeur",
+     "explode": [
+      -170,
+      -34,
+      43
+     ],
+     "label": "Détrompeur : passage étroit et volet",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_detr_ess_volet();",
+     "mat": "acier",
+     "explode": [
+      -170,
+      -34,
+      43
+     ],
+     "label": "Détrompeur : passage étroit et volet",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_detr_die();",
+     "mat": "circuit_carburant_diesel_detrompeur",
+     "explode": [
+      -170,
+      -34,
+      43
+     ],
+     "label": "Détrompeur : deux languettes et volet",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_detr_die_languettes();",
+     "mat": "circuit_carburant_raccord",
+     "explode": [
+      -170,
+      -34,
+      43
+     ],
+     "label": "Détrompeur : deux languettes et volet",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_detr_die_volet();",
+     "mat": "acier",
+     "explode": [
+      -170,
+      -34,
+      43
+     ],
+     "label": "Détrompeur : deux languettes et volet",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_manchon();",
      "mat": "caoutchouc",
      "explode": [
-      -30,
-      -40,
-      30
+      -80,
+      0,
+      0
      ],
-     "label": "Manchon de raccordement et colliers"
+     "label": "Manchon de raccordement"
+    },
+    {
+     "call": "cc_colliers();",
+     "mat": "circuit_carburant_zingue",
+     "explode": [
+      -80,
+      0,
+      0
+     ],
+     "label": "Colliers du manchon"
     }
-   ]
+   ],
+   "selon": {
+    "diesel": {
+     "precision": "Conduit le gazole de la trappe au réservoir ; un tube plus fin laisse remonter l'air pendant le plein. Un détrompeur équipe beaucoup de diesels : seul un pistolet d'environ 24 mm écarte ses deux languettes et libère le volet, celui de l'essence (21 mm) reste bloqué. Modèle représenté : tube métallique, manchon en caoutchouc et deux colliers",
+     "sous_familles": [
+      "Goulotte avec tube de mise à l'air",
+      "Goulotte sans bouchon (clapet intégré)",
+      "Détrompeur de goulotte",
+      "Manchon de raccordement",
+      "Colliers"
+     ],
+     "conseil": "Plein impossible avec un gros pistolet de poids lourd : c'est normal, le détrompeur le refuse aussi. Réservoir plus qu'à moitié plein : vidanger avant de débrancher le manchon. Fuite au moment du plein : chercher la corrosion du tube, un manchon fendu ou un collier desserré."
+    }
+   }
   },
   {
    "id": "module",
@@ -151,14 +507,13 @@
    "canal": "Rechange indépendante (équipementiers : module complet, pompe ou jauge seule) ou réseau constructeur",
    "sous_familles": [
     "Module de jauge complet (essence, sans retour)",
-    "Module de jauge diesel (avec retour)",
     "Pompe seule",
     "Jauge seule"
    ],
-   "precision": "Pompe électrique : quelques bars en marche, jusqu'à 6 bar environ selon le système, bol, jauge à flotteur et crépine ; filtre parfois intégré. Modèle représenté : module complet essence",
+   "precision": "Pompe électrique : quelques bars en marche, jusqu'à 6 bar environ selon le système. Le puits garde du carburant autour de la pompe ; un éjecteur y ramène celui du second lobe. Régulateur et filtre fin souvent intégrés. Modèle représenté : module complet sans retour, puits transparent pour montrer la pompe",
    "qte": "1",
    "position": "Lobe droit du réservoir, sous la banquette arrière",
-   "conseil": "Accès par la trappe sous la banquette sur beaucoup de modèles ; bague et joint neufs, réservoir au quart plein au plus, batterie débranchée, local ventilé, sans flamme ni étincelle, extincteur à portée de main. Faire tomber la pression du circuit avant d'ouvrir.",
+   "conseil": "Avant d'ouvrir : local ventilé, ni flamme ni étincelle, extincteur classe B à portée de main, bouchon ouvert, circuit dépressurisé, batterie débranchée, réservoir au quart plein au plus. Se décharger de l'électricité statique en touchant la caisse. Pas de baladeuse à incandescence. Sortir le module en l'inclinant, sans plier le bras de jauge. Joint et bague neufs ; aligner les repères. La saleté est la première cause de panne : nettoyer le dessus du réservoir avant d'ouvrir, et ne jamais faire tourner la pompe à sec.",
    "associees": [
     "bague",
     "joint_module",
@@ -172,30 +527,224 @@
    ],
    "geo": [
     {
-     "call": "crb_module_platine();",
-     "mat": "plastique_noir"
+     "call": "cc_platine_essence();",
+     "mat": "circuit_carburant_platine",
+     "explode": [
+      0,
+      0,
+      340
+     ],
+     "label": "Platine",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     },
     {
-     "call": "crb_module_bol();",
-     "mat": "circuit_carburant_pom"
+     "call": "cc_platine_diesel();",
+     "mat": "circuit_carburant_platine",
+     "explode": [
+      0,
+      0,
+      340
+     ],
+     "label": "Platine à deux embouts : départ et retour",
+     "motorisations": [
+      "diesel"
+     ]
     },
     {
-     "call": "crb_module_jauge();",
-     "mat": "acier"
+     "call": "cc_colonnes();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      340
+     ],
+     "label": "Colonnes et ressorts"
     },
     {
-     "call": "crb_module_crepine();",
-     "mat": "circuit_carburant_crepine"
+     "call": "cc_col_ressorts();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      340
+     ],
+     "label": "Colonnes et ressorts"
+    },
+    {
+     "call": "cc_puits();",
+     "mat": "circuit_carburant_puits",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Puits"
+    },
+    {
+     "call": "cc_pompe();",
+     "mat": "circuit_carburant_pompe",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Pompe électrique"
+    },
+    {
+     "call": "cc_pompe_plastique();",
+     "mat": "circuit_carburant_pom",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Pompe électrique"
+    },
+    {
+     "call": "cc_filtre_puits();",
+     "mat": "circuit_carburant_filtre_fin",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Filtre fin et régulateur",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_ejecteur();",
+     "mat": "circuit_carburant_pom",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Éjecteur"
+    },
+    {
+     "call": "cc_crepine();",
+     "mat": "circuit_carburant_crepine",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Crépine"
+    },
+    {
+     "call": "cc_tube_essence();",
+     "mat": "circuit_carburant_annele",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Tuyau annelé",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_tube_diesel();",
+     "mat": "circuit_carburant_annele",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Tuyaux annelés, départ et retour",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_fils();",
+     "mat": "circuit_carburant_fils",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Fils de la pompe"
+    },
+    {
+     "call": "cc_jauge();",
+     "mat": "circuit_carburant_pom",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Jauge à flotteur"
+    },
+    {
+     "call": "cc_jauge_piste();",
+     "mat": "circuit_carburant_piste",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Jauge à flotteur"
+    },
+    {
+     "call": "cc_jauge_levier();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Jauge à flotteur"
+    },
+    {
+     "call": "cc_flotteur();",
+     "mat": "circuit_carburant_flotteur",
+     "explode": [
+      0,
+      0,
+      235
+     ],
+     "label": "Jauge à flotteur"
+    },
+    {
+     "call": "cc_transfert();",
+     "mat": "circuit_carburant_annele",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Tube de transfert du second lobe"
+    },
+    {
+     "call": "cc_transfert_crepine();",
+     "mat": "circuit_carburant_crepine",
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "label": "Tube de transfert du second lobe"
     }
    ],
    "selon": {
     "diesel": {
-     "precision": "Bol, jauge à flotteur et crépine ; pompe électrique d'alimentation selon le montage, sinon le gazole est aspiré par la pompe montée sur le moteur. Une conduite de retour ramène au réservoir le gazole non injecté. Modèle représenté : module d'une version essence",
      "sous_familles": [
       "Module de jauge diesel (avec retour)",
+      "Module de puisage sans pompe",
       "Pompe seule",
       "Jauge seule"
-     ]
+     ],
+     "precision": "Pompe de gavage électrique : quelques bars en marche. Sur d'autres diesels, le module n'a qu'un tube de puisage et le gazole est aspiré par la pompe montée sur le moteur. Le gazole en trop revient au puits par le second embout. Modèle représenté : module à pompe électrique, puits transparent",
+     "conseil": "Avant d'ouvrir : local ventilé, ni flamme ni étincelle, extincteur classe B à portée de main, bouchon ouvert, circuit sans pression, batterie débranchée, réservoir au quart plein au plus. Gants nitrile et lunettes : le contact répété du gazole abîme la peau. Sortir le module en l'inclinant, sans plier le bras de jauge. Joint et bague neufs ; aligner les repères. Au remontage, purger l'air selon la méthode du constructeur, jamais en insistant au démarreur."
     }
    }
   },
@@ -209,10 +758,10 @@
     "Bague crantée acier",
     "Bague vissée plastique"
    ],
-   "precision": "Bague à crans ou vissée, Ø 150 à 170 mm",
+   "precision": "Bloque la platine sur le réservoir. Selon le montage, bague en acier tournée sous des crochets, ou écrou en plastique vissé. Modèle représenté : bague en acier à crans, huit crochets",
    "qte": "1",
-   "position": "Col du réservoir, sur la platine du module",
-   "conseil": "À remplacer avec le module ou le joint ; serrer à l'outil adapté, jamais au marteau.",
+   "position": "Dessus du réservoir, sur la platine du module",
+   "conseil": "La tourner avec l'outil prévu, bien calé sur les crans. Ni marteau, ni tournevis, ni clé à chocs : étincelle et déformation. À remplacer avec le joint. Sur un réservoir plastique, ne pas laisser l'ouverture longtemps sans bague : le bord gonfle et la bague ne se remonte plus.",
    "associees": [
     "module",
     "joint_module"
@@ -220,12 +769,13 @@
    "explode": [
     0,
     0,
-    400
+    440
    ],
    "geo": [
     {
-     "call": "crb_bague();",
-     "mat": "acier_noir"
+     "call": "cc_bague();",
+     "mat": "circuit_carburant_zingue",
+     "label": "Bague de serrage"
     }
    ]
   },
@@ -237,12 +787,13 @@
    "canal": "Rechange indépendante (seul ou avec le module) ou réseau constructeur",
    "sous_familles": [
     "Joint torique",
-    "Joint plat"
+    "Joint plat",
+    "Joint profilé"
    ],
-   "precision": "Joint torique fluorocarbone Ø 120 à 130 mm",
+   "precision": "Anneau en élastomère écrasé entre le réservoir et la platine. Il retient le liquide et les vapeurs. Modèle représenté : joint à section ovale",
    "qte": "1",
-   "position": "Entre col du réservoir et platine du module",
-   "conseil": "Toujours neuf à chaque ouverture : un joint écrasé fuit en vapeurs.",
+   "position": "Entre le réservoir et la platine du module",
+   "conseil": "Toujours neuf à chaque ouverture, posé sur une portée propre et sèche, sans pli. Un joint réutilisé laisse passer du carburant ou des vapeurs. Prendre le joint prévu pour ce réservoir : les formes ne sont pas interchangeables.",
    "associees": [
     "module",
     "bague"
@@ -250,12 +801,13 @@
    "explode": [
     0,
     0,
-    60
+    30
    ],
    "geo": [
     {
-     "call": "crb_joint_module();",
-     "mat": "caoutchouc"
+     "call": "cc_joint();",
+     "mat": "circuit_carburant_joint",
+     "label": "Joint de platine"
     }
    ]
   },
@@ -269,45 +821,216 @@
     "Soupape anti-retournement",
     "Soupape de limitation de remplissage"
    ],
-   "precision": "Clapet à flotteur sur le dessus du réservoir, embout Ø 8 vers le canister",
+   "precision": "Laisse sortir les vapeurs vers le filtre à charbon actif et se ferme par son flotteur si le carburant monte ou si la voiture se retourne. Modèle représenté : soupape à flotteur, un embout",
    "qte": "1",
-   "position": "Lobe gauche du réservoir",
-   "conseil": "Arrêts prématurés au remplissage ou odeur de carburant : contrôler cette soupape et la durite vers le canister.",
+   "position": "Dessus du lobe gauche",
+   "conseil": "Pistolet qui s'arrête sans cesse ou odeur de carburant : contrôler la soupape et la durite vers le filtre à charbon actif. Souvent soudée : elle se remplace alors avec le réservoir.",
    "associees": [
+    "canister",
+    "durites_vapeur",
+    "reservoir"
+   ],
+   "explode": [
+    0,
+    0,
+    60
+   ],
+   "geo": [
+    {
+     "call": "cc_soupape();",
+     "mat": "circuit_carburant_platine",
+     "label": "Soupape"
+    },
+    {
+     "call": "cc_soupape_flotteur();",
+     "mat": "circuit_carburant_pom",
+     "label": "Flotteur"
+    }
+   ],
+   "selon": {
+    "diesel": {
+     "precision": "Laisse le réservoir respirer et se ferme par son flotteur si le gazole monte ou si la voiture se retourne. En diesel, elle s'ouvre à l'air libre : il n'y a pas de filtre à charbon actif. Modèle représenté : soupape à flotteur",
+     "conseil": "Pistolet qui s'arrête sans cesse, ou appel d'air à l'ouverture du bouchon : contrôler la soupape et son embout, souvent bouché par la boue. Souvent soudée : elle se remplace alors avec le réservoir.",
+     "associees": [
+      "reservoir"
+     ]
+    }
+   }
+  },
+  {
+   "id": "capteur_pression_reservoir",
+   "num": 7,
+   "libelle": "Capteur, pression du réservoir de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "motorisations": [
+    "hybride"
+   ],
+   "sous_familles": [
+    "Capteur sur le réservoir",
+    "Capteur sur la conduite de vapeurs"
+   ],
+   "precision": "Mesure la pression ou la dépression du réservoir. Trois fils : alimentation 5 V, signal, masse. Modèle représenté : capteur sur le réservoir d'un hybride rechargeable",
+   "qte": "1",
+   "position": "Dessus du réservoir",
+   "conseil": "Avant de le remplacer, comparer sa valeur au diagnostic, bouchon ouvert : elle doit indiquer une pression voisine de l'air ambiant. Contrôler l'alimentation, la masse et la prise. Joint neuf à la pose.",
+   "associees": [
+    "electrovanne_isolement",
+    "reservoir"
+   ],
+   "explode": [
+    0,
+    0,
+    75
+   ],
+   "geo": [
+    {
+     "call": "cc_capteur_pr();",
+     "mat": "circuit_carburant_isolement",
+     "label": "Capteur de pression"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_isolement",
+   "num": 8,
+   "libelle": "Électrovanne d'isolement, réservoir de carburant",
+   "vendable": true,
+   "canal": "Réseau constructeur",
+   "motorisations": [
+    "hybride"
+   ],
+   "sous_familles": [
+    "Électrovanne séparée",
+    "Ensemble avec capteur de pression"
+   ],
+   "precision": "Propre aux hybrides rechargeables à réservoir étanche ; absente de la plupart des autres hybrides. Le moteur thermique tourne peu et purge rarement le filtre à charbon actif : l'électrovanne garde donc les vapeurs dans le réservoir. Elle s'ouvre à la demande de plein",
+   "qte": "1",
+   "position": "Entre le réservoir et le filtre à charbon actif",
+   "conseil": "Trappe qui ne s'ouvre pas à la demande de plein : attendre d'abord la chute de pression, jusqu'à une vingtaine de secondes. Ensuite, lire les défauts, puis contrôler l'électrovanne et le capteur de pression. Ne jamais débrancher ses durites avant d'avoir lancé la demande de plein : le réservoir peut être sous pression.",
+   "associees": [
+    "capteur_pression_reservoir",
     "canister",
     "durites_vapeur"
    ],
    "explode": [
     0,
     0,
-    150
+    60
    ],
    "geo": [
     {
-     "call": "crb_soupape_ventilation();",
-     "mat": "plastique_noir"
+     "call": "cc_isolement();",
+     "mat": "circuit_carburant_isolement",
+     "label": "Électrovanne d'isolement"
+    },
+    {
+     "call": "cc_isolement_vis();",
+     "mat": "acier",
+     "explode": [
+      0,
+      0,
+      165
+     ],
+     "label": "Vis"
+    }
+   ]
+  },
+  {
+   "id": "durites_vapeur",
+   "num": 9,
+   "libelle": "Durite, aération du réservoir",
+   "vendable": true,
+   "canal": "Réseau constructeur (durites formées) ; tuyau au mètre en rechange indépendante",
+   "motorisations": [
+    "essence",
+    "hybride"
+   ],
+   "sous_familles": [
+    "Réservoir → filtre à charbon actif",
+    "Filtre à charbon actif → atmosphère"
+   ],
+   "precision": "Tube souple en polyamide ou en caoutchouc, à raccords rapides. Il ne transporte que des vapeurs. Modèle représenté : tube en polyamide",
+   "qte": "1",
+   "position": "Dessus du réservoir",
+   "conseil": "Une durite fendue suffit à allumer le voyant (fuite du circuit d'évaporation). Chercher la fuite à la machine à fumée. Ne pas souffler ni aspirer à la bouche : les vapeurs sont nocives. Pousser le raccord jusqu'au déclic, puis tirer pour vérifier.",
+   "associees": [
+    "canister",
+    "soupape_ventilation"
+   ],
+   "explode": [
+    0,
+    0,
+    115
+   ],
+   "geo": [
+    {
+     "call": "cc_vap_ess();",
+     "mat": "circuit_carburant_vapeur",
+     "label": "Réservoir vers filtre à charbon actif",
+     "motorisations": [
+      "essence"
+     ]
+    },
+    {
+     "call": "cc_vap_hyb();",
+     "mat": "circuit_carburant_vapeur",
+     "label": "Réservoir vers électrovanne, puis filtre",
+     "motorisations": [
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_vap_rac();",
+     "mat": "circuit_carburant_raccord",
+     "label": "Raccords rapides"
+    },
+    {
+     "call": "cc_vap_ver();",
+     "mat": "circuit_carburant_verrou_vapeur",
+     "label": "Raccords rapides"
+    },
+    {
+     "call": "cc_vap_rac_h();",
+     "mat": "circuit_carburant_raccord",
+     "label": "Raccords rapides",
+     "motorisations": [
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_vap_ver_h();",
+     "mat": "circuit_carburant_verrou_vapeur",
+     "label": "Raccords rapides",
+     "motorisations": [
+      "hybride"
+     ]
     }
    ],
    "selon": {
-    "diesel": {
-     "precision": "Clapet à flotteur sur le dessus du réservoir",
-     "conseil": "Arrêts prématurés au remplissage ou odeur de carburant : contrôler cette soupape."
+    "hybride": {
+     "qte": "1 ou 2"
     }
    }
   },
   {
    "id": "canister",
-   "num": 7,
+   "num": 10,
    "libelle": "Filtre à charbon actif, aération du réservoir",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
-   "sous_familles": [
-    "Canister (essence)"
+   "motorisations": [
+    "essence",
+    "hybride"
    ],
-   "precision": "Boîtier plastique de charbon actif, dimensionné selon le réservoir, 3 embouts (réservoir, purge vers le moteur, atmosphère)",
+   "sous_familles": [
+    "Canister (essence)",
+    "Canister avec électrovanne d'air intégrée"
+   ],
+   "precision": "Boîtier de charbon actif qui retient les vapeurs d'essence du réservoir ; le moteur les aspire ensuite et les brûle. 3 embouts (réservoir, purge vers le moteur, atmosphère). Modèle représenté : fixé sur le côté du réservoir",
    "qte": "1",
-   "position": "À côté du réservoir ou dans le passage de roue arrière (variable)",
-   "conseil": "Ne pas trop remplir le réservoir (essence liquide dans le canister) ; vérifier les durites avant de remplacer.",
+   "position": "Côté du réservoir, ou passage de roue (variable)",
+   "conseil": "Ne pas insister après l'arrêt du pistolet : l'essence liquide noie le charbon. Panne : ralenti irrégulier, odeur d'essence, défaut de purge ; vérifier les durites avant de remplacer, puis la prise d'air, souvent bouchée. Dépose : débrancher les embouts, puis dégager le boîtier de sa console.",
    "associees": [
     "electrovanne_purge",
     "durites_vapeur",
@@ -315,189 +1038,614 @@
    ],
    "explode": [
     0,
-    -160,
+    -170,
     0
    ],
    "geo": [
     {
-     "call": "crb_canister();",
-     "mat": "plastique_noir"
+     "call": "cc_can_corps();",
+     "mat": "circuit_carburant_pehd_noir",
+     "label": "Boîtier"
+    },
+    {
+     "call": "cc_can_couvercle();",
+     "mat": "circuit_carburant_platine",
+     "label": "Couvercle et embouts"
+    },
+    {
+     "call": "cc_can_embouts();",
+     "mat": "circuit_carburant_platine",
+     "label": "Couvercle et embouts"
+    },
+    {
+     "call": "cc_can_agrafes();",
+     "mat": "acier",
+     "label": "Agrafes de couvercle"
+    },
+    {
+     "call": "cc_atm();",
+     "mat": "circuit_carburant_platine",
+     "explode": [
+      0,
+      -170,
+      75
+     ],
+     "label": "Prise d'air",
+     "motorisations": [
+      "essence"
+     ]
     }
-   ],
-   "motorisations": [
-    "essence",
-    "hybride"
    ]
   },
   {
-   "id": "durites_vapeur",
-   "num": 8,
-   "libelle": "Durite, aération du réservoir",
+   "id": "module_fuite",
+   "num": 11,
+   "libelle": "Module de contrôle d'étanchéité, circuit de vapeurs",
    "vendable": true,
-   "canal": "Réseau constructeur (durites formées) ; tuyau au mètre en rechange indépendante",
-   "sous_familles": [
-    "Réservoir → canister",
-    "Canister → atmosphère"
+   "canal": "Réseau constructeur",
+   "motorisations": [
+    "hybride"
    ],
-   "precision": "Tube PA ou caoutchouc Ø intérieur 8 à 10",
-   "qte": "2",
-   "position": "Dessus du réservoir, canister",
-   "conseil": "Une durite fendue suffit à allumer le voyant (fuite du circuit d'évaporation).",
+   "sous_familles": [
+    "Pompe de contrôle",
+    "Contacteur à dépression",
+    "Électrovanne d'air seule"
+   ],
+   "precision": "Ferme la prise d'air, met le circuit en légère pression ou en dépression, puis surveille s'il tient : une fuite allume le voyant moteur. Monté selon le marché et le modèle. Modèle représenté : module à pompe électrique",
+   "qte": "1",
+   "position": "Prise d'air du filtre à charbon actif",
+   "conseil": "Lancer l'essai avec l'outil de diagnostic avant de démonter : il dit s'il y a une fuite. La localiser ensuite à la fumée. Placé bas, il craint la poussière, le sel et l'eau : contrôler sa prise d'air et son connecteur.",
    "associees": [
     "canister",
-    "soupape_ventilation"
+    "durites_vapeur"
    ],
    "explode": [
     0,
+    -170,
+    75
+   ],
+   "geo": [
+    {
+     "call": "cc_fuite_corps();",
+     "mat": "circuit_carburant_isolement",
+     "label": "Module de contrôle"
+    },
+    {
+     "call": "cc_fuite_vis();",
+     "mat": "acier",
+     "label": "Module de contrôle"
+    }
+   ]
+  },
+  {
+   "id": "electrovanne_purge",
+   "num": 12,
+   "libelle": "Valve, filtre à charbon actif",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "motorisations": [
+    "essence",
+    "hybride"
+   ],
+   "sous_familles": [
+    "Électrovanne de purge (essence)"
+   ],
+   "precision": "Laisse le moteur aspirer les vapeurs du filtre à charbon actif. Électrovanne 12 V à rapport cyclique, fermée au repos. Modèle représenté : en ligne, connecteur 2 broches",
+   "qte": "1",
+   "position": "Compartiment moteur, près du collecteur d'admission",
+   "conseil": "Bloquée ouverte : ralenti instable et démarrage difficile, surtout après le plein. Contrôle : débranchée, elle ne doit pas laisser passer l'air. Le calculateur ne la commande que moteur chaud. Vérifier les durites et la prise avant de remplacer, et respecter la flèche s'il y en a une.",
+   "associees": [
+    "canister",
+    "conduites"
+   ],
+   "explode": [
+    260,
     0,
     0
    ],
    "geo": [
     {
-     "call": "crb_durite_vapeur();",
+     "call": "cc_purge_corps();",
+     "mat": "plastique_noir",
+     "label": "Électrovanne"
+    },
+    {
+     "call": "cc_purge_fleche();",
+     "mat": "circuit_carburant_marque",
+     "label": "Sens de passage"
+    },
+    {
+     "call": "cc_purge_durite();",
      "mat": "caoutchouc",
      "explode": [
+      330,
       0,
-      -60,
-      60
+      0
      ],
-     "label": "Durites de vapeur"
+     "label": "Vers le collecteur d'admission"
+    },
+    {
+     "call": "cc_purge_collier();",
+     "mat": "circuit_carburant_zingue",
+     "explode": [
+      330,
+      0,
+      0
+     ],
+     "label": "Vers le collecteur d'admission"
     }
-   ],
+   ]
+  },
+  {
+   "id": "filtre_carburant",
+   "num": 13,
+   "libelle": "Filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers), filtre d'origine au réseau constructeur",
    "motorisations": [
-    "essence",
-    "hybride"
+    "diesel"
+   ],
+   "sous_familles": [
+    "Cartouche (élément filtrant)",
+    "Filtre vissé complet",
+    "Filtre en ligne avec décanteur"
+   ],
+   "precision": "Arrête les poussières et sépare l'eau du gazole ; l'eau se rassemble au fond du boîtier. Il protège la pompe haute pression et les injecteurs. Modèle représenté : cartouche dans un boîtier",
+   "qte": "1",
+   "position": "Sur le côté du réservoir, sous le plancher ou dans le compartiment moteur (variable)",
+   "conseil": "Remplacer selon le plan d'entretien, avec tous les joints neufs fournis. Remplissage du boîtier avant pose : suivre le constructeur, certains le demandent, d'autres l'interdisent. Purger l'air avec la pompe électrique, la pompe à main ou une pompe à dépression ; ne pas insister au démarreur. Limaille dans le filtre : contrôler tout le circuit.",
+   "associees": [
+    "boitier_filtre",
+    "rechauffeur",
+    "capteur_eau"
+   ],
+   "explode": [
+    0,
+    -170,
+    120
+   ],
+   "geo": [
+    {
+     "call": "cc_filtre_element();",
+     "mat": "circuit_carburant_papier",
+     "label": "Élément filtrant"
+    },
+    {
+     "call": "cc_filtre_flasques();",
+     "mat": "circuit_carburant_pom",
+     "label": "Élément filtrant"
+    },
+    {
+     "call": "cc_filtre_joint();",
+     "mat": "circuit_carburant_joint",
+     "explode": [
+      0,
+      -170,
+      140
+     ],
+     "label": "Joint de couvercle"
+    }
+   ]
+  },
+  {
+   "id": "boitier_filtre",
+   "num": 14,
+   "libelle": "Boîtier, filtre à carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "motorisations": [
+    "diesel"
+   ],
+   "sous_familles": [
+    "Boîtier complet avec décanteur",
+    "Couvercle seul",
+    "Vis de purge et joint"
+   ],
+   "precision": "Tient l'élément filtrant et recueille l'eau. Modèle représenté : boîtier à décanteur, vis de purge d'eau en bas, vis de purge d'air sur le couvercle",
+   "qte": "1",
+   "position": "Sur le côté du réservoir, sous le plancher ou dans le compartiment moteur (variable)",
+   "conseil": "Purge de l'eau : moteur arrêté, bac dessous, ouvrir la vis jusqu'à ce que coule du gazole propre, puis refermer au couple. Trop serré, le joint s'écrase : le gazole fuit et l'air entre. Essuyer aussitôt : le gazole abîme l'enrobé.",
+   "associees": [
+    "filtre_carburant",
+    "capteur_eau",
+    "rechauffeur"
+   ],
+   "explode": [
+    0,
+    -170,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cc_filtre_boitier();",
+     "mat": "circuit_carburant_boitier_filtre",
+     "label": "Boîtier à décanteur"
+    },
+    {
+     "call": "cc_filtre_couvercle();",
+     "mat": "circuit_carburant_platine",
+     "explode": [
+      0,
+      -170,
+      160
+     ],
+     "label": "Couvercle"
+    },
+    {
+     "call": "cc_filtre_purge_air();",
+     "mat": "circuit_carburant_laiton",
+     "explode": [
+      0,
+      -170,
+      205
+     ],
+     "label": "Vis de purge d'air"
+    },
+    {
+     "call": "cc_purge_eau();",
+     "mat": "circuit_carburant_laiton",
+     "explode": [
+      29,
+      -205,
+      -21
+     ],
+     "label": "Vis de purge d'eau"
+    }
+   ]
+  },
+  {
+   "id": "rechauffeur",
+   "num": 15,
+   "libelle": "Réchauffeur de carburant",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur, parfois avec le boîtier de filtre",
+   "motorisations": [
+    "diesel"
+   ],
+   "sous_familles": [
+    "Élément chauffant de filtre",
+    "Réchauffeur en ligne"
+   ],
+   "precision": "Réchauffe le gazole par temps froid, quand la paraffine se fige et bouche le filtre. Selon le montage, il se démonte ou se vend avec le boîtier. Modèle représenté : barreau chauffant au centre du filtre",
+   "qte": "1",
+   "position": "Couvercle du filtre à gazole",
+   "conseil": "Démontable, il se remonte sur le filtre neuf avec des joints neufs : ne pas le jeter avec l'ancien. Démarrage difficile seulement par grand froid : contrôler son alimentation et sa résistance.",
+   "associees": [
+    "filtre_carburant",
+    "boitier_filtre"
+   ],
+   "explode": [
+    0,
+    -170,
+    265
+   ],
+   "geo": [
+    {
+     "call": "cc_rechauffeur();",
+     "mat": "circuit_carburant_platine",
+     "label": "Réchauffeur"
+    },
+    {
+     "call": "cc_rechauffeur_barreau();",
+     "mat": "circuit_carburant_aluminium",
+     "label": "Barreau chauffant"
+    },
+    {
+     "call": "cc_rechauffeur_vis();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -170,
+      290
+     ],
+     "label": "Vis du réchauffeur"
+    }
+   ]
+  },
+  {
+   "id": "capteur_eau",
+   "num": 16,
+   "libelle": "Capteur de présence d'eau, filtre à gazole",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur, parfois avec le filtre",
+   "motorisations": [
+    "diesel"
+   ],
+   "sous_familles": [
+    "Capteur vissé au fond du décanteur",
+    "Capteur combiné à la vis de purge"
+   ],
+   "precision": "Allume un témoin au tableau de bord quand l'eau monte dans le décanteur. Modèle représenté : capteur à deux électrodes, vissé",
+   "qte": "1",
+   "position": "Fond du boîtier de filtre",
+   "conseil": "Témoin allumé : purger l'eau avant tout diagnostic. Au remplacement du filtre, il se récupère souvent, avec un joint neuf. Le serrer à la main ou au couple indiqué, jamais à la pince.",
+   "associees": [
+    "boitier_filtre",
+    "filtre_carburant"
+   ],
+   "explode": [
+    0,
+    -170,
+    -75
+   ],
+   "geo": [
+    {
+     "call": "cc_capteur_eau();",
+     "mat": "plastique_noir",
+     "label": "Capteur d'eau"
+    },
+    {
+     "call": "cc_capteur_eau_sondes();",
+     "mat": "acier",
+     "label": "Capteur d'eau"
+    },
+    {
+     "call": "cc_capteur_eau_joint();",
+     "mat": "circuit_carburant_joint",
+     "explode": [
+      0,
+      -170,
+      -45
+     ],
+     "label": "Joint du capteur"
+    }
    ]
   },
   {
    "id": "conduites",
-   "num": 9,
+   "num": 17,
    "libelle": "Conduite de carburant",
    "vendable": true,
    "canal": "Réseau constructeur (conduites formées) ; tuyau au mètre et raccords en rechange indépendante",
    "sous_familles": [
     "Conduite d'alimentation",
     "Conduite de purge (canister → moteur)",
-    "Conduite de retour (diesel)"
+    "Raccord rapide",
+    "Agrafe de maintien"
    ],
-   "precision": "Tubes PA12 Ø 8 à 10 à raccords encliquetables, clipsés le long du plancher",
+   "precision": "Tubes en polyamide à raccords rapides, agrafés sous le plancher. L'une porte l'essence au moteur, l'autre les vapeurs du filtre à charbon actif. Modèle représenté : longueurs raccourcies",
    "qte": "2",
-   "position": "Réservoir et canister → compartiment moteur, le long du plancher",
-   "conseil": "Raccords rapides : changer la bague de verrouillage si elle a servi ; dépressuriser avant ouverture.",
+   "position": "Du réservoir au compartiment moteur, sous le plancher",
+   "conseil": "Faire tomber la pression avant d'ouvrir. Méthode courante : bouchon ouvert, relais de pompe retiré, laisser caler le moteur, puis l'entraîner plusieurs fois au démarreur. Nettoyer le raccord, presser les deux touches, tirer droit, boucher aussitôt les deux côtés. Au remontage, pousser jusqu'au déclic, puis tirer pour vérifier. Lunettes de protection.",
    "associees": [
     "module",
     "canister",
     "electrovanne_purge"
    ],
    "explode": [
-    0,
+    170,
     0,
     0
    ],
    "geo": [
     {
-     "call": "crb_conduites();",
-     "mat": "plastique_noir",
-     "label": "Conduites d'alimentation et de purge",
-     "selon": {
-      "diesel": {
-       "label": "Conduites d'alimentation et de retour"
-      }
-     }
+     "call": "cc_l_aller_ess();",
+     "mat": "circuit_carburant_tube",
+     "label": "Conduite d'alimentation",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
     },
     {
-     "call": "crb_raccords();",
+     "call": "cc_l_purge();",
+     "mat": "circuit_carburant_vapeur",
+     "label": "Conduite de purge (canister → moteur)",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_l_rac_ess();",
      "mat": "circuit_carburant_raccord",
-     "label": "Conduites d'alimentation et de purge",
-     "selon": {
-      "diesel": {
-       "label": "Conduites d'alimentation et de retour"
-      }
-     }
+     "label": "Raccords rapides",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_l_ver_ess();",
+     "mat": "circuit_carburant_verrou",
+     "label": "Raccords rapides",
+     "motorisations": [
+      "essence",
+      "hybride"
+     ]
+    },
+    {
+     "call": "cc_l_aller_die1();",
+     "mat": "circuit_carburant_tube",
+     "explode": [
+      95,
+      -90,
+      20
+     ],
+     "label": "Module → filtre",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_rac_die1();",
+     "mat": "circuit_carburant_raccord",
+     "explode": [
+      95,
+      -90,
+      20
+     ],
+     "label": "Module → filtre",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_ver_die1();",
+     "mat": "circuit_carburant_verrou",
+     "explode": [
+      95,
+      -90,
+      20
+     ],
+     "label": "Module → filtre",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_aller_die2();",
+     "mat": "circuit_carburant_tube",
+     "label": "Conduite d'alimentation (filtre → moteur)",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_retour();",
+     "mat": "circuit_carburant_vapeur",
+     "label": "Conduite de retour (diesel)",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_rac_die2();",
+     "mat": "circuit_carburant_raccord",
+     "label": "Raccords rapides",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_ver_die2();",
+     "mat": "circuit_carburant_verrou",
+     "label": "Raccords rapides",
+     "motorisations": [
+      "diesel"
+     ]
+    },
+    {
+     "call": "cc_l_clips();",
+     "mat": "plastique_noir",
+     "label": "Agrafes de maintien"
     }
    ],
    "selon": {
     "diesel": {
      "sous_familles": [
       "Conduite d'alimentation",
-      "Conduite de retour (diesel)"
+      "Conduite de retour (diesel)",
+      "Raccord rapide",
+      "Agrafe de maintien"
+     ],
+     "qte": "3",
+     "precision": "Tubes en polyamide à raccords rapides, agrafés sous le plancher. L'une mène le gazole au filtre puis au moteur, l'autre ramène au réservoir celui qui n'a pas servi. Modèle représenté : longueurs raccourcies",
+     "conseil": "Vérifier l'absence de pression avant d'ouvrir. Nettoyer le raccord, presser les deux touches, tirer droit, boucher aussitôt les deux côtés : une poussière raye la pompe haute pression. Repérer départ et retour. Au remontage, pousser jusqu'au déclic, puis purger l'air. Lunettes et gants nitrile. Un raccord qui prend l'air donne des démarrages difficiles sans fuite visible.",
+     "associees": [
+      "module",
+      "filtre_carburant",
+      "refroidisseur"
      ]
     }
    }
   },
   {
-   "id": "electrovanne_purge",
-   "num": 10,
-   "libelle": "Valve, filtre à charbon actif",
+   "id": "refroidisseur",
+   "num": 18,
+   "libelle": "Refroidisseur, retour de carburant",
    "vendable": true,
-   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
-   "sous_familles": [
-    "Électrovanne de purge (essence)"
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "motorisations": [
+    "diesel"
    ],
-   "precision": "Électrovanne 12 V à rapport cyclique, embouts Ø 8, connecteur 2 broches",
-   "qte": "1",
-   "position": "Compartiment moteur, près du collecteur d'admission",
-   "conseil": "Bloquée ouverte : ralenti instable et démarrage difficile après le plein. Respecter le sens (flèche).",
+   "sous_familles": [
+    "Serpentin à ailettes sous le plancher",
+    "Échangeur gazole / liquide de refroidissement"
+   ],
+   "precision": "Présent sur une partie des diesels à rampe commune : le gazole qui revient du moteur est très chaud, et l'air sous la voiture le refroidit avant le réservoir en plastique. Modèle représenté : serpentin à ailettes",
+   "qte": "0 ou 1 (selon modèle)",
+   "position": "Sur la conduite de retour, sous le plancher",
+   "conseil": "Exposé aux projections et au sel : chercher la corrosion, une ailette arrachée, un suintement aux raccords. Ne pas le supprimer : le réservoir et la pompe chaufferaient. Le nettoyer sans jet haute pression sur les ailettes.",
    "associees": [
-    "canister",
-    "conduites"
+    "conduites",
+    "reservoir"
    ],
    "explode": [
-    -110,
+    75,
     0,
-    60
+    -75
    ],
    "geo": [
     {
-     "call": "crb_electrovanne_purge();",
-     "mat": "plastique_noir"
+     "call": "cc_refroid_tube();",
+     "mat": "circuit_carburant_metal",
+     "label": "Serpentin"
+    },
+    {
+     "call": "cc_refroid_ailettes();",
+     "mat": "circuit_carburant_aluminium",
+     "label": "Ailettes"
+    },
+    {
+     "call": "cc_refroid_cadre();",
+     "mat": "circuit_carburant_aluminium",
+     "label": "Cadre et patte"
+    },
+    {
+     "call": "cc_refroid_pattes();",
+     "mat": "circuit_carburant_aluminium",
+     "label": "Cadre et patte"
     }
-   ],
-   "motorisations": [
-    "essence",
-    "hybride"
    ]
   },
   {
    "id": "sangles",
-   "num": 11,
+   "num": 19,
    "libelle": "Sangle de réservoir",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [
     "Sangle acier",
+    "Patin",
+    "Vis de sangle",
     "Berceau de réservoir"
    ],
-   "precision": "Feuillard acier galvanisé 30 à 40 mm, 2 vis par sangle",
-   "qte": "2 sangles + 4 vis",
-   "position": "Sous le réservoir, vissées au plancher",
-   "conseil": "Soutenir le réservoir au cric avant de déposer les sangles ; une sangle corrodée laisse le réservoir bouger et fatigue goulotte et conduites.",
+   "precision": "Deux feuillards d'acier passés sous le réservoir. Modèle représenté : crochet dans la traverse arrière, une vis à l'avant, patins en caoutchouc",
+   "qte": "2 sangles + 2 vis",
+   "position": "Sous le réservoir, entre les deux traverses",
+   "conseil": "Placer un vérin de fosse sous le réservoir avant d'ôter les vis, et travailler à deux. Descendre un peu, débrancher ce qui reste, puis descendre tout à fait. Une sangle rouillée ou un patin perdu laissent le réservoir bouger et user ses conduites. Vis au couple du constructeur.",
    "associees": [
     "reservoir"
    ],
    "explode": [
     0,
     0,
-    0
+    -95
    ],
    "geo": [
     {
-     "call": "crb_sangles();",
+     "call": "cc_sangles();",
      "mat": "circuit_carburant_metal",
-     "explode": [
-      0,
-      0,
-      -190
-     ],
      "label": "Sangles"
     },
     {
-     "call": "crb_sangles_vis();",
-     "mat": "acier",
+     "call": "cc_patins();",
+     "mat": "caoutchouc",
      "explode": [
       0,
       0,
-      -120
+      -45
+     ],
+     "label": "Patins"
+    },
+    {
+     "call": "cc_sangles_vis();",
+     "mat": "circuit_carburant_zingue",
+     "explode": [
+      0,
+      0,
+      -165
      ],
      "label": "Vis de sangle"
     }
@@ -505,19 +1653,19 @@
   },
   {
    "id": "reservoir",
-   "num": 12,
+   "num": 20,
    "libelle": "Réservoir de carburant",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [
     "Réservoir PEHD à selle",
     "Réservoir acier",
-    "Réservoir diesel (avec module et retour)"
+    "Réservoir renforcé (hybride rechargeable)"
    ],
-   "precision": "PEHD multicouche, capacité selon le modèle : environ 50 L sur une compacte, plus de 65 L sur un grand SUV, moins sur une citadine, forme à selle au-dessus du tunnel. Modèle représenté : PEHD à selle",
+   "precision": "PEHD multicouche, capacité selon le modèle : environ 50 L sur une compacte, plus de 65 L sur un grand SUV, moins sur une citadine. Des chicanes calment le liquide dans les virages. La forme à selle laisse passer l'échappement. Modèle représenté : à selle, paroi transparente pour montrer l'intérieur",
    "qte": "1",
    "position": "Sous la banquette arrière, devant l'essieu arrière",
-   "conseil": "Vidanger avant dépose avec une pompe prévue pour l'essence, dans un récipient homologué ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir.",
+   "conseil": "Vidanger avant dépose avec une pompe prévue pour l'essence, dans un récipient homologué, jamais avec une pompe récupérée sur un véhicule. Débrancher conduites, vapeurs, prises et manchon, puis soutenir et descendre. Transférer le module, les soupapes et les capteurs sur le réservoir neuf. Un réservoir vide reste plein de vapeurs : ne jamais souder ni percer un réservoir.",
    "associees": [
     "sangles",
     "module",
@@ -531,27 +1679,67 @@
    ],
    "geo": [
     {
-     "call": "crb_reservoir();",
-     "mat": "circuit_carburant_pehd"
+     "call": "cc_reservoir();",
+     "mat": "circuit_carburant_pehd",
+     "label": "Réservoir"
     },
     {
-     "call": "crb_reservoir_details();",
-     "mat": "circuit_carburant_pehd"
+     "call": "cc_reservoir_col();",
+     "mat": "circuit_carburant_zingue",
+     "label": "Couronne à crochets"
+    },
+    {
+     "call": "cc_chicanes();",
+     "mat": "circuit_carburant_chicane",
+     "label": "Chicanes"
+    },
+    {
+     "call": "cc_carburant();",
+     "mat": "circuit_carburant_carburant",
+     "label": "Carburant, environ un quart"
+    },
+    {
+     "call": "cc_console();",
+     "mat": "circuit_carburant_pehd_noir",
+     "explode": [
+      0,
+      -60,
+      0
+     ],
+     "label": "Console latérale"
+    },
+    {
+     "call": "cc_isolement_socle();",
+     "mat": "circuit_carburant_platine",
+     "label": "Réservoir",
+     "motorisations": [
+      "hybride"
+     ]
     }
    ],
    "selon": {
+    "hybride": {
+     "precision": "Capacité selon le modèle. Sur un hybride rechargeable, il est souvent étanche et tenu sous pression entre deux pleins : sa paroi est renforcée. Des chicanes calment le liquide dans les virages. Modèle représenté : à selle, version rechargeable, paroi transparente pour montrer l'intérieur",
+     "conseil": "Hybride rechargeable : lancer la demande de plein et attendre l'ouverture de la trappe avant de toucher au circuit. Ne pas faire le plein pendant la recharge. Vidanger avec une pompe prévue pour l'essence, dans un récipient homologué. Un réservoir vide reste plein de vapeurs : ne jamais souder ni percer un réservoir. Câbles orange à proximité : intervention réservée aux techniciens habilités."
+    },
     "diesel": {
-     "conseil": "Vidanger avant dépose avec une pompe prévue pour le gazole, dans un récipient homologué ; transférer module, soupapes et capteurs ; ne jamais souder ni percer un réservoir."
+     "sous_familles": [
+      "Réservoir PEHD à selle",
+      "Réservoir acier",
+      "Réservoir diesel (avec module et retour)"
+     ],
+     "conseil": "Vidanger avant dépose avec une pompe prévue pour le gazole, dans un récipient homologué. Débrancher conduites, prises et manchon, puis soutenir et descendre. Eau, boue ou limaille au fond : nettoyer avant de poser un module neuf. Transférer le module, les soupapes et les capteurs. Même vide, ne jamais souder ni percer un réservoir. Gants nitrile : le contact répété du gazole abîme la peau."
     }
    }
   },
   {
    "id": "contexte",
-   "num": 13,
-   "libelle": "Compartiment moteur et essieu arrière (contexte)",
+   "num": 21,
+   "libelle": "Traverses, longerons et tablier (contexte)",
    "vendable": false,
-   "precision": "Simplifiés, compartiment moteur rapproché",
-   "position": "Véhicule",
+   "contexte": true,
+   "precision": "Simplifiés. Le compartiment moteur, à droite, est rapproché du réservoir",
+   "position": "Dessous de caisse",
    "explode": [
     0,
     0,
@@ -559,11 +1747,11 @@
    ],
    "geo": [
     {
-     "call": "crb_contexte_moteur();",
+     "call": "cc_contexte();",
      "mat": "circuit_carburant_contexte"
     },
     {
-     "call": "crb_contexte_essieu();",
+     "call": "cc_passe_cloison();",
      "mat": "circuit_carburant_contexte"
     }
    ]
