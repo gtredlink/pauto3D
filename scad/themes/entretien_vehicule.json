@@ -1,0 +1,1966 @@
+{
+ "id": "entretien_vehicule",
+ "titre": "Lavage et entretien du véhicule",
+ "scad": "entretien_vehicule.scad",
+ "camera": [
+  0.95,
+  0.06,
+  0.27
+ ],
+ "materiaux": {
+  "entretien_vehicule_blanc": {
+   "color": [
+    0.93,
+    0.94,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "entretien_vehicule_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "entretien_vehicule_noir": {
+   "color": [
+    0.04,
+    0.042,
+    0.048
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "entretien_vehicule_texte": {
+   "color": [
+    0.05,
+    0.055,
+    0.07
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "entretien_vehicule_rouge": {
+   "color": [
+    0.8,
+    0.05,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "entretien_vehicule_bleu": {
+   "color": [
+    0.03,
+    0.24,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.35,
+   "clearcoat": 0.4
+  },
+  "entretien_vehicule_turquoise": {
+   "color": [
+    0.02,
+    0.5,
+    0.56
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "entretien_vehicule_orange": {
+   "color": [
+    0.95,
+    0.38,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "entretien_vehicule_violet": {
+   "color": [
+    0.36,
+    0.13,
+    0.55
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "entretien_vehicule_bordeaux": {
+   "color": [
+    0.55,
+    0.05,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "entretien_vehicule_gris": {
+   "color": [
+    0.36,
+    0.38,
+    0.41
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "entretien_vehicule_vert": {
+   "color": [
+    0.1,
+    0.5,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "entretien_vehicule_ciel": {
+   "color": [
+    0.3,
+    0.62,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "entretien_vehicule_brun": {
+   "color": [
+    0.42,
+    0.24,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "entretien_vehicule_jaune": {
+   "color": [
+    0.95,
+    0.74,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "entretien_vehicule_ardoise": {
+   "color": [
+    0.13,
+    0.17,
+    0.23
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "entretien_vehicule_mousse_orange": {
+   "color": [
+    0.96,
+    0.45,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "entretien_vehicule_mousse_noire": {
+   "color": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "entretien_vehicule_microfibre": {
+   "color": [
+    0.08,
+    0.42,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 1
+  },
+  "entretien_vehicule_microfibre_grise": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 1
+  },
+  "entretien_vehicule_microfibre_jaune": {
+   "color": [
+    0.96,
+    0.78,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 1
+  },
+  "entretien_vehicule_cire": {
+   "color": [
+    0.96,
+    0.86,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "entretien_vehicule_argile": {
+   "color": [
+    0.25,
+    0.55,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "entretien_vehicule_transparent": {
+   "color": [
+    0.85,
+    0.92,
+    0.97
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.32
+  },
+  "entretien_vehicule_inox": {
+   "color": [
+    0.8,
+    0.81,
+    0.82
+   ],
+   "metalness": 0.9,
+   "roughness": 0.28
+  },
+  "entretien_vehicule_poils": {
+   "color": [
+    0.12,
+    0.13,
+    0.15
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "entretien_vehicule_poils_clairs": {
+   "color": [
+    0.86,
+    0.78,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "entretien_vehicule_chariot": {
+   "color": [
+    0.2,
+    0.3,
+    0.42
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4,
+   "clearcoat": 0.3
+  },
+  "entretien_vehicule_aile": {
+   "color": [
+    0.62,
+    0.67,
+    0.74
+   ],
+   "metalness": 0.1,
+   "roughness": 0.35,
+   "opacity": 0.34
+  },
+  "entretien_vehicule_jante": {
+   "color": [
+    0.6,
+    0.62,
+    0.65
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4,
+   "opacity": 0.42
+  },
+  "entretien_vehicule_pneu": {
+   "color": [
+    0.09,
+    0.09,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.9,
+   "opacity": 0.5
+  },
+  "entretien_vehicule_vernis": {
+   "color": [
+    0.72,
+    0.86,
+    0.97
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.45
+  },
+  "entretien_vehicule_enleve": {
+   "color": [
+    0.98,
+    0.35,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.4,
+   "opacity": 0.5
+  },
+  "entretien_vehicule_film": {
+   "color": [
+    0.98,
+    0.85,
+    0.35
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.8
+  },
+  "entretien_vehicule_eau": {
+   "color": [
+    0.5,
+    0.78,
+    0.98
+   ],
+   "metalness": 0,
+   "roughness": 0.05,
+   "opacity": 0.6
+  },
+  "entretien_vehicule_appret": {
+   "color": [
+    0.66,
+    0.67,
+    0.68
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "entretien_vehicule_antirouille": {
+   "color": [
+    0.32,
+    0.36,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "entretien_vehicule_base": {
+   "color": [
+    0.06,
+    0.2,
+    0.55
+   ],
+   "metalness": 0.35,
+   "roughness": 0.35
+  }
+ },
+ "pieces": [
+  {
+   "id": "nettoyeur_hp",
+   "num": 1,
+   "libelle": "Nettoyeur haute pression et canon à mousse",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Électrique à eau froide",
+    "À eau chaude (atelier, poids lourds)",
+    "Canon à mousse à raccord rapide",
+    "Buse à jet plat",
+    "Flexible, pistolet et lance"
+   ],
+   "precision": "Décolle la boue et le sable avant de toucher la peinture : c'est ce qui évite les rayures. Le canon mélange l'eau, l'air et le shampooing pour couvrir la voiture d'une mousse qui ramollit la saleté. Modèle représenté : électrique, enrouleur et canon de 1 L",
+   "qte": "1 par aire de lavage",
+   "position": "Aire de lavage",
+   "conseil": "DISTANCE : au moins 30 cm de la carrosserie, des pneus et de leurs valves, des joints, des capteurs, des radars et des caméras. Un pneu décoloré par le jet est déjà abîmé et peut éclater. Pas de rotabuse sur la peinture ni sur les pneus. Ne pas insister sur un éclat de peinture. Jamais dans le compartiment moteur. OÙ LAVER : pas sur la voie publique, ni là où l'eau part vers un cours d'eau ou un égout pluvial. Station ou aire équipée d'un séparateur d'hydrocarbures. Chez soi, la règle dépend du département : se renseigner en mairie. APRÈS : freiner doucement plusieurs fois pour sécher les freins.",
+   "associees": [
+    "shampooing",
+    "seaux"
+   ],
+   "selon": {
+    "electrique": {
+     "conseil": "Avant de commencer : véhicule débranché, trappe de recharge bien fermée. PAS DE HAUTE PRESSION dans le compartiment moteur ni sous le châssis : câbles et connecteurs orange, haute tension. DISTANCE : au moins 30 cm de la carrosserie, des pneus et de leurs valves, des joints, des capteurs, des radars et des caméras. Un pneu décoloré par le jet est déjà abîmé et peut éclater. Pas de rotabuse sur la peinture ni sur les pneus. Ne pas insister sur un éclat de peinture. OÙ LAVER : pas sur la voie publique, ni là où l'eau part vers un cours d'eau ou un égout pluvial. Station ou aire équipée d'un séparateur d'hydrocarbures. Chez soi, la règle dépend du département : se renseigner en mairie. APRÈS : freiner doucement plusieurs fois pour sécher les freins."
+    },
+    "hybride": {
+     "conseil": "Hybride rechargeable : débrancher et bien fermer la trappe de recharge. PAS DE HAUTE PRESSION dans le compartiment moteur ni sous le châssis : câbles et connecteurs orange, haute tension. DISTANCE : au moins 30 cm de la carrosserie, des pneus et de leurs valves, des joints, des capteurs, des radars et des caméras. Un pneu décoloré par le jet est déjà abîmé et peut éclater. Pas de rotabuse sur la peinture ni sur les pneus. Ne pas insister sur un éclat de peinture. OÙ LAVER : pas sur la voie publique, ni là où l'eau part vers un cours d'eau ou un égout pluvial. Station ou aire équipée d'un séparateur d'hydrocarbures. Chez soi, la règle dépend du département : se renseigner en mairie. APRÈS : freiner doucement plusieurs fois pour sécher les freins."
+    }
+   },
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ev_nhp_corps();",
+     "mat": "entretien_vehicule_bleu",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_facade();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_bouton();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_enrouleur();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_roues();",
+     "mat": "caoutchouc",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_moyeux();",
+     "mat": "entretien_vehicule_gris",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_guidon();",
+     "mat": "entretien_vehicule_gris",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_flexible();",
+     "mat": "caoutchouc",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_pistolet();",
+     "mat": "entretien_vehicule_ardoise",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_detente();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_lance();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_nhp_supports();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Nettoyeur, flexible et lance"
+    },
+    {
+     "call": "ev_canon_corps();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_bague();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_tete();",
+     "mat": "entretien_vehicule_ardoise",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_buse();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_raccord();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_couleur();",
+     "mat": "entretien_vehicule_bleu",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_clair();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    },
+    {
+     "call": "ev_canon_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Canon à mousse",
+     "explode": [
+      -65,
+      330,
+      484
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seaux",
+   "num": 2,
+   "libelle": "Seaux de lavage à grille",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Seau de lavage",
+    "Seau de rinçage",
+    "Grille de fond",
+    "Couvercle ou support à roulettes"
+   ],
+   "precision": "Un seau pour le shampooing, un seau d'eau claire pour rincer le gant. La grille garde le sable au fond : il ne remonte pas sur le gant. Modèle représenté : deux seaux d'environ 20 L et leurs grilles",
+   "qte": "2 seaux et 2 grilles",
+   "position": "Au sol, près de la zone lavée",
+   "conseil": "ORDRE : roues d'abord, puis la carrosserie de haut en bas, le bas en dernier car c'est le plus sale. Rincer le gant dans l'eau claire après chaque zone, puis le recharger en shampooing. Changer l'eau dès qu'elle est trouble. Garder un seau et un gant à part pour les roues.",
+   "associees": [
+    "gant_microfibres",
+    "shampooing"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ev_seau_lavage_corps();",
+     "mat": "entretien_vehicule_bleu",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_anse();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_poignee();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_oreilles();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_bandeau();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Seau de lavage"
+    },
+    {
+     "call": "ev_seau_lavage_grille();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Grille de fond de seau",
+     "explode": [
+      0,
+      0,
+      425
+     ]
+    },
+    {
+     "call": "ev_seau_rincage_corps();",
+     "mat": "entretien_vehicule_gris",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_anse();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_poignee();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_oreilles();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_bandeau();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Seau de rinçage"
+    },
+    {
+     "call": "ev_seau_rincage_grille();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Grille de fond de seau",
+     "explode": [
+      0,
+      0,
+      425
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gant_microfibres",
+   "num": 3,
+   "libelle": "Gant de lavage et microfibres",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Gant de lavage à longues mèches",
+    "Microfibre de séchage épaisse",
+    "Microfibre rase pour les vitres",
+    "Microfibre à lustrer"
+   ],
+   "precision": "Le gant soulève la saleté dans ses mèches. Les microfibres sèchent, essuient les produits et lustrent. Une couleur par usage évite d'emporter la poussière de frein sur la peinture",
+   "qte": "1 gant et au moins 3 microfibres",
+   "position": "Carrosserie, vitres, habitacle",
+   "conseil": "Jamais de chiffon sec sur une carrosserie sale : il raye. Un tissu tombé au sol ne retourne pas sur la peinture avant lavage. Laver les microfibres à part, sans adoucissant. Remplacer un gant aux mèches collées ou une microfibre devenue rêche.",
+   "associees": [
+    "seaux"
+   ],
+   "explode": [
+    -42,
+    -1080,
+    110
+   ],
+   "geo": [
+    {
+     "call": "ev_gant_corps();",
+     "mat": "entretien_vehicule_microfibre",
+     "label": "Gant de lavage"
+    },
+    {
+     "call": "ev_microfibres_bleue();",
+     "mat": "entretien_vehicule_ciel",
+     "label": "Microfibres pliées",
+     "explode": [
+      125,
+      -325,
+      849
+     ]
+    },
+    {
+     "call": "ev_microfibres_grise();",
+     "mat": "entretien_vehicule_microfibre_grise",
+     "label": "Microfibres pliées",
+     "explode": [
+      125,
+      -325,
+      873
+     ]
+    },
+    {
+     "call": "ev_microfibres_jaune();",
+     "mat": "entretien_vehicule_microfibre_jaune",
+     "label": "Microfibres pliées",
+     "explode": [
+      125,
+      -325,
+      897
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shampooing",
+   "num": 4,
+   "libelle": "Shampooing pour carrosserie",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "pH neutre",
+    "Avec cire",
+    "Pour canon à mousse",
+    "Pour peinture mate, sans cire"
+   ],
+   "precision": "Fait glisser et décolle la saleté sans attaquer la peinture ni sa protection. À diluer selon l'étiquette. Modèle représenté : flacon de 1 L, pH neutre",
+   "qte": "1 flacon",
+   "position": "Carrosserie, après le prélavage",
+   "conseil": "À l'ombre, sur une tôle froide, sans laisser sécher : le produit séché tache. Pas de liquide vaisselle ni de produit ménager. L'eau de lavage emporte du shampooing, de l'huile et de la poussière de frein : elle ne va ni dans la rue ni dans l'égout pluvial. Fiente, résine et insectes attaquent la peinture : les enlever vite.",
+   "associees": [
+    "seaux",
+    "gant_microfibres"
+   ],
+   "explode": [
+    150,
+    -1192,
+    80
+   ],
+   "geo": [
+    {
+     "call": "ev_shampooing_corps();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_shampooing_bouchon();",
+     "mat": "entretien_vehicule_bleu"
+    },
+    {
+     "call": "ev_shampooing_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_shampooing_couleur();",
+     "mat": "entretien_vehicule_bleu"
+    },
+    {
+     "call": "ev_shampooing_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_shampooing_texte();",
+     "mat": "entretien_vehicule_texte"
+    }
+   ]
+  },
+  {
+   "id": "nettoyant_jantes",
+   "num": 5,
+   "libelle": "Nettoyant pour jantes",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "pH neutre",
+    "Acide (atelier, saleté cuite)",
+    "Alcalin",
+    "Gel"
+   ],
+   "precision": "Dissout la poussière de frein collée. Trois familles : neutre, acide ou alcaline. Un nettoyant acide concentré est très corrosif : lire l'étiquette. Modèle représenté : pulvérisateur de 500 ml",
+   "qte": "1 flacon",
+   "position": "Jantes, avant le lavage de la carrosserie",
+   "conseil": "ROUES, DISQUES ET PLAQUETTES FROIDS : jamais de produit sur un frein chaud. Sur métal chaud, il sèche et attaque. Mouiller, laisser agir le temps indiqué, brosser, rincer à fond. Pas d'acide sur une jante rayée, polie, chromée ou anodisée. Pictogramme de corrosion : gants pour produits chimiques et lunettes-masque. Ne jamais mélanger deux produits : un acide avec de l'eau de Javel dégage du chlore, un gaz toxique. Freiner doucement avant de reprendre la route.",
+   "associees": [
+    "brosses",
+    "decontaminant"
+   ],
+   "explode": [
+    150,
+    -941,
+    80
+   ],
+   "geo": [
+    {
+     "call": "ev_jantes_corps();",
+     "mat": "entretien_vehicule_gris"
+    },
+    {
+     "call": "ev_jantes_tete();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_jantes_levier();",
+     "mat": "entretien_vehicule_bordeaux"
+    },
+    {
+     "call": "ev_jantes_buse();",
+     "mat": "entretien_vehicule_bordeaux"
+    },
+    {
+     "call": "ev_jantes_bague();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_jantes_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_jantes_couleur();",
+     "mat": "entretien_vehicule_bordeaux"
+    },
+    {
+     "call": "ev_jantes_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_jantes_texte();",
+     "mat": "entretien_vehicule_texte"
+    },
+    {
+     "call": "ev_jantes_danger();",
+     "mat": "entretien_vehicule_rouge"
+    }
+   ]
+  },
+  {
+   "id": "brosses",
+   "num": 6,
+   "libelle": "Brosses à jantes et pinceau de détail",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Brosse à jante conique",
+    "Brosse à pneu, poils durs",
+    "Pinceau de détail",
+    "Brosse souple pour textile"
+   ],
+   "precision": "La brosse conique atteint le fond de la jante entre les branches. Le pinceau nettoie les écrous, les sigles, les joints et les aérateurs",
+   "qte": "1 jeu pour les roues, 1 pour l'habitacle",
+   "position": "Jantes, pneus et recoins",
+   "conseil": "Pas de brosse métallique ni de tampon abrasif sur une jante en alliage : son vernis se raye, puis la corrosion passe dessous. Rincer les poils souvent. Remplacer une brosse dont l'armature touche la jante. Ne pas mélanger brosses de roues et brosses d'habitacle.",
+   "associees": [
+    "nettoyant_jantes"
+   ],
+   "explode": [
+    -40,
+    -1275,
+    496
+   ],
+   "geo": [
+    {
+     "call": "ev_brosses_manches();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Brosse à jante et pinceau"
+    },
+    {
+     "call": "ev_brosses_poils_jante();",
+     "mat": "entretien_vehicule_poils",
+     "label": "Brosse à jante et pinceau"
+    },
+    {
+     "call": "ev_brosses_virole();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Brosse à jante et pinceau"
+    },
+    {
+     "call": "ev_brosses_poils_pinceau();",
+     "mat": "entretien_vehicule_poils_clairs",
+     "label": "Brosse à jante et pinceau"
+    }
+   ]
+  },
+  {
+   "id": "decontaminant",
+   "num": 7,
+   "libelle": "Décontaminant ferreux et barre d'argile",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Décontaminant ferreux en pulvérisateur",
+    "Dégoudronnant",
+    "Barre d'argile fine ou moyenne",
+    "Gant ou disque à décontaminer",
+    "Lubrifiant pour argile"
+   ],
+   "precision": "Enlèvent ce que le lavage laisse : le décontaminant dissout les particules de fer, l'argile décroche les dépôts collés au vernis. Signe : la peinture propre reste rugueuse sous la main",
+   "qte": "1 flacon et 1 barre",
+   "position": "Carrosserie lavée, avant le polish",
+   "conseil": "Toujours après lavage, à l'ombre et sur tôle froide. Argile : lubrifier largement, glisser sans appuyer, replier la barre pour garder une face propre. Barre tombée au sol : à jeter, elle raye. L'argile enlève aussi la cire : protéger ensuite. Ne pas l'utiliser sur une peinture mate ou un film mat.",
+   "associees": [
+    "polish",
+    "cire"
+   ],
+   "explode": [
+    150,
+    -602,
+    80
+   ],
+   "geo": [
+    {
+     "call": "ev_ferreux_corps();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_tete();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_levier();",
+     "mat": "entretien_vehicule_violet",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_buse();",
+     "mat": "entretien_vehicule_violet",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_bague();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_couleur();",
+     "mat": "entretien_vehicule_violet",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_clair();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_ferreux_danger();",
+     "mat": "entretien_vehicule_rouge",
+     "label": "Décontaminant ferreux"
+    },
+    {
+     "call": "ev_argile_boitier();",
+     "mat": "entretien_vehicule_transparent",
+     "label": "Barre d'argile et boîtier",
+     "explode": [
+      -50,
+      -535,
+      80
+     ]
+    },
+    {
+     "call": "ev_argile_barre();",
+     "mat": "entretien_vehicule_argile",
+     "label": "Barre d'argile et boîtier",
+     "explode": [
+      -50,
+      -535,
+      110
+     ]
+    },
+    {
+     "call": "ev_argile_couvercle();",
+     "mat": "entretien_vehicule_transparent",
+     "label": "Barre d'argile et boîtier",
+     "explode": [
+      -50,
+      -535,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polish",
+   "num": 8,
+   "libelle": "Polish pour carrosserie",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Coupe (rayures marquées)",
+    "Finition (microrayures, voile)",
+    "Tout en un, avec protection",
+    "Pour application à la main ou à la machine"
+   ],
+   "precision": "Pâte abrasive très fine : elle use un peu le vernis pour effacer microrayures et voile terne. Ce n'est pas une protection. À l'éclaté, le panneau montre l'épaisseur enlevée. Modèle représenté : flacon de 500 ml",
+   "qte": "1 flacon par étape",
+   "position": "Vernis lavé et décontaminé",
+   "conseil": "LE VERNIS NE REVIENT PAS : il mesure environ 50 µm et arrête les ultraviolets. En enlever le moins possible, quelques micromètres. Mesurer avant et après à la jauge d'épaisseur de peinture ; elle donne le total des couches, pas le vernis seul. Rayure qui accroche l'ongle : ne pas la poursuivre. Commencer par le produit le plus doux, sur une petite zone d'essai. JAMAIS sur une peinture mate ou un film mat.",
+   "associees": [
+    "polisseuse",
+    "cire"
+   ],
+   "explode": [
+    150,
+    -437,
+    80
+   ],
+   "geo": [
+    {
+     "call": "ev_polish_corps();",
+     "mat": "entretien_vehicule_ardoise"
+    },
+    {
+     "call": "ev_polish_bouchon();",
+     "mat": "entretien_vehicule_orange"
+    },
+    {
+     "call": "ev_polish_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_polish_couleur();",
+     "mat": "entretien_vehicule_orange"
+    },
+    {
+     "call": "ev_polish_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_polish_texte();",
+     "mat": "entretien_vehicule_texte"
+    }
+   ]
+  },
+  {
+   "id": "polisseuse",
+   "num": 9,
+   "libelle": "Polisseuse et mousses",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Orbitale (excentrique)",
+    "Rotative",
+    "Sur batterie",
+    "Mousse de coupe, ferme",
+    "Mousse de finition, souple",
+    "Plateau auto-agrippant"
+   ],
+   "precision": "L'orbitale tourne et oscille : elle chauffe moins et pardonne plus que la rotative. La mousse ferme coupe, la mousse souple finit. Modèle représenté : orbitale filaire, plateau et trois mousses de 150 mm environ",
+   "qte": "1 machine, 1 jeu de mousses",
+   "position": "Grandes surfaces planes",
+   "conseil": "ARÊTES ET PLIS : la pression s'y concentre et le vernis y perce vite. Les masquer au ruban et les finir à la main. Mousse à plat, machine toujours en mouvement, tôle tiède au plus. Une mousse par produit, nettoyée souvent. Éviter joints, plastiques bruts et sigles. USURE : mousse fendue, auto-agrippant qui lâche, plateau fondu, vibration.",
+   "associees": [
+    "polish"
+   ],
+   "explode": [
+    60,
+    -45,
+    569
+   ],
+   "geo": [
+    {
+     "call": "ev_polisseuse_corps();",
+     "mat": "entretien_vehicule_ardoise",
+     "label": "Polisseuse orbitale"
+    },
+    {
+     "call": "ev_polisseuse_poignee();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Polisseuse orbitale"
+    },
+    {
+     "call": "ev_polisseuse_variateur();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Polisseuse orbitale"
+    },
+    {
+     "call": "ev_polisseuse_gachette();",
+     "mat": "entretien_vehicule_orange",
+     "label": "Polisseuse orbitale"
+    },
+    {
+     "call": "ev_polisseuse_cable();",
+     "mat": "caoutchouc",
+     "label": "Polisseuse orbitale"
+    },
+    {
+     "call": "ev_polisseuse_plateau();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Polisseuse orbitale",
+     "explode": [
+      60,
+      -45,
+      524
+     ]
+    },
+    {
+     "call": "ev_polisseuse_mousse();",
+     "mat": "entretien_vehicule_mousse_orange",
+     "label": "Mousses : coupe et finition",
+     "explode": [
+      60,
+      -45,
+      479
+     ]
+    },
+    {
+     "call": "ev_mousses_coupe();",
+     "mat": "entretien_vehicule_mousse_orange",
+     "label": "Mousses : coupe et finition",
+     "explode": [
+      130,
+      70,
+      464
+     ]
+    },
+    {
+     "call": "ev_mousses_lustrage();",
+     "mat": "entretien_vehicule_mousse_noire",
+     "label": "Mousses : coupe et finition",
+     "explode": [
+      130,
+      70,
+      519
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cire",
+   "num": 10,
+   "libelle": "Cire et protection de carrosserie",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Cire en pâte",
+    "Cire liquide",
+    "Protection synthétique",
+    "Protection céramique en pulvérisateur"
+   ],
+   "precision": "Dépose un film mince sur le vernis. L'eau perle et la saleté accroche moins. Elle n'enlève pas les rayures et s'use : à renouveler. À l'éclaté, le panneau montre ce film. Modèles représentés : cire en pâte et protection en pulvérisateur",
+   "qte": "1 pot ou 1 flacon",
+   "position": "Vernis propre et sec, après le polish",
+   "conseil": "Couche fine, sur tôle froide et à l'ombre, puis essuyer à la microfibre. L'eau ne perle plus : refaire la protection. Pas de cire sur une peinture mate : elle la fait briller par taches. Film de protection : seulement un produit accepté par son fabricant. Ni pare-brise, ni pneus, ni disques de frein.",
+   "associees": [
+    "polish",
+    "gant_microfibres"
+   ],
+   "explode": [
+    -50,
+    -740,
+    465
+   ],
+   "geo": [
+    {
+     "call": "ev_cire_corps();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_cire_matiere();",
+     "mat": "entretien_vehicule_cire",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_cire_couvercle();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Cire en pâte",
+     "explode": [
+      -50,
+      -740,
+      540
+     ]
+    },
+    {
+     "call": "ev_cire_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_cire_couleur();",
+     "mat": "entretien_vehicule_jaune",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_cire_clair();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_cire_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Cire en pâte"
+    },
+    {
+     "call": "ev_protection_corps();",
+     "mat": "entretien_vehicule_ardoise",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_tete();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_levier();",
+     "mat": "entretien_vehicule_jaune",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_buse();",
+     "mat": "entretien_vehicule_jaune",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_bague();",
+     "mat": "entretien_vehicule_noir",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_couleur();",
+     "mat": "entretien_vehicule_jaune",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_clair();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    },
+    {
+     "call": "ev_protection_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Protection céramique en pulvérisateur",
+     "explode": [
+      150,
+      -576,
+      445
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renovateur_plastiques",
+   "num": 11,
+   "libelle": "Rénovateur de plastiques",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Plastiques extérieurs",
+    "Plastiques intérieurs, fini mat",
+    "Brillant pour pneus (flancs seulement)"
+   ],
+   "precision": "Ravive les plastiques gris ou ternis : baguettes, grilles, passages de roue. L'effet diminue avec la pluie et le soleil. Modèle représenté : pulvérisateur de 500 ml",
+   "qte": "1 flacon",
+   "position": "Plastiques bruts propres et secs",
+   "conseil": "Mettre le produit sur le chiffon, pas sur la pièce. JAMAIS sur le volant, les pédales, la bande de roulement, les disques de frein ou le pare-brise : ils deviennent glissants ou gras. Pas de produit devant un capteur ou une caméra. Phares en plastique : eau savonneuse seulement, ni solvant ni chiffon sec.",
+   "associees": [
+    "gant_microfibres"
+   ],
+   "explode": [
+    150,
+    -522,
+    445
+   ],
+   "geo": [
+    {
+     "call": "ev_plastiques_corps();",
+     "mat": "entretien_vehicule_gris"
+    },
+    {
+     "call": "ev_plastiques_tete();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_plastiques_levier();",
+     "mat": "entretien_vehicule_ardoise"
+    },
+    {
+     "call": "ev_plastiques_buse();",
+     "mat": "entretien_vehicule_ardoise"
+    },
+    {
+     "call": "ev_plastiques_bague();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_plastiques_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_plastiques_couleur();",
+     "mat": "entretien_vehicule_ardoise"
+    },
+    {
+     "call": "ev_plastiques_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_plastiques_texte();",
+     "mat": "entretien_vehicule_texte"
+    }
+   ]
+  },
+  {
+   "id": "nettoyant_vitres",
+   "num": 12,
+   "libelle": "Nettoyant pour vitres",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "À l'alcool",
+    "Sans ammoniaque (vitres filmées)",
+    "Mousse en aérosol",
+    "Lingettes"
+   ],
+   "precision": "Enlève le film gras qui éblouit la nuit et les traces d'insectes. Modèle représenté : pulvérisateur de 500 ml, à base d'alcool",
+   "qte": "1 flacon",
+   "position": "Vitres et miroirs, en fin de lavage",
+   "conseil": "ÉCRANS : pas de nettoyant à vitres, d'alcool ni de liquide pulvérisé. Un chiffon doux et sec suffit. Lunette arrière : suivre les fils chauffants, sans gratter. Vitre filmée : produit sans ammoniaque. Pictogramme flamme : loin d'une source de chaleur, portières ouvertes. Essuie-glaces : nettoyer aussi la lame.",
+   "associees": [
+    "gant_microfibres"
+   ],
+   "explode": [
+    150,
+    -463,
+    445
+   ],
+   "geo": [
+    {
+     "call": "ev_vitres_corps();",
+     "mat": "entretien_vehicule_ciel"
+    },
+    {
+     "call": "ev_vitres_tete();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_vitres_levier();",
+     "mat": "entretien_vehicule_ciel"
+    },
+    {
+     "call": "ev_vitres_buse();",
+     "mat": "entretien_vehicule_ciel"
+    },
+    {
+     "call": "ev_vitres_bague();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_vitres_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_vitres_couleur();",
+     "mat": "entretien_vehicule_ciel"
+    },
+    {
+     "call": "ev_vitres_clair();",
+     "mat": "entretien_vehicule_texte"
+    },
+    {
+     "call": "ev_vitres_texte();",
+     "mat": "entretien_vehicule_texte"
+    },
+    {
+     "call": "ev_vitres_danger();",
+     "mat": "entretien_vehicule_rouge"
+    }
+   ]
+  },
+  {
+   "id": "nettoyant_tissus_cuir",
+   "num": 13,
+   "libelle": "Nettoyant pour tissus et cuir",
+   "vendable": true,
+   "canal": "Rechange indépendante (consommables d'atelier : distributeurs et grossistes)",
+   "sous_familles": [
+    "Mousse pour tissus et moquettes",
+    "Nettoyant pour cuir, pH neutre",
+    "Lait nourrissant pour cuir",
+    "Détachant"
+   ],
+   "precision": "Deux usages : décoller les taches des tissus, nettoyer le cuir sans le dessécher. Modèle représenté : pulvérisateur de 500 ml",
+   "qte": "1 flacon par matière",
+   "position": "Sièges, moquettes, garnitures",
+   "conseil": "Aspirer d'abord. Essai sur une zone cachée. Tissu : tamponner du bord vers le centre, sans frotter ni détremper. CUIR : ni solvant, ni alcool, ni détergent ménager ; chiffon doux à peine humide, sécher, puis produit pour cuir. Ne pas mouiller les prises et boîtiers sous les sièges. Laisser sécher portières ouvertes.",
+   "associees": [
+    "aspirateur",
+    "gant_microfibres"
+   ],
+   "explode": [
+    150,
+    -204,
+    445
+   ],
+   "geo": [
+    {
+     "call": "ev_tissus_corps();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_tissus_tete();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_tissus_levier();",
+     "mat": "entretien_vehicule_brun"
+    },
+    {
+     "call": "ev_tissus_buse();",
+     "mat": "entretien_vehicule_brun"
+    },
+    {
+     "call": "ev_tissus_bague();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_tissus_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_tissus_couleur();",
+     "mat": "entretien_vehicule_brun"
+    },
+    {
+     "call": "ev_tissus_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_tissus_texte();",
+     "mat": "entretien_vehicule_texte"
+    }
+   ]
+  },
+  {
+   "id": "nettoyant",
+   "num": 14,
+   "libelle": "Nettoyant de climatisation",
+   "vendable": true,
+   "canal": "Rechange indépendante",
+   "sous_familles": [
+    "Aérosol à diffusion par les aérateurs",
+    "Mousse pour évaporateur (avec canule)",
+    "Désodorisant d'habitacle"
+   ],
+   "precision": "Aérosol désinfectant pour évaporateur et conduits, appliqué au remplacement du filtre. Le désodorisant parfume, mais ne traite pas la cause d'une odeur. Modèles représentés : mousse avec canule souple et désodorisant en gel",
+   "qte": "1",
+   "position": "Mousse injectée à la canule vers l'évaporateur ; aérosol à diffusion posé dans l'habitacle, en air recyclé",
+   "conseil": "Contact coupé pour la mousse ; poser le filtre neuf après le traitement. Suivre le temps d'action du produit, puis aérer l'habitacle. Odeur qui revient : contrôler l'écoulement d'eau de la climatisation et chercher une entrée d'eau.",
+   "associees": [
+    "nettoyant_tissus_cuir"
+   ],
+   "explode": [
+    150,
+    -153,
+    445
+   ],
+   "geo": [
+    {
+     "call": "ev_clim_corps();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_decor();",
+     "mat": "entretien_vehicule_turquoise",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_dome();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_valve();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_bouton();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_sonde();",
+     "mat": "entretien_vehicule_transparent",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_danger();",
+     "mat": "entretien_vehicule_rouge",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_couleur();",
+     "mat": "entretien_vehicule_turquoise",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_clair();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_clim_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Mousse pour évaporateur"
+    },
+    {
+     "call": "ev_desodorisant_corps();",
+     "mat": "entretien_vehicule_vert",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_gel();",
+     "mat": "entretien_vehicule_film",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_capot();",
+     "mat": "entretien_vehicule_vert",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_fond();",
+     "mat": "entretien_vehicule_etiquette",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_couleur();",
+     "mat": "entretien_vehicule_vert",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_clair();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    },
+    {
+     "call": "ev_desodorisant_texte();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Désodorisant d'habitacle",
+     "explode": [
+      -50,
+      105,
+      465
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aspirateur",
+   "num": 15,
+   "libelle": "Aspirateur eau et poussière",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Cuve inox ou plastique",
+    "Filtre à cartouche (poussière)",
+    "Filtre en mousse (eau)",
+    "Injecteur-extracteur pour tissus",
+    "Suceur plat et brosse"
+   ],
+   "precision": "Ramasse poussières, sable et liquides. Le moteur est dans la tête, au-dessus de la cuve. Modèle représenté : cuve inox de 20 L sur roulettes",
+   "qte": "1 par poste",
+   "position": "Habitacle et coffre, avant tout produit",
+   "conseil": "Mettre le filtre prévu pour l'eau avant d'aspirer un liquide, puis vider et sécher la cuve. JAMAIS d'essence, de solvant, de cendres chaudes ni de poussières de batterie. USURE : filtre colmaté, joint de tête écrasé, flexible percé, aspiration faible.",
+   "associees": [
+    "nettoyant_tissus_cuir"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ev_aspirateur_cuve();",
+     "mat": "entretien_vehicule_inox"
+    },
+    {
+     "call": "ev_aspirateur_tete();",
+     "mat": "entretien_vehicule_ardoise",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "ev_aspirateur_poignee();",
+     "mat": "entretien_vehicule_orange",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "ev_aspirateur_interrupteur();",
+     "mat": "entretien_vehicule_orange",
+     "explode": [
+      0,
+      0,
+      110
+     ]
+    },
+    {
+     "call": "ev_aspirateur_attaches();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_aspirateur_embase();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_aspirateur_roulettes();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_aspirateur_entree();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_aspirateur_flexible();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "ev_aspirateur_fond();",
+     "mat": "entretien_vehicule_etiquette"
+    },
+    {
+     "call": "ev_aspirateur_couleur();",
+     "mat": "entretien_vehicule_bleu"
+    },
+    {
+     "call": "ev_aspirateur_clair();",
+     "mat": "entretien_vehicule_blanc"
+    },
+    {
+     "call": "ev_aspirateur_texte();",
+     "mat": "entretien_vehicule_texte"
+    }
+   ]
+  },
+  {
+   "id": "peinture",
+   "num": 16,
+   "libelle": "Peinture et vernis du véhicule",
+   "vendable": false,
+   "precision": "De la tôle vers l'extérieur : antirouille, apprêt, base colorée, vernis. Panneau de l'éclaté, épaisseurs très agrandies : rayé, poli (en orange, le vernis enlevé ; la rayure profonde reste), ciré (film ajouté sur le vernis)",
+   "position": "Aile et roue avant, à titre d'exemple",
+   "conseil": "PEINTURE MATE : lavage à la main, shampooing prévu pour elle ; ni polish, ni cire, ni rouleaux. Une rayure ne se polit pas : l'élément entier se repeint. FILM DE PROTECTION : pas de jet sur ses bords, qui se décollent. LAVE-AUTO : rétroviseurs rabattus, mode lavage si le véhicule en a un, clé éloignée. Rouleaux : risque de microrayures. Une caméra ou un radar se lave à l'eau, sans abrasif.",
+   "selon": {
+    "electrique": {
+     "conseil": "NE PAS LAVER PENDANT LA CHARGE : débrancher et fermer la trappe, qui reste verrouillée avec les portes sur certains modèles. PEINTURE MATE : lavage à la main, shampooing prévu pour elle ; ni polish, ni cire, ni rouleaux. FILM DE PROTECTION : pas de jet sur ses bords, qui se décollent. LAVE-AUTO : rétroviseurs rabattus, mode lavage si le véhicule en a un, clé éloignée. Une caméra ou un radar se lave à l'eau, sans abrasif."
+    },
+    "hybride": {
+     "conseil": "Hybride rechargeable : ne pas laver pendant la charge, fermer la trappe de recharge. PEINTURE MATE : lavage à la main, shampooing prévu pour elle ; ni polish, ni cire, ni rouleaux. FILM DE PROTECTION : pas de jet sur ses bords, qui se décollent. LAVE-AUTO : rétroviseurs rabattus, mode lavage si le véhicule en a un, clé éloignée. Une caméra ou un radar se lave à l'eau, sans abrasif."
+    }
+   },
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ev_contexte_aile();",
+     "mat": "entretien_vehicule_aile",
+     "label": "Aile et roue avant"
+    },
+    {
+     "call": "ev_contexte_jante();",
+     "mat": "entretien_vehicule_jante",
+     "label": "Aile et roue avant"
+    },
+    {
+     "call": "ev_contexte_jante_polie();",
+     "mat": "entretien_vehicule_jante",
+     "label": "Aile et roue avant"
+    },
+    {
+     "call": "ev_contexte_cache();",
+     "mat": "entretien_vehicule_jante",
+     "label": "Aile et roue avant"
+    },
+    {
+     "call": "ev_contexte_pneu();",
+     "mat": "entretien_vehicule_pneu",
+     "label": "Aile et roue avant"
+    },
+    {
+     "call": "ev_pan_tole();",
+     "mat": "entretien_vehicule_inox",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_antirouille();",
+     "mat": "entretien_vehicule_antirouille",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_appret();",
+     "mat": "entretien_vehicule_appret",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_base();",
+     "mat": "entretien_vehicule_base",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_vernis();",
+     "mat": "entretien_vehicule_vernis",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_enleve();",
+     "mat": "entretien_vehicule_enleve",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_cire();",
+     "mat": "entretien_vehicule_film",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_gouttes();",
+     "mat": "entretien_vehicule_eau",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_dos();",
+     "mat": "entretien_vehicule_ardoise",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_titres();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_noms_clairs();",
+     "mat": "entretien_vehicule_blanc",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    },
+    {
+     "call": "ev_pan_noms_sombres();",
+     "mat": "entretien_vehicule_texte",
+     "label": "Peinture en coupe : ce que le polish enlève, ce que la cire dépose",
+     "explode": [
+      60,
+      -840,
+      985
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "chariot",
+   "num": 17,
+   "libelle": "Chariot de lavage (contexte)",
+   "vendable": false,
+   "contexte": true,
+   "precision": "Deux plateaux à rebord : flacons en haut, machine et accessoires en bas",
+   "position": "Aire de lavage",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "ev_chariot_plateaux();",
+     "mat": "entretien_vehicule_chariot"
+    },
+    {
+     "call": "ev_chariot_montants();",
+     "mat": "entretien_vehicule_inox"
+    },
+    {
+     "call": "ev_chariot_poignee();",
+     "mat": "entretien_vehicule_noir"
+    },
+    {
+     "call": "ev_chariot_roulettes();",
+     "mat": "entretien_vehicule_noir"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Haute pression, trappe de charge, écrans, cuir (notice de constructeur) : https://www.autojm.fr/pdf/notices/PEUGEOT/308-2025.pdf",
+  "Distance du jet, freins, cuir (notice de constructeur) : https://topix.jaguar.jlrext.com/topix/service/procedure/537104/PDF/aa344fa7-9dbe-44c9-af61-a286aea7aaaa/fr_FR",
+  "Peinture mate, compartiment moteur, trappe de charge (notice de constructeur) : https://ownersmanual.kia.com/full_webhelp/CV1/2024/en_US/topics/t00767.html",
+  "Finitions mates (fabricant de peinture) : https://www.ppg.com/refinish/en-US/matte-finish-care-guide",
+  "Pneus et valves (notice de nettoyeur) : https://s1.kaercher-media.com/documents/manuals/html/BTA-5943997-000-00/FR.html",
+  "Règlement sanitaire départemental, titre IV : https://www.vendee.gouv.fr/contenu/telechargement/4977/51746/file/RSD85-TITRE4-Dechets_et_salubrite_generale.pdf",
+  "Règlement sanitaire départemental, titre IV : https://lot.gouv.fr/index.php/contenu/telechargement/16858/128206/file/05_RSDtitreIV46.pdf",
+  "Eaux de lavage (agence régionale de santé) : https://www.normandie.ars.sante.fr/system/files/2018-12/Fiches%20ADS-stations%20de%20lavage_0.pdf",
+  "Épaisseur du vernis (organisme de formation) : https://rts.i-car.com/crn-1184.html"
+ ]
+}

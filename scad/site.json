@@ -1004,8 +1004,7 @@
         {
           "id": "entretien_vehicule",
           "titre": "Lavage et entretien du véhicule",
-          "mots": "lavage shampooing polish cire rénovateur nettoyant jantes habitacle microfibre désodorisant",
-          "a_venir": true
+          "mots": "lavage shampooing polish cire rénovateur nettoyant jantes habitacle microfibre désodorisant"
         },
         {
           "id": "vetements_protection",
