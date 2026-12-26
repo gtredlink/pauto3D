@@ -1,6 +1,6 @@
 {
  "id": "boite_double_embrayage",
- "titre": "Boîte à double embrayage",
+ "titre": "Boîte à double embrayage à bain d'huile",
  "scad": "boite_double_embrayage.scad",
  "camera": [
   0.93,
@@ -800,7 +800,7 @@
     "Outillage de pose et de réglage",
     "Cales ou anneaux d'arrêt de réglage"
    ],
-   "precision": "Représenté à bain d'huile : deux paquets de disques l'un dans l'autre, serrés par la pression d'huile. K1, dehors, entraîne l'arbre plein ; K2, dedans, l'arbre creux. Un seul est serré à la fois, sauf pendant le passage. Autre conception, non représentée : à sec, deux disques garnis et deux butées, sans huile, pour les couples plus faibles. Tambour ouvert d'un quart sur la vue",
+   "precision": "Représenté à bain d'huile : deux paquets de disques l'un dans l'autre, serrés par la pression d'huile. K1, dehors, entraîne l'arbre plein ; K2, dedans, l'arbre creux. Un seul est serré à la fois, sauf pendant le passage. Autre conception, à sec : deux disques garnis et deux butées, sans huile, pour les couples plus faibles ; voir la vue Double embrayage à sec. Tambour ouvert d'un quart sur la vue",
    "qte": "1 ensemble : 2 embrayages concentriques",
    "position": "Entre le volant bimasse et la boîte ; K1 entoure K2",
    "conseil": "Broutement au démarrage, patinage, à-coups en manœuvre : lire les températures et les valeurs d'adaptation avant de déposer, contrôler l'huile et le volant. Pose : outillage propre au modèle (extracteur, appui, gabarit de mesure). Régler le jeu de K1 et de K2 à la cote du constructeur, par cales ou anneaux d'arrêt ; anneau d'arrêt neuf. À sec : respecter les repères d'équilibrage, ne jamais tirer la boîte avec les vis. Ensuite, réglage de base à l'outil de diagnostic puis apprentissage sur route : sans lui, l'embrayage neuf broute.",

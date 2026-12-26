@@ -1388,7 +1388,7 @@
     "Crayon à conductivité, qui estime la teneur en eau",
     "Réfractomètre pour liquide de frein"
    ],
-   "precision": "Le liquide de frein absorbe l'humidité, ce qui abaisse son point d'ébullition : à chaud, la vapeur se comprime et la pédale s'enfonce. Le testeur à ébullition chauffe le liquide et affiche sa température d'ébullition réelle. Le crayon mesure la conductivité et estime l'eau contenue : vert, orange, rouge. Repères d'atelier : remplacer au-delà de 3 % d'eau, ou si le point d'ébullition mesuré est trop bas : sous 150 °C, c'est obligatoire ; sous 180 °C, le remplacement est conseillé par prudence. Minimum de la norme pour un DOT 4 chargé d'humidité : 155 °C",
+   "precision": "Le liquide de frein absorbe l'humidité, ce qui abaisse son point d'ébullition : à chaud, la vapeur se comprime et la pédale s'enfonce. Le testeur à ébullition chauffe le liquide et affiche sa température d'ébullition réelle. Le crayon mesure la conductivité et estime l'eau contenue : vert, orange, rouge. Repères d'atelier : remplacer au-delà de 3 % d'eau, ou si le point d'ébullition mesuré est trop bas : sous 150 °C, c'est obligatoire ; sous 180 °C, le remplacer aussi, par prudence. Minimum de la norme pour un DOT 4 chargé d'humidité : 155 °C",
    "qte": "1 par atelier",
    "position": "Dans le bocal de liquide de frein",
    "conseil": "Choisir la norme du liquide (DOT 3, DOT 4, DOT 5.1) avant la mesure. Le crayon donne une indication ; le testeur à ébullition tranche. Le bocal est loin des roues, où le liquide chauffe et vieillit le plus : une bonne mesure ne dispense pas de l'intervalle de remplacement du constructeur. Essuyer la sonde après chaque essai, ne jamais y laisser d'huile. Pointes oxydées ou étalonnage impossible : à remplacer.",
