@@ -175,7 +175,7 @@
    "precision": "Boîtier métallique étanche, carte électronique, deux connecteurs à levier ; modèle représenté : calculateur à deux connecteurs, vissé sur un support",
    "qte": "1",
    "position": "Compartiment moteur, près de la batterie ou du tablier selon le véhicule ; moteurs thermiques, hybrides compris",
-   "conseil": "Échange : neuf à programmer avec l'outil du constructeur ; en échange standard, à coder au véhicule ; ou réparation de la pièce du client. Sans codage, l'antidémarrage bloque le démarrage ; certaines procédures demandent le code confidentiel du véhicule, le report du codage et des adaptations de l'ancien boîtier, et une batterie à 12 V au moins. Avant de condamner la pièce : alimentations, masses, fusibles, faisceau, traces d'eau. Symptômes : mode dégradé, calages, démarrage impossible, voyant moteur. Dépose : borne négative débranchée, puis connecteurs, puis boîtier.",
+   "conseil": "Échange : neuf à programmer avec l'outil du constructeur ; en échange standard, à coder au véhicule ; ou réparation de la pièce du client. Sans codage, l'antidémarrage bloque le démarrage ; certaines procédures demandent le code confidentiel du véhicule, le report du codage et des adaptations de l'ancien boîtier, et une tension de bord stable pendant toute l'opération : brancher une alimentation stabilisée plutôt qu'un simple chargeur, car une chute de tension peut interrompre la programmation et laisser le boîtier inutilisable. Avant de condamner la pièce : alimentations, masses, fusibles, faisceau, traces d'eau. Symptômes : mode dégradé, calages, démarrage impossible, voyant moteur. Dépose : borne négative débranchée, puis connecteurs, puis boîtier.",
    "associees": [
     "support_calculateur",
     "connecteurs",
@@ -321,7 +321,7 @@
    "precision": "Véhicule électrique seulement : remplace le calculateur moteur. Lit la pédale d'accélérateur et le contacteur de frein, dialogue avec la gestion de batterie, demande le couple à l'onduleur, pilote le refroidissement et limite la puissance en cas de défaut. Modèle représenté : calculateur séparé, basse tension",
    "qte": "1",
    "position": "Compartiment avant (emplacement variable) ; absent des véhicules essence et diesel",
-   "conseil": "Échange : pièce neuve du réseau constructeur ; échange standard et réparation à vérifier dans la documentation du constructeur. Logiciel à charger avec l'outil du constructeur : procédure exacte à vérifier dans la documentation du constructeur. Préparer l'opération avec l'assistance du constructeur : une unité neuve rechargée sans préparation peut être détruite.",
+   "conseil": "Échange : pièce neuve du réseau constructeur ; échange standard et réparation à vérifier dans la documentation du constructeur. Logiciel à charger avec l'outil du constructeur, sous alimentation stabilisée : une chute de tension pendant le chargement peut laisser le boîtier inutilisable. Préparer l'opération avec l'assistance du constructeur : une unité neuve rechargée sans préparation peut être détruite.",
    "associees": [
     "connecteurs",
     "faisceau"
@@ -420,7 +420,7 @@
    "precision": "Commande les passages et les embrayages ; modèle représenté : calculateur séparé à un connecteur. Sur beaucoup de boîtes, il est intégré au bloc hydraulique (mécatronique), dans la boîte",
    "qte": "1 (boîte automatique seulement)",
    "position": "Compartiment moteur ou dans la boîte ; véhicules à boîte automatique ou robotisée, absent des véhicules électriques à réducteur",
-   "conseil": "Échange : neuf, reconditionné (garantie de 12 à 24 mois le plus souvent) ou réparation de la pièce du client. La pièce arrive programmée au numéro de châssis ou vierge, donc à programmer. Après pose : reporter le codage, lancer les réglages de base, puis faire l'essai routier d'apprentissage des embrayages ; l'adaptation est obligatoire dans tous les cas. Si la mécatronique est déposée : huile préconisée par le constructeur et filtre neuf.",
+   "conseil": "Échange : neuf, reconditionné ou réparation de la pièce du client. La pièce arrive programmée au numéro de châssis ou vierge, donc à programmer. Après pose : reporter le codage, lancer les réglages de base, puis faire l'essai routier d'apprentissage des embrayages ; sur une boîte à double embrayage, le réglage de base réapprend les embrayages et les actionneurs ; sans lui, les passages et le décollage restent mal ajustés. Si la mécatronique est déposée : huile préconisée par le constructeur et filtre neuf.",
    "associees": [
     "connecteurs",
     "faisceau"
@@ -470,7 +470,7 @@
    "precision": "Diesel seulement. Alimente les bougies de préchauffage sur ordre du calculateur moteur ; courant fort au début du préchauffage, qui baisse quand les bougies chauffent. Modèle représenté : boîtier électronique à semelle aluminium, une sortie par bougie",
    "qte": "1 (diesel)",
    "position": "Compartiment moteur, près du tablier ou du moteur",
-   "conseil": "Contrôle : lire les défauts, puis mesurer la tension à chaque sortie. Sortie sans tension : boîtier en cause ; sortie correcte et bougie froide : bougie en cause. Aucune bougie ne chauffe : suspecter le boîtier. Codage : sur certains moteurs seulement, des données du calculateur moteur sont à recopier dans le boîtier neuf ; une pièce réparée évite cette étape. Dépose : borne négative débranchée, connecteurs déverrouillés, deux vis. Voir aussi la vue Préchauffage.",
+   "conseil": "Contrôle : lire les défauts, puis mesurer la tension à chaque sortie. Sortie sans tension : boîtier en cause ; sortie correcte et bougie froide : bougie en cause. Aucune bougie ne chauffe : suspecter le boîtier. Sur un boîtier électronique à bougies basse tension, la pleine tension ne dure qu'un instant, puis la tension est réduite : une valeur inférieure à celle de la batterie est alors normale. Ne jamais brancher ces bougies directement sur la batterie : seules les bougies de 11 à 12 V le supportent. Codage : sur certains moteurs seulement, des données du calculateur moteur sont à recopier dans le boîtier neuf ; une pièce réparée évite cette étape. Dépose : borne négative débranchée, connecteurs déverrouillés, deux vis. Voir aussi la vue Préchauffage.",
    "associees": [
     "connecteurs",
     "faisceau",
@@ -526,7 +526,7 @@
    "precision": "Distribue l'alimentation de la batterie vers les calculateurs et les organes, par fusibles et relais ; modèle représenté : boîte à platine fixe, deux connecteurs, borne d'alimentation à goujon",
    "qte": "1 (parfois 2)",
    "position": "Compartiment moteur, souvent près de la batterie ; toutes motorisations (sur un véhicule électrique, réseau 12 V seulement)",
-   "conseil": "Deux conceptions : boîte passive (fusibles et relais seulement) ou boîtier de servitude moteur avec électronique ; s'il faut remplacer ce dernier, une reprogrammation est nécessaire. Réparation de la pièce du client : à vérifier dans la documentation du constructeur. Contrôler les connecteurs entre la boîte et le calculateur, et l'absence d'eau.",
+   "conseil": "Deux conceptions : boîte passive (fusibles et relais seulement) ou boîtier de servitude moteur avec électronique ; s'il faut remplacer ce dernier, une reprogrammation est nécessaire. Contrôler les connecteurs entre la boîte et le calculateur, et l'absence d'eau.",
    "associees": [
     "fusibles_moteur",
     "relais_moteur",
@@ -686,7 +686,7 @@
    "precision": "Cosse à collier côté batterie, cosse à œil côté boîte ; modèle représenté : câble unique",
    "qte": "1",
    "position": "Entre la borne positive de la batterie et la boîte à fusibles",
-   "conseil": "Débrancher d'abord la borne négative. Serrer les cosses au couple du constructeur. Cosse oxydée, gaine fondue ou câble qui chauffe : remplacer le câble complet, sans épissure.",
+   "conseil": "Débrancher d'abord la borne négative. Serrer les cosses au couple du constructeur. Une cosse desserrée par les vibrations ou de l'eau entrée sous la gaine crée une résistance : la tension chute en aval et donne de faux diagnostics. Cosse oxydée, gaine fondue ou câble qui chauffe : remplacer le câble complet, sans épissure.",
    "associees": [
     "boite_fusibles_moteur"
    ],
@@ -790,7 +790,7 @@
    "precision": "Gaine annelée, dérivations rubanées, agrafes à sapin ; modèle représenté : partie du faisceau qui relie les calculateurs à la cloison",
    "qte": "1",
    "position": "Le long des calculateurs, jusqu'à la traversée de cloison",
-   "conseil": "Contrôler le faisceau et les masses avant de condamner un calculateur. Si la réparation n'atteint pas la qualité d'origine, remplacer le faisceau. Ne pas réparer les câbles haute tension ni les connecteurs d'airbag. Travailler circuit hors tension.",
+   "conseil": "Contrôler le faisceau et les masses avant de condamner un calculateur. Masse : mesurer la chute de tension sous charge ; un équipementier donne 0,2 V au plus entre la borne négative de la batterie et la caisse ou le bloc moteur. Si la réparation n'atteint pas la qualité d'origine, remplacer le faisceau. Ne pas réparer les câbles haute tension ni les connecteurs d'airbag. Travailler circuit hors tension.",
    "associees": [
     "connecteurs"
    ],

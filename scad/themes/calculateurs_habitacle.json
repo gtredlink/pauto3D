@@ -176,7 +176,7 @@
    "precision": "Centralise les informations des capteurs et des calculateurs et pilote éclairage, essuie-glaces, vitres, verrouillage et codage antidémarrage ; modèle représenté : boîtier à quatre connecteurs, carte unique",
    "qte": "1",
    "position": "Le plus souvent sous la planche de bord côté conducteur, parfois derrière la colonne, au-dessus de la boîte à gants ou sous la moquette avant",
-   "conseil": "Échange : neuf à programmer ; échange standard (reconditionné contre l'ancien) ; réparation de la pièce du client, avec une garantie de 6 à 12 mois le plus souvent. Codage nécessaire dans la plupart des cas : numéro de châssis, clés, options ; sur une pièce d'occasion, il faut d'abord effacer les données d'origine. Initialiser ensuite les vitres et, selon le véhicule, l'angle de braquage. Avant de conclure : fusibles, connexions, batterie, traces d'eau (joint de pare-brise). Dépose : batterie débranchée, 15 minutes d'attente, connecteurs repérés, protection contre l'électricité statique.",
+   "conseil": "Échange : neuf à programmer ; échange standard (reconditionné contre l'ancien) ; réparation de la pièce du client. Codage nécessaire dans la plupart des cas : numéro de châssis, clés, options ; sur une pièce d'occasion, il faut d'abord effacer les données d'origine. Initialiser ensuite les vitres et, selon le véhicule, l'angle de braquage. Avant de conclure : fusibles, connexions, batterie, traces d'eau (joint de pare-brise). Dépose : batterie débranchée après le délai d'attente donné par le constructeur, connecteurs repérés, protection contre l'électricité statique.",
    "associees": [
     "passerelle",
     "antenne_antidemarrage",
@@ -279,7 +279,7 @@
    "precision": "Relie entre eux les réseaux du véhicule et la prise de diagnostic ; modèle représenté : boîtier séparé à un connecteur. La fonction est intégrée au boîtier de servitude sur certains véhicules",
    "qte": "1",
    "position": "Sous la planche de bord, sur le tablier ou dans un support de calculateurs",
-   "conseil": "Échange : codage ou programmation obligatoire après la pose ; la liste des calculateurs présents y est enregistrée, la relever avant la dépose. Échange standard et réparation : à vérifier dans la documentation du constructeur. Les véhicules récents peuvent exiger l'authentification de l'outil de diagnostic, et celle de l'atelier pour les opérations qui modifient le véhicule.",
+   "conseil": "Échange : codage ou programmation obligatoire après la pose ; la liste des calculateurs présents y est enregistrée, la relever avant la dépose. Sur les véhicules récents, une passerelle de sécurité filtre l'accès : l'outil de diagnostic doit s'authentifier. Pour les opérations liées à l'antivol (clés, calculateurs associés), l'atelier et ses techniciens doivent être agréés, en France depuis le 1er novembre 2024.",
    "associees": [
     "boitier_servitude",
     "prise_diagnostic"
@@ -467,9 +467,9 @@
     "Pile"
    ],
    "precision": "Trois fonctions dans une pièce : lame taillée, puce d'antidémarrage, télécommande radio ; modèle représenté : clé à lame fixe, badge mains libres en variante",
-   "qte": "2 à 8 clés mémorisées selon le véhicule",
+   "qte": "Nombre de clés mémorisées limité, variable selon le véhicule",
    "position": "Barillet de contact",
-   "conseil": "Une clé neuve demande trois opérations : tailler la lame, programmer la puce dans le véhicule, synchroniser la télécommande. La programmation passe par l'outil de diagnostic, souvent avec un code confidentiel ; certains véhicules récents n'acceptent que l'outil du constructeur. Présenter toutes les clés pendant la même séance : une clé absente peut être effacée. Batterie du véhicule bien chargée. La puce fonctionne sans la pile : une pile vide n'empêche pas le démarrage avec une clé à barillet. L'accès aux informations antivol peut exiger un agrément de l'atelier.",
+   "conseil": "Une clé neuve demande trois opérations : tailler la lame, programmer la puce dans le véhicule, synchroniser la télécommande. La programmation passe par l'outil de diagnostic, souvent avec un code confidentiel ; certains véhicules récents n'acceptent que l'outil du constructeur. Présenter toutes les clés pendant la même séance : une clé absente peut être effacée. Batterie du véhicule bien chargée. La puce fonctionne sans la pile : une pile vide n'empêche pas le démarrage avec une clé à barillet. En France, depuis le 1er novembre 2024, l'accès aux données et aux services antivol des constructeurs, comme la programmation des clés, est réservé aux ateliers et aux techniciens agréés.",
    "associees": [
     "antenne_antidemarrage",
     "recepteur"
@@ -764,7 +764,7 @@
    "precision": "Gaine principale posée sur la traverse, une dérivation par calculateur ; modèle représenté : partie utile à ces calculateurs",
    "qte": "1 par zone",
    "position": "Planche de bord et porte conducteur",
-   "conseil": "Un constructeur interdit les épissures dans les zones qui bougent, comme la porte : il faut alors remplacer le faisceau de porte.",
+   "conseil": "Règle de constructeur : pas d'épissure dans une zone en mouvement, comme le passage de porte, ni dans une traversée à passe-fil ; on remplace alors le faisceau de porte. Ailleurs, si la réparation n'atteint pas la qualité d'origine, on remplace aussi le faisceau.",
    "associees": [
     "connecteurs",
     "soufflet_porte"
@@ -815,7 +815,7 @@
    "precision": "Caoutchouc, une collerette côté caisse et une côté porte",
    "qte": "1 par porte",
    "position": "Entre le pied avant et le chant de porte",
-   "conseil": "Soufflet fendu ou déboîté : l'eau entre et les fils cassent à la pliure. Panne qui va et vient quand on ouvre la porte : regarder les fils dans le soufflet. Au remontage, emboîter les deux collerettes à fond.",
+   "conseil": "Soufflet fendu ou déboîté : l'eau entre et les fils cassent à la pliure. Panne qui va et vient quand on ouvre la porte : regarder les fils dans le soufflet. Fil cassé dans le soufflet : pas d'épissure à cet endroit, qui bouge à chaque ouverture ; on remplace le faisceau de porte ou on pose le faisceau de réparation prévu. Au remontage, emboîter les deux collerettes à fond.",
    "associees": [
     "faisceau",
     "module_porte"

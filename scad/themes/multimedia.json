@@ -290,7 +290,7 @@
    "precision": "Affiche vitesse, régime ou puissance, voyants et kilométrage ; modèle représenté : combiné à dalle numérique. Variante B : combiné à aiguilles",
    "qte": "1",
    "position": "Planche de bord, devant le conducteur",
-   "conseil": "Échange : neuf du réseau, à coder et à mettre au kilométrage du véhicule avec l'outil du constructeur ; un combiné neuf démarre à zéro. Relever le kilométrage avant la dépose et garder une trace écrite. Sur d'autres véhicules, le kilométrage est enregistré dans le calculateur de carrosserie. Réparation de la pièce du client : courante, elle conserve codage et kilométrage. Échange standard : à vérifier dans la documentation du constructeur. Certains constructeurs lient la pièce au véhicule : déblocage en ligne nécessaire.",
+   "conseil": "Échange : neuf du réseau, à coder et à mettre au kilométrage du véhicule avec l'outil du constructeur ; un combiné neuf démarre à zéro. Relever le kilométrage avant la dépose et garder une trace écrite. Sur d'autres véhicules, le kilométrage est enregistré dans le calculateur de carrosserie. Réparation de la pièce du client : courante, elle conserve codage et kilométrage. Le combiné fait souvent partie de l'antivol : sa programmation peut alors être réservée aux ateliers agréés pour les données de sécurité. Certains constructeurs lient la pièce au véhicule : déblocage en ligne nécessaire.",
    "associees": [
     "connecteurs",
     "ecran_tactile"
@@ -697,7 +697,7 @@
    "precision": "Gère radio, navigation, téléphone, son et caméras ; modèle représenté : boîtier séparé de l'écran, quatre connecteurs à l'arrière",
    "qte": "1",
    "position": "Planche de bord, sous l'écran, parfois dans la boîte à gants ou le coffre",
-   "conseil": "Échange : neuf à programmer ; la réparation de la carte (condensateurs, soudures) garde l'appairage d'origine, avec une garantie d'un an en général ; échange standard proposé par des réparateurs. Une pièce venue d'un autre véhicule peut se verrouiller dès qu'elle lit un numéro de châssis différent : il faut alors réinitialiser la protection et réactiver les codes d'activation avec l'assistance du constructeur. Avant de conclure : fusible, alimentation, masse, prise d'antenne, version du logiciel.",
+   "conseil": "Échange : neuf à programmer ; la réparation de la carte (condensateurs, soudures) garde l'appairage d'origine ; échange standard proposé par des réparateurs. Une pièce venue d'un autre véhicule peut se verrouiller dès qu'elle lit un numéro de châssis différent : il faut alors réinitialiser la protection et réactiver les codes d'activation avec l'assistance du constructeur. Avant de conclure : fusible, alimentation, masse, prise d'antenne, version du logiciel.",
    "associees": [
     "ecran_tactile",
     "antenne_toit",
@@ -825,7 +825,7 @@
    "precision": "Appelle les secours et transmet la position du véhicule après un choc ou à la demande ; obligatoire sur les nouveaux types de véhicules dans l'Union européenne depuis le 31 mars 2018. Modèle représenté : boîtier sous la traverse, batterie de secours remplaçable",
    "qte": "1",
    "position": "Sous la planche de bord ; emplacement variable",
-   "conseil": "Échange : pièce enregistrée au numéro de châssis chez certains constructeurs, donc non transférable d'un véhicule à l'autre ; configuration au diagnostic après la pose. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Échange : pièce enregistrée au numéro de châssis chez certains constructeurs, donc non transférable d'un véhicule à l'autre ; configuration au diagnostic après la pose. Le système surveille son propre état : un voyant ou un message avertit les occupants quand l'appel d'urgence est en panne ; lire alors les défauts.",
    "associees": [
     "antenne_toit",
     "microphone",
@@ -914,7 +914,7 @@
    "precision": "Un seul boîtier pour plusieurs réseaux : pastille céramique pour la position par satellite, circuits pour le téléphone et la radio ; modèle représenté : antenne en aileron à trois prises, dessinée une fois et demie plus grande que les autres pièces. Variante B : antenne fouet",
    "qte": "1",
    "position": "Pavillon, à l'arrière",
-   "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Serrage : ordre de grandeur 10 N·m, sans dépasser 13 N·m ; la valeur du constructeur fait foi. Contrôler l'écrasement du joint après serrage. Mauvaise réception ou position perdue : contrôler d'abord les prises sous le pavillon et la masse.",
+   "conseil": "L'écrou se desserre par l'intérieur, sous le pavillon. Tôle propre et plane ; contact de masse à nu sous l'écrou. Serrage : de 6,5 à 10 N·m selon le fabricant de l'antenne, jamais plus de 13 N·m ; la valeur du constructeur fait foi. Contrôler l'écrasement du joint après serrage. Mauvaise réception ou position perdue : contrôler d'abord les prises sous le pavillon et la masse.",
    "associees": [
     "boitier_telematique",
     "calculateur_multimedia",
@@ -1031,10 +1031,10 @@
     "Coaxial (deux voies en un)",
     "Caisson de graves"
    ],
-   "precision": "De 89 mm (3,5 pouces) à 165 mm (6,5 pouces), ovales jusqu'à 6 × 9 pouces ; modèle représenté : grave-médium de 165 mm dans la porte et aigu séparé",
+   "precision": "Diamètre donné en pouces (1 pouce = 25,4 mm : 3,5 pouces = 89 mm, 6,5 pouces = 165 mm), formes rondes ou ovales ; modèle représenté : grave-médium de 165 mm dans la porte et aigu séparé",
    "qte": "4 à 12 selon l'équipement",
    "position": "Portes, montants ou planche de bord, plage arrière",
-   "conseil": "Mesurer la profondeur disponible avant de commander : un aimant plus gros peut gêner la vitre ou le mécanisme ; l'entraxe des vis varie, d'où des entretoises. Codage : à vérifier dans la documentation du constructeur. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Mesurer la profondeur disponible avant de commander : un aimant plus gros peut gêner la vitre ou le mécanisme ; l'entraxe des vis varie, d'où des entretoises.",
    "associees": [
     "calculateur_multimedia",
     "connecteurs"
@@ -1260,7 +1260,7 @@
    "precision": "Capte la voix pour le téléphone, la commande vocale et l'appel d'urgence ; modèle représenté : microphone clipsé dans la platine de pavillon",
    "qte": "1 ou 2",
    "position": "Platine de pavillon, près du rétroviseur intérieur",
-   "conseil": "Dépose : ouvrir le cache de la platine, retirer la vis, laisser descendre la platine sur ses câbles, déclipser le microphone, débrancher. Sur certains véhicules, il ne se vend qu'avec la platine complète. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Dépose : ouvrir le cache de la platine, retirer la vis, laisser descendre la platine sur ses câbles, déclipser le microphone, débrancher. Sur certains véhicules, il ne se vend qu'avec la platine complète. Il sert aussi à l'appel d'urgence : vérifier après la pose que le système ne signale pas de défaut.",
    "associees": [
     "boitier_telematique",
     "calculateur_multimedia"
@@ -1327,7 +1327,7 @@
    "precision": "Recharge et transmission de données vers le multimédia ; modèle représenté : module à une prise de type A et une de type C",
    "qte": "1 à 4",
    "position": "Console centrale, accoudoir, places arrière",
-   "conseil": "Prise muette : essayer plusieurs câbles, puis contrôler le connecteur sous la console avant de remplacer le module. Dépose par-dessous ou en dégageant les agrafes. Codage éventuel : à vérifier dans la documentation du constructeur. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Prise muette : essayer plusieurs câbles, puis contrôler le connecteur sous la console avant de remplacer le module. Dépose par-dessous ou en dégageant les agrafes.",
    "associees": [
     "calculateur_multimedia",
     "connecteurs"
@@ -1384,7 +1384,7 @@
    "precision": "Caméra grand angle étanche, inclinée vers le sol ; modèle représenté : caméra vissée sur le hayon, au-dessus de la plaque, dessinée deux fois plus grande que les autres pièces",
    "qte": "1",
    "position": "Hayon, poignée ou bandeau de plaque",
-   "conseil": "Image absente : lire les défauts, vérifier la version du logiciel, puis les broches desserrées ou tordues dans les connecteurs de la caméra et du hayon. Après dépose, remplacement ou réparation du hayon : vérifier les lignes de guidage ; si elles sont décalées, calibrer avec l'outil de diagnostic. Calibrage obligatoire sur certains véhicules à vision périphérique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "Image absente : lire les défauts, vérifier la version du logiciel, puis les broches desserrées ou tordues dans les connecteurs de la caméra et du hayon. Après dépose, remplacement ou réparation du hayon : vérifier les lignes de guidage ; si elles sont décalées, calibrer avec l'outil de diagnostic. Calibrage obligatoire sur certains véhicules à vision périphérique.",
    "associees": [
     "ecran_tactile",
     "calculateur_multimedia",
@@ -1599,7 +1599,7 @@
    "precision": "Paires pour le son et les données, câbles coaxiaux pour les antennes et la caméra ; modèle représenté : tracé simplifié",
    "qte": "1 faisceau par zone",
    "position": "Traverse de planche, montant, pavillon, hayon et portes",
-   "conseil": "Un constructeur interdit les épissures dans les zones qui bougent (porte, hayon, siège) : remplacer le faisceau.",
+   "conseil": "Règle de constructeur : pas d'épissure dans une zone en mouvement (porte, hayon, siège) ; on remplace le faisceau. Un câble coaxial ne se répare pas : on remplace le cordon.",
    "associees": [
     "connecteurs"
    ],

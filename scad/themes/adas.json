@@ -195,7 +195,7 @@
    "precision": "Mesure la distance et la vitesse de ce qui précède : régulateur adaptatif, freinage d'urgence ; modèle représenté : radar central sur support, trois vis de réglage",
    "qte": "1",
    "position": "Derrière le pare-chocs ou la calandre, dans l'axe",
-   "conseil": "CALIBRAGE : obligatoire en règle générale après remplacement du radar ; souvent demandé aussi après sa dépose, celle du support, du pare-chocs ou de la calandre, et après un choc ou une réparation de structure. Méthode : réglage statique en atelier face à un réflecteur, suivi sur beaucoup de véhicules d'un roulage. Pare-chocs : la limite dépend du constructeur. Chez les plus stricts, 150 µm de peinture au plus devant le radar, ni mastic ni réparation plastique à moins de 25 cm ; d'autres admettent jusqu'à 300 µm. Aucun autocollant métallique. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : obligatoire en règle générale après remplacement du radar ; souvent demandé aussi après sa dépose, celle du support, du pare-chocs ou de la calandre, et après un choc ou une réparation de structure. Méthode : réglage statique en atelier face à un réflecteur, suivi sur beaucoup de véhicules d'un roulage. Pare-chocs : la limite dépend du constructeur. Exemples publiés : chez un constructeur, 150 µm de peinture au plus devant le radar, ni mastic ni réparation plastique à moins de 25 cm ; chez un autre, 300 µm au plus et aucune réparation dans la zone du radar. Aucun autocollant dans le champ du radar. Signes de panne : régulateur adaptatif ou freinage d'urgence coupés, défaut de calibrage en mémoire, distances incohérentes. Contrôle : lire les défauts et les valeurs mesurées au diagnostic pour distinguer panne électrique, défaut de communication et mauvais alignement, avant de remplacer le radar.",
    "associees": [
     "radar_angle",
     "calculateur_adas",
@@ -283,7 +283,7 @@
    "precision": "Lit marquages, panneaux, véhicules et piétons : maintien de voie, freinage d'urgence, feux de route automatiques ; modèle représenté : caméra à un objectif, montée sur tourillons",
    "qte": "1",
    "position": "Haut du pare-brise, derrière le rétroviseur intérieur",
-   "conseil": "CALIBRAGE : après remplacement de la caméra ou du pare-brise, après sa dépose, et souvent après un réglage de géométrie ou un changement de hauteur de caisse. Statique (mire devant le véhicule), dynamique (roulage sur route bien marquée, sans pluie ni neige, à la vitesse et pendant la durée demandées par l'outil) ou les deux : le constructeur impose la méthode, elles ne se remplacent pas. Conditions : pneus à la bonne pression, caisse à hauteur, direction droite, pare-brise propre. La durée varie beaucoup selon le véhicule et la méthode. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : après remplacement de la caméra ou du pare-brise, après sa dépose, et souvent après un réglage de géométrie ou un changement de hauteur de caisse. Statique (mire devant le véhicule), dynamique (roulage sur route bien marquée, sans pluie ni neige, à la vitesse et pendant la durée demandées par l'outil) ou les deux : le constructeur impose la méthode, elles ne se remplacent pas. Conditions : pneus à la bonne pression, caisse à hauteur, direction droite, pare-brise propre. Durée, ordre de grandeur : de 15 minutes à plus d'une heure ; un roulage de calibrage dure souvent de 5 à 30 minutes. Sans calibrage, la caméra garde son ancien repère : les aides peuvent alerter à tort ou ne pas agir.",
    "associees": [
     "pare_brise",
     "calculateur_adas",
@@ -398,7 +398,7 @@
    "precision": "Surveille les côtés et l'arrière : angle mort, changement de voie, sortie de stationnement ; modèle représenté : quatre radars, deux à l'avant et deux à l'arrière",
    "qte": "2 (arrière) ou 4",
    "position": "Derrière les angles des pare-chocs",
-   "conseil": "CALIBRAGE : variable. Certains constructeurs l'imposent après dépose ou remplacement ; d'autres demandent seulement un contrôle de fonctionnement. Méthode : cible placée d'après des repères de caisse reportés au sol, puis outil de diagnostic. Mêmes règles de peinture que le radar avant. Un autocollant métallique à l'intérieur du pare-chocs peut faire échouer le calibrage. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : variable. Certains constructeurs l'imposent après dépose ou remplacement ; d'autres demandent seulement un contrôle de fonctionnement. Méthode : cible placée d'après des repères de caisse reportés au sol, puis outil de diagnostic. Mêmes règles de peinture que le radar avant. Un autocollant dans le champ du radar, même à l'intérieur du pare-chocs, peut faire échouer le calibrage. Avant de remplacer un radar, lire les défauts et vérifier que rien ne masque son champ.",
    "associees": [
     "radar_avant",
     "calculateur_adas",
@@ -666,7 +666,7 @@
    "precision": "Mesure les obstacles proches ; modèle représenté : quatre capteurs à l'avant, quatre à l'arrière. Détail du montage : vue Capteurs du véhicule",
    "qte": "4 à 12",
    "position": "Pare-chocs, parfois bas d'aile",
-   "conseil": "CALIBRAGE : le plus souvent inutile. La plupart des constructeurs demandent seulement un essai du système avec des objets placés devant les capteurs ; quelques-uns imposent un calibrage ou un apprentissage au diagnostic. À prévoir après dépose du pare-chocs, d'un capteur ou après un choc. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : le plus souvent inutile. La plupart des constructeurs demandent seulement un essai du système avec des objets placés devant les capteurs ; quelques-uns imposent un calibrage ou un apprentissage au diagnostic. À prévoir après dépose du pare-chocs, d'un capteur ou après un choc. Peinture : couche fine sur la membrane ; trop épaisse, elle est prise pour un obstacle et le capteur se met en défaut.",
    "associees": [
     "calculateur_adas",
     "camera_peripherique"
@@ -733,7 +733,7 @@
    "precision": "Quatre images grand angle assemblées en une vue de dessus ; modèle représenté : calandre, deux rétroviseurs, arrière",
    "qte": "4",
    "position": "Calandre, sous les rétroviseurs extérieurs, hayon",
-   "conseil": "CALIBRAGE : nécessaire après remplacement d'une caméra, ou dépose de la pièce qui la porte (calandre, rétroviseur, porte, pare-chocs), et après remplacement du calculateur. Méthode : en général statique, grands tapis à motifs posés à plat autour du véhicule ; parfois roulage lent. Avant de commander un rétroviseur, vérifier s'il contient une caméra. Échange standard et réparation : à vérifier dans la documentation du constructeur.",
+   "conseil": "CALIBRAGE : nécessaire après remplacement d'une caméra, ou dépose de la pièce qui la porte (calandre, rétroviseur, porte, pare-chocs), et après remplacement du calculateur. Méthode : en général statique, grands tapis à motifs posés à plat autour du véhicule ; parfois roulage lent. Avant de commander un rétroviseur, vérifier s'il contient une caméra. Un défaut de calibrage en mémoire demande aussi de refaire le calibrage.",
    "associees": [
     "calculateur_adas",
     "materiel_calibrage",

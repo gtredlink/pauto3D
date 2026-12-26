@@ -904,7 +904,7 @@
     "Géométrie variable à commande électrique",
     "Géométrie fixe à soupape de décharge (petits diesels)"
    ],
-   "precision": "Des ailettes pivotantes règlent la section de passage devant la roue de turbine : resserrées à bas régime, ouvertes à haut régime. Ni soupape de décharge ni clapet de recirculation. Ordre de grandeur : gaz jusqu'à 800 à 850 °C. Modèle représenté : 11 ailettes, position de repos (ouvertes)",
+   "precision": "Des ailettes pivotantes règlent la section de passage devant la roue de turbine : resserrées à bas régime, ouvertes à haut régime. Ni soupape de décharge ni clapet de recirculation. Ordre de grandeur : gaz jusqu'à 800 à 870 °C. Modèle représenté : 11 ailettes, position de repos (ouvertes)",
    "qte": "1",
    "position": "Arrière du moteur (côté tablier), sur le collecteur d'échappement",
    "conseil": "Trouver la cause de la casse avant de remonter un turbo : graissage, corps étranger, filtre à particules colmaté. Trajets courts et suie grippent les ailettes. Vidange et filtre neufs, conduites neuves, échangeur propre.",

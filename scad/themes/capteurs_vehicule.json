@@ -552,7 +552,7 @@
    "num": 13,
    "libelle": "Capteur radar (aide à la conduite)",
    "vendable": true,
-   "canal": "Réservé : réseau constructeur, calibrage obligatoire après remplacement, dépose du radar ou du pare-chocs",
+   "canal": "Réservé : réseau constructeur, calibrage après remplacement, souvent aussi après dépose du radar ou du pare-chocs",
    "sous_familles": [
     "Radar avant longue portée (régulateur adaptatif, freinage d'urgence)",
     "Radars d'angle (angle mort, trafic transversal)",
@@ -561,7 +561,7 @@
    "precision": "Radar à ondes millimétriques fixé par un support réglable derrière le pare-chocs ou le logo ; modèle représenté : radar avant central sur la poutre de pare-chocs",
    "qte": "1 (avant), plus 2 à 4 radars d'angle selon équipement",
    "position": "Derrière le pare-chocs avant, au centre",
-   "conseil": "Symptômes : régulateur adaptatif ou freinage d'urgence indisponibles, message « capteur obstrué ». Contrôle : codes défaut, propreté et dégâts de la zone du pare-chocs devant le radar. Calibrage obligatoire (statique sur cible ou dynamique sur route selon constructeur) après remplacement du radar, de son support, du pare-chocs, ou un choc ; peinture et réparation de la zone devant le radar selon le constructeur : certains interdisent de la repeindre, d'autres limitent l'épaisseur de peinture et interdisent mastic et réparation du plastique.",
+   "conseil": "Symptômes : régulateur adaptatif ou freinage d'urgence indisponibles, message « capteur obstrué ». Contrôle : codes défaut, propreté et dégâts de la zone du pare-chocs devant le radar. Calibrage (statique sur cible ou dynamique sur route selon le constructeur) : obligatoire en règle générale après remplacement du radar ; souvent demandé après sa dépose, celle du support ou du pare-chocs, et après un choc ; peinture et réparation de la zone devant le radar selon le constructeur : certains interdisent de la repeindre, d'autres limitent l'épaisseur de peinture et interdisent mastic et réparation du plastique.",
    "associees": [
     "camera",
     "capteurs_stationnement"

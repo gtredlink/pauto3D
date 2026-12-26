@@ -1230,7 +1230,7 @@
    "precision": "Forte section, propre au véhicule : le démarreur appelle plusieurs centaines d'ampères, cosses à œillet M6 à M10. Le câble de charge part du convertisseur, et non plus d'un alternateur",
    "qte": "3 (1 de chaque)",
    "position": "Batterie 12 V, convertisseur, démarreur, caisse",
-   "conseil": "Contrôler la chute de tension au démarrage (moins de 0,5 V sur le câble positif, 0,3 V au plus côté masse) ; remplacer tout câble oxydé ou à gaine fendue. Ne jamais relier une masse 12 V et une masse 48 V sur la même vis.",
+   "conseil": "Contrôler la chute de tension au démarrage (environ 0,3 V au plus sur le câble positif et 0,2 V au plus côté masse, soit 0,5 V en tout) ; remplacer tout câble oxydé ou à gaine fendue. Ne jamais relier une masse 12 V et une masse 48 V sur la même vis.",
    "associees": [
     "batterie",
     "dcdc",
@@ -1301,12 +1301,12 @@
     "Démarreur à réducteur",
     "Démarreur renforcé Start & Stop"
    ],
-   "precision": "12 V ; le plus souvent 1,2 à 2 kW en voiture particulière, un peu moins sur les petits moteurs. Souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur. Certains modèles n'en ont pas",
+   "precision": "12 V ; le plus souvent 1,2 à 2 kW en voiture particulière, un peu moins sur les petits moteurs. Souvent conservé pour le premier démarrage et le grand froid : par très grand froid, la batterie 48 V ne fournit plus assez d'énergie, et le couple demandé peut faire glisser la courroie. Les relances à chaud passent par l'alterno-démarreur. Certains modèles n'en ont pas",
    "qte": "1, selon modèle",
    "position": "Carter d'embrayage, arrière moteur",
    "selon": {
     "hybride": {
-     "precision": "Propre à l'hybride léger 48 V : les hybrides à train épicycloïdal n'ont pas de démarreur. 12 V, le plus souvent 1,2 à 2 kW, souvent conservé pour le premier démarrage et le grand froid : le couple demandé à froid ferait glisser la courroie. Les relances à chaud passent par l'alterno-démarreur"
+     "precision": "Propre à l'hybride léger 48 V : les hybrides à train épicycloïdal n'ont pas de démarreur. 12 V, le plus souvent 1,2 à 2 kW, souvent conservé pour le premier démarrage et le grand froid : par très grand froid, la batterie 48 V ne fournit plus assez d'énergie, et le couple demandé peut faire glisser la courroie. Les relances à chaud passent par l'alterno-démarreur"
     }
    },
    "conseil": "Si le moteur démarre à froid mais ne se relance pas à chaud, chercher côté 48 V, courroie et tendeur. S'il ne démarre qu'à chaud, contrôler la batterie 12 V, ses câbles et le démarreur. Contrôler la couronne de volant.",

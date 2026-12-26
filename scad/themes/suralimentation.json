@@ -885,7 +885,7 @@
     "Mono-entrée à wastegate électrique",
     "Double entrée (twin-scroll)"
    ],
-   "precision": "Ordres de grandeur courants : gaz jusqu'à 950 à 1 050 °C, pression absolue 1,8 à 2,8 bar, plus de 200 000 tr/min ; valeurs exactes selon le constructeur. Modèle représenté : mono-entrée, wastegate pneumatique",
+   "precision": "Ordres de grandeur courants : gaz jusqu'à 950 à 1 050 °C, plus de 200 000 tr/min ; pression de suralimentation et valeurs exactes selon le constructeur. Modèle représenté : mono-entrée, wastegate pneumatique",
    "qte": "1",
    "position": "Arrière du moteur, sur le collecteur d'échappement",
    "conseil": "Trouver la cause de la casse avant de remonter un turbo : manque d'huile, corps étranger, contre-pression à l'échappement. Vidange et filtre neufs, conduites et échangeur propres.",

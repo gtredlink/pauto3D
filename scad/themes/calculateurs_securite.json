@@ -159,7 +159,7 @@
    "precision": "Analyse les capteurs de choc, d'occupation et de vitesse, puis déclenche airbags et prétensionneurs ; garde une réserve d'énergie par condensateurs. Modèle représenté : boîtier aluminium à deux connecteurs",
    "qte": "1",
    "position": "Au centre du véhicule, sur le tunnel, sous la console",
-   "conseil": "Échange : pièce neuve du constructeur, à initialiser au diagnostic après la pose. Ne jamais monter un calculateur venant d'un autre véhicule. Après un déclenchement, la règle varie : remplacement obligatoire chez certains constructeurs, remplacement seulement si un défaut interne ou un choc enregistré ne s'efface pas chez d'autres. Remplacer aussi si le boîtier est abîmé ou le tunnel déformé autour. Sensible aux chutes ; fixations neuves au couple prescrit ; boîtier plaqué sur la tôle. Échange standard : à vérifier dans la documentation du constructeur. Réparation : exclue par un constructeur, qui fait remplacer toute pièce de retenue en défaut.",
+   "conseil": "Échange : pièce neuve du constructeur, à initialiser au diagnostic après la pose. Ne jamais monter un calculateur venant d'un autre véhicule. Après un déclenchement, la règle varie : remplacement obligatoire chez certains constructeurs, remplacement seulement si un défaut interne ou un choc enregistré ne s'efface pas chez d'autres. Remplacer aussi si le boîtier est abîmé ou le tunnel déformé autour. Sensible aux chutes ; fixations neuves au couple prescrit ; boîtier plaqué sur la tôle. Réparation : une pièce de retenue ne se répare pas et ne se modifie pas, on la remplace par une pièce neuve. Contrôle après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "capteur_choc",
     "faisceau_airbag",
@@ -268,7 +268,7 @@
    "precision": "Accéléromètre miniature dans un boîtier étanche, connecteur jaune à deux voies ; modèle représenté : deux capteurs frontaux sur les longerons, deux latéraux au bas des pieds milieu",
    "qte": "2 à 6 selon le véhicule",
    "position": "Avant du véhicule et côtés ; les capteurs de pression sont dans les portes",
-   "conseil": "Après un choc, remplacer les capteurs situés dans la zone déformée, et ceux du côté touché après un déclenchement latéral, même sans dommage visible si le constructeur le demande. Vis de fixation neuves. Remplacer aussi un capteur dont le point de fixation est déformé. Pièce neuve seulement. Codage : à vérifier dans la documentation du constructeur. Échange standard : à vérifier dans la documentation du constructeur.",
+   "conseil": "Après un choc, remplacer les capteurs situés dans la zone déformée, et ceux du côté touché après un déclenchement latéral, même sans dommage visible si le constructeur le demande. Vis de fixation neuves. Remplacer aussi un capteur dont le point de fixation est déformé. Pièce neuve seulement. Respecter le sens de montage : la flèche du boîtier indique la direction. Capteur de pression de porte : remonter correctement la feuille d'étanchéité et les obturateurs de la porte, sinon la mesure de pression est faussée.",
    "associees": [
     "calculateur_airbag",
     "faisceau_airbag"
@@ -384,7 +384,7 @@
    "precision": "Module complet : couvercle à lignes de déchirure, coussin, platine, générateur de gaz ; modèle représenté : module encliqueté dans le moyeu. Les éléments sont séparés pour la compréhension seulement : ne jamais ouvrir un module",
    "qte": "1",
    "position": "Moyeu du volant",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf, jamais réparé ni ouvert. Porter le module couvercle vers l'extérieur, le poser couvercle vers le haut ; pas de multimètre sur l'allumeur. Stockage : armoire fermée réservée à ces pièces, module posé couvercle vers le haut. Après déclenchement : module usagé brûlant pendant 30 minutes au moins ; contrôler ou remplacer le volant et le contacteur tournant selon le constructeur. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf, jamais réparé ni ouvert. Porter le module couvercle vers l'extérieur, le poser couvercle vers le haut ; ne jamais mesurer la résistance d'un module ni y brancher un multimètre. Stockage : armoire fermée réservée à ces pièces, au sec, loin de la chaleur, des produits inflammables et des installations électriques ; module posé couvercle vers le haut, rien dessus. Élimination : jamais avec les déchets ordinaires ; un module non déclenché repart chez le fournisseur, dans l'emballage de la pièce neuve. Sur un véhicule mis à la casse, le centre agréé retire ou neutralise airbags et prétensionneurs, et n'a pas le droit de vendre ces pièces aux particuliers. Après déclenchement : module usagé brûlant, ne pas y toucher pendant 30 minutes au moins, puis gants et lunettes ; contrôler ou remplacer le volant et le contacteur tournant selon le constructeur. Contacteur tournant : roues droites et volant centré avant la dépose, ne pas le faire tourner une fois déposé. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "calculateur_airbag",
     "connecteurs",
@@ -471,7 +471,7 @@
    "precision": "Module plus grand que celui du conducteur : caisson acier, générateur cylindrique, coussin ; modèle représenté : module vissé sur la traverse, volet séparé",
    "qte": "1",
    "position": "Planche de bord, côté passager",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf. Après déclenchement : remplacer la planche de bord ou le volet, qui ne resservent pas, et les supports déformés ; contrôler la traverse. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace complet et neuf. Après déclenchement : remplacer la planche de bord ou le volet, qui ne resservent pas, et les supports déformés ; contrôler la traverse. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "calculateur_airbag",
     "connecteurs",
@@ -558,7 +558,7 @@
    "precision": "Module dans le flanc extérieur du dossier : se gonfle entre l'occupant et la porte, protège le thorax et le bassin ; modèle représenté : module à deux goujons",
    "qte": "2 (sièges avant)",
    "position": "Flanc extérieur du dossier",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet. Après déclenchement : selon le constructeur, remplacer aussi la housse et la mousse, ou le siège entier, ainsi que les capteurs du côté touché. Voyant allumé : contrôler d'abord le connecteur sous le siège, batterie débranchée. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet. Après déclenchement : selon le constructeur, remplacer aussi la housse et la mousse, ou le siège entier, ainsi que les capteurs du côté touché. Voyant allumé : contrôler d'abord le connecteur sous le siège, batterie débranchée. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "capteur_choc",
     "calculateur_airbag",
@@ -686,7 +686,7 @@
    "precision": "Coussin plié en long sous le brancard de toit, générateur à l'arrière ; protège la tête le long des vitres. Modèle représenté : rideau à cinq pattes vissées",
    "qte": "2",
    "position": "Sous la garniture de toit, de chaque côté",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet ; visserie neuve chez certains constructeurs. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Se remplace neuf et complet ; visserie neuve chez certains constructeurs. Après déclenchement : selon le constructeur, remplacer aussi la garniture de toit, les garnitures de montants et les capteurs latéraux du côté touché. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "capteur_choc",
     "calculateur_airbag",
@@ -774,7 +774,7 @@
    "precision": "L'enrouleur retend la sangle au début du choc par une charge pyrotechnique, puis un limiteur d'effort relâche la tension ; modèle représenté : ceinture avant à trois points, prétensionneur sur l'enrouleur",
    "qte": "2 à l'avant ; à l'arrière selon le véhicule",
    "position": "Pied milieu, de chaque côté",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Le prétensionneur ne sert qu'une fois : après déclenchement, la sangle est bloquée et la ceinture se remplace complète (enrouleur, sangle, boucle). Remplacer aussi toute ceinture portée pendant le choc si le constructeur le demande, et les vis. Ne pas graisser, ne pas diriger le tube vers quelqu'un. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Le prétensionneur ne sert qu'une fois : après déclenchement, la sangle est bloquée et la ceinture se remplace complète (enrouleur, sangle, boucle). Remplacer aussi toute ceinture portée pendant le choc si le constructeur le demande, et les vis. Ne pas diriger le tube vers quelqu'un. Tenir la pièce à l'abri de la chaleur, des chocs et de tout courant électrique, électricité statique comprise. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "boucle",
     "calculateur_airbag",
@@ -961,7 +961,7 @@
    "precision": "Tire la boucle vers le bas au moment du choc. Modèle représenté : prétensionneur horizontal fixé au siège",
    "qte": "2 à l'avant",
    "position": "Côté tunnel de chaque siège avant",
-   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Après déclenchement, remplacer la boucle avec la ceinture du même siège. Voyant d'airbag allumé : contrôler le connecteur sous le siège, desserré ou oxydé, avant de remplacer la pièce. Codage : à vérifier dans la documentation du constructeur.",
+   "conseil": "Pièce pyrotechnique : personnel formé seulement. Suivre la mise hors service du constructeur : contact mis ou coupé selon le véhicule, borne négative débranchée et isolée, puis attente (de 10 secondes à plusieurs minutes selon les véhicules ; sans consigne du constructeur, au moins 10 minutes) avant de toucher aux connecteurs. Après déclenchement, remplacer la boucle avec la ceinture du même siège. Voyant d'airbag allumé : contrôler le connecteur sous le siège, desserré ou oxydé, avant de remplacer la pièce. Après la pose : contact mis, le voyant d'airbag s'allume quelques secondes puis s'éteint ; s'il reste allumé, lire les défauts.",
    "associees": [
     "ceinture",
     "faisceau_airbag"
@@ -1035,10 +1035,10 @@
     "Fiche de capteur",
     "Fiche de calculateur à levier"
    ],
-   "precision": "Couleur jaune réservée au circuit d'airbag ; fiches verrouillées",
+   "precision": "Couleur jaune réservée au circuit d'airbag ; fiches verrouillées. Quand la fiche est débranchée, un pont interne relie ses deux contacts pour éviter un déclenchement accidentel",
    "qte": "1 par organe",
    "position": "Sur chaque organe de retenue",
-   "conseil": "Ne jamais réparer une fiche d'allumeur (airbag ou prétensionneur) : un constructeur l'exclut expressément, on remplace le faisceau ou le raccord prévu par lui. Débrancher seulement après l'attente prescrite. Aucun testeur électrique sur le circuit tant que tous les organes ne sont pas débranchés.",
+   "conseil": "Ne pas réparer soi-même une fiche d'allumeur (airbag ou prétensionneur) : on remplace le faisceau, ou on pose le raccord de réparation prévu par le constructeur quand il existe. Débrancher seulement après l'attente prescrite. Aucun appareil de mesure sur le circuit tant que la batterie, le calculateur, les airbags et les prétensionneurs ne sont pas débranchés ; ensuite seulement, continuité et court-circuit à la masse se contrôlent au multimètre, avec des pointes adaptées aux contacts.",
    "associees": [
     "faisceau_airbag"
    ],
@@ -1184,7 +1184,7 @@
    "precision": "Gaine jaune, ou noire à repère jaune ; modèle représenté : tracé simplifié du calculateur vers chaque organe",
    "qte": "1 ou plusieurs tronçons",
    "position": "Plancher, bas de caisse, montants, planche de bord",
-   "conseil": "Voyant d'airbag : lire le défaut, contrôler connecteurs sous siège et contacteur tournant, réparer, puis effacer. Effacer avant de réparer ne règle rien. Réparation du câblage : interdite ou réservée au réseau chez certains constructeurs ; remplacer le tronçon. Ne pas pincer les câbles et ne pas y accoler un équipement électronique.",
+   "conseil": "Voyant d'airbag : lire le défaut, contrôler connecteurs sous siège et contacteur tournant, réparer, puis effacer. Effacer avant de réparer ne règle rien. Réparation du câblage : interdite chez certains constructeurs, qui font remplacer le faisceau ; réservée au réseau ou limitée à une méthode et à un raccord précis chez d'autres. Ne pas pincer les câbles et ne pas y accoler un équipement électronique.",
    "associees": [
     "connecteurs",
     "calculateur_airbag"

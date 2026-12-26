@@ -2162,7 +2162,7 @@
     "Rapport 15 : 1 ou 25 : 1, à plusieurs étages",
     "Bras de réaction droit ou coudé"
    ],
-   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 5 % environ, selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
+   "precision": "Réducteur à satellites qui multiplie l'effort de la main : 100 N·m à l'entrée donnent environ 500 N·m à la sortie. Le pignon de 12 dents entraîne trois satellites de 18 dents dans une couronne de 48 dents, soit un rapport de 5. Le bras de réaction empêche le corps de tourner. Précision annoncée : ± 4 à 5 %, selon le fabricant. Utile pour un écrou de transmission ou de moyeu très serré",
    "qte": "1 par atelier, selon les travaux",
    "position": "Entre la clé et la douille, bras en appui sur un point solide",
    "conseil": "Le bras reçoit une force très élevée : ne jamais placer la main entre lui et son appui. Pour un serrage contrôlé, diviser le couple demandé par le rapport indiqué sur la notice et régler la clé à cette valeur. Ne pas l'entraîner avec une clé à chocs. Ne pas dépasser le couple maximal gravé : les pignons cassent d'un coup.",

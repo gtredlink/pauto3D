@@ -123,7 +123,7 @@
    "precision": "Capteur piézorésistif 3 ou 4 broches, alimenté en 5 V, sur la durite entre l'échangeur et le papillon ; moteurs suralimentés seulement (essence turbo et diesel) ; modèle représenté : pression et température à bride, 1 vis",
    "qte": "1",
    "position": "Durite de suralimentation, avant le boîtier papillon",
-   "conseil": "Symptômes : manque de puissance, mode dégradé ; codes P0235 à P0238 (circuit) ou code de pression de suralimentation trop basse. Contrôle : comparer la pression lue au diagnostic avec la pression atmosphérique moteur arrêté, puis la tension de signal en charge. Joint torique neuf ; vérifier l'étanchéité de la durite avant de remplacer le capteur.",
+   "conseil": "Symptômes : manque de puissance, mode dégradé ; codes P0235 à P0238 (circuit) ou code de pression de suralimentation trop basse. Contrôle : contact mis et moteur arrêté, la pression lue au diagnostic doit égaler la pression atmosphérique, puis la tension de signal en charge. Joint torique neuf ; vérifier l'étanchéité de la durite avant de remplacer le capteur.",
    "associees": [
     "capteur_admission",
     "debitmetre"
@@ -488,7 +488,7 @@
    "precision": "Lit une couronne cible à dent manquante (60-2 courante) ; entrefer de l'ordre de 0,5 à 1,5 mm, à la valeur du constructeur ; modèle représenté : capteur radial au-dessus de la couronne cible du volant, en variante sur une cible derrière la poulie",
    "qte": "1",
    "position": "Carter d'embrayage face au volant moteur, ou carter de distribution face à la cible de poulie",
-   "conseil": "Symptômes : moteur qui ne démarre pas sans voyant, calages, compte-tours immobile au démarreur ; codes P0335 à P0339. Contrôle : capteur inductif, résistance de l'ordre de 200 à 1 000 Ω et signal sinusoïdal à l'oscilloscope ; capteur à effet Hall, alimentation puis signal carré, jamais d'ohmmètre. Respecter l'entrefer et nettoyer la limaille de la tête.",
+   "conseil": "Symptômes : moteur qui ne démarre pas, parfois sans voyant, calages, compte-tours immobile au démarreur ; codes P0335 à P0339. Contrôle : capteur inductif, résistance de l'ordre de 200 à 1 000 Ω et signal sinusoïdal à l'oscilloscope ; capteur à effet Hall, alimentation puis signal carré, jamais d'ohmmètre. Respecter l'entrefer et nettoyer la limaille de la tête.",
    "associees": [
     "capteur_arbre_cames"
    ],
@@ -595,7 +595,7 @@
    "precision": "Surtout diesel (pilotage de la régénération du filtre à particules et protection du turbo), aussi sur certains essence turbo ; 2 à 3 sondes selon la ligne ; modèle représenté : sondes avant turbine et avant filtre",
    "qte": "1 à 3",
    "position": "Collecteur avant turbine, entrée et sortie du filtre à particules",
-   "conseil": "Symptômes : régénération qui ne se fait plus, mode dégradé, voyant ; code défaut du circuit de sonde. Contrôle : résistance ou température lue au diagnostic, moteur froid, comparée aux autres sondes (elles doivent indiquer à peu près la même valeur). Dépose à chaud ou avec dégrippant, graisse haute température sur le filetage.",
+   "conseil": "Symptômes : régénération qui ne se fait plus, mode dégradé, voyant ; codes tels que P0544, P0546 ou P2033 selon la sonde. Contrôle : température de chaque sonde lue au diagnostic, comparée à un thermomètre infrarouge moteur chaud ; une valeur figée à −40 °C signale un fil coupé ou une sonde hors service ; au multimètre, la résistance doit varier sans coupure quand l'échappement chauffe. Dépose avec dégrippant. Pose : pâte haute température sur le filetage seulement s'il n'est pas déjà enduit, serrage au couple prescrit (ordre de grandeur 40 à 45 N·m).",
    "associees": [
     "capteur_pression_diff",
     "sonde_lambda"
