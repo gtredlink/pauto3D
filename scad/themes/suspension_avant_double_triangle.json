@@ -439,7 +439,7 @@
      "mat": "train_avant_moyeu",
      "explode": [
       0,
-      330,
+      240,
       0
      ],
      "label": "Moyeu de roue"
@@ -449,7 +449,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      330,
+      240,
       0
      ],
      "label": "Moyeu de roue"
@@ -459,7 +459,7 @@
      "mat": "acier_poli",
      "explode": [
       0,
-      215,
+      -55,
       0
      ],
      "label": "Roulement"
@@ -469,7 +469,7 @@
      "mat": "jambe_avant_caoutchouc",
      "explode": [
       0,
-      215,
+      -55,
       0
      ],
      "label": "Roulement"
@@ -479,7 +479,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      -10,
+      -78,
       0
      ],
      "label": "Circlip"
@@ -723,7 +723,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      400,
+      300,
       0
      ],
      "label": "Écrou de transmission"

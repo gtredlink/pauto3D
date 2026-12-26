@@ -1,0 +1,4273 @@
+{
+ "id": "petites_fournitures",
+ "titre": "Petites fournitures : colliers, fusibles, abrasifs, adhésifs",
+ "scad": "petites_fournitures.scad",
+ "camera": [
+  0.72,
+  0.02,
+  0.62
+ ],
+ "materiaux": {
+  "petites_fournitures_acier": {
+   "color": [
+    0.62,
+    0.63,
+    0.65
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "petites_fournitures_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "petites_fournitures_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "petites_fournitures_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "petites_fournitures_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "petites_fournitures_cuivre": {
+   "color": [
+    0.8,
+    0.36,
+    0.18
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "petites_fournitures_etain": {
+   "color": [
+    0.78,
+    0.78,
+    0.77
+   ],
+   "metalness": 0.9,
+   "roughness": 0.28
+  },
+  "petites_fournitures_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "petites_fournitures_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "petites_fournitures_noir": {
+   "color": [
+    0.035,
+    0.036,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "petites_fournitures_noir_clair": {
+   "color": [
+    0.09,
+    0.095,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "petites_fournitures_tissu": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "petites_fournitures_mousse": {
+   "color": [
+    0.2,
+    0.21,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "petites_fournitures_masquage": {
+   "color": [
+    0.86,
+    0.72,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "petites_fournitures_carton": {
+   "color": [
+    0.62,
+    0.45,
+    0.27
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "petites_fournitures_naturel": {
+   "color": [
+    0.88,
+    0.88,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "petites_fournitures_rouge": {
+   "color": [
+    0.42,
+    0.003,
+    0.003
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "petites_fournitures_bleu": {
+   "color": [
+    0.006,
+    0.07,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "petites_fournitures_vert": {
+   "color": [
+    0.006,
+    0.22,
+    0.035
+   ],
+   "metalness": 0,
+   "roughness": 0.55
+  },
+  "petites_fournitures_jaune": {
+   "color": [
+    0.62,
+    0.47,
+    0.0
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "petites_fournitures_orange": {
+   "color": [
+    0.8,
+    0.27,
+    0.0
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "petites_fournitures_brun": {
+   "color": [
+    0.26,
+    0.11,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "petites_fournitures_beige": {
+   "color": [
+    0.4,
+    0.25,
+    0.13
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "petites_fournitures_blanc": {
+   "color": [
+    0.72,
+    0.76,
+    0.8
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "petites_fournitures_gris": {
+   "color": [
+    0.42,
+    0.45,
+    0.49
+   ],
+   "metalness": 0.1,
+   "roughness": 0.45
+  },
+  "petites_fournitures_gris_clair": {
+   "color": [
+    0.74,
+    0.76,
+    0.78
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "petites_fournitures_rouge_sombre": {
+   "color": [
+    0.3,
+    0.05,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "petites_fournitures_abrasif": {
+   "color": [
+    0.55,
+    0.3,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "petites_fournitures_abrasif_gros": {
+   "color": [
+    0.32,
+    0.12,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "petites_fournitures_abrasif_fin": {
+   "color": [
+    0.14,
+    0.17,
+    0.22
+   ],
+   "metalness": 0,
+   "roughness": 0.75
+  },
+  "petites_fournitures_bac": {
+   "color": [
+    0.1,
+    0.17,
+    0.27
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "petites_fournitures_bac_texte": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "petites_fournitures_colle": {
+   "color": [
+    0.88,
+    0.62,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.3
+  },
+  "petites_fournitures_filament": {
+   "color": [
+    0.95,
+    0.6,
+    0.15
+   ],
+   "metalness": 0.4,
+   "roughness": 0.3
+  },
+  "petites_fournitures_panneau": {
+   "color": [
+    0.6,
+    0.63,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "petites_fournitures_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "petites_fournitures_encre_claire": {
+   "color": [
+    0.94,
+    0.95,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "petites_fournitures_rouge_clair": {
+   "color": [
+    0.85,
+    0.2,
+    0.17
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "petites_fournitures_air": {
+   "color": [
+    0.12,
+    0.52,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "petites_fournitures_bleu_clair": {
+   "color": [
+    0.1,
+    0.35,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.45
+  },
+  "petites_fournitures_verre": {
+   "color": [
+    0.8,
+    0.88,
+    0.92
+   ],
+   "metalness": 0,
+   "roughness": 0.06,
+   "opacity": 0.35
+  },
+  "petites_fournitures_orange_clair": {
+   "color": [
+    0.95,
+    0.45,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.1,
+   "opacity": 0.5
+  },
+  "petites_fournitures_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  }
+ },
+ "sources": [
+  "5 A beige, 7,5 A brun, 10 A rouge, 15 A bleu, 20 A jaune, 25 : https://www.farnell.com/datasheets/82316.pdf",
+  "5 A beige, 7,5 A brun, 10 A rouge, 15 A bleu, 20 A jaune, 25 : https://www.hella.com/forvia-us/assets/documents/BI_Fuses_2026.pdf",
+  "En taille maxi, le rouge vaut 50 A et le bleu 60 A : https://cdn.shopify.com/s/files/1/0029/2827/9610/files/MTA_maxiVAL_Technical_Data_Sheet_v00.pdf",
+  "prévus pour 32 V au plus dans leur version courante : https://www.physics.utoronto.ca/~astummer/Archives/2008%20CATS%20-%20Cold%20Atoms%20Transfer%20System/Docs/ATC%20Bussman,%20fuse,%20fast%20acting%20blade.pdf",
+  "TOUJOURS LE MÊME CALIBRE, JAMAIS PLUS FORT : https://ownersmanual.kia.com/full_webhelp/SG2/2023/en_GB/topics/chapter8_17.html",
+  "TOUJOURS LE MÊME CALIBRE, JAMAIS PLUS FORT : https://publications.polaris.com/owner/owners-manuals/0000722119.xml/$/FuseReplacement-51DFC080",
+  "rouge 0,5 à 1,5 mm², bleu 1,5 à 2,5 mm², jaune 4 à 6 mm² : https://www.tnb.ca/fr/catalogues-pdf/terminaison-de-fils/cosses-et-outils/epissures-bout-a-bout-completement-isolees.pdf",
+  "rouge 0,5 à 1,5 mm², bleu 1,5 à 2,5 mm², jaune 4 à 6 mm² : https://batpro-madagascar.com/wp-content/uploads/2020/09/k10.pdf",
+  "Dénuder sans couper de brin, tous les brins dans le fût : https://www.farnell.com/datasheets/2666729.pdf",
+  "CÂBLE ORANGE HAUTE TENSION : aucune réparation, le câble abî : https://static.nhtsa.gov/odi/rcl/2018/RCRIT-18V579-5292.pdf",
+  "CÂBLE ORANGE HAUTE TENSION : aucune réparation, le câble abî : https://static.nhtsa.gov/odi/tsbs/2025/MC-11017000-0001.pdf",
+  "CIRCUIT D'AIRBAG : pas de réparation hors méthode du constru : https://rts.i-car.com/crn-346.html",
+  "CIRCUIT D'AIRBAG : pas de réparation hors méthode du constru : https://service.tesla.com/docs/Model3/ServiceManual/en-us/GUID-2AC2EEC1-B968-4A37-BC64-2C5A7CC1B3DD.html",
+  "de -55 à +125 °C : https://www.farnell.com/datasheets/1937594.pdf",
+  "de -55 à +125 °C : https://zoro.com/static/cms/enhanced_pdf/IEWCC%20Holdings%20Corp%20dba%20IEWC%20Corp_tspoxx75axx0xx4xx9de393.pdf",
+  "jamais d'huile minérale, de graisse ni de carburant : https://o-ring.info/en/o-ring/technical%20handbook/06%20-%20eriks%20nv%20-%20o-ring%20technical%20handbook%20-%20basic%20elastomers.pdf",
+  "jamais d'huile minérale, de graisse ni de carburant : https://dichtomatik.fst.com/products/materials/",
+  "Nitrile : huile et carburant, jusqu'à 120 °C environ : https://www.marcorubber.com/nbr-vs-sil-vs-fkm-vs-epdm/material-type/14v21v10v7",
+  "JOINT DE VIDANGE NEUF à chaque vidange : https://publications.polaris.com/owner/owners-manuals/0000833383.xml/$/0000785920",
+  "800 MPa pour une 8.8, 1 000 MPa pour une 10.9, 1 200 MPa pou : https://www.trfastenings.com/knowledge-base/metric-screws/screws-and-bolts-mechanical-properties",
+  "800 MPa pour une 8.8, 1 000 MPa pour une 10.9, 1 200 MPa pou : https://cdn.standards.iteh.ai/samples/5292/76a517e749724f938a67424f2aa0dcdd/ISO-898-1-1988.pdf",
+  "il perd son effet au-dessus de 120 °C environ : https://s3.amazonaws.com/endries/endries/content/873475_endries_understanding_nylon_insert_locknuts.pdf",
+  "il perd son effet au-dessus de 120 °C environ : https://www.albanycountyfasteners.com/nuts/lock-nuts/nylon-insert-lock-nuts",
+  "GOUPILLE FENDUE À USAGE UNIQUE : toujours une neuve : https://www.stemco.com/roadway-resources/guidelines-for-qwiktie-tie-rod-assembly/",
+  "GOUPILLE FENDUE À USAGE UNIQUE : toujours une neuve : https://static.nhtsa.gov/odi/rcl/2015/RCRIT-15V129-7604.pdf",
+  "Un collier à oreille se coupe à la dépose et se remplace par : https://aimsindustrial.com.au/blogs/product-guides/hose-clamp-guide",
+  "Le collier à tourillons, à bande pleine, serre plus fort et  : https://blog.dixonvalve.com/hose-clamps-101",
+  "Près du moteur, il faut une version prévue pour la chaleur : https://www.HellermannTyton.com/binaries/content/assets/downloads/com/product-catalogue-2017-2018/ht_produkt_katalog_2018_2019_materialoverview_com.pdf",
+  "Plus le chiffre du grain est grand, plus l'abrasif est fin : https://www.tedpella.com/Material-Sciences_html/Abrasive_Grit_Grading_Systems.aspx",
+  "Plus le chiffre du grain est grand, plus l'abrasif est fin : https://www.empireabrasives.com/blog/sandpaper-grit/",
+  "NE PAS TOUCHER LE VERRE d'une halogène avec les doigts : https://ownersmanual.kia.com/full_webhelp/SP2/2025/en_US/topics/chapter8_17_1.html",
+  "ÉCROU AUTOFREINÉ À USAGE UNIQUE : un neuf à chaque démontage : https://aftermarket.zf.com/en/aftermarket-portal/for-workshops/useful-tips/steering/tie-rod-replacement/",
+  "ÉCROU AUTOFREINÉ À USAGE UNIQUE : un neuf à chaque démontage : https://www.meyle.com/en/content-hub/advisor/steering-parts",
+  "Circlip de transmission ou de roulement : neuf à chaque démo : https://www.vehicleservicepros.com/service-repair/article/53089679/wheel-bearing-tech",
+  "Circlip de transmission ou de roulement : neuf à chaque démo : https://www.nsk.com/eu-fr/products/automotive/automotive-aftermarket/wheel-bearing-replacement/how-to-replace-a-wheel-bearing-with-magnetic-encoder-for-abs-cars/"
+ ],
+ "pieces": [
+  {
+   "id": "colliers_vis",
+   "libelle": "Colliers de serrage à vis",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Collier à bande crantée ou perforée",
+    "Collier à bande pleine pour petit diamètre",
+    "Collier à tourillons pour gros tuyau d'air",
+    "Collier à ressort de rattrapage"
+   ],
+   "precision": "La vis sans fin tire sur les crans de la bande et serre le tuyau sur son embout. Il se démonte et se resserre. Le collier à tourillons, à bande pleine, serre plus fort et plus régulièrement : il convient aux tuyaux d'air de suralimentation. Le collier se choisit au diamètre extérieur du tuyau monté",
+   "qte": "Selon le tuyau, un par extrémité",
+   "position": "Refroidissement, admission d'air, retour de carburant",
+   "conseil": "Placer la bande entre le renflement de l'embout et le bout du tuyau, bien à plat. Serrer sans écraser : une bande qui mord le caoutchouc finit par le couper. Bande tordue, vis qui saute ou rouille : remplacer. CARBURANT : reprendre le type de collier et de tuyau prévus par le constructeur, puis contrôler l'absence de fuite moteur tournant. REFROIDISSEMENT : ouvrir le circuit moteur froid seulement.",
+   "associees": [
+    "colliers_oreille",
+    "joints"
+   ],
+   "num": 1,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_colliers_vis_tuyau();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tuyau et embout"
+    },
+    {
+     "call": "pf_colliers_vis_embout();",
+     "mat": "petites_fournitures_alu",
+     "explode": [
+      -63.0,
+      0.0,
+      66.0
+     ],
+     "label": "Tuyau et embout"
+    },
+    {
+     "call": "pf_colliers_vis_bande0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      36.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_boitier0();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -47.0,
+      0.0,
+      36.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_vis0();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -47.0,
+      30.0,
+      36.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_bande1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_boitier1();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -49.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_vis1();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -49.0,
+      30.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_bande2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_boitier2();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -51.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_vis2();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -51.0,
+      30.0,
+      0.0
+     ],
+     "label": "Collier à vis, bande crantée"
+    },
+    {
+     "call": "pf_colliers_vis_tb_bande();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à tourillons"
+    },
+    {
+     "call": "pf_colliers_vis_tb_tour();",
+     "mat": "petites_fournitures_laiton",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Collier à tourillons"
+    },
+    {
+     "call": "pf_colliers_vis_tb_vis();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -63.0,
+      -26.0,
+      0.0
+     ],
+     "label": "Collier à tourillons"
+    },
+    {
+     "call": "pf_colliers_vis_tb_ecrou();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -63.0,
+      22.0,
+      0.0
+     ],
+     "label": "Collier à tourillons"
+    }
+   ]
+  },
+  {
+   "id": "colliers_oreille",
+   "libelle": "Colliers à oreille et colliers élastiques",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Collier à une oreille",
+    "Collier à deux oreilles",
+    "Collier élastique à pattes",
+    "Collier de soufflet de transmission"
+   ],
+   "precision": "Collier à oreille : on pince l'oreille une seule fois, le serrage ne bouge plus. Il équipe les tuyaux de carburant et les soufflets de transmission. Collier élastique : c'est un ressort, il suit la durite quand elle gonfle à chaud et se rétracte à froid. Il équipe souvent le refroidissement",
+   "qte": "Selon le tuyau, un par extrémité",
+   "position": "Soufflets, carburant, durites de refroidissement",
+   "conseil": "Un collier à oreille se coupe à la dépose et se remplace par un neuf. Le fermer avec la pince prévue, en une fois. Un collier élastique se rouvre avec sa pince : garder le visage à l'écart, il peut sauter. S'il est rouillé, fendu ou détendu, le remplacer. Ne pas mettre un collier à vis à la place d'un collier élastique sans vérifier : il ne suit pas la durite qui se rétracte.",
+   "associees": [
+    "colliers_vis"
+   ],
+   "num": 2,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_colliers_oreille_oreille0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à oreille"
+    },
+    {
+     "call": "pf_colliers_oreille_oreille1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      10.0
+     ],
+     "label": "Colliers à oreille"
+    },
+    {
+     "call": "pf_colliers_oreille_oreille2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      20.0
+     ],
+     "label": "Colliers à oreille"
+    },
+    {
+     "call": "pf_colliers_oreille_oreille3();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à oreille"
+    },
+    {
+     "call": "pf_colliers_oreille_elast0();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      48.0
+     ],
+     "label": "Colliers élastiques"
+    },
+    {
+     "call": "pf_colliers_oreille_elast1();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers élastiques"
+    },
+    {
+     "call": "pf_colliers_oreille_elast2();",
+     "mat": "petites_fournitures_ressort",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers élastiques"
+    },
+    {
+     "call": "pf_colliers_oreille_durite();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Durite de refroidissement"
+    }
+   ]
+  },
+  {
+   "id": "colliers_plastique",
+   "libelle": "Colliers en plastique",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Collier de câblage noir",
+    "Collier de câblage naturel",
+    "Collier stabilisé à la chaleur",
+    "Collier à pied sapin",
+    "Collier réouvrable"
+   ],
+   "precision": "Il attache un faisceau, une gaine ou un tuyau souple. Le noir résiste mieux au soleil ; le naturel se garde pour l'habitacle. Près du moteur, il faut une version prévue pour la chaleur. Le pied sapin se clipse dans un trou de la caisse",
+   "qte": "Assortiment ; quelques-uns par intervention",
+   "position": "Faisceaux électriques, gaines, habitacle et compartiment moteur",
+   "conseil": "Serrer juste assez pour tenir : un faisceau écrasé finit par se couper. Couper le bout à ras, il devient une lame. Garder le faisceau loin de l'échappement, des courroies et des arêtes. Il ne remplace jamais un collier de tuyau sous pression. Cassant ou blanchi : le changer.",
+   "associees": [
+    "gaines",
+    "rubans"
+   ],
+   "num": 3,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_colliers_plastique_noir0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_noir1();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_noir2();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_noir3();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_noir4();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_nat0();",
+     "mat": "petites_fournitures_naturel",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_nat1();",
+     "mat": "petites_fournitures_naturel",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_nat2();",
+     "mat": "petites_fournitures_naturel",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers de câblage"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_rouge();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_bleu();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_noir();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_vert();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_jaune();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_brun();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_fil_blanc();",
+     "mat": "petites_fournitures_blanc",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_lien0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      34.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_lien1();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      34.0
+     ],
+     "label": "Faisceau maintenu"
+    },
+    {
+     "call": "pf_colliers_plastique_sapin0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à pied sapin"
+    },
+    {
+     "call": "pf_colliers_plastique_sapin1();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à pied sapin"
+    },
+    {
+     "call": "pf_colliers_plastique_sapin2();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à pied sapin"
+    },
+    {
+     "call": "pf_colliers_plastique_sapin3();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Colliers à pied sapin"
+    }
+   ]
+  },
+  {
+   "id": "fusibles",
+   "libelle": "Fusibles à lame et fusibles de puissance",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Fusible micro",
+    "Fusible mini et mini bas",
+    "Fusible standard",
+    "Fusible maxi",
+    "Fusible de puissance à visser",
+    "Pince à fusible"
+   ],
+   "precision": "Un fil calibré fond quand le courant est trop fort : il protège le câble. La couleur indique le calibre : 5 A beige, 7,5 A brun, 10 A rouge, 15 A bleu, 20 A jaune, 25 A blanc ou transparent, 30 A vert, 40 A orange. En taille maxi, le rouge vaut 50 A et le bleu 60 A : lire le chiffre, pas seulement la couleur. Fusibles à lame selon ISO 8820-3, prévus pour 32 V au plus dans leur version courante",
+   "qte": "Un jeu des calibres courants",
+   "position": "Boîtes à fusibles de l'habitacle et du compartiment moteur",
+   "conseil": "TOUJOURS LE MÊME CALIBRE, JAMAIS PLUS FORT : le câble chaufferait à la place du fusible et peut prendre feu. Jamais de fil ni de papier métallique. Contact coupé avant de le changer. S'IL GRILLE ENCORE, il y a un défaut : ne pas insister, chercher le court-circuit ou l'appareil en cause. Un fusible de puissance se change batterie débranchée. Les fusibles d'un circuit haute tension sont réservés au technicien habilité.",
+   "associees": [
+    "cosses"
+   ],
+   "num": 4,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_fusibles_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_fusibles_bac();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_fusibles_corps_s0();",
+     "mat": "petites_fournitures_beige",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s0();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s1();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s1();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s2();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s2();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s2();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s3();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s3();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s3();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s4();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s4();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s4();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s5();",
+     "mat": "petites_fournitures_blanc",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s5();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s5();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_s6();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_lame_s6();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_cal_s6();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusibles standard, 5 à 30 A"
+    },
+    {
+     "call": "pf_fusibles_corps_t0();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t0();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_corps_t1();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t1();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_corps_t2();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t2();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t2();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_corps_t3();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t3();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t3();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_corps_t4();",
+     "mat": "petites_fournitures_blanc",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t4();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t4();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_corps_t5();",
+     "mat": "petites_fournitures_orange",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_lame_t5();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_cal_t5();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tailles micro, mini et maxi"
+    },
+    {
+     "call": "pf_fusibles_midi_lame();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible de puissance à visser"
+    },
+    {
+     "call": "pf_fusibles_midi_corps();",
+     "mat": "petites_fournitures_orange",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible de puissance à visser"
+    },
+    {
+     "call": "pf_fusibles_midi_t();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible de puissance à visser"
+    },
+    {
+     "call": "pf_fusibles_o_dos0();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_lame0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      22.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_face0();",
+     "mat": "petites_fournitures_bleu_clair",
+     "explode": [
+      -63.0,
+      0.0,
+      50.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_mot0();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_dos1();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_lame1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -63.0,
+      0.0,
+      22.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_face1();",
+     "mat": "petites_fournitures_bleu_clair",
+     "explode": [
+      -63.0,
+      0.0,
+      50.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_suie();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -63.0,
+      0.0,
+      22.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_fusibles_o_mot1();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -63.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fusible ouvert : bon et grillé"
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_fond();",
+     "mat": "petites_fournitures_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std0();",
+     "mat": "petites_fournitures_beige",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std1();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std2();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std3();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std4();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std5();",
+     "mat": "petites_fournitures_blanc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_std6();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_max0();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_max1();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_max2();",
+     "mat": "petites_fournitures_orange",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_max3();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_max4();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_lames();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_texte();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_calibre();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_fusibles_g_c_regle();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : code couleur des fusibles",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -429,
+    332,
+    16
+   ]
+  },
+  {
+   "id": "cosses",
+   "libelle": "Cosses et manchons à sertir",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Cosse à œil",
+    "Cosse à fourche",
+    "Cosse plate mâle ou femelle",
+    "Manchon de raccord",
+    "Manchon étanche thermorétractable"
+   ],
+   "precision": "La cosse relie un fil à une borne, le manchon relie deux fils. La couleur indique la section : rouge 0,5 à 1,5 mm², bleu 1,5 à 2,5 mm², jaune 4 à 6 mm². Le manchon étanche contient une colle qui fond à la chauffe et bloque l'eau",
+   "qte": "Selon la réparation",
+   "position": "Faisceaux basse tension, prises et masses",
+   "conseil": "Prendre la cosse de la section du fil, et la pince prévue pour elle. Dénuder sans couper de brin, tous les brins dans le fût. Sertir le fût, puis l'isolant, et tirer sur le fil : rien ne doit bouger. À l'extérieur, manchon étanche obligatoire, sinon le cuivre s'oxyde. CÂBLE ORANGE HAUTE TENSION : aucune réparation, le câble abîmé se remplace, par un technicien habilité. CIRCUIT D'AIRBAG : pas de réparation hors méthode du constructeur ; le plus souvent, le faisceau se remplace.",
+   "associees": [
+    "gaines",
+    "fusibles",
+    "rubans"
+   ],
+   "num": 5,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_cosses_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_cosses_bac();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_cosses_m00();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i00();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f00();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m01();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i01();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f01();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m02();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i02();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f02();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i03();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m04();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i04();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f04();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m05();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i05();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f05();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i06();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m10();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i10();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f10();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m11();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i11();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f11();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m12();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i12();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f12();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i13();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m14();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i14();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f14();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m15();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i15();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f15();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i16();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m20();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i20();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f20();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m21();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i21();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f21();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m22();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i22();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f22();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i23();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m24();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i24();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f24();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_m25();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i25();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_f25();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_i26();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cosses préisolées"
+    },
+    {
+     "call": "pf_cosses_s_plage();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      -24.0,
+      12.0
+     ],
+     "label": "Cosse à œil sertie"
+    },
+    {
+     "call": "pf_cosses_s_manchon();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      18.0,
+      12.0
+     ],
+     "label": "Cosse à œil sertie"
+    },
+    {
+     "call": "pf_cosses_s_iso();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      18.0,
+      12.0
+     ],
+     "label": "Cosse à œil sertie"
+    },
+    {
+     "call": "pf_cosses_s_ame();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      18.0,
+      12.0
+     ],
+     "label": "Cosse à œil sertie"
+    },
+    {
+     "call": "pf_cosses_e_gaine();",
+     "mat": "petites_fournitures_bleu_clair",
+     "explode": [
+      -158.0,
+      0.0,
+      40.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_e_colle();",
+     "mat": "petites_fournitures_colle",
+     "explode": [
+      -158.0,
+      0.0,
+      40.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_e_fut();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      14.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_eg_iso();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      -4.0,
+      0.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_eg_ame();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      -4.0,
+      0.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_ed_iso();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      4.0,
+      0.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_cosses_ed_ame();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      4.0,
+      0.0
+     ],
+     "label": "Manchon étanche thermorétractable"
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_fond();",
+     "mat": "petites_fournitures_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_iso();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_ame();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_metal();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_manchon();",
+     "mat": "petites_fournitures_rouge_clair",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_mors();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_reperes();",
+     "mat": "petites_fournitures_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    },
+    {
+     "call": "pf_panneau_sertir_g_s_texte();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réussir un sertissage",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -94,
+    -532,
+    16
+   ]
+  },
+  {
+   "id": "gaines",
+   "libelle": "Gaine thermorétractable et gaine annelée",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Gaine fine sans colle",
+    "Gaine à paroi double avec colle",
+    "Gaine annelée fendue",
+    "Gaine annelée fermée"
+   ],
+   "precision": "La gaine thermorétractable se resserre à la chaleur et isole un raccord. Une gaine de rapport 3:1 peut se réduire au tiers de son diamètre. Avec colle, elle rend aussi le raccord étanche : la version courante tient de -55 à +125 °C et commence à se rétracter vers 80 °C. La gaine annelée protège le faisceau des frottements",
+   "qte": "Au mètre ou en assortiment",
+   "position": "Raccords électriques, faisceaux",
+   "conseil": "Enfiler la gaine AVANT de sertir. Choisir un diamètre un peu plus grand que le raccord, et dépasser largement de chaque côté. Chauffer du milieu vers les bords, à l'air chaud, sans brûler : la colle doit apparaître au bord. Près du carburant ou d'un airbag, pas d'air chaud sans l'accord du constructeur. Fente de la gaine annelée vers le bas. CÂBLE ORANGE HAUTE TENSION : aucune réparation, le câble abîmé se remplace, par un technicien habilité. CIRCUIT D'AIRBAG : pas de réparation hors méthode du constructeur ; le plus souvent, le faisceau se remplace.",
+   "associees": [
+    "cosses",
+    "rubans"
+   ],
+   "num": 6,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_gaines_thermo0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_thermo1();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_thermo2();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_thermo3();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_thermo4();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_thermo5();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine thermorétractable"
+    },
+    {
+     "call": "pf_gaines_annelee();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine annelée fendue"
+    },
+    {
+     "call": "pf_gaines_faisceau();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Gaine annelée fendue"
+    },
+    {
+     "call": "pf_gaines_cab0();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_racc0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_av();",
+     "mat": "petites_fournitures_noir_clair",
+     "explode": [
+      -158.0,
+      72.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_cab1();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_racc1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_ap();",
+     "mat": "petites_fournitures_noir_clair",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    },
+    {
+     "call": "pf_gaines_ap_colle();",
+     "mat": "petites_fournitures_colle",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Avant et après chauffe"
+    }
+   ]
+  },
+  {
+   "id": "rubans",
+   "libelle": "Rubans adhésifs",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Ruban isolant souple",
+    "Ruban tissu pour faisceau",
+    "Ruban feutrine antibruit",
+    "Ruban double face mousse",
+    "Ruban de masquage"
+   ],
+   "precision": "Chacun son usage. Isolant : un fil basse tension, en dépannage. Tissu : habiller un faisceau, contre le frottement et le bruit. Double face : baguettes et insignes. Masquage : protéger une peinture ou un joint, le temps du travail. Près du moteur, il faut un ruban prévu pour la chaleur",
+   "qte": "Un rouleau de chaque",
+   "position": "Faisceaux, garnitures, carrosserie",
+   "conseil": "Surface propre, sèche et dégraissée, sinon rien ne colle. Le ruban tissu se pose en spirale, en recouvrant la moitié du tour précédent. Le ruban isolant ne rend pas étanche : à l'extérieur, préférer une gaine avec colle. Retirer le ruban de masquage sans attendre des jours, il laisse sa colle. Ni ruban isolant ni ruban tissu pour réparer un câble orange haute tension ou un circuit d'airbag.",
+   "associees": [
+    "gaines",
+    "colliers_plastique"
+   ],
+   "num": 7,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_rubans_ame0();",
+     "mat": "petites_fournitures_gris",
+     "explode": [
+      -158.0,
+      0.0,
+      34.0
+     ],
+     "label": "Ruban isolant"
+    },
+    {
+     "call": "pf_rubans_rouleau0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban isolant"
+    },
+    {
+     "call": "pf_rubans_bout0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban isolant"
+    },
+    {
+     "call": "pf_rubans_ame1();",
+     "mat": "petites_fournitures_carton",
+     "explode": [
+      -158.0,
+      0.0,
+      34.0
+     ],
+     "label": "Ruban tissu pour faisceau"
+    },
+    {
+     "call": "pf_rubans_rouleau1();",
+     "mat": "petites_fournitures_tissu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban tissu pour faisceau"
+    },
+    {
+     "call": "pf_rubans_bout1();",
+     "mat": "petites_fournitures_tissu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban tissu pour faisceau"
+    },
+    {
+     "call": "pf_rubans_ame2();",
+     "mat": "petites_fournitures_carton",
+     "explode": [
+      -158.0,
+      0.0,
+      34.0
+     ],
+     "label": "Ruban double face mousse"
+    },
+    {
+     "call": "pf_rubans_rouleau2();",
+     "mat": "petites_fournitures_mousse",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban double face mousse"
+    },
+    {
+     "call": "pf_rubans_bout2();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban double face mousse"
+    },
+    {
+     "call": "pf_rubans_ame3();",
+     "mat": "petites_fournitures_carton",
+     "explode": [
+      -158.0,
+      0.0,
+      34.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pf_rubans_rouleau3();",
+     "mat": "petites_fournitures_masquage",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pf_rubans_bout3();",
+     "mat": "petites_fournitures_masquage",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ruban de masquage"
+    },
+    {
+     "call": "pf_rubans_fil_rouge();",
+     "mat": "petites_fournitures_rouge",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_bleu();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_blanc();",
+     "mat": "petites_fournitures_blanc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_vert();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_jaune();",
+     "mat": "petites_fournitures_jaune",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_brun();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_fil_orange();",
+     "mat": "petites_fournitures_orange",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Faisceau rubané"
+    },
+    {
+     "call": "pf_rubans_spire();",
+     "mat": "petites_fournitures_tissu",
+     "explode": [
+      -158.0,
+      0.0,
+      30.0
+     ],
+     "label": "Faisceau rubané"
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "libelle": "Joints toriques, joints de vidange et rondelles cuivre",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Joint torique en nitrile",
+    "Joint torique en caoutchouc fluoré",
+    "Joint torique en EPDM",
+    "Rondelle cuivre",
+    "Rondelle aluminium",
+    "Rondelle à lèvre caoutchouc"
+   ],
+   "precision": "Le joint s'écrase et remplit les défauts des deux faces. Le caoutchouc se choisit selon le liquide. Nitrile : huile et carburant, jusqu'à 120 °C environ. Fluoré : huile chaude, jusqu'à 200 °C environ. EPDM : liquide de refroidissement et liquide de frein, jamais d'huile minérale, de graisse ni de carburant",
+   "qte": "Un joint neuf par démontage",
+   "position": "Bouchon de vidange, raccords, injecteurs, climatisation",
+   "conseil": "JOINT DE VIDANGE NEUF à chaque vidange : une rondelle déjà écrasée étanche mal. Faces propres et sans rayure, serrage au couple du constructeur. Forcer sur le bouchon abîme le carter. Joint torique : même diamètre, même épaisseur, même matière ; le huiler avec un produit compatible, ne pas le vriller. Dur, plat ou fendu : le changer. Climatisation : joints prévus pour ce circuit seulement.",
+   "associees": [
+    "colliers_vis",
+    "visserie"
+   ],
+   "num": 8,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_joints_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_joints_bac();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_joints_tor0();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor1();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor2();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor3();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor4();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor5();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor6();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_tor7();",
+     "mat": "petites_fournitures_brun",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Joints toriques"
+    },
+    {
+     "call": "pf_joints_rond0();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_rond1();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_rond2();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_rond3();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_rond4();",
+     "mat": "petites_fournitures_alu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_rond5();",
+     "mat": "petites_fournitures_alu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles d'étanchéité"
+    },
+    {
+     "call": "pf_joints_bi0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelle à lèvre caoutchouc"
+    },
+    {
+     "call": "pf_joints_bic0();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelle à lèvre caoutchouc"
+    },
+    {
+     "call": "pf_joints_bi1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelle à lèvre caoutchouc"
+    },
+    {
+     "call": "pf_joints_bic1();",
+     "mat": "petites_fournitures_caoutchouc",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelle à lèvre caoutchouc"
+    },
+    {
+     "call": "pf_joints_carter();",
+     "mat": "petites_fournitures_alu",
+     "explode": [
+      -158.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bouchon de vidange et son joint neuf"
+    },
+    {
+     "call": "pf_joints_joint();",
+     "mat": "petites_fournitures_cuivre",
+     "explode": [
+      -158.0,
+      0.0,
+      36.0
+     ],
+     "label": "Bouchon de vidange et son joint neuf"
+    },
+    {
+     "call": "pf_joints_bouchon();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -158.0,
+      0.0,
+      62.0
+     ],
+     "label": "Bouchon de vidange et son joint neuf"
+    }
+   ],
+   "ancre": [
+    -94,
+    332,
+    16
+   ]
+  },
+  {
+   "id": "visserie",
+   "libelle": "Visserie, écrous freins et rondelles",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Vis à tête hexagonale",
+    "Vis à six pans creux",
+    "Écrou à bague nylon",
+    "Écrou frein tout métal",
+    "Rondelle plate",
+    "Rondelle élastique"
+   ],
+   "precision": "Le chiffre sur la tête est la classe de résistance (ISO 898-1). Le premier nombre donne la résistance à la rupture : 800 MPa pour une 8.8, 1 000 MPa pour une 10.9, 1 200 MPa pour une 12.9, en valeur nominale. L'écrou à bague nylon freine par frottement ; il perd son effet au-dessus de 120 °C environ",
+   "qte": "Selon l'assemblage",
+   "position": "Toute la voiture",
+   "conseil": "Remplacer une vis par la même : diamètre, pas, longueur, classe. Jamais une classe plus faible, et pas une plus dure sans accord du constructeur. ÉCROU AUTOFREINÉ À USAGE UNIQUE : un neuf à chaque démontage, surtout en direction et en suspension. Pas de bague nylon près de l'échappement. Vis serrée à l'angle : la remplacer si le constructeur le demande. Serrer à la clé dynamométrique.",
+   "associees": [
+    "goupilles",
+    "joints"
+   ],
+   "num": 9,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_visserie_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_visserie_bac();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_visserie_vis0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl0();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl1();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis2();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl2();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis3();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl3();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis4();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl4();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis5();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl5();",
+     "mat": "petites_fournitures_encre",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis6();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_cl6();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à tête hexagonale, classe marquée"
+    },
+    {
+     "call": "pf_visserie_vis7();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis à six pans creux, 12.9"
+    },
+    {
+     "call": "pf_visserie_nyl0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylb0();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylc0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nyl1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylb1();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylc1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nyl2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylb2();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_nylc2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrous freins"
+    },
+    {
+     "call": "pf_visserie_metal();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou frein tout métal"
+    },
+    {
+     "call": "pf_visserie_rd0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles"
+    },
+    {
+     "call": "pf_visserie_rd1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles"
+    },
+    {
+     "call": "pf_visserie_rd2();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles"
+    },
+    {
+     "call": "pf_visserie_rd3();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rondelles"
+    },
+    {
+     "call": "pf_visserie_a_vis();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      -24.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_r1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_t1();",
+     "mat": "petites_fournitures_gris_clair",
+     "explode": [
+      -253.0,
+      12.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_t2();",
+     "mat": "petites_fournitures_gris",
+     "explode": [
+      -253.0,
+      28.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_r2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      46.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_e();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      60.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_n();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -253.0,
+      60.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    },
+    {
+     "call": "pf_visserie_a_c();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      60.0,
+      14.0
+     ],
+     "label": "Assemblage : vis, rondelles, écrou frein"
+    }
+   ],
+   "ancre": [
+    241,
+    -532,
+    16
+   ]
+  },
+  {
+   "id": "goupilles",
+   "libelle": "Goupilles, circlips et clips",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Goupille fendue",
+    "Goupille bêta",
+    "Goupille élastique",
+    "Circlip extérieur pour arbre",
+    "Circlip intérieur pour alésage"
+   ],
+   "precision": "Ils empêchent une pièce de sortir. La goupille fendue bloque un écrou crénelé, le circlip se loge dans une gorge. Extérieur : sur un arbre. Intérieur : dans un alésage",
+   "qte": "Selon l'assemblage",
+   "position": "Rotules, moyeux, transmissions, étriers",
+   "conseil": "GOUPILLE FENDUE À USAGE UNIQUE : toujours une neuve, une goupille redressée casse. Trou pas en face : serrer jusqu'au créneau suivant, ne jamais desserrer. Circlip de transmission ou de roulement : neuf à chaque démontage. Pince à circlips adaptée et lunettes, il saute facilement. Vérifier qu'il est entré partout dans sa gorge : il doit tourner librement.",
+   "associees": [
+    "visserie"
+   ],
+   "num": 10,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_goupilles_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_goupilles_bac();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_goupilles_fend0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles fendues"
+    },
+    {
+     "call": "pf_goupilles_fend1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles fendues"
+    },
+    {
+     "call": "pf_goupilles_fend2();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles fendues"
+    },
+    {
+     "call": "pf_goupilles_fend3();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles fendues"
+    },
+    {
+     "call": "pf_goupilles_circ0();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Circlips"
+    },
+    {
+     "call": "pf_goupilles_circ1();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Circlips"
+    },
+    {
+     "call": "pf_goupilles_circ2();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Circlips"
+    },
+    {
+     "call": "pf_goupilles_circ3();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Circlips"
+    },
+    {
+     "call": "pf_goupilles_circ4();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Circlips"
+    },
+    {
+     "call": "pf_goupilles_beta0();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles bêta et élastiques"
+    },
+    {
+     "call": "pf_goupilles_beta1();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles bêta et élastiques"
+    },
+    {
+     "call": "pf_goupilles_elas0();",
+     "mat": "petites_fournitures_ressort",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles bêta et élastiques"
+    },
+    {
+     "call": "pf_goupilles_elas1();",
+     "mat": "petites_fournitures_ressort",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles bêta et élastiques"
+    },
+    {
+     "call": "pf_goupilles_elas2();",
+     "mat": "petites_fournitures_ressort",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Goupilles bêta et élastiques"
+    },
+    {
+     "call": "pf_goupilles_c_axe();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou crénelé et goupille"
+    },
+    {
+     "call": "pf_goupilles_c_filet();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écrou crénelé et goupille"
+    },
+    {
+     "call": "pf_goupilles_c_ecrou();",
+     "mat": "petites_fournitures_laiton",
+     "explode": [
+      -253.0,
+      0.0,
+      32.0
+     ],
+     "label": "Écrou crénelé et goupille"
+    },
+    {
+     "call": "pf_goupilles_c_goup();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -253.0,
+      -62.0,
+      32.0
+     ],
+     "label": "Écrou crénelé et goupille"
+    },
+    {
+     "call": "pf_goupilles_x_axe();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Axe et circlip"
+    },
+    {
+     "call": "pf_goupilles_x_roul();",
+     "mat": "petites_fournitures_chrome",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Axe et circlip"
+    },
+    {
+     "call": "pf_goupilles_x_circ();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      36.0
+     ],
+     "label": "Axe et circlip"
+    }
+   ],
+   "ancre": [
+    241,
+    -244,
+    16
+   ]
+  },
+  {
+   "id": "ampoules",
+   "libelle": "Ampoules de rechange",
+   "vendable": true,
+   "canal": "Rechange indépendante, centres auto",
+   "sous_familles": [
+    "H7 et H4 de projecteur",
+    "P21W de feu stop ou clignotant",
+    "W5W sans culot",
+    "Navette C5W d'éclairage de plaque"
+   ],
+   "precision": "Le repère gravé sur le culot désigne l'ampoule : il doit être identique. Une H4 a deux filaments, pour le croisement et la route ; une H7 n'en a qu'un. L'ampoule orange va dans un clignotant à verre clair",
+   "qte": "Une de chaque type utilisé ; changer les projecteurs par paire",
+   "position": "Projecteurs, feux arrière, plaque, habitacle",
+   "conseil": "Feux éteints, ampoule froide. NE PAS TOUCHER LE VERRE d'une halogène avec les doigts : le gras le fait surchauffer. Le gaz est sous pression : lunettes conseillées. Garder la puissance d'origine. Culot noirci ou connecteur fondu : le réparer avant de poser une ampoule neuve. Contrôler le réglage des projecteurs après l'échange. Projecteur à DEL ou au xénon : suivre la méthode du constructeur.",
+   "associees": [
+    "fusibles"
+   ],
+   "num": 11,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_ampoules_socle();",
+     "mat": "petites_fournitures_bac",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_ampoules_titre();",
+     "mat": "petites_fournitures_bac_texte",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "call": "pf_ampoules_h_culot0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Projecteur H7"
+    },
+    {
+     "call": "pf_ampoules_h_verre0();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      44.0
+     ],
+     "label": "Projecteur H7"
+    },
+    {
+     "call": "pf_ampoules_h_bout0();",
+     "mat": "petites_fournitures_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      44.0
+     ],
+     "label": "Projecteur H7"
+    },
+    {
+     "call": "pf_ampoules_h_fil0();",
+     "mat": "petites_fournitures_filament",
+     "explode": [
+      -253.0,
+      0.0,
+      8.0
+     ],
+     "label": "Projecteur H7"
+    },
+    {
+     "call": "pf_ampoules_h_culot1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Projecteur H4"
+    },
+    {
+     "call": "pf_ampoules_h_verre1();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      44.0
+     ],
+     "label": "Projecteur H4"
+    },
+    {
+     "call": "pf_ampoules_h_bout1();",
+     "mat": "petites_fournitures_bleu",
+     "explode": [
+      -253.0,
+      0.0,
+      44.0
+     ],
+     "label": "Projecteur H4"
+    },
+    {
+     "call": "pf_ampoules_h_fil1();",
+     "mat": "petites_fournitures_filament",
+     "explode": [
+      -253.0,
+      0.0,
+      8.0
+     ],
+     "label": "Projecteur H4"
+    },
+    {
+     "call": "pf_ampoules_h_coupelle();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -253.0,
+      0.0,
+      8.0
+     ],
+     "label": "Projecteur H4"
+    },
+    {
+     "call": "pf_ampoules_p_culot0();",
+     "mat": "petites_fournitures_laiton",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_p_verre0();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      34.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_p_fil0();",
+     "mat": "petites_fournitures_filament",
+     "explode": [
+      -253.0,
+      0.0,
+      12.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_p_culot1();",
+     "mat": "petites_fournitures_laiton",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_p_verre1();",
+     "mat": "petites_fournitures_orange_clair",
+     "explode": [
+      -253.0,
+      0.0,
+      34.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_p_fil1();",
+     "mat": "petites_fournitures_filament",
+     "explode": [
+      -253.0,
+      0.0,
+      12.0
+     ],
+     "label": "Feu P21W"
+    },
+    {
+     "call": "pf_ampoules_w_verre0();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      24.0
+     ],
+     "label": "Feu W5W"
+    },
+    {
+     "call": "pf_ampoules_w_verre1();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      24.0
+     ],
+     "label": "Feu W5W"
+    },
+    {
+     "call": "pf_ampoules_w_verre2();",
+     "mat": "petites_fournitures_orange_clair",
+     "explode": [
+      -253.0,
+      0.0,
+      24.0
+     ],
+     "label": "Feu W5W"
+    },
+    {
+     "call": "pf_ampoules_n_verre0();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      26.0
+     ],
+     "label": "Navette C5W"
+    },
+    {
+     "call": "pf_ampoules_n_bout0();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -253.0,
+      0.0,
+      26.0
+     ],
+     "label": "Navette C5W"
+    },
+    {
+     "call": "pf_ampoules_n_verre1();",
+     "mat": "petites_fournitures_verre",
+     "explode": [
+      -253.0,
+      0.0,
+      26.0
+     ],
+     "label": "Navette C5W"
+    },
+    {
+     "call": "pf_ampoules_n_bout1();",
+     "mat": "petites_fournitures_etain",
+     "explode": [
+      -253.0,
+      0.0,
+      26.0
+     ],
+     "label": "Navette C5W"
+    }
+   ],
+   "ancre": [
+    241,
+    44,
+    16
+   ]
+  },
+  {
+   "id": "abrasifs",
+   "libelle": "Abrasifs à main",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables d'atelier",
+   "sous_familles": [
+    "Papier à sec",
+    "Papier à l'eau",
+    "Toile émeri",
+    "Laine d'acier",
+    "Tampon non tissé",
+    "Cale à poncer"
+   ],
+   "precision": "Plus le chiffre du grain est grand, plus l'abrasif est fin : P80 creuse, P240 prépare, P1000 finit à l'eau. La laine d'acier nettoie un métal nu. Le tampon non tissé dépolit et nettoie sans creuser",
+   "qte": "Quelques feuilles de chaque grain",
+   "position": "Préparation de surface, nettoyage",
+   "conseil": "Poncer avec une cale sur une surface plane : les doigts creusent. Passer d'un grain au suivant sans trop en sauter. Ne pas poncer une portée de joint ni une surface d'étanchéité sans accord du constructeur : une rayure suffit à faire fuir. La laine d'acier laisse des fils conducteurs qui rouillent : pas près d'un connecteur ni d'un calculateur. Masque et lunettes.",
+   "associees": [
+    "rubans"
+   ],
+   "num": 12,
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "pf_abrasifs_feuille0();",
+     "mat": "petites_fournitures_abrasif_gros",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_grain0();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_feuille1();",
+     "mat": "petites_fournitures_abrasif",
+     "explode": [
+      -253.0,
+      0.0,
+      12.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_grain1();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      12.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_feuille2();",
+     "mat": "petites_fournitures_abrasif_fin",
+     "explode": [
+      -253.0,
+      0.0,
+      24.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_grain2();",
+     "mat": "petites_fournitures_encre_claire",
+     "explode": [
+      -253.0,
+      0.0,
+      24.0
+     ],
+     "label": "Papier abrasif, du gros au fin"
+    },
+    {
+     "call": "pf_abrasifs_laine();",
+     "mat": "petites_fournitures_acier",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Laine d'acier"
+    },
+    {
+     "call": "pf_abrasifs_laine_c();",
+     "mat": "petites_fournitures_acier_noir",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Laine d'acier"
+    },
+    {
+     "call": "pf_abrasifs_tampon0();",
+     "mat": "petites_fournitures_vert",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tampons non tissés"
+    },
+    {
+     "call": "pf_abrasifs_tampon1();",
+     "mat": "petites_fournitures_rouge_sombre",
+     "explode": [
+      -253.0,
+      0.0,
+      28.0
+     ],
+     "label": "Tampons non tissés"
+    },
+    {
+     "call": "pf_abrasifs_cale_f();",
+     "mat": "petites_fournitures_abrasif",
+     "explode": [
+      -253.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cale à main"
+    },
+    {
+     "call": "pf_abrasifs_cale();",
+     "mat": "petites_fournitures_gris",
+     "explode": [
+      -253.0,
+      0.0,
+      20.0
+     ],
+     "label": "Cale à main"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "pf_etabli_plan();",
+     "mat": "petites_fournitures_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}

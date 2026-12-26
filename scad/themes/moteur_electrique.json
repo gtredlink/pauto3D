@@ -724,7 +724,7 @@
      "label": "Joint de sortie gauche",
      "explode": [
       0,
-      760,
+      710,
       0
      ]
     }
@@ -1057,7 +1057,7 @@
      "mat": "moteur_electrique_contexte",
      "explode": [
       0,
-      830,
+      880,
       0
      ]
     }

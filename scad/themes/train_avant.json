@@ -54,7 +54,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      435,
+      350,
       20
      ],
      "label": "Côté gauche (éclaté)"
@@ -107,7 +107,7 @@
      "mat": "train_avant_moyeu",
      "explode": [
       0,
-      375,
+      290,
       20
      ],
      "label": "Moyeu à bride"
@@ -127,7 +127,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      375,
+      290,
       20
      ],
      "label": "Moyeu à bride"
@@ -182,7 +182,7 @@
      "mat": "acier_poli",
      "explode": [
       0,
-      305,
+      40,
       20
      ],
      "label": "Roulement à deux rangées de billes"
@@ -202,7 +202,7 @@
      "mat": "jambe_avant_caoutchouc",
      "explode": [
       0,
-      305,
+      40,
       20
      ],
      "label": "Roulement à deux rangées de billes"
@@ -222,7 +222,7 @@
      "mat": "jambe_avant_zingue",
      "explode": [
       0,
-      252,
+      12,
       20
      ],
      "label": "Circlip"

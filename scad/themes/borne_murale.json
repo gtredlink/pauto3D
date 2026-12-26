@@ -769,7 +769,12 @@
     {
      "call": "bm_vis_mur();",
      "mat": "acier",
-     "label": "Variante A — fixation directe : vis M6"
+     "label": "Variante A — fixation directe : vis M6",
+     "explode": [
+      0,
+      -135,
+      0
+     ]
     },
     {
      "call": "bm_chevilles();",

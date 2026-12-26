@@ -123,7 +123,7 @@
     "Tube rigide plastique ou aluminium",
     "Durite à raccord rapide avec joint"
    ],
-   "precision": "Air comprimé chaud (ordre de grandeur : 150 à 200 °C) ; Ø intérieur courant 45 à 60 mm. Modèle représenté : deux durites et un tube rigide, à colliers",
+   "precision": "Air comprimé, chaud avant l'échangeur (ordre de grandeur : 120 à 200 °C, parfois plus à forte charge), refroidi après ; Ø intérieur courant 45 à 60 mm. Modèle représenté : deux durites et un tube rigide, à colliers",
    "qte": "1 ligne (2 durites + 1 tube)",
    "position": "De la sortie du compresseur à l'échangeur, par le côté boîte de vitesses",
    "conseil": "Trace d'huile, gonflement ou craquelure : remplacer. Une fuite donne sifflement, fumée et manque de puissance. Embouts dégraissés et secs au montage.",
@@ -201,8 +201,8 @@
      "call": "sur_durite(SUR_PB1);",
      "mat": "suralimentation_durite",
      "explode": [
-      150,
-      -110,
+      60,
+      -420,
       -60
      ],
      "label": "Durite côté échangeur"
@@ -298,8 +298,8 @@
      "call": "sur_collier_n(4);",
      "mat": "acier",
      "explode": [
-      200,
-      -110,
+      110,
+      -420,
       -60
      ],
      "label": "Circuit échangeur → papillon"

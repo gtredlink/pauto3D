@@ -289,7 +289,7 @@
     "chaine_distribution"
    ],
    "explode": [
-    -235,
+    -385,
     0,
     0
    ],
@@ -304,7 +304,7 @@
      "mat": "acier",
      "label": "Piston à gorges de cliquet",
      "explode": [
-      -235,
+      -385,
       -62,
       1.8
      ]
@@ -314,7 +314,7 @@
      "mat": "acier_poli",
      "label": "Ressort",
      "explode": [
-      -235,
+      -385,
       -31,
       0.9
      ]
@@ -324,7 +324,7 @@
      "mat": "kit_chaine_distribution_zingue",
      "label": "Jonc de cliquet (retient le piston)",
      "explode": [
-      -235,
+      -385,
       -31,
       16
      ]
@@ -334,7 +334,7 @@
      "mat": "kit_chaine_distribution_zingue",
      "label": "Vis de fixation (2)",
      "explode": [
-      -285,
+      -435,
       0,
       0
      ]
@@ -362,7 +362,7 @@
     "tendeur"
    ],
    "explode": [
-    -125,
+    -280,
     0,
     0
    ],
@@ -402,7 +402,7 @@
      "mat": "kit_chaine_distribution_zingue",
      "label": "Vis et axe de pivot",
      "explode": [
-      -180,
+      -340,
       0,
       0
      ]
@@ -431,7 +431,7 @@
     "pignon_vilebrequin"
    ],
    "explode": [
-    -395,
+    -215,
     0,
     0
    ],

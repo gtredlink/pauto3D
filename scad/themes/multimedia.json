@@ -331,9 +331,9 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -71.3,
+      -137.9,
       0,
-      23.2
+      44.8
      ]
     },
     {
@@ -687,7 +687,7 @@
      "mat": "acier",
      "label": "Vis de fixation",
      "explode": [
-      -290,
+      -360,
       -140,
       -20
      ]

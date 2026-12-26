@@ -656,7 +656,7 @@
      "explode": [
       -288,
       0,
-      -165
+      -40
      ],
      "label": "Vis et écrous, bride flexible / catalyseur (×2)"
     },
@@ -666,7 +666,7 @@
      "explode": [
       -238,
       0,
-      -165
+      -40
      ],
      "label": "Vis et écrous, bride flexible / catalyseur (×2)"
     },
@@ -676,7 +676,7 @@
      "explode": [
       -388,
       0,
-      -165
+      -40
      ],
      "label": "Vis et écrous, bride catalyseur / filtre à particules (GPF) (×2)"
     },
@@ -686,7 +686,7 @@
      "explode": [
       -338,
       0,
-      -165
+      -40
      ],
      "label": "Vis et écrous, bride catalyseur / filtre à particules (GPF) (×2)"
     }
@@ -741,7 +741,7 @@
      "call": "ech_joint_3();",
      "mat": "echappement_graphite",
      "explode": [
-      -265,
+      -255,
       0,
       -40
      ],
@@ -751,7 +751,7 @@
      "call": "ech_joint_4();",
      "mat": "echappement_graphite",
      "explode": [
-      -365,
+      -355,
       0,
       -40
      ],

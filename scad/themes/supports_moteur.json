@@ -131,9 +131,9 @@
      "call": "sup_m_vis_bras();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -606,
-      -200,
-      133
+      0,
+      0,
+      250
      ],
      "label": "Vis du bras sur le moteur"
     },
@@ -141,9 +141,9 @@
      "call": "sup_m_ecrou_bras();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -606,
-      -200,
-      126
+      0,
+      0,
+      255
      ],
      "label": "Écrou du goujon (support moteur)"
     },
@@ -151,9 +151,9 @@
      "call": "sup_m_vis_embase();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -606,
-      -200,
-      70
+      0,
+      0,
+      260
      ],
      "label": "Vis de l'embase sur le longeron"
     },
@@ -161,9 +161,9 @@
      "call": "sup_m_vis_platine();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -612,
-      -488,
-      108
+      0,
+      0,
+      245
      ],
      "label": "Vis de la platine sur le longeron"
     },
@@ -171,9 +171,9 @@
      "call": "sup_m_vis_noyau();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -717,
-      -488,
-      72
+      -110,
+      0,
+      135
      ],
      "label": "Boulon du support de boîte"
     },
@@ -181,9 +181,9 @@
      "call": "sup_m_ecrou_noyau();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -562,
-      -488,
-      72
+      50,
+      0,
+      135
      ],
      "label": "Écrou du support de boîte"
     },
@@ -191,9 +191,9 @@
      "call": "sup_m_vis_biel();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -290,
-      -554,
-      150
+      0,
+      -150,
+      0
      ],
      "label": "Boulons de la biellette"
     },
@@ -201,9 +201,9 @@
      "call": "sup_m_ecrou_biel();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -290,
-      -359,
-      150
+      0,
+      45,
+      0
      ],
      "label": "Écrous de la biellette"
     }
@@ -241,9 +241,9 @@
      "call": "sup_m_bras();",
      "mat": "supports_moteur_alu",
      "explode": [
-      -606,
-      -200,
-      90
+      0,
+      0,
+      190
      ],
      "label": "Bras en aluminium coulé"
     },
@@ -251,9 +251,9 @@
      "call": "sup_m_corps_acier();",
      "mat": "supports_moteur_zingue",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -261,9 +261,9 @@
      "call": "sup_m_embase();",
      "mat": "supports_moteur_zingue",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -271,9 +271,9 @@
      "call": "sup_m_noyau();",
      "mat": "supports_moteur_alu",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -281,9 +281,9 @@
      "call": "sup_m_goujon();",
      "mat": "supports_moteur_vis",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -291,9 +291,9 @@
      "call": "sup_m_corps_gomme();",
      "mat": "supports_moteur_gomme",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -301,9 +301,9 @@
      "call": "sup_m_corps_alu();",
      "mat": "supports_moteur_cloison",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -311,9 +311,9 @@
      "call": "sup_m_corps_liquide();",
      "mat": "supports_moteur_liquide",
      "explode": [
-      -606,
-      -200,
-      28
+      0,
+      0,
+      90
      ],
      "label": "Bloc hydroélastique"
     },
@@ -321,9 +321,9 @@
      "call": "sup_m_panneau_acier();",
      "mat": "supports_moteur_zingue",
      "explode": [
-      -526,
-      -300,
-      28
+      80,
+      -100,
+      90
      ],
      "label": "Panneau de coupe écarté"
     },
@@ -331,9 +331,9 @@
      "call": "sup_m_panneau_gomme();",
      "mat": "supports_moteur_gomme",
      "explode": [
-      -526,
-      -300,
-      28
+      80,
+      -100,
+      90
      ],
      "label": "Panneau de coupe écarté"
     },
@@ -341,9 +341,9 @@
      "call": "sup_m_panneau_alu();",
      "mat": "supports_moteur_cloison",
      "explode": [
-      -526,
-      -300,
-      28
+      80,
+      -100,
+      90
      ],
      "label": "Panneau de coupe écarté"
     }
@@ -379,27 +379,27 @@
      "call": "sup_m_cage();",
      "mat": "supports_moteur_cage",
      "explode": [
-      -612,
-      -488,
-      72
+      0,
+      0,
+      135
      ]
     },
     {
      "call": "sup_m_boite_gomme();",
      "mat": "supports_moteur_gomme",
      "explode": [
-      -612,
-      -488,
-      72
+      0,
+      0,
+      135
      ]
     },
     {
      "call": "sup_m_boite_noyau();",
      "mat": "supports_moteur_alu",
      "explode": [
-      -612,
-      -488,
-      72
+      0,
+      0,
+      135
      ]
     }
    ],
@@ -447,9 +447,9 @@
      "call": "sup_m_biellette();",
      "mat": "supports_moteur_alu",
      "explode": [
-      -290,
-      -404,
-      150
+      0,
+      0,
+      -110
      ]
     }
    ]
@@ -482,9 +482,9 @@
      "call": "sup_m_gros_gomme();",
      "mat": "supports_moteur_gomme",
      "explode": [
-      -290,
-      -484,
-      150
+      0,
+      -80,
+      -110
      ],
      "label": "Gros silent-bloc à alvéoles (côté berceau)"
     },
@@ -492,9 +492,9 @@
      "call": "sup_m_gros_bagues();",
      "mat": "supports_moteur_zingue",
      "explode": [
-      -290,
-      -484,
-      150
+      0,
+      -80,
+      -110
      ],
      "label": "Gros silent-bloc à alvéoles (côté berceau)"
     },
@@ -502,9 +502,9 @@
      "call": "sup_m_petit_gomme();",
      "mat": "supports_moteur_gomme",
      "explode": [
-      -290,
-      -459,
-      150
+      0,
+      -55,
+      -110
      ],
      "label": "Petit silent-bloc (côté boîte)"
     },
@@ -512,9 +512,9 @@
      "call": "sup_m_petit_bagues();",
      "mat": "supports_moteur_zingue",
      "explode": [
-      -290,
-      -459,
-      150
+      0,
+      -55,
+      -110
      ],
      "label": "Petit silent-bloc (côté boîte)"
     }

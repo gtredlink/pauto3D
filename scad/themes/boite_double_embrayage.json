@@ -1,0 +1,2043 @@
+{
+ "id": "boite_double_embrayage",
+ "titre": "Boîte à double embrayage",
+ "scad": "boite_double_embrayage.scad",
+ "camera": [
+  0.93,
+  -0.3,
+  0.27
+ ],
+ "materiaux": {
+  "boite_double_embrayage_impair": {
+   "color": [
+    0.8,
+    0.5,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "boite_double_embrayage_pair": {
+   "color": [
+    0.74,
+    0.24,
+    0.32
+   ],
+   "metalness": 0.75,
+   "roughness": 0.36
+  },
+  "boite_double_embrayage_roues": {
+   "color": [
+    0.3,
+    0.58,
+    0.36
+   ],
+   "metalness": 0.8,
+   "roughness": 0.36
+  },
+  "boite_double_embrayage_baladeur": {
+   "color": [
+    0.24,
+    0.45,
+    0.74
+   ],
+   "metalness": 0.8,
+   "roughness": 0.34
+  },
+  "boite_double_embrayage_fou": {
+   "color": [
+    0.66,
+    0.67,
+    0.7
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_double_embrayage_moyeu": {
+   "color": [
+    0.45,
+    0.46,
+    0.49
+   ],
+   "metalness": 1,
+   "roughness": 0.4
+  },
+  "boite_double_embrayage_bague": {
+   "color": [
+    0.8,
+    0.56,
+    0.24
+   ],
+   "metalness": 1,
+   "roughness": 0.34
+  },
+  "boite_double_embrayage_carter": {
+   "color": [
+    0.74,
+    0.76,
+    0.79
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.17
+  },
+  "boite_double_embrayage_fourchette": {
+   "color": [
+    0.62,
+    0.56,
+    0.47
+   ],
+   "metalness": 0.75,
+   "roughness": 0.45
+  },
+  "boite_double_embrayage_inverseur": {
+   "color": [
+    0.62,
+    0.36,
+    0.62
+   ],
+   "metalness": 0.6,
+   "roughness": 0.4
+  },
+  "boite_double_embrayage_levre": {
+   "color": [
+    0.35,
+    0.18,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "boite_double_embrayage_garniture": {
+   "color": [
+    0.24,
+    0.2,
+    0.17
+   ],
+   "metalness": 0.1,
+   "roughness": 0.85
+  },
+  "boite_double_embrayage_tole": {
+   "color": [
+    0.5,
+    0.51,
+    0.54
+   ],
+   "metalness": 1,
+   "roughness": 0.36
+  },
+  "boite_double_embrayage_ressort": {
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "boite_double_embrayage_papier": {
+   "color": [
+    0.87,
+    0.79,
+    0.58
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "boite_double_embrayage_repos": {
+   "color": [
+    0.5,
+    0.5,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.7
+  },
+  "boite_double_embrayage_etiquette": {
+   "color": [
+    0.95,
+    0.95,
+    0.93
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "boite_double_embrayage_trajet": {
+   "color": [
+    0.98,
+    0.86,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_double_embrayage_impair_pale": {
+   "color": [
+    0.9,
+    0.74,
+    0.56
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "boite_double_embrayage_pair_pale": {
+   "color": [
+    0.88,
+    0.62,
+    0.66
+   ],
+   "metalness": 0.1,
+   "roughness": 0.6
+  },
+  "boite_double_embrayage_bidon": {
+   "color": [
+    0.1,
+    0.25,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "boite_double_embrayage_couvercle": {
+   "color": [
+    0.2,
+    0.21,
+    0.23
+   ],
+   "metalness": 0.1,
+   "roughness": 0.5,
+   "opacity": 0.32
+  }
+ },
+ "sources": [
+  {
+   "titre": "Notice de formation constructeur, boîte à double embrayage à bain d'huile, six rapports : schéma général (p. 10), arbres primaires (p. 14), secondaire 1 (p. 16) et trajet de la force (p. 23) regardés en image ; 7,2 L, températures de protection 138 et 145 °C, pompe à croissant",
+   "url": "https://www.vaglinks.com/Docs/SSP/VWUSA.COM_SSP_851403_DSG.pdf"
+  },
+  {
+   "titre": "Manuel d'atelier : quantités d'huile, 6,9 à 7,2 L au premier remplissage, 5,2 L à la vidange",
+   "url": "https://workshop-manuals.com/volkswagen/golf-mk6/power_transmission/6-speed_dual_clutch_gearbox_02e/technical_data/capacity/"
+  },
+  {
+   "titre": "Manuel d'atelier : contrôle du niveau, huile à 35 °C au plus au début du contrôle",
+   "url": "https://workshop-manuals.com/skoda/octavia-mk2/power_transmission/gearbox_02e-dsg/gearbox_mechanicsoperation_constructiondiff./change_the_gearbox_oil_and_filter_of_the_automatic_gearbox_dsg_and_at_the_same_time_check_the_oil_level/"
+  },
+  {
+   "titre": "Brochure d'équipementier, double embrayage à sec : outillage, équilibrage, réglage de base",
+   "url": "https://www.der-ersatzteile-profi.de/images/products/tecdoc/0006_DOC/602_FORD_BR_VERB_EN.PDF"
+  },
+  {
+   "titre": "Notice d'équipementier, double embrayage à sec : fluides, adaptation et essai routier après la pose",
+   "url": "https://billswebspace.com/LUKTCTservice.pdf"
+  },
+  {
+   "titre": "Notice d'utilisation constructeur : protection de l'embrayage en surchauffe",
+   "url": "https://ownersmanual.kia.com/full_webhelp/MQ4/2022/en_GB/topics/chapter5_8_3.html"
+  },
+  {
+   "titre": "Bulletins techniques constructeur : anneau d'arrêt à remplacer ; réglages de base après remplacement",
+   "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10185035-0001.pdf"
+  }
+ ],
+ "pieces": [
+  {
+   "id": "reperes",
+   "num": 1,
+   "libelle": "Trajet de la force et présélection (repère de lecture)",
+   "vendable": false,
+   "precision": "Boîte dépliée, ligne jaune = trajet de la force. À GAUCHE, 3e : l'embrayage K1 est serré et entraîne l'arbre plein (orange) ; la 4e est déjà engagée sur l'arbre creux (carmin), qui tourne sans rien transmettre. AU MILIEU, le passage : K1 lâche pendant que K2 serre, le couple passe de l'un à l'autre. À DROITE, 4e : K2 est serré, K1 ouvert. Bleu = baladeur, vert = vers les roues, gris = pignon libre",
+   "qte": "2 trajets et 1 passage",
+   "position": "Repère de lecture, hors de l'ensemble",
+   "conseil": "Un défaut sur les seuls rapports impairs, ou sur les seuls pairs, désigne une moitié de la boîte : son embrayage, sa commande ou son arbre. Un défaut sur un seul rapport désigne plutôt sa fourchette, son synchroniseur ou le capteur de position. Le calculateur devine le rapport à préparer d'après l'accélération : s'il se trompe, le passage est un peu plus long, sans que ce soit une panne.",
+   "associees": [
+    "double_embrayage",
+    "arbres",
+    "mecatronique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "ancre": [
+    64,
+    -20,
+    60
+   ],
+   "geo": [
+    {
+     "call": "dce_q_tambour(0);",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_k1(0);",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_k2(0);",
+     "mat": "boite_double_embrayage_pair_pale",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_vert(0);",
+     "mat": "boite_double_embrayage_roues",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_gris(0);",
+     "mat": "boite_double_embrayage_repos",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_bleu(0);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_trajet(0);",
+     "mat": "boite_double_embrayage_trajet",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_plaque(0);",
+     "mat": "plastique_noir",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_texte(0);",
+     "mat": "boite_double_embrayage_etiquette",
+     "label": "Rapport impair : K1 serré, la force passe par l'arbre plein et la 3e ; la 4e est déjà engagée, son embrayage est ouvert",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_c_axes();",
+     "mat": "boite_double_embrayage_repos",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_c_k1();",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_c_k2();",
+     "mat": "boite_double_embrayage_pair",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_c_texte();",
+     "mat": "boite_double_embrayage_repos",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_plaque(1);",
+     "mat": "plastique_noir",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_texte(1);",
+     "mat": "boite_double_embrayage_etiquette",
+     "label": "Passage : K1 s'ouvre pendant que K2 se ferme, la force ne s'interrompt presque pas",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_tambour(2);",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_k1(2);",
+     "mat": "boite_double_embrayage_impair_pale",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_k2(2);",
+     "mat": "boite_double_embrayage_pair",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_vert(2);",
+     "mat": "boite_double_embrayage_roues",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_gris(2);",
+     "mat": "boite_double_embrayage_repos",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_bleu(2);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_trajet(2);",
+     "mat": "boite_double_embrayage_trajet",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_plaque(2);",
+     "mat": "plastique_noir",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_q_texte(2);",
+     "mat": "boite_double_embrayage_etiquette",
+     "label": "Rapport pair : K2 serré, la force passe par l'arbre creux et la 4e ; la boîte peut alors préparer la 5e ou la 3e",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "boite",
+   "num": 2,
+   "libelle": "Boîte à double embrayage complète",
+   "vendable": true,
+   "canal": "Échange standard (boîte reconditionnée contre l'ancienne) ou réseau constructeur, neuve",
+   "sous_familles": [
+    "Boîte en échange standard",
+    "Boîte neuve",
+    "Boîte d'occasion contrôlée",
+    "Vis de carter"
+   ],
+   "precision": "Modèle représenté : boîte transversale à six rapports pour traction, double embrayage à bain d'huile, deux arbres secondaires. Rapports totaux représentés, pont compris : 14,5 – 8,8 – 6,2 – 4,5 – 3,5 – 2,9, marche arrière 13,3. Existe aussi avec davantage de rapports, et à embrayages à sec sur les petites motorisations. Carter en aluminium, représenté translucide",
+   "qte": "1",
+   "position": "Au bout du moteur, côté gauche, en travers du véhicule",
+   "conseil": "Relever le code de la boîte : la démultiplication et le logiciel changent d'une version à l'autre. Avant de condamner la boîte : batterie, codes défaut, niveau et état de l'huile, valeurs d'adaptation. À l'échange : volant bimasse contrôlé, joints de sortie neufs, huile et filtre neufs, circuit de refroidissement rincé, douilles de centrage en place. Puis codage, réglage de base et essai routier d'apprentissage.",
+   "associees": [
+    "mecatronique",
+    "double_embrayage",
+    "huile",
+    "volant_bimasse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_cloche();",
+     "mat": "boite_double_embrayage_carter",
+     "label": "Carter d'embrayage (cloche)",
+     "explode": [
+      0,
+      -373,
+      0
+     ]
+    },
+    {
+     "call": "dce_carter();",
+     "mat": "boite_double_embrayage_carter",
+     "label": "Carter de boîte",
+     "explode": [
+      0,
+      212,
+      0
+     ]
+    },
+    {
+     "call": "dce_vis_carter();",
+     "mat": "acier",
+     "label": "Vis de carter",
+     "explode": [
+      0,
+      252,
+      0
+     ]
+    },
+    {
+     "call": "dce_couvercle5();",
+     "mat": "boite_double_embrayage_carter",
+     "label": "Couvercle de 5e et de pompe",
+     "explode": [
+      0,
+      316,
+      0
+     ]
+    },
+    {
+     "call": "dce_vis_couvercle5();",
+     "mat": "acier",
+     "label": "Vis de couvercle",
+     "explode": [
+      0,
+      351,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huile",
+   "num": 3,
+   "libelle": "Huile de boîte à double embrayage à bain d'huile (DCT)",
+   "vendable": true,
+   "canal": "Rechange indépendante (fluides homologués par boîte), fluide d'origine au réseau constructeur",
+   "sous_familles": [
+    "Fluide DCT à la référence du constructeur",
+    "Bouchon de vidange",
+    "Rondelle de bouchon (à remplacer)"
+   ],
+   "precision": "Une seule huile pour tout faire : refroidir et faire frotter les embrayages, graisser les pignons, commander la mécatronique. La vidange ne retire qu'une partie de l'huile : la quantité à remettre est plus faible que le remplissage d'une boîte vide. Quantités à vérifier dans la documentation du constructeur. Une boîte à embrayages à sec peut avoir deux fluides : l'huile des pignons et le fluide de la commande",
+   "qte": "Selon la boîte, à vérifier dans la documentation du constructeur",
+   "position": "Carter de boîte ; bouchon dessous",
+   "conseil": "Intervalle de vidange : suivre le plan d'entretien du véhicule. Niveau à faire à la température d'huile prescrite, lue à l'outil de diagnostic. Trop froide, on remplit trop ; trop chaude, pas assez. Jamais d'huile de boîte automatique ordinaire. Huile noire à odeur de brûlé : diagnostiquer les embrayages avant de vidanger.",
+   "associees": [
+    "filtre",
+    "joints",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "ancre": [
+    60,
+    640,
+    -180
+   ],
+   "geo": [
+    {
+     "call": "dce_huile();",
+     "mat": "boite_double_embrayage_bidon",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_huile_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_huile_etiquette();",
+     "mat": "boite_double_embrayage_etiquette",
+     "label": "Bidon d'huile",
+     "explode": [
+      0,
+      0,
+      -250
+     ],
+     "variante": true
+    },
+    {
+     "call": "dce_bouchon();",
+     "mat": "acier",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      212,
+      -45
+     ]
+    },
+    {
+     "call": "dce_rondelle();",
+     "mat": "bronze",
+     "label": "Bouchon de vidange et sa rondelle",
+     "explode": [
+      0,
+      212,
+      -25
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volant_bimasse",
+   "num": 4,
+   "libelle": "Volant moteur bimasse",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou en kit avec l'embrayage) ou réseau constructeur",
+   "sous_familles": [
+    "Volant moteur bimasse pour double embrayage",
+    "Kit double embrayage et volant bimasse",
+    "Vis de volant moteur (à remplacer)"
+   ],
+   "precision": "Il amortit les à-coups du moteur avant la boîte. Pour double embrayage, son moyeu est cannelé : le tambour s'y emmanche, sans disque ni mécanisme boulonné dessus. Modèle représenté : deux ressorts en arc, couronne de démarreur, moyeu cannelé",
+   "qte": "1",
+   "position": "Sur le vilebrequin, dans la partie sèche de la cloche",
+   "conseil": "À contrôler à chaque dépose de boîte : cannelures du moyeu, pièces cassées ou déformées, couronne de démarreur, graisse projetée en quantité. De légères traces de graisse sont admises. Ce volant n'a pas de piste de friction : le jeu angulaire et le basculement ne se mesurent que si le fabricant en donne la méthode. Claquement au démarrage, au ralenti ou à l'arrêt du moteur : le volant est souvent accusé à tort. Écarter d'abord batterie, démarreur, accessoires et supports, puis contrôler le volant avant d'ouvrir la boîte. Abîmé, il se remplace avec le double embrayage. Vis neuves, serrées au couple du constructeur, souvent complété d'un angle.",
+   "associees": [
+    "double_embrayage",
+    "boite"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_volant_primaire();",
+     "mat": "acier_forge",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_couronne();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_ressorts();",
+     "mat": "boite_double_embrayage_ressort",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_flasque();",
+     "mat": "boite_double_embrayage_tole",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_couvercle();",
+     "mat": "acier",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_moyeu();",
+     "mat": "acier_poli",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    },
+    {
+     "call": "dce_volant_vis();",
+     "mat": "acier_noir",
+     "explode": [
+      0,
+      -880,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "double_embrayage",
+   "num": 5,
+   "libelle": "Double embrayage à bain d'huile (K1 et K2)",
+   "vendable": true,
+   "canal": "Rechange indépendante (kit de double embrayage, équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Kit double embrayage à bain d'huile",
+    "Kit double embrayage à sec, avec fourchettes et butées",
+    "Kit de disques K1 et K2",
+    "Outillage de pose et de réglage",
+    "Cales ou anneaux d'arrêt de réglage"
+   ],
+   "precision": "Représenté à bain d'huile : deux paquets de disques l'un dans l'autre, serrés par la pression d'huile. K1, dehors, entraîne l'arbre plein ; K2, dedans, l'arbre creux. Un seul est serré à la fois, sauf pendant le passage. Autre conception, non représentée : à sec, deux disques garnis et deux butées, sans huile, pour les couples plus faibles. Tambour ouvert d'un quart sur la vue",
+   "qte": "1 ensemble : 2 embrayages concentriques",
+   "position": "Entre le volant bimasse et la boîte ; K1 entoure K2",
+   "conseil": "Broutement au démarrage, patinage, à-coups en manœuvre : lire les températures et les valeurs d'adaptation avant de déposer, contrôler l'huile et le volant. Pose : outillage propre au modèle (extracteur, appui, gabarit de mesure). Régler le jeu de K1 et de K2 à la cote du constructeur, par cales ou anneaux d'arrêt ; anneau d'arrêt neuf. À sec : respecter les repères d'équilibrage, ne jamais tirer la boîte avec les vis. Ensuite, réglage de base à l'outil de diagnostic puis apprentissage sur route : sans lui, l'embrayage neuf broute.",
+   "associees": [
+    "volant_bimasse",
+    "huile",
+    "mecatronique",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_tambour();",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Tambour, lié au moteur",
+     "explode": [
+      0,
+      -813,
+      0
+     ]
+    },
+    {
+     "call": "hbi_couvercle_cage();",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Tambour, lié au moteur",
+     "explode": [
+      0,
+      -590,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_moyeu();",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -749,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_ames();",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -715,
+      0
+     ]
+    },
+    {
+     "call": "dce_k1_garnitures();",
+     "mat": "boite_double_embrayage_garniture",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -715,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_lamelles();",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -715,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_piston();",
+     "mat": "acier_poli",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -703,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k1_nez();",
+     "mat": "acier_poli",
+     "label": "Embrayage K1 (rapports impairs et marche arrière)",
+     "explode": [
+      0,
+      -703,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_moyeu();",
+     "mat": "boite_double_embrayage_pair",
+     "label": "Embrayage K2 (rapports pairs)",
+     "explode": [
+      0,
+      -668,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_ames();",
+     "mat": "boite_double_embrayage_pair",
+     "label": "Embrayage K2 (rapports pairs)",
+     "explode": [
+      0,
+      -640,
+      0
+     ]
+    },
+    {
+     "call": "dce_k2_garnitures();",
+     "mat": "boite_double_embrayage_garniture",
+     "label": "Embrayage K2 (rapports pairs)",
+     "explode": [
+      0,
+      -640,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_lamelles();",
+     "mat": "boite_double_embrayage_tole",
+     "label": "Embrayage K2 (rapports pairs)",
+     "explode": [
+      0,
+      -640,
+      0
+     ]
+    },
+    {
+     "call": "hbi_k2_piston();",
+     "mat": "acier_poli",
+     "label": "Embrayage K2 (rapports pairs)",
+     "explode": [
+      0,
+      -626,
+      0
+     ]
+    },
+    {
+     "call": "hbi_distributeur();",
+     "mat": "alu_piston",
+     "label": "Distributeur d'huile et ses segments",
+     "explode": [
+      0,
+      -564,
+      0
+     ]
+    },
+    {
+     "call": "hbi_distributeur_segments();",
+     "mat": "acier_noir",
+     "label": "Distributeur d'huile et ses segments",
+     "explode": [
+      0,
+      -564,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mecatronique",
+   "num": 6,
+   "libelle": "Bloc hydraulique et calculateur de boîte (mécatronique)",
+   "vendable": true,
+   "canal": "Échange standard ou réseau constructeur, neuf ; reconditionneurs spécialisés",
+   "sous_familles": [
+    "Mécatronique complète",
+    "Électrovannes seules (selon boîte)",
+    "Calculateur seul (selon boîte)",
+    "Joint de couvercle"
+   ],
+   "precision": "Elle décide et elle agit : le calculateur lit les capteurs de vitesse, de pression, de température et de position des fourchettes ; les électrovannes envoient l'huile vers K1, K2 et les vérins de fourchettes. Sur le modèle représenté, elle baigne dans l'huile de la boîte. Sur une boîte à sec, elle a souvent sa propre réserve d'huile",
+   "qte": "1",
+   "position": "Face avant de la boîte, sous un couvercle",
+   "conseil": "Boîte en mode dégradé (une moitié des rapports seulement, témoin allumé) : lire les codes, puis contrôler alimentation, connecteur, huile et filtre avant de condamner le bloc. Embrayage ou huile trop chauds : la boîte se protège, elle peut réduire le couple du moteur puis ouvrir les embrayages ; laisser refroidir et contrôler l'échangeur. Pièce fragile à l'électricité statique : toucher la masse, ne pas toucher les broches. Après remplacement : codage au véhicule, réglage de base, apprentissage des embrayages et des fourchettes, huile et filtre.",
+   "associees": [
+    "huile",
+    "filtre",
+    "fourchettes",
+    "double_embrayage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_bloc();",
+     "mat": "alu_fonderie",
+     "label": "Bloc hydraulique",
+     "explode": [
+      -100,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_electrovannes();",
+     "mat": "acier_noir",
+     "label": "Électrovannes",
+     "explode": [
+      -20,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_calculateur();",
+     "mat": "plastique_noir",
+     "label": "Calculateur",
+     "explode": [
+      70,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_calculateur_plaque();",
+     "mat": "alu_piston",
+     "label": "Calculateur",
+     "explode": [
+      70,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_couvercle_m();",
+     "mat": "boite_double_embrayage_couvercle",
+     "label": "Couvercle de mécatronique, son joint et ses vis",
+     "explode": [
+      240,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_joint_m();",
+     "mat": "caoutchouc",
+     "label": "Couvercle de mécatronique, son joint et ses vis",
+     "explode": [
+      190,
+      -1125,
+      430
+     ]
+    },
+    {
+     "call": "dce_vis_m();",
+     "mat": "acier",
+     "label": "Couvercle de mécatronique, son joint et ses vis",
+     "explode": [
+      275,
+      -1125,
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filtre",
+   "num": 7,
+   "libelle": "Filtre à huile, pompe et échangeur, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (filtre, kit de vidange) ou réseau constructeur (pompe, échangeur)",
+   "sous_familles": [
+    "Filtre à huile de boîte",
+    "Kit de vidange avec filtre, joints et bouchon",
+    "Pompe à huile",
+    "Échangeur huile / eau"
+   ],
+   "precision": "La pompe, menée par le moteur à travers l'arbre plein, fournit la pression et le débit qui refroidit les embrayages. Le filtre, en cartouche sous une cuve vissée, retient les poussières de garniture. L'échangeur cède la chaleur au liquide de refroidissement. D'autres boîtes ont une pompe électrique, ou un filtre enfermé dans le carter",
+   "qte": "1 de chaque",
+   "position": "Filtre et échangeur sur le dessus ; pompe en bout de boîte",
+   "conseil": "Filtre à remplacer avec l'huile quand le plan d'entretien le demande, et toujours après une panne d'embrayage. Joint torique de cuve neuf et huilé, cuve serrée au couple. Pression faible sur les deux embrayages : huile, filtre, puis pompe. Traces de liquide de refroidissement dans l'huile : échangeur percé, embrayages à contrôler.",
+   "associees": [
+    "huile",
+    "mecatronique",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_filtre_papier();",
+     "mat": "boite_double_embrayage_papier",
+     "label": "Filtre à huile et sa cuve",
+     "explode": [
+      0,
+      212,
+      75
+     ]
+    },
+    {
+     "call": "dce_filtre_embouts();",
+     "mat": "acier",
+     "label": "Filtre à huile et sa cuve",
+     "explode": [
+      0,
+      212,
+      75
+     ]
+    },
+    {
+     "call": "dce_filtre_cuve();",
+     "mat": "plastique_noir",
+     "label": "Filtre à huile et sa cuve",
+     "explode": [
+      0,
+      212,
+      185
+     ]
+    },
+    {
+     "call": "dce_pompe_corps();",
+     "mat": "alu_fonderie",
+     "label": "Pompe à huile et son arbre",
+     "explode": [
+      0,
+      189,
+      0
+     ]
+    },
+    {
+     "call": "dce_pompe_croissant();",
+     "mat": "alu_fonderie",
+     "label": "Pompe à huile et son arbre",
+     "explode": [
+      0,
+      189,
+      0
+     ]
+    },
+    {
+     "call": "dce_pompe_anneau();",
+     "mat": "acier",
+     "label": "Pompe à huile et son arbre",
+     "explode": [
+      0,
+      214,
+      0
+     ]
+    },
+    {
+     "call": "dce_pompe_rotor();",
+     "mat": "acier_poli",
+     "label": "Pompe à huile et son arbre",
+     "explode": [
+      0,
+      235,
+      0
+     ]
+    },
+    {
+     "call": "dce_arbre_pompe();",
+     "mat": "acier_poli",
+     "label": "Pompe à huile et son arbre",
+     "explode": [
+      0,
+      -104.40000000000009,
+      430
+     ]
+    },
+    {
+     "call": "dce_echangeur();",
+     "mat": "alu_piston",
+     "label": "Échangeur huile / eau",
+     "explode": [
+      0,
+      212,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joints",
+   "num": 8,
+   "libelle": "Joints, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Rechange indépendante (bagues, pochettes de joints) ou réseau constructeur",
+   "sous_familles": [
+    "Bague d'étanchéité d'arbre d'entrée",
+    "Joint spi de sortie de boîte",
+    "Joint torique de cuve de filtre",
+    "Pochette de joints"
+   ],
+   "precision": "Bagues à lèvre à l'entrée et aux deux sorties. Celle d'entrée sépare la cloche sèche, où tourne le volant, du compartiment d'huile du double embrayage ; elle est portée par une cloison",
+   "qte": "1 à l'entrée, 2 aux sorties",
+   "position": "Cloison d'embrayage et sorties du différentiel",
+   "conseil": "Huile dans la cloche : bague d'entrée ou joint de cloison ; à remplacer avec le double embrayage. Joints de sortie neufs à chaque dépose de transmission. Poser à l'outil, à la profondeur d'origine, lèvre lubrifiée comme le prescrit le constructeur, sans marquer la portée. Reniflard bouché : la pression chasse l'huile par les joints neufs.",
+   "associees": [
+    "huile",
+    "double_embrayage",
+    "differentiel"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_joint_entree();",
+     "mat": "boite_double_embrayage_levre",
+     "label": "Bague d'arbre d'entrée",
+     "explode": [
+      0,
+      -877,
+      0
+     ]
+    },
+    {
+     "call": "dce_cloison();",
+     "mat": "alu_fonderie",
+     "label": "Cloison d'embrayage, porte-joint",
+     "explode": [
+      0,
+      -859,
+      0
+     ]
+    },
+    {
+     "call": "dce_joint_s(0);",
+     "mat": "boite_double_embrayage_levre",
+     "label": "Sortie droite",
+     "explode": [
+      60,
+      -188.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_joint_s(1);",
+     "mat": "boite_double_embrayage_levre",
+     "label": "Sortie gauche",
+     "explode": [
+      60,
+      -59.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_filtre_joint();",
+     "mat": "caoutchouc",
+     "label": "Joint torique de cuve de filtre",
+     "explode": [
+      0,
+      212,
+      165
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arbres",
+   "num": 9,
+   "libelle": "Arbres, pignons et roulements, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les roulements, réemploi pour les arbres",
+   "sous_familles": [
+    "Arbre primaire plein",
+    "Arbre primaire creux",
+    "Arbre secondaire",
+    "Pignon seul ou couple de pignons",
+    "Kit de roulements"
+   ],
+   "precision": "Deux arbres primaires l'un dans l'autre : le plein (orange) porte la 1re, la 3e, la 5e et la marche arrière ; le creux (carmin), autour de lui, porte la 2e et le pignon commun à la 4e et à la 6e. Deux arbres secondaires se partagent les pignons fous, ce qui raccourcit la boîte. Dents représentées, primaire / secondaire : 14/48, 24/50, 30/44, 36/38, 31/34, 36/33 ; attaques 18/76 et 24/76",
+   "qte": "2 primaires, 2 secondaires, 1 inverseur",
+   "position": "Dans le carter, tous parallèles",
+   "conseil": "Bruit sur un seul rapport : denture ou aiguilles de ce rapport. Ronflement sur tous les rapports impairs, ou tous les pairs : roulements de l'arbre concerné. Particules d'acier dans l'huile ou sur l'aimant : ne pas se limiter à une vidange. Ne pas approcher d'aimant puissant des roues de capteur. Cales de jeu axial à choisir selon la mesure.",
+   "associees": [
+    "synchroniseurs",
+    "differentiel",
+    "reperes"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_primaire1();",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Arbre primaire 1, plein : rapports impairs et marche arrière",
+     "explode": [
+      0,
+      -56,
+      0
+     ]
+    },
+    {
+     "call": "dce_pignon5();",
+     "mat": "boite_double_embrayage_impair",
+     "label": "Pignon solidaire de 5e",
+     "explode": [
+      0,
+      217,
+      0
+     ]
+    },
+    {
+     "call": "dce_primaire2();",
+     "mat": "boite_double_embrayage_pair",
+     "label": "Arbre primaire 2, creux : rapports pairs",
+     "explode": [
+      0,
+      -264,
+      0
+     ]
+    },
+    {
+     "call": "dce_secondaire1();",
+     "mat": "boite_double_embrayage_roues",
+     "label": "Arbre secondaire 1 et son pignon d'attaque",
+     "explode": [
+      0,
+      -802,
+      265
+     ]
+    },
+    {
+     "call": "dce_secondaire2();",
+     "mat": "boite_double_embrayage_roues",
+     "label": "Arbre secondaire 2 et son pignon d'attaque",
+     "explode": [
+      0,
+      -1042,
+      -270
+     ]
+    },
+    {
+     "call": "dce_fou(0);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 1re",
+     "explode": [
+      0,
+      -307.4,
+      265
+     ]
+    },
+    {
+     "call": "dce_fou(1);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 2e",
+     "explode": [
+      0,
+      -589,
+      265
+     ]
+    },
+    {
+     "call": "dce_fou(2);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 3e",
+     "explode": [
+      0,
+      -410.2,
+      265
+     ]
+    },
+    {
+     "call": "dce_fou(3);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 4e",
+     "explode": [
+      0,
+      -486.2,
+      265
+     ]
+    },
+    {
+     "call": "dce_fou(4);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 5e",
+     "explode": [
+      0,
+      -596.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_fou(5);",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de 6e",
+     "explode": [
+      0,
+      -676.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_fou_ar();",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Pignon fou de marche arrière",
+     "explode": [
+      0,
+      -779,
+      -270
+     ]
+    },
+    {
+     "call": "dce_inverseur();",
+     "mat": "boite_double_embrayage_inverseur",
+     "label": "Arbre inverseur de marche arrière",
+     "explode": [
+      -40,
+      73.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_arret(1);",
+     "mat": "acier",
+     "label": "Entretoises et anneaux d'arrêt",
+     "explode": [
+      0,
+      -264.4,
+      265
+     ]
+    },
+    {
+     "call": "dce_arret(2);",
+     "mat": "acier",
+     "label": "Entretoises et anneaux d'arrêt",
+     "explode": [
+      0,
+      -508.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_entretoise(1);",
+     "mat": "acier",
+     "label": "Entretoises et anneaux d'arrêt",
+     "explode": [
+      0,
+      -448.2,
+      265
+     ]
+    },
+    {
+     "call": "dce_entretoise(2);",
+     "mat": "acier",
+     "label": "Entretoises et anneaux d'arrêt",
+     "explode": [
+      0,
+      -638.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_roul_e();",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -350,
+      0
+     ]
+    },
+    {
+     "call": "dce_roul_eb();",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -8,
+      0
+     ]
+    },
+    {
+     "call": "dce_roul_s(1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -824,
+      265
+     ]
+    },
+    {
+     "call": "dce_roul_s(2);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -1064,
+      -270
+     ]
+    },
+    {
+     "call": "dce_roul_sb(1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -272.4,
+      265
+     ]
+    },
+    {
+     "call": "dce_roul_sb(2);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -631.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_aig_primaire();",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -56,
+      0
+     ]
+    },
+    {
+     "call": "dce_aig(0,-1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -621,
+      265
+     ]
+    },
+    {
+     "call": "dce_aig(0,1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -454.2,
+      265
+     ]
+    },
+    {
+     "call": "dce_aig(1,-1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -442.2,
+      265
+     ]
+    },
+    {
+     "call": "dce_aig(1,1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -275.4,
+      265
+     ]
+    },
+    {
+     "call": "dce_aig(2,-1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -811,
+      -270
+     ]
+    },
+    {
+     "call": "dce_aig(2,1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -644.2,
+      -270
+     ]
+    },
+    {
+     "call": "dce_aig(3,-1);",
+     "mat": "acier_poli",
+     "label": "Roulements et cages à aiguilles",
+     "explode": [
+      0,
+      -628.2,
+      -270
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synchroniseurs",
+   "num": 10,
+   "libelle": "Synchroniseur, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les boîtes courantes",
+   "sous_familles": [
+    "Bague de synchroniseur (simple, double ou triple cône)",
+    "Moyeu et baladeur (appariés)",
+    "Clavettes et ressorts"
+   ],
+   "precision": "Les mêmes que sur une boîte manuelle : moyeu, baladeur, clavettes et bagues. Ils travaillent sur la moitié de boîte dont l'embrayage est ouvert, avant le changement. Représentés à simple cône ; les petits rapports ont souvent deux ou trois cônes",
+   "qte": "4",
+   "position": "Entre les pignons fous, sur les deux arbres secondaires",
+   "conseil": "Le conducteur ne sent pas un craquement comme sur une boîte manuelle : l'usure se voit par un refus de rapport, un code de position de fourchette ou un passage retardé. Contrôler le jeu entre bague et crabots comme sur une boîte manuelle, à la valeur du constructeur. Repérer le sens du baladeur sur son moyeu ; bagues neuves trempées dans l'huile de boîte.",
+   "associees": [
+    "fourchettes",
+    "arbres",
+    "huile"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_sy_moyeu(0);",
+     "mat": "boite_double_embrayage_moyeu",
+     "label": "Synchroniseur de 2e et 4e",
+     "explode": [
+      0,
+      -565.6,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_clavettes(0);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 2e et 4e",
+     "explode": [
+      0,
+      -539.6,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_baladeur(0);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Synchroniseur de 2e et 4e",
+     "explode": [
+      0,
+      -511.6,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_bague(0,-1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 2e et 4e",
+     "explode": [
+      0,
+      -575.6,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_bague(0,1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 2e et 4e",
+     "explode": [
+      0,
+      -499.6,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_moyeu(1);",
+     "mat": "boite_double_embrayage_moyeu",
+     "label": "Synchroniseur de 1re et 3e",
+     "explode": [
+      0,
+      -386.8,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_clavettes(1);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 1re et 3e",
+     "explode": [
+      0,
+      -360.8,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_baladeur(1);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Synchroniseur de 1re et 3e",
+     "explode": [
+      0,
+      -332.8,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_bague(1,-1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 1re et 3e",
+     "explode": [
+      0,
+      -396.8,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_bague(1,1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 1re et 3e",
+     "explode": [
+      0,
+      -320.8,
+      265
+     ]
+    },
+    {
+     "call": "dce_sy_moyeu(2);",
+     "mat": "boite_double_embrayage_moyeu",
+     "label": "Synchroniseur de 6e et marche arrière",
+     "explode": [
+      0,
+      -755.6,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_clavettes(2);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 6e et marche arrière",
+     "explode": [
+      0,
+      -729.6,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_baladeur(2);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Synchroniseur de 6e et marche arrière",
+     "explode": [
+      0,
+      -701.6,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_bague(2,-1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 6e et marche arrière",
+     "explode": [
+      0,
+      -765.6,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_bague(2,1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 6e et marche arrière",
+     "explode": [
+      0,
+      -689.6,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_moyeu(3);",
+     "mat": "boite_double_embrayage_moyeu",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      -572.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_clavettes(3);",
+     "mat": "acier_poli",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      -546.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_baladeur(3);",
+     "mat": "boite_double_embrayage_baladeur",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      -518.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_sy_bague(3,-1);",
+     "mat": "boite_double_embrayage_bague",
+     "label": "Synchroniseur de 5e",
+     "explode": [
+      0,
+      -582.8,
+      -270
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fourchettes",
+   "num": 11,
+   "libelle": "Fourchettes et axes de fourchettes, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les boîtes courantes",
+   "sous_familles": [
+    "Fourchette avec son aimant de capteur",
+    "Axe de fourchette",
+    "Vérins de fourchette"
+   ],
+   "precision": "Quatre fourchettes, poussées chacune par deux vérins à huile, un par sens, sans câble ni levier. Un capteur lit leur position : le calculateur sait quel rapport est engagé. Ici, deux fourchettes coulissent sur chaque axe ; vérins représentés simplifiés",
+   "qte": "4 fourchettes, 2 axes",
+   "position": "Le long des arbres secondaires",
+   "conseil": "Rapport absent et code de position de fourchette : lire la course à l'outil de diagnostic avant d'ouvrir. Limaille collée à l'aimant du capteur : la position lue est fausse ; chercher d'où vient la limaille. Après remplacement : apprentissage des positions de fourchettes. Sur certaines boîtes, un kit de réparation remplace la fourchette sans changer la boîte.",
+   "associees": [
+    "synchroniseurs",
+    "mecatronique"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_fourche(0);",
+     "mat": "boite_double_embrayage_fourchette",
+     "label": "Fourchette de 2e et 4e et ses vérins",
+     "explode": [
+      0,
+      -22.4,
+      215
+     ]
+    },
+    {
+     "call": "dce_verins(0);",
+     "mat": "alu_piston",
+     "label": "Fourchette de 2e et 4e et ses vérins",
+     "explode": [
+      0,
+      -22.4,
+      215
+     ]
+    },
+    {
+     "call": "dce_fourche(1);",
+     "mat": "boite_double_embrayage_fourchette",
+     "label": "Fourchette de 1re et 3e et ses vérins",
+     "explode": [
+      0,
+      -22.4,
+      215
+     ]
+    },
+    {
+     "call": "dce_verins(1);",
+     "mat": "alu_piston",
+     "label": "Fourchette de 1re et 3e et ses vérins",
+     "explode": [
+      0,
+      -22.4,
+      215
+     ]
+    },
+    {
+     "call": "dce_fourche(2);",
+     "mat": "boite_double_embrayage_fourchette",
+     "label": "Fourchette de 6e et marche arrière et ses vérins",
+     "explode": [
+      0,
+      269.2,
+      -240
+     ]
+    },
+    {
+     "call": "dce_verins(2);",
+     "mat": "alu_piston",
+     "label": "Fourchette de 6e et marche arrière et ses vérins",
+     "explode": [
+      0,
+      269.2,
+      -240
+     ]
+    },
+    {
+     "call": "dce_fourche(3);",
+     "mat": "boite_double_embrayage_fourchette",
+     "label": "Fourchette de 5e et ses vérins",
+     "explode": [
+      0,
+      269.2,
+      -240
+     ]
+    },
+    {
+     "call": "dce_verins(3);",
+     "mat": "alu_piston",
+     "label": "Fourchette de 5e et ses vérins",
+     "explode": [
+      0,
+      269.2,
+      -240
+     ]
+    },
+    {
+     "call": "dce_axe(0);",
+     "mat": "acier_poli",
+     "label": "Axes de fourchettes",
+     "explode": [
+      0,
+      -22.4,
+      215
+     ]
+    },
+    {
+     "call": "dce_axe(1);",
+     "mat": "acier_poli",
+     "label": "Axes de fourchettes",
+     "explode": [
+      0,
+      269.2,
+      -240
+     ]
+    }
+   ]
+  },
+  {
+   "id": "differentiel",
+   "num": 12,
+   "libelle": "Différentiel, boîte à double embrayage",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour les roulements, réemploi",
+   "sous_familles": [
+    "Différentiel complet",
+    "Kit satellites et planétaires",
+    "Roulements de différentiel",
+    "Différentiel à glissement limité"
+   ],
+   "precision": "Une seule couronne, entraînée par les deux arbres secondaires. Leurs pignons d'attaque n'ont pas le même nombre de dents : la boîte a donc deux rapports de pont, 4,22 pour la 1re à la 4e et 3,17 pour la 5e, la 6e et la marche arrière sur le modèle représenté. La roue de verrou de stationnement, souvent placée sur la couronne, n'est pas représentée",
+   "qte": "1",
+   "position": "En bas de la boîte, côté tablier ; il porte les deux arbres de roue",
+   "conseil": "Claquement en braquant : contrôler d'abord les joints homocinétiques. Ronflement qui suit la vitesse de la voiture : roulements de différentiel ou de roue. Après remplacement des roulements ou du boîtier : précharge à régler par cales.",
+   "associees": [
+    "arbres",
+    "joints"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "dce_couronne();",
+     "mat": "boite_double_embrayage_roues",
+     "label": "Couronne de différentiel",
+     "explode": [
+      60,
+      -38.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_boitier();",
+     "mat": "fonte_usinee",
+     "label": "Boîtier de différentiel",
+     "explode": [
+      60,
+      -124.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_couronne_vis();",
+     "mat": "acier",
+     "label": "Vis de couronne",
+     "explode": [
+      60,
+      -163.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_satellites();",
+     "mat": "boite_double_embrayage_fou",
+     "label": "Satellites, planétaires et axe",
+     "explode": [
+      60,
+      -124.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_roul_d(0);",
+     "mat": "acier_poli",
+     "label": "Roulements coniques",
+     "explode": [
+      60,
+      -183.8,
+      -270
+     ]
+    },
+    {
+     "call": "dce_roul_d(1);",
+     "mat": "acier_poli",
+     "label": "Roulements coniques",
+     "explode": [
+      60,
+      -64.8,
+      -270
+     ]
+    }
+   ]
+  }
+ ]
+}

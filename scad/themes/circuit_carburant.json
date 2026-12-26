@@ -210,7 +210,7 @@
    "explode": [
     0,
     0,
-    105
+    400
    ],
    "geo": [
     {
@@ -289,7 +289,7 @@
     "Canister (essence)",
     "Absent en diesel"
    ],
-   "precision": "Boîtier plastique de charbon actif, 0,8 à 2 L, 3 embouts (réservoir, purge vers le moteur, atmosphère)",
+   "precision": "Boîtier plastique de charbon actif, dimensionné selon le réservoir, 3 embouts (réservoir, purge vers le moteur, atmosphère)",
    "qte": "1",
    "position": "À côté du réservoir ou dans le passage de roue arrière (variable)",
    "conseil": "Ne pas trop remplir le réservoir (essence liquide dans le canister) ; vérifier les durites avant de remplacer.",

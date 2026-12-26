@@ -266,7 +266,7 @@
      "label": "Vis à embase de l'étrier (2)",
      "explode": [
       0,
-      -65,
+      -260,
       212
      ]
     },
@@ -338,7 +338,7 @@
    ],
    "explode": [
     0,
-    38,
+    -32,
     212
    ],
    "geo": [
@@ -353,7 +353,7 @@
      "label": "Joint carré et cache-poussière (kit de réparation)",
      "explode": [
       0,
-      -70,
+      -85,
       212
      ]
     },
@@ -363,7 +363,7 @@
      "label": "Joint carré et cache-poussière (kit de réparation)",
      "explode": [
       0,
-      -40,
+      -5,
       212
      ]
     }
@@ -474,9 +474,9 @@
     "plaquettes"
    ],
    "explode": [
-    75,
-    310,
-    137
+    0,
+    278,
+    212
    ],
    "geo": [
     {

@@ -1603,7 +1603,7 @@
    "precision": "Accumulateurs lithium-ion en série : 5 éléments de 3,6 V donnent 18 V. Une capacité plus grande augmente l'autonomie et, souvent, le couple disponible. La forme des glissières change d'un fabricant à l'autre. Modèle représenté : 5 Ah, soit 90 Wh",
    "qte": "2 par outil, 1 chargeur",
    "position": "Glissée sous la poignée",
-   "conseil": "Choisir la batterie de la même gamme que l'outil. Ne pas la charger sous 0 °C ni la laisser vide pendant des mois. Boîtier gonflé, fendu ou mouillé : ne plus la charger, l'isoler et la déposer au point de collecte. Contacts noircis : les nettoyer, sinon l'outil coupe sous l'effort.",
+   "conseil": "Choisir la batterie de la même gamme que l'outil. Ne pas la charger sous 0 °C, voire 4 °C selon le fabricant : lire la notice du chargeur. Ne pas la laisser vide pendant des mois. Boîtier gonflé, fendu ou mouillé : ne plus la charger, l'isoler et la déposer au point de collecte. Contacts noircis : les nettoyer, sinon l'outil coupe sous l'effort.",
    "associees": [
     "cle_chocs_batterie"
    ],

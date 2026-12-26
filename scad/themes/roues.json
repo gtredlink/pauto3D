@@ -315,9 +315,9 @@
      "mat": "roues_zingue",
      "label": "Vis antivol codée",
      "explode": [
-      291.4,
-      697.7,
-      -65.5
+      0,
+      290,
+      0
      ]
     },
     {
@@ -325,9 +325,9 @@
      "mat": "roues_cle",
      "label": "Clé (douille codée) fournie",
      "explode": [
-      291.4,
-      759.7,
-      -65.5
+      0,
+      352,
+      0
      ],
      "variante": true
     }
@@ -365,9 +365,9 @@
      "mat": "roues_zingue",
      "label": "Vis à portée conique 60° (montées)",
      "explode": [
-      340.3,
-      530.2,
-      -20.2
+      0,
+      290,
+      0
      ]
     },
     {
@@ -868,9 +868,9 @@
      "mat": "roues_cache",
      "label": "Cache-moyeu (fourni avec la jante)",
      "explode": [
-      -6.5,
-      223.3,
-      -99.4
+      0,
+      205,
+      0
      ]
     },
     {

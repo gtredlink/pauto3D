@@ -1361,9 +1361,9 @@
      "call": "ecd_vis_2();",
      "mat": "echappement_diesel_zingue",
      "explode": [
-      -55,
+      -105,
       0,
-      -185
+      -80
      ],
      "label": "Vis et écrous, bride FAP / flexible (×2)"
     },
@@ -1371,9 +1371,9 @@
      "call": "ecd_ecrous_2();",
      "mat": "echappement_diesel_zingue",
      "explode": [
+      25,
       0,
-      0,
-      -185
+      -80
      ],
      "label": "Vis et écrous, bride FAP / flexible (×2)"
     },
@@ -1381,9 +1381,9 @@
      "call": "ecd_vis_3();",
      "mat": "echappement_diesel_zingue",
      "explode": [
-      -110,
+      -160,
       0,
-      -185
+      -80
      ],
      "label": "Vis et écrous, bride flexible / tube de mélange (×2)"
     },
@@ -1391,9 +1391,9 @@
      "call": "ecd_ecrous_3();",
      "mat": "echappement_diesel_zingue",
      "explode": [
-      -50,
+      -25,
       0,
-      -185
+      -80
      ],
      "label": "Vis et écrous, bride flexible / tube de mélange (×2)"
     },

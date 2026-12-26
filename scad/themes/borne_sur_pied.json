@@ -334,8 +334,8 @@
      "mat": "borne_sur_pied_socle",
      "label": "Point de charge droit",
      "explode": [
-      260,
-      -650,
+      700,
+      0,
       0
      ]
     },
@@ -344,8 +344,8 @@
      "mat": "borne_sur_pied_obturateur",
      "label": "Point de charge droit",
      "explode": [
-      260,
-      -650,
+      700,
+      0,
       0
      ]
     }

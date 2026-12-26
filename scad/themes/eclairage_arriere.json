@@ -104,7 +104,7 @@
      "explode": [
       135,
       0,
-      0
+      60
      ],
      "label": "Clignotant arrière"
     },
@@ -114,7 +114,7 @@
      "explode": [
       135,
       0,
-      0
+      60
      ],
      "label": "Clignotant arrière"
     }
@@ -175,7 +175,7 @@
      "explode": [
       250,
       0,
-      0
+      60
      ],
      "label": "Porte-lampe (souvent vendu seul)"
     }
@@ -201,7 +201,7 @@
    "explode": [
     135,
     0,
-    0
+    60
    ],
    "geo": [
     {
@@ -235,7 +235,7 @@
    "explode": [
     135,
     0,
-    0
+    60
    ],
    "geo": [
     {

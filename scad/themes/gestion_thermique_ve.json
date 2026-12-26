@@ -277,14 +277,19 @@
     {
      "call": "gtv_buse();",
      "mat": "gestion_thermique_ve_plastique_noir",
-     "label": "Buse"
+     "label": "Buse",
+     "explode": [
+      -90,
+      0,
+      0
+     ]
     },
     {
      "call": "gtv_helice();",
      "mat": "gestion_thermique_ve_plastique_noir",
      "label": "Hélice",
      "explode": [
-      -90,
+      -30,
       0,
       0
      ]

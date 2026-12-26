@@ -1517,7 +1517,7 @@
      "label": "Arbre arrière gauche",
      "explode": [
       0,
-      345,
+      375,
       0
      ]
     },
@@ -1527,7 +1527,7 @@
      "label": "Soufflets, arbre arrière gauche",
      "explode": [
       0,
-      345,
+      375,
       0
      ]
     },
@@ -1537,7 +1537,7 @@
      "label": "Colliers, arbre arrière gauche",
      "explode": [
       0,
-      345,
+      375,
       0
      ]
     }

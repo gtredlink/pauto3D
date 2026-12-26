@@ -830,8 +830,8 @@
      "mat": "commande_frein_ve_circuit",
      "label": "Calculateur : circuit",
      "explode": [
-      88,
-      -40,
+      185,
+      -190,
       -190
      ]
     },
@@ -840,8 +840,8 @@
      "mat": "commande_frein_ve_puce",
      "label": "Calculateur : circuit",
      "explode": [
-      88,
-      -40,
+      185,
+      -190,
       -190
      ]
     },
@@ -850,8 +850,8 @@
      "mat": "commande_frein_zingue",
      "label": "Calculateur : circuit",
      "explode": [
-      88,
-      -40,
+      185,
+      -190,
       -190
      ]
     },
@@ -860,8 +860,8 @@
      "mat": "commande_frein_alu_usine",
      "label": "Calculateur : circuit",
      "explode": [
-      88,
-      -40,
+      185,
+      -190,
       -190
      ]
     },
@@ -870,8 +870,8 @@
      "mat": "commande_frein_alu",
      "label": "Calculateur : couvercle à ailettes",
      "explode": [
-      -8,
-      -40,
+      185,
+      -340,
       -190
      ]
     },

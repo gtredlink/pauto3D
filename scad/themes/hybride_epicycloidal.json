@@ -476,7 +476,7 @@
      "label": "Capteur de position (résolveur) de la machine 1",
      "explode": [
       0,
-      245,
+      345,
       0
      ]
     },
@@ -486,7 +486,7 @@
      "label": "Capteur de position (résolveur) de la machine 1",
      "explode": [
       0,
-      245,
+      345,
       0
      ]
     },
@@ -588,7 +588,7 @@
      "label": "Capteur de position (résolveur) de la machine 2",
      "explode": [
       0,
-      225,
+      325,
       0
      ]
     },
@@ -598,7 +598,7 @@
      "label": "Capteur de position (résolveur) de la machine 2",
      "explode": [
       0,
-      225,
+      325,
       0
      ]
     },

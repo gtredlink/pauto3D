@@ -212,8 +212,7 @@
         },
         {
           "id": "petites_fournitures",
-          "titre": "Petites fournitures : colliers, fusibles, abrasifs, adhésifs",
-          "a_venir": true
+          "titre": "Petites fournitures : colliers, fusibles, abrasifs, adhésifs"
         }
       ]
     },
@@ -255,8 +254,7 @@
           "motorisations": [
             "essence",
             "diesel"
-          ],
-          "a_venir": true
+          ]
         },
         {
           "id": "boite_automatique",

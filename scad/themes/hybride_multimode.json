@@ -1495,8 +1495,8 @@
      "label": "Joint de sortie droite",
      "explode": [
       0,
-      345,
-      -15
+      -290,
+      0
      ]
     },
     {
