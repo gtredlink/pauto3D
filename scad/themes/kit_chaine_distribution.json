@@ -176,7 +176,7 @@
    "precision": "Côté distribution, Ø intérieur 35 à 50 mm selon moteur, lèvre FKM ou PTFE ; modèle représenté : Ø 38 × 60 × 8 mm",
    "qte": "1",
    "position": "Dans le carter de chaîne, sur le nez de vilebrequin",
-   "conseil": "À remplacer à chaque dépose du carter. Monter au tampon, bien d'équerre ; un joint à lèvre PTFE se monte à sec avec sa douille de protection, et le moteur ne se démarre que quatre heures après.",
+   "conseil": "À remplacer à chaque dépose du carter. Monter au tampon, bien d'équerre ; un joint à lèvre PTFE se monte à sec avec sa douille de protection, et le moteur ne se démarre qu'après au moins quatre heures.",
    "associees": [
     "carter_chaine"
    ],
@@ -276,7 +276,7 @@
    "libelle": "Tendeur, chaîne de distribution",
    "vendable": true,
    "canal": "Rechange indépendante (seul ou dans le kit) ou réseau constructeur",
-   "precision": "Hydraulique, alimenté par l'huile moteur, avec clapet anti-retour et cliquet ; course 10 à 20 mm. Modèle représenté : tendeur fixé au bloc par deux vis, piston Ø 14 mm à gorges retenu par un jonc",
+   "precision": "Hydraulique, alimenté par l'huile moteur, avec clapet anti-retour et cliquet. Modèle représenté : tendeur fixé au bloc par deux vis, piston Ø 14 mm à gorges retenu par un jonc",
    "sous_familles": [
     "Hydraulique (pression d'huile moteur)",
     "Mécanique à ressort et cliquet"
@@ -415,7 +415,7 @@
    "libelle": "Chaîne de distribution",
    "vendable": true,
    "canal": "Rechange indépendante (chaîne seule, kit, ou kit avec déphaseurs) ou réseau constructeur",
-   "precision": "Pas 8 ou 9,525 mm (3/8\") selon moteur, 120 à 180 maillons ; modèle représenté : chaîne simple à rouleaux, pas 8 mm, 132 maillons, dont trois maillons colorés à placer face aux repères des pignons",
+   "precision": "Pas de 8 ou 9,525 mm (3/8\") le plus souvent, parfois 7 ou 6,35 mm ; nombre de maillons propre à chaque moteur ; modèle représenté : chaîne simple à rouleaux, pas 8 mm, 132 maillons, dont trois maillons colorés à placer face aux repères des pignons",
    "sous_familles": [
     "Simple à rouleaux",
     "Double à rouleaux",

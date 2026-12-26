@@ -300,7 +300,7 @@
    "precision": "Papier ou non-tissé plissé, joint polyuréthane moulé sur le pourtour, pincé entre bac et couvercle. Dimensions selon boîtier. Modèle représenté : panneau plissé, face sale en dessous",
    "qte": "1",
    "position": "Dans le boîtier de filtre à air",
-   "conseil": "Remplacer selon le plan d'entretien (souvent 30 000 km ou 2 ans, plus tôt en milieu poussiéreux) ; ne jamais souffler l'élément, nettoyer le bac sans laisser tomber de poussière côté moteur.",
+   "conseil": "Remplacer selon le plan d'entretien du constructeur (parfois dès 15 000 km ou un an), plus tôt en milieu poussiéreux ; ne jamais souffler l'élément, nettoyer le bac sans laisser tomber de poussière côté moteur.",
    "associees": [
     "boitier_filtre_air",
     "filtre_habitacle"

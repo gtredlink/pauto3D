@@ -259,7 +259,7 @@
    "precision": "Panneau central en tissu, bourrelets en similicuir, coutures apparentes ; tendue sur la mousse par des agrafes ou des profils",
    "qte": "1 d'assise et 1 de dossier par siège",
    "position": "Sur la mousse, accrochée à l'armature",
-   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. La couture du côté de l'airbag est calibrée pour s'ouvrir : ne jamais la recoudre, ni poser une surhousse non prévue pour airbag latéral. Agrafes neuves au montage.",
+   "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. La couture du côté de l'airbag est calibrée pour s'ouvrir : ne jamais la recoudre, ni poser une surhousse non prévue pour airbag latéral ; certains constructeurs interdisent toute surhousse. Agrafes neuves au montage.",
    "associees": [
     "mousse",
     "nappe",
@@ -345,7 +345,7 @@
     "Avec sonde de température intégrée",
     "Kit à recouper (universel)"
    ],
-   "precision": "Cordon résistant posé en lacets sur un support mince, alimenté en 12 V ; puissance courante de 30 à 60 W par nappe (ordre de grandeur)",
+   "precision": "Cordon résistant posé en lacets sur un support mince, alimenté en 12 V ; puissance de quelques dizaines de watts par nappe (ordre de grandeur)",
    "qte": "1 d'assise et 1 de dossier par siège chauffant",
    "position": "Collée sur la mousse, sous la housse",
    "conseil": "Siège avec airbag latéral ou boucle à prétensionneur : circuit pyrotechnique. Contact coupé, batterie débranchée et isolée, attente prescrite par le constructeur, personnel formé, avant de toucher au connecteur sous le siège. Panne fréquente : cordon coupé du côté de l'entrée. Mesurer la résistance et la comparer à la valeur du constructeur avant de déposer la housse. Une nappe décollée ne se réutilise pas. Ne jamais plier le cordon.",
@@ -730,7 +730,7 @@
    "precision": "Mousse garnie sur deux tiges d'acier à crans, Ø 10 à 14 mm (ordre de grandeur) ; une douille verrouille, l'autre guide",
    "qte": "1 par siège",
    "position": "En haut du dossier",
-   "conseil": "Appuyer sur le verrou de la douille pour déposer. Douille cassée : l'appuie-tête ne tient plus en hauteur, la remplacer. Haut de l'appuie-tête au niveau du sommet du crâne. Appuie-tête actif : vérifier le mécanisme après un choc arrière.",
+   "conseil": "Appuyer sur le verrou de la douille pour déposer. Douille cassée : l'appuie-tête ne tient plus en hauteur, la remplacer. Haut de l'appuie-tête au moins au niveau du sommet du crâne, et le plus près possible de la tête. Appuie-tête actif : vérifier le mécanisme après un choc arrière.",
    "associees": [
     "housse",
     "armature"
@@ -1053,7 +1053,7 @@
     "Poignée et soufflet",
     "Contacteur de frein de stationnement électrique"
    ],
-   "precision": "Levier à secteur denté et cliquet tirant sur les câbles ; course courante de 4 à 8 crans (ordre de grandeur). Variante : commande électrique à palette",
+   "precision": "Levier à secteur denté et cliquet tirant sur les câbles ; course en crans donnée par le constructeur. Variante : commande électrique à palette",
    "qte": "1",
    "position": "Sur le tunnel, entre les sièges",
    "conseil": "Course trop longue : régler d'abord les freins arrière, puis la tension des câbles, jamais l'inverse. Commande électrique : passer les étriers arrière en mode entretien avec l'outil de diagnostic avant toute intervention. Câbles : voir la vue frein arrière.",

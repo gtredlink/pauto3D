@@ -377,7 +377,7 @@
    "precision": "Faisceau aluminium à boîtes plastique ou alu, embouts Ø 50 à 70. Modèle représenté : air / air en façade",
    "qte": "1",
    "position": "Façade, bas avant, devant ou sous le radiateur",
-   "conseil": "Huile dans l'échangeur : contrôler turbo et reniflard ; après une casse de turbo, monter un échangeur et un filtre à air neufs : l'huile restée dans l'échangeur peut emballer le moteur. Nettoyer ou remplacer les durites.",
+   "conseil": "Un peu d'huile dans l'échangeur est normal ; en excès, contrôler filtre à air et reniflard avant d'accuser le turbo ; après une casse de turbo, monter un échangeur et un filtre à air neufs : l'huile restée dans l'échangeur peut emballer le moteur. Nettoyer ou remplacer les durites.",
    "associees": [
     "durites",
     "colliers"

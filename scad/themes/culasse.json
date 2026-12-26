@@ -155,7 +155,7 @@
    "precision": "Plastique ou aluminium, souvent avec le dégazage (reniflard) intégré. Modèle représenté : aluminium, reniflard intégré",
    "qte": "1",
    "position": "Dessus moteur",
-   "conseil": "Remplacer le joint à chaque dépose ; serrage en spirale depuis le centre.",
+   "conseil": "Remplacer le joint à chaque dépose ; serrage dans l'ordre et au couple du constructeur.",
    "associees": [
     "joint_couvre_culasse"
    ],
@@ -1123,7 +1123,7 @@
    "precision": "Joints individuels ou monobloc, multicouche acier ou métalloplastique. Modèle représenté : 4 joints individuels",
    "qte": "4",
    "position": "Entre culasse et collecteur",
-   "conseil": "Toujours neufs ; serrer à chaud est déconseillé.",
+   "conseil": "Toujours neufs ; serrage au couple et dans l'ordre du constructeur.",
    "associees": [
     "collecteur_echappement"
    ],

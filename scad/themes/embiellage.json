@@ -189,7 +189,7 @@
    "precision": "Demi-lunes logées au palier de butée. Modèle représenté : palier n° 3",
    "qte": "2",
    "position": "Palier central",
-   "conseil": "Face rainurée côté vilebrequin ; contrôler le jeu axial au comparateur et le comparer à la tolérance du constructeur (quelques dixièmes de millimètre au plus).",
+   "conseil": "Face rainurée côté vilebrequin ; contrôler le jeu axial au comparateur et le comparer à la tolérance du constructeur.",
    "associees": [
     "vilebrequin"
    ],
@@ -634,7 +634,7 @@
    "precision": "Lèvre PTFE ou élastomère, dimensions gravées sur la bague. Modèle représenté : Ø 48 × 70 × 7 mm, lèvre PTFE portant sur le moyeu de poulie",
    "qte": "1",
    "position": "Carter de distribution",
-   "conseil": "Lèvre PTFE : monter à sec avec son fourreau de protection, sans huiler la lèvre, puis attendre quatre heures avant de démarrer le moteur. Autre type de lèvre : suivre la notice du fabricant.",
+   "conseil": "Lèvre PTFE : monter à sec avec son fourreau de protection, sans huiler la lèvre, puis attendre au moins quatre heures avant de démarrer le moteur. Autre type de lèvre : suivre la notice du fabricant.",
    "associees": [
     "poulie_damper"
    ],
@@ -919,10 +919,10 @@
     "Jeu de vis pour volant bimasse",
     "Vis fournies avec le volant"
    ],
-   "precision": "6 à 8 vis le plus souvent, usage unique, avec frein-filet. Modèle représenté : 8 vis M10",
+   "precision": "Vis à usage unique, souvent pré-enduites de frein-filet ; nombre selon le moteur. Modèle représenté : 8 vis M10",
    "qte": "8",
    "position": "Plateau de vilebrequin",
-   "conseil": "Neuves à chaque démontage ; serrage en croix au couple puis à l'angle.",
+   "conseil": "Neuves à chaque démontage ; serrage en croix, au couple puis souvent à l'angle, selon la méthode du constructeur.",
    "associees": [
     "volant"
    ],

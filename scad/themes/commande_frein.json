@@ -680,7 +680,7 @@
    "precision": "Fournit au servo-frein un vide de l'ordre de 0,7 à 0,9 bar ; présente sur les diesels et les essence turbo à injection directe, absente sur l'essence atmosphérique à papillon (vide pris au collecteur) ; modèle représenté : pompe à palettes entraînée par l'arbre à cames, bride 3 vis",
    "qte": "1",
    "position": "Extrémité de la culasse, dans l'axe de l'arbre à cames",
-   "conseil": "Symptômes : pédale de frein dure, surtout moteur froid ou après plusieurs freinages ; claquement ; fuite d'huile à la bride. Contrôle : vide mesuré au vacuomètre sur le flexible, moteur tournant, et étanchéité du clapet. Composant de sécurité : la pompe est lubrifiée par l'huile moteur (une huile dégradée ou un manque de graissage la détruit) ; joint neuf, toc d'entraînement engagé dans la rainure de l'arbre, vis au couple.",
+   "conseil": "Symptômes : pédale de frein dure, assistance réduite ; claquement ; fuite d'huile à la bride. Contrôle : vide mesuré au vacuomètre sur le flexible, moteur tournant, et étanchéité du clapet. Composant de sécurité : la pompe est lubrifiée par l'huile moteur (une huile dégradée ou un manque de graissage la détruit) ; joint neuf, toc d'entraînement engagé dans la rainure de l'arbre, vis au couple.",
    "associees": [
     "flexible_depression",
     "clapet",

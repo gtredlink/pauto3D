@@ -199,7 +199,7 @@
     "Capuchon seul",
     "Vis avec clapet anti-retour"
    ],
-   "precision": "Filetages M6 à M10 courants. Modèle représenté : M7 × 1, longueur 30 mm, six-pans de 8 mm",
+   "precision": "Filetages M6 à M12 selon l'étrier. Modèle représenté : M7 × 1, longueur 30 mm, six-pans de 8 mm",
    "qte": "1 par étrier",
    "position": "Étrier avant, en partie haute",
    "conseil": "Serrer au couple du constructeur, sans forcer : la vis est creuse et casse facilement. Purger avec du liquide neuf jusqu'à disparition des bulles, puis remettre le capuchon.",
@@ -717,7 +717,7 @@
    "precision": "Nombre de dents et alésage propres au véhicule. Modèle représenté : 48 dents, alésage Ø 60 mm, montage serré",
    "qte": "1 par roue",
    "position": "Sur le moyeu, côté intérieur",
-   "conseil": "Se pose à la presse, à froid. Remplacer une bague fêlée, oxydée ou aux dents abîmées : défaut ABS assuré.",
+   "conseil": "Suivre la méthode de pose du constructeur. Remplacer une bague fêlée, oxydée ou aux dents abîmées : défaut ABS assuré.",
    "associees": [
     "capteur_abs"
    ],
