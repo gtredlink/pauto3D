@@ -176,7 +176,7 @@
     "Débitmètre avec tube",
     "Élément capteur seul (à enficher)"
    ],
-   "precision": "À film chaud, Ø de tube 60 à 90 mm selon cylindrée, sonde de température d'air souvent intégrée. Modèle représenté : débitmètre avec tube",
+   "precision": "À film chaud, monté dans un tube dont le diamètre dépend du débit d'air du moteur, sonde de température d'air souvent intégrée. Modèle représenté : débitmètre avec tube",
    "qte": "1",
    "position": "Entre filtre à air et boîtier papillon",
    "conseil": "Ne jamais toucher ni nettoyer l'élément sensible ; vérifier d'abord le filtre à air et l'étanchéité du conduit (prise d'air parasite = mélange pauvre).",
@@ -232,7 +232,7 @@
     "Durite entre débitmètre et papillon",
     "Durite de filtre à air"
    ],
-   "precision": "Manchon caoutchouc annelé, Ø intérieur 50 à 80 mm, colliers à vis sans fin",
+   "precision": "Manchon caoutchouc annelé, au diamètre du débitmètre et du boîtier papillon, colliers à vis sans fin",
    "qte": "1",
    "position": "Entre débitmètre et boîtier papillon",
    "conseil": "Une durite fendue derrière le débitmètre crée une prise d'air non mesurée : contrôler les plis à la main, moteur tournant.",
@@ -270,7 +270,7 @@
     "Motorisé (commande électronique)",
     "À câble avec moteur de ralenti"
    ],
-   "precision": "Ø de passage 45 à 70 mm selon cylindrée, bride 3 ou 4 trous. Modèle représenté : motorisé",
+   "precision": "Ø de passage de 32 à 82 mm dans la gamme d'un grand fabricant, selon le débit d'air du moteur, bride 3 ou 4 trous. Modèle représenté : motorisé",
    "qte": "1",
    "position": "Entrée du collecteur d'admission (côté gauche)",
    "conseil": "Nettoyer sans forcer le volet ; après remplacement ou nettoyage, faire l'apprentissage des butées à la valise. Joint de bride neuf.",

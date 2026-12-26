@@ -2938,7 +2938,7 @@
    "id": "etabli",
    "libelle": "Plan d'établi (contexte)",
    "vendable": false,
-   "precision": "Plan de travail d'atelier, 1 200 × 600 mm",
+   "precision": "Plan de travail d'atelier. Modèle représenté : 1 010 × 580 mm",
    "position": "Atelier",
    "explode": [
     0,

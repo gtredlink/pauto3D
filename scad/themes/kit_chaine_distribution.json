@@ -173,7 +173,7 @@
     "Lèvre élastomère à ressort",
     "Bague avec support"
    ],
-   "precision": "Côté distribution, Ø intérieur 35 à 50 mm selon moteur, lèvre FKM ou PTFE ; modèle représenté : Ø 38 × 60 × 8 mm",
+   "precision": "Côté distribution, diamètre propre au moteur, lèvre FKM ou PTFE ; modèle représenté : Ø 38 × 60 × 8 mm",
    "qte": "1",
    "position": "Dans le carter de chaîne, sur le nez de vilebrequin",
    "conseil": "À remplacer à chaque dépose du carter. Monter au tampon, bien d'équerre ; un joint à lèvre PTFE se monte à sec avec sa douille de protection, et le moteur ne se démarre qu'après au moins quatre heures.",
@@ -489,7 +489,7 @@
    "libelle": "Pignon d'arbre à cames",
    "vendable": true,
    "canal": "Rechange indépendante (pignon dans le kit, déphaseur souvent à part) ou réseau constructeur",
-   "precision": "36 à 44 dents selon moteur, rapport 2:1 avec le vilebrequin ; modèle représenté : 40 dents, Ø 107 mm",
+   "precision": "Nombre de dents propre au moteur, rapport 2:1 avec le vilebrequin ; modèle représenté : 40 dents, Ø 107 mm",
    "sous_familles": [
     "Pignon fixe",
     "Déphaseur / variateur de calage d'arbre à cames"

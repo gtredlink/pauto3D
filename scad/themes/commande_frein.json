@@ -491,7 +491,7 @@
     "Avec capteur de pression ou de course",
     "Fonte ou aluminium"
    ],
-   "precision": "Diamètre propre au véhicule et à l'ABS (20 à 25 mm courant). Modèle représenté : tandem Ø 22,2 mm, aluminium, 2 sorties M10 × 1, entraxe 90 mm",
+   "precision": "Diamètre propre au véhicule et à l'ABS. Modèle représenté : tandem Ø 22,2 mm, aluminium, 2 sorties M10 × 1, entraxe 90 mm",
    "qte": "1",
    "position": "Sur le servo-frein",
    "conseil": "Amorcer et purger à l'établi avant la pose. Contrôler la cote de la tige de poussée du servo-frein ; écrous neufs au couple du constructeur.",

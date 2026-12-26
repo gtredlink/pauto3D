@@ -476,7 +476,7 @@
     "Rondelle cuivre plate",
     "Rondelle cuivre ondulée / à collerette"
    ],
-   "precision": "Rondelle de nez en cuivre, épaisseur 1,5 à 3 mm selon moteur (épaisseur fixant la protrusion)",
+   "precision": "Rondelle de nez en cuivre, d'épaisseur propre au moteur (elle fixe le dépassement du nez d'injecteur)",
    "qte": "4",
    "position": "Fond du puits d'injecteur, sous l'écrou de nez",
    "conseil": "Jamais réutilisée ; une seule rondelle par injecteur (retirer l'ancienne restée au fond du puits).",
@@ -707,7 +707,7 @@
     "Élément chauffant de filtre",
     "Réchauffeur en ligne"
    ],
-   "precision": "Élément CTP 12 V, 150 à 300 W selon modèle, vissé dans le couvercle",
+   "precision": "Élément CTP 12 V vissé dans le couvercle",
    "qte": "1",
    "position": "Couvercle du boîtier de filtre",
    "conseil": "Démarrages difficiles par grand froid (paraffinage) : contrôler l'alimentation et la résistance du réchauffeur.",

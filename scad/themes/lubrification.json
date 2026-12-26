@@ -136,7 +136,7 @@
    "precision": "Lame ou câble plat, longueur propre au moteur. Modèle représenté : lame acier à embout repéré mini et maxi, poignée orange",
    "qte": "1",
    "position": "Côté échappement, dans le tube de jauge",
-   "conseil": "Véhicule à plat, moteur froid, ou arrêté depuis 5 à 10 minutes pour laisser l'huile redescendre ; suivre la notice, certains moteurs se contrôlent à chaud. Le niveau doit rester entre les repères mini et maxi, jamais au-dessus du maxi.",
+   "conseil": "Véhicule à plat, moteur froid, ou arrêté depuis 5 à 15 minutes pour laisser l'huile redescendre ; suivre la notice, certains moteurs se contrôlent à chaud. Le niveau doit rester entre les repères mini et maxi, jamais au-dessus du maxi.",
    "associees": [
     "tube_jauge"
    ],

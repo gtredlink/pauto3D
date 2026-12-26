@@ -608,7 +608,7 @@
    "num": 9,
    "libelle": "Borne murale (contexte, voir Borne murale)",
    "vendable": false,
-   "precision": "Borne murale AC à socle Type 2 à obturateurs, bas à 1 m du sol",
+   "precision": "Borne murale AC à socle Type 2 à obturateurs. Modèle représenté : bas de la borne à 1 m du sol",
    "position": "Mur",
    "explode": [
     0,

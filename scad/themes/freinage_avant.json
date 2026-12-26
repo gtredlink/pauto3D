@@ -466,7 +466,7 @@
    "num": 7,
    "libelle": "Contact d'avertissement, usure des plaquettes de frein",
    "vendable": true,
-   "precision": "Contact électrique clipsé dans la plaquette intérieure, fil de 150 à 1 000 mm selon l'emplacement du connecteur, connecteur 2 voies ; modèle représenté : contact à fil, roue avant gauche",
+   "precision": "Contact électrique clipsé dans la plaquette intérieure, fil de longueur propre au véhicule, connecteur 2 voies ; modèle représenté : contact à fil, roue avant gauche",
    "qte": "1 par essieu sur le modèle représenté ; de 1 à 4 par véhicule selon le système",
    "position": "Plaquette intérieure, roue avant gauche",
    "conseil": "À remplacer avec les plaquettes : un contact usé reste coupé. Symptôme : témoin d'usure allumé (garnitures usées ou fil coupé) ; contrôle : continuité du contact et épaisseur des garnitures. Clipser le fil à l'écart du disque et de la roue.",
@@ -627,7 +627,7 @@
     "Composite (bol rapporté)",
     "Avec roulement intégré (certains essieux arrière)"
    ],
-   "precision": "Ventilé à l'avant, Ø 260 à 330 mm courant sur une compacte. Modèle représenté : Ø 300 × 28 mm, 5 trous, centrage 66 mm",
+   "precision": "Ventilé à l'avant, Ø 280 à 340 mm environ sur une compacte récente, selon la motorisation. Modèle représenté : Ø 300 × 28 mm, 5 trous, centrage 66 mm",
    "qte": "2 (par essieu)",
    "position": "Essieu avant",
    "conseil": "Se remplace par paire, avec des plaquettes neuves. Épaisseur minimale gravée sur le disque ; voile mesuré au comparateur et comparé à la tolérance du constructeur, portée du moyeu nettoyée.",
