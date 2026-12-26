@@ -1,0 +1,1051 @@
+{
+ "id": "courroie_bain_huile",
+ "titre": "Courroie de distribution dans l'huile",
+ "scad": "courroie_bain_huile.scad",
+ "camera": [
+  -0.73,
+  -0.8,
+  0.3
+ ],
+ "pieces": [
+  {
+   "id": "poulie_vilebrequin",
+   "num": 1,
+   "libelle": "Poulie de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Poulie avec amortisseur caoutchouc",
+    "Vis de poulie de vilebrequin",
+    "Rondelle de friction"
+   ],
+   "precision": "Selon le moteur : une vis centrale, ou plusieurs petites vis. Modèle représenté : amortisseur Ø 152 mm, vis centrale et rondelle de friction, sans clavette sur la poulie",
+   "qte": "1",
+   "position": "Bout du vilebrequin, devant le couvercle",
+   "conseil": "Première pièce à déposer. Vis neuve. Rondelle de friction neuve quand le moteur en a une. Sans clavette, seul le serrage tient le calage : bloquer avec les outils prévus. Suivre les étapes de couple et d'angle du constructeur. Certains serrages très élevés demandent un démultiplicateur de couple.",
+   "associees": [
+    "joint_spi_vilebrequin",
+    "couvercle_distribution"
+   ],
+   "explode": [
+    -570,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_poulie_moyeu();",
+     "mat": "acier_forge",
+     "label": "Poulie"
+    },
+    {
+     "call": "cb_poulie_caout();",
+     "mat": "caoutchouc",
+     "label": "Poulie"
+    },
+    {
+     "call": "cb_poulie_jante();",
+     "mat": "acier_noir",
+     "label": "Poulie"
+    },
+    {
+     "call": "cb_poulie_vis();",
+     "mat": "courroie_bain_huile_phosphate",
+     "explode": [
+      -660,
+      0,
+      0
+     ],
+     "label": "Vis de poulie"
+    },
+    {
+     "call": "cb_rondelle_face();",
+     "mat": "courroie_bain_huile_zingue",
+     "explode": [
+      -620,
+      0,
+      0
+     ],
+     "label": "Vis de poulie"
+    },
+    {
+     "call": "cb_rondelle_friction();",
+     "mat": "courroie_bain_huile_friction",
+     "explode": [
+      -537,
+      0,
+      0
+     ],
+     "label": "Rondelle de friction"
+    }
+   ]
+  },
+  {
+   "id": "joint_spi_vilebrequin",
+   "num": 2,
+   "libelle": "Bague d'étanchéité, vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans certains kits) ou réseau constructeur",
+   "sous_familles": [
+    "Lèvre PTFE",
+    "Lèvre élastomère à ressort"
+   ],
+   "precision": "Lèvre élastomère ou PTFE selon le moteur. Modèle représenté : Ø 38 × 60 × 8 mm",
+   "qte": "1",
+   "position": "Dans le couvercle, autour du moyeu de poulie",
+   "conseil": "Ici, la bague retient l'huile du moteur : la remplacer à chaque dépose du couvercle. La monter bien droite, avec l'outil prévu. Une lèvre PTFE se monte à sec, avec sa douille ; ne pas démarrer avant quatre heures.",
+   "associees": [
+    "couvercle_distribution",
+    "poulie_vilebrequin"
+   ],
+   "explode": [
+    -502,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "kcd_spi_vilebrequin();",
+     "mat": "kit_chaine_distribution_fkm"
+    },
+    {
+     "call": "kcd_spi_ressort();",
+     "mat": "acier"
+    }
+   ]
+  },
+  {
+   "id": "couvercle_distribution",
+   "num": 3,
+   "libelle": "Carter de distribution",
+   "vendable": true,
+   "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
+   "sous_familles": [
+    "Carter en aluminium ou en tôle",
+    "Joint de carter",
+    "Pâte d'étanchéité prescrite",
+    "Vis de carter"
+   ],
+   "precision": "Étanche à l'huile, contrairement au carter d'une courroie sèche. Avec un joint, ou avec de la pâte d'étanchéité selon le moteur. Modèle représenté : aluminium, 15 vis, joint caoutchouc-métal",
+   "qte": "1",
+   "position": "Façade du moteur, côté distribution",
+   "conseil": "Nettoyer et dégraisser les plans de joint, sans envoyer de produit sur la courroie. Joint neuf, ou cordon de la pâte prescrite. La pâte durcit vite, en 10 minutes sur certains moteurs : préparer les vis avant de l'appliquer. Respecter l'ordre et le couple de serrage.",
+   "associees": [
+    "joint_spi_vilebrequin",
+    "bouchon_remplissage"
+   ],
+   "explode": [
+    -440,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_couvercle();",
+     "mat": "courroie_bain_huile_couvercle",
+     "label": "Carter"
+    },
+    {
+     "call": "cb_couvercle_vis();",
+     "mat": "courroie_bain_huile_zingue",
+     "explode": [
+      -485,
+      0,
+      0
+     ],
+     "label": "Vis de carter"
+    },
+    {
+     "call": "kcd_joint_carter();",
+     "mat": "joint_metal",
+     "explode": [
+      -335,
+      0,
+      0
+     ],
+     "label": "Joint de carter"
+    },
+    {
+     "call": "kcd_joint_cordon();",
+     "mat": "kit_chaine_distribution_joint",
+     "explode": [
+      -335,
+      0,
+      0
+     ],
+     "label": "Joint de carter"
+    }
+   ]
+  },
+  {
+   "id": "bouchon_remplissage",
+   "num": 4,
+   "libelle": "Bouchon de remplissage d'huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Bouchon avec joint",
+    "Joint seul"
+   ],
+   "precision": "Sur certains moteurs, son orifice donne vue sur le dos de la courroie. Sinon, suivre la méthode de contrôle du constructeur. Modèle représenté : puits de remplissage au-dessus de la courroie",
+   "qte": "1",
+   "position": "Au-dessus de la courroie",
+   "conseil": "Contrôle par l'orifice, quand il est prévu : regarder le dos de la courroie, puis présenter dessus la jauge de largeur du moteur. La jauge doit coiffer toute la largeur. Si elle ne passe pas, la courroie a gonflé : la remplacer et contrôler la crépine. Dos craquelé ou bords abîmés : remplacer aussi. Contrôle au moins une fois par an sur les moteurs concernés. Ne rien laisser tomber dans l'orifice.",
+   "associees": [
+    "courroie_distribution",
+    "couvercle_distribution"
+   ],
+   "explode": [
+    -440,
+    0,
+    70
+   ],
+   "geo": [
+    {
+     "call": "cb_bouchon();",
+     "mat": "plastique_noir",
+     "label": "Bouchon"
+    },
+    {
+     "call": "cb_bouchon_joint();",
+     "mat": "courroie_bain_huile_orange",
+     "explode": [
+      -440,
+      0,
+      42
+     ],
+     "label": "Bouchon"
+    },
+    {
+     "call": "cb_pj_courroie(0);",
+     "mat": "courroie_bain_huile_courroie",
+     "explode": [
+      -441,
+      7,
+      -715
+     ],
+     "label": "Largeur correcte : la jauge passe",
+     "variante": true
+    },
+    {
+     "call": "cb_pj_jauge(0);",
+     "mat": "courroie_bain_huile_vert",
+     "explode": [
+      -441,
+      7,
+      -715
+     ],
+     "label": "Largeur correcte : la jauge passe",
+     "variante": true
+    },
+    {
+     "call": "cb_pj_courroie(1);",
+     "mat": "courroie_bain_huile_usee",
+     "explode": [
+      -566,
+      132,
+      -715
+     ],
+     "label": "Courroie gonflée : la jauge ne passe pas",
+     "variante": true
+    },
+    {
+     "call": "cb_pj_jauge(1);",
+     "mat": "courroie_bain_huile_rouge",
+     "explode": [
+      -566,
+      132,
+      -715
+     ],
+     "label": "Courroie gonflée : la jauge ne passe pas",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "galet_tendeur",
+   "num": 5,
+   "libelle": "Galet tendeur, courroie de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (seul ou dans le kit)",
+   "sous_familles": [
+    "Tendeur automatique à excentrique",
+    "Tendeur à patin",
+    "Vis de tendeur"
+   ],
+   "precision": "Galet ou patin selon le moteur, conçu pour travailler dans l'huile. Modèle représenté : galet automatique Ø 60 × 26 mm",
+   "qte": "1",
+   "position": "Sur le dos de la courroie, brin mou",
+   "conseil": "Se remplace avec la courroie. Régler la tension moteur froid seulement, repère en face de sa référence. Suivre la méthode du constructeur pour le détendre et le bloquer.",
+   "associees": [
+    "courroie_distribution"
+   ],
+   "explode": [
+    -262,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_tend() kt_tendeur_bague();",
+     "mat": "courroie_bain_huile_galet"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_roulement();",
+     "mat": "acier"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_joint();",
+     "mat": "caoutchouc"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_moyeu();",
+     "mat": "acier"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_platine();",
+     "mat": "courroie_bain_huile_zingue"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_index();",
+     "mat": "acier"
+    },
+    {
+     "call": "cb_tend() kt_tendeur_vis();",
+     "mat": "courroie_bain_huile_phosphate",
+     "explode": [
+      -310,
+      0,
+      0
+     ],
+     "label": "Vis de tendeur"
+    }
+   ]
+  },
+  {
+   "id": "courroie_distribution",
+   "num": 6,
+   "libelle": "Courroie de distribution",
+   "vendable": true,
+   "canal": "Rechange indépendante (courroie seule ou kit)",
+   "sous_familles": [
+    "Courroie immergée dans l'huile (moteurs conçus pour)",
+    "Kit courroie et tendeur",
+    "Kit avec vis, joints et bague d'étanchéité"
+   ],
+   "precision": "Caoutchouc et tissu prévus pour l'huile chaude. Une courroie sèche ne la remplace jamais. Nombre de dents et largeur propres au moteur. Modèle représenté : 135 dents, pas 8 mm, largeur 18 mm",
+   "qte": "1",
+   "position": "Entre vilebrequin et arbres à cames, dans le carter fermé",
+   "conseil": "Échéance variable : de l'ordre de 100 000 à 160 000 km selon le moteur, avec aussi une limite d'âge. Elle a souvent été raccourcie : prendre la dernière valeur du constructeur, et contrôler plus tôt en usage urbain. Signes d'usure : dos craquelé, courroie élargie, dents arrachées, démarrage difficile, ratés. Piger vilebrequin et arbres à cames avec les outils de calage du moteur. Sans courroie, ne tourner ni le vilebrequin ni les arbres. Ne pas plier la courroie. Pas de solvant dessus. Après la pose, faire deux tours de vilebrequin à la main, dans le sens de marche, puis contrôler le calage. Chaîne ou courroie sèche à la place : seulement si le constructeur ou le fabricant de pièces prévoit un kit complet pour ce moteur.",
+   "associees": [
+    "galet_tendeur",
+    "pignons_aac",
+    "huile_filtre",
+    "crepine_pompe"
+   ],
+   "explode": [
+    -200,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_courroie();",
+     "mat": "courroie_bain_huile_courroie"
+    },
+    {
+     "call": "cb_courroie_fleches();",
+     "mat": "courroie_bain_huile_marquage"
+    }
+   ]
+  },
+  {
+   "id": "pignons_aac",
+   "num": 7,
+   "libelle": "Pignon d'arbre à cames",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Déphaseur d'admission",
+    "Déphaseur d'échappement",
+    "Vis de déphaseur",
+    "Pignon fixe"
+   ],
+   "precision": "Deux fois plus de dents que le pignon de vilebrequin. Modèle représenté : deux déphaseurs de 44 dents, commandés par la pression d'huile",
+   "qte": "2 (admission, échappement)",
+   "position": "Bout des arbres à cames",
+   "conseil": "Arbres bloqués avec l'outil prévu avant de toucher aux vis. Vis neuves si le constructeur le prescrit, serrées au couple puis à l'angle. Des débris de courroie peuvent boucher les électrovannes de déphaseur : les nettoyer ou les remplacer après une désagrégation.",
+   "associees": [
+    "courroie_distribution"
+   ],
+   "explode": [
+    -85,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_deph_jante(1);",
+     "mat": "courroie_bain_huile_fritte",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) kcd_deph_stator();",
+     "mat": "courroie_bain_huile_fritte",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) kcd_deph_couvercle();",
+     "mat": "acier",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) kcd_deph_rotor();",
+     "mat": "courroie_bain_huile_phosphate",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) kcd_deph_vis();",
+     "mat": "courroie_bain_huile_phosphate",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) kcd_deph_repere();",
+     "mat": "courroie_bain_huile_marquage",
+     "label": "Déphaseur d'admission"
+    },
+    {
+     "call": "cb_deph(1) cb_vis_deph();",
+     "mat": "courroie_bain_huile_phosphate",
+     "explode": [
+      -145,
+      0,
+      0
+     ],
+     "label": "Vis de déphaseur"
+    },
+    {
+     "call": "cb_deph_jante(-1);",
+     "mat": "courroie_bain_huile_fritte",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) kcd_deph_stator();",
+     "mat": "courroie_bain_huile_fritte",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) kcd_deph_couvercle();",
+     "mat": "acier",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) kcd_deph_rotor();",
+     "mat": "courroie_bain_huile_phosphate",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) kcd_deph_vis();",
+     "mat": "courroie_bain_huile_phosphate",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) kcd_deph_repere();",
+     "mat": "courroie_bain_huile_marquage",
+     "label": "Déphaseur d'échappement"
+    },
+    {
+     "call": "cb_deph(-1) cb_vis_deph();",
+     "mat": "courroie_bain_huile_phosphate",
+     "explode": [
+      -145,
+      0,
+      0
+     ],
+     "label": "Vis de déphaseur"
+    }
+   ]
+  },
+  {
+   "id": "pignon_vilebrequin",
+   "num": 8,
+   "libelle": "Pignon de vilebrequin",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Pignon à clavette",
+    "Pignon à moyeu lisse",
+    "Pignon double, avec commande de pompe à huile"
+   ],
+   "precision": "À clavette ou à moyeu lisse. Modèle représenté : double, 22 dents pour la courroie et 20 dents pour la chaîne de pompe",
+   "qte": "1",
+   "position": "Nez de vilebrequin",
+   "conseil": "Contrôler les dents et la portée. Moyeu lisse : le calage ne tient que par le serrage. Vis neuve si le constructeur le prescrit.",
+   "associees": [
+    "courroie_distribution",
+    "poulie_vilebrequin"
+   ],
+   "explode": [
+    -85,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_pignon_vilo();",
+     "mat": "courroie_bain_huile_fritte"
+    },
+    {
+     "call": "cb_pignon_vilo_repere();",
+     "mat": "courroie_bain_huile_marquage"
+    }
+   ]
+  },
+  {
+   "id": "courroie_pompe",
+   "num": 9,
+   "libelle": "Courroie, commande de pompe à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (seule ou dans le kit) ou réseau constructeur",
+   "sous_familles": [
+    "Petite courroie dans l'huile",
+    "Pignons et tendeur",
+    "Chaîne de pompe (autre conception)"
+   ],
+   "precision": "Autre conception : la pompe est entraînée par une petite courroie, dans l'huile elle aussi. Modèle représenté : 50 dents, largeur 10 mm, montrée à part ; le moteur monté utilise une chaîne",
+   "qte": "1 si le moteur en a une",
+   "position": "Derrière la courroie de distribution, vers la pompe",
+   "conseil": "La remplacer avec la courroie de distribution. Si elle casse ou perd ses dents, la pompe ne débite plus : voyant de pression d'huile, puis casse moteur. Contrôler aussi son tendeur.",
+   "associees": [
+    "crepine_pompe",
+    "courroie_distribution"
+   ],
+   "explode": [
+    -120,
+    0,
+    -190
+   ],
+   "geo": [
+    {
+     "call": "cb_pompe_courroie();",
+     "mat": "courroie_bain_huile_courroie",
+     "label": "Commande par courroie",
+     "variante": true
+    },
+    {
+     "call": "cb_pompe_pignons();",
+     "mat": "courroie_bain_huile_fritte",
+     "label": "Commande par courroie",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "crepine_pompe",
+   "num": 10,
+   "libelle": "Ensemble crépine et pompe à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
+   "sous_familles": [
+    "Crépine avec son joint",
+    "Pompe à huile",
+    "Joint de crépine",
+    "Chaîne, commande de pompe à huile"
+   ],
+   "precision": "La crépine est le premier filtre : la pompe aspire l'huile à travers son tamis. Modèle représenté : crépine à tamis métallique, pompe à rotors entraînée par chaîne",
+   "qte": "1 crépine, 1 pompe",
+   "position": "Dans le carter d'huile, sous le vilebrequin",
+   "conseil": "Les débris de courroie s'y déposent et la pression d'huile chute. Voyant ou message de pression d'huile : arrêter le moteur et chercher la cause. Après une désagrégation : déposer le carter d'huile, le nettoyer, nettoyer ou remplacer la crépine. Contrôler aussi la pompe à huile. Contrôler les autres petits tamis : pompe à vide, électrovannes, alimentation du turbo. Pédale de frein dure : la pompe à vide peut manquer d'huile ou être bouchée ; ne pas rouler.",
+   "associees": [
+    "huile_filtre",
+    "courroie_distribution"
+   ],
+   "explode": [
+    0,
+    0,
+    -40
+   ],
+   "geo": [
+    {
+     "call": "lub_crepine();",
+     "mat": "acier",
+     "explode": [
+      70,
+      0,
+      -40
+     ],
+     "label": "Crépine"
+    },
+    {
+     "call": "lub_crepine_joint();",
+     "mat": "courroie_bain_huile_orange",
+     "explode": [
+      35,
+      0,
+      -40
+     ],
+     "label": "Crépine"
+    },
+    {
+     "call": "lub_crepine_vis();",
+     "mat": "courroie_bain_huile_zingue",
+     "explode": [
+      105,
+      0,
+      -40
+     ],
+     "label": "Crépine"
+    },
+    {
+     "call": "lub_pompe_corps();",
+     "mat": "kit_chaine_distribution_alu",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "lub_pompe_vis();",
+     "mat": "acier_noir",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "lub_arbre();",
+     "mat": "acier_poli",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "lub_pompe_couvercle();",
+     "mat": "kit_chaine_distribution_alu",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "lub_pompe_vis_couvercle();",
+     "mat": "courroie_bain_huile_zingue",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "lub_clapet_bouchon();",
+     "mat": "courroie_bain_huile_zingue",
+     "label": "Pompe à huile"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(0);",
+     "mat": "acier",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(1);",
+     "mat": "courroie_bain_huile_plaque",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(2);",
+     "mat": "courroie_bain_huile_plaque",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(3);",
+     "mat": "courroie_bain_huile_plaque",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(4);",
+     "mat": "courroie_bain_huile_plaque",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_chaine_pompe_couche(5);",
+     "mat": "acier",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_pignon_pompe();",
+     "mat": "courroie_bain_huile_fritte",
+     "explode": [
+      -45,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_lame_pompe();",
+     "mat": "courroie_bain_huile_polyamide",
+     "explode": [
+      -25,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "kcd_lame_vis();",
+     "mat": "courroie_bain_huile_zingue",
+     "explode": [
+      -60,
+      0,
+      0
+     ],
+     "label": "Commande par chaîne"
+    },
+    {
+     "call": "cb_pc_cloche(0);",
+     "mat": "acier",
+     "explode": [
+      -380,
+      0,
+      -110
+     ],
+     "label": "Crépine propre",
+     "variante": true
+    },
+    {
+     "call": "cb_pc_cloche(1);",
+     "mat": "acier",
+     "explode": [
+      -470,
+      45,
+      -110
+     ],
+     "label": "Crépine colmatée par des débris de courroie",
+     "variante": true
+    },
+    {
+     "call": "cb_pc_debris();",
+     "mat": "courroie_bain_huile_debris",
+     "explode": [
+      -470,
+      45,
+      -110
+     ],
+     "label": "Crépine colmatée par des débris de courroie",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "huile_filtre",
+   "num": 11,
+   "libelle": "Huile moteur et filtre à huile",
+   "vendable": true,
+   "canal": "Rechange indépendante ou réseau constructeur",
+   "sous_familles": [
+    "Huile moteur",
+    "Filtre à huile",
+    "Joint de bouchon de vidange"
+   ],
+   "precision": "L'huile touche la courroie en permanence. Prendre l'huile qui porte la norme exigée par le constructeur pour ce moteur ; la viscosité seule ne suffit pas",
+   "qte": "1 plein, 1 filtre",
+   "position": "Carter d'huile ; filtre sur le bloc",
+   "conseil": "Une huile non conforme, ou diluée par du carburant, attaque la courroie : elle gonfle, se craquelle, puis perd des morceaux. Les petits trajets favorisent cette dilution. Vidanger au moins une fois par an, plus tôt en usage urbain. Sentir l'huile vidangée : une odeur de carburant signale la dilution, contrôler alors la courroie. Chercher des débris dans l'huile.",
+   "associees": [
+    "courroie_distribution",
+    "crepine_pompe"
+   ],
+   "explode": [
+    0,
+    0,
+    -175
+   ],
+   "geo": [
+    {
+     "call": "cb_huile();",
+     "mat": "courroie_bain_huile_huile",
+     "label": "Huile moteur"
+    },
+    {
+     "call": "cb_film();",
+     "mat": "courroie_bain_huile_huile",
+     "explode": [
+      -200,
+      0,
+      0
+     ],
+     "label": "Film d'huile sur la courroie"
+    },
+    {
+     "call": "cb_filtre();",
+     "mat": "lubrification_filtre",
+     "explode": [
+      0,
+      -60,
+      0
+     ],
+     "label": "Filtre à huile"
+    },
+    {
+     "call": "cb_filtre_joint();",
+     "mat": "caoutchouc",
+     "explode": [
+      0,
+      -30,
+      0
+     ],
+     "label": "Filtre à huile"
+    }
+   ]
+  },
+  {
+   "id": "facade_moteur",
+   "num": 12,
+   "libelle": "Bloc-cylindres, culasse et carter d'huile (façade)",
+   "vendable": false,
+   "precision": "Pièces de contexte : façade du moteur, bouts d'arbres et carter d'huile",
+   "position": "Moteur",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "geo": [
+    {
+     "call": "cb_fac_haut();",
+     "mat": "courroie_bain_huile_contexte"
+    },
+    {
+     "call": "cb_fac_bloc();",
+     "mat": "courroie_bain_huile_contexte"
+    },
+    {
+     "call": "cb_fac_tendeur();",
+     "mat": "courroie_bain_huile_contexte"
+    },
+    {
+     "call": "kcd_facade_joint();",
+     "mat": "courroie_bain_huile_contexte"
+    },
+    {
+     "call": "cb_carter_huile();",
+     "mat": "courroie_bain_huile_contexte",
+     "explode": [
+      0,
+      0,
+      -175
+     ],
+     "label": "Carter d'huile"
+    },
+    {
+     "call": "cb_nez_vilo();",
+     "mat": "acier_poli"
+    },
+    {
+     "call": "cb_clavette();",
+     "mat": "acier"
+    },
+    {
+     "call": "cb_nez_aac();",
+     "mat": "acier_poli"
+    }
+   ],
+   "contexte": true
+  }
+ ],
+ "materiaux": {
+  "courroie_bain_huile_courroie": {
+   "color": [
+    0.05,
+    0.05,
+    0.055
+   ],
+   "metalness": 0,
+   "roughness": 0.62
+  },
+  "courroie_bain_huile_usee": {
+   "color": [
+    0.16,
+    0.12,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "courroie_bain_huile_debris": {
+   "color": [
+    0.09,
+    0.06,
+    0.04
+   ],
+   "metalness": 0,
+   "roughness": 0.8
+  },
+  "courroie_bain_huile_marquage": {
+   "color": [
+    0.93,
+    0.93,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "courroie_bain_huile_galet": {
+   "color": [
+    0.12,
+    0.125,
+    0.135
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "courroie_bain_huile_fritte": {
+   "color": [
+    0.55,
+    0.54,
+    0.52
+   ],
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "courroie_bain_huile_phosphate": {
+   "color": [
+    0.16,
+    0.16,
+    0.17
+   ],
+   "metalness": 0.7,
+   "roughness": 0.45
+  },
+  "courroie_bain_huile_zingue": {
+   "color": [
+    0.78,
+    0.74,
+    0.6
+   ],
+   "metalness": 0.9,
+   "roughness": 0.36
+  },
+  "courroie_bain_huile_plaque": {
+   "color": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "metalness": 0.95,
+   "roughness": 0.34
+  },
+  "courroie_bain_huile_polyamide": {
+   "color": [
+    0.72,
+    0.55,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "courroie_bain_huile_friction": {
+   "color": [
+    0.75,
+    0.6,
+    0.25
+   ],
+   "metalness": 0.6,
+   "roughness": 0.6
+  },
+  "courroie_bain_huile_orange": {
+   "color": [
+    0.95,
+    0.42,
+    0.05
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "courroie_bain_huile_vert": {
+   "color": [
+    0.12,
+    0.55,
+    0.25
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4
+  },
+  "courroie_bain_huile_rouge": {
+   "color": [
+    0.75,
+    0.1,
+    0.07
+   ],
+   "metalness": 0.1,
+   "roughness": 0.4
+  },
+  "courroie_bain_huile_couvercle": {
+   "color": [
+    0.76,
+    0.79,
+    0.83
+   ],
+   "metalness": 0.15,
+   "roughness": 0.35,
+   "opacity": 0.2
+  },
+  "courroie_bain_huile_huile": {
+   "color": [
+    0.95,
+    0.6,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.15,
+   "opacity": 0.42
+  },
+  "courroie_bain_huile_contexte": {
+   "color": [
+    0.62,
+    0.65,
+    0.69
+   ],
+   "metalness": 0.1,
+   "roughness": 0.55,
+   "opacity": 0.16
+  }
+ },
+ "sources": [
+  "https://techtips.ie/Contitech/belt-in-oil-technology---general-information.pdf",
+  "https://www.techtips.ie/Dayco/belt-in-oil-technical-update.pdf",
+  "https://www.techtips.ie/Dayco/belt-in-oil-technical-update-1.pdf",
+  "https://www.techtips.ie/Dayco/ford-ecoblue-20-litre-timing-belt-issues.pdf",
+  "https://www.ntn-snr.com/sites/default/files/2023-03/TECHinfo%201.2%20PureTech%20Turbo.pdf",
+  "https://www.ntn-snr.com/sites/default/files/2023-03/TECHinfo%201.2%20PureTech%20Atmo.pdf",
+  "https://ntn-snr.com/sites/default/files/2025-07/TECHinfo%201.0%20EcoBoost.pdf",
+  "https://www.millersoils.co.uk/reducing-damage-to-wet-belt-systems/",
+  "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23015-17144.pdf",
+  "https://www.newtonnet.co.uk/fiesta/Dayco%20Best%20Practice%20Guidance%20for%20Timing%20Belt%20Changes.pdf",
+  "https://www.techtips.ie/Dayco/timing-belt-installation-vw-20-tdi.pdf",
+  "https://www.boschaftermarket.com/xrm/media/images/parts/belts/pdf_27/regular-timing-belt-change-magazine-article.pdf",
+  "https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000007202401/316668/1718894958222_2381198553.pdf",
+  "https://www.mazdausa.com/static/manuals/2022/cx-30/contents/08070308.html",
+  "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/2500_3500/om_html/GUID-7DDD0C63-F2E1-4C06-9EA6-9B5F0BE00688.html",
+  "https://addinol.de/en/products/lubricants-for-the-automotive-sector/engine-oil/oil-dilution/",
+  "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2023704-ford",
+  "https://www.victorreinz.com/EN/Service-Downloads/Practical-Information/PTFE-Oil-Seals-and-Their-Installation.aspx",
+  "https://images.truckid.com/preferred-components/items/pdf/timing-belts-facts.pdf",
+  "https://www.pfeiferindustries.com/documents/Timing%20Belt%20%20Installation.pdf"
+ ]
+}
