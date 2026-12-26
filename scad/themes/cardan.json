@@ -1,6 +1,6 @@
 {
  "id": "cardan",
- "titre": "Transmission et cardan",
+ "titre": "Cardans et arbres de roue",
  "scad": "cardan.scad",
  "materiaux": {
   "cardan_thermoplastique": {

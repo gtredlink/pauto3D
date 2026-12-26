@@ -1,6 +1,6 @@
 {
  "id": "suralimentation_diesel",
- "titre": "Turbo diesel à géométrie variable et circuit d'air suralimenté",
+ "titre": "Turbo diesel et circuit d'air",
  "scad": "suralimentation_diesel.scad",
  "camera": [
   -0.72,

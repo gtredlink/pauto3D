@@ -452,7 +452,10 @@ function buildLegend() {
     const all = rubriquesMotor().flatMap(themesMotor);
     $("#panelCount").textContent = `${all.filter((t) => themeById.has(t.id)).length} vues disponibles sur ${all.length}`;
     const zoneOf = new Map(interactiveParts().map((p) => [p.rubrique, p]));
+    let domaine = null;
     rubriquesMotor().forEach((r, i) => {
+      const d = site.domaines?.find((x) => x.rubriques.includes(r.id))?.titre;      // intertitre au premier élément de chaque domaine
+      if (d && d !== domaine) { const t = document.createElement("li"); t.className = "domaine"; t.textContent = domaine = d; $("#legend").appendChild(t); }
       const p = zoneOf.get(r.id);                       // zone cliquable sur le véhicule, s'il y en a une
       const li = document.createElement("li");
       li.className = "rub";
@@ -989,23 +992,23 @@ function buildIndex() {
     const autre = forMotor(r) && forMotor(def) ? null : site.motorisations.filter((m) => (def.motorisations ?? r.motorisations ?? []).includes(m.id)).map((m) => m.titre).join(", ");
     for (const q of t.pieces) if (!q.contexte) {
       const p = { ...q, ...q.selon?.[motor] };
-      index.push({ t, r, p, autre: autre ?? (forMotor(q) ? null : site.motorisations.filter((m) => q.motorisations.includes(m.id)).map((m) => m.titre).join(", ")), hay: norm(`${p.libelle} ${p.precision ?? ""} ${t.titre} ${r.titre} ${(p.sous_familles ?? []).join(" ")}`) });
+      index.push({ t, r, p, autre: autre ?? (forMotor(q) ? null : site.motorisations.filter((m) => q.motorisations.includes(m.id)).map((m) => m.titre).join(", ")), hay: norm(`${p.libelle} ${p.precision ?? ""} ${t.titre} ${def.mots ?? ""} ${r.titre} ${(p.sous_familles ?? []).join(" ")}`) });
     }
   }
 }
 const results = $("#results");
 // mots courants de l'atelier, traduits vers les libellés du site
-const ATELIER = { fap: "filtre a particules", clim: "climatisation", valise: "diagnostic", adblue: "aus 32", cata: "catalyseur", spi: "joint spi", amorto: "amortisseur", alterno: "alternateur" };
+const ATELIER = { fap: "filtre a particules", clim: "climatisation", valise: "diagnostic", adblue: "uree", torx: "six lobes", phillips: "cruciforme", pozidriv: "pz", cata: "catalyseur", spi: "joint spi", amorto: "amortisseur", alterno: "alternateur" };
 $("#search").addEventListener("input", (e) => {
-  const brut = norm(e.target.value).trim(), q = ATELIER[brut] ?? brut;
+  const brut = norm(e.target.value).trim(), q = ATELIER[brut] ?? brut.split(/\s+/).map((w) => ATELIER[w] ?? w).join(" ");
   if (q.length < 2) { results.hidden = true; return; }
   const words = q.split(/\s+/);
   // classement : libellé qui commence par la recherche, puis libellé qui contient tous les mots, puis le reste ; à égalité, la motorisation choisie d'abord
   const mot = (s, w) => new RegExp(`(^|[^a-z0-9])${w.replace(/[^a-z0-9]/g, "\\$&")}`).test(s);
   const rank = (x) => { const l = norm(x.p.libelle), s = norm((x.p.sous_familles ?? []).join(" ")); return l.startsWith(q) ? 0 : words.every((w) => mot(l, w)) ? 1 : words.every((w) => l.includes(w)) ? 2 : words.every((w) => mot(norm(x.t.titre), w)) ? 3 : words.every((w) => mot(`${l} ${s}`, w)) ? 4 : 5; };
   // les rubriques et les vues d'abord : « freinage » mène au freinage avant de mener à une plaquette
-  const lieux = [...rubriquesMotor().map((r) => ({ h: `#/r/${r.id}`, n: rTitre(r), d: "Rubrique" })), ...rubriquesMotor().flatMap((r) => themesMotor(r).filter((t) => themeById.has(t.id)).map((t) => ({ h: `#/t/${t.id}`, n: t.titre, d: `Vue éclatée · ${rTitre(r)}` })))]
-    .filter((x) => words.every((w) => mot(norm(x.n), w))).slice(0, 5);
+  const lieux = [...rubriquesMotor().map((r) => ({ h: `#/r/${r.id}`, n: rTitre(r), d: "Rubrique" })), ...rubriquesMotor().flatMap((r) => themesMotor(r).filter((t) => themeById.has(t.id)).map((t) => ({ h: `#/t/${t.id}`, n: t.titre, mots: t.mots, d: `Vue éclatée · ${rTitre(r)}` })))]
+    .filter((x) => words.every((w) => mot(norm(`${x.n} ${x.mots ?? ""}`), w))).slice(0, 5);
   const hits = index.filter((x) => words.every((w) => x.hay.includes(w)))
                     .sort((a, b) => rank(a) - rank(b) || !!a.autre - !!b.autre || a.p.libelle.localeCompare(b.p.libelle, "fr")).slice(0, 30);
   results.innerHTML = hits.length || lieux.length ? lieux.map((x) => `<li data-href="${esc(x.h)}"><b>${esc(x.n)}</b><small>${esc(x.d)}</small></li>`).join("") + hits.map((x) =>

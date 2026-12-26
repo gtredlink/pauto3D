@@ -1,6 +1,6 @@
 {
  "id": "outillage_trains",
- "titre": "Freinage, trains roulants et extracteurs",
+ "titre": "Freins, trains roulants et extracteurs",
  "scad": "outillage_trains.scad",
  "camera": [
   0.8,

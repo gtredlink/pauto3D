@@ -1,6 +1,6 @@
 {
  "id": "outillage_levage",
- "titre": "Levage et soutien : crics, chandelles, grue",
+ "titre": "Crics, chandelles et grue",
  "scad": "outillage_levage.scad",
  "camera": [
   0.8,

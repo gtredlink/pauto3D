@@ -146,6 +146,9 @@ body.home .hs-chip.hot { opacity: 1; }
 #legend .num { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 600; background: var(--num); color: #fff; }
 #legend .num.ctx { background: #6b6b70; }
 /* menu des rubriques (accueil, panneau sombre) */
+#legend li.domaine { padding: 16px 10px 5px; font-size: 12px; font-weight: 600; color: var(--ink-2); cursor: default; }
+#legend li.domaine:first-child { padding-top: 4px; }
+#legend li.domaine:hover { background: none; }
 #legend li.rub { display: block; padding: 0; }
 #legend .rub-row { display: flex; align-items: center; gap: 12px; padding: 9px 8px 9px 10px; border-radius: 12px; cursor: pointer; transition: background .15s; }
 #legend li.rub:hover .rub-row, #legend li.rub.hot .rub-row { background: var(--hover); }
@@ -158,7 +161,7 @@ body.home .hs-chip.hot { opacity: 1; }
 #legend .chev svg { width: 16px; height: 16px; }
 #legend li.rub.open .chev { transform: rotate(90deg); }
 #legend .sub-themes { list-style: none; margin: 0; padding: 0 0 0 46px; max-height: 0; overflow: hidden; transition: max-height .35s var(--ease); }
-#legend li.rub.open .sub-themes, #legend li.rub.hot .sub-themes { max-height: 220px; }
+#legend li.rub.open .sub-themes, #legend li.rub.hot .sub-themes { max-height: 620px; }
 #legend .sub-themes li { padding: 0; display: block; }
 #legend .sub-themes a { display: block; padding: 6px 10px; border-radius: 8px; font-size: 13px; color: var(--link); text-decoration: none; }
 #legend .sub-themes a:hover { background: color-mix(in srgb, var(--blue) 14%, transparent); }

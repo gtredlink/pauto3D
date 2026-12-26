@@ -1,6 +1,6 @@
 {
  "id": "pare_brise",
- "titre": "Pare-brise : feuilleté, collage, capteurs",
+ "titre": "Pare-brise",
  "scad": "pare_brise.scad",
  "camera": [
   1,

@@ -1,6 +1,6 @@
 {
  "id": "roues",
- "titre": "Jantes, valves, capteurs de pression et fixations",
+ "titre": "Jantes, valves et fixations",
  "scad": "roues.scad",
  "camera": [
   0.75,
@@ -543,7 +543,7 @@
     {
      "call": "rdm_c_vis();",
      "mat": "acier",
-     "label": "Vis Torx de fixation de la valve sur le capteur",
+     "label": "Vis à six lobes de fixation de la valve sur le capteur",
      "explode": [
       363.3,
       437.7,

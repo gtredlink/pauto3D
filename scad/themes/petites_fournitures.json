@@ -1,6 +1,6 @@
 {
  "id": "petites_fournitures",
- "titre": "Petites fournitures : colliers, fusibles, abrasifs, adhésifs",
+ "titre": "Petites fournitures",
  "scad": "petites_fournitures.scad",
  "camera": [
   0.72,

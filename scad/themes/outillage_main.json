@@ -1169,8 +1169,8 @@
     "Douille 6 pans",
     "Douille 12 pans",
     "Douille longue",
-    "Douille Torx femelle (E)",
-    "Douille à embout (six pans, Torx, XZN)",
+    "Douille femelle six lobes (E)",
+    "Douille à embout (six pans, six lobes, douze cannelures)",
     "Douille à bougie"
    ],
    "precision": "Coiffent la tête de vis ou l'écrou ; le carré reçoit le cliquet. La douille 6 pans appuie largement sur les flancs et abîme moins les têtes serrées ; la 12 pans s'engage tous les 30°. Rangées représentées, ouverture vers le haut : carré 1/2 de 13 à 24 mm, carré 3/8 de 10 à 17 mm, carré 1/4 de 5 à 12 mm. Encombrement : environ 19 mm de diamètre pour une douille de 13, 27 mm pour une douille de 19",
@@ -1296,14 +1296,14 @@
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Tournevis fente",
-    "Tournevis Phillips (PH)",
-    "Tournevis Pozidriv (PZ)",
-    "Tournevis Torx (T)",
+    "Tournevis cruciforme (PH)",
+    "Tournevis cruciforme à nervures (PZ)",
+    "Tournevis six lobes (T)",
     "Tournevis à frapper",
     "Tournevis court",
     "Tournevis isolé 1 000 V (véhicules électriques)"
    ],
-   "precision": "L'extrémité doit remplir l'empreinte. Phillips (PH) : croix simple, à flancs inclinés. Pozidriv (PZ) : même croix, plus quatre petites nervures à 45°, visibles sur la vis par quatre traits fins. Torx : six lobes, sans tendance à ressortir ; T25 mesure 4,50 mm de pointe à pointe, T30 5,60 mm. Représentés : fente 0,6 × 3,5 et 1 × 5,5, PH1, PH2, PZ2 et T25. Codes de couleur propres à chaque fabricant",
+   "precision": "L'extrémité doit remplir l'empreinte. PH : croix simple, à flancs inclinés. PZ : même croix, plus quatre petites nervures à 45°, visibles sur la vis par quatre traits fins. T : six lobes, sans tendance à ressortir ; T25 mesure 4,50 mm de pointe à pointe, T30 5,60 mm. Représentés : fente 0,6 × 3,5 et 1 × 5,5, PH1, PH2, PZ2 et T25. Codes de couleur propres à chaque fabricant",
    "qte": "1 jeu par mécanicien",
    "position": "Module « tournevis et embouts » de la servante",
    "conseil": "Ne pas mélanger PH et PZ : l'outil ressort et abîme la vis. Pousser dans l'axe en tournant. Un tournevis n'est ni un levier ni un burin, sauf modèle à frapper. Un tournevis ordinaire n'est pas isolé, même avec un manche en plastique : voir la vue « Haute tension » pour les outils 1 000 V. À remplacer : pointe arrondie, vrillée ou ébréchée.",
@@ -1511,16 +1511,16 @@
    "canal": "Distributeurs d'outillage et d'équipement de garage",
    "sous_familles": [
     "Embout PH, PZ ou fente",
-    "Embout Torx (T) ou Torx percé (TR)",
+    "Embout six lobes (T) ou six lobes percé (TR)",
     "Embout six pans (H)",
     "Embout à créneaux (XZN)",
     "Porte-embouts magnétique",
-    "Clés mâles coudées six pans et Torx"
+    "Clés mâles coudées six pans et six lobes"
    ],
    "precision": "Embouts de 25 mm à six pans de 1/4 pouce, à monter sur le manche porte-embouts, un petit cliquet ou une visseuse. Barrette représentée : PH1 à PH3, PZ1, PZ2, T15 à T40, six pans de 4 à 6 mm. Agrandies à l'éclaté, cinq empreintes à comparer : fente, PH2, PZ2, T25 et six pans de 5 mm",
    "qte": "1 coffret par mécanicien",
    "position": "Module « tournevis et embouts » de la servante",
-   "conseil": "Nettoyer l'empreinte de la vis avant d'engager l'embout, et l'enfoncer à fond. Un T25 entre dans une vis T27 ou T30 mais la détruit : essayer la plus grande taille qui entre. Ne pas forcer un embout ordinaire dans un Torx percé. L'embout est une pièce d'usure : le remplacer dès que les arêtes s'arrondissent.",
+   "conseil": "Nettoyer l'empreinte de la vis avant d'engager l'embout, et l'enfoncer à fond. Un T25 entre dans une vis T27 ou T30 mais la détruit : essayer la plus grande taille qui entre. Ne pas forcer un embout ordinaire dans une empreinte percée (TR). L'embout est une pièce d'usure : le remplacer dès que les arêtes s'arrondissent.",
    "associees": [
     "tournevis",
     "cliquet"

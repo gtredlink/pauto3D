@@ -1,6 +1,6 @@
 {
  "id": "suralimentation",
- "titre": "Turbo essence à wastegate et circuit d'air suralimenté",
+ "titre": "Turbo essence et circuit d'air",
  "scad": "suralimentation.scad",
  "camera": [
   -0.72,

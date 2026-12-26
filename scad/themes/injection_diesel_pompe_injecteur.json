@@ -1,6 +1,6 @@
 {
  "id": "injection_diesel_pompe_injecteur",
- "titre": "Injection diesel à pompe-injecteur (génération précédente)",
+ "titre": "Injection diesel à pompe-injecteur",
  "scad": "injection_diesel_pompe_injecteur.scad",
  "camera": [
   0.85,

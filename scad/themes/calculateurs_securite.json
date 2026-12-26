@@ -1,6 +1,6 @@
 {
  "id": "calculateurs_securite",
- "titre": "Calculateurs de sécurité (airbags et prétensionneurs)",
+ "titre": "Airbags et ceintures",
  "scad": "calculateurs_securite.scad",
  "camera": [
   0.75,

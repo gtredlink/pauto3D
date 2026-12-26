@@ -1,6 +1,6 @@
 {
  "id": "outillage_haute_tension",
- "titre": "Intervention haute tension et protection",
+ "titre": "Intervention haute tension",
  "scad": "outillage_haute_tension.scad",
  "camera": [
   0.62,

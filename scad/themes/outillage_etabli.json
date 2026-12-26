@@ -1,6 +1,6 @@
 {
  "id": "outillage_etabli",
- "titre": "Établi : étau, presse, perçage et soudage",
+ "titre": "Établi, presse et soudage",
  "scad": "outillage_etabli.scad",
  "camera": [
   0.72,

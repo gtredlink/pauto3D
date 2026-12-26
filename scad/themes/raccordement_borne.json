@@ -1,6 +1,6 @@
 {
  "id": "raccordement_borne",
- "titre": "Raccordement d'une borne (tableau, protections, liaison, terre)",
+ "titre": "Raccordement d'une borne",
  "scad": "raccordement_borne.scad",
  "camera": [
   -0.45,

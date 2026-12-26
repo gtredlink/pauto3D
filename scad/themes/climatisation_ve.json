@@ -1,6 +1,6 @@
 {
  "id": "climatisation_ve",
- "titre": "Climatisation et pompe à chaleur (électrique)",
+ "titre": "Climatisation et pompe à chaleur (électrique et hybride)",
  "scad": "climatisation_ve.scad",
  "camera": [
   0.45,

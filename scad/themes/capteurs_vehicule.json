@@ -1,6 +1,6 @@
 {
  "id": "capteurs_vehicule",
- "titre": "Capteurs du véhicule (châssis, habitacle, aide à la conduite)",
+ "titre": "Capteurs du véhicule",
  "scad": "capteurs_vehicule.scad",
  "camera": [
   0.55,

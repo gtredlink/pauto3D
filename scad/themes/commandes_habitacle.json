@@ -1,6 +1,6 @@
 {
  "id": "commandes_habitacle",
- "titre": "Commodos, avertisseur, interrupteurs, fusibles et relais",
+ "titre": "Commandes, fusibles et relais",
  "scad": "commandes_habitacle.scad",
  "camera": [
   -0.75,

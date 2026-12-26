@@ -1,6 +1,6 @@
 {
  "id": "hybride_leger_48v",
- "titre": "Hybride léger 48 V : alterno-démarreur, batterie et convertisseur",
+ "titre": "Hybride léger 48 V",
  "scad": "hybride_leger_48v.scad",
  "camera": [
   -0.9,

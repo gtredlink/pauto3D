@@ -1,6 +1,6 @@
 {
  "id": "hybride_boite_integree",
- "titre": "Machine électrique et embrayage de coupure entre moteur et boîte",
+ "titre": "Hybride à machine dans la boîte",
  "scad": "hybride_boite_integree.scad",
  "camera": [
   0.93,

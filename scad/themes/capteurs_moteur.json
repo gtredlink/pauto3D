@@ -1,6 +1,6 @@
 {
  "id": "capteurs_moteur",
- "titre": "Capteurs de gestion moteur (implantation)",
+ "titre": "Capteurs du moteur",
  "scad": "capteurs_moteur.scad",
  "camera": [
   0.62,

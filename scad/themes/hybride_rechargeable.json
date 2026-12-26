@@ -1,6 +1,6 @@
 {
  "id": "hybride_rechargeable",
- "titre": "Hybride rechargeable : batterie, chargeur embarqué et prise",
+ "titre": "Hybride rechargeable",
  "scad": "hybride_rechargeable.scad",
  "camera": [
   0.26,

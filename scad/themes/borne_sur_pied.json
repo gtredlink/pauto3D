@@ -1,6 +1,6 @@
 {
  "id": "borne_sur_pied",
- "titre": "Borne sur pied à deux points de charge",
+ "titre": "Borne sur pied",
  "scad": "borne_sur_pied.scad",
  "camera": [
   -0.8,

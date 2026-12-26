@@ -1,6 +1,6 @@
 {
  "id": "train_avant",
- "titre": "Train avant",
+ "titre": "Train avant (MacPherson)",
  "scad": "train_avant.scad",
  "materiaux": {
   "train_avant_cataphorese": {

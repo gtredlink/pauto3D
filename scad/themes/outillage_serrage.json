@@ -1,6 +1,6 @@
 {
  "id": "outillage_serrage",
- "titre": "Serrage : clés dynamométriques, clés à chocs, douilles",
+ "titre": "Serrage et douilles",
  "scad": "outillage_serrage.scad",
  "camera": [
   0.62,
@@ -1823,7 +1823,7 @@
    "sous_familles": [
     "Douille courte ou longue, carré 1/2 pouce",
     "Douille à paroi mince et manchon pour jante alliage",
-    "Douille à embout six pans, Torx ou XZN",
+    "Douille à embout six pans, six lobes ou douze cannelures",
     "Douille 3/4 pouce",
     "Goupille et anneau de retenue"
    ],

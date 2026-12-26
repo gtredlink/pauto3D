@@ -1,6 +1,6 @@
 {
  "id": "poste_conduite",
- "titre": "Poste de conduite : volant, instruments, commandes",
+ "titre": "Poste de conduite",
  "scad": "poste_conduite.scad",
  "camera": [
   -0.74,

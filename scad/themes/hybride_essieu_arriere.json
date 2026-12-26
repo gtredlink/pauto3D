@@ -1,6 +1,6 @@
 {
  "id": "hybride_essieu_arriere",
- "titre": "Essieu arrière électrique (quatre roues motrices sans arbre)",
+ "titre": "Essieu arrière électrique",
  "scad": "hybride_essieu_arriere.scad",
  "camera": [
   0.93,

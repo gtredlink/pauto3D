@@ -1,6 +1,6 @@
 {
  "id": "calculateurs_groupe",
- "titre": "Calculateurs moteur et boîte (ou de traction)",
+ "titre": "Calculateurs moteur et boîte",
  "scad": "calculateurs_groupe.scad",
  "camera": [
   0.8,

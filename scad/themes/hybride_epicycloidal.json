@@ -1,6 +1,6 @@
 {
  "id": "hybride_epicycloidal",
- "titre": "Hybride à train épicycloïdal : deux machines, sans embrayage ni démarreur",
+ "titre": "Hybride à train épicycloïdal",
  "scad": "hybride_epicycloidal.scad",
  "camera": [
   0.86,

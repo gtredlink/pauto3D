@@ -1,6 +1,6 @@
 {
  "id": "injection_diesel_pompe_rotative",
- "titre": "Injection diesel à pompe rotative (ancienne génération)",
+ "titre": "Injection diesel à pompe rotative",
  "scad": "injection_diesel_pompe_rotative.scad",
  "camera": [
   0.75,

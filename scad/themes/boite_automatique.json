@@ -1,6 +1,6 @@
 {
  "id": "boite_automatique",
- "titre": "Boîte automatique à convertisseur de couple",
+ "titre": "Boîte automatique",
  "scad": "boite_automatique.scad",
  "camera": [
   0.92,

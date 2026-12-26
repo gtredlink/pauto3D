@@ -1,6 +1,6 @@
 {
  "id": "multimedia",
- "titre": "Combiné d'instruments, écran tactile et multimédia",
+ "titre": "Combiné, écran et multimédia",
  "scad": "multimedia.scad",
  "camera": [
   -0.8,

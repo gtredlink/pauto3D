@@ -1,6 +1,6 @@
 {
  "id": "pneus",
- "titre": "Pneumatiques (structure et familles)",
+ "titre": "Pneumatiques",
  "scad": "pneus.scad",
  "camera": [
   0.92,

@@ -1,6 +1,6 @@
 {
  "id": "adas",
- "titre": "Aides à la conduite : architecture et calibrage",
+ "titre": "Aides à la conduite",
  "scad": "adas.scad",
  "camera": [
   0.3,

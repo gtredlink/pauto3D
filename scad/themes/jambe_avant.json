@@ -1,6 +1,6 @@
 {
  "id": "jambe_avant",
- "titre": "Jambe de force avant",
+ "titre": "Jambe de force avant (MacPherson)",
  "scad": "jambe_avant.scad",
  "camera": [
   0.62,

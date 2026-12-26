@@ -1,6 +1,6 @@
 {
  "id": "echappement_diesel",
- "titre": "Ligne d'échappement et post-traitement diesel (FAP, SCR, AdBlue)",
+ "titre": "Échappement diesel (FAP, SCR, urée)",
  "scad": "echappement_diesel.scad",
  "camera": [
   -0.46,
@@ -175,7 +175,7 @@
     "Capteur NOx amont",
     "Capteur NOx aval"
    ],
-   "precision": "Sonde céramique et boîtier électronique réunis par un câble qui ne se sépare pas, filetage M20 × 1,5 courant ; amont avant l'injection d'AdBlue, aval après le SCR",
+   "precision": "Sonde céramique et boîtier électronique réunis par un câble qui ne se sépare pas, filetage M20 × 1,5 courant ; amont avant l'injection d'urée, aval après le SCR",
    "qte": "2 (amont, aval)",
    "position": "Sortie du filtre à particules (amont) et sortie du catalyseur SCR (aval)",
    "conseil": "Ne pas inverser amont et aval (références et longueurs de câble différentes) ; graisse haute température sur le filetage seulement, calculateur fixé loin de la ligne.",
@@ -197,7 +197,7 @@
       35,
       -19
      ],
-     "label": "Capteur NOx amont (avant injection d'AdBlue)"
+     "label": "Capteur NOx amont (avant injection d'urée)"
     },
     {
      "call": "ecd_nox_amont_boitier();",
@@ -207,7 +207,7 @@
       35,
       -19
      ],
-     "label": "Capteur NOx amont (avant injection d'AdBlue)"
+     "label": "Capteur NOx amont (avant injection d'urée)"
     },
     {
      "call": "ecd_nox_aval();",
@@ -433,10 +433,10 @@
     "Filtre à particules à revêtement SCR (SCRF)",
     "Avec catalyseur de blocage d'ammoniac (ASC) intégré"
    ],
-   "precision": "Réduction des NOx par l'ammoniac issu de l'AdBlue, volume 2 à 4 L. Modèle représenté : SCR sous plancher, bloc d'arrêt d'ammoniac à part en sortie",
+   "precision": "Réduction des NOx par l'ammoniac issu de la solution d'urée (AUS 32), volume 2 à 4 L. Modèle représenté : SCR sous plancher, bloc d'arrêt d'ammoniac à part en sortie",
    "qte": "1",
    "position": "Sous le plancher, après le tube de mélange",
-   "conseil": "Un SCR inefficace vient souvent d'un dosage défaillant (injecteur cristallisé, AdBlue dégradé) : contrôler d'abord injecteur, pompe et qualité d'AdBlue.",
+   "conseil": "Un SCR inefficace vient souvent d'un dosage défaillant (injecteur cristallisé, solution d'urée dégradée) : contrôler d'abord injecteur, pompe et qualité de la solution.",
    "associees": [
     "injecteur_adblue",
     "tube_melange",
@@ -504,7 +504,7 @@
   {
    "id": "tube_melange",
    "num": 6,
-   "libelle": "Mélangeur, injection d'AdBlue",
+   "libelle": "Mélangeur, injection d'urée",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [
@@ -561,17 +561,17 @@
   {
    "id": "injecteur_adblue",
    "num": 7,
-   "libelle": "Module de dosage pour AdBlue",
+   "libelle": "Module de dosage de la solution d'urée",
    "vendable": true,
    "canal": "Rechange indépendante (équipementiers) ou réseau constructeur",
    "sous_familles": [
-    "Injecteur d'AdBlue refroidi par air",
+    "Injecteur d'urée refroidi par air",
     "Injecteur refroidi par liquide"
    ],
    "precision": "Injecteur électromagnétique basse pression (quelques bars), connecteur 2 broches, bride et joint. Modèle représenté : refroidi par air (ailettes), bride 2 vis",
    "qte": "1",
    "position": "Sur le tube de mélange, en amont du mélangeur et du SCR",
-   "conseil": "Déposer moteur froid ; joint neuf ; un injecteur cristallisé se signale par un voyant AdBlue et des dépôts blancs autour de l'embase.",
+   "conseil": "Déposer moteur froid ; joint neuf ; un injecteur cristallisé se signale par un voyant du système d'urée et des dépôts blancs autour de l'embase.",
    "associees": [
     "tube_melange",
     "conduite_adblue",
@@ -647,7 +647,7 @@
    ],
    "precision": "Tube PA chauffé électriquement sous gaine annelée, raccords encliquetables",
    "qte": "1",
-   "position": "Du réservoir d'AdBlue à l'injecteur, le long du soubassement",
+   "position": "Du réservoir d'urée à l'injecteur, le long du soubassement",
    "conseil": "Chauffage de conduite défectueux = cristallisation l'hiver ; vérifier la résistance avant de changer pompe ou injecteur.",
    "associees": [
     "injecteur_adblue",
@@ -691,7 +691,7 @@
   {
    "id": "unite_adblue",
    "num": 9,
-   "libelle": "Commande, injection d'urée pour AdBlue",
+   "libelle": "Pompe et commande d'injection d'urée",
    "vendable": true,
    "canal": "Réseau constructeur ou rechange indépendante, neuf ou en échange standard selon la référence ; initialisation au diagnostic",
    "sous_familles": [
@@ -701,7 +701,7 @@
    ],
    "precision": "Module vissé sous le réservoir : pompe, réchauffeur et capteur de niveau / température, connecteur, embout de départ. Modèle représenté : module dans le réservoir",
    "qte": "1",
-   "position": "Fond du réservoir d'AdBlue",
+   "position": "Fond du réservoir d'urée",
    "conseil": "Souvent vendu uniquement avec le réservoir ; vidanger et rincer à l'eau déminéralisée, jamais de gazole ni d'eau du robinet dans le circuit.",
    "associees": [
     "reservoir_adblue",
@@ -758,7 +758,7 @@
   {
    "id": "reservoir_adblue",
    "num": 10,
-   "libelle": "Réservoir d'AdBlue",
+   "libelle": "Réservoir d'urée",
    "vendable": true,
    "canal": "Réseau constructeur ; rechange indépendante pour une partie du parc",
    "sous_familles": [
@@ -769,7 +769,7 @@
    "precision": "PEHD, 10 à 20 L selon modèle, goulotte vers une trappe proche du bouchon de gazole (ou sous le capot selon modèle), bouchon bleu",
    "qte": "1",
    "position": "Arrière du véhicule, près du réservoir de gazole",
-   "conseil": "AdBlue conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets. L'AdBlue gèle vers −11 °C et se dilate ; dégelé, il reste utilisable. Stocker les bidons à l'abri du gel et du soleil.",
+   "conseil": "Solution d'urée AUS 32 conforme ISO 22241 uniquement ; un réservoir pollué impose vidange et rinçage complets. La solution gèle vers −11 °C et se dilate ; dégelée, elle reste utilisable. Stocker les bidons à l'abri du gel et du soleil.",
    "associees": [
     "unite_adblue",
     "conduite_adblue"

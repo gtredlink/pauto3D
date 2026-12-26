@@ -1,6 +1,6 @@
 {
  "id": "commande_frein_ve",
- "titre": "Commande de freinage (électrique)",
+ "titre": "Commande de freinage (électrique et hybride)",
  "scad": "commande_frein_ve.scad",
  "camera": [
   -0.6,

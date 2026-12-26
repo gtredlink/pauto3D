@@ -1,6 +1,6 @@
 {
  "id": "calculateurs_habitacle",
- "titre": "Boîtier de servitude et calculateurs d'habitacle",
+ "titre": "Calculateurs d'habitacle",
  "scad": "calculateurs_habitacle.scad",
  "camera": [
   -0.95,

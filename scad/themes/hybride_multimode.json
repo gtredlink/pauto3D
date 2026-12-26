@@ -1,6 +1,6 @@
 {
  "id": "hybride_multimode",
- "titre": "Hybride série à prise directe et boîte à crabots sans embrayage",
+ "titre": "Hybride série à prise directe",
  "scad": "hybride_multimode.scad",
  "camera": [
   0.93,
