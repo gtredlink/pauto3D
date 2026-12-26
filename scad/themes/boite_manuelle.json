@@ -713,7 +713,7 @@
    "precision": "Elle graisse les dentures et les roulements par barbotage, et laisse frotter les bagues de synchroniseur : ni trop glissante, ni trop épaisse. Grade 75W-80 ou 75W-90 selon la boîte. Le pont baigne dans la même huile",
    "qte": "Souvent 1,5 à 2,5 L, jusqu'à 3 L sur les boîtes plus grosses",
    "position": "Carter de boîte ; vidange dessous, remplissage sur le côté",
-   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage de l'ordre de 20 à 60 Nm selon le filetage et le carter, à vérifier dans la documentation du constructeur. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
+   "conseil": "Débloquer le bouchon de remplissage avant de vidanger. Véhicule à plat, remplir jusqu'au bord de l'orifice, sauf boîte remplie à la quantité. GL-5 seulement si le constructeur l'autorise. Rondelles neuves ; serrage au couple du constructeur, qui dépend du filetage et du carter. Fine poussière sur l'aimant : usure normale ; paillettes ou éclats : ouvrir la boîte. Même annoncée « à vie », l'huile se contrôle à chaque fuite et à chaque dépose d'arbre de roue.",
    "associees": [
     "boite",
     "joints",
@@ -1443,7 +1443,7 @@
    "precision": "Moyeu cannelé sur l'arbre, baladeur qui coulisse dessus, trois clavettes à ressort et une bague en laiton, ou en acier garni, par pignon. Représenté à simple cône ; la 1re et la 2e ont souvent deux ou trois cônes, pour un levier plus doux",
    "qte": "3 (1re/2e, 3e/4e, 5e)",
    "position": "Entre les pignons fous de deux rapports voisins",
-   "conseil": "Contrôle d'usure : bague pressée à la main sur son cône, mesurer aux cales le jeu entre bague et crabots, en trois points. Ordre de grandeur : 0,7 à 1,8 mm à neuf, remplacement sous 0,4 à 0,8 mm selon la boîte ; valeur exacte à vérifier dans la documentation du constructeur. La bague doit accrocher sur le cône sans glisser. Repérer le sens et la position du baladeur sur son moyeu. Tremper les bagues neuves dans l'huile de boîte. Une huile inadaptée use ou glace les bagues.",
+   "conseil": "Contrôle d'usure : bague pressée à la main sur son cône, mesurer aux cales le jeu entre bague et crabots, en trois points. Ordre de grandeur : 1 à 2 mm à neuf, remplacement vers 0,5 mm selon la boîte ; valeur exacte à vérifier dans la documentation du constructeur. La bague doit accrocher sur le cône sans glisser. Repérer le sens et la position du baladeur sur son moyeu. Tremper les bagues neuves dans l'huile de boîte. Une huile inadaptée use ou glace les bagues.",
    "associees": [
     "arbres",
     "fourchettes",

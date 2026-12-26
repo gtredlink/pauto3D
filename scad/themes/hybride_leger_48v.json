@@ -789,7 +789,7 @@
     "Batterie 48 V seule",
     "Bloc batterie 48 V et convertisseur réunis"
    ],
-   "precision": "Petite réserve tampon : 8 à 12 Ah, soit environ 0,4 à 0,6 kWh ; 12 à 14 éléments en série selon la chimie. Tension de service : 36 à 52 V, 54 V au plus pendant une récupération. Elle contient sa carte de gestion, un contacteur, un fusible et un capteur de courant. Modèle représenté : 12 éléments, 8 Ah",
+   "precision": "Petite réserve tampon, de l'ordre de 10 Ah et d'un demi-kilowattheure, à vérifier dans la documentation du constructeur ; 12 à 14 éléments en série selon la chimie. Tension de service : 36 à 52 V, 54 V au plus pendant une récupération. Elle contient sa carte de gestion, un contacteur, un fusible et un capteur de courant. Modèle représenté : 12 éléments, 8 Ah",
    "qte": "1",
    "position": "Sous un siège, dans le coffre ou sous le plancher ; rapprochée du moteur sur cette vue",
    "conseil": "Ne jamais l'ouvrir, la court-circuiter ni la charger avec un chargeur 12 V. Habilitation : les seuils généraux de l'INRS sont 60 V continu et 180 Ah, et le 48 V reste au-dessous ; mais l'INRS la demande aussi à qui travaille sur l'équipement électrique d'un véhicule. L'employeur évalue le risque, forme et habilite selon l'opération et la NF C18-550. Arc et court-circuit restent dangereux : outils isolés, lunettes, bagues et montre retirées. Remplacement : référence d'origine et adaptation au diagnostic. Bac gonflé ou choqué : isoler dehors et suivre la procédure lithium.",

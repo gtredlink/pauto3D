@@ -980,7 +980,7 @@
    "precision": "Fiches étanches à languette dans les pare-chocs, fiches de données pour les caméras",
    "qte": "1 par capteur",
    "position": "Sur chaque capteur",
-   "conseil": "Réparation : raccord neuf, épissures à plus de 100 mm du connecteur, deux au plus sur un circuit de sécurité. Ces règles viennent du manuel d'un constructeur : vérifier celles du véhicule.",
+   "conseil": "Réparation : raccord neuf, épissures à plus de 100 mm du connecteur, deux au plus sur un circuit de sécurité. Ces règles varient selon le constructeur : vérifier celles du véhicule.",
    "associees": [
     "faisceau"
    ],

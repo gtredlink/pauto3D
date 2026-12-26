@@ -53,7 +53,16 @@
    "metalness": 0.8,
    "roughness": 0.25
   },
-  "freinage_avant_etrier": {"color": [0.55, 0.04, 0.03], "metalness": 0.0, "roughness": 0.35, "clearcoat": 0.6},
+  "freinage_avant_etrier": {
+   "color": [
+    0.55,
+    0.04,
+    0.03
+   ],
+   "metalness": 0.0,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
   "freinage_avant_support": {
    "color": [
     0.25,
@@ -458,7 +467,7 @@
    "libelle": "Contact d'avertissement, usure des plaquettes de frein",
    "vendable": true,
    "precision": "Contact électrique clipsé dans la plaquette intérieure, fil de 150 à 1 000 mm selon l'emplacement du connecteur, connecteur 2 voies ; modèle représenté : contact à fil, roue avant gauche",
-   "qte": "1 par essieu",
+   "qte": "1 par essieu sur le modèle représenté ; de 1 à 4 par véhicule selon le système",
    "position": "Plaquette intérieure, roue avant gauche",
    "conseil": "À remplacer avec les plaquettes : un contact usé reste coupé. Symptôme : témoin d'usure allumé (garnitures usées ou fil coupé) ; contrôle : continuité du contact et épaisseur des garnitures. Clipser le fil à l'écart du disque et de la roue.",
    "associees": [
@@ -545,7 +554,7 @@
    "precision": "Propre au diamètre et à l'épaisseur du disque. Modèle représenté : fonte, entraxe de fixation 124 mm, pour disque de 300 × 28 mm",
    "qte": "2 (gauche et droite)",
    "position": "Fixé sur le pivot, côté intérieur",
-   "conseil": "Vis de fixation neuves enduites de frein-filet, serrées au couple du constructeur. Brosser les appuis des plaquettes avant remontage ; contrôler l'état des guides.",
+   "conseil": "Vis de fixation neuves si le constructeur le demande, sinon nettoyées ; frein-filet et serrage au couple du constructeur. Brosser les appuis des plaquettes avant remontage ; contrôler l'état des guides.",
    "associees": [
     "etrier",
     "guidage",

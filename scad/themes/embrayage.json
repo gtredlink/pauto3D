@@ -150,7 +150,7 @@
    "precision": "Tubes rigides en acier et flexible serti, raccords à agrafe ou vissés selon le véhicule",
    "qte": "1",
    "position": "Entre l'émetteur (tablier) et le raccord de la butée hydraulique, au-dessus de la cloche",
-   "conseil": "Liquide de frein de la classe prescrite (DOT 4 le plus souvent). Après toute ouverture du circuit, purger par la vis placée sur le raccord de la butée.",
+   "conseil": "Liquide de frein de la classe prescrite par le constructeur. Après toute ouverture du circuit, purger par la vis placée sur le raccord de la butée.",
    "associees": [
     "emetteur",
     "butee"
@@ -490,7 +490,7 @@
    "precision": "Pour embrayage Ø 200 à 240 mm, couronne de démarreur intégrée. Modèle représenté : deux ressorts en arc, flasque riveté à la masse secondaire, roulement à billes. L'éclaté sépare les deux masses pour montrer l'intérieur : la pièce se vend assemblée et ne se démonte pas",
    "qte": "1",
    "position": "Sortie de vilebrequin, côté boîte",
-   "conseil": "Ne se répare pas : contrôler le jeu angulaire et le basculement de la masse secondaire, remplacer l'ensemble s'il est hors tolérance ou bleui.",
+   "conseil": "Ne se répare pas et ne se réusine pas. Contrôler le jeu angulaire et, si le fabricant donne une valeur, le basculement de la masse secondaire. Remplacer l'ensemble s'il est hors tolérance, fissuré, ou bleui jusque sur le flanc ou le dos. Une face de friction seulement bleuie n'impose pas le remplacement.",
    "associees": [
     "vis_volant",
     "mecanisme",

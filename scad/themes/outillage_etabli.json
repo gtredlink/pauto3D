@@ -1,0 +1,3026 @@
+{
+ "id": "outillage_etabli",
+ "titre": "Établi : étau, presse, perçage et soudage",
+ "scad": "outillage_etabli.scad",
+ "camera": [
+  0.72,
+  0.02,
+  0.62
+ ],
+ "materiaux": {
+  "outillage_etabli_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_etabli_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_etabli_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_etabli_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_etabli_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_etabli_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "outillage_etabli_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_etabli_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_etabli_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_etabli_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_etabli_cadran": {
+   "color": [
+    0.9,
+    0.9,
+    0.87
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_etabli_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_etabli_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_etabli_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_etabli_voyant": {
+   "color": [
+    0.1,
+    0.85,
+    0.25
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_etabli_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_etabli_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_etabli_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_etabli_air": {
+   "color": [
+    0.12,
+    0.52,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_etabli_gris": {
+   "color": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "outillage_etabli_zinc": {
+   "color": [
+    0.58,
+    0.61,
+    0.65
+   ],
+   "metalness": 0.8,
+   "roughness": 0.42
+  },
+  "outillage_etabli_bois": {
+   "color": [
+    0.55,
+    0.33,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_etabli_coque": {
+   "color": [
+    0.03,
+    0.2,
+    0.3
+   ],
+   "metalness": 0,
+   "roughness": 0.34
+  },
+  "outillage_etabli_pc": {
+   "color": [
+    0.7,
+    0.85,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.12,
+   "opacity": 0.26
+  },
+  "outillage_etabli_jaune": {
+   "color": [
+    0.85,
+    0.55,
+    0.02
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_etabli_or": {
+   "color": [
+    0.72,
+    0.52,
+    0.2
+   ],
+   "metalness": 0.85,
+   "roughness": 0.32
+  },
+  "outillage_etabli_cuivre": {
+   "color": [
+    0.72,
+    0.33,
+    0.16
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_etabli_meule": {
+   "color": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "outillage_etabli_meule2": {
+   "color": [
+    0.72,
+    0.7,
+    0.66
+   ],
+   "metalness": 0,
+   "roughness": 0.95
+  },
+  "outillage_etabli_disque": {
+   "color": [
+    0.12,
+    0.1,
+    0.09
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "outillage_etabli_lamelle": {
+   "color": [
+    0.55,
+    0.22,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "outillage_etabli_filtre": {
+   "color": [
+    0.02,
+    0.12,
+    0.07
+   ],
+   "metalness": 0.3,
+   "roughness": 0.08
+  },
+  "outillage_etabli_gaz": {
+   "color": [
+    0.32,
+    0.35,
+    0.38
+   ],
+   "metalness": 0.3,
+   "roughness": 0.4
+  },
+  "outillage_etabli_ogive": {
+   "color": [
+    0.05,
+    0.42,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_etabli_piece": {
+   "color": [
+    0.62,
+    0.66,
+    0.7
+   ],
+   "metalness": 0.5,
+   "roughness": 0.42
+  },
+  "outillage_etabli_marche": {
+   "color": [
+    0.02,
+    0.42,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_etabli_bloc": {
+   "color": [
+    0.33,
+    0.47,
+    0.62
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  }
+ },
+ "sources": [
+  "Presse : protecteur contre l'éclatement d'une cage de roulement ; meules : essai au maillet, support à 2 mm, pare-étincelles à 6 mm ; soudage : captage, extincteurs, permis de feu ; airbag : 10 minutes après débranchement (INRS ED 6282) : https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6282.pdf",
+  "Permis de feu : combustibles à 10 m, extincteurs, surveillance de 2 h au moins (INRS ED 6030) : https://www.inrs.fr/dms/inrs/CataloguePapier/ED/TI-ED-6030-2/ed6030.pdf",
+  "Perceuse : gants, bagues et vêtements amples (INRS ED 875) : https://inrs.fr/dam/jcr:1a19d34c-39ba-4dec-9459-5518aa4169b5/ed875.pdf",
+  "Fumées de soudage (INRS ED 6132) : https://inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6132.pdf",
+  "Perceuse à colonne : bride ou étau, pas de gants, clé de mandrin retirée : https://www.cchst.ca/oshanswers/safety_haz/metalworking/drillpresses.pdf",
+  "Touret : porte-outil à moins de 3 mm : https://www.cchst.ca/oshanswers/safety_haz/abrasive_wheels/safeuse2.pdf",
+  "Touret : support de pièce à 2 mm : https://santesecurite.univ-littoral.fr/wp-content/uploads/2023/05/Touret-a-meuler.pdf",
+  "Presse d'atelier : pièces, goupilles, écran, ne pas comprimer un ressort (notice) : https://www.clas.com/media/pdf/NOTICES/OH%201021_MANUAL.pdf",
+  "Filet rapporté : percer, tarauder, visser un quart à un demi-tour sous la surface, rompre l'entraîneur : https://www.mcmaster.com/info/how-to-install-helical-inserts.html",
+  "Filet rapporté, forets de 6,3, 8,3 et 10,4 mm (catalogue) : https://medias.descours-cabaud.com/d180001/medias/docus/15/8820207091742.pdf",
+  "Soudage sur véhicule : câbles de batterie débranchés et isolés, négatif d'abord, poste éloigné des calculateurs : https://rts.i-car.com/10883.html",
+  "Vis au frein-filet fort : chauffage localisé vers 250 °C, démontage à chaud : https://next.henkel-adhesives.com/at/en/articles/how-to-remove-red-threadlocker.html",
+  "Roulement à la presse : effort sur la bague emmanchée : https://travail-industrie.com/nos-formations/formation-mecanicien-monteur-assemblage-industriel/module/3/chapitre/2"
+ ],
+ "pieces": [
+  {
+   "id": "etau_etabli",
+   "libelle": "Étau d'établi",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "À base fixe ou tournante",
+    "Mors de 100, 125 ou 150 mm",
+    "Mors rapportés striés ou lisses",
+    "Mordaches en aluminium, en plastique ou en fibre",
+    "Étau à mors en V pour tubes"
+   ],
+   "precision": "Tient la pièce pendant que les deux mains travaillent. La vis tire le mors mobile, qui coulisse dans le corps. Les mors rapportés sont vissés et se remplacent ; les mordaches, en métal tendre, évitent de marquer un arbre ou une portée. Modèle de 125 mm de mors, représenté à la moitié de sa taille",
+   "qte": "1 par poste d'établi",
+   "position": "Bord de l'établi, au-dessus d'un pied",
+   "conseil": "CHOIX : fonte pour l'usage courant, acier forgé si l'on frappe dessus. MONTAGE : boulonner la base à travers le plateau, mors fixe au ras du bord pour serrer une pièce longue à la verticale. USAGE : serrer à la main, sans rallonge sur la poignée ; ne frapper que sur l'enclume, jamais sur la glissière ni sur la poignée. Mordaches pour un arbre, une tige d'amortisseur ou une pièce en aluminium. USURE : stries effacées, jeu du mors mobile, vis qui saute. Nettoyer et graisser la vis. À vendre à part : mors, mordaches.",
+   "associees": [
+    "limes_scie",
+    "tarauds_filieres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "oe_etau_base();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -120.0,
+      5.0,
+      0.0
+     ],
+     "label": "Corps fixe et base tournante"
+    },
+    {
+     "call": "oe_etau_boulons();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -120.0,
+      5.0,
+      0.0
+     ],
+     "label": "Corps fixe et base tournante"
+    },
+    {
+     "call": "oe_etau_corps();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -120.0,
+      5.0,
+      0.0
+     ],
+     "label": "Corps fixe et base tournante"
+    },
+    {
+     "call": "oe_etau_mobile();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -82.3,
+      -21.4,
+      0.0
+     ],
+     "label": "Mors mobile"
+    },
+    {
+     "call": "oe_etau_mors();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -111.8,
+      -0.7,
+      20.0
+     ],
+     "label": "Mors rapportés et mordaches"
+    },
+    {
+     "call": "oe_etau_mordaches();",
+     "mat": "outillage_etabli_alu",
+     "explode": [
+      -111.8,
+      -0.7,
+      46.0
+     ],
+     "label": "Mors rapportés et mordaches"
+    },
+    {
+     "call": "oe_etau_vis();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -59.4,
+      -37.4,
+      0.0
+     ],
+     "label": "Vis et poignée"
+    },
+    {
+     "call": "oe_etau_poignee();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -59.4,
+      -37.4,
+      0.0
+     ],
+     "label": "Vis et poignée"
+    }
+   ],
+   "ancre": [
+    -20,
+    -425,
+    96
+   ]
+  },
+  {
+   "id": "presse_atelier",
+   "libelle": "Presse hydraulique d'atelier et ses mandrins",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "D'établi, 10 à 12 t",
+    "Au sol, 20 à 30 t",
+    "Pompe à main, au pied ou air et huile",
+    "Jeu de mandrins de poussée",
+    "Cales en V et plaques d'appui",
+    "Écran de protection à ajouter"
+   ],
+   "precision": "Emmanche et extrait les roulements, bagues, silentblocs et axes. La pompe pousse la tige du vérin, les ressorts la rappellent ; le manomètre indique l'effort. La table se règle en hauteur sur deux goupilles. Le mandrin transmet l'effort à la bonne bague : à l'éclaté, le panneau montre où appuyer. Modèle de 20 t représenté au quart de sa taille, jeu de mandrins en plus grand",
+   "qte": "1 par atelier",
+   "position": "Au sol, fixée",
+   "conseil": "SÉCURITÉ : écran de protection en place, assez solide pour arrêter les éclats, car une cage de roulement peut éclater ; lunettes, et se tenir de côté. AVANT : goupilles de table enfoncées à fond des deux côtés, pièce d'équerre et centrée sous la tige. PENDANT : monter en pression doucement ; si l'effort grimpe sans mouvement, arrêter et chercher un circlips oublié ou une pièce de travers. APPUI : sur la bague emmanchée, jamais à travers les billes ; un roulement extrait par ses billes ne se remonte pas. Ne pas comprimer un ressort de suspension avec cette presse. USURE : fuite au vérin, tige rayée, mandrin matricé, goupille tordue.",
+   "associees": [
+    "etau_etabli"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "oe_presse_montants();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_pieds();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_traverse();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_tete();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_boulons();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_goupilles();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -29.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bâti et goupilles"
+    },
+    {
+     "call": "oe_presse_table();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Table et cales en V"
+    },
+    {
+     "call": "oe_presse_cales();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      0.0,
+      6.0
+     ],
+     "label": "Table et cales en V"
+    },
+    {
+     "call": "oe_presse_verin();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_tige();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      0.0,
+      34.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_rappel();",
+     "mat": "outillage_etabli_ressort",
+     "explode": [
+      -55.0,
+      0.0,
+      34.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_mano();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_mano_f();",
+     "mat": "outillage_etabli_cadran",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_mano_g();",
+     "mat": "outillage_etabli_encre",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_mano_a();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Vérin, ressorts de rappel et manomètre"
+    },
+    {
+     "call": "oe_presse_mandrin();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      0.0,
+      26.0
+     ],
+     "label": "Mandrins de poussée"
+    },
+    {
+     "call": "oe_presse_support();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -33.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mandrins de poussée"
+    },
+    {
+     "call": "oe_presse_jeu();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -33.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mandrins de poussée"
+    },
+    {
+     "call": "oe_presse_ecran();",
+     "mat": "outillage_etabli_pc",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écran de protection"
+    },
+    {
+     "call": "oe_presse_ecran_cadre();",
+     "mat": "outillage_etabli_jaune",
+     "explode": [
+      -11.0,
+      0.0,
+      0.0
+     ],
+     "label": "Écran de protection"
+    },
+    {
+     "call": "oe_presse_pompe();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "oe_presse_levier();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "oe_presse_poignee();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "oe_presse_flexible();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      0.0,
+      46.0
+     ],
+     "label": "Pompe à main"
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_fond();",
+     "mat": "outillage_etabli_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_bagues();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_billes();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_arbre();",
+     "mat": "outillage_etabli_bloc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_logement();",
+     "mat": "outillage_etabli_bloc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_bon();",
+     "mat": "outillage_etabli_marche",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_mauvais();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_fl();",
+     "mat": "outillage_etabli_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_fr();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_roulement_g_r_texte();",
+     "mat": "outillage_etabli_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : appui d'un roulement à la presse",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    -315,
+    -455,
+    358
+   ]
+  },
+  {
+   "id": "perceuse_etabli",
+   "libelle": "Perceuse d'établi à colonne",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "D'établi ou au sol",
+    "À courroie et poulies étagées",
+    "À variateur électronique",
+    "Mandrin à clé ou autoserrant de 13 ou 16 mm",
+    "Étau de perçage et brides"
+   ],
+   "precision": "Perce droit, à profondeur réglée, ce qu'une perceuse à main ne garantit pas. Le moteur entraîne la broche par une courroie : changer d'étage sur les poulies change la vitesse. Le cabestan à trois bras descend le foret. À l'éclaté, le carter se lève et montre la transmission. Modèle représenté à 0,4 fois sa taille",
+   "qte": "1 par atelier",
+   "position": "Boulonnée sur l'établi",
+   "conseil": "SÉCURITÉ : pièce toujours bridée ou serrée dans un étau lui-même fixé à la table, sinon le foret l'emporte. Pas de gants près d'un foret qui tourne, ni manches larges, bague ou montre ; cheveux attachés. Lunettes, écran baissé, carter de courroie fermé. Retirer la clé du mandrin avant de démarrer. RÉGLAGE : plus le foret est gros et le métal dur, plus la vitesse est basse. Copeaux : machine arrêtée, à la brosse. USURE : foret qui bat (mandrin ou roulements de broche), courroie craquelée. À vendre à part : mandrin, courroie, étau.",
+   "associees": [
+    "forets",
+    "tarauds_filieres"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "oe_perceuse_socle();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Socle, colonne et table"
+    },
+    {
+     "call": "oe_perceuse_bride();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Socle, colonne et table"
+    },
+    {
+     "call": "oe_perceuse_colonne();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Socle, colonne et table"
+    },
+    {
+     "call": "oe_perceuse_table();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Socle, colonne et table"
+    },
+    {
+     "call": "oe_perceuse_blocage();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Socle, colonne et table"
+    },
+    {
+     "call": "oe_perceuse_tete();",
+     "mat": "outillage_etabli_vert",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_moteur();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_plaque();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_marche();",
+     "mat": "outillage_etabli_marche",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_arret();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_vitesse();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_moyeu();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      8.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_bras();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      8.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_boules();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      8.0,
+      0.0
+     ],
+     "label": "Tête et moteur"
+    },
+    {
+     "call": "oe_perceuse_poulies();",
+     "mat": "outillage_etabli_alu",
+     "explode": [
+      -55.0,
+      -10.0,
+      8.0
+     ],
+     "label": "Poulies étagées et courroie"
+    },
+    {
+     "call": "oe_perceuse_courroie();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      -10.0,
+      8.0
+     ],
+     "label": "Poulies étagées et courroie"
+    },
+    {
+     "call": "oe_perceuse_carter();",
+     "mat": "outillage_etabli_vert",
+     "explode": [
+      -55.0,
+      -10.0,
+      62.0
+     ],
+     "label": "Carter et écran de protection"
+    },
+    {
+     "call": "oe_perceuse_fourreau();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Mandrin et foret"
+    },
+    {
+     "call": "oe_perceuse_mandrin();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      -10.0,
+      -8.0
+     ],
+     "label": "Mandrin et foret"
+    },
+    {
+     "call": "oe_perceuse_foret();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -55.0,
+      -10.0,
+      -22.0
+     ],
+     "label": "Mandrin et foret"
+    },
+    {
+     "call": "oe_perceuse_ecran();",
+     "mat": "outillage_etabli_pc",
+     "explode": [
+      -25.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Carter et écran de protection"
+    },
+    {
+     "call": "oe_perceuse_ecran_bague();",
+     "mat": "outillage_etabli_jaune",
+     "explode": [
+      -25.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Carter et écran de protection"
+    },
+    {
+     "call": "oe_perceuse_etau();",
+     "mat": "outillage_etabli_bleu",
+     "explode": [
+      1.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Étau de perçage"
+    },
+    {
+     "call": "oe_perceuse_etau_mors();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      1.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Étau de perçage"
+    },
+    {
+     "call": "oe_perceuse_brides();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      1.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Étau de perçage"
+    }
+   ],
+   "ancre": [
+    -278,
+    -215,
+    275
+   ]
+  },
+  {
+   "id": "touret_meuler",
+   "libelle": "Touret à meuler",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Deux meules, grain gros et grain fin",
+    "Meule et brosse métallique",
+    "Meule et bande abrasive",
+    "Meules de 150 ou 200 mm",
+    "Dresse-meule"
+   ],
+   "precision": "Affûte les outils et ébavure l'acier. Chaque meule est serrée entre deux flasques, dans un carter ouvert seulement devant. Réglages de l'INRS pour les garages : porte-outil à 2 mm de la meule, pare-étincelles à 6 mm. Plus d'écart, et la pièce se coince. Meules de 150 mm, modèle représenté à 0,6 fois sa taille environ",
+   "qte": "1 par atelier",
+   "position": "Boulonné sur l'établi ou sur pied",
+   "conseil": "AVANT DE MONTER UNE MEULE : la suspendre et la faire sonner avec un maillet en bois ; son clair, elle est saine ; son mat, la jeter. Vitesse marquée sur la meule au moins égale à celle du touret ; garder les buvards entre meule et flasques. Tourner à la main, puis à vide en se tenant de côté. RÉGLER le porte-outil machine arrêtée, à 2 mm (3 mm au plus), et le rapprocher à mesure que la meule s'use. SÉCURITÉ : lunettes, écrans baissés, jamais sur le flanc d'une meule plate, pas d'aluminium, qui encrasse la meule. À vendre à part : meules, écrans, dresse-meule.",
+   "associees": [
+    "meuleuse",
+    "forets"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "oe_touret_socle();",
+     "mat": "outillage_etabli_vert",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moteur et socle"
+    },
+    {
+     "call": "oe_touret_pieds();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moteur et socle"
+    },
+    {
+     "call": "oe_touret_moteur();",
+     "mat": "outillage_etabli_vert",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moteur et socle"
+    },
+    {
+     "call": "oe_touret_inter();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moteur et socle"
+    },
+    {
+     "call": "oe_touret_carter_g();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      -4.0,
+      0.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_flasque_g();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      -52.0,
+      0.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_meule_g();",
+     "mat": "outillage_etabli_meule",
+     "explode": [
+      -55.0,
+      -26.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_arbre_g();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_fl_g();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      -13.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_ecrou_g();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      -38.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_porte_g();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -31.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-outil réglable"
+    },
+    {
+     "call": "oe_touret_vis_g();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -31.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-outil réglable"
+    },
+    {
+     "call": "oe_touret_etinc_g();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -41.0,
+      -4.0,
+      14.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_ecran_g();",
+     "mat": "outillage_etabli_pc",
+     "explode": [
+      -33.0,
+      -4.0,
+      22.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_bras_g();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -33.0,
+      -4.0,
+      22.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_carter_d();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      4.0,
+      0.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_flasque_d();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      52.0,
+      0.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_meule_d();",
+     "mat": "outillage_etabli_meule2",
+     "explode": [
+      -55.0,
+      26.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_arbre_d();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_fl_d();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      13.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_ecrou_d();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -55.0,
+      38.0,
+      0.0
+     ],
+     "label": "Meules et flasques"
+    },
+    {
+     "call": "oe_touret_porte_d();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -31.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-outil réglable"
+    },
+    {
+     "call": "oe_touret_vis_d();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -31.0,
+      0.0,
+      0.0
+     ],
+     "label": "Porte-outil réglable"
+    },
+    {
+     "call": "oe_touret_etinc_d();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -41.0,
+      4.0,
+      14.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_ecran_d();",
+     "mat": "outillage_etabli_pc",
+     "explode": [
+      -33.0,
+      4.0,
+      22.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_bras_d();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -33.0,
+      4.0,
+      22.0
+     ],
+     "label": "Carter, pare-étincelles et écran"
+    },
+    {
+     "call": "oe_touret_cordon();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      0.0,
+      0.0
+     ],
+     "label": "Moteur et socle"
+    }
+   ],
+   "ancre": [
+    -283,
+    -66,
+    82
+   ]
+  },
+  {
+   "id": "forets",
+   "libelle": "Forets à métaux",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "Acier rapide (HSS)",
+    "Acier rapide au cobalt (aciers durs, inox)",
+    "À revêtement titane",
+    "À centrer",
+    "Étagé, pour la tôle",
+    "À pointer, pour dessouder les points de soudure"
+   ],
+   "precision": "Le foret hélicoïdal coupe par ses deux arêtes et remonte le copeau par ses goujures. Diamètre avant taraudage, au pas normal : 5 mm pour M6, 6,8 mm pour M8, 8,5 mm pour M10. Le foret étagé agrandit un trou dans la tôle sans l'arracher. Représentés un peu plus grands que nature",
+   "qte": "1 coffret par poste ; à l'unité pour les tailles courantes",
+   "position": "Mandrin de perceuse",
+   "conseil": "PERCER : pointer, percer un avant-trou au-delà de 8 à 10 mm, huiler l'acier, dégager souvent le copeau. Un foret qui crie ou fume tourne trop vite ou ne coupe plus : le réaffûter ou le changer. Inox : cobalt, vitesse basse et appui franc. USURE : arêtes brillantes, coins arrondis, queue marquée par le mandrin. CONSOMMABLE : vendre les diamètres de 3 à 8,5 mm à l'unité ou par dix, avec l'huile de coupe. Pièce bridée et lunettes, sans gants.",
+   "associees": [
+    "perceuse_etabli",
+    "tarauds_filieres",
+    "extracteurs_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "oe_forets_hss();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Forets hélicoïdaux en acier rapide"
+    },
+    {
+     "call": "oe_forets_cale();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Forets hélicoïdaux en acier rapide"
+    },
+    {
+     "call": "oe_forets_hss_t();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Forets hélicoïdaux en acier rapide"
+    },
+    {
+     "call": "oe_forets_co();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Forets au cobalt"
+    },
+    {
+     "call": "oe_forets_etage();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret étagé"
+    }
+   ]
+  },
+  {
+   "id": "tarauds_filieres",
+   "libelle": "Tarauds et filières",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "Jeu de trois tarauds à main",
+    "Taraud machine",
+    "Filière ronde",
+    "Coffret M3 à M12",
+    "Peigne à fileter, pour identifier le pas",
+    "Tourne-à-gauche et porte-filière"
+   ],
+   "precision": "Le taraud taille ou nettoie un filetage dans un trou, la filière sur une tige. Un jeu à main compte trois tarauds, passés dans l'ordre : ébaucheur (longue entrée conique), intermédiaire, finisseur, qui descend au fond d'un trou borgne. Des anneaux sur la queue les distinguent souvent ; le code varie selon le fabricant. Agrandis 1,2 fois",
+   "qte": "1 coffret par atelier",
+   "position": "À la main, dans le tourne-à-gauche",
+   "conseil": "AVANT : mesurer le pas au peigne ; en automobile, M10 et M12 existent en plusieurs pas. TARAUDER : engager bien droit, huiler, avancer d'un demi-tour puis revenir d'un quart de tour pour casser le copeau. Si le couple monte, reculer : un taraud cassé est très dur et ne se perce pas avec un foret ordinaire. NETTOYER un filetage : préférer un taraud de nettoyage, qui n'enlève pas de métal. USURE : dents ébréchées, filetage arraché ou trop serré. À vendre à part : tarauds et filières aux tailles courantes, huile de coupe.",
+   "associees": [
+    "forets",
+    "kit_filetage",
+    "extracteurs_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "geo": [
+    {
+     "call": "oe_tarauds_t0();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tarauds : ébaucheur, intermédiaire, finisseur"
+    },
+    {
+     "call": "oe_tarauds_t1();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tarauds : ébaucheur, intermédiaire, finisseur"
+    },
+    {
+     "call": "oe_tarauds_t2();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tarauds : ébaucheur, intermédiaire, finisseur"
+    },
+    {
+     "call": "oe_tarauds_t_txt();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tarauds : ébaucheur, intermédiaire, finisseur"
+    },
+    {
+     "call": "oe_tarauds_tg();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tourne-à-gauche"
+    },
+    {
+     "call": "oe_tarauds_pf();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filière et porte-filière"
+    },
+    {
+     "call": "oe_tarauds_filiere();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -205.0,
+      0.0,
+      22.0
+     ],
+     "label": "Filière et porte-filière"
+    },
+    {
+     "call": "oe_tarauds_filets();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -205.0,
+      0.0,
+      22.0
+     ],
+     "label": "Filière et porte-filière"
+    }
+   ]
+  },
+  {
+   "id": "extracteurs_vis",
+   "libelle": "Extracteurs de vis cassées",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "Coniques à pas à gauche",
+    "Droits, à cannelures",
+    "Forets à gauche",
+    "Douilles extractrices pour têtes arrondies",
+    "Coffret avec forets et guides"
+   ],
+   "precision": "Sortent une vis cassée sans détruire le trou. On perce la vis en son centre, puis on y visse l'extracteur, dont l'hélice est à gauche : en tournant dans le sens du desserrage, il se serre dans la vis et l'entraîne. Le foret à gauche suffit parfois à la décoller. Agrandis 1,2 fois",
+   "qte": "1 coffret par atelier",
+   "position": "Dans la vis cassée, percée au centre",
+   "conseil": "PRÉPARER : dégrippant, puis chaleur sur la pièce, loin de tout carburant. PERCER : araser, pointer au centre exact, prendre le diamètre indiqué sur l'extracteur. EXTRAIRE : tourne-à-gauche, effort progressif et bien dans l'axe. Ne jamais forcer : un extracteur cassé dans la vis est plus dur que le foret. Si la vis ne bouge pas, percer au diamètre du filet rapporté. APRÈS : nettoyer le filetage, monter une vis neuve. USURE : arêtes arrondies, hélice vrillée.",
+   "associees": [
+    "forets",
+    "kit_filetage",
+    "pistolet_air_chaud"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "oe_extracteurs_x0();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Extracteurs coniques à pas à gauche"
+    },
+    {
+     "call": "oe_extracteurs_x1();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Extracteurs coniques à pas à gauche"
+    },
+    {
+     "call": "oe_extracteurs_x2();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Extracteurs coniques à pas à gauche"
+    },
+    {
+     "call": "oe_extracteurs_x3();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Extracteurs coniques à pas à gauche"
+    },
+    {
+     "call": "oe_extracteurs_fg();",
+     "mat": "outillage_etabli_or",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret à gauche"
+    },
+    {
+     "call": "oe_extracteurs_vis();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vis cassée percée au centre (exemple)"
+    },
+    {
+     "call": "oe_extracteurs_x_pose();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      24.0
+     ],
+     "label": "Extracteurs coniques à pas à gauche"
+    }
+   ]
+  },
+  {
+   "id": "kit_filetage",
+   "libelle": "Kit de réparation de filetage",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "Filet hélicoïdal rapporté",
+    "Douille filetée massive",
+    "Coffret d'un seul diamètre",
+    "Coffret M5 à M12",
+    "Kit pour bougie d'allumage",
+    "Recharges de filets"
+   ],
+   "precision": "Rend un filetage à sa cote d'origine : la vis de départ se remonte. À l'éclaté, le panneau montre les quatre temps. Le kit réunit le foret, le taraud spécial, l'outil de pose, l'outil de rupture et les filets, dont la languette du bout sert d'entraîneur. Perçage courant : 6,2 à 6,3 mm pour M6, 8,3 mm pour M8, 10,3 à 10,4 mm pour M10 ; le foret du kit fait foi. Agrandi 1,3 fois",
+   "qte": "1 coffret par atelier ; recharges selon les tailles",
+   "position": "Trou au filetage arraché, surtout dans l'aluminium",
+   "conseil": "PERCER bien droit, au foret du kit. TARAUDER avec le taraud du kit, plus grand que le taraud ordinaire du même nom ; souffler les copeaux, lunettes sur le nez. VISSER le filet jusqu'à un quart ou un demi-tour sous la surface. CASSER l'entraîneur d'un coup sec et le récupérer, surtout au-dessus d'un cylindre ; il existe des filets sans entraîneur. CHOIX : longueur de filet proche de la profondeur d'origine. Pièce de sécurité (étrier, direction, ceinture) : seulement si le constructeur l'autorise. À vendre à part : recharges de filets.",
+   "associees": [
+    "forets",
+    "tarauds_filieres",
+    "extracteurs_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "oe_filets_coffret();",
+     "mat": "outillage_etabli_coque",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Coffret"
+    },
+    {
+     "call": "oe_filets_foret();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret, taraud et outils de pose"
+    },
+    {
+     "call": "oe_filets_taraud();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret, taraud et outils de pose"
+    },
+    {
+     "call": "oe_filets_pose();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret, taraud et outils de pose"
+    },
+    {
+     "call": "oe_filets_filet_pose();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      -22.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_casse();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Foret, taraud et outils de pose"
+    },
+    {
+     "call": "oe_filets_i00();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i01();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i02();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i10();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i11();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i12();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i20();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i21();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_i22();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_filets_txt();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Filets rapportés"
+    },
+    {
+     "call": "oe_panneau_filet_g_f_fond();",
+     "mat": "outillage_etabli_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_bloc();",
+     "mat": "outillage_etabli_bloc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_noir();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_acier();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_filet();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_rupt();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_fleches();",
+     "mat": "outillage_etabli_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    },
+    {
+     "call": "oe_panneau_filet_g_f_texte();",
+     "mat": "outillage_etabli_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : réparer un filetage en quatre temps",
+     "variante": true
+    }
+   ],
+   "ancre": [
+    300,
+    476,
+    8
+   ]
+  },
+  {
+   "id": "limes_scie",
+   "libelle": "Limes et scie à métaux",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et quincaillerie industrielle",
+   "sous_familles": [
+    "Lime plate, demi-ronde, ronde, triangulaire, carrée",
+    "Taille bâtarde, demi-douce, douce",
+    "Limes aiguilles",
+    "Monture de scie de 300 mm",
+    "Lames de 18, 24 et 32 dents par pouce"
+   ],
+   "precision": "La lime ébavure et ajuste ; la scie coupe tube, vis et profilé. Plus le métal est mince, plus la denture est fine : 32 dents par pouce pour la tôle et le tube mince, 24 pour l'usage courant, 18 pour le plein. Représentées à 0,6 fois leur taille",
+   "qte": "1 jeu de limes et 1 scie par poste",
+   "position": "À la main, pièce dans l'étau",
+   "conseil": "LIME : toujours emmanchée, la soie nue perce la main ; appuyer en poussant, relâcher au retour ; dégager les copeaux à la carde. SCIE : dents vers l'avant, lame bien tendue, toute la longueur en course lente, toujours plusieurs dents en prise. Serrer la pièce près de la coupe. USURE : lime brillante qui glisse, lame aux dents arrachées ou qui dévie. À vendre à part : lames, manches, carde.",
+   "associees": [
+    "etau_etabli"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "oe_limes_arc();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Scie à métaux"
+    },
+    {
+     "call": "oe_limes_lame();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -93.0,
+      5.0,
+      6.0
+     ],
+     "label": "Scie à métaux"
+    },
+    {
+     "call": "oe_limes_broches();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Scie à métaux"
+    },
+    {
+     "call": "oe_limes_s_manche();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Scie à métaux"
+    },
+    {
+     "call": "oe_limes_s_ecrou();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Scie à métaux"
+    },
+    {
+     "call": "oe_limes_plate();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_plate_t();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_demi();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_ronde();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_ronde_t();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_soies();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    },
+    {
+     "call": "oe_limes_manches();",
+     "mat": "outillage_etabli_bois",
+     "explode": [
+      -105.0,
+      5.0,
+      0.0
+     ],
+     "label": "Limes : plate, demi-ronde, ronde"
+    }
+   ]
+  },
+  {
+   "id": "meuleuse",
+   "libelle": "Meuleuse d'angle",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À batterie 18 V, filaire ou pneumatique",
+    "Disque de 115, 125 ou 230 mm",
+    "Disque à tronçonner",
+    "Disque à ébarber",
+    "Disque à lamelles",
+    "Brosse métallique"
+   ],
+   "precision": "Tronçonne, ébarbe et décape. Le renvoi d'angle entraîne le disque, serré entre un flasque et un écrou. Le carter orientable renvoie les étincelles loin de l'opérateur. Disque fin pour couper, disque épais pour ébarber, lamelles pour finir. Modèle de 125 mm, représenté à 0,6 fois sa taille",
+   "qte": "1 par atelier",
+   "position": "À deux mains",
+   "conseil": "DISQUE : vitesse marquée au moins égale à celle de la machine, date non dépassée, aucun choc ni fissure ; ne jamais meuler avec le flanc d'un disque à tronçonner. MACHINE : carter en place, poignée latérale montée, batterie ôtée pour changer de disque. SÉCURITÉ : lunettes et écran, protection auditive, vêtements ajustés. FEU : les étincelles partent à plusieurs mètres ; mêmes précautions que pour le soudage, extincteur à portée, rien d'inflammable, vitres et pare-brise couverts. USURE : jeu à l'arbre, carter desserré, frein lent. À vendre à part : disques, écrou, batterie.",
+   "associees": [
+    "touret_meuler",
+    "poste_soudage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "oe_meuleuse_corps();",
+     "mat": "outillage_etabli_vert",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_grip();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_ouies();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_batterie();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -110.0,
+      -14.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_bat_led();",
+     "mat": "outillage_etabli_voyant",
+     "explode": [
+      -110.0,
+      -14.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_renvoi();",
+     "mat": "outillage_etabli_alu",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_arbre();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Meuleuse et batterie"
+    },
+    {
+     "call": "oe_meuleuse_poignee();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -88.0,
+      0.0,
+      0.0
+     ],
+     "label": "Poignée latérale"
+    },
+    {
+     "call": "oe_meuleuse_carter();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      0.0,
+      10.0
+     ],
+     "label": "Carter de disque"
+    },
+    {
+     "call": "oe_meuleuse_disque();",
+     "mat": "outillage_etabli_disque",
+     "explode": [
+      -110.0,
+      0.0,
+      -2.0
+     ],
+     "label": "Disques"
+    },
+    {
+     "call": "oe_meuleuse_ecrou();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      0.0,
+      -4.0
+     ],
+     "label": "Disques"
+    },
+    {
+     "call": "oe_meuleuse_d_tronc();",
+     "mat": "outillage_etabli_disque",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques"
+    },
+    {
+     "call": "oe_meuleuse_d_tronc_e();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques"
+    },
+    {
+     "call": "oe_meuleuse_d_lam();",
+     "mat": "outillage_etabli_lamelle",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques"
+    },
+    {
+     "call": "oe_meuleuse_d_lam_s();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -110.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques"
+    }
+   ],
+   "ancre": [
+    -20,
+    -225,
+    57
+   ]
+  },
+  {
+   "id": "poste_soudage",
+   "libelle": "Poste à souder semi-automatique (MIG/MAG) et masque",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Monophasé, 140 à 200 A",
+    "Synergique ou pulsé (aluminium, brasage)",
+    "Fil plein sous gaz ou fil fourré sans gaz",
+    "Torche, tubes contact et buses",
+    "Masque à cellule automatique ou à verre fixe",
+    "Torche ou bras d'aspiration des fumées"
+   ],
+   "precision": "Le dévidoir pousse le fil dans la torche ; l'arc le fond et le gaz protège le bain. Tôle de carrosserie : fil acier de 0,6 ou 0,8 mm, mélange argon et CO2. À l'éclaté, la porte s'ouvre sur la bobine et les galets. La pince ferme le circuit : la poser sur métal nu, tout près de la soudure. Poste représenté à 0,3 fois sa taille, masque à la moitié",
+   "qte": "1 par atelier",
+   "position": "Zone de soudage, à l'écart, avec aspiration",
+   "conseil": "VÉHICULE : contact coupé, batterie 12 V débranchée (câble négatif d'abord) et bornes isolées, attendre au moins 10 minutes avant de toucher au circuit d'airbag ; éloigner ou débrancher les calculateurs proches. JAMAIS DE SOUDAGE près d'un réservoir ou d'une conduite de carburant, d'un airbag ou prétensionneur, d'une batterie de traction : déposer l'organe ou s'abstenir, selon la procédure du constructeur. FEU : permis de feu, extincteur à portée, combustibles à 10 m, surveillance 2 h après la fin. FUMÉES : aspiration à la source, renforcée sur tôle zinguée. PROTECTION : masque, gants, vêtements couvrants, rideaux autour. Bouteille attachée. À vendre à part : fil, gaz, tubes contact, buses, galets, écrans de masque.",
+   "associees": [
+    "meuleuse"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "geo": [
+    {
+     "call": "oe_poste_coque();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_fond();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_chassis();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_roues();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_roulettes();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_poignee();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_facade();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_ecran();",
+     "mat": "outillage_etabli_ecran",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_aff();",
+     "mat": "outillage_etabli_affiche",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_boutons();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_prise_t();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_prise_m();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_bobine_j();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -27.6,
+      34.2,
+      0.0
+     ],
+     "label": "Bobine de fil et dévidoir"
+    },
+    {
+     "call": "oe_poste_fil();",
+     "mat": "outillage_etabli_cuivre",
+     "explode": [
+      -27.6,
+      34.2,
+      0.0
+     ],
+     "label": "Bobine de fil et dévidoir"
+    },
+    {
+     "call": "oe_poste_devidoir();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bobine de fil et dévidoir"
+    },
+    {
+     "call": "oe_poste_galets();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -44.8,
+      16.4,
+      0.0
+     ],
+     "label": "Bobine de fil et dévidoir"
+    },
+    {
+     "call": "oe_poste_fil_libre();",
+     "mat": "outillage_etabli_cuivre",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bobine de fil et dévidoir"
+    },
+    {
+     "call": "oe_poste_porte();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      16.2,
+      54.5,
+      0.0
+     ],
+     "label": "Poste et chariot"
+    },
+    {
+     "call": "oe_poste_bouteille();",
+     "mat": "outillage_etabli_gaz",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_ogive();",
+     "mat": "outillage_etabli_ogive",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_sangle();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_robinet();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_m1();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_mf1();",
+     "mat": "outillage_etabli_cadran",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_mg1();",
+     "mat": "outillage_etabli_encre",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_ma1();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_m2();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_mf2();",
+     "mat": "outillage_etabli_cadran",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_mg2();",
+     "mat": "outillage_etabli_encre",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_ma2();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_tuyau();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Bouteille et détendeur"
+    },
+    {
+     "call": "oe_poste_cable_t();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Torche et câble"
+    },
+    {
+     "call": "oe_poste_torche();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Torche et câble"
+    },
+    {
+     "call": "oe_poste_col();",
+     "mat": "outillage_etabli_laiton",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Torche et câble"
+    },
+    {
+     "call": "oe_poste_buse();",
+     "mat": "outillage_etabli_cuivre",
+     "explode": [
+      -59.2,
+      16.8,
+      0.0
+     ],
+     "label": "Torche et câble"
+    },
+    {
+     "call": "oe_poste_cable_m();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince et câble de masse"
+    },
+    {
+     "call": "oe_poste_pince();",
+     "mat": "outillage_etabli_zinc",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince et câble de masse"
+    },
+    {
+     "call": "oe_poste_pince_iso();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince et câble de masse"
+    },
+    {
+     "call": "oe_poste_pince_axe();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -55.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince et câble de masse"
+    },
+    {
+     "call": "oe_masque_m_coque();",
+     "mat": "outillage_etabli_coque",
+     "explode": [
+      -110.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    },
+    {
+     "call": "oe_masque_m_cadre();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -76.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    },
+    {
+     "call": "oe_masque_m_verre();",
+     "mat": "outillage_etabli_filtre",
+     "explode": [
+      -76.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    },
+    {
+     "call": "oe_masque_m_solaire();",
+     "mat": "outillage_etabli_ecran",
+     "explode": [
+      -76.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    },
+    {
+     "call": "oe_masque_m_serre();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -110.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    },
+    {
+     "call": "oe_masque_m_bandeau();",
+     "mat": "outillage_etabli_gris",
+     "explode": [
+      -110.0,
+      10.0,
+      0.0
+     ],
+     "label": "Masque de soudage"
+    }
+   ],
+   "ancre": [
+    -335,
+    350,
+    178
+   ]
+  },
+  {
+   "id": "pistolet_air_chaud",
+   "libelle": "Pistolet à air chaud",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Électrique, à deux allures ou à température réglable",
+    "À batterie",
+    "Buse plate, réductrice ou réflecteur",
+    "Chalumeau à gaz",
+    "Chauffage par induction, sans flamme"
+   ],
+   "precision": "Chauffe sans flamme : gaine thermorétractable, colle, joint durci, plastique à redresser. Selon le modèle, l'air sort de 50 à 600 °C environ. Le réflecteur enveloppe une gaine, la buse plate étale la chaleur. Pour une vis grippée, le chalumeau chauffe plus fort ; l'induction évite la flamme. Représenté à 0,65 fois sa taille",
+   "qte": "1 par atelier",
+   "position": "À la main ou posé debout",
+   "conseil": "SÉCURITÉ : l'air chaud enflamme les vapeurs aussi bien qu'une flamme ; jamais près d'un carburant, d'un solvant, d'un aérosol, d'un airbag, d'un prétensionneur ou d'une batterie. La buse brûle longtemps après l'arrêt : la laisser refroidir debout. GAINE : commencer doucement, tourner autour, arrêter quand la colle perle. VIS COLLÉE au frein-filet fort : chauffer la vis vers 250 °C puis desserrer à chaud. CHALUMEAU : dispositifs antiretour et pare-flamme, extincteur et permis de feu. USURE : débit faible, odeur de brûlé, cordon abîmé.",
+   "associees": [
+    "extracteurs_vis"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "oe_pistolet_corps();",
+     "mat": "outillage_etabli_coque",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_canon();",
+     "mat": "outillage_etabli_chrome",
+     "explode": [
+      -110.0,
+      6.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_grille();",
+     "mat": "outillage_etabli_acier_noir",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_gachette();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_molette();",
+     "mat": "outillage_etabli_rouge",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_temp();",
+     "mat": "outillage_etabli_encre_claire",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_cordon();",
+     "mat": "outillage_etabli_caoutchouc",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Pistolet"
+    },
+    {
+     "call": "oe_pistolet_buse_plate();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Buses"
+    },
+    {
+     "call": "oe_pistolet_buse_red();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Buses"
+    },
+    {
+     "call": "oe_pistolet_buse_ref();",
+     "mat": "outillage_etabli_acier",
+     "explode": [
+      -110.0,
+      12.0,
+      0.0
+     ],
+     "label": "Buses"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi et pièces d'essai (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail, roulement d'essai, pièce serrée et bloc à vis cassée",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "oe_presse_roulement();",
+     "mat": "outillage_etabli_piece",
+     "explode": [
+      -55.0,
+      0.0,
+      14.0
+     ],
+     "label": "Roulement d'essai"
+    },
+    {
+     "call": "oe_perceuse_piece();",
+     "mat": "outillage_etabli_piece",
+     "explode": [
+      1.0,
+      -10.0,
+      0.0
+     ],
+     "label": "Pièce serrée"
+    },
+    {
+     "call": "oe_extracteurs_bloc();",
+     "mat": "outillage_etabli_piece",
+     "explode": [
+      -205.0,
+      0.0,
+      0.0
+     ],
+     "label": "Bloc d'essai"
+    },
+    {
+     "call": "oe_etabli_plan();",
+     "mat": "outillage_etabli_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}

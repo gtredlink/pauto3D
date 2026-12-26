@@ -614,7 +614,7 @@
    "qte": "1 ensemble",
    "position": "De la borne au sol",
    "canal": "Distribution de matériel électrique ou de travaux publics, vente B2B",
-   "conseil": "Le Consuel contrôle la continuité des conducteurs de protection et, en schéma TT, relève la valeur de la prise de terre quand la borne est raccordée directement. Un fabricant accepte les schémas TT, TN-S, TN-C-S et IT.",
+   "conseil": "Le Consuel contrôle la continuité des conducteurs de protection et, en schéma TT, relève la valeur de la prise de terre quand la borne est raccordée directement. Schémas de liaison à la terre admis (TT, TN-S, TN-C-S, IT) : à lire dans la notice de la borne.",
    "associees": [
     "alim",
     "borne"

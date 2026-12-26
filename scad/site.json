@@ -957,13 +957,11 @@
         },
         {
           "id": "outillage_etabli",
-          "titre": "Établi : étau, presse, perçage et soudage",
-          "a_venir": true
+          "titre": "Établi : étau, presse, perçage et soudage"
         },
         {
           "id": "outillage_carrosserie",
-          "titre": "Carrosserie et vitrage",
-          "a_venir": true
+          "titre": "Carrosserie et vitrage"
         }
       ]
     }

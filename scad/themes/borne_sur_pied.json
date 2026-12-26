@@ -396,7 +396,7 @@
     "Modem 4G, Wi-Fi, Ethernet",
     "Licence de gestion de charge"
    ],
-   "precision": "Pilote IEC 61851-1 des deux points (CP, PP), interface de détection 6 mA DC, gestion de charge statique ou dynamique (jusqu'à 200 bornes en maître / esclave annoncées par un fabricant), supervision OCPP 1.6 (2.0.1 annoncé), 4G avec carte SIM, Wi-Fi, Ethernet. Découpage en cartes : à vérifier dans la documentation du fabricant",
+   "precision": "Pilote IEC 61851-1 des deux points (CP, PP), interface de détection 6 mA DC, gestion de charge statique ou dynamique (jusqu'à 200 bornes en maître / esclave sur certaines gammes), supervision OCPP 1.6 (2.0.1 annoncé), 4G avec carte SIM, Wi-Fi, Ethernet. Découpage en cartes : à vérifier dans la documentation du fabricant",
    "qte": "1",
    "position": "Haut de la platine",
    "canal": "Réseau du fabricant de la borne, en pièce de service ; disponibilité à vérifier auprès de lui",

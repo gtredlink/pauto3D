@@ -259,7 +259,7 @@
    "precision": "Raideur repérée par une couleur ou un code. Modèle représenté : cylindrique, fil Ø 12 mm, Ø extérieur 152 mm, 6 spires",
    "qte": "2 par véhicule (à changer par paire)",
    "position": "Essieu avant, autour de l'amortisseur",
-   "conseil": "Se remplace par paire sur un même essieu (même référence, même repère de couleur). Compresseur de ressort à mâchoires obligatoire ; caler la fin de spire contre la butée de l'assise.",
+   "conseil": "Se remplace par paire sur un même essieu (même référence, même repère de couleur). Compresseur de ressort adapté et en bon état obligatoire ; caler la fin de spire contre la butée de l'assise.",
    "associees": [
     "assise_ressort",
     "roulement_coupelle",
@@ -463,7 +463,7 @@
    "precision": "Au diamètre du perçage de la bride. Modèle représenté : M14 × 1,5, vis supérieure à excentrique, vis inférieure standard",
    "qte": "2 vis + 2 écrous par jambe",
    "position": "Bride amortisseur / pivot",
-   "conseil": "Repérer la position de la came avant dépose. Vis et écrous neufs, serrage final roue au sol, puis contrôle de géométrie obligatoire.",
+   "conseil": "Repérer la position de la came avant dépose. Vis et écrous neufs, serrage au couple du constructeur, puis contrôle de géométrie obligatoire.",
    "associees": [
     "amortisseur",
     "pivot"

@@ -378,7 +378,7 @@
    "precision": "Radial sans chambre (TL), jantes de 14 à 20 pouces en tourisme, sculptures de 7 à 9 mm à l'état neuf. Modèle représenté : 205/55 R16 91H marqué M+S et 3PMSF (hiver ou toutes saisons)",
    "qte": "4 (au minimum par paire sur un même essieu)",
    "position": "Sur la jante, à chaque roue",
-   "conseil": "Même dimension, même structure et même famille (été, hiver ou toutes saisons) sur un même essieu ; indices de charge et de vitesse au moins égaux à ceux préconisés par le constructeur. Véhicule électrique monté d'origine en HL : remplacer par des pneus HL. Contrôler la pression à froid chaque mois, et réinitialiser le système de surveillance de pression après un changement de pneus.",
+   "conseil": "Même dimension, même structure et même famille (été, hiver ou toutes saisons) sur un même essieu ; indices de charge et de vitesse au moins égaux à ceux préconisés par le constructeur. Véhicule électrique monté d'origine en HL : remplacer par des pneus HL. Contrôler la pression à froid au moins une fois par mois et avant un long trajet (toutes les deux semaines dans l'idéal), et réinitialiser le système de surveillance de pression après un changement de pneus.",
    "associees": [
     "marquage",
     "temoins",
@@ -470,7 +470,7 @@
    "vendable": false,
    "precision": "Bossages de 1,6 mm de haut au fond des rainures principales, répartis sur la circonférence ; leur emplacement est repéré sur l'épaulement (triangle ou TWI)",
    "position": "Fond des rainures longitudinales",
-   "conseil": "Profondeur minimale légale : 1,6 mm de sculpture sur toute la surface de roulement (France : Code de la route, art. R314-1 et son arrêté d'application, aligné sur la règle européenne) ; amende de 135 € en dessous. Pneu à remplacer quand la bande affleure le témoin ; un pneu hiver perd une grande partie de son efficacité sur neige bien avant, vers 4 mm.",
+   "conseil": "Profondeur minimale légale : 1,6 mm de sculpture sur toute la surface de roulement (France : Code de la route, art. R314-1 et son arrêté d'application, aligné sur la règle européenne) ; amende de 135 € en dessous. Pneu à remplacer quand la bande affleure le témoin ; un pneu hiver perd de son efficacité sur neige bien avant : plusieurs pays européens exigent 4 mm.",
    "associees": [
     "pneu",
     "bande_roulement"

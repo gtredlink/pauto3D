@@ -38,7 +38,7 @@
    "precision": "Usage unique. Modèle représenté : M24 × 1,5 à embase, six-pans de 32",
    "qte": "1 par côté (2 par véhicule)",
    "position": "Avant gauche / avant droit, en bout de transmission, au centre du moyeu",
-   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (roue au sol ou outil de maintien) ; pas de serrage à la clé à chocs sur un roulement neuf.",
+   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (outil de maintien roue levée, ou roue au sol : les consignes diffèrent selon le constructeur et le fabricant du roulement) ; pas de serrage à la clé à chocs sur un roulement neuf. Ne jamais reposer la voiture sur ses roues avec l'écrou desserré ou la transmission déposée : le roulement s'abîme.",
    "associees": [
     "moyeu",
     "roulement"
@@ -165,7 +165,7 @@
    "precision": "À emmancher ou à visser selon la génération. Modèle représenté : à emmancher, 45 × 84 × 41 mm, joints des deux côtés dont un codeur ABS magnétique, retenu par un circlip",
    "qte": "1 kit par côté",
    "position": "Avant gauche / avant droit, emmanché dans le pivot",
-   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. Circlip et écrou neufs (fournis dans le kit). Bruit de roulement qui varie en virage : côté opposé au virage.",
+   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. Circlip et écrou neufs (fournis dans le kit). Bruit de roulement qui augmente en virage : le plus souvent le roulement de la roue extérieure, qui porte la charge (virage à gauche, roulement droit). À confirmer roue levée : la règle a des exceptions.",
    "associees": [
     "moyeu",
     "ecrou_transmission",
@@ -259,7 +259,7 @@
    "precision": "Longueur propre au véhicule. Modèle représenté : entraxe d'environ 315 mm, deux rotules M12 × 1,5",
    "qte": "2 par véhicule",
    "position": "Entre la patte de l'amortisseur et le bout de la barre stabilisatrice",
-   "conseil": "Se remplace par paire. Serrer roue au sol (suspension en charge) en tenant le goujon par son six pans creux. Claquements sur route dégradée : biellette en cause dans la plupart des cas.",
+   "conseil": "Se remplace par paire. Serrer roue au sol (suspension en charge) en tenant le goujon par son six pans creux. Claquements sur route dégradée : biellette à contrôler en premier.",
    "associees": [
     "barre_stab",
     "jambe",
@@ -1088,7 +1088,7 @@
    "num": 13,
    "libelle": "Berceau de train avant",
    "vendable": false,
-   "precision": "Deux demi-coques en tôle emboutie de 2 à 3 mm soudées bord à bord, 4 fixations sur caisse, chapes de triangle, appuis de la barre et de la crémaillère",
+   "precision": "Deux demi-coques en tôle emboutie soudées bord à bord, 4 fixations sur caisse, chapes de triangle, appuis de la barre et de la crémaillère",
    "qte": "1 par véhicule",
    "position": "Sous le groupe motopropulseur, entre les deux roues",
    "conseil": "Pièce de contexte. Avant dépose, repérer sa position (piges de centrage) pour conserver la géométrie ; vis de berceau neuves.",

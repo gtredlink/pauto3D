@@ -1,0 +1,2656 @@
+{
+ "id": "outillage_carrosserie",
+ "titre": "Carrosserie et vitrage",
+ "scad": "outillage_carrosserie.scad",
+ "camera": [
+  0.72,
+  0.02,
+  0.62
+ ],
+ "materiaux": {
+  "outillage_carrosserie_chrome": {
+   "color": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metalness": 0.95,
+   "roughness": 0.2
+  },
+  "outillage_carrosserie_acier": {
+   "color": [
+    0.6,
+    0.61,
+    0.63
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_carrosserie_acier_noir": {
+   "color": [
+    0.13,
+    0.135,
+    0.15
+   ],
+   "metalness": 0.7,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_alu": {
+   "color": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "metalness": 0.85,
+   "roughness": 0.36
+  },
+  "outillage_carrosserie_laiton": {
+   "color": [
+    0.83,
+    0.6,
+    0.24
+   ],
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "outillage_carrosserie_ressort": {
+   "color": [
+    0.34,
+    0.42,
+    0.56
+   ],
+   "metalness": 0.85,
+   "roughness": 0.3
+  },
+  "outillage_carrosserie_caoutchouc": {
+   "color": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_carrosserie_grip": {
+   "color": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "metalness": 0,
+   "roughness": 0.42
+  },
+  "outillage_carrosserie_rouge": {
+   "color": [
+    0.62,
+    0.02,
+    0.015
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_carrosserie_bleu": {
+   "color": [
+    0.012,
+    0.11,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_carrosserie_vert": {
+   "color": [
+    0.02,
+    0.32,
+    0.1
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_carrosserie_orange": {
+   "color": [
+    0.8,
+    0.2,
+    0.01
+   ],
+   "metalness": 0.1,
+   "roughness": 0.36
+  },
+  "outillage_carrosserie_panneau": {
+   "color": [
+    0.86,
+    0.88,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.45
+  },
+  "outillage_carrosserie_ecran": {
+   "color": [
+    0.05,
+    0.09,
+    0.11
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_carrosserie_affiche": {
+   "color": [
+    0.55,
+    0.95,
+    0.85
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_encre": {
+   "color": [
+    0.05,
+    0.055,
+    0.06
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_carrosserie_encre_claire": {
+   "color": [
+    0.93,
+    0.94,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.38
+  },
+  "outillage_carrosserie_etabli": {
+   "color": [
+    0.5,
+    0.55,
+    0.6
+   ],
+   "metalness": 0,
+   "roughness": 0.32,
+   "opacity": 0.22
+  },
+  "outillage_carrosserie_air": {
+   "color": [
+    0.12,
+    0.52,
+    0.9
+   ],
+   "metalness": 0,
+   "roughness": 0.35
+  },
+  "outillage_carrosserie_gris": {
+   "color": [
+    0.45,
+    0.48,
+    0.52
+   ],
+   "metalness": 0.2,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_gris_clair": {
+   "color": [
+    0.78,
+    0.8,
+    0.82
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_bois": {
+   "color": [
+    0.55,
+    0.33,
+    0.14
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_carrosserie_verre": {
+   "color": [
+    0.55,
+    0.75,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.08,
+   "opacity": 0.38
+  },
+  "outillage_carrosserie_abrasif": {
+   "color": [
+    0.55,
+    0.3,
+    0.12
+   ],
+   "metalness": 0,
+   "roughness": 0.85
+  },
+  "outillage_carrosserie_abrasif_gros": {
+   "color": [
+    0.3,
+    0.12,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "outillage_carrosserie_abrasif_fin": {
+   "color": [
+    0.16,
+    0.2,
+    0.26
+   ],
+   "metalness": 0,
+   "roughness": 0.7
+  },
+  "outillage_carrosserie_mastic": {
+   "color": [
+    0.78,
+    0.68,
+    0.42
+   ],
+   "metalness": 0,
+   "roughness": 0.6
+  },
+  "outillage_carrosserie_blanc": {
+   "color": [
+    0.9,
+    0.9,
+    0.88
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_jaune": {
+   "color": [
+    0.9,
+    0.68,
+    0.08
+   ],
+   "metalness": 0,
+   "roughness": 0.4
+  },
+  "outillage_carrosserie_translucide": {
+   "color": [
+    0.85,
+    0.9,
+    0.94
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.42
+  },
+  "outillage_carrosserie_teinte": {
+   "color": [
+    0.02,
+    0.16,
+    0.5
+   ],
+   "metalness": 0.2,
+   "roughness": 0.25
+  },
+  "outillage_carrosserie_laiton_clair": {
+   "color": [
+    0.86,
+    0.7,
+    0.4
+   ],
+   "metalness": 0.9,
+   "roughness": 0.28
+  },
+  "outillage_carrosserie_resine": {
+   "color": [
+    0.9,
+    0.62,
+    0.2
+   ],
+   "metalness": 0,
+   "roughness": 0.2,
+   "opacity": 0.8
+  },
+  "outillage_carrosserie_laine": {
+   "color": [
+    0.88,
+    0.85,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.9
+  },
+  "outillage_carrosserie_verre_p": {
+   "color": [
+    0.5,
+    0.78,
+    0.76
+   ],
+   "metalness": 0,
+   "roughness": 0.15
+  },
+  "outillage_carrosserie_epoxy": {
+   "color": [
+    0.45,
+    0.5,
+    0.24
+   ],
+   "metalness": 0,
+   "roughness": 0.5
+  },
+  "outillage_carrosserie_vernis": {
+   "color": [
+    0.72,
+    0.87,
+    0.95
+   ],
+   "metalness": 0,
+   "roughness": 0.1
+  },
+  "outillage_carrosserie_violet": {
+   "color": [
+    0.36,
+    0.12,
+    0.75
+   ],
+   "metalness": 0,
+   "roughness": 0.25
+  }
+ },
+ "sources": [
+  "Isocyanates, adduction d'air, pistolet asservi à la ventilation : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-839.pdf",
+  "Carrosserie : outils aspirants, haute dépression, solvants, incendie, isocyanates : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6406.pdf",
+  "Airbags (10 minutes), pare-brise, ventouses, couteaux de sécurité : https://www.inrs.fr/dam/inrs/CataloguePapier/ED/TI-ED-6282.pdf",
+  "Formation diisocyanates : https://www.legisocial.fr/actualites-sociales/6113-diisocyanates-nouvelle-formation-obligatoire.html",
+  "Collage de pare-brise, 18 étapes illustrées, ancien cordon 0,5 à 1 mm, canule en V : https://industry.sika.com/dam/dms/global-industry/2/all-black-primerprocessautoglassreplacementinstallationguideline.pdf",
+  "Cordon 8 x 14 mm : https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-2D63AE02-176E-40A0-A65C-5CF0902187DF.html",
+  "Cordon triangulaire 10 à 14 mm : https://planet-line.com/cdn/shop/files/ftit342fr.pdf",
+  "Peinture d'origine 80 à 130 µm, jusqu'à 350 µm après retouche en usine : https://www.sata.com/en/news/paint-layer-thickness",
+  "Peinture d'origine 90 à 120 µm, 300 µm : https://www.ppg.com/en-AU/refinish-anz/support/oem-paint-support/oem-film-builds",
+  "Peinture d'origine 100 à 180 µm : https://www.carvertical.com/fr/blog/jauge-depaisseur-peinture-automobile",
+  "Vernis 50 µm environ : https://rts.i-car.com/crn-1184.html",
+  "Apprêt garnissant 80 à 100 µm : https://reseneauto.co.nz/documents/TDS/Cromax-PS1420A-UV-HP-Primer-Surfacers-VS4-Aerosol-27.11.2024.pdf",
+  "Mastic 2 à 3 mm par couche, 4 à 6 mm au total : https://multimedia.3m.com/mws/media/2135438O/3m-dms-lightweight-filler-extra-life-51005-tds-french.pdf",
+  "Grains de ponçage du mastic : https://u-pol.com/wp-content/uploads/UPO3788.001_Filler-Range-Brochure_7_FR_LR.pdf",
+  "Buses, distance, pression : https://beschicht.com/en/Spray-guns/",
+  "Étuvage 60 °C, 45 minutes : https://www.repairerdrivennews.com/2021/05/26/ford-keep-hybrid-ev-batteries-away-from-paint-booths-hotter-than-140-f/",
+  "Étuvage, batterie à 60 °C au plus, 45 minutes : https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y/HTML/en-us/GUID-129E9E04-976F-4E8A-B053-4925919B3AE2.html",
+  "Débosselage sans peinture : https://www.fiches-auto.fr/articles-auto/entretien-et-reparation-carrosserie/s-356-impact-debosselage-sans-peinture-d-une-carrosserie.php",
+  "Réparation d'impact, lampe 5 minutes : https://service.tesla.com/docs/ModelS/ServiceManual/fr-ca/GUID-090ECAC6-3CCC-411A-9364-25E8A59088A3.html"
+ ],
+ "pieces": [
+  {
+   "id": "marteaux_tas",
+   "libelle": "Marteaux et tas de carrossier",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Marteau à planer, faces ronde et carrée",
+    "Marteau à pointe (postillon)",
+    "Batte et maillet pour aluminium",
+    "Tas en forme de rail, de talon ou de virgule"
+   ],
+   "precision": "Le tas se tient derrière la tôle, le marteau frappe devant. Frapper sur le tas aplanit et étire le métal ; frapper à côté du tas remonte un creux en abaissant la bosse voisine. Choisir un tas dont la forme est proche de celle du panneau",
+   "qte": "1 jeu de 2 ou 3 marteaux et 3 ou 4 tas",
+   "position": "Poste de carrosserie",
+   "conseil": "Commencer par le bord de la bosse et finir par le centre, à petits coups. Faces polies et sans marque : le moindre défaut s'imprime dans la tôle. Trop de coups au même endroit étirent le métal : le panneau cloque et sonne creux. ALUMINIUM : outils réservés à ce métal, sinon les particules d'acier le corrodent sous la peinture. Avant de débosser près d'un montant, d'un seuil ou d'un pavillon : repérer les airbags rideaux et les capteurs de choc, un coup violent peut les déclencher si le système est actif. À remplacer : manche fendu, tête qui bouge. Lunettes, gants et protection auditive.",
+   "associees": [
+    "debosselage",
+    "mastic_abrasifs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 1,
+   "geo": [
+    {
+     "call": "oc_marteaux_manche0();",
+     "mat": "outillage_carrosserie_bois",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteaux de carrossier"
+    },
+    {
+     "call": "oc_marteaux_tete0();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteaux de carrossier"
+    },
+    {
+     "call": "oc_marteaux_manche1();",
+     "mat": "outillage_carrosserie_bois",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteaux de carrossier"
+    },
+    {
+     "call": "oc_marteaux_tete1();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteaux de carrossier"
+    },
+    {
+     "call": "oc_marteaux_tas_rail();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tas à main"
+    },
+    {
+     "call": "oc_marteaux_tas_talon();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tas à main"
+    },
+    {
+     "call": "oc_marteaux_tas_virgule();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tas à main"
+    }
+   ]
+  },
+  {
+   "id": "debosselage",
+   "libelle": "Marteau à inertie et outils de débosselage sans peinture",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Marteau à inertie à crochet, à griffe ou à ventouse",
+    "Rondelles et anneaux de tirage à souder (tire-clou électrique)",
+    "Tiges de débosselage à poignée",
+    "Plots à coller, colle chaude et décolleur",
+    "Ventouse de débosselage"
+   ],
+   "precision": "Trois façons de tirer une bosse sans accès par l'arrière ou sans repeindre. Le tire-clou soude une rondelle sur la tôle nue, puis la masse coulissante tire par petits chocs. Les tiges poussent la bosse par l'intérieur, à travers une ouverture existante. Les plots se collent sur la peinture et se tirent, sans la percer",
+   "qte": "1 ensemble par atelier",
+   "position": "Poste de carrosserie",
+   "conseil": "SANS PEINTURE : possible si la peinture n'est ni craquée ni déjà refaite et si la tôle n'est pas pliée net ; sur une peinture refaite, le plot peut arracher le vernis. Dégraisser, coller au centre, laisser refroidir, tirer peu et souvent, puis abaisser les points hauts à la pointe en plastique, sous une lampe à lignes. Retirer la colle avec le décolleur prévu, jamais au grattoir. TIRE-CLOU : tôle mise à nu, masse de soudage tout près ; débrancher la batterie 12 V selon la notice du véhicule et protéger les vitres des étincelles. Ne pas souder près d'un réservoir, d'une batterie de traction ou d'un câble orange. TIGES : garder à distance les airbags rideaux, les faisceaux et la vitre. À remplacer : crochet ouvert, tige tordue, ventouse durcie.",
+   "associees": [
+    "marteaux_tas",
+    "agrafes_rivets_lames"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 2,
+   "geo": [
+    {
+     "call": "oc_debosselage_tige();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteau à inertie"
+    },
+    {
+     "call": "oc_debosselage_butee();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteau à inertie"
+    },
+    {
+     "call": "oc_debosselage_poignee();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteau à inertie"
+    },
+    {
+     "call": "oc_debosselage_masse();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Marteau à inertie"
+    },
+    {
+     "call": "oc_debosselage_crochet();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      16.0,
+      0.0
+     ],
+     "label": "Rondelles et crochet de tire-clou"
+    },
+    {
+     "call": "oc_debosselage_rondelles();",
+     "mat": "outillage_carrosserie_laiton",
+     "explode": [
+      -57.0,
+      8.0,
+      0.0
+     ],
+     "label": "Rondelles et crochet de tire-clou"
+    },
+    {
+     "call": "oc_debosselage_dsp0();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_dsp_p0();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_dsp1();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_dsp_p1();",
+     "mat": "outillage_carrosserie_vert",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_dsp2();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_dsp_p2();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Tiges de débosselage"
+    },
+    {
+     "call": "oc_debosselage_plot0();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_plot1();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_plot2();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_plot3();",
+     "mat": "outillage_carrosserie_vert",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_batons();",
+     "mat": "outillage_carrosserie_resine",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_vent_cloche();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    },
+    {
+     "call": "oc_debosselage_vent_corps();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plots à coller et ventouse"
+    }
+   ]
+  },
+  {
+   "id": "ponceuse_cales",
+   "libelle": "Ponceuse orbitale et cales à poncer aspirantes",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Ponceuse excentrique pneumatique",
+    "Ponceuse excentrique électrique",
+    "Cale à main aspirante, plate ou souple",
+    "Plateau dur, moyen ou souple",
+    "Aspirateur de poussières et bras de raccordement"
+   ],
+   "precision": "Le plateau tourne et oscille en même temps : il ponce sans laisser de cercles. Course de 5 mm environ pour dégrossir, de 2,5 à 3 mm pour l'apprêt et la finition. La cale à main garde la surface plane sur le mastic. Les trous du disque et du plateau laissent passer la poussière vers l'aspiration",
+   "qte": "1 ponceuse et 1 jeu de cales par poste",
+   "position": "Aire de préparation",
+   "conseil": "POUSSIÈRES : seul un outil aspirant, relié à une centrale ou un aspirateur à haute dépression, les capte bien. Aligner les trous du disque sur ceux du plateau. Ne jamais nettoyer à la soufflette : aspirer. Porter en plus un masque filtrant P3, des lunettes, des gants et une protection auditive. Une peinture ou une colle polyuréthane poncée trop tôt, ou chauffée par le disque, peut libérer des isocyanates. Les poussières de ponçage brûlent : pas d'étincelle dans la zone, bac de l'aspirateur vidé souvent. Aluminium et acier : aspiration et abrasifs séparés, la poussière d'aluminium peut exploser. USURE : bord du plateau fondu, auto-agrippant lisse, jeu ou vibration anormale.",
+   "associees": [
+    "mastic_abrasifs",
+    "pistolet_peinture"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 3,
+   "geo": [
+    {
+     "call": "oc_ponceuse_disque();",
+     "mat": "outillage_carrosserie_abrasif",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disque abrasif à trous"
+    },
+    {
+     "call": "oc_ponceuse_plateau();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -57.0,
+      0.0,
+      24.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_jupe();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_carter();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_sangle();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_levier();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_sortie();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_tuyau();",
+     "mat": "outillage_carrosserie_gris",
+     "explode": [
+      -57.0,
+      0.0,
+      52.0
+     ],
+     "label": "Ponceuse orbitale à plateau perforé"
+    },
+    {
+     "call": "oc_ponceuse_cale_abr();",
+     "mat": "outillage_carrosserie_abrasif",
+     "explode": [
+      -57.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cale à poncer aspirante"
+    },
+    {
+     "call": "oc_ponceuse_cale_sem();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -57.0,
+      0.0,
+      14.0
+     ],
+     "label": "Cale à poncer aspirante"
+    },
+    {
+     "call": "oc_ponceuse_cale();",
+     "mat": "outillage_carrosserie_vert",
+     "explode": [
+      -57.0,
+      0.0,
+      28.0
+     ],
+     "label": "Cale à poncer aspirante"
+    },
+    {
+     "call": "oc_ponceuse_cale_sortie();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      0.0,
+      28.0
+     ],
+     "label": "Cale à poncer aspirante"
+    }
+   ]
+  },
+  {
+   "id": "mastic_abrasifs",
+   "libelle": "Mastic polyester, spatules et disques abrasifs",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Mastic polyester universel, de finition ou allégé",
+    "Mastic chargé de fibres ou d'aluminium",
+    "Mastic souple pour plastique",
+    "Durcisseur en tube",
+    "Spatules en acier ou en plastique",
+    "Disques et bandes abrasifs à trous, de P80 à P500",
+    "Abrasif de finition, P800 et plus"
+   ],
+   "precision": "Le mastic comble ce que le débosselage n'a pas rattrapé : 2 à 3 mm par passe, 4 à 6 mm au total en ordre de grandeur. Durcisseur : environ 2 % du poids. Grains courants : P80 à P120 pour dégrossir le mastic, P180 à P240 pour le finir, P400 à P500 sur l'apprêt avant la base",
+   "qte": "Selon la réparation",
+   "position": "Aire de préparation",
+   "conseil": "Tôle nue, dégraissée et poncée ; sur aluminium et acier galvanisé, vérifier que le mastic est prévu pour. Pas de mastic polyester sur un apprêt phosphatant, qui empêche son durcissement ; sur un apprêt époxy, suivre la fiche du produit. Mélanger jusqu'à une couleur unie : trop de durcisseur tache la peinture, trop peu laisse le mastic mou. Étaler en couches fines, en serrant la spatule pour chasser l'air. Ne pas sauter plus d'un grain à la fois, sinon les rayures réapparaissent sous le vernis. JAMAIS DE MASTIC devant un radar d'aide à la conduite : il gêne ou fausse sa mesure. Le mastic contient du styrène : ventiler, porter des gants. Produits inflammables, restes et chiffons dans une poubelle fermée. Contrôler la date de péremption.",
+   "associees": [
+    "ponceuse_cales",
+    "jauge_peinture"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 4,
+   "geo": [
+    {
+     "call": "oc_mastic_pot();",
+     "mat": "outillage_carrosserie_gris_clair",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_etiq();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_pate();",
+     "mat": "outillage_carrosserie_mastic",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_couv();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      34.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_couv_t();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      -157.0,
+      0.0,
+      34.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_tube();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_tube_b();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Mastic polyester et durcisseur"
+    },
+    {
+     "call": "oc_mastic_spat0();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Spatules"
+    },
+    {
+     "call": "oc_mastic_spat_p0();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Spatules"
+    },
+    {
+     "call": "oc_mastic_spat1();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Spatules"
+    },
+    {
+     "call": "oc_mastic_spat_p1();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Spatules"
+    },
+    {
+     "call": "oc_mastic_spat_plast();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Spatules"
+    },
+    {
+     "call": "oc_mastic_disq0();",
+     "mat": "outillage_carrosserie_abrasif_gros",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    },
+    {
+     "call": "oc_mastic_disq_t0();",
+     "mat": "outillage_carrosserie_encre_claire",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    },
+    {
+     "call": "oc_mastic_disq1();",
+     "mat": "outillage_carrosserie_abrasif",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    },
+    {
+     "call": "oc_mastic_disq_t1();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    },
+    {
+     "call": "oc_mastic_disq2();",
+     "mat": "outillage_carrosserie_abrasif_fin",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    },
+    {
+     "call": "oc_mastic_disq_t2();",
+     "mat": "outillage_carrosserie_encre_claire",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Disques abrasifs"
+    }
+   ]
+  },
+  {
+   "id": "pistolet_peinture",
+   "libelle": "Pistolet à peinture à gravité",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Haut volume, basse pression (HVLP)",
+    "À haut rendement, pression moyenne",
+    "Mini-pistolet pour raccord",
+    "Pistolet à apprêt, buse large",
+    "Godet classique ou godet jetable à poche"
+   ],
+   "precision": "L'air sort par le chapeau et pulvérise la peinture qui descend du godet. Buse de 1,2 à 1,4 mm pour la base et le vernis, de 1,6 à 1,8 mm pour l'apprêt garnissant. Pression d'entrée proche de 2 bar et distance de 12 à 20 cm en ordre de grandeur : la fiche du produit et la notice du pistolet décident. Bague, chapeau, buse et pointeau sortent dans l'axe",
+   "qte": "1 par produit : base, vernis, apprêt",
+   "position": "Cabine de peinture",
+   "conseil": "ISOCYANATES : les durcisseurs des vernis, des apprêts et des peintures à deux composants en contiennent, cause d'asthme définitif. Pulvériser seulement en cabine ventilée, pistolet asservi à la ventilation, avec un masque isolant à adduction d'air ; une cagoule à ventilation assistée seulement si l'évaluation des risques l'admet. Un masque à cartouches seul ne prévient pas de sa saturation. Combinaison, gants nitrile et lunettes, aussi pour le mélange et le nettoyage. Garder le masque jusqu'à la fin de la purge de la cabine. Formation obligatoire pour les produits à 0,1 % ou plus de diisocyanates, à renouveler tous les cinq ans. INCENDIE : solvants inflammables, pas de flamme ni d'étincelle, pistolet et véhicule reliés à la terre. VÉHICULE ÉLECTRIQUE OU HYBRIDE : la température d'étuvage est limitée par la batterie de traction, souvent 60 °C et 45 minutes au plus ; suivre le constructeur, sinon sécher à l'air ou déposer la batterie. NETTOYAGE : tout de suite, en machine ventilée, trous du chapeau à l'aiguille souple. Buse, pointeau et chapeau se remplacent ensemble.",
+   "associees": [
+    "ponceuse_cales",
+    "jauge_peinture"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 5,
+   "geo": [
+    {
+     "call": "oc_peinture_corps();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -57.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps, gâchette et raccord d'air"
+    },
+    {
+     "call": "oc_peinture_gachette();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps, gâchette et raccord d'air"
+    },
+    {
+     "call": "oc_peinture_entree();",
+     "mat": "outillage_carrosserie_laiton",
+     "explode": [
+      -57.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Corps, gâchette et raccord d'air"
+    },
+    {
+     "call": "oc_peinture_godet_col();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -71.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Godet à gravité"
+    },
+    {
+     "call": "oc_peinture_godet();",
+     "mat": "outillage_carrosserie_translucide",
+     "explode": [
+      -71.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Godet à gravité"
+    },
+    {
+     "call": "oc_peinture_peint();",
+     "mat": "outillage_carrosserie_teinte",
+     "explode": [
+      -71.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Godet à gravité"
+    },
+    {
+     "call": "oc_peinture_godet_c();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -81.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Godet à gravité"
+    },
+    {
+     "call": "oc_peinture_buse();",
+     "mat": "outillage_carrosserie_laiton",
+     "explode": [
+      -57.0,
+      -19.0,
+      0.0
+     ],
+     "label": "Bague, chapeau d'air et buse"
+    },
+    {
+     "call": "oc_peinture_chapeau();",
+     "mat": "outillage_carrosserie_laiton_clair",
+     "explode": [
+      -57.0,
+      -37.0,
+      0.0
+     ],
+     "label": "Bague, chapeau d'air et buse"
+    },
+    {
+     "call": "oc_peinture_bague();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      -59.0,
+      0.0
+     ],
+     "label": "Bague, chapeau d'air et buse"
+    },
+    {
+     "call": "oc_peinture_pointeau();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -57.0,
+      63.0,
+      0.0
+     ],
+     "label": "Pointeau, ressort et vis de réglage"
+    },
+    {
+     "call": "oc_peinture_ressort();",
+     "mat": "outillage_carrosserie_ressort",
+     "explode": [
+      -57.0,
+      73.0,
+      0.0
+     ],
+     "label": "Pointeau, ressort et vis de réglage"
+    },
+    {
+     "call": "oc_peinture_vis_prod();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      87.0,
+      0.0
+     ],
+     "label": "Pointeau, ressort et vis de réglage"
+    },
+    {
+     "call": "oc_peinture_vis_jet();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -57.0,
+      -5.0,
+      0.0
+     ],
+     "label": "Pointeau, ressort et vis de réglage"
+    }
+   ]
+  },
+  {
+   "id": "jauge_peinture",
+   "libelle": "Jauge d'épaisseur de peinture",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Magnétique, pour acier",
+    "Mixte, pour acier et aluminium",
+    "À ultrasons, pour plastique et composite",
+    "Plaque et feuilles étalons"
+   ],
+   "precision": "Mesure sans abîmer l'épaisseur totale entre la surface et le métal, en micromètres (µm). Peinture d'origine : 80 à 130 µm le plus souvent, parfois plus selon le constructeur. Au-delà de 200 µm environ, penser à une peinture refaite ; au-delà de 300 à 500 µm, à plusieurs couches ou à du mastic. À l'éclaté, le panneau montre les couches d'une réparation",
+   "qte": "1 par atelier",
+   "position": "Contrôle avant et après travaux",
+   "conseil": "Régler l'appareil sur la plaque nue et sur une feuille étalon proche de la valeur attendue. Poser la sonde bien droite, sur une surface propre, loin des bords et des plis. Comparer plusieurs points et le panneau symétrique : c'est l'écart qui parle, pas une valeur isolée. Une retouche faite en usine peut dépasser 300 µm. Le modèle magnétique ne lit rien sur aluminium ni sur plastique. DEVANT UN RADAR : limite fixée par le constructeur, très variable. Certains interdisent toute réparation dans la zone du radar, d'autres limitent l'épaisseur de la couche de base ou de la peinture totale ; un pare-chocs en plastique demande une jauge à ultrasons. Sonde rayée ou valeur instable sur l'étalon : faire contrôler l'appareil.",
+   "associees": [
+    "pistolet_peinture",
+    "mastic_abrasifs"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 6,
+   "ancre": [
+    -60,
+    -225,
+    24
+   ],
+   "geo": [
+    {
+     "call": "oc_jauge_coque();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_face();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_ecran();",
+     "mat": "outillage_carrosserie_ecran",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_affichage();",
+     "mat": "outillage_carrosserie_affiche",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_touches();",
+     "mat": "outillage_carrosserie_gris_clair",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_sonde();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Jauge à affichage"
+    },
+    {
+     "call": "oc_jauge_etalon();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Plaque et feuilles étalons"
+    },
+    {
+     "call": "oc_jauge_feuille1();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -157.0,
+      0.0,
+      8.0
+     ],
+     "label": "Plaque et feuilles étalons"
+    },
+    {
+     "call": "oc_jauge_feuille2();",
+     "mat": "outillage_carrosserie_translucide",
+     "explode": [
+      -157.0,
+      0.0,
+      8.0
+     ],
+     "label": "Plaque et feuilles étalons"
+    },
+    {
+     "call": "oc_jauge_feuilles_t();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      -157.0,
+      0.0,
+      8.0
+     ],
+     "label": "Plaque et feuilles étalons"
+    },
+    {
+     "call": "oc_panneau_couches_g_c_fond();",
+     "mat": "outillage_carrosserie_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_tole();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_epoxy();",
+     "mat": "outillage_carrosserie_epoxy",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_mastic();",
+     "mat": "outillage_carrosserie_mastic",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_garn();",
+     "mat": "outillage_carrosserie_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_base();",
+     "mat": "outillage_carrosserie_teinte",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_vernis();",
+     "mat": "outillage_carrosserie_vernis",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_traits();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_couches_g_c_texte();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : couches d'une réparation",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "garnitures_rivetage",
+   "libelle": "Démonte-garnitures, pince à agrafes et pince à riveter",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Leviers en plastique, plats, à fourche ou coudés",
+    "Pince à agrafes à bec fourchu",
+    "Pince à riveter à main",
+    "Riveteuse à batterie ou pneumatique",
+    "Pince à écrous à sertir"
+   ],
+   "precision": "Le levier en plastique décolle une garniture sans marquer la peinture. La pince à fourche saisit l'agrafe sous sa tête et la sort droite. La pince à riveter tire la tige du rivet aveugle : le corps s'écrase derrière la tôle, puis la tige casse. Embouts courants pour rivets de 3,2, 4,0 et 4,8 mm",
+   "qte": "1 jeu par poste",
+   "position": "Garnissage et carrosserie",
+   "conseil": "AIRBAGS RIDEAUX : ils longent le pavillon et les montants. Avant d'ouvrir ces garnitures ou celles des sièges et des portes : suivre la mise hors service du constructeur, batterie 12 V débranchée et bornes isolées, puis respecter son temps d'attente ; 10 minutes est une valeur prudente. Ne jamais faire levier sur un module, un connecteur jaune ou un capteur de choc. Au remontage, vérifier que l'agrafe d'origine est la bonne : une garniture mal tenue peut gêner la sortie du coussin. Chercher les vis cachées, placer l'outil au ras de l'agrafe et prévoir des agrafes neuves. RIVETS : embout au diamètre de la tige, pince bien d'équerre, lunettes. Un rivet structurel demande l'outil et la référence du constructeur. À remplacer : levier fendu, mors de riveteuse qui glissent.",
+   "associees": [
+    "agrafes_rivets_lames"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 7,
+   "geo": [
+    {
+     "call": "oc_garnitures_levier0();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Démonte-garnitures en plastique"
+    },
+    {
+     "call": "oc_garnitures_levier1();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Démonte-garnitures en plastique"
+    },
+    {
+     "call": "oc_garnitures_levier2();",
+     "mat": "outillage_carrosserie_vert",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Démonte-garnitures en plastique"
+    },
+    {
+     "call": "oc_garnitures_branche1();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à agrafes"
+    },
+    {
+     "call": "oc_garnitures_branche2();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à agrafes"
+    },
+    {
+     "call": "oc_garnitures_axe();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -166.0,
+      0.0,
+      16.0
+     ],
+     "label": "Pince à agrafes"
+    },
+    {
+     "call": "oc_garnitures_gainea();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à agrafes"
+    },
+    {
+     "call": "oc_garnitures_gaineb();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à agrafes"
+    },
+    {
+     "call": "oc_garnitures_riv_fixe();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    },
+    {
+     "call": "oc_garnitures_riv_levier();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -166.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    },
+    {
+     "call": "oc_garnitures_riv_gaine();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -166.0,
+      10.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    },
+    {
+     "call": "oc_garnitures_riv_nez();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    },
+    {
+     "call": "oc_garnitures_rivet();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -178.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    },
+    {
+     "call": "oc_garnitures_riv_embouts();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -166.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pince à riveter"
+    }
+   ]
+  },
+  {
+   "id": "agrafes_rivets_lames",
+   "libelle": "Agrafes, rivets et lames de découpe",
+   "vendable": true,
+   "canal": "Rechange indépendante, consommables de carrosserie",
+   "sous_familles": [
+    "Agrafes sapin",
+    "Agrafes de panneau de porte et de pare-chocs",
+    "Rivets plastique à expansion",
+    "Rivets aveugles en aluminium ou en acier",
+    "Rivets structurels (réseau constructeur)",
+    "Lames de couteau pour pare-brise",
+    "Fil de découpe, torsadé ou carré"
+   ],
+   "precision": "Ce qui s'use ou casse à chaque intervention. L'agrafe se choisit au diamètre du trou, à la longueur du pied et à la forme de la tête. Le rivet se choisit au diamètre et à l'épaisseur totale à serrer. La lame se choisit à la largeur du cordon. Pièces représentées plus grandes que nature",
+   "qte": "Selon l'intervention ; prévoir quelques agrafes de rechange",
+   "position": "Garnitures, carrosserie, vitrage",
+   "conseil": "Agrafe blanchie, fendue ou sans tenue : la remplacer, sinon la garniture vibre ou l'eau entre. Une agrafe à joint se remplace avec son joint. RIVET : trou à peine plus grand que le corps, 0,1 à 0,2 mm environ, et métal du rivet compatible avec la tôle pour éviter la corrosion ; retoucher la peinture autour du trou. LAMES : une lame émoussée force, dérape et raye la feuillure ; en changer souvent, gants anticoupure, lames usées dans une boîte rigide.",
+   "associees": [
+    "garnitures_rivetage",
+    "depose_vitrage",
+    "debosselage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 8,
+   "geo": [
+    {
+     "call": "oc_consommables_agrafe0();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_agrafe1();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_agrafe2();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_agrafe3();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_agrafe4();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_agrafe5();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Agrafes de garniture"
+    },
+    {
+     "call": "oc_consommables_rivet0();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou0();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_rivet1();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou1();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_rivet2();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou2();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_rivet3();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou3();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_rivet4();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou4();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_rivet5();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_clou5();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Rivets aveugles"
+    },
+    {
+     "call": "oc_consommables_lame0();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lames de couteau de découpe"
+    },
+    {
+     "call": "oc_consommables_lame1();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lames de couteau de découpe"
+    },
+    {
+     "call": "oc_consommables_lame2();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -157.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lames de couteau de découpe"
+    }
+   ]
+  },
+  {
+   "id": "depose_vitrage",
+   "libelle": "Couteau, fil de découpe et ventouses de vitrage",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "Couteau à tirer à lame en L",
+    "Couteau oscillant électrique ou pneumatique",
+    "Fil de découpe à poignées",
+    "Fil à enrouleur sur ventouse",
+    "Ventouses de pose à levier ou à pompe",
+    "Potence de pose de pare-brise"
+   ],
+   "precision": "Le couteau à tirer coupe la colle au ras du verre : une main guide, l'autre tire la poignée. Le fil, passé à travers le cordon, coupe tout le tour et abîme moins la peinture et le tableau de bord. Les ventouses servent ensuite à soulever l'ancien verre, puis à poser le neuf au bon endroit du premier coup",
+   "qte": "1 couteau, 1 fil et 2 ventouses doubles",
+   "position": "Poste vitrage",
+   "conseil": "AVANT : protéger capot, ailes et tableau de bord, déposer essuie-glaces, enjoliveurs, caméra et capteur de pluie, présenter le verre neuf à blanc et marquer sa position. Repérer ce qui passe près du cordon : antennes, faisceaux, airbags rideaux dans les montants. COUPE : lunettes, gants anticoupure, manches longues ; lame à plat contre le verre, jamais contre la feuillure. Toute rayure jusqu'au métal se traite avant collage. POSE : verre et ventouses propres et secs, contrôler la tenue avant de lever, travailler à deux ou avec une potence. Ventouse durcie, coupée ou qui perd le vide : la remplacer. Caméra derrière le pare-brise : calibrage après la pose, une fois la colle prise.",
+   "associees": [
+    "pistolet_cartouche",
+    "colle",
+    "agrafes_rivets_lames"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 9,
+   "geo": [
+    {
+     "call": "oc_depose_cloche0();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_coupelle0();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_came0();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_cloche1();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_coupelle1();",
+     "mat": "outillage_carrosserie_alu",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_came1();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_barre();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_barre_g();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Ventouses de pose"
+    },
+    {
+     "call": "oc_depose_c_manche();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Couteau de découpe à tirer"
+    },
+    {
+     "call": "oc_depose_c_tige();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Couteau de découpe à tirer"
+    },
+    {
+     "call": "oc_depose_c_lame();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -243.0,
+      0.0,
+      0.0
+     ],
+     "label": "Couteau de découpe à tirer"
+    },
+    {
+     "call": "oc_depose_c_cable();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Couteau de découpe à tirer"
+    },
+    {
+     "call": "oc_depose_c_tire();",
+     "mat": "outillage_carrosserie_orange",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Couteau de découpe à tirer"
+    },
+    {
+     "call": "oc_depose_bobine();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fil de découpe et poignées"
+    },
+    {
+     "call": "oc_depose_fil();",
+     "mat": "outillage_carrosserie_laiton",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fil de découpe et poignées"
+    },
+    {
+     "call": "oc_depose_fil_b();",
+     "mat": "outillage_carrosserie_laiton",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fil de découpe et poignées"
+    },
+    {
+     "call": "oc_depose_poignee0();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fil de découpe et poignées"
+    },
+    {
+     "call": "oc_depose_poignee1();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Fil de découpe et poignées"
+    }
+   ]
+  },
+  {
+   "id": "pistolet_cartouche",
+   "libelle": "Pistolet à cartouche pour colle",
+   "vendable": true,
+   "canal": "Distributeurs d'outillage et d'équipement de garage",
+   "sous_familles": [
+    "À batterie",
+    "Pneumatique à piston",
+    "Manuel à fort rapport",
+    "Pour cartouches de 300 ml environ",
+    "Pour poches souples de 300 à 600 ml"
+   ],
+   "precision": "Pousse la colle épaisse à vitesse constante. Le modèle à batterie donne un cordon plus régulier et fatigue moins que le modèle manuel ; le piston recule dès qu'on lâche la gâchette, pour arrêter la colle. La canule entaillée en V forme le cordon triangulaire. Représenté couché, cartouche soulevée à l'éclaté",
+   "qte": "1 par poste vitrage",
+   "position": "Poste vitrage",
+   "conseil": "Entailler la canule à la taille demandée par le véhicule : la hauteur du cordon compte autant que sa largeur. Tenir le pistolet droit, entaille tournée vers l'arrière du mouvement, avancer sans s'arrêter ; un trou dans le cordon fait une fuite. Colle froide : la ramener à température d'atelier, ou la chauffer seulement si sa fiche le prévoit. Sur un pistolet pneumatique, l'air ne doit pas toucher la colle, il y ferait des bulles. Nettoyer la crémaillère et le piston avant que la colle durcisse. À remplacer : piston tordu, tige qui glisse, berceau faussé.",
+   "associees": [
+    "colle",
+    "depose_vitrage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 10,
+   "geo": [
+    {
+     "call": "oc_cartouche_berceau();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pistolet, berceau et crémaillère"
+    },
+    {
+     "call": "oc_cartouche_corps();",
+     "mat": "outillage_carrosserie_vert",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pistolet, berceau et crémaillère"
+    },
+    {
+     "call": "oc_cartouche_gachette();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pistolet, berceau et crémaillère"
+    },
+    {
+     "call": "oc_cartouche_batterie();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pistolet, berceau et crémaillère"
+    },
+    {
+     "call": "oc_cartouche_cremaillere();",
+     "mat": "outillage_carrosserie_chrome",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Pistolet, berceau et crémaillère"
+    },
+    {
+     "call": "oc_cartouche_cart();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -255.0,
+      0.0,
+      34.0
+     ],
+     "label": "Cartouche et canule entaillée en V"
+    },
+    {
+     "call": "oc_cartouche_cart_bande();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -255.0,
+      0.0,
+      34.0
+     ],
+     "label": "Cartouche et canule entaillée en V"
+    },
+    {
+     "call": "oc_cartouche_cart_col();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -255.0,
+      0.0,
+      34.0
+     ],
+     "label": "Cartouche et canule entaillée en V"
+    },
+    {
+     "call": "oc_cartouche_canule();",
+     "mat": "outillage_carrosserie_jaune",
+     "explode": [
+      -255.0,
+      0.0,
+      34.0
+     ],
+     "label": "Cartouche et canule entaillée en V"
+    }
+   ]
+  },
+  {
+   "id": "colle",
+   "libelle": "Colle à pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante, en cartouche, en poche ou en kit de collage",
+   "sous_familles": [
+    "Polyuréthane monocomposant, à froid",
+    "Polyuréthane préchauffé (à chaud)",
+    "À prise rapide (deux composants ou accélérateur)",
+    "Non conductrice et haut module (antennes, caisses en aluminium)",
+    "Nettoyant, primaire noir et applicateurs",
+    "Kit de collage complet"
+   ],
+   "precision": "Cordon continu de section triangulaire, environ 8 mm de large et 13 mm de haut ; le verre l'écrase à peu près de moitié. Le nettoyant et le primaire, à droite, préparent le verre et la feuillure. À l'éclaté, le panneau montre le cordon avant et après la pose",
+   "qte": "1 à 2 cartouches selon la taille du verre",
+   "position": "Entre le verre et la feuillure",
+   "conseil": "IMMOBILISATION : le temps minimal avant de rouler dépend du produit, de la température, de l'humidité et des airbags. Lire ce temps sur la fiche de la colle et noter l'heure de fin sur l'ordre de réparation. Araser l'ancien cordon à environ 1 mm. Poser le verre avant la formation de peau, parfois moins de 10 minutes. Un seul système nettoyant, primaire et colle, dans l'ordre du fabricant ; tampon neuf à chaque produit. ISOCYANATES : la colle polyuréthane peut provoquer une allergie de la peau ou un asthme ; gants, lunettes, local ventilé, ne pas la brûler ni la poncer à chaud. Formation obligatoire si l'étiquette la demande. Nettoyant et primaire inflammables : flacons refermés, loin d'une flamme. Calibrer la caméra une fois la colle prise. Cartouche périmée : à jeter.",
+   "associees": [
+    "pistolet_cartouche",
+    "depose_vitrage"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 11,
+   "ancre": [
+    295,
+    206,
+    95
+   ],
+   "geo": [
+    {
+     "call": "oc_colle_cart();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cartouche de colle"
+    },
+    {
+     "call": "oc_colle_bande();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cartouche de colle"
+    },
+    {
+     "call": "oc_colle_canule();",
+     "mat": "outillage_carrosserie_jaune",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Cartouche de colle"
+    },
+    {
+     "call": "oc_colle_flacon0();",
+     "mat": "outillage_carrosserie_translucide",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_bouchon0();",
+     "mat": "outillage_carrosserie_blanc",
+     "explode": [
+      -255.0,
+      0.0,
+      14.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_flacon1();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_bouchon1();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      14.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon0();",
+     "mat": "outillage_carrosserie_bois",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon_l0();",
+     "mat": "outillage_carrosserie_laine",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon1();",
+     "mat": "outillage_carrosserie_bois",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon_l1();",
+     "mat": "outillage_carrosserie_laine",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon2();",
+     "mat": "outillage_carrosserie_bois",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_colle_tampon_l2();",
+     "mat": "outillage_carrosserie_laine",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Nettoyant, primaire noir et applicateurs"
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_fond();",
+     "mat": "outillage_carrosserie_panneau",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_tole();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_ancien();",
+     "mat": "outillage_carrosserie_gris",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_colle();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_verre();",
+     "mat": "outillage_carrosserie_verre_p",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_noir();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_fleches();",
+     "mat": "outillage_carrosserie_air",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_cotes();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    },
+    {
+     "call": "oc_panneau_cordon_g_d_texte();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Principe : cordon de colle avant et après la pose",
+     "variante": true
+    }
+   ]
+  },
+  {
+   "id": "kit_reparation",
+   "libelle": "Kit de réparation d'impact de pare-brise",
+   "vendable": true,
+   "canal": "Rechange indépendante, outillage et consommables d'atelier",
+   "sous_familles": [
+    "Kit à usage unique",
+    "Mallette d'atelier à pont et injecteur",
+    "Résine d'injection et résine de finition",
+    "Lampe à ultraviolets"
+   ],
+   "precision": "Le vide chasse l'air de l'impact, puis la résine est poussée dans les fêlures et durcit sous ultraviolets. Elle arrête la fissure et rend de la transparence ; une trace légère reste visible. Pont, injecteur et piston se séparent à l'éclaté",
+   "qte": "1 mallette ; quelques gouttes de résine par impact",
+   "position": "Sur la face extérieure du pare-brise",
+   "conseil": "Réparable : verre extérieur seul touché, impact plus petit qu'une pièce de 2 €, récent, propre et sec, à plus de 5 cm du bord, hors du champ de vision du conducteur et de la caméra. Travailler à l'ombre : le soleil durcit la résine trop tôt. Centrer l'injecteur sur l'impact, alterner vide et pression. Durcir sous film avec la lampe, 5 minutes environ selon la résine, puis araser à la lame et polir. Ne pas regarder la lampe à ultraviolets ; lunettes et gants, la résine irrite la peau. Fissure longue ou film PVB atteint : remplacer le pare-brise. À remplacer : joint d'injecteur gonflé, résine épaissie ou périmée.",
+   "associees": [
+    "depose_vitrage",
+    "colle"
+   ],
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 12,
+   "geo": [
+    {
+     "call": "oc_kit_verre();",
+     "mat": "outillage_carrosserie_verre",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vitrage avec un impact"
+    },
+    {
+     "call": "oc_kit_impact();",
+     "mat": "outillage_carrosserie_encre",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Vitrage avec un impact"
+    },
+    {
+     "call": "oc_kit_pieds();",
+     "mat": "outillage_carrosserie_caoutchouc",
+     "explode": [
+      -255.0,
+      0.0,
+      24.0
+     ],
+     "label": "Pont et injecteur sur le vitrage"
+    },
+    {
+     "call": "oc_kit_pont();",
+     "mat": "outillage_carrosserie_bleu",
+     "explode": [
+      -255.0,
+      0.0,
+      24.0
+     ],
+     "label": "Pont et injecteur sur le vitrage"
+    },
+    {
+     "call": "oc_kit_injecteur();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -255.0,
+      0.0,
+      52.0
+     ],
+     "label": "Pont et injecteur sur le vitrage"
+    },
+    {
+     "call": "oc_kit_piston();",
+     "mat": "outillage_carrosserie_rouge",
+     "explode": [
+      -255.0,
+      0.0,
+      78.0
+     ],
+     "label": "Pont et injecteur sur le vitrage"
+    },
+    {
+     "call": "oc_kit_lampe();",
+     "mat": "outillage_carrosserie_grip",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lampe à ultraviolets"
+    },
+    {
+     "call": "oc_kit_lampe_b();",
+     "mat": "outillage_carrosserie_violet",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Lampe à ultraviolets"
+    },
+    {
+     "call": "oc_kit_resine0();",
+     "mat": "outillage_carrosserie_resine",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    },
+    {
+     "call": "oc_kit_resine_b0();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    },
+    {
+     "call": "oc_kit_resine1();",
+     "mat": "outillage_carrosserie_resine",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    },
+    {
+     "call": "oc_kit_resine_b1();",
+     "mat": "outillage_carrosserie_acier_noir",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    },
+    {
+     "call": "oc_kit_films();",
+     "mat": "outillage_carrosserie_translucide",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    },
+    {
+     "call": "oc_kit_lame();",
+     "mat": "outillage_carrosserie_acier",
+     "explode": [
+      -255.0,
+      0.0,
+      0.0
+     ],
+     "label": "Résine, films et lame"
+    }
+   ]
+  },
+  {
+   "id": "etabli",
+   "libelle": "Plan d'établi (contexte)",
+   "vendable": false,
+   "precision": "Plan de travail d'atelier",
+   "position": "Atelier",
+   "explode": [
+    0,
+    0,
+    0
+   ],
+   "num": 13,
+   "contexte": true,
+   "geo": [
+    {
+     "call": "oc_etabli_plan();",
+     "mat": "outillage_carrosserie_etabli",
+     "explode": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ ]
+}

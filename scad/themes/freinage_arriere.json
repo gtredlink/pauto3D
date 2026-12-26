@@ -280,7 +280,7 @@
    "precision": "Largeur et diamètre propres au tambour ; levier de frein à main monté ou à récupérer. Modèle représenté : Ø 203 × 38 mm, garnitures collées",
    "qte": "1 jeu (4 mâchoires) par essieu",
    "position": "Essieu arrière",
-   "conseil": "Toujours par essieu, avec le kit d'accessoires. Deux systèmes de frein existent souvent pour un même véhicule : comparer largeur, levier et ancrage des ressorts avant commande. Dépoussiérer au nettoyant frein, jamais à la soufflette.",
+   "conseil": "Toujours par essieu, avec le kit d'accessoires. Deux systèmes de frein existent souvent pour un même véhicule : comparer largeur, levier et ancrage des ressorts avant commande. Dépoussiérer à l'humide ou à l'aspirateur à filtre absolu, jamais à la soufflette ni à la brosse à sec ; éviter la bombe de nettoyant frein pour dépoussiérer.",
    "associees": [
     "tambour",
     "accessoires",
@@ -369,7 +369,7 @@
    "precision": "Ressorts de rappel haut et bas, maintiens latéraux, biellette à molette et son levier. La biellette a un sens de filetage par côté du véhicule",
    "qte": "1 kit par essieu",
    "position": "Entre les mâchoires",
-   "conseil": "Les ressorts fatiguent à la chaleur : les changer avec les mâchoires. Graisser le filetage du régleur et le ramener au plus court avant de reposer le tambour.",
+   "conseil": "Les ressorts perdent de leur tension avec le temps : les changer avec les mâchoires. Graisser le filetage du régleur et le ramener au plus court avant de reposer le tambour.",
    "associees": [
     "machoires"
    ],

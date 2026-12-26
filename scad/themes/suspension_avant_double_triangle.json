@@ -423,7 +423,7 @@
    "precision": "À emmancher ou à visser selon la génération. Modèle représenté : à emmancher, 45 × 84 × 41 mm, retenu par un circlip, avec moyeu 5 trous",
    "qte": "1 kit par côté",
    "position": "Dans le pivot, autour du moyeu",
-   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. L'extraction du moyeu détruit le roulement. Circlip et écrou de transmission neufs. Bruit de roulement qui varie en virage : côté opposé au virage.",
+   "conseil": "Emmancher à la presse en appuyant sur la bague extérieure seulement, face codeur ABS côté capteur. L'extraction du moyeu détruit le roulement. Circlip et écrou de transmission neufs. Bruit de roulement qui augmente en virage : le plus souvent le roulement de la roue extérieure, qui porte la charge (virage à gauche, roulement droit). À confirmer roue levée : la règle a des exceptions.",
    "associees": [
     "pivot",
     "transmission"

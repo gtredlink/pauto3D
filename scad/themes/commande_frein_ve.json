@@ -419,7 +419,7 @@
     "Module de freinage intégré",
     "Servofrein à dépression + pompe à vide électrique"
    ],
-   "precision": "Assistance sans dépression. L'appui sur la pédale déplace la tige et l'aimant du capteur de course ; le calculateur alimente le moteur, qui fait tourner l'écrou par deux étages d'engrenages ; la vis creuse avance et pousse le maître-cylindre avec le pied du conducteur, par le même disque de réaction. Ordres de grandeur : 12 V, jusqu'à 6 kN d'assistance, 4 à 5 kg. En panne, la tige pousse directement le maître-cylindre : la voiture freine encore, pédale dure. Variante B, qui remplace l'ensemble servofrein, maître-cylindre et groupe ABS / ESP : le module de freinage intégré, où un moteur pousse un piston qui crée la pression",
+   "precision": "Assistance sans dépression. L'appui sur la pédale déplace la tige et l'aimant du capteur de course ; le calculateur alimente le moteur, qui fait tourner l'écrou par un réducteur à engrenages ; la vis creuse avance et pousse le maître-cylindre avec le pied du conducteur, par le même disque de réaction. Ordres de grandeur : 12 V, jusqu'à 6 kN d'assistance, 4 à 5 kg. En panne, la tige pousse directement le maître-cylindre : la voiture freine encore, pédale dure. Variante B, qui remplace l'ensemble servofrein, maître-cylindre et groupe ABS / ESP : le module de freinage intégré, où un moteur pousse un piston qui crée la pression",
    "qte": "1",
    "position": "Contre le tablier, côté conducteur",
    "canal": "Réseau constructeur ; calibrage au diagnostic après remplacement",

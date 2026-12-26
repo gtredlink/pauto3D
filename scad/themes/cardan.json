@@ -105,7 +105,7 @@
    "precision": "M18 à M24 × 1,5 selon le véhicule, à collerette à sertir ou autofreiné, avec rondelle",
    "qte": "1 (par côté)",
    "position": "Bout de fusée, dans le moyeu de roue",
-   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (roue au sol ou outil de maintien), puis sertir la collerette dans la rainure de la fusée.",
+   "conseil": "Toujours neuf. Serrer au couple, et à l'angle s'il est prescrit, en immobilisant le moyeu selon la méthode du constructeur (outil de maintien roue levée, ou roue au sol : les consignes diffèrent selon le constructeur et le fabricant du roulement), puis sertir la collerette dans la rainure de la fusée. Ne jamais reposer la voiture sur ses roues avec l'écrou desserré : le roulement s'abîme.",
    "associees": [
     "joint_roue",
     "arbre"

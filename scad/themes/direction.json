@@ -978,7 +978,7 @@
    "precision": "Modèle représenté : jante gainée de cuir, trois branches (celle du bas dédoublée), commandes et coussin d'airbag ; fixation par une vis centrale sur cannelures",
    "qte": "1",
    "position": "Haut de colonne",
-   "conseil": "Débrancher la batterie et attendre avant de déposer l'airbag ; reposer le volant droit, roues droites.",
+   "conseil": "Débrancher la batterie et attendre le délai donné par le constructeur (souvent quelques minutes) avant de déposer l'airbag ; reposer le volant droit, roues droites.",
    "associees": [
     "colonne"
    ],
@@ -1140,7 +1140,7 @@
     "Assistance sur le pignon (simple ou double pignon)",
     "Assistance sur la crémaillère (moteur parallèle ou coaxial, écrou à billes)"
    ],
-   "precision": "Moteur électrique, réducteur, calculateur et capteur de couple ; ne coexiste jamais avec l'assistance hydraulique. Modèle monté : assistance sur la colonne, le moteur entraîne une vis sans fin et une roue à denture plastique calée sur l'arbre ; rapport de l'ordre de 20 à 1",
+   "precision": "Moteur électrique, réducteur, calculateur et capteur de couple ; ne coexiste jamais avec l'assistance hydraulique. Modèle monté : assistance sur la colonne, le moteur entraîne une vis sans fin et une roue à denture plastique calée sur l'arbre",
    "qte": "1",
    "position": "Colonne de direction, pignon ou crémaillère selon conception",
    "conseil": "Symptômes : direction dure, assistance intermittente, voyant ; contrôler d'abord la tension batterie, les masses et le connecteur de puissance. Se remplace le plus souvent avec la colonne ou la crémaillère complète. Après remplacement ou intervention : calibrage de l'angle de volant et du capteur de couple, apprentissage des butées, puis contrôle du parallélisme et recalibrage de l'angle si les aides à la conduite l'exigent.",
@@ -1354,7 +1354,7 @@
    "precision": "Réservoir avec bouchon-jauge et filtre, repères MIN / MAX ; direction assistée hydraulique seulement. Montée à la place de l'assistance électrique, jamais avec elle",
    "qte": "1",
    "position": "Compartiment moteur, au-dessus de la pompe",
-   "conseil": "Contrôler le niveau moteur arrêté, roues droites ; remplacer le réservoir (filtre intégré) lors d'un remplacement de pompe ou de crémaillère.",
+   "conseil": "Contrôler le niveau dans les conditions données par le constructeur ; remplacer le réservoir (filtre intégré) lors d'un remplacement de pompe ou de crémaillère.",
    "associees": [
     "pompe_hydraulique",
     "flexibles_hydrauliques"
